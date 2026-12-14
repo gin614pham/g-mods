@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Raw game exports (copyrighted game dumps — regenerate via in-game "Create translation")
+raw/
+
+# Built binary artifacts (publish via GitHub Releases or regenerate with `npm run build`)
+dist/
+
+# Generated QA / extract reports (regenerated locally)
+reports/
+
+# Excel temporary lock files
+~$*.xlsx
+*.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
