@@ -1,0 +1,352 @@
+{
+  "batchId": "02_weapons_inscriptions_p03",
+  "phase": "phase1",
+  "category": "02_weapons_inscriptions",
+  "count": 43,
+  "items": [
+    {
+      "rowIndex": 11698,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4977",
+      "en": "RoF -10%, Explosion DMG +50%",
+      "zh": "射击速度降低10%，爆炸伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11699,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4978",
+      "en": "For every 10% change in Explosion Range, Weapon DMG increases by 10% (up to 100%)",
+      "zh": "爆炸范围每变化10%，武器基础伤害增加10%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11700,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4979",
+      "en": "Restore 2 Weapon Skill resources per enemy defeated",
+      "zh": "每击败1名敌人，回复2点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11701,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4980",
+      "en": "For every 0.1s of not shooting, next shot CritX +0.1x (up to +1.0x)",
+      "zh": "每停止射击0.1秒，下次射击暴击倍率+0.1x（最高+1x）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11702,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4981",
+      "en": "+5% Lucky Shot Chance per 10% Weapon Skill resources consumed for 5s",
+      "zh": "每消耗10%的武器技能资源，幸运一击几率+5%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11703,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4983",
+      "en": "+40% Lucky Shot Chance for this shot per 0.5s charged (up to 200%)",
+      "zh": "每蓄力0.5秒，本次射击幸运一击几率+40%（最高200%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11704,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4984",
+      "en": "Gain 1 stack per Lucky Shot: next shot charge time -10%, Weapon DMG +20% (up to 3 stacks)",
+      "zh": "每造成1次幸运一击获得1层状态：下次射击蓄力时间减少10%、武器伤害增加20%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11705,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4985",
+      "en": "-5% Reload Time per 1m of Explosion Range",
+      "zh": "爆炸范围每有1米，换弹时间减少5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11706,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4986",
+      "en": "Charge time -30%, Accuracy -10%",
+      "zh": "蓄力时间减少30%，精准性-10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11707,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4987",
+      "en": "+100% Ballistic Speed. +25% Final DMG on direct hit",
+      "zh": "弹道速度增加100%，直接命中时最终伤害增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11708,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4988",
+      "en": "When Explosion hits only 1 enemy, +75% DMG. Next shot Explosion Range +2 meters",
+      "zh": "爆炸仅命中1名敌人时，爆炸伤害增加75%，下次射击爆炸范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11709,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4989",
+      "en": "Attack Speed +2% (up to 80%) for 5s per Elemental Effect inflicted",
+      "zh": "每造成1次元素异常，攻击速度增加2%（最高80%），持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11710,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4990",
+      "en": "Return consumed Ammo on Critical hits",
+      "zh": "暴击时，返还消耗的弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11711,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4991",
+      "en": "Trigger an explosion when breaking Shield/Armor",
+      "zh": "击碎护盾/护甲时将造成爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11712,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13133",
+      "en": "When applying a Shield or extending Shield duration, immediately trigger 3 Lightning Chains",
+      "zh": "添加护盾或延长护盾持续时间时，立即触发3条闪电链",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11891,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1416",
+      "en": "Dragon Breath",
+      "zh": "龙息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11894,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1521",
+      "en": "On Critical hit, Floating Cannon's next shot gains extra Projectiles. \\n<sprite name=icon_wpskill>Resources limit: $num. Hits and Critical hits charge Red Prime. When fully charged, merge into Cannon Form: shots prioritize reserve ammo, deal AoE DMG and always Critical hit",
+      "zh": "暴击时，浮游炮下次射击的弹道数量增加。 \\n<sprite name=icon_wpskill>资源上限：$num。射击命中、暴击时可为武器充能。能量蓄满后可合体进入炮击形态，射击优先消耗备弹，造成范围伤害且必定暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11895,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1711",
+      "en": "Summons General Wolf to assist in battle. General Wolf prioritizes attacking enemies hit by Wolfbrush and applies a Ping. When attacking Pinged enemies, General Wolf unleashes Special attacks, and such enemies take increased DMG.\\n<sprite name=icon_wpskill>Resource cap: $num. Attacks landed trigger Weapon Recharge. Once fully charged, General Wolf deals DMG in a large area. General Wolf is then Enhanced for 10s. During this time, the Ping applies to all summons, and other summons within 25m are also Enhanced",
+      "zh": "召唤苍狼将军协助战斗。苍狼将军会优先攻击被苍毫命中的敌人并施加标记。苍狼将军攻击标记敌人时会施放特殊攻击，且其受到的伤害提高。\\n<sprite name=icon_wpskill>资源上限：$num。攻击命中时可为武器充能。能量蓄满后可使苍狼将军造成大范围伤害。随后苍狼将军获得强化，持续10秒。期间，标记会对所有召唤物生效，且自身25米范围内其他召唤物也获得强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11901,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13134",
+      "en": "+2 max Sprites. +20% Lucky Shot chance per Sprite present",
+      "zh": "精灵数量上限+2。每存在1个精灵，幸运一击几率+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11902,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13136",
+      "en": "Enhance stack limit increased to 5. Sawblade inflicts 50% Slow on hit, and restores 1 Enhance stack per enemy hit",
+      "zh": "强化层数上限提高至5层。锯片命中敌人时造成50%的减速，且每命中1个敌人获得1层强化层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11903,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13137",
+      "en": "+2m base DMG range for Saw Blade. Saw Blade gains 1 stack when hitting 2+ enemies. Extend duration when max stacks reached",
+      "zh": "锯片基础伤害范围+2米，单次命中2名以上敌人时锯片获得1层强化，达到层数上限后延长持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11958,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13140",
+      "en": "Fully restore Weapon Resources when Weapon Skill defeats an enemy or all hits are Critical. +60% Lucky Shot Chance for 5s after using Weapon Skill",
+      "zh": "武器技能击败敌人或全部暴击时返还全部武器资源。使用武器技能后，幸运一击几率+60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11959,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13141",
+      "en": "+70% Lucky Shot Chance. General Wolf attacks more frequently while Enhanced",
+      "zh": "幸运一击几率+70%。强化期间苍狼将军的攻击频率提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11960,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13142",
+      "en": "While General Wolf is Enhanced, each time a summon within 25m of you hits an enemy, Energy is restored (CD 1s)",
+      "zh": "苍狼将军强化期间，自身25米范围内召唤物每次命中敌人时将恢复能量（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12334,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1521_1",
+      "en": "Sniper Mode",
+      "zh": "狙击模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12335,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1521_2",
+      "en": "Cannon Mode",
+      "zh": "炮击模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12430,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13143",
+      "en": "Lightning triggered by Weapon Skill will Ping enemies and trigger 1 lightning bolt dealing 50% DMG",
+      "zh": "武器技能触发的闪电会标记敌人，同时触发1道50%伤害的闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12431,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13144",
+      "en": "+10% Lucky Shot Chance for 4s per lightning hit on enemy (up to 120%)",
+      "zh": "闪电每次命中敌人，4秒内幸运一击几率+10%（最高120%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12510,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13145",
+      "en": "Floating Cannon RoF greatly increased. After the Weapon hits an enemy, the Floating Cannon prioritizes that enemy; on Critical hit, Floating Cannon shots always Critical hit, with +1.0x CritX (up to +3.0x), reset when the Weapon hits without a Critical hit",
+      "zh": "浮游炮射击速度大幅增加。武器射击命中敌人后，浮游炮将优先射击该敌人；若暴击命中，浮游炮射击必定暴击，且暴击倍率+1.0x（最高+3.0x），武器未暴击命中时重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12511,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13146",
+      "en": "Explosion Range +2m. In Cannon form, if a single shot defeats an enemy or hits 3 or more enemies, restore 1 Cannon Ammo and +10% RoF (up to 50%) for 6s",
+      "zh": "爆炸范围+2米。炮击形态下，若单次射击击败了敌人或命中了3个及以上的敌人，则回复1发炮击弹药，且射击速度增加10%（最高50%），持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12688,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1110",
+      "en": "Shots accumulate paint of different qualities based on hits\\n<sprite name=icon_wpskill>Resources limit: $num. Throws the Magazine to reload; after it explodes, it releases paint projectiles that track enemies. Larger Magazine Capacity means more Projectiles; faster reload means stronger projectile stats",
+      "zh": "射击时将按照命中情况积攒不同品质的颜料\\n<sprite name=icon_wpskill>资源上限：$num。抛出弹夹进行换弹，弹夹爆炸后会释放出追踪敌人的颜料弹道，弹夹容量越大，弹道数量越多；换弹速度越快，弹道属性越高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12689,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1110_1",
+      "en": "Auto Throw",
+      "zh": "自动投掷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12690,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1110_2",
+      "en": "Manual Throw",
+      "zh": "手动投掷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12694,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13147",
+      "en": "During Weapon Skill, gain 2 energy when the last laser hit lands",
+      "zh": "武器技能持续期间，最后1段激光命中时获得2点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12695,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13148",
+      "en": "Summon 1 Sprite when the last laser hit lands. Outside of Weapon Skill, Sprites only attack alongside the last laser hit",
+      "zh": "最后1段激光命中时召唤1个精灵。非武器技能持续期间，精灵只会在发射最后1段激光时协同攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12786,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13149",
+      "en": "+50% Lucky Shot Chance. When paint projectiles defeat an enemy, 50% of the projectiles will reappear and track other enemies",
+      "zh": "幸运一击几率+50%。颜料弹道击败敌人时，有50%的弹道会重新出现并追踪其他敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12867,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13150",
+      "en": "-50% Reload Time. Within 5s after reloading, 30% chance to gain 1 extra gold projectile when accumulating paint projectiles",
+      "zh": "换弹时间减少50%。换弹后5秒内，积攒颜料弹道时有30%的几率额外积攒1发金色弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13293,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1421",
+      "en": "Firefly",
+      "zh": "烛萤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13294,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1521|state_name_1929|state_name_1930|state_name_1935|state_name_1937",
+      "en": "Red Prime",
+      "zh": "赤擎",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13441,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1110",
+      "en": "Meltpaint",
+      "zh": "溶彩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13442,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1711",
+      "en": "Wolfbrush",
+      "zh": "苍毫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13629,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4521",
+      "en": "Starlight",
+      "zh": "星芒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13630,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4522",
+      "en": "Note",
+      "zh": "音符",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p05",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 9178,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1005",
+      "en": "Movement",
+      "zh": "移动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9179,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1006",
+      "en": "Skill DMG",
+      "zh": "技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9180,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1009",
+      "en": "Copper Change",
+      "zh": "铜币变化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9181,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1010|wandcomp_name_1018",
+      "en": "Ammo Consuming",
+      "zh": "消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9182,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1011",
+      "en": "Hunting Mark",
+      "zh": "狩猎标记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9183,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1012",
+      "en": "Reload",
+      "zh": "换弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9184,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1015",
+      "en": "Weapon Skill Resource",
+      "zh": "武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9185,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1016",
+      "en": "Hits",
+      "zh": "射击命中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9186,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1020",
+      "en": "Charge",
+      "zh": "蓄力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9187,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1021|wandcomp_name_1017",
+      "en": "Auto Charge",
+      "zh": "定时",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9188,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2002|state_name_33539",
+      "en": "Agility",
+      "zh": "迅捷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9189,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2003|state_name_33525",
+      "en": "Critical Conversion",
+      "zh": "暴击转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9190,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2004|state_name_33523",
+      "en": "Power Strike",
+      "zh": "强力一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9191,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2006",
+      "en": "Cooldown Reduction",
+      "zh": "冷却减少",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9192,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2009|state_name_33524",
+      "en": "Element Enchant",
+      "zh": "元素附着",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9193,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2011|state_name_33529",
+      "en": "Lucky Bullet",
+      "zh": "幸运弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9194,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2012|state_name_33530",
+      "en": "Coin Boost",
+      "zh": "投币增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9195,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2013",
+      "en": "Coin Cow",
+      "zh": "获得铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9196,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2014|state_name_33520",
+      "en": "Emergency Recovery",
+      "zh": "紧急回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9197,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2017|state_name_33532",
+      "en": "Strike Combo",
+      "zh": "融兵打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9198,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2018|state_name_33767|s6diceability_name_51339|s8gemitem_name_2022|s9talisman_name_52243|state_name_40032|s9talisman_name_52271|state_name_40127",
+      "en": "Weapon Recharge",
+      "zh": "武器充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9200,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2022|state_name_33526",
+      "en": "Charged Arc",
+      "zh": "充能电弧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9201,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2023|state_name_33552",
+      "en": "Galaxy Spin",
+      "zh": "星轨加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9202,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2024|state_name_33553",
+      "en": "Spiritual Arcane",
+      "zh": "裂空秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9203,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2026|state_name_32524",
+      "en": "Unleashed Power",
+      "zh": "伤害附加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9204,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2027|monsteraf_name_6117|wordtips_name_1029|commonnotify_desc_1339",
+      "en": "Meteor",
+      "zh": "流星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9205,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2028|state_name_33556",
+      "en": "Shadowfade",
+      "zh": "隐身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9206,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2029|state_name_33562|s6diceability_name_51322|state_name_33566|state_name_33686",
+      "en": "Burst Shot",
+      "zh": "爆射",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9207,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2030|state_name_33568",
+      "en": "Weapon Enhance",
+      "zh": "武器强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9208,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2031|state_name_33569|s6diceability_name_51328|state_name_33702|s8gemitem_name_2033",
+      "en": "Crystal Shield",
+      "zh": "琉璃之盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9209,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2032|state_name_33572",
+      "en": "Power Boost",
+      "zh": "威能增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9210,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2033|monsteraf_name_6118",
+      "en": "Thunder",
+      "zh": "落雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9211,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2034",
+      "en": "Bullet Reload",
+      "zh": "子弹装填",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9212,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2035|state_name_33577",
+      "en": "Ammo Compression",
+      "zh": "压缩弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9213,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2036|state_name_33573",
+      "en": "Fire Rate Boost",
+      "zh": "射速增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9214,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2038|state_name_33578",
+      "en": "Infinite Spirit",
+      "zh": "无限灵力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9215,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2039|state_name_33583|s9talisman_name_52236|state_name_40021|state_name_40122|s9talisman_name_52284",
+      "en": "Spirit Expansion",
+      "zh": "灵力膨胀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9216,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2041|state_name_33579|state_name_33580|state_name_33581",
+      "en": "Critical Boost",
+      "zh": "暴击增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9217,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2042",
+      "en": "Ammo Regen",
+      "zh": "备弹回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9218,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2044|state_name_33585",
+      "en": "Extra Projectile",
+      "zh": "额外弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9219,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2045|state_name_33595",
+      "en": "Spirit Surge",
+      "zh": "灵力迸发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9220,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2048|state_name_33596",
+      "en": "Close-range Boost",
+      "zh": "近距增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9221,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2050|state_name_33603",
+      "en": "Charged Strike",
+      "zh": "蓄力一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9222,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2115|state_name_33601",
+      "en": "Elemental Power",
+      "zh": "元素之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9223,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2116|state_name_33612",
+      "en": "Flesh Conversion",
+      "zh": "异能转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9224,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2117",
+      "en": "Corrosive Slash",
+      "zh": "腐蚀剑气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9225,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1001_1",
+      "en": "Use secondary skill 3/3/2 times (Based on Talisman Quality)",
+      "zh": "使用3/3/2次次要技能（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9226,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1002_1",
+      "en": "Shoot 30/26/22 times (Based on Talisman Quality)",
+      "zh": "射击30/26/22次（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9227,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1003_1",
+      "en": "Deal critical hits 20/17/14 times (Based on Talisman Quality)",
+      "zh": "暴击20/17/14次（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9228,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1004_1",
+      "en": "Participate in defeating 3/2/1 enemies (Based on Talisman Quality)",
+      "zh": "参与击败3/2/1次敌人（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9229,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1005_1",
+      "en": "Move 35/30/25 meters (Based on Talisman Quality)",
+      "zh": "移动35/30/25米（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9230,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1006_1",
+      "en": "Deal skill DMG 30/25/20 times (Based on Talisman Quality. Damage directly dealt by Talisman and Power Gem will be calculated as 5x progress)",
+      "zh": "造成30/25/20次技能伤害（随令牌品质变化，令牌和增幅玉直接造成的伤害提供5倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9231,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1007_1",
+      "en": "Dash 4/3/2 times (Based on Talisman Quality)",
+      "zh": "冲刺4/3/2次（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9232,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1008_1",
+      "en": "Use Primary Skill 2/2/1 times (Based on Talisman Quality)",
+      "zh": "使用2/2/1次主要技能（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9233,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1014_1",
+      "en": "Cause Elemental Effect 12/10/8 times (depending on Talisman quality)",
+      "zh": "造成12/10/8次元素异常（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9234,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1015_1",
+      "en": "Consume 14/12/10 weapon skill resources (Based on Talisman Quality)",
+      "zh": "消耗14/12/10点武器技能资源（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9235,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1016_1",
+      "en": "Hit with your weapon 40/32/24 times (Based on Talisman Quality)",
+      "zh": "武器命中40/32/24次（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9236,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1018_1",
+      "en": "Consume 400%/300%/200% ammo of your current weapon's magazine (Based on Talisman Quality)",
+      "zh": "消耗400%/300%/200%弹夹弹药（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9237,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2001_1",
+      "en": "+30% Skill DMG, lasting for 5s",
+      "zh": "技能伤害增加30%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9238,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2001_2",
+      "en": "+60% Skill DMG, lasting for 5s",
+      "zh": "技能伤害增加60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9239,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2001_3",
+      "en": "+100% Skill DMG, lasting for 5s",
+      "zh": "技能伤害增加100%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9240,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2002_1",
+      "en": "+25% Movement Speed, lasting for 3s",
+      "zh": "移动速度增加25%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9241,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2002_2",
+      "en": "+50% Movement Speed, lasting for 3s",
+      "zh": "移动速度增加50%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9242,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2002_3",
+      "en": "+80% Movement Speed, lasting for 3s",
+      "zh": "移动速度增加80%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9243,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2003_2",
+      "en": "Weapon DMG will have a 60% chance to trigger Critical, lasting for 2s (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "武器伤害有60%概率造成暴击，持续2秒（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9244,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2004_1",
+      "en": "+40% Final DMG for your next Primary Skill/Secondary Skill or weapon's shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高40%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9245,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2004_2",
+      "en": "+80% Final DMG for your next Primary Skill/Secondary Skill or weapon's shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高80%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9246,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2004_3",
+      "en": "+120% Final DMG for your next Primary Skill/Secondary Skill or weapon's shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高120%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9247,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2005_1",
+      "en": "+30% Weapon DMG, lasting for 5s",
+      "zh": "武器伤害增加30%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9248,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2005_2",
+      "en": "+60% Weapon DMG, lasting for 5s",
+      "zh": "武器伤害增加60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9249,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2005_3",
+      "en": "+100% Weapon DMG, lasting for 5s",
+      "zh": "武器伤害增加100%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9250,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2006_1",
+      "en": "-15% Remaining cooldown of your Primary Skill",
+      "zh": "主要技能剩余冷却时间减少15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9251,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2006_2",
+      "en": "-25% Remaining cooldown of your Primary Skill",
+      "zh": "主要技能剩余冷却时间减少25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9252,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2006_3",
+      "en": "-40% Remaining cooldown of your Primary Skill",
+      "zh": "主要技能剩余冷却时间减少40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9253,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2007_1",
+      "en": "Resume 1 Secondary skill use",
+      "zh": "回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9254,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2009_1",
+      "en": "Your next DMG dealt will have a 50% chance to apply 3 types of Elemental Effect (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下次造成伤害时，有50%概率附带3种元素异常（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9255,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2009_2",
+      "en": "Your next DMG dealt will apply 3 types of Elemental Effect (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下次造成伤害时，必定附带3种元素异常（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9256,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2011_1",
+      "en": "+80% Lucky Shot chance for your next shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下次射击时，幸运一击几率+80%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9257,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2011_2",
+      "en": "+160% Lucky Shot chance for your next shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下次射击时，幸运一击几率+160%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9258,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2013_1",
+      "en": "Obtain 2 Copper. This effect will be increased to 20 Copper during combat",
+      "zh": "获得2铜币，战斗期间效果增至20铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9259,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2013_2",
+      "en": "Obtain 4 Copper. This effect will be increased to 40 Copper during combat",
+      "zh": "获得4铜币，战斗期间效果增至40铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9260,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2014_1",
+      "en": "Restore 20% Total HP. Weapon and skill DMG will be increased by (0.2×Restored HP)%, lasting for 5s",
+      "zh": "回复生命总值的20%，武器和技能伤害增加（0.2*回复量）%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9261,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2014_2",
+      "en": "Restore 40% Total HP. Weapon and skill DMG will be increased by (0.2×Restored HP)%, lasting for 5s",
+      "zh": "回复生命总值的40%，武器和技能伤害增加（0.2*回复量）%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9262,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2018_2",
+      "en": "Resume 40% weapon skill resources",
+      "zh": "回复40%武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9263,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2022_1",
+      "en": "Your next hit will consume all \"Arc\" stacks to release a pulse, dealing (200 + Main Weapon Level*60 + Ascension Level*30) Lightning DMG. For each extra Arc stack consumed, There would be a 5% chance to release an additional pulse once",
+      "zh": "下次命中敌人时会消耗全部“电弧”层数，并进行1次电击，造成（200+主手持武器等级*60+觉醒等级*30）点雷电伤害。每额外消耗1层，会有5%的概率额外电击1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9264,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2022_2",
+      "en": "Your next hit will consume all \"Arc\" stacks to release a pulse, dealing (400 + Main Weapon Level*120 + Ascension Level*60) Lightning DMG. For each extra Arc stack consumed, There would be a 7% chance to release an additional pulse once",
+      "zh": "下次命中敌人时会消耗全部“电弧”层数，并进行1次电击，造成（400+主手持武器等级*120+觉醒等级*60）点雷电伤害。每额外消耗1层，会有7%的概率额外电击1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9265,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2022_3",
+      "en": "Your next hit will consume all \"Arc\" stacks to release a pulse, dealing (600 + Main Weapon Level*180 + Ascension Level*90) Lightning DMG. For each extra Arc stack consumed, There would be a 10% chance to release an additional pulse once",
+      "zh": "下次命中敌人时会消耗全部“电弧”层数，并进行1次电击，造成（600+主手持武器等级*180+觉醒等级*90）点雷电伤害。每额外消耗1层，会有10%的概率额外电击1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9266,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2023_1",
+      "en": "Greatly increase the rotation speed of spiral arms, lasting for 4s",
+      "zh": "使“星轨”旋转速度大幅提高，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9267,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2023_2",
+      "en": "Greatly increase the rotation speed of spiral arms, lasting for 6s",
+      "zh": "使“星轨”旋转速度大幅提高，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9268,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2023_3",
+      "en": "Greatly increase the rotation speed of spiral arms, lasting for 8s",
+      "zh": "使“星轨”旋转速度大幅提高，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9269,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2024_1",
+      "en": "Consume 1 secondary skill uses, and cast them to random enemies in front",
+      "zh": "消耗1个次要技能使用次数，对前方敌人造成消耗的次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9270,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2024_3",
+      "en": "Consume 3 secondary skill uses, and cast them to random enemies in front",
+      "zh": "消耗3个次要技能使用次数，对前方敌人造成消耗的次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9271,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2027_1",
+      "en": "Release 3 meteors to attack enemies within 25 meters, dealing (400+Ascension level*100) Fire DMG",
+      "zh": "对25米范围内的敌人释放共3颗流星，每颗流星造成（400+觉醒等级*100）点火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9272,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2027_2",
+      "en": "Release 3 meteors to attack enemies within 25 meters, dealing (800+Ascension level*200) Fire DMG",
+      "zh": "对25米范围内的敌人释放共3颗流星，每颗流星造成（800+觉醒等级*200）点火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9273,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2027_3",
+      "en": "Release 5 meteors to attack enemies within 25 meters, dealing (1200+Ascension level*300) Fire DMG",
+      "zh": "对25米范围内的敌人释放共5颗流星，每颗流星造成（1200+觉醒等级*300）点火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9274,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2030_1",
+      "en": "+2 Weapon temporarily level, lasting for 6s",
+      "zh": "武器临时等级+2，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9275,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2030_2",
+      "en": "+2 Weapon temporarily level, lasting for 8s",
+      "zh": "武器临时等级+2，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9276,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2030_3",
+      "en": "+2 Weapon temporarily level, lasting for 10s",
+      "zh": "武器临时等级+2，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9277,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2031_1",
+      "en": "Gain 1 Crystal Shield stack. Each stack will block DMG once, and be immune to damage for 0.2s after blocking (up to 1 stack for each Power Gem)",
+      "zh": "获得1层琉璃之盾，每层琉璃之盾能抵挡1次伤害，抵挡后免疫伤害0.2秒（单个增幅玉最多提供1层琉璃之盾）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9278,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2032_1",
+      "en": "Gain 1 Power Boost stack. Each stack will increase the Final DMG from Talisman or Power Gem by 20%, lasting for 5s (up to 5 stacks for each Power Gem)",
+      "zh": "获得1层【威能增幅】，每层【威能增幅】使令牌和增幅玉直接造成的最终伤害提高20%，持续5秒（单个增幅玉最多叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9279,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2032_2",
+      "en": "Gain 1 Power Boost stack. Each stack will increase the Final DMG from Talisman or Power Gem by 30%, lasting for 5s (up to 5 stacks for each Power Gem)",
+      "zh": "获得1层【威能增幅】，每层【威能增幅】使令牌和增幅玉直接造成的最终伤害提高30%，持续5秒（单个增幅玉最多叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9280,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2033_2",
+      "en": "Release a Thunder, imprison and deal (1600+600*Ascension Level) Lightning DMG to enemies, and increase their DMG taken by 20%, lasting for 1.5 s",
+      "zh": "释放一道落雷，对敌人造成（1600+600*觉醒等级）点雷电伤害，使其受到的伤害增加20%并禁锢，持续1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9281,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2034_1",
+      "en": "Restore 100% of your magazine ammo",
+      "zh": "回复100%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9282,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2036_2",
+      "en": "+10% RoF, lasting for 3s",
+      "zh": "射击速度增加10%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9283,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2039_2",
+      "en": "Your next 3 secondary skills will increase the AoE size or the number of affected targets by 50% (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下3次次要技能的技能范围或作用人数增加50%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9284,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2041_2",
+      "en": "+0.3x Weapon's Crit multiplier, lasting for 5s",
+      "zh": "武器暴击倍率+0.3x，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9285,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2042_1",
+      "en": "Resume 15% main weapon reserve ammo",
+      "zh": "回复15%与主武器同类型的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9286,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2042_2",
+      "en": "Resume 30% main weapon reserve ammo",
+      "zh": "回复30%与主武器同类型的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9287,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2043_1",
+      "en": "+30% Element DMG, lasting for 5s",
+      "zh": "元素伤害增加30%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9288,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2043_2",
+      "en": "+60% Element DMG, lasting for 5s",
+      "zh": "元素伤害增加60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9289,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2043_3",
+      "en": "+100% Element DMG, lasting for 5s",
+      "zh": "元素伤害增加100%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9290,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2044_1",
+      "en": "Your weapon's hit will increase the chance to deal DMG one more time by 10%(up to 100%), lasting for 5s",
+      "zh": "武器射击时，增加10%额外造成1次伤害的概率，持续5秒（最多100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9291,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2044_2",
+      "en": "Your weapon's hit will increase the chance to deal DMG one more time by 15%(up to 100%), lasting for 5s",
+      "zh": "武器射击时，增加15%额外造成1次伤害的概率，持续5秒（最多100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9292,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2044_3",
+      "en": "Your weapon's hit will increase the chance to deal DMG one more time by 20%(up to 100%), lasting for 5s",
+      "zh": "武器射击时，增加20%额外造成1次伤害的概率，持续5秒（最多100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9293,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2045_1",
+      "en": "+90% Secondary skill damage (up to 1500% for each Power Gem), this boost effect will be decreased by 30% per second",
+      "zh": "次要技能伤害增加90%，每秒减少30%该加成效果（单个增幅玉最多增加1500%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9294,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2045_2",
+      "en": "+180% Secondary skill damage (up to 1500% for each Power Gem), this boost effect will be decreased by 60% per second",
+      "zh": "次要技能伤害增加180%，每秒减少60%该加成效果（单个增幅玉最多增加1500%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9295,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2045_3",
+      "en": "+300% Secondary skill damage (up to 1500% for each Power Gem), this boost effect will be decreased by 100% per second",
+      "zh": "次要技能伤害增加300%，每秒减少100%该加成效果（单个增幅玉最多增加1500%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9296,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2048_2",
+      "en": "+40% Final DMG when attacking enemies within 5 meters, lasting for 4s (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "对5米范围内的敌人造成的最终伤害提高40%，持续4秒（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9297,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2050_3",
+      "en": "Increase the final DMG of the charged Skill/Shot by 60%",
+      "zh": "使蓄力结束的当次射击或技能造成的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9298,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2117_1",
+      "en": "Launch a 3-meter-wide \"Corrosive Slash\" towards the crosshair, dealing (800 + Total Max HP*6 + 100*Ascension Level) Corrosion DMG. +50% Sword size for every 33% HP lost",
+      "zh": "向准星方向发射一道宽3米的“腐蚀剑气”，命中敌人时造成（800+生命总上限*6+100*觉醒等级）点腐蚀伤害。每损失33%的生命值，剑气大小增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9299,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2117_2",
+      "en": "Launch a 4-meter-wide \"Corrosive Slash\" towards the crosshair, dealing (1600 + Total Max HP*12 + 200*Ascension Level) Corrosion DMG. +50% Sword size for every 33% HP lost",
+      "zh": "向准星方向发射一道宽4米的“腐蚀剑气”，命中敌人时造成（1600+生命总上限*12+200*觉醒等级）点腐蚀伤害。每损失33%的生命值，剑气大小增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9300,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2117_3",
+      "en": "Launch a 5-meter-wide \"Corrosive Slash\" towards the crosshair, dealing (2400 + Total Max HP*18 + 300*Ascension Level) Corrosion DMG. +50% Sword size for every 33% HP lost",
+      "zh": "向准星方向发射一道宽5米的“腐蚀剑气”，命中敌人时造成（2400+生命总上限*18+300*觉醒等级）点腐蚀伤害。每损失33%的生命值，剑气大小增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9301,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2118_2",
+      "en": "Convert your non-attribute DMG of Primary and Secondary skills to Fire DMG type, lasting for 3s",
+      "zh": "使无属性主要技能和次要技能的伤害类型转化为火焰伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9302,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2119_2",
+      "en": "Convert your non-attribute DMG of Primary and Secondary skills to Lightning DMG type, lasting for 3s",
+      "zh": "使无属性主要技能和次要技能的伤害类型转化为雷电伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9303,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2120_2",
+      "en": "Convert your non-attribute DMG of Primary and Secondary skills to Corrosive DMG type, lasting for 3s",
+      "zh": "使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9330,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2047",
+      "en": "Copy Power",
+      "zh": "复制之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9331,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2109",
+      "en": "Copy Magic",
+      "zh": "复制秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9333,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2050_1",
+      "en": "Increase the final DMG of the charged Skill/Shot by 20%",
+      "zh": "使蓄力结束的当次射击或技能造成的最终伤害提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9334,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2050_2",
+      "en": "Increase the final DMG of the charged Skill/Shot by 40%",
+      "zh": "使蓄力结束的当次射击或技能造成的最终伤害提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9335,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1013_3",
+      "en": "Shoot 18 times",
+      "zh": "射击18次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9336,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2116_1",
+      "en": "Consume 30% Total HP, and convert 20% of the consumed HP into Shield/Armor capacity, lasting for 5s (up to 500 for each Power Gem)",
+      "zh": "损失30%的生命总值，将其中的20%转化为护盾/护甲上限加成，持续5秒（单个增幅玉最多提供500点护盾/护甲上限）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9337,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2116_2",
+      "en": "Consume 40% Total HP, and convert 30% of the consumed HP into Shield/Armor capacity, lasting for 5s (up to 500 for each Power Gem)",
+      "zh": "损失40%的生命总值，将其中的30%转化为护盾/护甲上限加成，持续5秒（单个增幅玉最多提供500点护盾/护甲上限）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9339,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1020",
+      "en": "Goods from Talisman Peddlers can be refreshed once",
+      "zh": "令牌商人的商品可刷新1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9340,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1021",
+      "en": "Spiritual Blessing [Power Hunter] unlocked, [Galaxy Talisman][Arc Talisman][Meteor Talisman] unlocked, initial [Condition] and [Power Gem] increased",
+      "zh": "解锁灵佑【威能令珏】，解锁【星轨令牌】【电弧令牌】【流星令牌】，初始可用条件、增幅玉增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9341,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1022",
+      "en": "Talisman Peddlers will sell more types of [Power Gem], all Talisman Merchants sell [Universal Talisman Pack]",
+      "zh": "令牌商人出售更多种类的【增幅玉】，所有令牌商人都会出售【自选令牌包】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9342,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1024",
+      "en": "[Rattler Talisman][Vitality Talisman] unlocked, Talisman Peddlers will additionally sell 1 random Talisman and 2 random Power Gems",
+      "zh": "解锁【响尾令牌】【生机令牌】，令牌商人额外出售1个随机令牌和2个随机增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9343,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1025",
+      "en": "Unlock [Resonance Talisman] [Assemble Talisman], Talisman Peddlers will sell more types of Power Gem, enable the [Talisman Carry-in] function",
+      "zh": "解锁【共鸣令牌】【拼装令牌】，令牌商人出售更多种类的增幅玉，开启【令牌带入】功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9344,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1026",
+      "en": "+1 Refresh count for Talisman Peddlers' goods",
+      "zh": "令牌商人的商品刷新次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9345,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1027",
+      "en": "[Eternal Talisman][Notch Talisman][Dragon Oiam Talisman] unlocked, initial [Condition], [Power Gem] increased",
+      "zh": "解锁【万古令牌】【印记令牌】【钱尤令牌】，初始可用【条件】【增幅玉】增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9346,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2007_2",
+      "en": "Resume 2 Secondary skill use",
+      "zh": "回复2次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9347,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2032_3",
+      "en": "Gain 1 Power Boost stack. Each stack will increase the Final DMG from Talisman or Power Gem by 40%, lasting for 5s (up to 5 stacks for each Power Gem)",
+      "zh": "获得1层【威能增幅】，每层【威能增幅】使令牌和增幅玉直接造成的最终伤害提高40%，持续5秒（单个增幅玉最多叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9349,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1023",
+      "en": "Spiritual Blessing [Extra Slot][Gems Collector] unlocked",
+      "zh": "解锁灵佑【灵玉拓位】【天赐玄玉】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9352,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1009_2",
+      "en": "Gain or lose 30 Copper",
+      "zh": "铜币数量变化30",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9353,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1010_2",
+      "en": "Consume 100% ammo of your current weapon's magazine",
+      "zh": "消耗100%弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9354,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1011_2",
+      "en": "Participate in defeating marked targets",
+      "zh": "参与击败有标记的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9355,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1012_2",
+      "en": "Reload once",
+      "zh": "进行1次换弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9356,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1017_3",
+      "en": "Automatically triggered for every 1 second",
+      "zh": "每隔1秒自动满足条件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9357,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1020_2",
+      "en": "Charge weapon or hero skills",
+      "zh": "使用武器或英雄技能进行蓄力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9358,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_1021_2",
+      "en": "Automatically triggered for every 4/3/2 seconds (Based on Talisman Quality)",
+      "zh": "每隔4/3/2秒自动满足条件（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9359,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2003_3",
+      "en": "Weapon DMG will have a 100% chance to trigger Critical, lasting for 3s",
+      "zh": "武器伤害必然造成暴击，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9360,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2012_2",
+      "en": "Your next damage dealt will cost 0.5% of the current Copper and increase the DMG by (60 + cost Copper)% (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下次使用主要技能/次要技能或射击时，消耗0.5%当前铜币，使造成的伤害提高(60+消耗铜币数)%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9361,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2017_2",
+      "en": "Your next hit will deal additional DMG, equaling your current weapon's DMG (up to 5 stacks for each Power Gem)",
+      "zh": "下次造成伤害时，额外附带手持武器伤害（单个增幅玉最多叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9362,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2018_3",
+      "en": "Resume 60% weapon skill resources",
+      "zh": "回复60%武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9363,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2026_3",
+      "en": "Your next hit will consume 20% stored DMG of the Talisman. and deal True DMG equaling to your consumed DMG (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下次命中敌人时，消耗令牌中存储伤害的20%并造成等量真实伤害（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9364,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2028_2",
+      "en": "Enter Shadowfade state",
+      "zh": "进入隐身状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9365,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2029_2",
+      "en": "You will shoot all ammo in the Special Magazine in your next shot",
+      "zh": "下次射击时，会将特殊弹夹内的子弹全部射出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9366,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2033_3",
+      "en": "Release a Thunder, imprison and deal (3200+1200*Ascension Level) Lightning DMG to enemies, and increase their DMG taken by 30%, lasting for 1.5 s",
+      "zh": "释放一道落雷，对敌人造成（3200+1200*觉醒等级）点雷电伤害，使其受到的伤害增加30%并禁锢，持续1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9367,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2035_2",
+      "en": "Consume ammo in the magazine, until 1 ammo remains. +10 % Final DMG of next shot for each ammo consumed (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "消耗弹夹内的子弹至1发，每消耗1发子弹，下次武器射击的伤害提高10%（单个增幅玉效果不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9368,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2038_2",
+      "en": "Secondary skills cost 0 uses, lasting for 1.5s",
+      "zh": "使用次要技能不消耗使用次数，持续1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9369,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2039_3",
+      "en": "Your next 3 secondary skills will increase the AoE size or the number of affected targets by 50% (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "下3次次要技能的技能范围或作用人数增加80%（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9370,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2041_3",
+      "en": "+0.5x Weapon's Crit multiplier, lasting for 5s",
+      "zh": "武器暴击倍率+0.5x，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9371,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2047_3",
+      "en": "Copy the effect of the Power Gem to the right.",
+      "zh": "视为右侧相邻的增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9372,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2048_3",
+      "en": "+80% Final DMG when attacking enemies within 8 meters, lasting for 4s (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
+      "zh": "对8米范围内的敌人造成的最终伤害提高80%，持续4秒（单个增幅玉重复触发，效果不叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9373,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2109_3",
+      "en": "Copy the effect of the Power Gem to the right. Additionally triggered once when this Power Gem is triggered",
+      "zh": "视为右侧相邻的增幅玉。自身被触发时会额外触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9374,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2115_2",
+      "en": "+100% Elemental Effect Chance, lasting for 3s (unstackable)",
+      "zh": "元素异常几率提高100%，持续3秒（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9375,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2118_3",
+      "en": "Convert your non-attribute DMG of Primary and Secondary skills to Fire DMG type, and +25% counter effect of Fire DMG, lasting for 5s (unstackable)",
+      "zh": "使无属性主要技能和次要技能的伤害类型转化为火焰伤害，且火焰元素克制效果增加25%，持续5秒（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9376,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2119_3",
+      "en": "Convert your non-attribute DMG of Primary and Secondary skills to Lightning DMG type, and +25% counter effect of Lightning DMG, lasting for 5s (unstackable)",
+      "zh": "使无属性主要技能和次要技能的伤害类型转化为雷电伤害，且雷电元素克制效果增加25%，持续5秒（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9377,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2120_3",
+      "en": "Convert your non-attribute DMG of Primary and Secondary skills to Corrosive DMG type, and +25% counter effect of Corrosive DMG, lasting for 5s (unstackable)",
+      "zh": "使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害，且腐蚀元素克制效果增加25%，持续5秒（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9382,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1002|seasontask_desc_4006_1002|seasontask_desc_4007_1002|seasontask_desc_4008_1002|seasontask_desc_4009_1002",
+      "en": "Destroy 30 objects in total",
+      "zh": "累计破坏30个物品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9383,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1003",
+      "en": "Triggered Fusion Effects 30 times",
+      "zh": "累计触发30次混合异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9384,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1006",
+      "en": "Hit enemy's weak point 150 times",
+      "zh": "累计命中敌人弱点150次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9385,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1007",
+      "en": "Break enemy's 200,000 Shield/Armor points",
+      "zh": "累计击碎敌人200000点护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9386,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1008",
+      "en": "In one game, trigger traps and deal damage to enemies 10 times",
+      "zh": "单局游戏中，触发10次陷阱并对敌人造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9387,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1009|seasontask_desc_4006_1009",
+      "en": "Spent 1000 Soul Essence",
+      "zh": "累计消耗1000精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9388,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1010|seasontask_desc_4006_1010|seasontask_desc_4007_1010|seasontask_desc_4008_1010|seasontask_desc_4009_1010",
+      "en": "Obtain 2 Level 3 Ascensions in a single run",
+      "zh": "单局游戏中，获得2个3级觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9389,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1011",
+      "en": "Trigger Power Gems 1,000 times",
+      "zh": "累计触发增幅玉1000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9390,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1012",
+      "en": "In one game, defeat 2 Bosses with 1 Power Gem only",
+      "zh": "单局游戏中，仅装配1个增幅玉的情况下击败2次首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9391,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1013",
+      "en": "Defeat 5 elites in the Vault",
+      "zh": "累计在藏宝室击败5次精英怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9392,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1015",
+      "en": "In one game, achieve a 300% Movement Speed bonus",
+      "zh": "单局游戏中，移动速度加成达到300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9393,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1016",
+      "en": "Dash 1,000 times",
+      "zh": "累计使用冲刺技能1000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9394,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1017",
+      "en": "Hit 10 enemies with the secondary skill simultaneously",
+      "zh": "使用次要技能同时命中10名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9395,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1018",
+      "en": "Spent 1000000 copper",
+      "zh": "累计消耗1000000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9396,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1019|seasontask_desc_4006_1024",
+      "en": "In one game, carry 2 seasonal exclusive spiritual blessings",
+      "zh": "单局游戏中，携带2个赛季专属灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9397,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1020",
+      "en": "Trigger conditions 1,000 times while the Talisman cooldown",
+      "zh": "累计在令牌冷却时触发条件1000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9398,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1021",
+      "en": "In one game, deal Weapon explosion DMG to at least 5 enemies simultaneously 10 times",
+      "zh": "单局游戏中，同时对5名敌人造成武器爆炸伤害10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9399,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1022",
+      "en": "Enhanced weapons 80 times",
+      "zh": "累计强化武器80次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9400,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1023",
+      "en": "Consume 100,000 normal ammo",
+      "zh": "累计消耗100000枚标准弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9401,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1024",
+      "en": "In one game, buy out the Talisman Peddlers' stock 2 times",
+      "zh": "单局游戏中，买光令牌商人的商品2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9402,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1025",
+      "en": "Use secondary skills 1000 times",
+      "zh": "累计使用次要技能1000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9403,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1026",
+      "en": "Purchase 50 Talismans",
+      "zh": "累计购买50个令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9404,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1027",
+      "en": "Recycle 50 weapons with Gemini Inscriptions",
+      "zh": "累计回收50把拥有双子铭刻的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9405,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1028",
+      "en": "Hold at least 50,000 Copper",
+      "zh": "单局游戏中，至少拥有50000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9406,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1029",
+      "en": "Trigger Talisman conditions within 5 meters of enemies 1,000 times",
+      "zh": "累计在敌人5米范围内触发令牌条件1000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9407,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1030",
+      "en": "Collect every Talisman in total",
+      "zh": "累计获得过所有令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9408,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1031",
+      "en": "In one game, reforge your weapons at the Craftsman 10 times",
+      "zh": "单局游戏中，在工匠处重铸10次武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9409,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1033",
+      "en": "Upgrade all Talismans to the Legendary quality in total",
+      "zh": "累计将所有令牌都提升到传说品质",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9410,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1034",
+      "en": "Slide 300 meters while using ziplines",
+      "zh": "单局游戏中，使用滑索滑行300米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9411,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1035",
+      "en": "In one game, hold at least 4 Legendary Power Gems in your backpack",
+      "zh": "单局游戏中，背包内至少拥有4个传说品质的增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9412,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1036",
+      "en": "Recycle Power Gems 100 times",
+      "zh": "累计回收增幅玉100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9413,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1037",
+      "en": "Defeat 2,000 enemies by using Talisman or Power Gem",
+      "zh": "累计使用令牌或增幅玉击败2000名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9414,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1038",
+      "en": "Complete the hidden challenge events in the Vaults 7 times",
+      "zh": "累计完成藏宝室的隐藏挑战事件7次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9415,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1039",
+      "en": "In one game, fulfill your Talisman with Legendary Power Gems",
+      "zh": "单局游戏中，使令牌装满传说品质的增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9416,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1040|seasontask_desc_4006_1040|seasontask_desc_4007_1040|seasontask_desc_4008_1040|seasontask_desc_4009_1040",
+      "en": "Play 1 run of a previous Season Gameplay",
+      "zh": "体验一局过往的赛季玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9417,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1041",
+      "en": "Deal 10,000,000 DMG in the air",
+      "zh": "累计在空中造成1000万点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9418,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1042",
+      "en": "Deal 100,000,000 DMG by using Power Gems",
+      "zh": "单局游戏中，通过增幅玉造成1亿点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9419,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1043",
+      "en": "In one game, have at least 5 Enhanced Occult Scrolls in your backpack",
+      "zh": "单局游戏中，背包内强化秘卷数量不少于5个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9420,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1044",
+      "en": "Purchase 100 Occult Scrolls",
+      "zh": "累计购买100个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9421,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1045",
+      "en": "Trigger Legendary Power Gem 5,000 times",
+      "zh": "累计触发传说品质的增幅玉5000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9422,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1046",
+      "en": "Deal 100,000,000 DMG by using weapon skills",
+      "zh": "累计使用武器技能造成10亿伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9423,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1047",
+      "en": "Deal 2,000 enemies within 10 meters under the Reincarnation difficulties",
+      "zh": "轮回难度下，累计在10米范围内击败2000名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9424,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1048",
+      "en": "In one game, achieve 1,000 Total HP",
+      "zh": "单局游戏中，生命总值达到1000",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9425,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1049",
+      "en": "Defeat Boss without Shield or Armor 10 times",
+      "zh": "累计在没有护盾/护甲时击败10次首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9426,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4005_1050",
+      "en": "Increase Ascension Level 15 times, but not by picking Golden Goblet",
+      "zh": "累计在不拾取金爵的情况下提升觉醒等级15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9427,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2024_2",
+      "en": "Consume 2 secondary skill uses, and cast them to random enemies in front",
+      "zh": "消耗2个次要技能使用次数，对前方敌人造成消耗的次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9428,
+      "section": "NormalText",
+      "rawKey": "s5cardpack_name_1999",
+      "en": "General Talisman Pack",
+      "zh": "自选令牌包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9429,
+      "section": "NormalText",
+      "rawKey": "s5cardpack_desc_1999_1|s5cardpack_desc_1999_2|s5cardpack_desc_1999_3",
+      "en": "Select any Talisman",
+      "zh": "任意选择一块令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9433,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_2121",
+      "en": "Forbidden Power",
+      "zh": "封锁秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9434,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2121_2",
+      "en": "Lock the current slot and all slots to the right. Each locked slot will reduce Talisman's CD by 0.4s (cannot be Copied)",
+      "zh": "封锁自身和右侧所有槽位。每封锁一个槽位，令牌的冷却时间减少0.4秒（无法被复制之力和复制秘法复制）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9435,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2122_2",
+      "en": "No CDs on Dash, lasting for 1s",
+      "zh": "使用冲刺技能不消耗使用次数，持续1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9439,
+      "section": "NormalText",
+      "rawKey": "wandcomp_desc_2036_3",
+      "en": "+20% RoF, lasting for 3s",
+      "zh": "射击速度增加20%，持续3秒",
+      "wrapFont": true
+    }
+  ]
+}

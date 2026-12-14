@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p13",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 12565,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51953_2",
+      "en": "Summon 1 ABYSSAL SERPENT Phantom (up to 4, not a summon). Every 1.8s, when the player’s shot hits, the phantom performs 1 coordinated attack, launching a projectile dealing (850+350Ascension Level) normal DMG. The phantom disappears after 6 coordinated attacks. Restore 5 Energy for every 10 Weapon Skill resources consumed. CD: 2s",
+      "zh": "召唤1道虬蛇虚影（最多4道，非召唤物）。每1.8秒，玩家射击命中时，虬蛇虚影会协同攻击1次，发射弹道并造成（850+350*觉醒等级）点普通伤害，虬蛇虚影进行6次协同攻击后消失。每消耗10点武器技能资源恢复5点能量，冷却时间2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12566,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51953_3",
+      "en": "Summon 1 ABYSSAL SERPENT Phantom (up to 4, not a summon). Every 1.8s, when the player’s shot hits, the phantom performs 1 coordinated attack, launching a projectile dealing (1000+400Ascension Level) normal DMG. The phantom disappears after 7 coordinated attacks. Restore 5 Energy for every 10 Weapon Skill resources consumed. CD: 2s",
+      "zh": "召唤1道虬蛇虚影（最多4道，非召唤物）。每1.8秒，玩家射击命中时，虬蛇虚影会协同攻击1次，发射弹道并造成（1000+400*觉醒等级）点普通伤害，虬蛇虚影进行7次协同攻击后消失。每消耗10点武器技能资源恢复5点能量，冷却时间2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12592,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15314|seasonsuit_intro_15230|seasonsuit_desc_15230_1",
+      "en": "Trigger chance of [Clear Shadow Radiance] increased to 30%",
+      "zh": "【清影散华】的触发几率提高至30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12593,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15316|seasonsuit_intro_15232|seasonsuit_desc_15232_1",
+      "en": "Upon entering Flight, immediately accumulate 2 stacks of [Moon Detonation] and increase the stack cap by 2",
+      "zh": "进入飞行时，立即积累2层【皎月爆发】的状态并使状态的层数上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12594,
+      "section": "NormalText",
+      "rawKey": "suit_name_15312",
+      "en": "Member Vault",
+      "zh": "会员仓库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12595,
+      "section": "NormalText",
+      "rawKey": "suit_name_15313",
+      "en": "Chest Reliquary",
+      "zh": "箱中宝匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12596,
+      "section": "NormalText",
+      "rawKey": "suit_name_15325",
+      "en": "Scroll Sense",
+      "zh": "秘卷感应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12597,
+      "section": "NormalText",
+      "rawKey": "suit_name_15326",
+      "en": "Golden Array",
+      "zh": "黄金法阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12598,
+      "section": "NormalText",
+      "rawKey": "suit_name_15327",
+      "en": "Spiritual Ascension",
+      "zh": "灵界赐福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12617,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1057",
+      "en": "Unlock Soul Pendants [ABYSSAL SERPENT Phantom] and [Lucky Dragon Qian]. The Soul Pendant Merchant will sell more varieties of Soul Jade. Increased Soul Jade lock count: when 4/6/8/10/12/14 Soul Jades are inlaid, 1/2/3/4/5/6 Soul Jades can be locked",
+      "zh": "解锁魂坠【虬蛇虚影】、【好运钱龙】。魂坠商人将出售更多种类的魂玉。魂玉锁定数量增加：当已镶嵌魂玉达到4/6/8/10/12/14个时，可以锁定1/2/3/4/5/6个魂玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12620,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51808_1",
+      "en": "+20 Max HP. When this Soul Jade is switched, permanently gain +8 Max HP",
+      "zh": "生命上限增加20点，该魂玉被替换时，生命上限永久增加8点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12621,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51808_2",
+      "en": "+30 Max HP. When this Soul Jade is switched, permanently gain +12 Max HP",
+      "zh": "生命上限增加30点，该魂玉被替换时，生命上限永久增加12点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12622,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51809_1",
+      "en": "+10% Movement Speed. When this Soul Jade is switched, permanently gain +4% Movement Speed",
+      "zh": "移动速度增加10%，该魂玉被替换时，移动速度永久增加4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12623,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51809_2",
+      "en": "+15% Movement Speed. When this Soul Jade is switched, permanently gain +6% Movement Speed",
+      "zh": "移动速度增加15%，该魂玉被替换时，移动速度永久增加6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12624,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51810_1",
+      "en": "For each Soul Jade equipped, summons gain +1% Max HP, +1% size, +1% Attack Range, and +1% final DMG dealt",
+      "zh": "每装备一个魂玉，召唤物的生命上限、体积、攻击范围均增加1%，且造成的最终伤害提高1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12625,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51811_2",
+      "en": "Per Elemental Effect on an enemy, DMG dealt to it +(3 × Soul Jades selected)%",
+      "zh": "敌人每有1种元素异常，对其造成的伤害增加（3*已装配魂玉数量）%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12626,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51843_1",
+      "en": "Corrosion Ring DMG interval -0.05s per 15 max Soul Pendant Energy (up to -0.3s)",
+      "zh": "每有15点能量上限，毒圈伤害触发间隔减少0.05秒（上限0.3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12627,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51844_1",
+      "en": "<sprite name=img_ThirdskillDMG>On cast, consume all energy (up to 60). For every extra 5 energy consumed, fire 1 additional [Corrosion Orb]. [Corrosion Ring] deals 300% Soul Pendant DMG to enemies. Each [Corrosion Orb] that misses an enemy refunds 1 energy.",
+      "zh": "<sprite name=img_ThirdskillDMG>施放时消耗所有能量（最多60点），每额外消耗5点则多发射1枚【毒球】。【毒圈】对敌人的魂坠伤害提高至300%。每有1个【毒球】未命中敌人，返还1点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12628,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51844_2",
+      "en": "<sprite name=img_ThirdskillDMG>On cast, consume all energy (up to 60). For every extra 5 energy consumed, fire 1 additional [Corrosion Orb]. [Corrosion Ring] deals 450% Soul Pendant DMG to enemies. Each [Corrosion Orb] that misses an enemy refunds 1 energy.",
+      "zh": "<sprite name=img_ThirdskillDMG>施放时消耗所有能量（最多60点），每额外消耗5点则多发射1枚【毒球】。【毒圈】对敌人的魂坠伤害提高至450%。每有1个【毒球】未命中敌人，返还1点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12629,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51844_3",
+      "en": "<sprite name=img_ThirdskillDMG>On cast, consume all energy (up to 60). For every extra 5 energy consumed, fire 1 additional [Corrosion Orb]. [Corrosion Ring] deals 600% Soul Pendant DMG to enemies. Each [Corrosion Orb] that misses an enemy refunds 1 energy.",
+      "zh": "<sprite name=img_ThirdskillDMG>施放时消耗所有能量（最多60点），每额外消耗4点则多发射1枚【毒球】。【毒圈】对敌人的魂坠伤害提高至600%。每有1个【毒球】未命中敌人，返还1点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12630,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51845_1",
+      "en": "<sprite name=img_weapon>No longer launches Corrosion Orbs when casting Soul Pendant skill. Instead, cost 5 Energy to enter a special state: every 0.2s, when the weapon triggers an Elemental Effect, cost 12 Energy and launch 2 [Elemental Orbs] that always trigger other Elemental Effects, leaving [Elemental Rings]; enemies within an [Elemental Ring] are slowed by 40%, and for each [Elemental Ring] they are in, they take an additional Soul Pendant DMG equal to 40% of the Weapon DMG taken (up to 10 times), 0.1s CD. Exit the special state when casting the Soul Pendant skill again or when Energy is depleted",
+      "zh": "<sprite name=img_weapon>施放魂坠技能时不再抛射毒球，改为消耗5点能量进入特殊状态：每0.2秒，武器造成元素异常时，消耗12点能量并抛射2个【元素球】，其必定造成2种其他元素异常，并留下【元素圈】；敌人处于【元素圈】中时将受到40%减速，并且每处于1个【元素圈】中，受到武器伤害时额外受到1次当次伤害40%的魂坠伤害(最多10次)，冷却时间0.1秒。再次施放魂坠技能或能量耗尽后退出特殊状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12631,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51845_2",
+      "en": "<sprite name=img_weapon>No longer launches Corrosion Orbs when casting Soul Pendant skill. Instead, cost 5 Energy to enter a special state: every 0.2s, when the weapon triggers an Elemental Effect, cost 10 Energy and launch 2 [Elemental Orbs] that always trigger other Elemental Effects, leaving [Elemental Rings]; enemies within an [Elemental Ring] are slowed by 50%, and for each [Elemental Ring] they are in, they take an additional Soul Pendant DMG equal to 60% of the Weapon DMG taken (up to 10 times), 0.1s CD. Exit the special state when casting the Soul Pendant skill again or when Energy is depleted",
+      "zh": "<sprite name=img_weapon>施放魂坠技能时不再抛射毒球，改为消耗5点能量进入特殊状态：每0.2秒，武器造成元素异常时，消耗10点能量并抛射2个【元素球】，其必定造成2种其他元素异常，并留下【元素圈】；敌人处于【元素圈】中时将受到50%减速，并且每处于1个【元素圈】中，受到武器伤害时额外受到1次当次伤害60%的魂坠伤害(最多10次)，冷却时间0.1秒。再次施放魂坠技能或能量耗尽后退出特殊状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12632,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51845_3",
+      "en": "<sprite name=img_weapon>No longer launches Corrosion Orbs when casting Soul Pendant skill. Instead, cost 5 Energy to enter a special state: every 0.2s, when the weapon triggers an Elemental Effect, cost 8 Energy and launch 2 [Elemental Orbs] that always trigger other Elemental Effects, leaving [Elemental Rings]; enemies within an [Elemental Ring] are slowed by 60%, and for each [Elemental Ring] they are in, they take an additional Soul Pendant DMG equal to 80% of the Weapon DMG taken (up to 10 times), 0.1s CD. Exit the special state when casting the Soul Pendant skill again or when Energy is depleted",
+      "zh": "<sprite name=img_weapon>施放魂坠技能时不再抛射毒球，改为消耗5点能量进入特殊状态：每0.2秒，武器造成元素异常时，消耗8点能量并抛射2个【元素球】，其必定造成2种其他元素异常，并留下【元素圈】；敌人处于【元素圈】中时将受到60%减速，并且每处于1个【元素圈】中，受到武器伤害时额外受到1次当次伤害80%的魂坠伤害(最多10次)，冷却时间0.1秒。再次施放魂坠技能或能量耗尽后退出特殊状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12633,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51846_1",
+      "en": "<sprite name=img_minorskill>+1m [Corrosion Orb] radius on next cast per Elemental Effect inflicted by Secondary Skill (up to 8m). While standing in [Corrosion Ring], gain 1 stack per Secondary Skill DMG instance: +1% Elemental Effect Chance and +6% Secondary Skill DMG for 5s (up to 15 stacks). Enemies in [Corrosion Ring] trigger 1 extra Secondary Skill effect when taking Secondary Skill DMG, 0.5s CD.",
+      "zh": "<sprite name=img_minorskill>次要技能每造成1次元素异常，下次施放的【毒球】范围增加1米（最多8米）。自身处于【毒圈】内，每次造成次要技能伤害时获得1层状态，使次要技能元素异常几率提高1%、次要技能伤害提高6%，持续5秒（最多15层）。敌人处于【毒圈】内，其受到次要技能伤害时额外触发1次次要技能效果，冷却时间0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12634,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51846_2",
+      "en": "<sprite name=img_minorskill>+1.2m [Corrosion Orb] radius on next cast per Elemental Effect inflicted by Secondary Skill (up to 12m). While standing in [Corrosion Ring], gain 1 stack per Secondary Skill DMG instance: +1.5% Elemental Effect Chance and +6% Secondary Skill DMG for 5s (up to 20 stacks). Enemies in [Corrosion Ring] trigger 2 extra Secondary Skill effects when taking Secondary Skill DMG, 0.5s CD.",
+      "zh": "<sprite name=img_minorskill>次要技能每造成1次元素异常，下次施放的【毒球】范围增加1.2米（最多12米）。自身处于【毒圈】内，每次造成次要技能伤害时获得1层状态，使次要技能元素异常几率提高1.5%、次要技能伤害提高6%，持续5秒（最多20层）。敌人处于【毒圈】内，其受到次要技能伤害时额外触发2次次要技能效果，冷却时间0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12635,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51846_3",
+      "en": "<sprite name=img_minorskill>+1.5m [Corrosion Orb] radius on next cast per Elemental Effect inflicted by Secondary Skill (up to 15m). While standing in [Corrosion Ring], gain 1 stack per Secondary Skill DMG instance: +2% Elemental Effect Chance and +6% Secondary Skill DMG for 5s (up to 20 stacks). Enemies in [Corrosion Ring] trigger 3 extra Secondary Skill effects when taking Secondary Skill DMG, 0.5s CD.",
+      "zh": "<sprite name=img_minorskill>次要技能每造成1次元素异常，下次施放的【毒球】范围增加1.5米（最多15米）。自身处于【毒圈】内，每次造成次要技能伤害时获得1层状态，使次要技能元素异常几率提高2%、次要技能伤害提高6%，持续5秒（最多20层）。敌人处于【毒圈】内，其受到次要技能伤害时额外触发3次次要技能效果，冷却时间0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12636,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51847_2|s8ability_intro_51847_1",
+      "en": "Restore 2 Energy for every 20 hits of Corrosion Ring or Elemental Ring DMG taken by enemies, 1s CD",
+      "zh": "敌人每受到20次【毒圈】或【元素圈】的伤害，恢复2点能量，冷却时间1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12637,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51893_1",
+      "en": "<sprite name=img_ThirdskillDMG>+10 Energy cost on cast. Only 1 ABYSSAL SERPENT Phantom can exist. Its coordinated attacks fire bubble projectiles dealing 100% Soul Pendant DMG to enemies within 4 m. After consuming 100 Weapon Skill resources in total, coordinated attacks mark hit enemies, causing them to consume the mark and take an extra 300% Soul Pendant DMG from the next Weapon DMG they receive",
+      "zh": "<sprite name=img_ThirdskillDMG>施放时能量消耗增加10点。虬蛇虚影最多存在1道，协同攻击会自动发射水泡弹道，对4米范围内的敌人造成100%的魂坠伤害。累计消耗100点武器技能资源后，虬蛇虚影攻击时，将为命中敌人施加标记，使其下次受到武器伤害时消耗标记额外受到300%的魂坠伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12638,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51893_2",
+      "en": "<sprite name=img_ThirdskillDMG>Cost 10 additional Energy on cast. Only 1 ABYSSAL SERPENT Phantom can exist. Its coordinated attacks launch bubble projectiles, dealing 100% Soul Pendant DMG to enemies within 5m. After consuming 100 Weapon Skill resources in total, the phantom's coordinated attack applies a mark to hit enemies, causing them to consume the mark and take an additional 400% Soul Pendant DMG the next time they take Weapon DMG. After consuming 300 Weapon Skill resources in total, the phantom summon limit +1 (up to +1)",
+      "zh": "<sprite name=img_ThirdskillDMG>施放时能量消耗增加10点。虬蛇虚影最多存在1道，协同攻击会自动发射水泡弹道，对5米范围内的敌人造成100%的魂坠伤害。累计消耗100点武器技能资源后，虬蛇虚影攻击时，将为命中敌人施加标记，使其下次受到武器伤害时消耗标记额外受到400%的魂坠伤害。累计消耗300点武器技能资源后，虬蛇虚影召唤上限+1（最多额外+1）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12639,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51893_3",
+      "en": "<sprite name=img_ThirdskillDMG>Cost 10 additional Energy on cast. Only 1 ABYSSAL SERPENT Phantom can exist. Its coordinated attacks launch bubble projectiles, dealing 100% Soul Pendant DMG to enemies within 6m. After consuming 100 Weapon Skill resources in total, the phantom's coordinated attack applies a mark to hit enemies, causing them to consume the mark and take an additional 500% Soul Pendant DMG the next time they take Weapon DMG. After consuming 300 Weapon Skill resources in total, the phantom summon limit +1 (up to +1). After consuming 600 Weapon Skill resources in total, the phantom launches 2 projectiles per coordinated attack",
+      "zh": "<sprite name=img_ThirdskillDMG>施放时能量消耗增加10点。虬蛇虚影最多存在1道，协同攻击会自动发射水泡弹道，对6米范围内的敌人造成100%的魂坠伤害。累计消耗100点武器技能资源后，虬蛇虚影攻击时，将为命中敌人施加标记，使其下次受到武器伤害时消耗标记额外受到500%的魂坠伤害。累计消耗300点武器技能资源后，虬蛇虚影召唤上限+1（最多额外+1）；累计消耗600点武器技能资源后，虬蛇虚影每次协同攻击发射2发弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12640,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51894_1",
+      "en": "<sprite name=img_weapon>Gain 1 stack when the ABYSSAL SERPENT Phantom performs a coordinated attack. When dealing Weapon Skill DMG, consume all stacks (up to 8). Each stack consumed launches 1 additional homing projectile dealing 50% of the Weapon Skill DMG as True DMG",
+      "zh": "<sprite name=img_weapon>虬蛇虚影协同攻击时获得1层状态。造成武器技能伤害时消耗所有状态（最多8层），每消耗1层，额外发射1发【追踪弹道】，对敌人造成当次武器技能伤害50%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12641,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51894_2",
+      "en": "<sprite name=img_weapon>Gain 1 stack when the ABYSSAL SERPENT Phantom performs a coordinated attack. When dealing Weapon Skill DMG, consume all stacks (up to 8). Each stack consumed launches 1 additional homing projectile dealing 75% of the Weapon Skill DMG as True DMG",
+      "zh": "<sprite name=img_weapon>虬蛇虚影协同攻击时获得1层状态。造成武器技能伤害时消耗所有状态（最多8层），每消耗1层，额外发射1发【追踪弹道】，对敌人造成当次武器技能伤害75%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12642,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51894_3",
+      "en": "<sprite name=img_weapon>Gain 1 stack when the ABYSSAL SERPENT Phantom performs a coordinated attack. When dealing Weapon Skill DMG, consume all stacks (up to 8). Each stack consumed launches 1 additional homing projectile dealing 100% of the Weapon Skill DMG as True DMG",
+      "zh": "<sprite name=img_weapon>虬蛇虚影协同攻击时获得1层状态。造成武器技能伤害时消耗所有状态（最多8层），每消耗1层，额外发射1发【追踪弹道】，对敌人造成当次武器技能伤害100%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12643,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51895_1",
+      "en": "<sprite name=img_minorskill>Summon ABYSSAL SERPENT Phantoms multiple times when casting Soul Pendant skill until the cap is reached. The first 2 coordinated attacks of the ABYSSAL SERPENT Phantom have their Attack Interval reduced by 0.8s, apply a Mark on hit, and prioritize enemies without Marks. When 4s elapse or the Soul Pendant skill is re-activated within 4s, trigger 1 Secondary Skill effect dealing 30% of final DMG to enemies with Marks and consume all Marks; +3% Secondary Skill DMG per Mark consumed for 5s",
+      "zh": "<sprite name=img_minorskill>施放魂坠技能时将多次召唤虬蛇虚影直至达到数量上限。虬蛇虚影前2次协同攻击的攻击间隔减少0.9秒，且命中时为敌人施加印记，并随机攻击敌人。4秒结束或4秒内再次激活魂坠技能时，将对拥有印记的敌人触发1次30%最终伤害的次要技能效果并消耗所有印记，每消耗1层印记，次要技能伤害提高3%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12644,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51895_2",
+      "en": "<sprite name=img_minorskill>Multiple summons ABYSSAL SERPENT Phantoms when casting Soul Pendant skill until the cap is reached. The first 2 coordinated attacks of the ABYSSAL SERPENT Phantom have their Attack Interval reduced by 0.8s, apply a Mark on hit, and prioritize enemies without Marks. When 4s elapse or the Soul Pendant skill is re-activated within 4s, trigger 1 Secondary Skill effect of 60% Final DMG on enemies with Marks and consume all Marks, +4% Secondary Skill DMG per Mark consumed for 5s",
+      "zh": "<sprite name=img_minorskill>施放魂坠技能时将多次召唤虬蛇虚影直至达到数量上限。虬蛇虚影前2次协同攻击的攻击间隔减少0.9秒，且命中时为敌人施加印记，并随机攻击敌人。4秒结束或4秒内再次激活魂坠技能时，将对拥有印记的敌人触发1次60%最终伤害的次要技能效果并消耗所有印记，每消耗1层印记，次要技能伤害提高4%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12645,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51895_3",
+      "en": "<sprite name=img_minorskill>Multiple summons ABYSSAL SERPENT Phantoms when casting Soul Pendant skill until the cap is reached. The first 2 coordinated attacks of the ABYSSAL SERPENT Phantom have their Attack Interval reduced by 0.8s, apply a Mark on hit, and prioritize enemies without Marks. When 4s elapse or the Soul Pendant skill is re-activated within 4s, trigger 1 Secondary Skill effect of 90% Final DMG on enemies with Marks and consume all Marks, +6% Secondary Skill DMG per Mark consumed for 5s",
+      "zh": "<sprite name=img_minorskill>施放魂坠技能时将多次召唤虬蛇虚影直至达到数量上限。虬蛇虚影前2次协同攻击的攻击间隔减少0.9秒，且命中时为敌人施加印记，并随机攻击敌人。4秒结束或4秒内再次激活魂坠技能时，将对拥有印记的敌人触发1次90%最终伤害的次要技能效果并消耗所有印记，每消耗1层印记，次要技能伤害提高6%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12646,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51896_2|s8ability_intro_51896_1",
+      "en": "ABYSSAL SERPENT Phantom can perform 3 additional coordinated attacks",
+      "zh": "虬蛇虚影可额外进行3次协同攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12647,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51896_3",
+      "en": "ABYSSAL SERPENT Phantom can perform 5 additional coordinated attacks",
+      "zh": "虬蛇虚影可额外进行5次协同攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12648,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51897_1|s8ability_intro_51897_2",
+      "en": "ABYSSAL SERPENT Phantom coordinated attacks and Homing Projectiles deal DMG within 4m, but Final DMG -25%",
+      "zh": "虬蛇虚影的单体协同攻击和追踪弹道将在4米范围内造成伤害，但最终伤害降低25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12649,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51898_2|s8ability_intro_51898_1",
+      "en": "66% chance for the ABYSSAL SERPENT Phantom to attack 1 extra enemy on coordinated attacks",
+      "zh": "虬蛇虚影进行协同攻击时，有66%的几率对随机敌人进行一次额外攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12650,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51898_3",
+      "en": "100% chance for the ABYSSAL SERPENT Phantom to attack 1 extra enemy on coordinated attacks",
+      "zh": "虬蛇虚影进行协同攻击时，有100%的几率对随机敌人进行一次额外攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12651,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51899_1|s8ability_intro_51899_2",
+      "en": "ABYSSAL SERPENT Phantoms disappear after performing 2 coordinated attacks. Gain 4 Energy for each ABYSSAL SERPENT Phantom summoned",
+      "zh": "虬蛇虚影进行2次协同攻击后消失。每召唤1道虬蛇虚影，获得4点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12652,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51954_1",
+      "en": "Launch 3 [Corrosion Orbs], dealing (200+50Ascension Level) Corrosion DMG to enemies within 1m on explosion, leaving a [Corrosion Ring] on the ground that deals 50% Soul Pendant DMG per second for 5s (when an enemy takes DMG from multiple Corrosion Rings simultaneously, the second and subsequent hits deal 10% of the final DMG). Restore 2 Energy for every 10 Elemental Effects triggered. CD: 1s",
+      "zh": "抛射3颗【毒球】，爆炸时对1米范围内的敌人造成（200+50*觉醒等级）点腐蚀伤害，并在地面留下【毒圈】，每秒造成50%的魂坠伤害，持续5秒（敌人同时受到多个【毒圈】伤害时，第2次及后续伤害造成10%的最终伤害）。每造成10次元素异常，回复2点能量，冷却1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12653,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51954_2",
+      "en": "Launch 3 [Corrosion Orbs], dealing (300+75Ascension Level) Corrosion DMG to enemies within 1m on explosion, leaving a [Corrosion Ring] on the ground that deals 50% Soul Pendant DMG per second for 5s (when an enemy takes DMG from multiple Corrosion Rings simultaneously, the second and subsequent hits deal 10% of the final DMG). Restore 2 Energy for every 10 Elemental Effects triggered. CD: 1s",
+      "zh": "抛射3颗【毒球】，爆炸时对1米范围内的敌人造成（300+75*觉醒等级）点腐蚀伤害，并在地面留下【毒圈】，每秒造成50%的魂坠伤害，持续5秒（敌人同时受到多个【毒圈】伤害时，第2次及后续伤害造成10%的最终伤害）。每造成10次元素异常，回复2点能量，冷却1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12654,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51954_3",
+      "en": "Launch 3 Corrosion Orbs, dealing (400+100Ascension Level) Corrosion DMG to enemies within 1m on explosion, and leave a Corrosion Ring on the ground that deals 50% Soul Pendant DMG per second for 5s (when an enemy takes DMG from multiple Corrosion Rings simultaneously, the 2nd and subsequent hits deal 10% of the final DMG). Restore 2 Energy for every 10 Elemental Effects triggered, 1s CD",
+      "zh": "抛射3颗【毒球】，爆炸时对1米范围内的敌人造成（400+100*觉醒等级）点腐蚀伤害，并在地面留下【毒圈】，每秒造成50%的魂坠伤害，持续5秒（敌人同时受到多个【毒圈】伤害时，第2次及后续伤害造成10%的最终伤害）。每造成10次元素异常，回复2点能量，冷却1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12659,
+      "section": "NormalText",
+      "rawKey": "suit_item_15324_1",
+      "en": "Main weapon is a Staff",
+      "zh": "主武器为法杖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12662,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51843_3",
+      "en": "Corrosion Ring DMG interval -0.1s per 20 max Soul Pendant Energy (up to -0.5s)",
+      "zh": "每有20点魂坠能量上限，【毒圈】造成伤害的间隔减少0.1秒（最多减少0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12663,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51847_3",
+      "en": "Restore 3 Energy for every 20 hits of Corrosion Ring or Elemental Ring DMG taken by enemies, 1s CD",
+      "zh": "敌人每受到20次【毒圈】或【元素圈】的伤害，恢复3点能量，冷却时间1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12664,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51848_2|s8ability_intro_51848_1",
+      "en": "When using the Soul Pendant Skill, per 15 Energy cost, +15% Elemental Effect Chance for [Corrosion Orb] and 15% chance to launch 1 extra round",
+      "zh": "释放魂坠技能时，每消耗15点能量，【毒球】的元素异常几率提高15%，并有15%的几率额外抛射1轮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12665,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51848_3",
+      "en": "When using the Soul Pendant Skill, per 10 Energy cost, +20% Elemental Effect Chance for [Corrosion Orb] and 20% chance to launch 1 extra round",
+      "zh": "释放魂坠技能时，每消耗10点能量，【毒球】的元素异常几率提高20%，并有20%的几率额外抛射1轮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12666,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51849_2|s8ability_intro_51849_1",
+      "en": "After being hit by [Corrosion Orb] or [Elemental Orb], enemy takes +0.7% DMG per 1% Slow effect they have for 5s",
+      "zh": "敌人被【毒球】或【元素球】命中后，其每拥有1%减速效果，受到的伤害增加0.7%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12667,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51849_3",
+      "en": "After being hit by [Corrosion Orb] or [Elemental Orb], enemy takes +1% DMG per 1% Slow effect they have for 5s",
+      "zh": "敌人被【毒球】或【元素球】命中后，其每拥有1%减速效果，受到的伤害增加1%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12668,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51850_2|s8ability_intro_51850_1",
+      "en": "When launching [Corrosion Orb], +2.5% DMG Resistance and Movement Speed per 1m of its radius for 8s",
+      "zh": "抛射【毒球】时，其每有1米范围，自身增加2.5%的伤害抗性和移动速度，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12669,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51850_3",
+      "en": "When launching [Corrosion Orb], +3.5% DMG Resistance and Movement Speed per 1m of its radius for 8s",
+      "zh": "抛射【毒球】时，其每有1米范围，自身增加3.5%的伤害抗性和移动速度，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12670,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51897_3",
+      "en": "ABYSSAL SERPENT Phantom coordinated attacks and Homing Projectiles deal DMG within 6m, but Final DMG -25%",
+      "zh": "虬蛇虚影的单体协同攻击和追踪弹道将在6米范围内造成伤害，但最终伤害降低25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12671,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51899_3",
+      "en": "ABYSSAL SERPENT Phantoms disappear after performing 2 coordinated attacks. Gain 6 Energy for each ABYSSAL SERPENT Phantom summoned",
+      "zh": "虬蛇虚影进行2次协同攻击后消失。每召唤1道虬蛇虚影，获得6点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12673,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51843_2",
+      "en": "Corrosion Ring DMG interval -0.05s per 15 max Soul Pendant Energy (up to -0.3s)",
+      "zh": "每有15点魂坠能量上限，【毒圈】造成伤害的间隔减少0.05秒（最多减少0.3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12674,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51810_2",
+      "en": "For each Soul Jade equipped, summons gain +2% Max HP, +2% size, +2% Attack Range, and +2% final DMG dealt",
+      "zh": "每装备一个魂玉，召唤物的生命上限、体积、攻击范围均增加2%，且造成的最终伤害提高2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12675,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51810_3",
+      "en": "For each Soul Jade equipped, summons gain +3% Max HP, +3% size, +3% Attack Range, and +3% final DMG dealt",
+      "zh": "每装备一个魂玉，召唤物的生命上限、体积、攻击范围均增加3%，且造成的最终伤害提高3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12676,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51811_3",
+      "en": "Per Elemental Effect on an enemy, DMG dealt to it +(5 × Soul Jades selected)%",
+      "zh": "敌人每有1种元素异常，对其造成的伤害增加（5*已装配魂玉数量）%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12677,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51836_1",
+      "en": "<sprite name=img_relic>After casting the Soul Pendant skill, dealing any DMG to enemies drops 4 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby.\\nAt the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 500) to draw at Dragon Qian:\\n<link=\"1\"><u>[Small Prize]</u> (80%)</link>; <link=\"2\"><u>[Grand Prize]</u> (10%)</link>; <link=\"3\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -1.5/+1/+0.5%",
+      "zh": "<sprite name=img_relic>施放魂坠技能后，对敌人造成任意伤害时掉落4铜币（冷却时间0.4秒），持续6秒。每拾取100铜币，钱龙会储存一枚【铜币炸弹】（最多5枚），同时若附近存在敌人，则投掷全部【铜币炸弹】。\\n关卡结束时，可消耗50点【好运值】和5%铜币（至多500）在钱龙处抽奖：\\n<link=\"1\"><u>【小奖】</u>（80%）</link>；<link=\"2\"><u>【大奖】</u>（10%）</link>；<link=\"3\"><u>【特等奖】</u>（10%）</link>。每消耗100铜币，【小奖】/【大奖】/【特等奖】获得几率-1.5/+1/+0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12678,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51836_2",
+      "en": "<sprite name=img_relic>After casting the Soul Pendant skill, dealing any DMG to enemies drops 6 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby.\\nAt the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 800) to draw at Dragon Qian:\\n<link=\"1\"><u>[Small Prize]</u> (80%)</link>; <link=\"2\"><u>[Grand Prize]</u> (10%)</link>; <link=\"3\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -2/+1.33/+0.67%",
+      "zh": "<sprite name=img_relic>施放魂坠技能后，对敌人造成任意伤害时掉落6铜币（冷却时间0.4秒），持续6秒。每拾取100铜币，钱龙会储存一枚【铜币炸弹】（最多5枚），同时若附近存在敌人，则投掷全部【铜币炸弹】。\\n关卡结束时，可消耗50点【好运值】和5%铜币（至多800）在钱龙处抽奖：\\n<link=\"1\"><u>【小奖】</u></link>（80%）；<link=\"2\"><u>【大奖】</u></link>（10%）；<link=\"3\"><u>【特等奖】</u></link>（10%）。每消耗100铜币，【小奖】/【大奖】/【特等奖】获得几率-2/+1.33/+0.67%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12679,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51836_3",
+      "en": "<sprite name=img_relic>After casting the Soul Pendant skill, dealing any DMG to enemies drops 8 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby.\\nAt the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 1000) to draw at Dragon Qian:\\n<link=\"1\"><u>[Small Prize]</u> (80%)</link>; <link=\"2\"><u>[Grand Prize]</u> (10%)</link>; <link=\"3\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -3/+2/+1%",
+      "zh": "<sprite name=img_relic>施放魂坠技能后，对敌人造成任意伤害时掉落8铜币（冷却时间0.4秒），持续6秒。每拾取100铜币，钱龙会储存一枚【铜币炸弹】（最多5枚），同时若附近存在敌人，则投掷全部【铜币炸弹】。\\n关卡结束时，可消耗50点【好运值】和5%铜币（至多1000）在钱龙处抽奖：\\n<link=\"1\"><u>【小奖】</u></link>（80%）；<link=\"2\"><u>【大奖】</u></link>（10%）；<link=\"3\"><u>【特等奖】</u></link>（10%）。每消耗100铜币，【小奖】/【大奖】/【特等奖】获得几率-3/+2/+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12680,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51838_1",
+      "en": "<sprite name=img_weapon>After casting the Soul Pendant skill, +1 temporary Weapon Level; per 100 [Lucky Point], 33% chance to gain an extra +1; when Lucky Point exceeds the cap, extra chance increases by (excess points/300)%, lasting 6s.\\nWhile the Soul Pendant skill is active, when shots hit a Monster, 1 [Copper Bomb] is thrown from that Monster and from Dragon Qian each, dealing 200% main Weapon DMG",
+      "zh": "<sprite name=img_weapon>释放魂坠技能后，武器临时等级+1，同时每有100点【好运值】额外进行一次强化：有（33+【溢出好运值】/300）%几率使临时等级额外+1，持续6秒。\\n魂坠技能持续期间，射击命中怪物时，从该怪物处和钱龙处各投掷1个【铜币炸弹】，造成200%的主武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12681,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51838_2",
+      "en": "<sprite name=img_weapon>After casting the Soul Pendant skill, +2 temporary Weapon Level; per 75 [Lucky Point], 33% chance to gain an extra +1; when Lucky Point exceeds the cap, extra roll chance increases by (excess/300)%, lasting 6s.\\nWhile the Soul Pendant skill is active, when shots hit a Monster, 2 [Copper Bomb] are thrown from that Monster and from Dragon Qian each, dealing 200% main Weapon DMG",
+      "zh": "<sprite name=img_weapon>释放魂坠技能后，武器临时等级+2，同时每有75点【好运值】额外进行一次强化：有（33+【溢出好运值】/300）%几率使临时等级额外+1，持续6秒。\\n魂坠技能持续期间，射击命中怪物时，从该怪物处和钱龙处各投掷2个【铜币炸弹】，造成200%的主武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12682,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51838_3",
+      "en": "<sprite name=img_weapon>After casting the Soul Pendant skill, +3 temporary Weapon Level; per 60 [Lucky Point], 33% chance to gain an extra +1; when Lucky Point exceeds the cap, extra roll chance increases by (excess/300)%, lasting 6s.\\nWhile the Soul Pendant skill is active, when shots hit a Monster, 3 [Copper Bomb] are thrown from that Monster and from Dragon Qian each, dealing 200% main Weapon DMG",
+      "zh": "<sprite name=img_weapon>释放魂坠技能后，武器临时等级+3，同时每有60点【好运值】额外进行一次强化：有（33+【溢出好运值】/300）%几率使临时等级额外+1，持续6秒。\\n魂坠技能持续期间，射击命中怪物时，从该怪物处和钱龙处各投掷3个【铜币炸弹】，造成200%的主武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12683,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51955_1",
+      "en": "Dragon Qian assists in combat. Dragon Qian has 300 HP, can pick up Copper, and cannot be attacked. Dragon Qian throws a [Copper Bomb] every 3s, dealing normal DMG equal to (Dragon Qian's Max HP * (1 + 0.3 * Ascension Level)) to enemies within 3m. When casting the Soul Pendant skill, Dragon Qian throws 3 [Copper Bombs].\\nObtain 2/20/150 [Lucky Points] after defeating or assisting in defeating Normal enemies/Elites/Bosses (up to 1500; [Lucky Points] beyond the cap are recorded as [Excess Lucky Points])",
+      "zh": "钱龙会协助作战。钱龙拥有300点生命值，可拾取铜币，不会受到攻击。钱龙每3秒投掷一枚【铜币炸弹】，对3米范围内的敌人造成（钱龙生命上限*（1+0.3*觉醒等级））点普通伤害。施放魂坠技能时，钱龙将投掷3枚【铜币炸弹】。\\n击败或协助击败普通敌人/精英怪/首领后获得2/20/150点【好运值】（最多1500点，超过上限的【好运值】记录为【溢出好运值】）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12684,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51955_2",
+      "en": "Dragon Qian assists in combat. Dragon Qian has 400 HP, can pick up Copper, and cannot be attacked. Dragon Qian throws a [Copper Bomb] every 3s, dealing normal DMG equal to (Dragon Qian's Max HP * (1.5 + 0.45 * Ascension Level)) to enemies within 3m. When casting the Soul Pendant skill, Dragon Qian throws 3 [Copper Bombs].\\nObtain 2/30/200 [Lucky Points] after defeating or assisting in defeating Normal enemies/Elites/Bosses (up to 1500; [Lucky Points] beyond the cap are recorded as [Excess Lucky Points])",
+      "zh": "钱龙会协助作战。钱龙拥有400点生命值，可拾取铜币，不会受到攻击。钱龙每3秒投掷一枚【铜币炸弹】，对3米范围内的敌人造成（钱龙生命上限*（1.5+0.45*觉醒等级））点普通伤害。施放魂坠技能时，钱龙将投掷3枚【铜币炸弹】。\\n击败或协助击败普通敌人/精英怪/首领后获得2/30/200点【好运值】（最多1500点，超过上限的【好运值】记录为【溢出好运值】）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12685,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4008_51955_3",
+      "en": "Dragon Qian assists in combat. Dragon Qian has 600 HP, can pick up Copper, and cannot be attacked. Dragon Qian throws a [Copper Bomb] every 3s, dealing normal DMG equal to (Dragon Qian's Max HP * (2 + 0.6 * Ascension Level)) to enemies within 3m. When casting the Soul Pendant skill, Dragon Qian throws 3 [Copper Bombs].\\nObtain 2/50/300 [Lucky Points] after defeating or assisting in defeating Normal enemies/Elites/Bosses (up to 1500; [Lucky Points] beyond the cap are recorded as [Excess Lucky Points])",
+      "zh": "钱龙会协助作战。钱龙拥有600点生命值，可拾取铜币，不会受到攻击。钱龙每3秒投掷一枚【铜币炸弹】，对3米范围内的敌人造成（钱龙生命上限*（2+0.6*觉醒等级））点普通伤害。施放魂坠技能时，钱龙将投掷3枚【铜币炸弹】。\\n击败或协助击败普通敌人/精英怪/首领后获得2/50/300点【好运值】（最多1500点，超过上限的【好运值】记录为【溢出好运值】）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12686,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51839_2|s8ability_intro_51839_1",
+      "en": "After a [Copper Bomb] deals DMG to an enemy, that enemy takes +30% DMG, and defeating it grants an extra 1 [Luck Point]",
+      "zh": "【铜币炸弹】对敌人造成伤害后，该敌人受到的伤害提高30%，且将其击败时额外获得1点【好运值】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12687,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51839_3",
+      "en": "After a [Copper Bomb] deals DMG to an enemy, that enemy takes 50% increased DMG, and defeating it grants an extra 2 [Luck Points]",
+      "zh": "【铜币炸弹】对敌人造成伤害后，该敌人受到的伤害提高50%，且将其击败时额外获得2点【好运值】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12772,
+      "section": "NormalText",
+      "rawKey": "s8thirditem_name_1055",
+      "en": "Lucky Dragon Qian",
+      "zh": "好运钱龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12773,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51812_1",
+      "en": "+12 Shield/Armor cap. When this Soul Jade is switched, permanently +5 Shield/Armor cap",
+      "zh": "护盾/护甲上限增加12点，该魂玉被替换时，护盾/护甲上限永久增加5点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12774,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51812_2",
+      "en": "+20 Shield/Armor cap. When this Soul Jade is switched, permanently +8 Shield/Armor cap",
+      "zh": "护盾/护甲上限增加20点，该魂玉被替换时，护盾/护甲上限永久增加8点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12775,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51813_1",
+      "en": "+25% Elemental Damage. When this Soul Jade is switched, permanently +15% Elemental Damage",
+      "zh": "元素伤害增加25%，该魂玉被替换时，元素伤害永久增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12776,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51813_2",
+      "en": "+40% Elemental Damage. When this Soul Jade is switched, permanently +25% Elemental Damage",
+      "zh": "元素伤害增加40%，该魂玉被替换时，元素伤害永久增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12777,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51814_2",
+      "en": "+ (0.2 * number of Equipped Soul Jades)% DMG per Occult Scroll owned; Enhanced Occult Scrolls provide 3x the effect",
+      "zh": "每拥有1个秘卷，造成的伤害增加(0.2*已装配魂玉数量)%，强化秘卷提供3倍效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12778,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51837_1",
+      "en": "<sprite name=img_ThirdskillDMG>Every 6s, Dragon Qian automatically casts 1 random <link=\"4\"><u>spell</u></link>. Per 125 [Lucky Point], cast interval -2% (up to 24%); per 100 [Lucky Point] over the cap, Dragon Qian's random spell effect +1%, attack spell range +2%; when [Lucky Point] is over 500, summons 1 extra Dragon Qian; when [Lucky Point] is over 1000, summons 1 more extra Dragon Qian. When casting the Soul Pendant, All Dragon Qian immediately cast 1 random spell",
+      "zh": "<sprite name=img_ThirdskillDMG>每6秒，钱龙自动施放1次随机<link=\"4\"><u>法术</u></link>。【好运值】每有125点，施放间隔减少2%（最多24%），【溢出好运值】每有100点，法术效果增加1%，攻击法术范围增加2％；【好运值】大于500点时，额外召唤一只钱龙；【好运值】大于1000点时，再额外召唤一只钱龙。施放魂坠时，所有钱龙立即施放1次随机法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12779,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51837_2",
+      "en": "<sprite name=img_ThirdskillDMG>Every 6s, Dragon Qian automatically casts 1 random <link=\"4\"><u>spell</u></link>. Per 125 [Lucky Point], cast interval -4% (up to 48%); per 100 [Lucky Point] over the cap, Dragon Qian's random spell effect +1%, attack spell range +2%; when [Lucky Point] is over 500, summons 1 extra Dragon Qian; when [Lucky Point] is over 1000, summons 1 more extra Dragon Qian. When casting the Soul Pendant, All Dragon Qian immediately cast 2 random spell",
+      "zh": "<sprite name=img_ThirdskillDMG>每6秒，钱龙自动施放1次随机<link=\"4\"><u>法术</u></link>。【好运值】每有125点，施放间隔减少4%（最多48%），【溢出好运值】每有100点，法术效果增加1%，攻击法术范围增加2％；【好运值】大于500点时，额外召唤一只钱龙；【好运值】大于1000点时，再额外召唤一只钱龙。施放魂坠时，所有钱龙立即施放2次随机法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12780,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51837_3",
+      "en": "<sprite name=img_ThirdskillDMG>Every 6s, Dragon Qian automatically casts 1 random <link=\"4\"><u>spell</u></link>. Per 125 [Lucky Point], cast interval -6% (up to 72%); per 100 [Lucky Point] over the cap, Dragon Qian's random spell effect +1%, attack spell range +2%; when [Lucky Point] is over 500, summons 1 extra Dragon Qian; when [Lucky Point] is over 1000, summons 1 more extra Dragon Qian. When casting the Soul Pendant, All Dragon Qian immediately cast 3 random spells",
+      "zh": "<sprite name=img_ThirdskillDMG>每6秒，钱龙自动施放1次随机<link=\"4\"><u>法术</u></link>。【好运值】每有125点，施放间隔减少6%（最多72%），【溢出好运值】每有100点，法术效果增加1%，攻击法术范围增加2％；【好运值】大于500点时，额外召唤一只钱龙；【好运值】大于1000点时，再额外召唤一只钱龙。施放魂坠时，所有钱龙立即施放3次随机法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12781,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51840_2|s8ability_intro_51840_1",
+      "en": "For every 50 [Lucky Points], Dragon Qian gains 6 Max HP and its throwing interval is reduced by 1% (up to 30 stacks)",
+      "zh": "【好运值】每有50点，钱龙获得6点生命上限，投掷间隔减少1%（最多30层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12782,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51840_3",
+      "en": "For every 50 [Lucky Points], Dragon Qian gains 10 Max HP and its throwing interval is reduced by 2% (up to 30 stacks)",
+      "zh": "【好运值】每有50点，钱龙获得10点生命上限，投掷间隔减少2%（最多30层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12783,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51841_2|s8ability_intro_51841_1",
+      "en": "The range for the player and Dragon Qian to pick up Copper is increased by 30%. For every 50 Copper consumed, [Copper Bomb] Explosion Range +0.4% and the player's Final DMG +0.1% (up to 300 stacks)",
+      "zh": "玩家和钱龙拾取铜币的范围增加30%。每消耗50铜币，【铜币炸弹】爆炸范围增加0.4%，玩家造成的最终伤害增加0.1%（最多300层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12785,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1058",
+      "en": "Increases the initial chance of unlocking a new slot when inlaying Soul Jade. Unlocks Soul Seal",
+      "zh": "镶嵌魂玉时解锁新槽位的初始几率增加。解锁魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12796,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_desc_52701",
+      "en": "An Initial Soul Seal with no Special effect",
+      "zh": "没有特殊效果的初始魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12797,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_desc_52702",
+      "en": "No longer gain selection pack points when costing <sprite name=icon_energy_S6> Soul Sand. The first 6 Soul Jades sold by the Soul Pendant Merchant are guaranteed discounted padding Soul Jades. When a filler is switched, Soul Jade selection pack charge points +20. For every 3 padding Soul Jade switches, the bonus provided by padding Soul Jades increases by 10%",
+      "zh": "消耗<sprite name=icon_energy_S6>魂砂时不再获得自选包点数。魂坠商人出售的前6个魂玉必为打折垫材。垫材被替换时，魂玉自选包充能点数+20。每替换3次垫材，垫材提供的加成增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12798,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_desc_52703",
+      "en": "Soul Jade slot limit -1. Obtain 25 <sprite name=icon_energy_S6> Soul Sand. When obtaining Soul Pendant Affixes and the first Soul Jade selection pack in the Act Prep Room, their rarity is upgraded to Legendary",
+      "zh": "魂玉槽位上限-1。获得25点<sprite name=icon_energy_S6>魂砂。一幕准备室内获取魂坠词条和首次获取魂玉自选包时，品质升级为传说",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12799,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_desc_52704",
+      "en": "Soul Jades sold by the Soul Pendant Merchant have lower quality. Except in Act Ready rooms, you can cost <sprite name=icon_energy_S6> Soul Sand at the Soul Pendant Merchant to forge Soul Jades that haven't reached max quality, raising their quality by 1 Level. Normal Soul Jades cost 15 <sprite name=icon_energy_S6>, Rare Soul Jades cost 40 <sprite name=icon_energy_S6>",
+      "zh": "魂坠商人出售的魂玉品质降低。除一幕准备室外，可以在魂坠商人处消耗<sprite name=icon_energy_S6>魂砂锻造未达到最高品质的魂玉，使其品质提升1级。普通魂玉消耗15点<sprite name=icon_energy_S6>，稀有魂玉消耗40点<sprite name=icon_energy_S6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12800,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_desc_52705",
+      "en": "Except in stage Ready Rooms, the Soul Pendant Merchant sells 2 fewer Soul Jades. You can refresh the merchant's wares 1 time at the Soul Pendant Merchant, or 2 times at Soul Pendant Merchants in Boss stages. Refreshing the Store randomly makes 1 item free.",
+      "zh": "除一幕准备室外，魂坠商人出售的魂玉减少2个。可以在魂坠商人处刷新1次商品，在首领关内的魂坠商人处可刷新2次。刷新商店随机使一个商品免费。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12801,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_name_52701",
+      "en": "Initial Soul Seal",
+      "zh": "初始魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12802,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_name_52703",
+      "en": "Overdraft Soul Seal",
+      "zh": "透支魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12803,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_name_52704",
+      "en": "Artisan Soul Seal",
+      "zh": "天工魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12804,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_name_52705",
+      "en": "Fortune Soul Seal",
+      "zh": "改运魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12805,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51814_3",
+      "en": "+ (0.3 * number of Equipped Soul Jades)% DMG per Occult Scroll owned; Enhanced Occult Scrolls provide 3x the effect",
+      "zh": "每拥有1个秘卷，造成的伤害增加(0.3*已装配魂玉数量)%，强化秘卷提供3倍效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12807,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51841_3",
+      "en": "Pick up range for Copper increases by 60% for both the player and Dragon Qian. Per 50 Copper spent, [Copper Bomb] Explosion Range +0.8%, and player's Final DMG +0.2% (up to 300 stacks)",
+      "zh": "玩家和钱龙拾取铜币的范围增加60%。每消耗50铜币，【铜币炸弹】爆炸范围增加0.8%，玩家造成的最终伤害增加0.2%（最多300层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12808,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51842_3",
+      "en": "Per 30 max Energy, [Copper Bomb] explodes 1 extra time",
+      "zh": "每有30点能量上限，使额外投掷的【铜币炸弹】额外爆炸1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12809,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51842_1|s8ability_intro_51842_2",
+      "en": "Per 45 max Energy, [Copper Bomb] explodes 1 extra time",
+      "zh": "每有45点能量上限，使额外投掷的【铜币炸弹】额外爆炸1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12810,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_unlock_52702",
+      "en": "Unlocked after clearing a run using [Artisan Soul Seal]",
+      "zh": "使用【天工魂印】通关一局后解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12811,
+      "section": "NormalText",
+      "rawKey": "s8specialpassive_unlock_52704",
+      "en": "Unlocked after clearing a run using [Fortune Soul Seal] or [Overdraft Soul Seal]",
+      "zh": "使用【改运魂印】或【透支魂印】通关一局后解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12845,
+      "section": "NormalText",
+      "rawKey": "seasonpacket_name_1005",
+      "en": "Buddy Spray Pack",
+      "zh": "伙伴喷漆包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12846,
+      "section": "NormalText",
+      "rawKey": "seasonpacket_name_1006",
+      "en": "Encounter Spray Pack",
+      "zh": "相遇喷漆包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12882,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50244|devicecomp_desc_50244_1",
+      "en": "After the Note fired by [Chord Strike] passes through the barrier, its Final DMG +50%. Restores 1 Energy when the Note deals DMG",
+      "zh": "【拨弦】射出的音符穿过屏障后，造成的最终伤害增加50%。音符造成伤害时恢复1点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12883,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50245|devicecomp_desc_50245_1",
+      "en": "Each time an enemy takes [Note Bubble] DMG 2 times, consume 2 energy to apply 1 stack of Gale to it",
+      "zh": "敌人每受到2次【音符泡】的伤害，消耗2点能量为其施加1层岚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12884,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50246|devicecomp_desc_50246_1",
+      "en": "When [Chord] stacks are below 6, Hound gains 1 [Chord] stack per attack; when [Chord] stacks exceed 6, Hound attacks 1 extra time, and that attack Costs no energy",
+      "zh": "【弦】小于6层时，碧霄攻击时获得1层【弦】；【弦】大于6层时，碧霄会额外攻击1次，该次攻击不消耗能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12912,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1060",
+      "en": "Season 9 Level 0 Talent",
+      "zh": "第九赛季0级天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12913,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1061",
+      "en": "Can refresh Cloud Script options in the selection screen",
+      "zh": "可以在云箓选择界面进行刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12914,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1062",
+      "en": "Unlock the Spiritual Blessings [Sigil Dojo] and [Midas Sigil]",
+      "zh": "解锁灵佑【灵符道场】、【点符成金】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12915,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1063",
+      "en": "Except in Act 1, Cloud Scripts can be reset at Sigil Merchants who sell Cloud Scripts",
+      "zh": "除一幕外可以在售卖云箓的符术商人处重置云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12916,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1064",
+      "en": "Obtain 10 extra Soul Sand from the Sigil Merchant in Normal stages, and 30 extra Soul Sand from the Sigil Merchant in Boss stages",
+      "zh": "在普通关卡内的符术商人处获得10点额外魂砂，在首领关卡内的符术商人处获得30点额外魂砂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12917,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1069",
+      "en": "The Sigil Merchant sells 2 extra random Sigil Arts",
+      "zh": "符术商人将额外售卖2个随机符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12919,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1007",
+      "en": "Obtain 10 Weapons in total",
+      "zh": "累计获得10把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12920,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1013",
+      "en": "Complete 25 Vaults in total",
+      "zh": "累计完成25个藏宝室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12921,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1029",
+      "en": "Defeat 1000 enemies in [Ancient Emberreach] in total",
+      "zh": "累计在【古燧烛洲】中击败1000名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12922,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_desc_14619",
+      "en": "Nearby Monsters gain [Glazed Barrier]. Monsters with [Glazed Barrier] gain +30% Movement Speed",
+      "zh": "附近的怪物获得【琉璃屏障】。拥有【琉璃屏障】的怪物移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12923,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_desc_14620",
+      "en": "Generates a fog near the Mystic Stele that lasts for 8s. The Mystic Stele snipes at the player; after its attack hits, 1 Monster will spawn in the fog",
+      "zh": "在玄碑附近生成一片持续8秒的迷雾。玄碑会狙击玩家，攻击命中后将在迷雾中生成1只怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12924,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_desc_14621",
+      "en": "Curses the 3 Monsters with the lowest HP ratio, shrouding them in black mist; when defeated, they trigger [Thunder Strike] or [Meteor]",
+      "zh": "诅咒生命比例最低的3只怪物，使其黑气覆体，且被击败后将触发【雷击】或【流星】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12925,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_desc_14622",
+      "en": "Monsters hurl Elemental Orbs to attack",
+      "zh": "怪物会抛射元素球进行攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12926,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_desc_14623",
+      "en": "Nearby Monsters trigger 1 chain lightning on the nearest Monster, restoring 10% of its Shield/Armor",
+      "zh": "附近的怪物将对最近的怪物触发1道闪电链，以使其恢复10%的护盾/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12927,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_desc_14624",
+      "en": "Freeze the Monster for 3s. While frozen, the Monster cannot attack or take damage, and continuously restores 30% of its lost HP",
+      "zh": "冻结怪物3秒。冻结期间，怪物不会攻击或受到伤害，且持续恢复30%的已损失生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12928,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_name_52801",
+      "en": "Evil Enhancement",
+      "zh": "邪气强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12929,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_name_52802",
+      "en": "Bizarre Armor",
+      "zh": "怪异护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12930,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_name_52803",
+      "en": "Undead Legion",
+      "zh": "不死军团",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12931,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_name_52804",
+      "en": "Comeback",
+      "zh": "卷土重来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12932,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_name_52805",
+      "en": "Cowardly Bully",
+      "zh": "欺远怕近",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12933,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_name_52806",
+      "en": "Giant Hex",
+      "zh": "巨化邪法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12934,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52201|s9talisman_name_52256|state_name_40070",
+      "en": "Rage Sigil",
+      "zh": "怒气符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12935,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52202",
+      "en": "Lightning Sigil",
+      "zh": "闪电符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12936,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52203|s9talisman_name_52263|state_name_39995",
+      "en": "Weapon Sigil",
+      "zh": "武器符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12937,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52204|state_name_39917|state_name_40111|s9talisman_name_52272",
+      "en": "Skill Sigil",
+      "zh": "技伤符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12938,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52205|state_name_39918",
+      "en": "Damage Sigil",
+      "zh": "武伤符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12939,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52206|s9talisman_name_52265|state_name_39919",
+      "en": "Lucky Sigil",
+      "zh": "幸运符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12940,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52207",
+      "en": "Impact Sigil",
+      "zh": "冲击符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12941,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52211",
+      "en": "Glaze Sigil",
+      "zh": "琉璃符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12942,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52441|s9talismansealpreset_desc_1002",
+      "en": "Freeze Refund",
+      "zh": "冻结返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12943,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52216",
+      "en": "Meteor Sigil",
+      "zh": "流星符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12944,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52217",
+      "en": "Copy Sigil",
+      "zh": "复制符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12945,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52219",
+      "en": "Bullet Rain Sigil",
+      "zh": "弹雨符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12946,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52220",
+      "en": "Spirit Sigil",
+      "zh": "灵璇符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12947,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52223|s9seal_name_52497",
+      "en": "Yin-Yang Refund",
+      "zh": "阴阳返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12948,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52232|state_name_40035|s9talisman_name_52239",
+      "en": "Critical Sigil",
+      "zh": "暴击符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12949,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52234",
+      "en": "Thaw Sigil",
+      "zh": "解冻符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12950,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52235",
+      "en": "Freeze Copy",
+      "zh": "冻结复制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12951,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52240|state_name_40039",
+      "en": "Spell Combo",
+      "zh": "法术连击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12952,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52242|state_name_40031|state_name_40126|s9talisman_name_52270",
+      "en": "Ammo Sigil",
+      "zh": "弹药符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12953,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52245",
+      "en": "Sigil Combo",
+      "zh": "符术连击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12954,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52246|state_name_40027",
+      "en": "Copper Sigil",
+      "zh": "铜币符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12955,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52249",
+      "en": "Void Sigil",
+      "zh": "虚无符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12956,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52250|state_name_40055",
+      "en": "Occult Scroll Sigil",
+      "zh": "秘卷符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12957,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52251|state_name_40056",
+      "en": "Life Sigil",
+      "zh": "生命符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12958,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52252",
+      "en": "Yin-Yang Combo",
+      "zh": "阴阳连击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12959,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52501",
+      "en": "Yin-Yang Haste",
+      "zh": "阴阳加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12960,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52254",
+      "en": "Rage Refund",
+      "zh": "怒气返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12961,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52258|state_name_40084|state_name_40139",
+      "en": "Spell Extension",
+      "zh": "魔法延长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12962,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52259|state_name_40091|state_name_40112|s9talisman_name_52275",
+      "en": "Spell Refresh",
+      "zh": "魔法刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12963,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52260",
+      "en": "Left Refund",
+      "zh": "左侧返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12964,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52261|state_name_40089",
+      "en": "Spirit Focus",
+      "zh": "灵力集中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12965,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52262|state_name_40095",
+      "en": "Spirit Refund",
+      "zh": "灵力返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12966,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52266|state_name_40030|state_name_40077|s9talisman_name_52238",
+      "en": "Fire Rate Sigil",
+      "zh": "射速符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12967,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52202_1",
+      "en": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (320+96*Ascension Level) Lightning DMG",
+      "zh": "向最近的敌人发射1个【闪电】弹道，造成(320+96*觉醒等级)点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12968,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52202_2",
+      "en": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (480+144*Ascension Level) Lightning DMG",
+      "zh": "向最近的敌人发射1个【闪电】弹道，造成(480+144*觉醒等级)点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12969,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52202_3",
+      "en": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG",
+      "zh": "向最近的敌人发射1个【闪电】弹道，造成(800+240*觉醒等级)点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12970,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52203_1",
+      "en": "+20% Weapon DMG, +0.2x CritX, +12% Lucky Shot Chance for 12s",
+      "zh": "武器伤害增加20%，暴击倍率+0.2x，幸运一击几率+12%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12971,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52203_2",
+      "en": "+30% Weapon DMG, +0.3x CritX, +18% Lucky Shot Chance for 12s",
+      "zh": "武器伤害增加30%，暴击倍率+0.3x，幸运一击几率+18%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12972,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52203_3",
+      "en": "+50% Weapon DMG, +0.5x CritX, +30% Lucky Shot Chance for 12s",
+      "zh": "武器伤害增加50%，暴击倍率+0.5x，幸运一击几率+30%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12973,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52204_1",
+      "en": "+32% Skill DMG for 12s",
+      "zh": "技能伤害增加32%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12974,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52204_2",
+      "en": "+48% Skill DMG for 12s",
+      "zh": "技能伤害增加48%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12975,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52204_3",
+      "en": "+80% Skill DMG for 12s",
+      "zh": "技能伤害增加80%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12976,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52207_1",
+      "en": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (960+288*Ascension Level) normal DMG",
+      "zh": "以自身为中心释放1道12米范围的【冲击之环】，造成(960+288*觉醒等级)点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12977,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52207_2",
+      "en": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (1440+432*Ascension Level) normal DMG",
+      "zh": "以自身为中心释放1道12米范围的【冲击之环】，造成(1440+432*觉醒等级)点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12978,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52207_3",
+      "en": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (2400+720*Ascension Level) normal DMG",
+      "zh": "以自身为中心释放1道12米范围的【冲击之环】，造成(2400+720*觉醒等级)点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12979,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52210_1",
+      "en": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (360+108*Ascension Level) Corrosion DMG.",
+      "zh": "储存2个【腐蚀尖刺】（最多20个），附近存在敌人时会自动发射当前30%的尖刺弹道追踪敌人，每个造成(360+108*觉醒等级)点腐蚀伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12980,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52210_2",
+      "en": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (540+162*Ascension Level) Corrosion DMG.",
+      "zh": "储存2个【腐蚀尖刺】（最多20个），附近存在敌人时会自动发射当前30%的尖刺弹道追踪敌人，每个造成(540+162*觉醒等级)点腐蚀伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12981,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52210_3",
+      "en": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG.",
+      "zh": "储存2个【腐蚀尖刺】（最多20个），附近存在敌人时会自动发射当前30%的尖刺弹道追踪敌人，每个造成(900+270*觉醒等级)点腐蚀伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12982,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52211_1",
+      "en": "Obtain 1 stack of [Crystal Shield] (capacity up to 1 stack)",
+      "zh": "获得1层【琉璃之盾】（最多储存1层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12983,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52211_2",
+      "en": "Obtain 1 stack of [Crystal Shield] (capacity up to 2 stacks)",
+      "zh": "获得1层【琉璃之盾】（最多储存2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12984,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52211_3",
+      "en": "Obtain 1 stack of [Crystal Shield] (capacity up to 3 stacks)",
+      "zh": "获得1层【琉璃之盾】（最多储存3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12985,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52214_1",
+      "en": "Self obtains 9s of [<link=\"10\"><u>Freeze</u></link>], and all Sigil Arts on the left [<link=\"7\"><u>Refund</u></link>] 6% of their CD",
+      "zh": "自身获得9秒【<link=\"10\"><u>冻结</u></link>】，左侧所有符术【<link=\"7\"><u>返还</u></link>】6%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12986,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52214_2",
+      "en": "Self obtains 9s of [<link=\"10\"><u>Freeze</u></link>], and all Sigil Arts on the left [<link=\"7\"><u>Refund</u></link>] 9% of their CD",
+      "zh": "自身获得9秒【<link=\"10\"><u>冻结</u></link>】，左侧所有符术【<link=\"7\"><u>返还</u></link>】9%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12987,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52214_3",
+      "en": "Self gains [<link=\"10\"><u>Freeze</u></link>] for 9s, and all Sigil Arts on the left [<link=\"7\"><u>Refund</u></link>] 15% of their CD",
+      "zh": "自身获得9秒【<link=\"10\"><u>冻结</u></link>】，左侧所有符术【<link=\"7\"><u>返还</u></link>】15%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12988,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52216_1",
+      "en": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (720+216*Ascension Level) Fire DMG to enemies within 4m",
+      "zh": "召唤1个【流星】弹道，命中敌人后爆炸并对4米范围内的敌人造成(720+216*觉醒等级)点火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12989,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52216_2",
+      "en": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1080+324*Ascension Level) Fire DMG to enemies within 4m",
+      "zh": "召唤1个【流星】弹道，命中敌人后爆炸并对4米范围内的敌人造成(1080+324*觉醒等级)点火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12990,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52216_3",
+      "en": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1800+540*Ascension Level) Fire DMG to enemies within 4m",
+      "zh": "召唤1个【流星】弹道，命中敌人后爆炸并对4米范围内的敌人造成(1800+540*觉醒等级)点火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12991,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52217_4",
+      "en": "Randomly activates 2 equipped non-[Special] Sigil Arts",
+      "zh": "随机生效2个已装配的非【特殊】符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12992,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52219_1",
+      "en": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 80% primary Weapon DMG",
+      "zh": "对最近的敌人发射自动追踪弱点的弹道，主武器弹药类型为标准/大号/特种弹药时，分别发射3/2/1条弹道，造成80%的主武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12993,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52219_2",
+      "en": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 120% primary Weapon DMG",
+      "zh": "对最近的敌人发射自动追踪弱点的弹道，主武器弹药类型为标准/大号/特种弹药时，分别发射3/2/1条弹道，造成120%的主武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12994,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52219_3",
+      "en": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 200% primary Weapon DMG",
+      "zh": "对最近的敌人发射自动追踪弱点的弹道，主武器弹药类型为标准/大号/特种弹药时，分别发射3/2/1条弹道，造成200%的主武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12995,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52220_1",
+      "en": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 32% Final DMG",
+      "zh": "对最近的1名敌人发射1个弹道，其可触发1次32%最终伤害的次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12996,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52220_2",
+      "en": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 48% Final DMG",
+      "zh": "对最近的1名敌人发射1个弹道，其可触发1次48%最终伤害的次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12997,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52220_3",
+      "en": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG",
+      "zh": "对最近的1名敌人发射1个弹道，其可触发1次80%最终伤害的次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12998,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52221_1",
+      "en": "Yin: -16% Primary Skill CD, 40% chance to switch to [Yang] after triggering\\nYang: Obtain 1 temporary use of the Primary Skill (up to 1)",
+      "zh": "阴：主要技能的冷却时间减少16%，触发后有40%的几率切换至【阳】\\n阳：获得1次主要技能临时使用次数（最多1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12999,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52221_2",
+      "en": "Yin: -24% Primary Skill CD, 60% chance to switch to [Yang] after triggering\\nYang: Obtain 1 temporary use of the Primary Skill (up to 2)",
+      "zh": "阴：主要技能的冷却时间减少24%，触发后有60%的几率切换至【阳】\\n阳：获得1次主要技能临时使用次数（最多2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13000,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52221_3",
+      "en": "Yin: -40% Primary Skill CD, 100% chance to switch to [Yang] after triggering\\nYang: Obtain 2 temporary uses of the Primary Skill (up to 2)",
+      "zh": "阴：主要技能的冷却时间减少40%，触发后有100%的几率切换至【阳】\\n阳：获得2次主要技能临时使用次数（最多2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13001,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52222_1",
+      "en": "+8% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
+      "zh": "主要技能伤害提高8%，持续8秒\\n阴：触发后切换至【阳】\\n阳：加成效果的持续时间增加8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13002,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52222_2",
+      "en": "+12% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
+      "zh": "主要技能伤害提高12%，持续8秒\\n阴：触发后切换至【阳】\\n阳：加成效果的持续时间增加8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13003,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52222_3",
+      "en": "+20% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
+      "zh": "主要技能伤害提高20%，持续8秒\\n阴：触发后切换至【阳】\\n阳：加成效果的持续时间增加8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13004,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52226_1",
+      "en": "Recover Hero Skill resources based on current [Yin-Yang] state (applicable Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: recover 8%, with a 40% chance to switch to [Yang] after triggering\\nYang: recover 100%",
+      "zh": "根据所处【<link=\"9\"><u>阴阳</u></link>】状态恢复英雄技能资源（适配英雄:璃、墨咻、苍玦、行者、千岁、桃、天袭、弦音）\\n阴：恢复8%，触发后有40%的几率切换至【阳】\\n阳：恢复100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13005,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52226_2",
+      "en": "Restores Hero Skill resources based on the current [<link=\"9\"><u>Yin-Yang</u></link>] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: Restores 12%, with a 60% chance to switch to [Yang] after triggering\\nYang: Restores 100%",
+      "zh": "根据所处【<link=\"9\"><u>阴阳</u></link>】状态恢复英雄技能资源（适配英雄:璃、墨咻、苍玦、行者、千岁、桃、天袭、弦音）\\n阴：恢复12%，触发后有60%的几率切换至【阳】\\n阳：恢复100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13006,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52226_3",
+      "en": "Restores Hero Skill resources based on the current [<link=\"9\"><u>Yin-Yang</u></link>] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: Restores 20%, with a 100% chance to switch to [Yang] after triggering\\nYang: Restores 100%",
+      "zh": "根据所处【<link=\"9\"><u>阴阳</u></link>】状态恢复英雄技能资源（适配英雄:璃、墨咻、苍玦、行者、千岁、桃、天袭、弦音）\\n阴：恢复20%，触发后有100%的几率切换至【阳】\\n阳：恢复100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13007,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52228_1",
+      "en": "+20% Fire DMG for 12s",
+      "zh": "火焰伤害增加20%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13008,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52228_2",
+      "en": "+30% Fire DMG for 12s",
+      "zh": "火焰伤害增加30%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13009,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52228_3",
+      "en": "+50% Fire DMG for 12s",
+      "zh": "火焰伤害增加50%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13010,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52229_1",
+      "en": "+20% Lightning DMG for 12s",
+      "zh": "雷电伤害增加20%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13011,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52229_2",
+      "en": "+30% Lightning DMG for 12s",
+      "zh": "雷电伤害增加30%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13012,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52229_3",
+      "en": "+50% Lightning DMG for 12s",
+      "zh": "雷电伤害增加50%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13013,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52230_1",
+      "en": "+20% Corrosion DMG for 12s",
+      "zh": "腐蚀伤害增加20%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13014,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52230_2",
+      "en": "+30% Corrosion DMG for 12s",
+      "zh": "腐蚀伤害增加30%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13015,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52230_3",
+      "en": "+50% Corrosion DMG for 12s",
+      "zh": "腐蚀伤害增加50%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13016,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52231_1",
+      "en": "+8% Secondary Skill DMG for 12s. Gain [<link=\"10\"><u>Freeze</u></link>] for 12s",
+      "zh": "次要技能伤害提高8%，持续12秒。获得12秒【<link=\"10\"><u>冻结</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13017,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52231_2",
+      "en": "+12% Secondary Skill DMG for 12s. Gains 12s of [<link=\"10\"><u>Freeze</u></link>]",
+      "zh": "次要技能伤害提高12%，持续12秒。获得12秒【<link=\"10\"><u>冻结</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13018,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52231_3",
+      "en": "+20% Secondary Skill DMG for 12s. Gain 12s of [<link=\"10\"><u>Freeze</u></link>]",
+      "zh": "次要技能伤害提高20%，持续12秒。获得12秒【<link=\"10\"><u>冻结</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13019,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52234_1",
+      "en": "All Sigil Arts under [<link=\"10\"><u>Freeze</u></link>] have their Freeze duration -4s. Each time a Sigil Art enters [<link=\"10\"><u>Freeze</u></link>], this Sigil Art gets a [<link=\"7\"><u>Refund</u></link>] of 1s CD",
+      "zh": "所有处于【<link=\"10\"><u>冻结</u></link>】的符术减少4秒冻结时间。每有符术进入【<link=\"10\"><u>冻结</u></link>】，本符术【<link=\"7\"><u>返还</u></link>】1秒的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13020,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52234_2",
+      "en": "Reduces the Freeze duration by 6s for all Sigil Arts in [<link=\"10\"><u>Freeze</u></link>]. Each time a Sigil Art enters [<link=\"10\"><u>Freeze</u></link>], this Sigil Art [<link=\"7\"><u>Refunds</u></link>] 1s of its CD",
+      "zh": "所有处于【<link=\"10\"><u>冻结</u></link>】的符术减少6秒冻结时间。每有符术进入【<link=\"10\"><u>冻结</u></link>】，本符术【<link=\"7\"><u>返还</u></link>】1秒的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13021,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52234_3",
+      "en": "All Sigil Arts under [<link=\"10\"><u>Freeze</u></link>] have their Freeze time reduced by 10s. Each time a Sigil Art enters [<link=\"10\"><u>Freeze</u></link>], this Sigil Art gets a 1s CD [<link=\"7\"><u>Refund</u></link>]",
+      "zh": "所有处于【<link=\"10\"><u>冻结</u></link>】的符术减少10秒冻结时间。每有符术进入【<link=\"10\"><u>冻结</u></link>】，本符术【<link=\"7\"><u>返还</u></link>】1秒的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13022,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52235_3",
+      "en": "Triggers the Sigil Art on the left 1 time, and self gains [<link=\"10\"><u>Freeze</u></link>] for 10s",
+      "zh": "使左侧的符术生效1次，自身获得10秒【<link=\"10\"><u>冻结</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13023,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52235_4",
+      "en": "Triggers the Sigil Art on the left 2 times, and self gains [<link=\"10\"><u>Freeze</u></link>] for 10s",
+      "zh": "使左侧的符术生效2次，自身获得10秒【<link=\"10\"><u>冻结</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13024,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52237_1",
+      "en": "+1 temporary Weapon Level for 12s",
+      "zh": "武器临时等级+1，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13025,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52237_2",
+      "en": "+2 temporary Weapon Level for 12s",
+      "zh": "武器临时等级+2，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13026,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52237_3",
+      "en": "+3 temporary Weapon Level for 12s",
+      "zh": "武器临时等级+3，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13027,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52238_1",
+      "en": "+6% RoF for 12s",
+      "zh": "射击速度增加6%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13028,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52238_2",
+      "en": "+9% RoF for 12s",
+      "zh": "射击速度增加9%，持续12秒",
+      "wrapFont": true
+    }
+  ]
+}

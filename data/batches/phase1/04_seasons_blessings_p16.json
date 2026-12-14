@@ -1,0 +1,880 @@
+{
+  "batchId": "04_seasons_blessings_p16",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 109,
+  "items": [
+    {
+      "rowIndex": 13600,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52553_1",
+      "en": "When a Sigil Art other than the one in slot 2 is triggered, the Sigil Art in slot 2 [<link=\"7\"><u>Refund</u></link>]s 10% of its CD",
+      "zh": "除2号槽位符术外的其他符术触发时，2号槽位符术【<link=\"7\"><u>返还</u></link>】10%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13601,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52554_1",
+      "en": "When a Sigil Art other than the one in slot 3 is triggered, the Sigil Art in slot 3 [<link=\"7\"><u>Refund</u></link>]s 10% of its CD",
+      "zh": "除3号槽位符术外的其他符术触发时，3号槽位符术【<link=\"7\"><u>返还</u></link>】10%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13602,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52555_1",
+      "en": "When a Sigil Art other than the slot 4 Sigil Art triggers, the slot 4 Sigil Art [<link=\"7\"><u>Refund</u></link>]s 10% of its CD",
+      "zh": "除4号槽位符术外的其他符术触发时，4号槽位符术【<link=\"7\"><u>返还</u></link>】10%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13603,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52556_1",
+      "en": "When a Sigil Art other than the one in slot 5 triggers, the Sigil Art in slot 5 [<link=\"7\"><u>Refunds</u></link>] 10% of its CD",
+      "zh": "除5号槽位符术外的其他符术触发时，5号槽位符术【<link=\"7\"><u>返还</u></link>】10%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13604,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52661_1",
+      "en": "When a Sigil Art other than the one in slot X triggers, the slot X Sigil Art [<link=\"7\"><u>Refunds</u></link>] 10% of its CD (X=1/2/3/4/5)",
+      "zh": "除X号槽位符术外的其他符术触发时，X号槽位符术【<link=\"7\"><u>返还</u></link>】10%的冷却时间（X=1/2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13612,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1025",
+      "en": "Accumulate 400 [Yin-Yang] conversions on Sigil Arts",
+      "zh": "累计使符术转换400次【阴阳】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13613,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1028",
+      "en": "In a single run, deal a total of 100 million DMG with [Lightning Sigil]",
+      "zh": "单局游戏中使用【闪电符】累计造成1亿伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13614,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1039",
+      "en": "In a single run, stack a single buff Sigil Art over 200 stacks",
+      "zh": "单局游戏中，单个增益类符术的叠加层数超过200层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13615,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1042",
+      "en": "Have 7 Sigil Art slots in a single run",
+      "zh": "单局游戏中拥有7个符术槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13616,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52557|s9talisman_name_52253|s9talismansealpreset_desc_1001",
+      "en": "All Haste",
+      "zh": "全体加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13617,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52558",
+      "en": "Primary Arcana",
+      "zh": "主要秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13618,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52559",
+      "en": "Secondary Arcana",
+      "zh": "次要秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13619,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52560",
+      "en": "Magazine Arcana",
+      "zh": "弹夹秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13620,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52561",
+      "en": "Dash Arcana",
+      "zh": "冲刺秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13621,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52557_1",
+      "en": "[<link=\"6\"><u>Haste</u></link>] effect of all Sigil Arts +100%, and Obtain 2s of [<link=\"6\"><u>Haste</u></link>] when triggered",
+      "zh": "所有符术的【<link=\"6\"><u>加速</u></link>】效果增加100%，且触发时获得2秒【<link=\"6\"><u>加速</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13622,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52558_1",
+      "en": "When using the Primary Skill, all Sigil Arts gain <color=#7aca52>$ACCTime*0.01</color>s of [<link=\"6\"><u>Haste</u></link>] (Cooldown 5s)\\n<color=#7aca52>$Gallery([<link=\"6\"><u>Haste</u></link>] duration +10s for each copy of this [Cloud Script])</color>",
+      "zh": "使用主要技能时，所有符术获得<color=#7aca52>$ACCTime*0.01</color>秒【<link=\"6\"><u>加速</u></link>】（冷却时间5秒)\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】时长增加10秒)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13623,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52561_1",
+      "en": "When Dashing, all Sigil Arts gain <color=#7aca52>$Time*0.01</color>s of [<link=\"6\"><u>Haste</u></link>] (CD 1s)\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], [<link=\"6\"><u>Haste</u></link>] duration +2s)</color>",
+      "zh": "冲刺时所有符术获得<color=#7aca52>$Time*0.01</color>秒【<link=\"6\"><u>加速</u></link>】（冷却时间1秒）\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】时长增加2秒)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13624,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52562_1",
+      "en": "All Sigil Arts' CD -15%, an extra -0.1% per Sigil Art triggered (up to an extra -10%), Reset when switching stages",
+      "zh": "所有符术的冷却时间减少15%，每触发1次符术额外减少0.1%（最多额外减少10%），切换关卡时重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13639,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52563",
+      "en": "Slot Cooldown I",
+      "zh": "槽位冷却·一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13640,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52564",
+      "en": "Slot Cooldown II",
+      "zh": "槽位冷却·二",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13641,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52565",
+      "en": "Slot Cooldown III",
+      "zh": "槽位冷却·三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13642,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52566",
+      "en": "Slot Cooldown IV",
+      "zh": "槽位冷却·四",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13643,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52567",
+      "en": "Slot Cooldown V",
+      "zh": "槽位冷却·五",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13644,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52559_1",
+      "en": "When using the Secondary Skill, all Sigil Arts gain <color=#7aca52>$ACCTime*0.01</color>s of [<link=\"6\"><u>Haste</u></link>] (Cooldown 1s)\\n<color=#7aca52>$Gallery([<link=\"6\"><u>Haste</u></link>] duration +2s per copy of this [Cloud Script])</color>",
+      "zh": "使用次要技能时，所有符术获得<color=#7aca52>$ACCTime*0.01</color>秒【<link=\"6\"><u>加速</u></link>】（冷却时间1秒）\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】时长增加2秒)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13645,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52560_1",
+      "en": "Per 200% Magazine Ammo cost, all Sigil Arts gain <color=#7aca52>$Time*0.01</color>s of [<link=\"6\"><u>Haste</u></link>] (CD 1s)\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], [<link=\"6\"><u>Haste</u></link>] duration +2s)</color>",
+      "zh": "每消耗200%弹夹弹药，所有符术获得<color=#7aca52>$Time*0.01</color>秒【<link=\"6\"><u>加速</u></link>】（冷却时间1秒）\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】时长增加2秒)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13652,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15319|seasonsuit_intro_15235|seasonsuit_desc_15235_1",
+      "en": "+20% Lucky Shot Chance per weapon charge Level",
+      "zh": "武器蓄力等级每有1级，幸运一击几率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13653,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15320|seasonsuit_intro_15236|seasonsuit_desc_15236_1",
+      "en": "During [Ensemble], [Chord Strike] that costs [Chord] fires 1 additional wave of notes",
+      "zh": "【共奏】持续期间，消耗【弦】的【拨弦】会额外发射1波音符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13654,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15321|seasonsuit_intro_15237|seasonsuit_desc_15237_1",
+      "en": "During [Ensemble], DMG Resistance +20%, [Note Bubble] base DMG +60%",
+      "zh": "【共奏】持续期间，伤害抗性增加20%，【音符泡】的基础伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13655,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15322|state_desc_34063_1|seasonsuit_intro_15238|seasonsuit_desc_15238_1",
+      "en": "The doubled charge speed bonus provided by [Ensemble] can take effect outside of [Ensemble]",
+      "zh": "【共奏】所提供的蓄力速度加成翻倍效果可在非【共奏】期间生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13656,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15323|seasonsuit_intro_15239|seasonsuit_desc_15239_1",
+      "en": "Chance of generating a new [Note Bubble] when a [Note Bubble] disappears and its chance cap increased by 15%",
+      "zh": "【音符泡】消失时生成新【音符泡】的几率和几率上限增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13657,
+      "section": "NormalText",
+      "rawKey": "suit_item_15314_2|seasonsuit_item_15230_2",
+      "en": "Cloud Catcher (Level 3)",
+      "zh": "捉云妙手（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13658,
+      "section": "NormalText",
+      "rawKey": "suit_name_15314|seasonsuit_name_15230",
+      "en": "Overflowing Radiance",
+      "zh": "光华四溢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13659,
+      "section": "NormalText",
+      "rawKey": "suit_name_15319|seasonsuit_name_15235",
+      "en": "Lucky Fingers",
+      "zh": "好韵指法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13660,
+      "section": "NormalText",
+      "rawKey": "suit_name_15320|seasonsuit_name_15236",
+      "en": "Stacked Accent",
+      "zh": "叠弦重音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13661,
+      "section": "NormalText",
+      "rawKey": "suit_name_15321|seasonsuit_name_15237",
+      "en": "Qi Melody",
+      "zh": "御气成韵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13662,
+      "section": "NormalText",
+      "rawKey": "suit_name_15322|state_name_34063|seasonsuit_name_15238",
+      "en": "Taut Tuning",
+      "zh": "紧弦调律",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13663,
+      "section": "NormalText",
+      "rawKey": "suit_name_15323|seasonsuit_name_15239",
+      "en": "Bass Barrage",
+      "zh": "贝音连珠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13664,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52662",
+      "en": "Slot Cooldown X",
+      "zh": "槽位冷却·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13665,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52563_1",
+      "en": "Sigil Art in slot 1 CD -$ChangeColdTime*0.01%",
+      "zh": "1号槽位的符术冷却时间减少$ChangeColdTime*0.01%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13666,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52564_1",
+      "en": "Sigil Art in slot 2 CD -$ChangeColdTime*0.01%",
+      "zh": "2号槽位的符术冷却时间减少$ChangeColdTime*0.01%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13667,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52565_1",
+      "en": "Sigil Art in slot 3 CD -$ChangeColdTime*0.01%",
+      "zh": "3号槽位的符术冷却时间减少$ChangeColdTime*0.01%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13668,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52566_1",
+      "en": "Sigil Art in slot 4 CD -$ChangeColdTime*0.01%",
+      "zh": "4号槽位的符术冷却时间减少$ChangeColdTime*0.01%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13669,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52567_1",
+      "en": "Sigil Art in slot 5 CD -$ChangeColdTime*0.01%",
+      "zh": "5号槽位的符术冷却时间减少$ChangeColdTime*0.01%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13670,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52662_1",
+      "en": "Sigil Art in slot X CD -$ChangeColdTime*0.01% (X=1/2/3/4/5)",
+      "zh": "X号槽位的符术冷却时间减少$ChangeColdTime*0.01%（X=1/2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13672,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52545",
+      "en": "Seal Arcana",
+      "zh": "封印秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13682,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1068",
+      "en": "More Sigil Merchants will appear in the battlefield",
+      "zh": "战场内将出现更多的符术商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13692,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1020",
+      "en": "Accumulate 20000s of Sigil Art CD [Refunded]",
+      "zh": "累计【返还】20000秒的符术冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13693,
+      "section": "NormalText",
+      "rawKey": "s9carrytalisman_desc_1002|s9carrytalisman_desc_1007|s9carrytalisman_desc_1010|s9carrytalisman_desc_1016|s9carrytalisman_desc_1018|s9carrytalisman_desc_1019|s9carrytalisman_desc_1020|s9carrytalisman_desc_1033",
+      "en": "Defeat a certain number of enemies with this Sigil Art",
+      "zh": "使用该符术击败一定数量的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13694,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1090|s9good_desc_1091|s9good_desc_1092|s9good_desc_1093",
+      "en": "Randomly Obtain 1 from all Sigil Arts, can be purchased repeatedly",
+      "zh": "从所有符术中随机获得1个，可重复购买",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13695,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1045",
+      "en": "Bring in 25 Rare-quality Sigil Arts from outside the battlefield",
+      "zh": "使场外带入包含25个稀有品质的符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13701,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1009",
+      "en": "Obtain various Sigil Arts and Cloud Scripts during your adventure, and combine them wisely to build different buffs. Meanwhile, players must take on Special enemies.",
+      "zh": "冒险途中可获得各类符术与云箓，通过合理搭配构筑不同的增益能力。与此同时，玩家需要挑战特殊的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13702,
+      "section": "NormalText",
+      "rawKey": "s9carrytalisman_desc_1046|s9carrytalisman_desc_1050|s9carrytalisman_desc_1051|s9carrytalisman_desc_1083",
+      "en": "Carry this Sigil Art and discard it a certain number of times",
+      "zh": "携带该符术并销毁一定次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13703,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50242|devicecomp_desc_50242_1",
+      "en": "When Loong enters Flight, Hound gains an enhancement: each shot has a 20% chance to deal 2 extra hits of damage. For every 3 hits of damage Hound deals, Loong obtains 1 [Moon Radiance]",
+      "zh": "胧进入飞行时，碧霄获得强化：每次射击有20%的几率额外造成2次伤害。碧霄每造成3次伤害，胧获得1点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13704,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50243|devicecomp_desc_50243_1",
+      "en": "When Loong consumes [Moon Radiance], Matrix gains energy equal to 50% of the amount consumed. Per 1s of Flight, the barrier's Final DMG boost for allied projectiles +4%, Reset when Flight ends",
+      "zh": "胧消耗【月华】时，守矩获得消耗量50%的能量。每飞行1秒，屏障对友方投射物的最终伤害提升效果提高4%，飞行结束时重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13735,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_name_14619",
+      "en": "Swift Shade",
+      "zh": "疾影琉璃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13736,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_name_14620",
+      "en": "Evil Mist",
+      "zh": "唤煞烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13737,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_name_14621",
+      "en": "Morph Curse",
+      "zh": "变形诅咒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13738,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_name_14622",
+      "en": "Elemental Grimoire",
+      "zh": "元素邪典",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13739,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_name_14623",
+      "en": "Frostbound Bolt",
+      "zh": "寒甲幽雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13740,
+      "section": "NormalText",
+      "rawKey": "s9monstertalisman_name_14624",
+      "en": "Frozen Tomb",
+      "zh": "冰封陵墓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13741,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_desc_52801",
+      "en": "Evil Enhancement: Mystic Stele trigger time reduced by {0}%",
+      "zh": "邪气强化：玄碑的触发时间减少{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13742,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_desc_52802",
+      "en": "Bizarre Armor: {0}% of Mystic Stele's max HP is converted into double the Armor",
+      "zh": "怪异护甲：玄碑生命上限的{0}%将转化为双倍的护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13743,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_desc_52803",
+      "en": "Undead Legion: While the Mystic Stele exists, Monsters within {0} m of it have a minimum HP of 1",
+      "zh": "不死军团：玄碑存在时，其{0}米范围内怪物的最低生命值为1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13744,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_desc_52804",
+      "en": "Comeback: the Mystic Stele restores {1}% of Total HP within {0}s after moving",
+      "zh": "卷土重来：玄碑会在移动后的{0}秒内恢复{1}%的生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13745,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_desc_52805",
+      "en": "Cowardly Bully: Immune to DMG from beyond 16m for {0}s after the Mystic Stele appears",
+      "zh": "欺远怕近：玄碑出现后{0}秒内将免疫16米外的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13746,
+      "section": "NormalText",
+      "rawKey": "s9monsterseal_desc_52806",
+      "en": "Giant Hex: Mystic Stele's Total HP and size increased by {0}%, effect range increased by {1}%",
+      "zh": "巨化邪法：玄碑的生命总值和体型增加{0}%，作用范围增加{1}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13763,
+      "section": "NormalText",
+      "rawKey": "suit_item_15316_2|seasonsuit_item_15232_2",
+      "en": "Moonshadow Raiment (Lv. 3)",
+      "zh": "月影霓裳（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13796,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1034",
+      "en": "<color=#6BDCDC>Season Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>赛季符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13797,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1035",
+      "en": "<color=#B56EEA>Season Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>赛季符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13798,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1036",
+      "en": "<color=#E4A747>Season Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>赛季符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13799,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1037",
+      "en": "<color=#6BDCDC>General Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>通用符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13800,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1038",
+      "en": "<color=#B56EEA>General Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>通用符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13801,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1039",
+      "en": "<color=#E4A747>General Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>通用符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13802,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1041",
+      "en": "Season Cloud Script Pack",
+      "zh": "赛季云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13803,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1042",
+      "en": "Yin-Yang Cloud Script Pack",
+      "zh": "阴阳云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13804,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1043",
+      "en": "Freeze Cloud Script Pack",
+      "zh": "冻结云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13805,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1044",
+      "en": "Fury Cloud Script Pack",
+      "zh": "愤怒云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13806,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1045",
+      "en": "Spell Cloud Script Pack",
+      "zh": "法术云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13807,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1046",
+      "en": "Boon Cloud Script Pack",
+      "zh": "增益云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13808,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1047",
+      "en": "General Cloud Script Pack",
+      "zh": "通用云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13809,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1048",
+      "en": "Random Cloud Script Pack",
+      "zh": "随机云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13810,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1051",
+      "en": "<color=#6BDCDC>Spell Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>法术符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13811,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1052",
+      "en": "<color=#B56EEA>Spell Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>法术符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13812,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1053",
+      "en": "<color=#E4A747>Spell Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>法术符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13813,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1054",
+      "en": "<color=#6BDCDC>Weapon Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>武器符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13814,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1055",
+      "en": "<color=#B56EEA>Weapon Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>武器符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13815,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1056",
+      "en": "<color=#E4A747>Weapon Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>武器符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13816,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1057",
+      "en": "<color=#6BDCDC>Primary Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>主要符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13817,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1058",
+      "en": "<color=#B56EEA>Primary Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>主要符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13818,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1059",
+      "en": "<color=#E4A747>Primary Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>主要符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13819,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1060",
+      "en": "<color=#6BDCDC>Secondary Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>次要符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13820,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1061",
+      "en": "<color=#B56EEA>Secondary Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>次要符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13821,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1062",
+      "en": "<color=#E4A747>Secondary Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>次要符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13822,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1063",
+      "en": "<color=#6BDCDC>Fury Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>愤怒符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13823,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1064",
+      "en": "<color=#B56EEA>Fury Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>愤怒符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13824,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1065",
+      "en": "<color=#E4A747>Fury Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>愤怒符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13825,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1066",
+      "en": "<color=#6BDCDC>Yin-Yang Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>阴阳符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13826,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1067",
+      "en": "<color=#B56EEA>Yin-Yang Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>阴阳符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13827,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1068",
+      "en": "<color=#E4A747>Yin-Yang Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>阴阳符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13828,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1069",
+      "en": "<color=#6BDCDC>Freeze Sigil Art Pack</color>",
+      "zh": "<color=#6BDCDC>冻结符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13829,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1070",
+      "en": "<color=#B56EEA>Freeze Sigil Art Pack</color>",
+      "zh": "<color=#B56EEA>冻结符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13830,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1071",
+      "en": "<color=#E4A747>Freeze Sigil Art Pack</color>",
+      "zh": "<color=#E4A747>冻结符术包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13831,
+      "section": "NormalText",
+      "rawKey": "s9good_name_1090|s9good_name_1091|s9good_name_1092|s9good_name_1093",
+      "en": "Random Sigil Art Pack",
+      "zh": "随机符术包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13836,
+      "section": "NormalText",
+      "rawKey": "s9talisman_herodesc_52202_1_1|s9talisman_herodesc_52202_2_1|s9talisman_herodesc_52202_3_1",
+      "en": "With Cloud Script [Spell Expansion]: each time another [Spell] Sigil Art triggers, immediately trigger 1 [Lightning] dealing 50% Final DMG",
+      "zh": "持有云箓【法术拓展】：其他【法术】符术每触发1次，立刻触发1道造成50%最终伤害的【闪电】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13837,
+      "section": "NormalText",
+      "rawKey": "s9talisman_herodesc_52207_1_1|s9talisman_herodesc_52207_2_1|s9talisman_herodesc_52207_3_1",
+      "en": "With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, immediately trigger 1 [Shock Ring] with halved range dealing 50% Final DMG",
+      "zh": "持有云箓【法术拓展】：其他符术每触发1次，立刻触发1道范围减半、造成50%最终伤害的【冲击之环】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13838,
+      "section": "NormalText",
+      "rawKey": "s9talisman_herodesc_52210_1_1|s9talisman_herodesc_52210_2_1|s9talisman_herodesc_52210_3_1",
+      "en": "With Cloud Script [Spell Expansion]: [Corrosive Spike] instead fires 60% of the current count. Each time another [Spell] Sigil Art triggers, generate 1 [Corrosive Spike]",
+      "zh": "持有云箓【法术拓展】：【腐蚀尖刺】改为发射当前计数的60%。其他【法术】符术每触发1次，生成1枚【腐蚀尖刺】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13839,
+      "section": "NormalText",
+      "rawKey": "s9talisman_herodesc_52216_1_1|s9talisman_herodesc_52216_2_1|s9talisman_herodesc_52216_3_1",
+      "en": "With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Meteor Sigil] activation additionally summons 1 meteor dealing 50% Final DMG (up to 10)",
+      "zh": "持有云箓【法术拓展】：其他符术每触发1次，下次【流星符】生效时额外召唤1颗造成50%最终伤害的流星（最多10颗）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13840,
+      "section": "NormalText",
+      "rawKey": "s9talisman_herodesc_52219_1_1|s9talisman_herodesc_52219_2_1|s9talisman_herodesc_52219_3_1",
+      "en": "With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Bullet Rain Sigil] activation's projectile count +30% (up to 300%)",
+      "zh": "持有云箓【法术拓展】：其他符术每触发1次，下次【弹雨符】生效时的弹道数量增加30%（最多300%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13841,
+      "section": "NormalText",
+      "rawKey": "s9talisman_herodesc_52220_1_1|s9talisman_herodesc_52220_2_1|s9talisman_herodesc_52220_3_1",
+      "en": "With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Spirit Sigil] activation's projectile count +30% (up to 300%)",
+      "zh": "持有云箓【法术拓展】：其他符术每触发1次，下次【灵璇符】生效时的弹道数量增加30%（最多300%）",
+      "wrapFont": true
+    }
+  ]
+}

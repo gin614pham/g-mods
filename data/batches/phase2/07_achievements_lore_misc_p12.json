@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p12",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 10205,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1227",
+      "en": "Wild Rite",
+      "zh": "荒野祭仪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10206,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1225",
+      "en": "With Yoyo, summon 10,000 Leaf Spirit in total",
+      "zh": "使用呦呦，累计召唤出10000只木灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10207,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1227",
+      "en": "Obtain Yoyo's exclusive level frame.",
+      "zh": "获得呦呦的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10292,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1333",
+      "en": "Spirit Summon",
+      "zh": "木灵召唤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10293,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1329",
+      "en": "When Vigour ≥60, can Cost All Vigour to enter [Fist Stance] and restore All HP. In [Fist Stance]: immune to control, can cast [Strikes]. Can manually exit [Fist Stance], Cost all Vigour and restore All HP",
+      "zh": "气元不低于60点时，可消耗全部气元，进入【拳法姿态】并回复全部生命值。【拳法姿态】下免疫控制且可施放【招式】。可主动退出【拳法姿态】，消耗所有气元并回复全部生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10294,
+      "section": "NormalText",
+      "rawKey": "careerpf_briefdesc_1329",
+      "en": "When Vigour ≥60, <color=#E0C480>can expend all Vigour to enter [Fist Stance]</color> and use [Strikes]. Activate again to manually exit [Fist Stance].",
+      "zh": "气元不低于60点时，<color=#E0C480>可消耗全部气元进入【拳法姿态】</color>，并能使用特殊【招式】。可主动退出【拳法姿态】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10309,
+      "section": "NormalText",
+      "rawKey": "throw_name_1436",
+      "en": "Verdant Orb",
+      "zh": "森源法球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10310,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1434",
+      "en": "Cast a spell seal, explodes immediately upon hitting an enemy, dealing 600 normal DMG to enemies within 3 meters, <color=#E0C480>and applies [Shadowbind] to the first enemy hit</color>, lasts 4s. When Vigour is not less than 120, [Cloudbind Seal] is Enhanced",
+      "zh": "施放一道术诀，命中敌人时立即爆炸，对周围3米范围内的敌人造成600点普通伤害，<color=#E0C480>并对命中的首位敌人施加【缚影印】</color>，持续4秒。气元不低于120时，【锁云诀】得到强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10311,
+      "section": "NormalText",
+      "rawKey": "throw_briefdesc_1434",
+      "en": "Cast a spell seal, causes an area Explosion, <color=#E0C480>applies [Shadowbind] to the first enemy hit.</color> Enhanced when Vigour is not less than 120",
+      "zh": "施放术诀，造成范围爆炸，<color=#E0C480>对命中的首位敌人施加【缚影印】。</color>气元不低于120时得到强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10353,
+      "section": "NormalText",
+      "rawKey": "frame_name_1024|achievement_name_1226",
+      "en": "Unrivaled Wrath",
+      "zh": "怒意无双",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10354,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1023",
+      "en": "With Yoyo, trigger max stacks of [Parasite] 2000 times in a single run",
+      "zh": "使用呦呦，单局内触发2000次满层的【寄生】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10363,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1524|unlock_unlockdesc_1525|unlock_unlockdesc_1526|unlock_unlockdesc_1527",
+      "en": "[Echoes from Primal Grove] Exclusive Weapon",
+      "zh": "【古木灵歌】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10364,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16102",
+      "en": "Use Cang Jue to clear [Spiritual Assault] once",
+      "zh": "使用苍玦通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10365,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16103",
+      "en": "Use Cang Jue in [Spiritual Assault] to cast [Cloudbind Seal] or [Advanced Strike] 100 times total",
+      "zh": "使用苍玦在【灵界狂潮】中累计释放100次【锁云诀】或【进阶式】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10367,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1303109|levelconfig_name_1303110|levelconfig_name_1303111|levelconfig_name_1303112|levelconfig_name_1303113|levelconfig_name_1303114|levelconfig_name_1303115|levelconfig_name_1303116",
+      "en": "Twilight Grove-Stage 3",
+      "zh": "暮汐林屿-第三关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10368,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1302110|levelconfig_name_1302111|levelconfig_name_1302112|levelconfig_name_1302113|levelconfig_name_1302114|levelconfig_name_1302115|levelconfig_name_1302116|levelconfig_name_1302117|levelconfig_name_1302163",
+      "en": "Twilight Grove-Stage 2",
+      "zh": "暮汐林屿-第二关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10564,
+      "section": "NormalText",
+      "rawKey": "standbyaction_name_10006|hallgoods_name_1046",
+      "en": "Fortune's Blessing",
+      "zh": "天降鸿运",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10572,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16104",
+      "en": "Clear [Spiritual Assault] once as [Yoyo].",
+      "zh": "使用呦呦通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10573,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16105",
+      "en": "In [Spiritual Assault], use Yoyo to cast Verdant Orb or Spirit Summon a total of 100 times",
+      "zh": "使用呦呦在【灵界狂潮】中累计释放100次森源法球或木灵召唤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10702,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1095",
+      "en": "Love",
+      "zh": "比心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10703,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1098",
+      "en": "Confused",
+      "zh": "问号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10704,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1099",
+      "en": "Scorn",
+      "zh": "不屑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10705,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1100",
+      "en": "Surprise",
+      "zh": "吃惊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10706,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1101",
+      "en": "Question",
+      "zh": "疑问",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10707,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1102",
+      "en": "Joy",
+      "zh": "愉悦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10708,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1103",
+      "en": "Please",
+      "zh": "拜托",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10709,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1104|state_name_45055|state_name_45056|state_name_39941|commontag_name_1015",
+      "en": "Fury",
+      "zh": "愤怒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10710,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1105",
+      "en": "Fear",
+      "zh": "惊恐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10711,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1106",
+      "en": "Like",
+      "zh": "喜欢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10733,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1142",
+      "en": "Drag to Equip",
+      "zh": "拖拽装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10734,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1143",
+      "en": "Spray",
+      "zh": "喷漆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10761,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1159",
+      "en": "1159",
+      "zh": "1159",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10762,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1159",
+      "en": "Shadow Gale Breath",
+      "zh": "幽岚生息！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10763,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1159",
+      "en": "Shadow Gale Breath",
+      "zh": "幽岚生息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10766,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1159",
+      "en": "Every 3.5s, Corrupted Monster summons a Corrupted [Shadow Gale]. For every 4% of its own Total HP, restores 1% Total HP to non-Corrupted Monsters inside the Corrupted [Shadow Gale]",
+      "zh": "每3.5秒，异化怪会召唤异化【幽岚】，自身每有4%的生命总值，为异化【幽岚】内的非异化怪回复1%生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10767,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1027|commonnotify_desc_1341",
+      "en": "Lightning Blade",
+      "zh": "雷刃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10771,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1340",
+      "en": "Loong takes Flight through the sky for 20s.<br><br>During Flight, [Moonburst] can be cast: consumes 50 [Moon Radiance], charges for 0.75s, then deals 1200 normal DMG to all enemies within 6m of the impact point",
+      "zh": "胧驭空飞行，持续20秒。<br><br>飞行期间可施放【月华炮】：消耗50点【月华】，蓄力0.75秒后施放，对命中处6米范围内的所有敌人造成1200点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10780,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10012|hallgoods_name_1070",
+      "en": "Rainbow Candy",
+      "zh": "幻彩糖果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10781,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10013|hallgoods_name_1071",
+      "en": "Eye of Horus",
+      "zh": "荷鲁斯之眼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10782,
+      "section": "NormalText",
+      "rawKey": "standbyaction_unlock_10006|standbyaction_desc_10006",
+      "en": "Rewards for Season 6. Seasonal Store Purchase",
+      "zh": "第六赛季奖励。赛季商店购买",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10783,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1107|hallgoods_name_1065",
+      "en": "Fortune",
+      "zh": "发财",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10784,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1108|hallgoods_name_1066",
+      "en": "Power",
+      "zh": "给力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10785,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1110|hallgoods_name_1073",
+      "en": "Defeated",
+      "zh": "败北了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10786,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1111|hallgoods_name_1074",
+      "en": "Treasure Here",
+      "zh": "这有宝藏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10787,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1112|hallgoods_name_1075",
+      "en": "Monsters Appear",
+      "zh": "怪出没",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10788,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1113|hallgoods_name_1076",
+      "en": "Cheers",
+      "zh": "干杯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10789,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1114|hallgoods_name_1077",
+      "en": "Bomb",
+      "zh": "炸弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10790,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1115|hallgoods_name_1078",
+      "en": "Clown Nose",
+      "zh": "小丑鼻子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10791,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1116|hallgoods_name_1079",
+      "en": "No",
+      "zh": "no",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10792,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1117|hallgoods_name_1080",
+      "en": "Lucky Burst",
+      "zh": "爆金币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10793,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1118|hallgoods_name_1081",
+      "en": "God of Wealth Arrives",
+      "zh": "财神到",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10794,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1119|hallgoods_name_1082",
+      "en": "Spring Festival Couplets",
+      "zh": "春联",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10795,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1120|hallgoods_name_1083",
+      "en": "Set Off Fireworks",
+      "zh": "放烟花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10796,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1121|hallgoods_name_1084",
+      "en": "Fortune Arrives",
+      "zh": "福到了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10797,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1122|hallgoods_name_1085",
+      "en": "Hand Over the Red Envelope",
+      "zh": "红包拿来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10798,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1123|hallgoods_name_1086",
+      "en": "Red Envelope Rain",
+      "zh": "红包雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10799,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1124|hallgoods_name_1087",
+      "en": "Fortune Cat",
+      "zh": "招财猫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10804,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1145",
+      "en": "Lock/Unlock",
+      "zh": "锁定/解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10809,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1161",
+      "en": "1161",
+      "zh": "1161",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10810,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1162",
+      "en": "1162",
+      "zh": "1162",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10811,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1161",
+      "en": "1161",
+      "zh": "1161",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10812,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1162",
+      "en": "1162",
+      "zh": "1162",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10813,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1160",
+      "en": "Lightning Blade Storm",
+      "zh": "雷刃风暴！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10814,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1161",
+      "en": "Sky-Burning Meteor",
+      "zh": "焚宇流星！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10815,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1162",
+      "en": "Mystic Rune Genesis",
+      "zh": "玄符化生！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10816,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1160",
+      "en": "Lightning Blade Storm",
+      "zh": "雷刃风暴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10817,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1161",
+      "en": "Sky-Burning Meteor",
+      "zh": "焚宇流星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10818,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1162",
+      "en": "Mystic Rune Genesis",
+      "zh": "玄符化生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10819,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1160",
+      "en": "Every 3.5s, Corrupted Monster launches a [Lightning Blade] to attack the player",
+      "zh": "每3.5秒，异化怪会发射【雷刃】攻击玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10820,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1161",
+      "en": "Every 4s, Corrupted Monster summons a [Meteor] to attack the player",
+      "zh": "每4秒，异化怪会召唤【流星】攻击玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10821,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1162",
+      "en": "Periodically, aberrant monsters summon 1 {$monster}. The more aberrant monsters on field, the longer the summon interval",
+      "zh": "每隔一段时间，异化怪会召唤1个{$monster}，场上异化怪越多，召唤间隔越长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10911,
+      "section": "NormalText",
+      "rawKey": "model_desc_2134",
+      "en": "Lure it to collide with cover to weaken it quickly. Corrosion DMG is more effective at breaking their Armor.",
+      "zh": "引导其撞击掩体可以快速削弱它。腐蚀伤害能更为有效地击碎它们的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10912,
+      "section": "NormalText",
+      "rawKey": "model_desc_3134",
+      "en": "Lure it to collide with cover to temporarily weaken it, deal damage quickly during its vulnerable state. Corrosion DMG is more effective at breaking their Armor.",
+      "zh": "引导其撞击掩体可以暂时削弱它，趁其虚弱间隙尽快输出。腐蚀伤害能更为有效地击碎它们的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10913,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_4019|monstergallery_name_3134",
+      "en": "Elite Shadowfire Swordguard",
+      "zh": "魔化 精英幽焰剑卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10914,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2091",
+      "en": "Heavily armored terracotta warriors once guarded gates alongside Spearman. Awakened by demonic aura, they retain combat skills and unleash rapid deceptive attacks.",
+      "zh": "身披重甲的持枪兵俑，曾与右矛兵共同执行门前值守的任务。被妖气唤醒后，仍旧熟谙曾经的武技，擅长以诡谲的枪法对敌人造成连续打击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10915,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2134",
+      "en": "Heavy-armored guards with greatshields and swords. Awakened by demonic aura, they forget complex tactics—only retaining fearless smash instinct: smashing obstacles with shields before delivering lethal sword strikes.",
+      "zh": "身披重甲、手持大盾与长剑的侍卫，被妖气唤醒后遗忘了所有复杂战术，仅剩下悍不畏死的冲锋本能——用坚盾撞开路径上的一切阻碍，再以利剑给予致命一击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10916,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2225",
+      "en": "Wandering dungeon mechanisms wield saltpeter weapons. Corrupted by demonic aura, they patrol instinctively and launch fearless suicide explosions at any living target in sight.",
+      "zh": "游荡在地宫中的奇巧机关，以硝石作为武器，被妖气侵蚀后仍凭借本能在地宫内巡视，会对视野内的一切活物发起悍不畏死的自爆式袭击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10917,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3134",
+      "en": "Guard most obsessed in life. Severely corrupted by demonic energy, his protective conviction now burns as destructive zeal, unleashing formidable combat power.",
+      "zh": "生前执念最深的侍卫，其身躯受到了妖气的严重侵蚀，原有的守护信念化作毁灭狂热熊熊燃烧，使其爆发出强大的战斗力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10926,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1028|commonnotify_desc_1340",
+      "en": "Shadow Gale",
+      "zh": "幽岚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10927,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1030",
+      "en": "Gale",
+      "zh": "岚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10928,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1147",
+      "en": "Cancel Enhancement",
+      "zh": "取消强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10929,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1148",
+      "en": "Rune Stone Merchant",
+      "zh": "访问符石商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10932,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1159",
+      "en": "1159",
+      "zh": "1159",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10933,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1160",
+      "en": "1160",
+      "zh": "1160",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10934,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1160",
+      "en": "1160",
+      "zh": "1160",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11306,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1103167|levelconfig_name_1103168|levelconfig_name_1103170|levelconfig_name_1103171|levelconfig_name_1103172|levelconfig_name_1103173|levelconfig_name_1103174|levelconfig_name_1103175|levelconfig_name_1103176",
+      "en": "Silent Crypt-Stage 3",
+      "zh": "幽寂古陵-第三关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11307,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1105109|levelconfig_name_1105110|levelconfig_name_1105111|levelconfig_name_1105112|levelconfig_name_1105113|levelconfig_name_1105114|levelconfig_name_1105115|levelconfig_name_1105116|levelconfig_name_1105117|levelconfig_name_1105118",
+      "en": "Silent Crypt-Stage 4",
+      "zh": "幽寂古陵-第四关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11308,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1163",
+      "en": "Elite Shadowflame Swordguard has appeared!",
+      "zh": "精英幽焰剑卫出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11309,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1163",
+      "en": "Elite Shadowflame Swordguard has appeared!",
+      "zh": "精英幽焰剑卫出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11330,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1267",
+      "en": "Defeat [Pikeman] 5 times within 5 meters of self",
+      "zh": "击败自身5米范围内的【魔化 左枪兵】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11331,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1268",
+      "en": "Critically defeat [Shadowflame Swordguard] 5 times",
+      "zh": "暴击击败【魔化 幽焰剑卫】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11391,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1149",
+      "en": "Visit Soul Pendant Merchant",
+      "zh": "访问魂坠商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11392,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6101",
+      "en": "Magnet Loot (Hold)",
+      "zh": "吸附掉落物（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11504,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1150",
+      "en": "Pick up and equip(long press)",
+      "zh": "拾取并装配（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11549,
+      "section": "NormalText",
+      "rawKey": "careerpf_briefdesc_1340",
+      "en": "Loong takes Flight through the skies. During Flight, [Moonburst] can be cast—after charging, it consumes [Moon Radiance] and deals area damage",
+      "zh": "胧驭空飞行，期间可施放【月华炮】，蓄力后消耗【月华】并造成范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11871,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1164",
+      "en": "1164",
+      "zh": "1164",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11872,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1165",
+      "en": "1165",
+      "zh": "1165",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11873,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1166",
+      "en": "1166",
+      "zh": "1166",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11874,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1167",
+      "en": "1167",
+      "zh": "1167",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11875,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1164",
+      "en": "1164",
+      "zh": "1164",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11876,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1165",
+      "en": "1165",
+      "zh": "1165",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11877,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1166",
+      "en": "1166",
+      "zh": "1166",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11878,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1167",
+      "en": "1167",
+      "zh": "1167",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11879,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1164",
+      "en": "Wind God Blessing",
+      "zh": "风神祝福！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11880,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1165",
+      "en": "Demon King Blessing",
+      "zh": "妖王祝福！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11881,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1166",
+      "en": "Lu Wu’s Blessing",
+      "zh": "陆吾祝福！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11882,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1167",
+      "en": "Gluttony Blessing",
+      "zh": "吞天祝福！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11883,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1164",
+      "en": "Wind God Blessing",
+      "zh": "风神祝福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11884,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1165",
+      "en": "Demon King Blessing",
+      "zh": "妖王祝福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11885,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1166",
+      "en": "LU WU's Blessing",
+      "zh": "陆吾祝福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11886,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1167",
+      "en": "Gluttony Blessing",
+      "zh": "吞天祝福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11887,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1164",
+      "en": "Blessed Monsters will summon 2 tornadoes around themselves. For every 25% Total HP lost, an additional tornado is summoned (up to 5)",
+      "zh": "获得祝福的怪物将召唤2道环绕自身的龙卷，其每失去25%生命总值将额外召唤1道（最多5道）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11888,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1165",
+      "en": "Blessed Monsters fire 3 orbs every 3 seconds that explode upon landing or hitting the player. For every 15% Total HP lost, an additional orb is fired",
+      "zh": "获得祝福的怪物每3秒施放3颗法球，落地或接触玩家时爆炸，其每失去15%生命总值将额外施放1颗法球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11889,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1166",
+      "en": "Blessed Monsters take 60% of DMG dealt to other Monsters within 20 meters. When defeated, gain Ashen Blood equal to 100% of Max HP. Ashen Blood depletes by 10% per second",
+      "zh": "获得祝福的怪物会替20米范围内的其他怪物承受60%的伤害，被击败时，其获得等同于生命上限100%的灰烬血条，灰烬血条每秒损失10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11890,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1167",
+      "en": "Blessed Monsters bombard the nearby area every 4 seconds. The lower their Total HP, the shorter the bombard interval",
+      "zh": "获得祝福的怪物每4秒对附近区域进行轰炸，其生命总值越低，轰炸间隔越短",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11893,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1138",
+      "en": "Exiting this interface will cause you to lose the current gem",
+      "zh": "退出该界面后将失去当前的宝石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11896,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5564",
+      "en": "Soul Sand",
+      "zh": "魂砂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11926,
+      "section": "NormalText",
+      "rawKey": "model_desc_2135",
+      "en": "Keep your distance and attack its head weakness. Control skills can help you escape danger, so seize the opportunity to deal damage during its Attack Interval.",
+      "zh": "保持距离，攻击它的头部弱点。控制类技能可以帮你脱离险境，在它的攻击间隔抓紧输出。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11927,
+      "section": "NormalText",
+      "rawKey": "model_desc_2386|model_desc_4273",
+      "en": "The Bird Knight, possessing both flight and firepower capabilities, is difficult to deal with. Prioritizing eliminating one part can significantly weaken its strength.",
+      "zh": "兼具飞行和火力杀伤能力的飞鸟骑士难以应对，优先解决它的一部分可以大幅削弱它的实力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11928,
+      "section": "NormalText",
+      "rawKey": "model_desc_2387",
+      "en": "Move promptly or find cover, and attack its head weakness.",
+      "zh": "及时移动或寻找掩体，攻击它的头部弱点。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11929,
+      "section": "NormalText",
+      "rawKey": "model_desc_2403",
+      "en": "Dodge its Shell bombing and destroy it as soon as possible to prevent it from continuously reinforcing troops and applying Enhancements.",
+      "zh": "注意躲避它的炮击轰炸，尽快将其击毁，以避免它源源不断地补充兵力并施加强化。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11930,
+      "section": "NormalText",
+      "rawKey": "model_desc_3386",
+      "en": "Keep a certain distance and reserve enough firepower to ensure you can quickly focus fire and kill it when the snowfield bird lands.",
+      "zh": "保持一定的距离并留足火力，确保能在雪地飞鸟落地时快速集火击杀。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11931,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2135",
+      "en": "A snowfield macaque that has mastered advanced Battle Skills. Its agile physique gives opponents endless headaches.",
+      "zh": "掌握进阶战斗技巧的雪地猕猴，灵活的身段令对手头疼不已。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11932,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2403",
+      "en": "Unlike the Flying Saucer's aircraft. In addition to powerful aerial firepower, it can directly drop other Monsters into the Battle and Enhance them.",
+      "zh": "不同于贯月仓的飞行器。除了强大的空中火力，它还能将其他怪物直接投入战场并施以强化。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11933,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1143|hallgoods_name_1088",
+      "en": "Hello",
+      "zh": "你好",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11934,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1144|hallgoods_name_1089",
+      "en": "Burned Out",
+      "zh": "燃尽了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11935,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1154|hallgoods_name_1096",
+      "en": "Explosive Barrel (Fire)",
+      "zh": "爆桶（火）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11936,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1155|hallgoods_name_1097",
+      "en": "Explosive Barrel (Lightning)",
+      "zh": "爆桶（雷）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11937,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1156|hallgoods_name_1098",
+      "en": "Explosive Barrel (Corrosion)",
+      "zh": "爆桶（毒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11938,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1158|hallgoods_name_1100",
+      "en": "Portal",
+      "zh": "传送门",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11939,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1159|hallgoods_name_1101",
+      "en": "Trap",
+      "zh": "陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11940,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1160|hallgoods_name_1102",
+      "en": "Aim",
+      "zh": "瞄准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11953,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1113",
+      "en": "Press U to attract unreachable drops to you",
+      "zh": "对着拿不到的掉落物按下U键，可以将它们吸附到身前。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11954,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1139|relic_name_15904|suit_item_15326_1",
+      "en": "Wondrous Chest",
+      "zh": "如意宝匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11955,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1139",
+      "en": "You will lose the selection opportunity after exiting",
+      "zh": "退出后将失去选择机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11965,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10014",
+      "en": "Maelstrom",
+      "zh": "归墟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12002,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10015|hallgoods_name_1094",
+      "en": "Butterfly Dream",
+      "zh": "琉璃蝶梦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12003,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10016",
+      "en": "Thorn Potion",
+      "zh": "荆棘魔药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12004,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10017|hallgoods_name_1093",
+      "en": "Abyssal Dragon",
+      "zh": "渊星魔龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12005,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2386",
+      "en": "The Yellow-Brow Gunner, yearning for aerial bombing, has paired up with a snowfield bird to form another duo on the snowy mountain. Even if one falls, the other can continue fighting.",
+      "zh": "向往飞行轰炸的黄眉炮手与雪地飞鸟成为了雪山的另一对搭档，即使一方倒下了，另一方也能继续战斗。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12006,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2387",
+      "en": "The Yellow-Brow Gunner wields a strange weapon capable of firing large-scale lethal Shells. Compared to the Mutant Penguin, it is better at causing trouble with Fire Coverage.",
+      "zh": "黄眉炮手持有一把能发射大范围杀伤性炮弹的怪异武器，相较于黄眉枪手，它更擅长以火力覆盖制造麻烦。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12007,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3386",
+      "en": "A Yellow-Brow Gunner who has tamed a ferocious snowfield bird. Once the Yellow-Brow Gunner's restraint is lost, the snowfield bird will become incredibly violent.",
+      "zh": "驯服了凶猛雪地飞鸟的黄眉炮手。一旦失去了黄眉炮手的约束，雪地飞鸟将会变得无比狂暴。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12021,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1402109|levelconfig_name_1402110|levelconfig_name_1402111|levelconfig_name_1402112|levelconfig_name_1402113|levelconfig_name_1402114|levelconfig_name_1402115|levelconfig_name_1402116",
+      "en": "Crystal Vale-Stage 2",
+      "zh": "暮雪晶谷-第二关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12022,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1401108|levelconfig_name_1401109|levelconfig_name_1401110|levelconfig_name_1401111|levelconfig_name_1401112|levelconfig_name_1401113|levelconfig_name_1401114|levelconfig_name_1401115|levelconfig_name_1401116",
+      "en": "Crystal Vale-Stage 1",
+      "zh": "暮雪晶谷-第一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12056,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1145|s8thirditem_name_1001|hallgoods_name_1103",
+      "en": "LU WU Shield",
+      "zh": "陆吾护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12057,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1147|s8thirditem_name_1002|s8thirditem_name_1050|hallgoods_name_1105",
+      "en": "WIND GOD Tornado",
+      "zh": "风神龙卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12058,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1149|s8thirditem_name_1005|s8thirditem_name_1051|hallgoods_name_1107",
+      "en": "GLUTTONY'S Devour",
+      "zh": "吞天之噬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12269,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1102",
+      "en": "Defeat [Shadowfire Swordguard] 15 times",
+      "zh": "击败【魔化 幽焰剑卫】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12270,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1103",
+      "en": "Defeat [Elite Shadowfire Swordguard] 3 times",
+      "zh": "击败【魔化 精英幽焰剑卫】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12271,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1104",
+      "en": "Defeat [Pikeman] 15 times",
+      "zh": "击败【魔化 左枪兵】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12272,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1105",
+      "en": "Defeat [Shellazer] 5 times",
+      "zh": "击败【鳌灼】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12273,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1106",
+      "en": "Defeat [LU WU] 5 times",
+      "zh": "击败【陆吾】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12274,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1107",
+      "en": "Defeat [Saltpeter Bat] 50 times",
+      "zh": "击败【魔化 硝石飞蝠】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12275,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1108",
+      "en": "Defeat [Bird Knight] 3 times",
+      "zh": "击败【飞鸟骑士】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12276,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1109",
+      "en": "Defeat [Bomber] 10 times with Elemental Damage",
+      "zh": "使用元素伤害击败【魔化 硝石勇士】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12294,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6103",
+      "en": "Click a Soul Jade to lock it, its slot will not be selected",
+      "zh": "点击魂玉将其锁定，其槽位不会被选中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12295,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1110",
+      "en": "Defeat [Crab Vanguard] 3 times",
+      "zh": "击败【蟹先锋】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12376,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1152",
+      "en": "Do not trade with them for now (hold)",
+      "zh": "暂不与其交易（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12377,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1153",
+      "en": "Request",
+      "zh": "索要",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12378,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1114",
+      "en": "If you encounter any issues, you can report them to customer service via the in-game Feedback option",
+      "zh": "遇到异常时，可以使用游戏内反馈渠道向客服反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12427,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1154",
+      "en": "Gift",
+      "zh": "赠予",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12428,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5567",
+      "en": "Cloud Script Pick 1 of 3 (Normal)",
+      "zh": "云箓三选一（普通）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12479,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1155",
+      "en": "Interact",
+      "zh": "交互",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12480,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1140",
+      "en": "Enabling this will modify the voice timbre when the player speaks. Enable voice changer?",
+      "zh": "开启后将修改玩家发言时的语音音色。是否开启变声？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12558,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1091",
+      "en": "No Big Deal",
+      "zh": "问题不大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12559,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1092",
+      "en": "Looking Great",
+      "zh": "我最靓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12606,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1156",
+      "en": "Reinforcement Slot",
+      "zh": "强化槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12607,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1157",
+      "en": "Chase Zhulong",
+      "zh": "追击烛龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12608,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1141",
+      "en": "Choose 1 of 3 Inscriptions",
+      "zh": "云箓三选一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12609,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1141",
+      "en": "Exiting will forfeit this chance to obtain a Cloud Script",
+      "zh": "退出后将失去本次获得云箓的机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12610,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1228",
+      "en": "Victory of Loong",
+      "zh": "胧之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12611,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1229",
+      "en": "Victory of Lang Yao",
+      "zh": "浪谣之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12612,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1231",
+      "en": "Myriad Strings",
+      "zh": "繁弦满天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12613,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1232|frame_name_1027",
+      "en": "Moon Incarnate",
+      "zh": "月神化身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12614,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1233|frame_name_1028",
+      "en": "Swift String Fire",
+      "zh": "快弦疾射",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12615,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1231",
+      "en": "Use Lang Yao to generate 3000 [Note Bubbles]",
+      "zh": "使用浪谣，生成3000个【音符泡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12616,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1232",
+      "en": "Obtain Loong's exclusive Level Frame",
+      "zh": "获得胧的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12618,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1500001",
+      "en": "Ancient Emberreach - Entrance",
+      "zh": "古燧烛洲-入口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12619,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1402117",
+      "en": "Ancient Emberreach",
+      "zh": "古燧烛洲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12661,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1158",
+      "en": "This Occult Scroll cannot be placed in the Enhance slot",
+      "zh": "该秘卷无法放入强化槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12691,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1342|state_name_39794",
+      "en": "Ensemble",
+      "zh": "共奏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12696,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1441",
+      "en": "Star Toss: Throws a star, dealing 300 normal DMG to enemies within 4m upon hitting an enemy or obstruction. If it hits a [Star Pivot] area, the Star Pivot will be activated",
+      "zh": "投掷星星，命中敌人或阻挡时对4米范围内的敌人造成300点普通伤害。若命中【星枢】区域，则会将其激发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12697,
+      "section": "NormalText",
+      "rawKey": "throw_briefdesc_1441",
+      "en": "Toss a star, dealing DMG to nearby enemies on hit. If it hits a [Star Pivot] area, the [Star Pivot] will be activated",
+      "zh": "投掷星星，命中时对附近的敌人造成伤害。若命中【星枢】区域，则会将其激发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12750,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1094",
+      "en": "Strike Out",
+      "zh": "出击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12751,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1096",
+      "en": "Bad Idea",
+      "zh": "坏点子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12760,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1159",
+      "en": "View Gameplay Details",
+      "zh": "查看玩法详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12761,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6104",
+      "en": "Draw (Costs 50 [Lucky Points])",
+      "zh": "抽卡（消耗50点【好运值】）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12762,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1142",
+      "en": "Choose 1 of 3 Sigil Arts",
+      "zh": "符术三选一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12763,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1142",
+      "en": "Exiting will forfeit this chance to obtain a Sigil Art",
+      "zh": "退出后将失去本次获得符术的机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12813,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5571",
+      "en": "Cloud Script Pick 1 of 3 (Rare)",
+      "zh": "云箓三选一（稀有）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12814,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5572",
+      "en": "Cloud Script Pick 1 of 3 (Legendary)",
+      "zh": "云箓三选一（传说）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12815,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5573",
+      "en": "Cloud Script Pick 1 of 3 (Mythic)",
+      "zh": "云箓三选一（神话）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12824,
+      "section": "NormalText",
+      "rawKey": "frame_desc_2061|frame_desc_2062|emoticon_unlockdesc_1161|emoticon_unlockdesc_1162|frame_desc_1029|weaponskin_desc_10014|weaponskin_desc_10016",
+      "en": "Season 9 Reward",
+      "zh": "第九赛季奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12825,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1161",
+      "en": "Silent Watch",
+      "zh": "暗中观察",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12826,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1162",
+      "en": "Table Slam",
+      "zh": "捶桌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12827,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1163",
+      "en": "Cat Hat",
+      "zh": "猫帽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12828,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1164",
+      "en": "Warm Cloak",
+      "zh": "暖心披风",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12829,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1165",
+      "en": "Bird Feather",
+      "zh": "鸟羽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12830,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1166",
+      "en": "Tiger Hood",
+      "zh": "虎头兜帽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12831,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1167",
+      "en": "Sword in Stone",
+      "zh": "石中飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12832,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1168",
+      "en": "Diving Goggles",
+      "zh": "潜水镜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12833,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1169",
+      "en": "Golden Cudgel",
+      "zh": "金箍棒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12834,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1170",
+      "en": "Bell Bowtie",
+      "zh": "铃铛领结",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12835,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1171",
+      "en": "Card Trick",
+      "zh": "切牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12836,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1172",
+      "en": "Chicken Box",
+      "zh": "鸡关盒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12837,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1173",
+      "en": "Fake Horns",
+      "zh": "仿制羊角",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12838,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1174",
+      "en": "Ink Scroll",
+      "zh": "墨卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12839,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1175",
+      "en": "Qi Gloves",
+      "zh": "真气手套",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12840,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1176",
+      "en": "Forest Staff",
+      "zh": "森杖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12841,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1177",
+      "en": "Phantom Moon",
+      "zh": "幻月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12842,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1178",
+      "en": "Tidal Shell Chain",
+      "zh": "海潮贝链",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12843,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1163|emoticon_unlockdesc_1164|emoticon_unlockdesc_1165|emoticon_unlockdesc_1166|emoticon_unlockdesc_1167|emoticon_unlockdesc_1168|emoticon_unlockdesc_1169|emoticon_unlockdesc_1170|emoticon_unlockdesc_1171|emoticon_unlockdesc_1172|emoticon_unlockdesc_1173|emoticon_unlockdesc_1174|emoticon_unlockdesc_1175|emoticon_unlockdesc_1176|emoticon_unlockdesc_1177|emoticon_unlockdesc_1178",
+      "en": "Season 9 Spray Pack Reward",
+      "zh": "第九赛季喷漆包奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12848,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1212",
+      "en": "Lava",
+      "zh": "熔岩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12849,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1340",
+      "en": "Wind Rider",
+      "zh": "凭虚御风",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12868,
+      "section": "NormalText",
+      "rawKey": "throw_name_1441",
+      "en": "Star Toss",
+      "zh": "掷星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12898,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1160",
+      "en": "Continue Endless Journey",
+      "zh": "继续无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12899,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1161",
+      "en": "Continue Boundless Dream",
+      "zh": "继续无垠梦境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12900,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1162|clientsg_name_1143",
+      "en": "Enter the Final Act",
+      "zh": "进入最终幕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12901,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1163",
+      "en": "Enter the Final Act (ends Endless Journey)",
+      "zh": "进入最终幕（结束无尽旅途）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12902,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1164",
+      "en": "Enter the Final Act (ends Boundless Dream)",
+      "zh": "进入最终幕（结束无垠梦境）",
+      "wrapFont": true
+    }
+  ]
+}

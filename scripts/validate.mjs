@@ -172,7 +172,10 @@ export function validateDataset({
 
     const enTags = normalizeTagMultiset(extractRichTags(en));
     const viTags = normalizeTagMultiset(extractRichTags(vi));
-    if (JSON.stringify(enTags) !== JSON.stringify(viTags)) {
+    // Accept tags matching the authoritative ZH source when the EN source itself has broken tags
+    const zhTags = normalizeTagMultiset(extractRichTags(row.zh ?? ''));
+    const tagsMatchZh = (row.zh ?? '') !== '' && JSON.stringify(zhTags) === JSON.stringify(viTags);
+    if (JSON.stringify(enTags) !== JSON.stringify(viTags) && !tagsMatchZh) {
       hardErrors.push({
         type: 'TAG_MISMATCH',
         rawKey: row.rawKey,

@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p02",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 376,
+      "section": "NormalText",
+      "rawKey": "relic_name_5761|suit_item_15061_3|seasonsuit_item_15061_3|monsterrelic_name_25761|suit_item_15311_5",
+      "en": "Propulsion Device",
+      "zh": "推进装置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 377,
+      "section": "NormalText",
+      "rawKey": "relic_name_5762|suit_item_15006_4|suit_item_15033_3|seasonsuit_item_15033_3|monsterrelic_name_25762",
+      "en": "Bullet Bank",
+      "zh": "子弹银行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 378,
+      "section": "NormalText",
+      "rawKey": "relic_name_5763|suit_item_15044_3|seasonsuit_item_15044_3|monsterrelic_name_25763",
+      "en": "Copper Miner",
+      "zh": "淘金工人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 379,
+      "section": "NormalText",
+      "rawKey": "relic_name_5764|state_name_1476|suit_item_15012_4|suit_item_15070_4|seasonsuit_item_15070_4|monsterrelic_name_25764",
+      "en": "Gourmet",
+      "zh": "美食专家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 380,
+      "section": "NormalText",
+      "rawKey": "relic_name_5765|state_name_1139|state_name_1350|suit_item_15018_4|suit_item_15020_4|relic_name_15707|seasonsuit_item_15020_4|monsterrelic_name_25765",
+      "en": "Veteran",
+      "zh": "战场老兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 381,
+      "section": "NormalText",
+      "rawKey": "relic_name_5766|state_name_1138|suit_item_15038_4|seasonsuit_item_15038_4|monsterrelic_name_25766",
+      "en": "Elite Assassin",
+      "zh": "精英杀手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 382,
+      "section": "NormalText",
+      "rawKey": "relic_name_5767|suit_item_15007_3|suit_item_15097_3|seasonsuit_item_15097_3|monsterrelic_name_25767|suit_item_15319_3|seasonsuit_item_15235_3",
+      "en": "Casual Gunsmanship",
+      "zh": "随缘枪法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 383,
+      "section": "NormalText",
+      "rawKey": "relic_name_5768|suit_item_15022_3|seasonsuit_item_15022_3|monsterrelic_name_25768",
+      "en": "Elemental Torment",
+      "zh": "元素折磨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 384,
+      "section": "NormalText",
+      "rawKey": "relic_name_5769|state_name_1140|state_name_1198|suit_item_15048_5|suit_item_15062_3|suit_item_15070_5|seasonsuit_item_15062_3|seasonsuit_item_15070_5|monsterrelic_name_25769",
+      "en": "Brief Respite",
+      "zh": "中场休息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 385,
+      "section": "NormalText",
+      "rawKey": "relic_name_5770|state_name_1141|suit_item_15027_5|seasonsuit_item_15027_5|monsterrelic_name_25770",
+      "en": "Speedy Pursuit",
+      "zh": "疾速追杀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 386,
+      "section": "NormalText",
+      "rawKey": "relic_name_5771|suit_item_15008_5|monsterrelic_name_25771",
+      "en": "Berserk Soul",
+      "zh": "狂战之魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 387,
+      "section": "NormalText",
+      "rawKey": "relic_name_5772|suit_item_15011_3|monsterrelic_name_25772",
+      "en": "Merciless Strike",
+      "zh": "无情打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 388,
+      "section": "NormalText",
+      "rawKey": "relic_name_5773|suit_item_15029_5|suit_item_15062_5|suit_item_15089_5|seasonsuit_item_15029_5|seasonsuit_item_15062_5|monsterrelic_name_25773",
+      "en": "Reinforced Eggshell",
+      "zh": "强化蛋壳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 389,
+      "section": "NormalText",
+      "rawKey": "relic_name_5774|state_name_1142|state_name_1470|suit_item_15015_2|suit_item_15061_4|seasonsuit_item_15061_4|seasonsuit_item_15207_2|monsterrelic_name_25774",
+      "en": "Strategic Advantage",
+      "zh": "战术优势",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 390,
+      "section": "NormalText",
+      "rawKey": "relic_name_5775|state_name_1485|suit_item_15048_3|state_name_1802|state_name_1805|suit_item_15070_2|seasonsuit_item_15070_2|monsterrelic_name_25775",
+      "en": "Shrine of Recovery",
+      "zh": "复原灵龛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 391,
+      "section": "NormalText",
+      "rawKey": "relic_name_5776|suit_item_15047_1|clientsg_name_1126|monsterrelic_name_25776",
+      "en": "Evil-Banishing Talisman",
+      "zh": "驱邪护符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 392,
+      "section": "NormalText",
+      "rawKey": "relic_name_5777|suit_item_15015_1|suit_item_15033_2|seasonsuit_item_15033_2|seasonsuit_item_15207_1|monsterrelic_name_25777",
+      "en": "Ostrich Rider",
+      "zh": "鸵鸟骑士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 393,
+      "section": "NormalText",
+      "rawKey": "relic_name_5778|suit_item_15006_5|monsterrelic_name_25778",
+      "en": "Ammo Recoverer",
+      "zh": "刷步神器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 394,
+      "section": "NormalText",
+      "rawKey": "relic_name_5779|suit_item_15001_4|suit_item_15014_1|monsterrelic_name_25779",
+      "en": "Blazing Hoop",
+      "zh": "火焰之环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 395,
+      "section": "NormalText",
+      "rawKey": "relic_name_5780|suit_item_15002_4|suit_item_15014_2|monsterrelic_name_25780",
+      "en": "Realm of Corrosion",
+      "zh": "腐蚀领域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 396,
+      "section": "NormalText",
+      "rawKey": "relic_name_5781|suit_item_15001_2|monsterrelic_name_25781",
+      "en": "Flame Shard",
+      "zh": "火焰碎片",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 397,
+      "section": "NormalText",
+      "rawKey": "relic_name_5782|suit_item_15003_2|monsterrelic_name_25782",
+      "en": "Lightning Shard",
+      "zh": "雷电碎片",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 398,
+      "section": "NormalText",
+      "rawKey": "relic_name_5783|suit_item_15002_2|monsterrelic_name_25783|suit_item_15307_2|seasonsuit_item_15221_2",
+      "en": "Corrosion Shard",
+      "zh": "腐蚀碎片",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 399,
+      "section": "NormalText",
+      "rawKey": "relic_name_5784|state_name_1525|suit_item_15088_5|monsterrelic_name_25784",
+      "en": "Heavy Shield",
+      "zh": "门板重盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 400,
+      "section": "NormalText",
+      "rawKey": "relic_name_5785|state_name_1499|state_name_1500|suit_item_15025_5|suit_item_15047_2|seasonsuit_item_15025_5|monsterrelic_name_25785",
+      "en": "Evil-Devouring Sword",
+      "zh": "噬邪法剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 401,
+      "section": "NormalText",
+      "rawKey": "relic_name_5786|state_name_1168|suit_item_15040_2|suit_item_15062_4|state_name_1811|suit_item_15088_4|seasonsuit_item_15040_2|seasonsuit_item_15062_4|monsterrelic_name_25786",
+      "en": "Abundant Vitality",
+      "zh": "勃勃生机",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 402,
+      "section": "NormalText",
+      "rawKey": "relic_name_5787|state_name_1169|suit_item_15088_2|monsterrelic_name_25787",
+      "en": "Backup Shield",
+      "zh": "备用护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 403,
+      "section": "NormalText",
+      "rawKey": "relic_name_5906|state_name_33346|monsterrelic_name_25906",
+      "en": "No Discounts",
+      "zh": "黑毛公鸡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 404,
+      "section": "NormalText",
+      "rawKey": "relic_name_5909|state_name_33347|monsterrelic_name_25909",
+      "en": "Sabotaged Magazine",
+      "zh": "劣质弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 405,
+      "section": "NormalText",
+      "rawKey": "relic_name_5915|state_name_33348|monsterrelic_name_25915",
+      "en": "Elemental Curse",
+      "zh": "元素咒能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 406,
+      "section": "NormalText",
+      "rawKey": "relic_name_5920|state_name_33349|monsterrelic_name_25920",
+      "en": "Cateye Sight",
+      "zh": "猫眼瞄具",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 407,
+      "section": "NormalText",
+      "rawKey": "relic_name_5928|state_name_33350|monsterrelic_name_25928",
+      "en": "Old Belt",
+      "zh": "破旧腰带",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 408,
+      "section": "NormalText",
+      "rawKey": "relic_name_5929|state_name_33351|monsterrelic_name_25929",
+      "en": "Old Battle Boots",
+      "zh": "老旧战靴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 409,
+      "section": "NormalText",
+      "rawKey": "relic_name_5935|state_name_33352|monsterrelic_name_25935",
+      "en": "Cursed Magazine",
+      "zh": "咒术弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 410,
+      "section": "NormalText",
+      "rawKey": "relic_name_5939|state_name_33353|monsterrelic_name_25939",
+      "en": "Broken Bullet",
+      "zh": "破碎子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 411,
+      "section": "NormalText",
+      "rawKey": "relic_name_5946|state_name_33354|monsterrelic_name_25946",
+      "en": "Fragile Body",
+      "zh": "脆弱之躯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 412,
+      "section": "NormalText",
+      "rawKey": "relic_name_5948|state_name_33355|monsterrelic_name_25948",
+      "en": "Arms Trafficker",
+      "zh": "军火黑商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 413,
+      "section": "NormalText",
+      "rawKey": "relic_name_5798|state_name_1192|suit_item_15061_5|seasonsuit_item_15061_5|monsterrelic_name_25798",
+      "en": "Windrider",
+      "zh": "神行太保",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 414,
+      "section": "NormalText",
+      "rawKey": "relic_name_5799|state_name_1330|state_name_1331|suit_item_15039_2|suit_item_15040_4|suit_item_15069_4|seasonsuit_item_15039_2|seasonsuit_item_15040_4|seasonsuit_item_15069_4|monsterrelic_name_25799",
+      "en": "No Retreat",
+      "zh": "背水之战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 415,
+      "section": "NormalText",
+      "rawKey": "relic_name_5796|suit_item_15002_3|suit_item_15013_2|monsterrelic_name_25796",
+      "en": "Corrosion Enthusiast",
+      "zh": "腐蚀狂热",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 416,
+      "section": "NormalText",
+      "rawKey": "relic_name_5797|suit_item_15003_3|suit_item_15013_3|monsterrelic_name_25797",
+      "en": "Lightning Enthusiast",
+      "zh": "雷电狂热",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 417,
+      "section": "NormalText",
+      "rawKey": "relic_name_5791|state_name_1190|suit_item_15008_3|suit_item_15010_5|monsterrelic_name_25791",
+      "en": "Merciless Combo",
+      "zh": "无情连击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 418,
+      "section": "NormalText",
+      "rawKey": "relic_name_5792|state_name_1396|state_name_1434|suit_item_15005_5|suit_item_15071_5|seasonsuit_item_15071_5|monsterrelic_name_25792",
+      "en": "Fast-Loader",
+      "zh": "快速装填",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 419,
+      "section": "NormalText",
+      "rawKey": "relic_name_5793|state_name_1408|suit_item_15005_4|monsterrelic_name_25793",
+      "en": "Skateboarder",
+      "zh": "滑板玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 420,
+      "section": "NormalText",
+      "rawKey": "relic_name_5795|suit_item_15001_3|suit_item_15013_1|monsterrelic_name_25795",
+      "en": "Fire Enthusiast",
+      "zh": "火焰狂热",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 421,
+      "section": "NormalText",
+      "rawKey": "relic_name_5794|suit_item_15018_5|suit_item_15020_5|seasonsuit_item_15020_5|monsterrelic_name_25794",
+      "en": "Safety Measures",
+      "zh": "亡羊补牢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 422,
+      "section": "NormalText",
+      "rawKey": "relic_name_5788|suit_item_15085_5|monsterrelic_name_25788|suit_item_15302_4|seasonsuit_item_15226_4",
+      "en": "Airbag",
+      "zh": "安全气囊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 423,
+      "section": "NormalText",
+      "rawKey": "relic_name_5789|state_name_1189|suit_item_15006_3|monsterrelic_name_25789",
+      "en": "Against the Flow",
+      "zh": "逆水行舟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 424,
+      "section": "NormalText",
+      "rawKey": "relic_name_5790|suit_item_15023_4|suit_item_15030_2|suit_item_15071_2|seasonsuit_item_15023_4|seasonsuit_item_15030_2|seasonsuit_item_15071_2|monsterrelic_name_25790|suit_item_15318_5|seasonsuit_item_15234_5",
+      "en": "Untold Effort",
+      "zh": "事功各半",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 679,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6611",
+      "en": "Optimized Orb",
+      "zh": "太子-高效源力球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 680,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6612",
+      "en": "Mystic Guard",
+      "zh": "太子-护盾强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 681,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6613",
+      "en": "Widespread Smoke",
+      "zh": "太子-大范围烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 682,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6614",
+      "en": "Energy Charge",
+      "zh": "太子-源力充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 683,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6615",
+      "en": "Contingency Plan",
+      "zh": "太子-绝地护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 684,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6621",
+      "en": "Enduring Gunner",
+      "zh": "獒乌-携弹强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 685,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6622",
+      "en": "Extra Reserves",
+      "zh": "獒乌-生命强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 686,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6623",
+      "en": "Destructive Blast",
+      "zh": "獒乌-手雷强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 687,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6624",
+      "en": "Dual Battle Soul",
+      "zh": "獒乌-双持战魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 688,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6625",
+      "en": "Advanced Dual-Wielding",
+      "zh": "獒乌-高级双持",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 689,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6631",
+      "en": "Continuous Strike",
+      "zh": "青燕-连续跃击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 690,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6632",
+      "en": "Steel Feathers",
+      "zh": "青燕-生存强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 691,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6633",
+      "en": "Recharge Shot",
+      "zh": "青燕-充能射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 692,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6634",
+      "en": "Black Belt",
+      "zh": "青燕-技能强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 693,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6635",
+      "en": "Emergency Defense",
+      "zh": "青燕-紧急防护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 694,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6611|sublime_lvdesc_6611_1",
+      "en": "Energy Orb cooldown -2s",
+      "zh": "源力法球的冷却时间-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 695,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6612|sublime_lvdesc_6612_1|commonnotify_desc_6021|sublime_lvdesc_6662_1|sublime_desc_6662",
+      "en": "Max Shield +20",
+      "zh": "护盾上限+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 696,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6613|sublime_lvdesc_6613_1",
+      "en": "Smoke Grenade Radius +40%",
+      "zh": "烟雾手雷的伤害范围增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 697,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6614|sublime_lvdesc_6614_1",
+      "en": "Recover 5% shield for each enemy hit by Energy Orb",
+      "zh": "源力法球每命中一个敌人，护盾值回复5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 698,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6615|sublime_lvdesc_6615_1",
+      "en": "For each 10% Shield lost, +5% Shield recovery speed and -5% recovery interval",
+      "zh": "每失去10%的护盾值，护盾回复速度增加5%，护盾回复间隔减少5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 699,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6621|sublime_lvdesc_6621_1",
+      "en": "Ammo capacity +15%.",
+      "zh": "携弹量增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 700,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6622|sublime_lvdesc_6622_1",
+      "en": "Max HP +30.",
+      "zh": "生命上限+30",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 701,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6623|sublime_lvdesc_6623_1",
+      "en": "Explosive Grenade +200 DMG",
+      "zh": "触爆手雷的基础伤害+200",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 702,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6624|sublime_lvdesc_6624_1",
+      "en": "+2% HP/s while dual-wielding.",
+      "zh": "双持期间，每秒回复2%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 703,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6625|sublime_lvdesc_6625_1",
+      "en": "All damage increases by 50% while dual-wielding.",
+      "zh": "双持期间，造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 704,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6631|sublime_lvdesc_6631_1",
+      "en": "If Leap does not hit any enemies, the cooldown is reduced by 50%",
+      "zh": "跃击未命中时，其剩余冷却时间-50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 705,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6632|sublime_lvdesc_6632_1",
+      "en": "HP +20, Armor +20",
+      "zh": "生命值+20，护甲值+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 706,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6633_1",
+      "en": "Restore 1 point of Armor whenever your shot hits an enemy",
+      "zh": "每射击命中一个敌人，回复1点护甲值（每秒最多12点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 707,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6634|sublime_lvdesc_6634_1",
+      "en": "Leap and cleave base DMG +300",
+      "zh": "跃击和挥砍的基础伤害+300",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 708,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6635|sublime_lvdesc_6635_1",
+      "en": "When your armor breaks, become immune to normal DMG for 2s (This effect can activate again once your armor has reached its current maximum)",
+      "zh": "护甲破碎后，2秒内免疫普通伤害（护甲回复满后才能再次触发）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 709,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20011|monster_name_3001_20012|monstergallery_name_2001|monstergallerycls_name_1001|monster_name_3001_20013|monster_name_3008_20011|monster_name_3008_20012|monster_name_3008_20013|monster_name_3001_20014|pet_name_2001",
+      "en": "Horned Beetle",
+      "zh": "魔化 独角金龟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 710,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20021|monstergallery_name_2002|monstergallerycls_name_2001|monster_name_3001_20022|monster_name_3008_20021|monster_name_3008_20022|monster_name_3001_20023|monster_name_3020_20021|pet_name_2002",
+      "en": "Desert Boar",
+      "zh": "大漠幼豚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 711,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20031|monstergallerycls_name_3001|monstergallery_name_2003|monster_name_3008_20031|monster_name_3020_20031",
+      "en": "Lantern Spirit",
+      "zh": "灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 712,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20041|monstergallery_name_2004|monster_name_3008_20041|monster_name_3001_20042|monster_name_3020_20041",
+      "en": "Exploding Lantern Spirit",
+      "zh": "自爆灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 713,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20211|monstergallery_name_2021|monstergallerycls_name_2002|monster_name_3001_20212|monster_name_3001_20221|monster_name_3008_20211|monster_name_3008_20212|monster_name_3008_20221|monster_name_3020_20211|monster_name_3020_20221",
+      "en": "Desert Coyote",
+      "zh": "大漠土狼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 714,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20411|monster_name_3001_20421|monstergallery_name_2041|monstergallerycls_name_2005|monster_name_3001_20422|monster_name_3008_20411|monster_name_3008_20421|monster_name_3008_20422|monster_name_3020_20411",
+      "en": "Desert Worm",
+      "zh": "大漠沙虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 715,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20611|monster_name_3001_20612|monstergallery_name_2061|monstergallerycls_name_1002|monster_name_3008_20611|monster_name_3008_20612",
+      "en": "Grenadier",
+      "zh": "魔化 投雷散兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 716,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20621|monster_name_3001_20622|monstergallery_name_2062|monster_name_3008_20621|monster_name_3008_20622",
+      "en": "Flame Grenadier",
+      "zh": "魔化 火雷散兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 717,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20631|monstergallery_name_2063|monster_name_3008_20631",
+      "en": "Lightning Grenadier",
+      "zh": "魔化 电雷散兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 718,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20641|monster_name_3001_20642|monstergallery_name_2064|monster_name_3008_20641|monster_name_3008_20642",
+      "en": "Poison Grenadier",
+      "zh": "魔化 毒雷散兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 719,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20811|monster_name_3001_20812|monster_name_3001_20821|monstergallery_name_2081|monstergallerycls_name_1003|monster_name_3006_2001|monster_name_3006_20971|monster_name_3006_20981|monster_name_3006_21192|monster_name_3006_21195|monster_name_3008_20811|monster_name_3008_20812|monster_name_3008_20821|monster_name_3011_2001|monster_name_3011_20971|monster_name_3011_20981|monster_name_3011_21192|monster_name_3011_21195",
+      "en": "Foot Soldier",
+      "zh": "魔化 徒甲兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 720,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20831|monster_name_3001_20832|monster_name_3001_20833|monstergallery_name_2083|monstergallerycls_name_1004|monster_name_3006_2003|monster_name_3006_20991|monster_name_3001_20834|monster_name_3001_20881|monster_name_3008_20831|monster_name_3008_20832|monster_name_3008_20833|monster_name_3008_20834|monster_name_3008_20881|monster_name_3001_20961|monster_name_3011_2003|monster_name_3011_20961|monster_name_3011_20991|pet_name_2083",
+      "en": "Spearman",
+      "zh": "魔化 右矛兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 721,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20841|monster_name_3008_20841",
+      "en": "Rogue Swordsman",
+      "zh": "流寇刀手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 722,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20851|monstergallery_name_2085|monstergallerycls_name_2003|monster_name_3001_20852|monster_name_3008_20851|monster_name_3008_20852|monster_name_3020_20851",
+      "en": "Lightning Swordsman",
+      "zh": "流寇电刀手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 723,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20871|monstergallerycls_name_3002|monstergallery_name_2087|monster_name_3001_20872|monster_name_3001_20873|monster_name_3008_20871|monster_name_3008_20872|monster_name_3008_20873|monster_name_3020_20871",
+      "en": "Catfish Warrior",
+      "zh": "鲶人武士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 724,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20991|monster_name_3008_20991",
+      "en": "Tutorial Close-range Monster",
+      "zh": "新手指引持矛近战怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 725,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21011|monster_name_3001_21012|monster_name_3001_21013|monster_name_3006_2004|monstergallery_name_2101|monstergallerycls_name_1005|monster_name_3006_2002|monster_name_3006_21171|monster_name_3006_21172|monster_name_3006_21181|monster_name_3006_21191|monster_name_3006_21193|monster_name_3006_21194|monster_name_3008_21011|monster_name_3008_21012|monster_name_3008_21013|monster_name_3011_2002|monster_name_3011_2004|monster_name_3011_2005|monster_name_3011_21171|monster_name_3011_21172|monster_name_3011_21181|monster_name_3011_21191|monster_name_3011_21193|monster_name_3011_21194",
+      "en": "Crossbowman",
+      "zh": "魔化 左弩兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 726,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21021|monster_name_3001_21022|monstergallery_name_2102|monstergallerycls_name_1006|monster_name_3001_21071|monster_name_3008_21021|monster_name_3008_21022|monster_name_3008_21071",
+      "en": "Shielded Crossbowman",
+      "zh": "魔化 徒盾弩兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 727,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21031|monstergallery_name_2103|monstergallerycls_name_2004|monster_name_3008_21031|monster_name_3020_21031",
+      "en": "Bandit Gunner",
+      "zh": "马贼枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 728,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21051|monstergallerycls_name_3003|monstergallery_name_2105|monster_name_3008_21051|monster_name_3020_21051",
+      "en": "Catfish Gunner",
+      "zh": "鲶人枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 729,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21061|monstergallery_name_2106|monstergallerycls_name_3004|monster_name_3001_21062|monster_name_3008_21061|monster_name_3008_21062|monster_name_3020_21061",
+      "en": "Catfish Grunt",
+      "zh": "鲶人蚌兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 730,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21211|monster_name_3008_21211",
+      "en": "Mid-range Monster",
+      "zh": "中型近战怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 731,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21221|monstergallery_name_2122|monstergallerycls_name_2010|monster_name_3008_21221|monster_name_3001_21222|monster_name_3020_21221|pet_name_2122|pet_name_2428",
+      "en": "Dark-faced Bandit",
+      "zh": "黑面流寇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 732,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21231|monster_name_3001_21232|monstergallery_name_2123|monstergallerycls_name_1007|monster_name_3001_21271|monster_name_3008_21231|monster_name_3008_21232|monster_name_3008_21271|monster_name_3001_21233|pet_name_2123|frame_name_2062",
+      "en": "Horsehead",
+      "zh": "魔化 马头锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 733,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21241|monstergallery_name_2124|monstergallerycls_name_2011|monster_name_3008_21241|monster_name_3020_21241",
+      "en": "Rogue Villain",
+      "zh": "流寇恶徒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 734,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21251|monstergallery_name_2125|monstergallerycls_name_2015|monster_name_3008_21251|monster_name_3020_21251|pet_name_2125",
+      "en": "Rogue Henchman",
+      "zh": "流寇帮凶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 735,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21261|monstergallery_name_2126|monstergallerycls_name_3005|monster_name_3001_21262|monster_name_3008_21261|monster_name_3008_21262|monster_name_3020_21261|frame_name_2029|hallgoods_name_1028",
+      "en": "Yaksha of the Seas",
+      "zh": "巡海夜叉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 736,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21411|monster_name_3001_21412|monstergallery_name_2141|monstergallerycls_name_1008|monster_name_3001_21441|monster_name_3008_21411|monster_name_3008_21412|monster_name_3008_21441",
+      "en": "Heavy Crossbowman",
+      "zh": "魔化 重弩锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 737,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21421|monstergallery_name_2142|monstergallerycls_name_2006|monster_name_3001_21422|monster_name_3008_21421|monster_name_3008_21422|monster_name_3020_21421|frame_name_2023|hallgoods_name_1012|pet_name_2142|pet_name_2426",
+      "en": "Bandit Hermit",
+      "zh": "马贼隐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 738,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21431|monstergallery_name_2143|monstergallerycls_name_3006|monster_name_3008_21431|monster_name_3020_21431|pet_name_2143|pet_name_2427",
+      "en": "Catfish Man",
+      "zh": "奔波儿灞",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 739,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21611|monstergallery_name_2161|monstergallerycls_name_1009|monster_name_3008_21611|pet_name_2161",
+      "en": "Longbowman",
+      "zh": "魔化 长弩锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 740,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21621|monstergallery_name_2162|monstergallerycls_name_2007|monster_name_3001_21622|monster_name_3008_21621|monster_name_3008_21622|monster_name_3020_21621|pet_name_2162|frame_name_2061",
+      "en": "Bandit Tactician",
+      "zh": "马贼军师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 741,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21631|monstergallery_name_2163|monster_name_3008_21631|monster_name_3020_21631",
+      "en": "Bandit Retainer",
+      "zh": "马贼门客",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 742,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21811|monstergallery_name_2181|monstergallerycls_name_3007|summon_name_3001_1025|monster_name_3008_21811|summon_name_3008_1025|monster_name_3001_21812|monster_name_3020_21811|pet_name_2181|frame_name_2030|hallgoods_name_1035|pet_name_2429",
+      "en": "White Shark",
+      "zh": "白鲛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 743,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22011|monstergallery_name_2201|monstergallerycls_name_2008|monster_name_3008_22011|monster_name_3020_22011|pet_name_2201",
+      "en": "Rogue Arsonist",
+      "zh": "流寇纵火者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 744,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22021|monstergallery_name_2202|monstergallerycls_name_3008|monster_name_3008_22021|monster_name_3020_22021|pet_name_2202",
+      "en": "Octopus",
+      "zh": "八腕目",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 745,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22022|monster_name_3008_22022",
+      "en": "Launch Octopus",
+      "zh": "运载 八腕目",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 746,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22031|monstergallery_name_2203|monstergallerycls_name_3009|summon_name_3001_1021|monster_name_3008_22031|summon_name_3008_1021|monster_name_3020_22031|pet_name_2203",
+      "en": "Arrogant Lobster",
+      "zh": "敖龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 747,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22211|monster_name_3001_22212|monstergallery_name_2221|monstergallerycls_name_1010|monster_name_3008_22211|monster_name_3008_22212|frame_name_2022|hallgoods_name_1011|pet_name_2221",
+      "en": "Bomber",
+      "zh": "魔化 硝石勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 748,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22221|monster_name_3001_22222|monstergallery_name_2222|monster_name_3008_22221|monster_name_3008_22222",
+      "en": "Flame Bomber",
+      "zh": "魔化 火硝勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 749,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22231|monster_name_3001_22232|monstergallery_name_2223|monster_name_3008_22231|monster_name_3008_22232",
+      "en": "Lightning Bomber",
+      "zh": "魔化 电硝勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 750,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22241|monster_name_3001_22242|monstergallery_name_2224|monster_name_3008_22241|monster_name_3008_22242",
+      "en": "Poison Bomber",
+      "zh": "魔化 毒硝勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 751,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22411|monster_name_3001_22412|monstergallery_name_2241|monstergallerycls_name_1011|monster_name_3001_22451|monster_name_3008_22411|monster_name_3008_22412|monster_name_3008_22451",
+      "en": "Spear-Thrower",
+      "zh": "魔化 投戟兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 752,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22421|monstergallery_name_2242|monstergallerycls_name_2009|monster_name_3001_22423|monster_name_3008_22421|monster_name_3008_22423|monster_name_3020_22421",
+      "en": "Fire Lizard",
+      "zh": "烈焰沙蜥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 753,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22811|monstergallery_name_2281|monstergallerycls_name_3010|summon_name_3001_1023|monster_name_3008_22811|summon_name_3008_1023|monster_name_3020_22811|pet_name_2281",
+      "en": "Kappa",
+      "zh": "河童",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 754,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22821|monstergallery_name_2282|monstergallerycls_name_3011|monster_name_3008_22821|monster_name_3020_22821",
+      "en": "Corrupt Monk",
+      "zh": "虚妄僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 755,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22831|monstergallery_name_2283|monstergallerycls_name_3012|summon_name_3001_1026|monster_name_3008_22831|summon_name_3008_1026|monster_name_3020_22831|pet_name_2283",
+      "en": "Nihilation Monk",
+      "zh": "虚无僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 756,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23011|monstergallerycls_name_3013|monstergallery_name_2301|monster_name_3008_23011|monster_name_3020_23011",
+      "en": "Umbrella Spirit",
+      "zh": "伞妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 757,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23211|monstergallery_name_2321|monstergallerycls_name_3014|monster_name_3008_23211|monster_name_3020_23211|pet_name_2321",
+      "en": "Fiddler Crab",
+      "zh": "招潮蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 758,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_30211|monstergallery_name_3021|monstergallerycls_name_4003|monster_name_3008_30211|monster_name_3001_30212|monster_name_3020_30211|monster_name_3020_30212",
+      "en": "Elite Coyote",
+      "zh": "精英土狼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 759,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_30871|monstergallery_name_3087|monstergallerycls_name_4004|monster_name_3008_30871|monster_name_3001_30872|monster_name_3020_30871|monster_name_3020_30872|monster_name_3001_30873|monster_name_3001_30891",
+      "en": "Elite Catfish Warrior",
+      "zh": "精英鲶人武士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 760,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31231|monster_name_3008_31231|monster_name_3001_31232",
+      "en": "Elite Horsehead",
+      "zh": "精英马头锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 761,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31251|monstergallery_name_3125|monstergallerycls_name_4006|monster_name_3008_31251|monster_name_3001_31252|monster_name_3020_31251|monster_name_3020_31252",
+      "en": "Elite Henchman",
+      "zh": "精英流寇帮凶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 762,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_32421|monstergallery_name_3241|monstergallerycls_name_4002|summon_name_3001_1018|monster_name_3008_32421|summon_name_3008_1018|monster_name_3001_32422|monster_name_3020_32421|monster_name_3020_32422",
+      "en": "Elite Lizard",
+      "zh": "精英沙蜥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 763,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_32831|monstergallery_name_3283|monstergallerycls_name_4005|monster_name_3008_32831|monster_name_3001_32832|monster_name_3020_32831|monster_name_3020_32832",
+      "en": "Elite Monk",
+      "zh": "精英虚无僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 764,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39011|monstergallery_name_3901|monstergallerycls_name_5001|monster_name_3008_39011|frame_name_2007|emoticon_name_1146|hallgoods_name_1104",
+      "en": "LU WU",
+      "zh": "陆吾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 765,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39031|monster_name_3001_39131|monster_name_3001_39141|monstergallery_name_3903|monstergallerycls_name_5002|summon_name_3001_1016|monster_name_3008_39031|monster_name_3008_39131|monster_name_3008_39141|summon_name_3008_1016|frame_name_2008",
+      "en": "ICHTHYOSAURUS OFFSPRING",
+      "zh": "鱼龙后裔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 766,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39051|monster_name_3001_39052|monstergallery_name_3915|monstergallerycls_name_5003|summon_name_3001_1022|summon_name_3001_1024|monster_name_3008_39051|monster_name_3008_39052|summon_name_3008_1022|summon_name_3008_1024|frame_name_2009",
+      "en": "YORUHIME-MARU",
+      "zh": "夜姬丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 906,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22422|monster_name_3008_22422",
+      "en": "Desert Lizard [Mission Target]",
+      "zh": "大漠沙蜥【任务目标】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 907,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22431|monstergallery_name_2243|monster_name_3001_22432|monster_name_3008_22431|monster_name_3008_22432|monster_name_3020_22431",
+      "en": "Lightning Lizard",
+      "zh": "雷霆沙蜥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 908,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22441|monstergallery_name_2244|monster_name_3001_22442|monster_name_3008_22441|monster_name_3008_22442|monster_name_3020_22441|pet_name_2244",
+      "en": "Venomous Lizard",
+      "zh": "剧毒沙蜥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 909,
+      "section": "NormalText",
+      "rawKey": "monster_name_3006_1020|monster_name_3006_1021|monster_name_3011_1020|monster_name_3011_1021|emoticon_name_1109|hallgoods_name_1072",
+      "en": "Target",
+      "zh": "靶子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1472,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39091|monstergallerycls_name_5004|monstergallery_name_3909|monster_name_3008_39091|frame_name_2010",
+      "en": "GOLEM",
+      "zh": "连城",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1473,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39151|summon_name_3001_1028|summon_name_3001_1029|monster_name_3008_39151|monstergallerycls_name_5005|monstergallery_name_3917|summon_name_3008_1028|summon_name_3008_1029|frame_name_2011|emoticon_name_1148|hallgoods_name_1106",
+      "en": "WIND GOD",
+      "zh": "风神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1697,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23411|monster_name_3001_23421|monster_name_3001_23431|monster_name_3008_23411|monster_name_3008_23421|monster_name_3008_23431|monstergallerycls_name_3015|monstergallery_name_2343|monster_name_3020_23432|monster_name_3020_23433|monster_name_3020_23422|monster_name_3020_23423|frame_name_2014",
+      "en": "Dragon Qian",
+      "zh": "钱龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1788,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_30011|monstergallerycls_name_4007|monstergallery_name_3001|monster_name_3008_30011|monster_name_3001_30012",
+      "en": "Elite Beetle",
+      "zh": "精英独角金龟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1789,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_30831|monstergallery_name_3083|monstergallerycls_name_4011|monster_name_3008_30831|monster_name_3006_21196|monster_name_3001_30841|monster_name_3001_30832|monster_name_3011_30841|monster_name_3020_30831|monster_name_3020_30832",
+      "en": "Elite Spearman",
+      "zh": "精英右矛兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1790,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31261|monstergallerycls_name_4009|monstergallery_name_3126|monster_name_3008_31261|monster_name_3001_31262|monster_name_3020_31261|monster_name_3020_31262",
+      "en": "Elite Yaksha",
+      "zh": "精英巡海夜叉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1791,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_32011|monstergallerycls_name_4008|monstergallery_name_3201|monster_name_3008_32011|monster_name_3001_32012|monster_name_3020_32011|monster_name_3020_32012",
+      "en": "Elite Arsonist",
+      "zh": "精英流寇纵毒者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1792,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_32031|monstergallerycls_name_4012|monstergallery_name_3284|monster_name_3008_32031|monster_name_3001_32032|monster_name_3020_32031|monster_name_3020_32032",
+      "en": "Elite Lobster",
+      "zh": "精英敖龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1797,
+      "section": "NormalText",
+      "rawKey": "relic_name_5801|suit_item_15026_3|suit_item_15088_1|seasonsuit_item_15026_3|monsterrelic_name_25801",
+      "en": "Thunder Screen",
+      "zh": "雷鸣反击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1798,
+      "section": "NormalText",
+      "rawKey": "relic_name_5802|suit_item_15008_4|monsterrelic_name_25802",
+      "en": "Fish or Bear Paw",
+      "zh": "福无双至",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1799,
+      "section": "NormalText",
+      "rawKey": "relic_name_5803|suit_item_15039_5|seasonsuit_item_15039_5|monsterrelic_name_25803|suit_item_15315_3|seasonsuit_item_15231_3",
+      "en": "Long Shot",
+      "zh": "穿云神箭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1800,
+      "section": "NormalText",
+      "rawKey": "relic_name_5804|state_name_1203|state_name_1481|suit_item_15015_5|seasonsuit_item_15207_5|monsterrelic_name_25804|suit_item_15306_4|seasonsuit_item_15220_4",
+      "en": "Decay Driver",
+      "zh": "腐化驱动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1813,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2205_3",
+      "en": "Recover 100% of your Armor with every Leap, even if it does not hit an enemy",
+      "zh": "使用跃击后，护甲值回复100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1857,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_30041|monster_name_3008_30041|monster_name_3020_30041|monster_name_3020_30042",
+      "en": "Pyro Lantern Spirit",
+      "zh": "炎爆灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1858,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_32822|monster_name_3008_32822|monster_name_3001_32824|monster_name_3020_32822|monster_name_3020_32824",
+      "en": "Elite Corrupt Monk",
+      "zh": "虚妄僧残影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2058,
+      "section": "NormalText",
+      "rawKey": "relic_name_5805|state_name_1224|suit_item_15012_1|monsterrelic_name_25805",
+      "en": "Mutual Respect",
+      "zh": "惺惺相惜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2059,
+      "section": "NormalText",
+      "rawKey": "relic_name_5806|suit_item_15012_2|monsterrelic_name_25806",
+      "en": "Generosity",
+      "zh": "有福同享",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2060,
+      "section": "NormalText",
+      "rawKey": "relic_name_5807|state_name_1223|state_name_1236|state_name_1482|suit_item_15012_3|monsterrelic_name_25807",
+      "en": "Field Support",
+      "zh": "极速支援",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2061,
+      "section": "NormalText",
+      "rawKey": "relic_name_5808|suit_item_15012_5|suit_item_15044_2|seasonsuit_item_15044_2|monsterrelic_name_25808",
+      "en": "Hidden Treasure",
+      "zh": "刮地三尺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2062,
+      "section": "NormalText",
+      "rawKey": "relic_name_5809|state_name_1222|suit_item_15004_2|suit_item_15028_4|seasonsuit_item_15028_4|monsterrelic_name_25809",
+      "en": "Wait for Good",
+      "zh": "待时而动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2076,
+      "section": "NormalText",
+      "rawKey": "talent_name_2301|suit_item_15058_5|seasonsuit_item_15058_5",
+      "en": "Fulminous Zap",
+      "zh": "御雷要术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2077,
+      "section": "NormalText",
+      "rawKey": "talent_name_2302|suit_item_15058_3|seasonsuit_item_15058_3",
+      "en": "Thunder Nemesis",
+      "zh": "雷征天引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2078,
+      "section": "NormalText",
+      "rawKey": "talent_name_2303|state_name_32252|state_name_32253|state_name_32254",
+      "en": "Voltaic Aegis",
+      "zh": "护法雷衣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2079,
+      "section": "NormalText",
+      "rawKey": "talent_name_2304",
+      "en": "Magical Supply",
+      "zh": "雷惊劫连",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2080,
+      "section": "NormalText",
+      "rawKey": "talent_name_2305|suit_item_15029_1|seasonsuit_item_15029_1",
+      "en": "Heart of Battle",
+      "zh": "电流激荡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2081,
+      "section": "NormalText",
+      "rawKey": "talent_name_2306|suit_item_15058_4|seasonsuit_item_15058_4",
+      "en": "Lightning Governor",
+      "zh": "惊雷电绕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2082,
+      "section": "NormalText",
+      "rawKey": "talent_name_2307|state_name_32273",
+      "en": "Thunder Turbo",
+      "zh": "雷耀法纹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2083,
+      "section": "NormalText",
+      "rawKey": "talent_name_2308|suit_item_15057_5|seasonsuit_item_15057_5",
+      "en": "Storm Blast",
+      "zh": "雷霆万钧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2084,
+      "section": "NormalText",
+      "rawKey": "talent_name_2309",
+      "en": "Lightning from void",
+      "zh": "虚空电至",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2085,
+      "section": "NormalText",
+      "rawKey": "talent_name_2310|state_name_32281|state_name_32283|suit_item_15057_3|talent_name_2319|state_name_32353|state_name_32354|state_name_32356|state_name_32358|seasonsuit_item_15057_3",
+      "en": "Shadow Knight",
+      "zh": "孤影独侠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2086,
+      "section": "NormalText",
+      "rawKey": "talent_name_2311|suit_item_15028_1|seasonsuit_item_15028_1",
+      "en": "Voltage Surge",
+      "zh": "摧神毁志",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2087,
+      "section": "NormalText",
+      "rawKey": "talent_name_2312",
+      "en": "Bolt from the blue",
+      "zh": "电激雷引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2088,
+      "section": "NormalText",
+      "rawKey": "talent_name_2313",
+      "en": "Hyper current",
+      "zh": "强效电流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2089,
+      "section": "NormalText",
+      "rawKey": "talent_name_2314",
+      "en": "Electric circuit",
+      "zh": "电索连环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2090,
+      "section": "NormalText",
+      "rawKey": "talent_name_2315|state_name_32294|state_name_32295",
+      "en": "Thunderbolt converter",
+      "zh": "电流虹击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2091,
+      "section": "NormalText",
+      "rawKey": "talent_name_2316|suit_item_15030_1|seasonsuit_item_15030_1",
+      "en": "Tesla Coil",
+      "zh": "役电妙法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2092,
+      "section": "NormalText",
+      "rawKey": "talent_name_2317|state_name_32268",
+      "en": "Super Charge",
+      "zh": "充能电击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2093,
+      "section": "NormalText",
+      "rawKey": "talent_name_2318|suit_item_15057_4|seasonsuit_item_15057_4",
+      "en": "Eye of the storm",
+      "zh": "虹积骨销",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2094,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2301_1",
+      "en": "+200% damage of thunderbolt summoned by [Fatal Current] and -80% movement speed of the enemy hit by thunderbolt for 0.4s",
+      "zh": "惊雷引召唤的【惊雷】伤害增加200%。被【惊雷】命中的敌人，移动速度降低80%，持续0.4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2095,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2301_2",
+      "en": "+300% damage of thunderbolt summoned by [Fatal Current] and -80% movement speed of the enemy hit by thunderbolt for 0.6s",
+      "zh": "惊雷引召唤的【惊雷】伤害增加300%。被【惊雷】命中的敌人，移动速度降低80%，持续0.6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2096,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2301_3",
+      "en": "+400% DMG of thunderbolt summoned by [Fatal Current], inflict +50% total DMG on enemies affected by shock effect and -80% total Movement Speed of enemies hit by thunderbolt for 1s.",
+      "zh": "惊雷引召唤的【惊雷】伤害增加400%，对处于电击异常的敌人，最终伤害会额外提高50%。被【惊雷】命中的敌人，移动速度降低80%，持续1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2097,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2302_1",
+      "en": "When casting [Fatal Current] or when this skill expires, summon a thunderbolt to strike on up to 3 random enemies within 20m.",
+      "zh": "使用或结束惊雷引时，对20米范围内的随机3个敌人召唤一次【惊雷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2098,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2302_2",
+      "en": "When casting [Fatal Current] or when this skill expires, summon a thunderbolt to strike on up to 5 random enemies within 25m.",
+      "zh": "使用或结束惊雷引时，对25米范围内的随机5个敌人召唤一次【惊雷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2099,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2302_3",
+      "en": "Summon a thunderbolt to strike on 1 random enemy within 25m every 1.5s. Also, when casting [Fatal Current] or when this skill expires, summon a thunderbolt to strike on up to 7 random enemies within 25m.",
+      "zh": "使用或结束惊雷引时，对25米范围内的随机7个敌人召唤一次惊雷。同时，每隔1.5秒，也会对该范围内的随机一个敌人召唤一次【惊雷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2100,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2303_1",
+      "en": "+5 max Shield and +10% DMG Resistance every 4s, or every 1s during [Fatal Current]. (Up to 3 stacks, and lose 1 stack on taking DMG)",
+      "zh": "每隔4秒（惊雷引期间每隔1秒），护盾上限+5，伤害抗性+10%，最高3层，受到伤害时失去一层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2101,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2303_2",
+      "en": "+10 max Shield and +15% DMG Resistance every 4s, or every 1s during [Fatal Current]. (Up to 3 stacks, and lose 1 stack on taking DMG)",
+      "zh": "每隔4秒（惊雷引期间每隔1秒），护盾上限+10，伤害抗性+15%，最高3层，受到伤害时失去一层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2102,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2303_3",
+      "en": "+20 max Shield and +20% DMG Resistance every 4s, or every 0.6s during [Fatal Current]. (Up to 5 stacks, and lose 1 stack on taking DMG)",
+      "zh": "每隔4秒（惊雷引期间每隔0.6秒），护盾上限+20，伤害抗性+20%，最高5层，受到伤害时失去一层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2103,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2304_1|talent_briefdesc_2304_1|talent_intro_2304",
+      "en": "If your shot in [Fatal Current] kills the target, refund the ammo spent and re-cast [Fatal Current] with -30% duration.",
+      "zh": "【雷霆一击】击败敌人后，会返还消耗的弹药并再次触发惊雷引。但此次惊雷引的持续时间会比上次减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2104,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2305_1",
+      "en": "-0.5s [Fatal Current] remaining cooldown every time you kill an enemy",
+      "zh": "每击败一个敌人，惊雷引的剩余冷却时间-0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2105,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2305_2",
+      "en": "-1s [Fatal Current] remaining cooldown every time you kill an enemy",
+      "zh": "每击败一个敌人，惊雷引的剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2106,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2305_3",
+      "en": "-1.5s [Fatal Current] remaining cooldown every time you kill an enemy. Also applied in the duration of [Fatal Current]",
+      "zh": "每击败一个敌人，惊雷引的剩余冷却时间-1.5秒；技能持续期间仍然生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2107,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2306_1",
+      "en": "During [Fatal Current], inflict [Chain Lightning] with -2 bounces on a random enemy within 20m every 1s.",
+      "zh": "惊雷引期间，每隔1秒会向20米范围内的一个敌人，释放一次弹射次数-2的连环闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2108,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2306_2",
+      "en": "During [Fatal Current], inflict [Chain Lightning] with -1 bounces on a random enemy within 20m every 0.85s.",
+      "zh": "惊雷引期间，每隔0.85秒会向20米范围内的一个敌人，释放一次弹射次数-1的连环闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2109,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2306_3",
+      "en": "During [Fatal Current], inflicts [Chain Lightning] without any bounce penalty on a random enemy within 20m every 0.7s. Recovers 1s duration of current [Fatal Current] every time you kill an enemy within the duration.",
+      "zh": "惊雷引期间，每隔0.7秒会向20米范围内的一个敌人，释放一次连环闪电。惊雷引期间每击败一个敌人，惊雷引的持续时间回复1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2110,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2307_1",
+      "en": "Each stack of [Thunder Turbo] grants +5% weapon and skill DMG (up to 8 stacks). Gain 1 stack after killing an enemy with Crit DMG, or gain 2 after a shot during [Fatal current] that kills an enemy. Lose all stacks when Shield breaks.",
+      "zh": "暴击击败敌人时，获得1层“雷耀法纹”；【雷霆一击】击败敌人时，获得2层。每获得一层，武器和技能伤害增加5%（最高8层，护盾破碎后重置层数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2111,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2307_2",
+      "en": "Each stack of [Thunder Turbo] grants +10% weapon and skill DMG (up to 8 stacks). Gain 1 stack after killing an enemy with Crit DMG, or gain 2 after a shot during [Fatal current] that kills an enemy. Lose all stacks when Shield breaks.",
+      "zh": "暴击击败敌人时，获得1层“雷耀法纹”；【雷霆一击】击败敌人时，获得2层。每获得一层，武器和技能伤害增加10%（最高8层，护盾破碎后重置层数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2112,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2307_3",
+      "en": "Each stack of [Thunder Turbo] grants +15% weapon and skill DMG and +5% Crit DMG (up to 8 stacks). Gain 1 stack after killing an enemy with Crit DMG, or gain 2 after a shot during [Fatal current] that kills an enemy. Lose 50% of the stacks when Shield breaks.",
+      "zh": "暴击击败敌人时，获得1层“雷耀法纹”；【雷霆一击】击败敌人时，获得2层。每获得一层，武器和技能伤害增加15%，且暴击伤害提高5%（最高8层，护盾破碎后失去50%的层数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2113,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2308_1",
+      "en": "+150% damage to your first shot during [Fatal Current].",
+      "zh": "【雷霆一击】的伤害加成额外增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2114,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2308_2",
+      "en": "+225% damage to your first shot during [Fatal Current].",
+      "zh": "【雷霆一击】的伤害加成额外增加225%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2115,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2308_3",
+      "en": "+300% damage to your first shot during [Fatal Current].",
+      "zh": "【雷霆一击】的伤害加成额外增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2116,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2309_1|talent_briefdesc_2309_1|talent_intro_2309",
+      "en": "Every Crit has a chance to trigger [Chain Lightning] (Higher CritX increases the chance, only one trigger per second.).",
+      "zh": "暴击时有几率触发一次连环闪电（几率与暴击倍率相关，每1秒最多触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2117,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2310_1",
+      "en": "+30% weapon DMG and skill DMG if there is no enemy within 10m",
+      "zh": "10米范围内没有敌人时，武器和技能伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2118,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2310_2",
+      "en": "+60% weapon DMG and skill DMG if there is no enemy within 10m",
+      "zh": "10米范围内没有敌人时，武器和技能伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2119,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2310_3|talent_desc_2319_3",
+      "en": "+100% weapon DMG and skill DMG if there is no enemy within 5m",
+      "zh": "5米范围内没有敌人时，武器和技能伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2120,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2311_1",
+      "en": "On Crit, enemy takes 10% extra damage from Critical Hits (20% if CritX is more than 4x) for 3s",
+      "zh": "暴击会使敌人受到的暴击伤害提高10%（武器暴击倍率4x或以上时，提高20%），持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2121,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2311_2",
+      "en": "Crit Hit will make the enemy take +15% total Crit DMG (if weapon's CritX is no less than 4x, +30% total Crit DMG instead) for 4s.",
+      "zh": "暴击会使敌人受到的暴击伤害提高15%（武器暴击倍率4x或以上时，提高30%），持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2122,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2311_3",
+      "en": "Crit Hit will make the enemy take +40% total Crit DMG for 5s.",
+      "zh": "暴击会使敌人受到的暴击伤害提高40%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2123,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2312_1|talent_briefdesc_2312_1|talent_intro_2312",
+      "en": "+3s [Fatal Current] duration, and grants an additional +50% Skill DMG. While [Fatal Current] is active, every time you trigger a Shock effect, you will summon a thunderbolt to strike the affected enemy.",
+      "zh": "惊雷引的持续时间+3秒，技能伤害加成额外增加50%。惊雷引期间，触发电击异常时都会对该敌人召唤一次【惊雷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2124,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2313_1",
+      "en": "+100% [Chain Lightning] Damage",
+      "zh": "连环闪电的基础伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2125,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2313_2",
+      "en": "+200% [Chain Lightning] Damage",
+      "zh": "连环闪电的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2126,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2313_3",
+      "en": "+300% [Chain Lightning] Damage. After the bounce(s) ends, it would bounce back to the initial target and deal extra damage based on total number of bounce(s)",
+      "zh": "连环闪电的基础伤害增加300%。连环闪电弹射结束后，会再次弹回第一个敌人，并造成基于弹射次数的额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2127,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2314_1",
+      "en": "[Chain Lightning] connects all targets hit and complete a circuit, dealing 40% damage of your next shot to all connected targets. (resets on next [Chain Lightning] cast).",
+      "zh": "连环闪电会连结命中的敌人，下次射击命中他们时，会将伤害的40%传导给其他被连结的目标（使用连环闪电后，之前的连结将会失效）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2128,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2314_2",
+      "en": "[Chain Lightning] connects all targets hit and complete a circuit, dealing 70% damage of your next shot to all connected targets. (resets on next [Chain Lightning] cast).",
+      "zh": "连环闪电会连结命中的敌人，下次射击命中他们时，会将伤害的70%传导给其他被连结的目标（使用连环闪电后，之前的连结将会失效）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2129,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2314_3",
+      "en": "[Chain Lightning] connects all targets hit and complete a circuit, dealing 100% damage of your next shot to all connected targets.",
+      "zh": "连环闪电会连结命中的敌人，下次射击命中他们时，会将伤害的100%传导给其他被连结的目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2130,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2315_1",
+      "en": "+20% DMG for next shot or skill for every damage dealt from [Chain Lightning] (Up to 60%)",
+      "zh": "连环闪电造成伤害后，都会使下一次射击或技能的伤害增加20%（最多增加60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2131,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2315_2",
+      "en": "+30% DMG for next shot or skill for every damage dealt from [Chain Lightning] (Up to 90%)",
+      "zh": "连环闪电造成伤害后，都会使下一次射击或技能的伤害增加30%（最多增加90%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2132,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2315_3",
+      "en": "+40% DMG for next shot or skill for every damage dealt from [Chain Lightning] (Up to 200%)",
+      "zh": "连环闪电造成伤害后，都会使下一次射击或技能的伤害增加40%（最多增加200%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2133,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2316_1",
+      "en": "+2 bounce and +2 max capacity for [Chain Lightning]",
+      "zh": "连环闪电的弹射次数+2，储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2134,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2316_2",
+      "en": "+3 bounce and +4 max capacity for [Chain Lightning]",
+      "zh": "连环闪电的弹射次数+3，储存上限+4",
+      "wrapFont": true
+    }
+  ]
+}

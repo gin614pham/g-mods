@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p01",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 13851,
+      "section": "SpecialText",
+      "rawKey": "specialtext_0",
+      "en": "Player level required",
+      "zh": "需要玩家等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13852,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1",
+      "en": "Unlock and Level Up your Hero to make it stronger!",
+      "zh": "解锁该英雄后即可对英雄进行升级，让他变得更强！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13853,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2",
+      "en": "Insufficient Gold",
+      "zh": "金币不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13854,
+      "section": "SpecialText",
+      "rawKey": "specialtext_3",
+      "en": "Kills:",
+      "zh": "击败:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13855,
+      "section": "SpecialText",
+      "rawKey": "specialtext_4",
+      "en": "Usage Rate:",
+      "zh": "使用率:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13856,
+      "section": "SpecialText",
+      "rawKey": "specialtext_5",
+      "en": "Hit Rate:",
+      "zh": "命中率:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13857,
+      "section": "SpecialText",
+      "rawKey": "specialtext_6",
+      "en": "Weak Spot Hit Rate:",
+      "zh": "弱点命中率:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13858,
+      "section": "SpecialText",
+      "rawKey": "specialtext_7",
+      "en": "Enter New Name",
+      "zh": "输入你的新名字",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13859,
+      "section": "SpecialText",
+      "rawKey": "specialtext_8",
+      "en": "In-game",
+      "zh": "游戏中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13860,
+      "section": "SpecialText",
+      "rawKey": "specialtext_9",
+      "en": "Online",
+      "zh": "在线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13861,
+      "section": "SpecialText",
+      "rawKey": "specialtext_10",
+      "en": "Me",
+      "zh": "我",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13862,
+      "section": "SpecialText",
+      "rawKey": "specialtext_11",
+      "en": "Friends",
+      "zh": "好友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13863,
+      "section": "SpecialText",
+      "rawKey": "specialtext_12",
+      "en": "My ID",
+      "zh": "我的编号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13864,
+      "section": "SpecialText",
+      "rawKey": "specialtext_13",
+      "en": "Enter an ID or Name...",
+      "zh": "输入编号或名字...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13865,
+      "section": "SpecialText",
+      "rawKey": "specialtext_14",
+      "en": "Search",
+      "zh": "搜索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13866,
+      "section": "SpecialText",
+      "rawKey": "specialtext_15",
+      "en": "Delete friends",
+      "zh": "删除好友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13867,
+      "section": "SpecialText",
+      "rawKey": "specialtext_16",
+      "en": "All",
+      "zh": "全部",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13868,
+      "section": "SpecialText",
+      "rawKey": "specialtext_17",
+      "en": "Hero",
+      "zh": "英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13869,
+      "section": "SpecialText",
+      "rawKey": "specialtext_18",
+      "en": "Occult Scroll",
+      "zh": "秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13870,
+      "section": "SpecialText",
+      "rawKey": "specialtext_19",
+      "en": "View Activated",
+      "zh": "查看已激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13871,
+      "section": "SpecialText",
+      "rawKey": "specialtext_20",
+      "en": "Weapon",
+      "zh": "武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13872,
+      "section": "SpecialText",
+      "rawKey": "specialtext_21",
+      "en": "Activation Cost:",
+      "zh": "激活消耗：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13873,
+      "section": "SpecialText",
+      "rawKey": "specialtext_22",
+      "en": "Activate",
+      "zh": "激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13874,
+      "section": "SpecialText",
+      "rawKey": "specialtext_23",
+      "en": "Level Up Rewards",
+      "zh": "升级奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13875,
+      "section": "SpecialText",
+      "rawKey": "specialtext_24",
+      "en": "Click on empty space to return",
+      "zh": "点击空白处确认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13876,
+      "section": "SpecialText",
+      "rawKey": "specialtext_25",
+      "en": "Reconnecting. Please hold on...",
+      "zh": "重新连接中，请稍等...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13877,
+      "section": "SpecialText",
+      "rawKey": "specialtext_26",
+      "en": "You have logged into another device.",
+      "zh": "您已被顶号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13878,
+      "section": "SpecialText",
+      "rawKey": "specialtext_27",
+      "en": "Yes",
+      "zh": "是",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13879,
+      "section": "SpecialText",
+      "rawKey": "specialtext_28",
+      "en": "Small caliber ammo. Able to carry a large amount, but it deals low damage.",
+      "zh": "子弹口径很小，能携带很多，但威力不大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13880,
+      "section": "SpecialText",
+      "rawKey": "specialtext_29",
+      "en": "Normal Ammo",
+      "zh": "标准弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13881,
+      "section": "SpecialText",
+      "rawKey": "specialtext_30",
+      "en": "Average caliber ammo. Able to carry a moderate amount, and it deals average damage.",
+      "zh": "子弹口径一般，能携带适量，威力一般",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13882,
+      "section": "SpecialText",
+      "rawKey": "specialtext_31",
+      "en": "Large Ammo",
+      "zh": "大号弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13883,
+      "section": "SpecialText",
+      "rawKey": "specialtext_32",
+      "en": "Special Ammo",
+      "zh": "特种弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13884,
+      "section": "SpecialText",
+      "rawKey": "specialtext_33",
+      "en": "Large caliber ammo. Able to carry a small amount, but it deals high damage.",
+      "zh": "子弹口径很大，能携带很少，但威力巨大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13885,
+      "section": "SpecialText",
+      "rawKey": "specialtext_34",
+      "en": "Golden Goblet",
+      "zh": "金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13886,
+      "section": "SpecialText",
+      "rawKey": "specialtext_35",
+      "en": "A goblet overflowing with mysterious energy. Pick up to enhance power.",
+      "zh": "满载神秘力量酒杯，拾取后可以提升能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13887,
+      "section": "SpecialText",
+      "rawKey": "specialtext_36",
+      "en": "Obtain:",
+      "zh": "获得：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13888,
+      "section": "SpecialText",
+      "rawKey": "specialtext_37",
+      "en": "Ascensions",
+      "zh": "觉醒方向",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13889,
+      "section": "SpecialText",
+      "rawKey": "specialtext_38",
+      "en": "Owned Occult Scroll",
+      "zh": "持有秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13890,
+      "section": "SpecialText",
+      "rawKey": "specialtext_39",
+      "en": "Teammate Stats",
+      "zh": "队友信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13891,
+      "section": "SpecialText",
+      "rawKey": "specialtext_40",
+      "en": "ID",
+      "zh": "编号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13892,
+      "section": "SpecialText",
+      "rawKey": "specialtext_41",
+      "en": "Copy",
+      "zh": "复制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13893,
+      "section": "SpecialText",
+      "rawKey": "specialtext_42",
+      "en": "Overall Play Stats",
+      "zh": "游玩信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13894,
+      "section": "SpecialText",
+      "rawKey": "specialtext_43",
+      "en": "Total Plays",
+      "zh": "游玩次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13895,
+      "section": "SpecialText",
+      "rawKey": "specialtext_44",
+      "en": "Total Game Played",
+      "zh": "游戏时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13896,
+      "section": "SpecialText",
+      "rawKey": "specialtext_45",
+      "en": "Stage Clearance Stats",
+      "zh": "通关信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13897,
+      "section": "SpecialText",
+      "rawKey": "specialtext_46",
+      "en": "Total Stage Clearances",
+      "zh": "通关次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13898,
+      "section": "SpecialText",
+      "rawKey": "specialtext_47",
+      "en": "Shortest Clearance Time",
+      "zh": "最快通关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13899,
+      "section": "SpecialText",
+      "rawKey": "specialtext_48",
+      "en": "Avg. Clearance Time",
+      "zh": "平均通关时长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13900,
+      "section": "SpecialText",
+      "rawKey": "specialtext_49",
+      "en": "Avg. Gold Obtained",
+      "zh": "平均金币获取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13901,
+      "section": "SpecialText",
+      "rawKey": "specialtext_50",
+      "en": "Avg. DMG Dealt",
+      "zh": "平均伤害输出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13902,
+      "section": "SpecialText",
+      "rawKey": "specialtext_51",
+      "en": "Avg. Monsters Killed",
+      "zh": "平均击败怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13903,
+      "section": "SpecialText",
+      "rawKey": "specialtext_52",
+      "en": "DMG Dealt Stats",
+      "zh": "伤害输出信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13904,
+      "section": "SpecialText",
+      "rawKey": "specialtext_53",
+      "en": "Hightest DMG Dealt",
+      "zh": "最大伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13905,
+      "section": "SpecialText",
+      "rawKey": "specialtext_54",
+      "en": "Challenge Log",
+      "zh": "挑战记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13906,
+      "section": "SpecialText",
+      "rawKey": "specialtext_55",
+      "en": "No matches recorded",
+      "zh": "暂无游戏记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13907,
+      "section": "SpecialText",
+      "rawKey": "specialtext_56",
+      "en": "Overview",
+      "zh": "总览",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13908,
+      "section": "SpecialText",
+      "rawKey": "specialtext_57",
+      "en": "Total Challenges",
+      "zh": "总挑战次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13909,
+      "section": "SpecialText",
+      "rawKey": "specialtext_58",
+      "en": "Overall Stats",
+      "zh": "总体信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13910,
+      "section": "SpecialText",
+      "rawKey": "specialtext_59",
+      "en": "You have a Team Invite",
+      "zh": "邀请你加入队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13911,
+      "section": "SpecialText",
+      "rawKey": "specialtext_60",
+      "en": "You have a Friend Request",
+      "zh": "邀请你成为好友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13912,
+      "section": "SpecialText",
+      "rawKey": "specialtext_61",
+      "en": "Accept",
+      "zh": "同意",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13913,
+      "section": "SpecialText",
+      "rawKey": "specialtext_62",
+      "en": "Reject",
+      "zh": "拒绝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13914,
+      "section": "SpecialText",
+      "rawKey": "specialtext_63",
+      "en": "Invitation Expired",
+      "zh": "邀请已过期",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13915,
+      "section": "SpecialText",
+      "rawKey": "specialtext_64",
+      "en": "Allow Teammates to Invite",
+      "zh": "允许队员邀请",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13916,
+      "section": "SpecialText",
+      "rawKey": "specialtext_65",
+      "en": "Level:",
+      "zh": "等级：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13917,
+      "section": "SpecialText",
+      "rawKey": "specialtext_66",
+      "en": "Invite",
+      "zh": "邀请",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13918,
+      "section": "SpecialText",
+      "rawKey": "specialtext_67",
+      "en": "Add Friend",
+      "zh": "添加好友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13919,
+      "section": "SpecialText",
+      "rawKey": "specialtext_68",
+      "en": "Cancel",
+      "zh": "取消",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13920,
+      "section": "SpecialText",
+      "rawKey": "specialtext_69",
+      "en": "Appoint Captain",
+      "zh": "任命队长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13921,
+      "section": "SpecialText",
+      "rawKey": "specialtext_70",
+      "en": "Kick Out",
+      "zh": "逐出队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13922,
+      "section": "SpecialText",
+      "rawKey": "specialtext_71",
+      "en": "Restore to default",
+      "zh": "恢复默认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13923,
+      "section": "SpecialText",
+      "rawKey": "specialtext_72",
+      "en": "Apply",
+      "zh": "应用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13924,
+      "section": "SpecialText",
+      "rawKey": "specialtext_73",
+      "en": "Account Settings",
+      "zh": "账号管理",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13925,
+      "section": "SpecialText",
+      "rawKey": "specialtext_74",
+      "en": "Enter Text",
+      "zh": "输入文字",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13926,
+      "section": "SpecialText",
+      "rawKey": "specialtext_75",
+      "en": "Press Enter to open Chat.",
+      "zh": "按下回车键打开文本聊天。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13927,
+      "section": "SpecialText",
+      "rawKey": "specialtext_76",
+      "en": "Full",
+      "zh": "已满",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13928,
+      "section": "SpecialText",
+      "rawKey": "specialtext_77",
+      "en": "Reload Ammo",
+      "zh": "装填子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13929,
+      "section": "SpecialText",
+      "rawKey": "specialtext_78",
+      "en": "Open Store",
+      "zh": "打开 商店",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13930,
+      "section": "SpecialText",
+      "rawKey": "specialtext_79",
+      "en": "Reload",
+      "zh": "装填",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13931,
+      "section": "SpecialText",
+      "rawKey": "specialtext_80",
+      "en": "Offline",
+      "zh": "离线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13932,
+      "section": "SpecialText",
+      "rawKey": "specialtext_81",
+      "en": "Sniper Rifle",
+      "zh": "狙击枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13933,
+      "section": "SpecialText",
+      "rawKey": "specialtext_82",
+      "en": "Switch",
+      "zh": "替换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13934,
+      "section": "SpecialText",
+      "rawKey": "specialtext_83",
+      "en": "Rescued by Teammate in  6 seconds...",
+      "zh": "被队友救援中 6秒...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13935,
+      "section": "SpecialText",
+      "rawKey": "specialtext_84",
+      "en": "Use Soul Essence to revive?",
+      "zh": "刀币复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13936,
+      "section": "SpecialText",
+      "rawKey": "specialtext_85",
+      "en": "You have been knocked down. Awaiting rescue…",
+      "zh": "你已被击倒，等待救援中...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13937,
+      "section": "SpecialText",
+      "rawKey": "specialtext_86",
+      "en": "Revival",
+      "zh": "复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13938,
+      "section": "SpecialText",
+      "rawKey": "specialtext_87",
+      "en": "Give Up",
+      "zh": "放弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13939,
+      "section": "SpecialText",
+      "rawKey": "specialtext_88",
+      "en": "Knocked down",
+      "zh": "被击倒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13940,
+      "section": "SpecialText",
+      "rawKey": "specialtext_89",
+      "en": "Base DMG",
+      "zh": "基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13941,
+      "section": "SpecialText",
+      "rawKey": "specialtext_90",
+      "en": "CritX",
+      "zh": "暴击倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13942,
+      "section": "SpecialText",
+      "rawKey": "specialtext_91",
+      "en": "Rounds/100s",
+      "zh": "百秒发射量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13943,
+      "section": "SpecialText",
+      "rawKey": "specialtext_92",
+      "en": "Elemental Effect Chance",
+      "zh": "元素异常几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13944,
+      "section": "SpecialText",
+      "rawKey": "specialtext_93",
+      "en": "Magazine",
+      "zh": "弹夹容量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13945,
+      "section": "SpecialText",
+      "rawKey": "specialtext_94",
+      "en": "Add a random Inscription",
+      "zh": "增加一条随机铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13946,
+      "section": "SpecialText",
+      "rawKey": "specialtext_95",
+      "en": "Reforge all Inscriptions",
+      "zh": "重铸所有的铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13947,
+      "section": "SpecialText",
+      "rawKey": "specialtext_96",
+      "en": "Gold",
+      "zh": "金币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13948,
+      "section": "SpecialText",
+      "rawKey": "specialtext_97",
+      "en": "Mystic Gold can be exchanged with Merchants for mystical items, but it cannot be brought out.",
+      "zh": "神秘的金币，可以和商人兑换神奇的道具，但无法带到外面的世界",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13949,
+      "section": "SpecialText",
+      "rawKey": "specialtext_98",
+      "en": "Mystic Store",
+      "zh": "神秘商店",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13950,
+      "section": "SpecialText",
+      "rawKey": "specialtext_99",
+      "en": "Right-click to purchase items",
+      "zh": "单击右键购买商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13951,
+      "section": "SpecialText",
+      "rawKey": "specialtext_100",
+      "en": "Refresh",
+      "zh": "刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13952,
+      "section": "SpecialText",
+      "rawKey": "specialtext_101",
+      "en": "My",
+      "zh": "我的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13953,
+      "section": "SpecialText",
+      "rawKey": "specialtext_102",
+      "en": "Cost",
+      "zh": "升级消耗：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13954,
+      "section": "SpecialText",
+      "rawKey": "specialtext_103",
+      "en": "Purchase",
+      "zh": "购 买",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13955,
+      "section": "SpecialText",
+      "rawKey": "specialtext_104",
+      "en": "Choose an Ascension",
+      "zh": "选择觉醒方向",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13956,
+      "section": "SpecialText",
+      "rawKey": "specialtext_105",
+      "en": "Press Tab to check Ascension",
+      "zh": "Tab查看觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13957,
+      "section": "SpecialText",
+      "rawKey": "specialtext_106",
+      "en": "Available scroll upgrades:",
+      "zh": "总提升次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13958,
+      "section": "SpecialText",
+      "rawKey": "specialtext_107",
+      "en": "Challenge higher level to receive better rewards",
+      "zh": "加油！挑战越高关卡，奖励越丰富~",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13959,
+      "section": "SpecialText",
+      "rawKey": "specialtext_108",
+      "en": "Time",
+      "zh": "用时",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13960,
+      "section": "SpecialText",
+      "rawKey": "specialtext_109",
+      "en": "Defeat Enemies",
+      "zh": "击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13961,
+      "section": "SpecialText",
+      "rawKey": "specialtext_110",
+      "en": "Total Damage",
+      "zh": "总伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13962,
+      "section": "SpecialText",
+      "rawKey": "specialtext_111",
+      "en": "Remaining Coins",
+      "zh": "剩余铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13963,
+      "section": "SpecialText",
+      "rawKey": "specialtext_112",
+      "en": "Challenge Again",
+      "zh": "再次挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13964,
+      "section": "SpecialText",
+      "rawKey": "specialtext_113",
+      "en": "Continue",
+      "zh": "继续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13965,
+      "section": "SpecialText",
+      "rawKey": "specialtext_114",
+      "en": "PEDDLER",
+      "zh": "行脚商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13966,
+      "section": "SpecialText",
+      "rawKey": "specialtext_115",
+      "en": "CRAFTSMAN",
+      "zh": "工匠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13967,
+      "section": "SpecialText",
+      "rawKey": "specialtext_116",
+      "en": "Mysterious Person",
+      "zh": "神秘人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13968,
+      "section": "SpecialText",
+      "rawKey": "specialtext_117",
+      "en": "Rest",
+      "zh": "休息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13969,
+      "section": "SpecialText",
+      "rawKey": "specialtext_118",
+      "en": "Ao Bai",
+      "zh": "獒乌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13970,
+      "section": "SpecialText",
+      "rawKey": "specialtext_119",
+      "en": "None",
+      "zh": "无",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13971,
+      "section": "SpecialText",
+      "rawKey": "specialtext_120",
+      "en": "All Weapons",
+      "zh": "所有武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13972,
+      "section": "SpecialText",
+      "rawKey": "specialtext_121",
+      "en": "Sniper",
+      "zh": "狙击武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13973,
+      "section": "SpecialText",
+      "rawKey": "specialtext_122",
+      "en": "Shotgun",
+      "zh": "霰弹枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13974,
+      "section": "SpecialText",
+      "rawKey": "specialtext_123",
+      "en": "Rifle",
+      "zh": "步枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13975,
+      "section": "SpecialText",
+      "rawKey": "specialtext_124",
+      "en": "Submachine gun",
+      "zh": "冲锋枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13976,
+      "section": "SpecialText",
+      "rawKey": "specialtext_125",
+      "en": "Pistol",
+      "zh": "手枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13977,
+      "section": "SpecialText",
+      "rawKey": "specialtext_126",
+      "en": "Launcher",
+      "zh": "发射器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13978,
+      "section": "SpecialText",
+      "rawKey": "specialtext_127",
+      "en": "Injector",
+      "zh": "喷射器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13979,
+      "section": "SpecialText",
+      "rawKey": "specialtext_128",
+      "en": "Unlocked",
+      "zh": "已解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13980,
+      "section": "SpecialText",
+      "rawKey": "specialtext_129",
+      "en": "Create Save Data",
+      "zh": "新建存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13981,
+      "section": "SpecialText",
+      "rawKey": "specialtext_130",
+      "en": "SAVE DATA",
+      "zh": "存档记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13982,
+      "section": "SpecialText",
+      "rawKey": "specialtext_131",
+      "en": "Game Settings",
+      "zh": "游戏设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13983,
+      "section": "SpecialText",
+      "rawKey": "specialtext_132",
+      "en": "Mouse/Keyboard",
+      "zh": "鼠标/键盘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13984,
+      "section": "SpecialText",
+      "rawKey": "specialtext_133",
+      "en": "Video",
+      "zh": "视频",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13985,
+      "section": "SpecialText",
+      "rawKey": "specialtext_134",
+      "en": "Audio",
+      "zh": "音频",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13986,
+      "section": "SpecialText",
+      "rawKey": "specialtext_135",
+      "en": "On",
+      "zh": "开启",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13987,
+      "section": "SpecialText",
+      "rawKey": "specialtext_136",
+      "en": "Off",
+      "zh": "关闭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13988,
+      "section": "SpecialText",
+      "rawKey": "specialtext_137",
+      "en": "Toggle",
+      "zh": "单击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13989,
+      "section": "SpecialText",
+      "rawKey": "specialtext_138",
+      "en": "Hold",
+      "zh": "长按",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13990,
+      "section": "SpecialText",
+      "rawKey": "specialtext_139",
+      "en": "Normal",
+      "zh": "普通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13991,
+      "section": "SpecialText",
+      "rawKey": "specialtext_140",
+      "en": "Elite",
+      "zh": "精英",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13992,
+      "section": "SpecialText",
+      "rawKey": "specialtext_141",
+      "en": "Boss",
+      "zh": "首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13993,
+      "section": "SpecialText",
+      "rawKey": "specialtext_142",
+      "en": "Monster",
+      "zh": "怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13994,
+      "section": "SpecialText",
+      "rawKey": "specialtext_143",
+      "en": "Found",
+      "zh": "已发现",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13995,
+      "section": "SpecialText",
+      "rawKey": "specialtext_144",
+      "en": "Rare",
+      "zh": "稀有",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13996,
+      "section": "SpecialText",
+      "rawKey": "specialtext_145",
+      "en": "Legendary",
+      "zh": "传说",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13997,
+      "section": "SpecialText",
+      "rawKey": "specialtext_146",
+      "en": "Cursed",
+      "zh": "诅咒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13998,
+      "section": "SpecialText",
+      "rawKey": "specialtext_147",
+      "en": "Solo Stats",
+      "zh": "单人信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13999,
+      "section": "SpecialText",
+      "rawKey": "specialtext_148",
+      "en": "Team Stats",
+      "zh": "组队信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14000,
+      "section": "SpecialText",
+      "rawKey": "specialtext_149",
+      "en": "All Heroes",
+      "zh": "全部英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14001,
+      "section": "SpecialText",
+      "rawKey": "specialtext_150",
+      "en": "Refine",
+      "zh": "伏炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14002,
+      "section": "SpecialText",
+      "rawKey": "specialtext_151",
+      "en": "Talent Level",
+      "zh": "天赋等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14003,
+      "section": "SpecialText",
+      "rawKey": "specialtext_152",
+      "en": "Hero Skills",
+      "zh": "英雄技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14004,
+      "section": "SpecialText",
+      "rawKey": "specialtext_153",
+      "en": "Lv.",
+      "zh": "等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14005,
+      "section": "SpecialText",
+      "rawKey": "specialtext_154",
+      "en": "Connecting",
+      "zh": "连接中..",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14006,
+      "section": "SpecialText",
+      "rawKey": "specialtext_155",
+      "en": "Ready",
+      "zh": "已准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14007,
+      "section": "SpecialText",
+      "rawKey": "specialtext_156",
+      "en": "Cancel Preparation",
+      "zh": "取消准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14008,
+      "section": "SpecialText",
+      "rawKey": "specialtext_157",
+      "en": "Continue Game",
+      "zh": "继续游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14009,
+      "section": "SpecialText",
+      "rawKey": "specialtext_158",
+      "en": "Settings",
+      "zh": "设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14010,
+      "section": "SpecialText",
+      "rawKey": "specialtext_159",
+      "en": "Feedback",
+      "zh": "反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14011,
+      "section": "SpecialText",
+      "rawKey": "specialtext_160",
+      "en": "Quit",
+      "zh": "返回大厅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14012,
+      "section": "SpecialText",
+      "rawKey": "specialtext_161",
+      "en": "Report Issue",
+      "zh": "问题反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14013,
+      "section": "SpecialText",
+      "rawKey": "specialtext_162",
+      "en": "Type of Issues",
+      "zh": "问题类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14014,
+      "section": "SpecialText",
+      "rawKey": "specialtext_163",
+      "en": "Issue Description",
+      "zh": "问题详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14015,
+      "section": "SpecialText",
+      "rawKey": "specialtext_164",
+      "en": "Please kindly describe the issue you have encountered.",
+      "zh": "请客观描述你遇到的问题，文明反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14016,
+      "section": "SpecialText",
+      "rawKey": "specialtext_165",
+      "en": "Submit",
+      "zh": "提交",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14017,
+      "section": "SpecialText",
+      "rawKey": "specialtext_166",
+      "en": "Hotkey",
+      "zh": "快捷键",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14018,
+      "section": "SpecialText",
+      "rawKey": "specialtext_167",
+      "en": "Login",
+      "zh": "登录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14019,
+      "section": "SpecialText",
+      "rawKey": "specialtext_168",
+      "en": "Exit Game",
+      "zh": "退出游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14020,
+      "section": "SpecialText",
+      "rawKey": "specialtext_169",
+      "en": "Paused",
+      "zh": "游戏暂停",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14021,
+      "section": "SpecialText",
+      "rawKey": "specialtext_170",
+      "en": "Saving...",
+      "zh": "保存中...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14022,
+      "section": "SpecialText",
+      "rawKey": "specialtext_171",
+      "en": "Talent",
+      "zh": "天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14023,
+      "section": "SpecialText",
+      "rawKey": "specialtext_172",
+      "en": "Level Up",
+      "zh": "等级提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14024,
+      "section": "SpecialText",
+      "rawKey": "specialtext_173",
+      "en": "When the animation appears, the game is being saved, so please do not exit the game.",
+      "zh": "当该动画出现时，游戏正在进行存盘，请不要关闭游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14025,
+      "section": "SpecialText",
+      "rawKey": "specialtext_174",
+      "en": "Matchmaking",
+      "zh": "匹配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14026,
+      "section": "SpecialText",
+      "rawKey": "specialtext_175",
+      "en": "Game Played:",
+      "zh": "游戏时长：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14027,
+      "section": "SpecialText",
+      "rawKey": "specialtext_176",
+      "en": "Recent Play Time:",
+      "zh": "最近游玩时间：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14028,
+      "section": "SpecialText",
+      "rawKey": "specialtext_177",
+      "en": "Last Played",
+      "zh": "上次游玩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14029,
+      "section": "SpecialText",
+      "rawKey": "specialtext_178",
+      "en": "My ID:",
+      "zh": "我的编号：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14030,
+      "section": "SpecialText",
+      "rawKey": "specialtext_179",
+      "en": "Ascension",
+      "zh": "觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14031,
+      "section": "SpecialText",
+      "rawKey": "specialtext_180",
+      "en": "Soul Essence",
+      "zh": "精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14032,
+      "section": "SpecialText",
+      "rawKey": "specialtext_181",
+      "en": "What is the mission this time?",
+      "zh": "这次的任务是什么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14033,
+      "section": "SpecialText",
+      "rawKey": "specialtext_182",
+      "en": "It is said that demonic aura has appeared at the Longling Tomb in Dragon's Peak.",
+      "zh": "龙虎山那边传来消息，龙陵墓穴似有妖气异动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14034,
+      "section": "SpecialText",
+      "rawKey": "specialtext_183",
+      "en": "(The chaos is spreading uncontrollably...)",
+      "zh": "（此界妖乱也愈演愈烈了...）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14035,
+      "section": "SpecialText",
+      "rawKey": "specialtext_184",
+      "en": "What?",
+      "zh": "什么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14036,
+      "section": "SpecialText",
+      "rawKey": "specialtext_185",
+      "en": "It's nothing. If that's all, I'll leave.",
+      "zh": "无事，若无其他交代，我便走了。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14037,
+      "section": "SpecialText",
+      "rawKey": "specialtext_186",
+      "en": "Take this <color=yellow>Jade Pendant</color>. It should be useful for you.",
+      "zh": "拿着这个<color=yellow>玉佩</color>，对你应当有些作用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14038,
+      "section": "SpecialText",
+      "rawKey": "specialtext_187",
+      "en": "Click here to set out and enter the battlefield.",
+      "zh": "点击此处，出发并进入相应战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14039,
+      "section": "SpecialText",
+      "rawKey": "specialtext_188",
+      "en": "Hahaha! It looks like we have a newcomer!",
+      "zh": "哈哈哈！看来又来了一位新的伙伴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14040,
+      "section": "SpecialText",
+      "rawKey": "specialtext_189",
+      "en": "You can switch between Characters in the Hero tab.",
+      "zh": "你可以在英雄界面，切换想要使用的角色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14041,
+      "section": "SpecialText",
+      "rawKey": "specialtext_190",
+      "en": "Wake up!",
+      "zh": "醒醒！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14042,
+      "section": "SpecialText",
+      "rawKey": "specialtext_191",
+      "en": "What happened……",
+      "zh": "我这是……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14043,
+      "section": "SpecialText",
+      "rawKey": "specialtext_192",
+      "en": "It's just the art of soul regeneration.",
+      "zh": "聚魂重生之术罢了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14044,
+      "section": "SpecialText",
+      "rawKey": "specialtext_193",
+      "en": "Refine Soul Essence you've earned to unlock more talents that will be kept forever in the current save data.",
+      "zh": "炼化精魄并解锁相应的能力，这些能力可以伴随整个游戏存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14045,
+      "section": "SpecialText",
+      "rawKey": "specialtext_194",
+      "en": "Unused Soul Essence cannot be brought back to the Inn. Please try your best to consume them before leaving.",
+      "zh": "未消耗完成的精魄，无法随同魂魄一起被带回客栈。离去前请尽可能的消耗他们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14046,
+      "section": "SpecialText",
+      "rawKey": "specialtext_195",
+      "en": "(*Unlock the Dimension Pouch to make the Jade Pendant bring some of the Soul Essence back to the Inn*)",
+      "zh": "（*解锁时空行囊，可以使玉佩携带部分精魄回返客栈*）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14047,
+      "section": "SpecialText",
+      "rawKey": "specialtext_196",
+      "en": "Since the source of demonic aura was found, the Yoruhime-Maru was eliminated, and the Coastal Rogue were chased away, you can finally take a break.",
+      "zh": "妖气的事情算是找到源头了，夜姬丸毁了，沿海祸乱也消散了，妖事将息，你也该歇歇了吧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14048,
+      "section": "SpecialText",
+      "rawKey": "specialtext_197",
+      "en": "The human heart is an abyss that's filled with greed. Therefore, evil will always exist. Besides, I've always thought there was something strange about the Yoruhime-Maru.",
+      "zh": "人心鬼蜮，欲壑难填，妖是除不尽的。 何况夜姬丸这件事，我总觉得有些蹊跷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14049,
+      "section": "SpecialText",
+      "rawKey": "specialtext_198",
+      "en": "Although there will always be someone who summons the demonic aura for personal gain, whenever demonic aura is mentioned, you overreact. Demonic aura have already been wiped out, so why are you still so paranoid?",
+      "zh": "虽说总会有人为了一己之私引渡妖气，但是一旦提到妖气，你也太执着了。妖气都已经有了大幅消散的迹象，你又何必疑神疑鬼。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14050,
+      "section": "SpecialText",
+      "rawKey": "specialtext_199",
+      "en": "Hmm……By the way, have you ever heard of the Invincible Army?",
+      "zh": "嗯……对了，你听说过天兵么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14051,
+      "section": "SpecialText",
+      "rawKey": "specialtext_200",
+      "en": "That's just a thousand-year-old legend.",
+      "zh": "那都是几千年的传说了。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14052,
+      "section": "SpecialText",
+      "rawKey": "specialtext_201",
+      "en": "What? Are you suspecting that this has something to do with the Invincible Army?",
+      "zh": "怎么？你怀疑这件事和天兵有关？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14053,
+      "section": "SpecialText",
+      "rawKey": "specialtext_202",
+      "en": "Even so, the Longling Tomb bears traces that it was searched, and the Yoruhime-Maru certainly has something to do with the escape to place overseas. Over the years, there's been suspicion that“he”brought thousands of people to Ryukyu.",
+      "zh": "怕是如此，龙陵墓穴有被翻动的痕迹，夜姬丸也和当年远遁海外那件事有关。这些年不是一直有人怀疑“他”带着几千人去了琉球么。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14054,
+      "section": "SpecialText",
+      "rawKey": "specialtext_203",
+      "en": "Over the years, there's been suspicion that“he”brought thousands of people to Ryukyu.",
+      "zh": "这些年不是一直有人怀疑”他”带着几千人去了琉球么。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14055,
+      "section": "SpecialText",
+      "rawKey": "specialtext_204",
+      "en": "There had been no word from the Spirit Realm for years, and even with the chaos happening all around, things remain silent. Besides the people of the Spirit Realm, there may be only one who has the power to summon demonic aura. Could it be?",
+      "zh": "灵界已经好些年没有消息了，就连这次妖乱也不见来人。除开灵界，能如此大范围引动妖气的秘术，也就传说中那个人可能会知道了。难不成？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14056,
+      "section": "SpecialText",
+      "rawKey": "specialtext_205",
+      "en": "It should be",
+      "zh": "应当是了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14057,
+      "section": "SpecialText",
+      "rawKey": "specialtext_206",
+      "en": "Crown Prince",
+      "zh": "太子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14058,
+      "section": "SpecialText",
+      "rawKey": "specialtext_207",
+      "en": "Uncle Bao",
+      "zh": "宝叔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14059,
+      "section": "SpecialText",
+      "rawKey": "specialtext_208",
+      "en": "Hint",
+      "zh": "提示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14060,
+      "section": "SpecialText",
+      "rawKey": "specialtext_209",
+      "en": "Foundry",
+      "zh": "熔炉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14061,
+      "section": "SpecialText",
+      "rawKey": "specialtext_210",
+      "en": "Use",
+      "zh": "使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14062,
+      "section": "SpecialText",
+      "rawKey": "specialtext_211",
+      "en": "Keep going",
+      "zh": "继续前进",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14063,
+      "section": "SpecialText",
+      "rawKey": "specialtext_212",
+      "en": "Kill the remaining monsters",
+      "zh": "击倒剩余怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14064,
+      "section": "SpecialText",
+      "rawKey": "specialtext_213",
+      "en": "Get to the weapon",
+      "zh": "靠近武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14065,
+      "section": "SpecialText",
+      "rawKey": "specialtext_214",
+      "en": "Forward",
+      "zh": "向前",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14066,
+      "section": "SpecialText",
+      "rawKey": "specialtext_215",
+      "en": "Overcome obstacles",
+      "zh": "越过障碍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14067,
+      "section": "SpecialText",
+      "rawKey": "specialtext_216",
+      "en": "Fire",
+      "zh": "开火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14068,
+      "section": "SpecialText",
+      "rawKey": "specialtext_217",
+      "en": "Dash",
+      "zh": "冲刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14069,
+      "section": "SpecialText",
+      "rawKey": "specialtext_218",
+      "en": "Pick up",
+      "zh": "拾取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14070,
+      "section": "SpecialText",
+      "rawKey": "specialtext_219",
+      "en": "More effective against Shields",
+      "zh": "对护盾更有效",
+      "wrapFont": true
+    }
+  ]
+}

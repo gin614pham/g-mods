@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p02",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 645,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7083",
+      "en": "Connecting",
+      "zh": "连接中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 646,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7084",
+      "en": "Matching",
+      "zh": "匹配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 647,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7085",
+      "en": "Matching Teammates({0}/{1})",
+      "zh": "匹配队友中({0}/{1})",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 648,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7086",
+      "en": "Starting Soon",
+      "zh": "即将开始",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 780,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7087",
+      "en": "Armor-Piercing Shell",
+      "zh": "穿甲炮弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 781,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7088",
+      "en": "Artillery shells can break enemies' barriers!",
+      "zh": "炮弹可以击穿敌人的屏障！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 782,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7090",
+      "en": "Team Up",
+      "zh": "组队",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 783,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7089",
+      "en": "Solo",
+      "zh": "单人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 784,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2119",
+      "en": "Challenge succeed! The Treasure Chest has been opened!",
+      "zh": "挑战成功，宝箱开启了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 785,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2120",
+      "en": " Challenge failed! The Treasure Chest is locked!",
+      "zh": "挑战失败，宝箱锁定了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 786,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2121",
+      "en": " As you have already made a challenge, the energy of the portal has dissipated...",
+      "zh": "你已经挑战过了，这里的传送能量已经消散......",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 925,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7091",
+      "en": "Matching",
+      "zh": "匹配中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 926,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2025",
+      "en": "Stage completed",
+      "zh": "关卡已达成",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 931,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2226",
+      "en": "<sprite name=icon_4508>Insufficient grenade",
+      "zh": "<sprite name=icon_4508>手雷不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 932,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2227",
+      "en": "Insufficient ammo",
+      "zh": "弹药不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 933,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2230",
+      "en": "Cooling down",
+      "zh": "冷却中",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 934,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7092",
+      "en": "Team objectives changed to {0}",
+      "zh": "队伍目标改为{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 935,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7093",
+      "en": "Deploy",
+      "zh": "出战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 936,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7094",
+      "en": "Deployed",
+      "zh": "已出战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 937,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7095",
+      "en": "{0}h {1}m {2}s",
+      "zh": "{0}时{1}分{2}秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 963,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7096",
+      "en": "{0}m {1}s",
+      "zh": "{0}分{1}秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 964,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7097|settinginfopc_muldesc_305_1",
+      "en": "Fullscreen",
+      "zh": "全屏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 965,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7098|settinginfopc_muldesc_305_3",
+      "en": "Windowed",
+      "zh": "窗口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 980,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7099",
+      "en": "Borderless",
+      "zh": "全屏无边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1031,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7100",
+      "en": "Game progress saved. You can have a rest at the inn",
+      "zh": "游戏进度已保存，少侠可以返回客栈稍作歇息",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1072,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2231",
+      "en": "The portal is still charging. please try again after $target s!",
+      "zh": "传送能量未集满，请$target秒后再试!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1073,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7101",
+      "en": "Save data limit reached, unable to create more.",
+      "zh": "已到达存档上限，无法继续创建",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1074,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7102|conversation_desc_1074",
+      "en": "Not enough Soul Essence",
+      "zh": "精魄不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1075,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7104|c_syschat_name_1014",
+      "en": "Not enough level",
+      "zh": "等级不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1076,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7109",
+      "en": "Level {0} Required",
+      "zh": "需达到{0}级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1077,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7111",
+      "en": "Unlock at level {0}",
+      "zh": "{0}级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1078,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7112",
+      "en": "Unlocks at level {0}：{2}",
+      "zh": "{0}级解锁：{2}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1079,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7116",
+      "en": "Bind Occult Scroll",
+      "zh": "绑定秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1170,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7117",
+      "en": "Oh adventurer, you need to lose something before obtaining something......",
+      "zh": "冒险者，想要获得什么，必须先失去点什么......",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1171,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7118",
+      "en": "Trade",
+      "zh": "来做个交易吧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1172,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7120",
+      "en": "Search Scroll",
+      "zh": "探寻秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1173,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7121",
+      "en": "Give",
+      "zh": "交出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1174,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7122",
+      "en": "Obtain",
+      "zh": "获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1175,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7124",
+      "en": "Invincibility",
+      "zh": "无敌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1206,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1010",
+      "en": "Team leader needs to be at least level {0} (Currently level {1}).",
+      "zh": "队长至少需要{0}级(当前{1}级)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1209,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_101",
+      "en": "Close all interfaces when getting hurt",
+      "zh": "受伤时自动关闭次级界面",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1210,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_102",
+      "en": "Include default weapon when switching weapons",
+      "zh": "切武器时切换初始武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1211,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_103",
+      "en": "Grenade Trajectory",
+      "zh": "显示投掷辅助线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1212,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_104",
+      "en": "Zoom Mode",
+      "zh": "武器开镜模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1213,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_105",
+      "en": "Select Language",
+      "zh": "语言选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1214,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_201",
+      "en": "Look Sensitivity",
+      "zh": "鼠标灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1215,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_202",
+      "en": "Vertical Look Sensitivity",
+      "zh": "镜头Y轴灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1216,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_206|settinginfopc_name_518",
+      "en": "Zoom Sensitivity",
+      "zh": "武器开镜灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1217,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_250|settinginfopc_desc_250",
+      "en": "Weapon I",
+      "zh": "切换到 武器 I",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1218,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_251|settinginfopc_desc_251",
+      "en": "Weapon II",
+      "zh": "切换到 武器 II",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1219,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_252|settinginfopc_name_275|settinginfopc_desc_252|settinginfopc_desc_275",
+      "en": "Default Weapon",
+      "zh": "切换到 初始武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1220,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_253|settinginfopc_desc_253",
+      "en": "Primary Skill",
+      "zh": "使用主要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1221,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_254|settinginfopc_desc_254",
+      "en": "Secondary Skill",
+      "zh": "使用次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1222,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_255|settinginfopc_desc_255|remapkey_name_536|remapkey_desc_536",
+      "en": "Open/Close backpack",
+      "zh": "打开/关闭背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1223,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_256|settinginfopc_desc_256",
+      "en": "Interact/Use",
+      "zh": "交互/使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1224,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_257|settinginfopc_desc_257",
+      "en": "Reload",
+      "zh": "再装填",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1225,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_258",
+      "en": "Weapon Skill",
+      "zh": "使用武器技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1226,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_259",
+      "en": "Interrupt Charging/Dual-Wielding/Mechanism recall",
+      "zh": "打断蓄力/精英双持/回收秘器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1227,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_260|settinginfopc_desc_260|remapkey_name_540|remapkey_desc_540",
+      "en": "Switch Fire Mode",
+      "zh": "切换射击模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1228,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_261",
+      "en": "Dash",
+      "zh": "使用冲刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1229,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_262|settinginfopc_desc_262",
+      "en": "Move Forward",
+      "zh": "前进",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1230,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_263|settinginfopc_desc_263",
+      "en": "Move Backward",
+      "zh": "后退",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1231,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_264|settinginfopc_desc_264",
+      "en": "Move Left",
+      "zh": "左移",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1232,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_265|settinginfopc_desc_265",
+      "en": "Move Right",
+      "zh": "右移",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1233,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_266|settinginfopc_desc_266|remapkey_name_542|remapkey_desc_542",
+      "en": "Jump",
+      "zh": "跳跃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1234,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_267|settinginfopc_desc_267",
+      "en": "Switch to Previous Weapon",
+      "zh": "切换到前一把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1235,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_268|settinginfopc_desc_268",
+      "en": "Switch to Next Weapon",
+      "zh": "切换到后一把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1236,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_270|settinginfopc_desc_270",
+      "en": "Controller Jump",
+      "zh": "手柄跳跃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1237,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_271|settinginfopc_desc_271",
+      "en": "Controller Dash",
+      "zh": "手柄瞬移",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1238,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_272|settinginfopc_desc_272",
+      "en": "Controller Fire",
+      "zh": "手柄开火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1239,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_273|settinginfopc_desc_273",
+      "en": "Controller Weapon Skill",
+      "zh": "手柄武器技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1240,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_274|settinginfopc_desc_274",
+      "en": "Switch to Another Weapon",
+      "zh": "切换另外一把主武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1241,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_276|settinginfopc_desc_276",
+      "en": "Controller Switch Fire Mode",
+      "zh": "手柄切换武器模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1242,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_277|settinginfopc_desc_277",
+      "en": "Controller Interaction/Reload",
+      "zh": "手柄交互，填弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1243,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_278|settinginfopc_desc_278",
+      "en": "Controller Interrupt Charging",
+      "zh": "手柄打断蓄力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1244,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_279|settinginfopc_desc_279",
+      "en": "Controller Hero Primary Skill",
+      "zh": "手柄主要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1245,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_280|settinginfopc_desc_280",
+      "en": "Controller Hero Secondary Skill",
+      "zh": "手柄次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1246,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_281|settinginfopc_desc_281",
+      "en": "Controller Menu",
+      "zh": "手柄游戏菜单",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1247,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_282|settinginfopc_desc_282",
+      "en": "Controller Backpack Interface",
+      "zh": "手柄背包界面",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1248,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_299|settinginfopc_desc_299",
+      "en": "Hotkey Tips",
+      "zh": "热键提示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1249,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_301",
+      "en": "FOV",
+      "zh": "主相机FOV",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1250,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_302|settinginfopc_desc_302",
+      "en": "Accelerate Scope",
+      "zh": "镜头加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1251,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_303",
+      "en": "Maximum Framerate",
+      "zh": "最高帧数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1252,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_304",
+      "en": "Post-processing Level",
+      "zh": "后处理等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1253,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_305",
+      "en": "Display Mode",
+      "zh": "显示模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1254,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_306",
+      "en": "Aspect Ratio",
+      "zh": "屏幕宽高比",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1255,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_307",
+      "en": "Resolution",
+      "zh": "分辨率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1256,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_308",
+      "en": "Vertical Sync",
+      "zh": "垂直同步",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1257,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_309",
+      "en": "Anti-aliasing",
+      "zh": "抗锯齿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1258,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_310",
+      "en": "Shadow Quality",
+      "zh": "阴影等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1259,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_311|settinginfopc_desc_311",
+      "en": "Refraction Effect",
+      "zh": "折射效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1260,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_312",
+      "en": "Image Quality",
+      "zh": "画质等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1261,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_313",
+      "en": "Anisotropic Sampling",
+      "zh": "各向异性采样",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1262,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_400",
+      "en": "Main Volume",
+      "zh": "主音量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1263,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_401",
+      "en": "Background Music",
+      "zh": "背景音乐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1264,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_402",
+      "en": "Sound Effect",
+      "zh": "游戏音效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1265,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_101",
+      "en": "Upon enabling the option, during interaction with backpack, store, craftsman and other related interfaces, the interaction interface will be automatically closed upon the attack by enemies.",
+      "zh": "<b>受伤时自动关闭次级界面：</b>\\n开启后会在玩家受到伤害时自动关闭交互窗口或前置界面。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1266,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_102",
+      "en": "If enabled, include the default weapon while switching to a different weapon",
+      "zh": "<b>切武器时切换初始武器：</b>\\n开启后切换武器时，可以切换到初始武器。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1267,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_103",
+      "en": "Upon enabling this option, track of grenade will be shown during the toss of grenade.",
+      "zh": "<b>显示投掷辅助线：</b>\\n开启后显示手雷的投掷轨迹。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1268,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_104",
+      "en": "Changes the zoom functionality to be a toggle or hold to use",
+      "zh": "<b>武器开镜模式：</b>\\n单击：\\n单击“武器技能键”切换开镜状态/关镜状态。\\n\\n按住：\\n按住“武器技能键”以维持开镜状态，松开则退出开镜状态。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1269,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_105",
+      "en": "Select Language",
+      "zh": "<b>语言选择：</b>\\n调整游戏的主要语言。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1270,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_201",
+      "en": "How sensitive the cross-hair movement is",
+      "zh": "<b>鼠标灵敏度：</b>\\n调整鼠标的灵敏度，影响玩家移动镜头时的速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1271,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_202",
+      "en": "Only affects the sensitivity of crosshair Yaxis. The higher the value, the more sensitive the crosshair movement.",
+      "zh": "仅影响普通状态准星的Y轴灵敏度，数值越高准星纵向移动越灵敏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1272,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_206",
+      "en": "Shows the percentage of sensitivity against basic scoping during weapon sight mode",
+      "zh": "<b>武器开镜灵敏度：</b>\\n调整武器在开镜状态时的鼠标灵敏度大小，影响玩家处于武器开镜状态下时，镜头的移动速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1273,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_259",
+      "en": "Interrupt Charging/Dual-Wielding\\n<b> When 'Bind Mechanism recall to middle mouse button' is enabled: </b>\\nMiddle mouse button recall mechanism",
+      "zh": "打断蓄力/精英双持\\n<b>秘器回收绑定中键设为开启时：</b>\\n中键回收秘器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1274,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_301",
+      "en": "The higher the value, the wider the player's vision.",
+      "zh": "<b>主相机FOV：</b>\\n调整角色的基础视野，数值越大视角范围越大。 玩家可以通过适当的调节视野大小以缓解晕动症。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1275,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_303",
+      "en": "Frame limit of the game. The real frame limit cannot exceed the fixed value. The higher the frame value, the smoother the game playing.",
+      "zh": "<b>最高帧数：</b>\\n调整画面的帧数上限。通过固定帧数上限的方式，降低硬件负载，帧数越高动画越流畅，硬件负载越高。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1276,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_304",
+      "en": "Quality of the post-processing",
+      "zh": "<b>后处理等级：</b>\\n调整画面的后期渲染程度，等级越高后期渲染质量越高。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1277,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_305",
+      "en": "Game Display Mode",
+      "zh": "<b>显示模式：</b>\\n调整游戏在屏幕上的显示方式。\\n\\n全屏：\\n游戏客户端占满全屏。\\n\\n全屏无边框：\\n游戏客户端将窗口化，以无边框的形式占满指定区域。\\n\\n窗口：\\n游戏客户端将填满一个窗口。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1278,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_306",
+      "en": "Different aspect ratio features different corresponding resolution.",
+      "zh": "<b>屏幕宽高比：</b>\\n选择游戏使用的宽高比。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1279,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_307",
+      "en": "Determine image quality of the game",
+      "zh": "<b>分辨率：</b>\\n调整游戏画面的细节程度，分辨率越高画面细节越丰富。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1280,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_308",
+      "en": "Upon enabling, FPS won't exceed the refresh rate of the screen to avoid screen tearing.",
+      "zh": "<b>垂直同步：</b>\\n开启后通过固定帧数的方式降低输入的延迟时间，以避免画面撕裂。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1281,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_309",
+      "en": "Smoothen the model's edge upon rendering.",
+      "zh": "<b>抗锯齿：</b>\\n调整渲染时柔化模型边缘的等级，等级越高角色边缘越柔和。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1282,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_310",
+      "en": "Determine the quality of all shadows.",
+      "zh": "<b>阴影等级：</b>\\n调整游戏的的阴影细节，等级越高阴影越细致。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1283,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_312",
+      "en": "Determine the quality of visual effects.",
+      "zh": "<b>画质等级：</b>\\n调整画面质量，等级越高游戏的画面质量越高。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1284,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_313",
+      "en": "Adjust the quality level of anisotropy filtering. The higher the level, the clearer the texture of an object when being observed from a small angle.",
+      "zh": "<b>各向异性采样：</b>\\n调整游戏对于各向异性的处理等级，等级越高小角度观察物体时看到的物体纹理越细致。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1285,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_400",
+      "en": "Set the volume for all game sounds and music",
+      "zh": "<b>主音量：</b>\\n调整游戏整体音量的大小。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1286,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_401",
+      "en": "Set the volume for all background music",
+      "zh": "<b>背景音乐：</b>\\n调整游戏内背景音乐的音量大小。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1287,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_402",
+      "en": "Set the volume for all sound effects",
+      "zh": "<b>游戏音效：</b>\\n调整游戏内音效的音量大小。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1288,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_303_1",
+      "en": "30",
+      "zh": "30",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1289,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_303_2",
+      "en": "60",
+      "zh": "60",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1290,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_303_3",
+      "en": "72",
+      "zh": "72",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1291,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_303_4",
+      "en": "144",
+      "zh": "144",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1292,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_304_1|settinginfopc_muldesc_310_1|settinginfopc_muldesc_312_2|settinginfopc_muldesc_313_1|settinginfopc_muldesc_314_1|settinginfopc_muldesc_324_1",
+      "en": "Low",
+      "zh": "低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1293,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_304_2|settinginfopc_muldesc_310_2|settinginfopc_muldesc_312_3|settinginfopc_muldesc_313_2|settinginfopc_muldesc_116_2|settinginfopc_muldesc_324_2",
+      "en": "Medium",
+      "zh": "中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1294,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_305_2",
+      "en": "Borderless",
+      "zh": "无边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1295,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_308_1|settinginfopc_muldesc_500_2|settinginfopc_muldesc_510_2|settinginfopc_muldesc_511_2|settinginfopc_muldesc_512_2|settinginfopc_muldesc_513_2|settinginfopc_muldesc_207_1|settinginfopc_muldesc_504_2|settinginfopc_muldesc_403_1|settinginfopc_muldesc_406_1|settinginfopc_muldesc_407_1|settinginfopc_muldesc_118_1|settinginfopc_muldesc_527_2|settinginfopc_muldesc_327_1|settinginfopc_muldesc_328_1|settinginfopc_muldesc_119_1|settinginfopc_muldesc_121_1|settinginfopc_muldesc_122_1|settinginfopc_muldesc_415_1",
+      "en": "On",
+      "zh": "开启",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1296,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_308_2|settinginfopc_muldesc_309_1|settinginfopc_muldesc_500_1|settinginfopc_muldesc_510_1|settinginfopc_muldesc_511_1|settinginfopc_muldesc_512_1|settinginfopc_muldesc_513_1|conversation_desc_6078|settinginfopc_muldesc_207_2|settinginfopc_muldesc_504_1|settinginfopc_muldesc_403_2|settinginfopc_muldesc_406_2|settinginfopc_muldesc_407_2|settinginfopc_muldesc_118_2|settinginfopc_muldesc_527_1|settinginfopc_muldesc_327_2|settinginfopc_muldesc_328_2|settinginfopc_muldesc_119_2|commonnotify_desc_9489|settinginfopc_muldesc_121_2|settinginfopc_muldesc_122_2|settinginfopc_muldesc_415_2",
+      "en": "Off",
+      "zh": "关闭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1297,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_309_2",
+      "en": "2x",
+      "zh": "2x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1298,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_309_3",
+      "en": "4x",
+      "zh": "4x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1299,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_309_4",
+      "en": "8x",
+      "zh": "8x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1300,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_310_3|settinginfopc_muldesc_312_4|settinginfopc_muldesc_304_3|settinginfopc_muldesc_313_3|settinginfopc_muldesc_314_2|settinginfopc_muldesc_324_3",
+      "en": "High",
+      "zh": "高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1301,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_312_1",
+      "en": "Custom",
+      "zh": "自定义",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1302,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_303_5",
+      "en": "No limit",
+      "zh": "不限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1309,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7125",
+      "en": "Greed is evil, but how many of us can resist it?",
+      "zh": "自知恶果，可谁又能抵住心中的贪婪？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1310,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7126",
+      "en": "I'll try my best to help my descendants.",
+      "zh": "尽吾辈绵薄之力，以助后继之人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1311,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7127",
+      "en": "You want to give it a try?",
+      "zh": "你想试试自己的运气么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1312,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7128",
+      "en": "Maybe you might need any help? Of course, this doesn't come for free.",
+      "zh": "可是需要什么帮助？ 当然，这可不是无偿的！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1313,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7129",
+      "en": "Where else can you find so many Occult Scrolls?",
+      "zh": "在别处，你可看不到这么多秘卷！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1314,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7130",
+      "en": "Look at all this valuable stuff!",
+      "zh": "我这有些好东西，你要看看么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1315,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7131",
+      "en": "Reclaim your unnecessary Occult Scroll for a lo...lovely price.",
+      "zh": "低……高价回收不需要的秘卷！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1316,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7132",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Obtain Scroll]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[获取秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1317,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7133",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Enhance]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[强化铭刻]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1318,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7134",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Upgrade]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[升级武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1319,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7135",
+      "en": "<color=#AD975E>[Reckless]</color>",
+      "zh": "<color=#AD975E>[鲁莽]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1320,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7136",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Respect]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[奉敬]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1321,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7137",
+      "en": "<color=#AD975E>[Sacrifice]</color>",
+      "zh": "<color=#AD975E>[生祭]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1322,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7138",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Greedy]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[贪婪]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1323,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7139",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Calm]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[坦然]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1324,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7140",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Simple Gift Pack]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[包装简陋的礼包]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1325,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7141",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Normal Gift Pack]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[平平无奇的礼包]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1326,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7142",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Luxurious Gift Pack]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[豪奢华美的礼包]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1327,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7143",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Restore HP]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[回复生命]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1328,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7144",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Refresh]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[刷新铭刻]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1329,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7145",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Exchange]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[交换秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1330,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7146",
+      "en": "<color=#AD975E>[Change another]</color>",
+      "zh": "<color=#AD975E>[再换一件]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1331,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7147",
+      "en": "Give one<color=#ee972e> Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "交出一个<color=#ee972e>秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1332,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7148",
+      "en": "Upgrading all <color=#5ADF89>Normal Inscription</color=#5ADF89> for $replace",
+      "zh": "$replace的所有<color=#5ADF89>普通铭刻</color=#5ADF89>提升为<color=#7BE0E6>稀有铭刻</color=#7BE0E6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1333,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7149",
+      "en": "Upgrade $replace",
+      "zh": "升级$replace",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1334,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7150",
+      "en": "Upgrading a <color=#5ADF89>Normal Inscription</color=#5ADF89> for $replace",
+      "zh": "$replace的一条随机<color=#5ADF89>普通铭刻</color=#5ADF89>提升为<color=#7BE0E6>稀有铭刻</color=#7BE0E6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1335,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7151",
+      "en": "Any purchase is not refundable!",
+      "zh": "任何选择都是无法反悔的！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1336,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7152",
+      "en": "………………",
+      "zh": "………………",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1337,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7153",
+      "en": "It's all about luck, no remorse!",
+      "zh": "一切归于运气，尝试了可是不能反悔的！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1338,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7154",
+      "en": "Anything else you need? Bet you do not have anything that I want!",
+      "zh": "怎么，你还需要些什么？ 可我看你也拿不出我想要的东西了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1339,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7155",
+      "en": "Don't be greedy, you already took an Occult Scroll!",
+      "zh": "人可不能太贪心，你已经拿走一个秘卷了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1340,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7156",
+      "en": "Our business is settled, and exchanging is no longer an option.",
+      "zh": "钱货两清，不予退换。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1341,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7157",
+      "en": "What? Don't tell me you've regretted! It's mine now!",
+      "zh": "怎么？ 你想反悔么？ 现在它可是我的了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1342,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7158",
+      "en": "Replace all $replace inscriptions with new ones",
+      "zh": "以新的铭刻替换$replace的所有铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1343,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7159",
+      "en": "Obtain [5512]",
+      "zh": "获得[5512]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1344,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7160|commonnotify_desc_7166",
+      "en": "Obtain [5513]",
+      "zh": "获得[5513]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1345,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7161",
+      "en": "Obtain [5509]",
+      "zh": "获得[5509]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1346,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7162",
+      "en": "Obtain [5510]",
+      "zh": "获得[5510]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1347,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7163",
+      "en": "Obtain [5511]",
+      "zh": "获得[5511]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1348,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7164",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Obtain Copper]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[获得金币]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1349,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7165",
+      "en": "Obtain [5514]",
+      "zh": "获得[5514]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1350,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7167",
+      "en": "<color=#AD975E>[Restore a few HP]</color>",
+      "zh": "<color=#AD975E>[回复少量生命值]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1351,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7168",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[A fair deal]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[公平交易]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1352,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7169",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Stingy]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[一毛不拔]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1353,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7170",
+      "en": "<color=#AD975E>Weapon I</color>",
+      "zh": "<color=#AD975E>[一号位武器]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1354,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7171",
+      "en": "<color=#AD975E>Weapon II</color>",
+      "zh": "<color=#AD975E>[二号位武器]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1357,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7172",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Obtain Scroll]</color></font>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[获得秘卷]</color></font>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1377,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1011",
+      "en": "Different game version",
+      "zh": "版本不同，无法加入房间",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1390,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7173",
+      "en": "Reach Talent Level {0} to unlock",
+      "zh": "天赋等级达到{0}级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1394,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2232",
+      "en": "Escort begins",
+      "zh": "开始护送",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1395,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7174",
+      "en": "Protect the Target!",
+      "zh": "保护宝叔！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1396,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1307",
+      "en": "Hero Switch will take effect on the next adventure",
+      "zh": "切换英雄将在下次冒险生效",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1398,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2233",
+      "en": "#s(162|$$playername:I'm heading there|9072)",
+      "zh": "$$playername：我正在前往这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1399,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2234",
+      "en": "#s(162|$$playername:I've found the exit|9072)",
+      "zh": "$$playername：我发现出口了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1400,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2235",
+      "en": "#s(207|$$playername:I've found the Vault|9072)",
+      "zh": "$$playername：这里有藏宝室",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1401,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2236|commonnotify_desc_2240",
+      "en": "$$playername:I've found a <color=yellow>$name</color>",
+      "zh": "$$playername：这里有<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1402,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2237",
+      "en": "$$playername:I've found a <color=yellow>Golden Goblet</color>",
+      "zh": "$$playername：这里有<color=yellow>金爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1403,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2238",
+      "en": "$$playername:I've found a <color=yellow>peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>行脚商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1404,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2239",
+      "en": "$$playername:I've found a <color=yellow>craftsman</color>",
+      "zh": "$$playername：这里有<color=yellow>工匠</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1405,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2241",
+      "en": "$$playername:I've found a <color=yellow>switch</color>",
+      "zh": "$$playername：这里有<color=yellow>开关</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1406,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2242",
+      "en": "$$playername:Fire bullets to <color=red>$monster</color>",
+      "zh": "$$playername：集火<color=red>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1407,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2243",
+      "en": "$$playername：Thank you!",
+      "zh": "$$playername：谢谢",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1408,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2244",
+      "en": "$$playername：I appreciated it!",
+      "zh": "$$playername：感激不尽",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1409,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2245",
+      "en": "$$playername：Thanks",
+      "zh": "$$playername：感谢",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1410,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2246",
+      "en": "$$playername：Good job!",
+      "zh": "$$playername：干得漂亮",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1411,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2247",
+      "en": "$$playername：You are amazing!",
+      "zh": "$$playername：不愧是你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1412,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2248",
+      "en": "$$playername：Great!",
+      "zh": "$$playername：太棒了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1413,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2249",
+      "en": "$$playername：I need help!",
+      "zh": "$$playername：我需要帮忙",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1414,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2250",
+      "en": "$$playername：SOS",
+      "zh": "$$playername：帮帮我",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1415,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2252|commonnotify_desc_2253",
+      "en": "$$playername-marked <color=yellow>$name</color>",
+      "zh": "$$playername-标记了<color=yellow>$name</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1416,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2254",
+      "en": "$$playername-has found a <color=yellow>Golden Goblet</color>",
+      "zh": "$$playername-标记了一尊<color=yellow>金爵</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1417,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2255",
+      "en": "$$playername-has found a <color=red>Shell</color>",
+      "zh": "$$playername-标记了<color=red>炮弹</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1418,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2257",
+      "en": "$$playername-has found the <color=yellow>Vault</color>",
+      "zh": "$$playername-标记了一处<color=yellow>藏宝室入口</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1419,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2258",
+      "en": "$$playername-has found a <color=yellow>peddler</color>",
+      "zh": "$$playername-标记了一处<color=yellow>行脚商</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1420,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2259",
+      "en": "$$playername-has found a <color=yellow>craftsman</color>",
+      "zh": "$$playername-标记了一处<color=yellow>工匠</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1421,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7175",
+      "en": "Weapon Inscriptions are enhanced!",
+      "zh": "武器的铭刻得到了提升！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1422,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7176",
+      "en": "Weapon Power is increased!",
+      "zh": "武器的威力得到了提升！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1423,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7177",
+      "en": "You have obtained a small bag of copper",
+      "zh": "你获得了一小袋铜币",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1424,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7178",
+      "en": "You feel refreshed--Restoring a few HP",
+      "zh": "你感觉周身舒泰——生命值得到了少量的回复",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1425,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7179",
+      "en": "nullobject<space=0.5em>",
+      "zh": "nullobject<space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1426,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7180",
+      "en": "All Weapon Inscriptions have been changed!",
+      "zh": "武器的所有铭刻都被改变了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1427,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7181",
+      "en": "Let's call it quits!!",
+      "zh": "钱货两讫！！！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1428,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7182",
+      "en": "You've gotten what you want. What more do you want?",
+      "zh": "既有所得，尔复何求？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1429,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_500",
+      "en": "Controller Vibration",
+      "zh": "震动反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1430,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_510|settinginfopc_name_207",
+      "en": "Invert Vertical View",
+      "zh": "垂直反转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1431,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_511",
+      "en": "Invert Horizontal View",
+      "zh": "水平反转",
+      "wrapFont": true
+    }
+  ]
+}

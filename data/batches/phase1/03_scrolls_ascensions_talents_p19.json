@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p19",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 9327,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13730",
+      "en": "Gem Collector",
+      "zh": "天赐玄玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9329,
+      "section": "NormalText",
+      "rawKey": "state_desc_33623_1|state_desc_33937_1",
+      "en": "+(n*2)% Lucky Shot Chance for next shot, (n)% chance to deal 1 extra hit",
+      "zh": "下一次幸运一击几率+(n*2)%，有(n)%几率额外造成一次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9348,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13728|state_name_33571",
+      "en": "Power Surge",
+      "zh": "威能令珏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9431,
+      "section": "NormalText",
+      "rawKey": "state_name_33635|wandcomp_name_2122",
+      "en": "Infinite Dash",
+      "zh": "无限冲刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9432,
+      "section": "NormalText",
+      "rawKey": "state_desc_33635_1",
+      "en": "No CDs on Dash",
+      "zh": "使用冲刺技能不消耗使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9444,
+      "section": "NormalText",
+      "rawKey": "state_desc_33623_2|state_desc_33937_2",
+      "en": "+(n*4)% Lucky Shot Chance for next shot, (n*2)% chance to deal 1 extra hit",
+      "zh": "下一次幸运一击几率+(n*4)%，有(n*2)%几率额外造成一次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9446,
+      "section": "NormalText",
+      "rawKey": "state_desc_33645_1",
+      "en": "+120% weapon DMG",
+      "zh": "武器伤害+120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9447,
+      "section": "NormalText",
+      "rawKey": "state_desc_33647_1",
+      "en": "Lucky Shot Chance +75%",
+      "zh": "幸运一击几率+75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9448,
+      "section": "NormalText",
+      "rawKey": "state_desc_33648_1",
+      "en": "+300% Projectile speed",
+      "zh": "弹道速度+300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9449,
+      "section": "NormalText",
+      "rawKey": "state_desc_33650_1",
+      "en": "-60% Reload Time",
+      "zh": "换弹时间-60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9450,
+      "section": "NormalText",
+      "rawKey": "state_desc_33651_1",
+      "en": "CritX +1x.",
+      "zh": "暴击倍率+1x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9451,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6713|sublime_lvdesc_6713_1",
+      "en": "+200 Essence Chain Base DMG. +50% Soul Strike DMG.",
+      "zh": "镇妖的基础伤害+200，破魂的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9452,
+      "section": "NormalText",
+      "rawKey": "state_desc_33652_1",
+      "en": "+(n*20)% Secondary skill DMG",
+      "zh": "次要技能伤害增加(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9453,
+      "section": "NormalText",
+      "rawKey": "state_desc_33654_1",
+      "en": "The effect of [Vitality Talisman] additionally increases max HP by 7%",
+      "zh": "【生机令牌】的效果可额外增加7%生命上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9457,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3016",
+      "en": "Increase [Qi] capacity",
+      "zh": "【真气】的存储上限增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9458,
+      "section": "NormalText",
+      "rawKey": "state_desc_33655_1",
+      "en": "+(dam*n)% Total DMG from Talisman and Power Gem",
+      "zh": "令牌和增幅玉直接造成的最终伤害提高(dam*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9462,
+      "section": "NormalText",
+      "rawKey": "state_desc_33664_1",
+      "en": "+(n)% weapon DMG",
+      "zh": "武器伤害增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9463,
+      "section": "NormalText",
+      "rawKey": "state_desc_33665_1",
+      "en": "+(n*10)% Total DMG",
+      "zh": "最终伤害提高(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9464,
+      "section": "NormalText",
+      "rawKey": "state_desc_33666_1",
+      "en": "+ (n*20)% Copper drop from defeating enemies",
+      "zh": "击败敌人时，掉落的铜币增加(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9465,
+      "section": "NormalText",
+      "rawKey": "state_desc_33667_1",
+      "en": "Max HP +(n*30)%.",
+      "zh": "生命值上限提高(n*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9483,
+      "section": "NormalText",
+      "rawKey": "state_desc_33674_1",
+      "en": "Primary Skill DMG +(dam*n/100)%",
+      "zh": "主要技能伤害+(dam*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9484,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3707",
+      "en": "Base Attack Power for [Strikes] increases",
+      "zh": "【招式】的基础攻击力增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9485,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3708",
+      "en": "Increase Vigour recovery when [Basic Strike III] hits; Unlock [Basic Strike IV - Flash Star]",
+      "zh": "【基础式-叁】命中敌人时气元回复增加。解锁【基础式-肆-疾星】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9486,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13532|state_name_33688",
+      "en": "Primordial Unity",
+      "zh": "抱元守一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9512,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3015_1",
+      "en": "14% chance to refund cost of [Qi] on shot",
+      "zh": "射击时有14%概率返还消耗的【真气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9513,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3015_2",
+      "en": "20% chance to refund cost of [Qi] on shot",
+      "zh": "射击时有20%概率返还消耗的【真气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9514,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3015_3",
+      "en": "33% chance to refund cost of [Qi] on shot. Obtain 1 [Qi] stack when participating in defeating an enemy",
+      "zh": "射击时有33%概率返还消耗的【真气】。参与击败敌人时，获得1层【真气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9515,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3016_1",
+      "en": "+4 [Qi] capacity; [Qi] stacks cannot fall below 1",
+      "zh": "【真气】存储上限+4层，【真气】层数不会低于1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9516,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3016_2",
+      "en": "+8 [Qi] capacity; [Qi] stacks cannot fall below 3",
+      "zh": "【真气】存储上限+8层，【真气】层数不会低于3层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9517,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3016_3",
+      "en": "+12 [Qi] capacity; +1 [Qi] capacity per 3 Ascension Level; [Qi] stacks cannot fall below 5",
+      "zh": "【真气】存储上限+12层。觉醒等级每有3级，【真气】存储上限+1层。【真气】层数不会低于5层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9518,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3015_1",
+      "en": "14% chance",
+      "zh": "有14%概率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9519,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3015_2",
+      "en": "20% chance",
+      "zh": "有20%概率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9520,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3015_3",
+      "en": "33% chance. Obtain 1 [Qi] stack on enemy defeat",
+      "zh": "有33%概率。参与击败敌人时，获得1层【真气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9521,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3016_1",
+      "en": "+4 capacity; [Qi] stacks cannot fall below 1",
+      "zh": "存储上限+4，【真气】层数不会低于1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9522,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3016_2",
+      "en": "+8 capacity; [Qi] stacks cannot fall below 3",
+      "zh": "存储上限+8，【真气】层数不会低于3层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9523,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3016_3",
+      "en": "+12 capacity; +1 [Qi] capacity per 3 Ascension Level; [Qi] stacks cannot fall below 5",
+      "zh": "存储上限+12。觉醒等级每有3级，【真气】存储上限+1。【真气】层数不会低于5层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9524,
+      "section": "NormalText",
+      "rawKey": "state_desc_33676_1",
+      "en": "Next active skill, Secondary Skill, or shot deals +(dam*n/100)% damage",
+      "zh": "下一次主动技能、次要技能或射击伤害+(dam*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9526,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3709",
+      "en": "DMG of [Advanced Strike I]/[Advanced Strike II] increases. Unlock [Advanced Strike III - Verdict]: Deals massive damage; no Vigour cost when Combo ≥ 30",
+      "zh": "【进阶式-壹】/【进阶式-贰】的基础伤害增加。解锁【进阶式-叁-千钧】：造成大量伤害，当连击次数不小于30时，无需消耗气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9529,
+      "section": "NormalText",
+      "rawKey": "state_desc_33566_1",
+      "en": "Fires all bullets in the Special Ammo clip at once",
+      "zh": "射击时会将特殊弹夹内的子弹全部射出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9530,
+      "section": "NormalText",
+      "rawKey": "state_desc_33681_1",
+      "en": "+ (n*0.5)% damage dealt",
+      "zh": "造成伤害+(n*0.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9535,
+      "section": "NormalText",
+      "rawKey": "state_name_33652|state_name_33654|state_name_33656|state_name_33664|state_name_33690|state_name_33694|state_name_33695",
+      "en": "Talisman Exclusive Affix",
+      "zh": "令牌专属词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9536,
+      "section": "NormalText",
+      "rawKey": "state_name_33653|state_name_33655",
+      "en": "Talisman Affix",
+      "zh": "令牌词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9537,
+      "section": "NormalText",
+      "rawKey": "state_name_33665",
+      "en": "Talisman Exclusive Affix: Total Damage Boost",
+      "zh": "令牌专属词条：最终伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9538,
+      "section": "NormalText",
+      "rawKey": "state_name_33666",
+      "en": "Talisman Exclusive Affix: Enhanced Copper Gain",
+      "zh": "令牌专属词条：铜币增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9539,
+      "section": "NormalText",
+      "rawKey": "state_name_33667",
+      "en": "Talisman Exclusive Affix: Max HP Boost",
+      "zh": "令牌专属词条：生命上限增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9540,
+      "section": "NormalText",
+      "rawKey": "state_desc_33689_1|state_desc_39823_1|state_desc_39828_1",
+      "en": "(dam) DMG stored",
+      "zh": "已储存(dam)点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9545,
+      "section": "NormalText",
+      "rawKey": "state_desc_33688_1",
+      "en": "Lucky Shot Chance +(dam)%.",
+      "zh": "幸运一击加成(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9565,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13605",
+      "en": "Lucky Number",
+      "zh": "骰运亨通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9566,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13605",
+      "en": "Reroll on 1/7/13; on 6/12, obtain an unused Dice of higher Rare (max Legendary)",
+      "zh": "骰子掷出1、7、13点时，可以重新投掷。骰子掷出6、12点时，获得一个尚未投掷的更高稀有度骰子（稀有度最高为传说）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9568,
+      "section": "NormalText",
+      "rawKey": "state_desc_33664_2",
+      "en": "+(n)% weapon DMG, Lucky Shot Chance +100%",
+      "zh": "武器伤害增加(n)%,幸运一击几率+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9571,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6714",
+      "en": "+1 [Qi] stack per enemy hit with [Essence Chain]. After 2 hits on the same enemy,+1 extra [Qi] stack for subsequent hits on that enemy",
+      "zh": "【镇妖】命中敌人获得的【真气】层数+1。命中同一个敌人2次后，后续命中该敌人获得的【真气】层数额外+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9572,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3713",
+      "en": "Increase Lucky Shot Chance when shooting [Shadowbind]. Lucky Shot Bonus increases per 1s [Shadowbind] lasts",
+      "zh": "射击命中【缚影印】时，幸运一击几率增加。【缚影印】每持续1秒，该幸运一击几率加成都会额外增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9573,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3714",
+      "en": "Gain Vigour for every set amount of Ammo that hits enemies",
+      "zh": "每有一定数量的弹药命中敌人，则获得一定数量的气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9574,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3715",
+      "en": "Deal increased DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal], instantly defeat enemies with low HP",
+      "zh": "对被【强化锁云诀】所施加的【缚影印】影响的敌人造成的伤害增加，并可立即击败低生命值的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9575,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3717",
+      "en": "Increase all DMG every 10 Vigour Cost",
+      "zh": "每消耗10点气元，所有伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9576,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5021_1|talent_intro_5021",
+      "en": "Obtained weapons have at least 2 exclusive Inscriptions; +30% Weapon Level",
+      "zh": "获得的武器至少拥有2条专属铭刻，武器等级+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9579,
+      "section": "NormalText",
+      "rawKey": "state_name_33676|s6diceability_name_51316",
+      "en": "Dash Enhance",
+      "zh": "冲刺升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9580,
+      "section": "NormalText",
+      "rawKey": "state_name_33681",
+      "en": "Arcane Box (DMG)",
+      "zh": "秘能魔匣（增伤）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9581,
+      "section": "NormalText",
+      "rawKey": "state_name_33683",
+      "en": "Weapon Level (Main Weapon)",
+      "zh": "武器等级(主武器)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9582,
+      "section": "NormalText",
+      "rawKey": "state_name_33684",
+      "en": "Weapon Level (Sub Weapon)",
+      "zh": "武器等级(副武器)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9583,
+      "section": "NormalText",
+      "rawKey": "state_name_33685",
+      "en": "Arcane Box (Count)",
+      "zh": "秘能魔匣（掉落次数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9585,
+      "section": "NormalText",
+      "rawKey": "state_desc_33677_1",
+      "en": "+ (n)% Lucky Shot Chance for next shot",
+      "zh": "下一次射击的幸运一击几率+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9586,
+      "section": "NormalText",
+      "rawKey": "state_desc_33678_1|state_desc_33904_1",
+      "en": "+ (n*dam/100)% RoF",
+      "zh": "射击速度+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9587,
+      "section": "NormalText",
+      "rawKey": "state_desc_33683_1|state_desc_33684_1",
+      "en": "Weapon Level +(n)",
+      "zh": "武器等级+(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9588,
+      "section": "NormalText",
+      "rawKey": "state_desc_33698_1",
+      "en": "+ (n)% movement speed when injured",
+      "zh": "受伤+(n)%移速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9589,
+      "section": "NormalText",
+      "rawKey": "state_desc_33702_1",
+      "en": "+ (n*dam/100)% damage dealt",
+      "zh": "造成伤害+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9591,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13560",
+      "en": "Within the area of [Spirit Summon], [Leaf Spirit] gains +50% attack speed and guaranteed Elemental Effect on hit. After summoning 250 [Leaf Spirit], Casting [Spirit Summon] fuses 3 [Leaf Spirit] in range into 1 [Forest Spirit]. [Forest Spirit] has 250% Attack Power and max HP of a [Leaf Spirit], receives all [Leaf Spirit] buffs, deals AoE with Normal attacks, and unlocks a new melee skill that deals Attack Power*200% damage",
+      "zh": "【木灵召唤】领域范围内的【木灵】攻击速度增加50%，攻击必定造成元素异常。累计召唤250只【木灵】后，使用【木灵召唤】时，可将技能范围内3只【木灵】合成为一只【森灵】。【森灵】拥有【木灵】250%的攻击力和生命上限，并能享受【木灵】所有效果加成，普通攻击可造成范围伤害，并获得新的近战攻击技能，可造成攻击力*200%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9593,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3801_1",
+      "en": "[Leaf Spirit] DMG +120%",
+      "zh": "【木灵】基础伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9594,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3801_2",
+      "en": "[Leaf Spirit] DMG +240%",
+      "zh": "【木灵】基础伤害增加240%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9595,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3801_3",
+      "en": "[Leaf Spirit] DMG +360%. Triggers an extra attack on Corrosive (max 1 trigger per 1s)",
+      "zh": "【木灵】基础伤害增加360%。【木灵】攻击造成腐蚀异常时立即再次攻击（每1秒最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9596,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3803_1",
+      "en": "[Leaf Spirit]'s first attack deals 100% increased final damage; Per [Wood Spirit] hit: +3% [Leaf Spirit] DMG taken (Max 60%)",
+      "zh": "【木灵】首次攻击最终伤害提高100%。敌人每被【木灵】攻击命中1次，后续受到的【木灵】伤害提高3%（最高60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9597,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3803_2",
+      "en": "[Leaf Spirit]'s first attack deals 250% increased final damage; Per [Leaf Spirit] hit: +4% enemies' [Leaf Spirit] DMG taken (Max 100%)",
+      "zh": "【木灵】首次攻击最终伤害提高250%。敌人每被【木灵】攻击命中1次，后续受到的【木灵】伤害提高4%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9598,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3803_3",
+      "en": "[Leaf Spirit]'s first attack deals 400% increased final damage; Per [Leaf Spirit] hit: +5% enemies' [Leaf Spirit] DMG taken (Max 150%)",
+      "zh": "【木灵】首次攻击最终伤害提高400%。敌人每被【木灵】攻击命中1次，后续受到的【木灵】伤害提高5%（最高150%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9599,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3804_1",
+      "en": "[Leaf Spirit] max HP +20, attack range +5m",
+      "zh": "【木灵】生命上限+20，攻击距离+5米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9600,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3804_2",
+      "en": "[Leaf Spirit] max HP +30, attack range +10m",
+      "zh": "【木灵】生命上限+30，攻击距离+10米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9601,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3804_3",
+      "en": "[Leaf Spirit] max HP +40, no attack range limit. After casting [Spirit Summon], if no enemies in area: all summoned [Leaf Spirit] gain +50% attack speed, +1 attack Projectiles, each attack costs 10 HP",
+      "zh": "【木灵】生命上限+40，攻击无距离限制。释放【木灵召唤】后，若领域没有敌人，则当次召唤的所有【木灵】攻击速度增加50%，攻击弹道数+1，同时每次攻击消耗10点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9602,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3801_1|seasonpassive_desc_4007_51615_2",
+      "en": "+120% base DMG",
+      "zh": "基础伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9603,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3801_2",
+      "en": "Base DMG +240%",
+      "zh": "基础伤害增加240%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9604,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3801_3",
+      "en": "Base DMG +360%, triggers an extra attack on Corrosive (Max 1 trigger per 1s)",
+      "zh": "基础伤害增加360%，造成腐蚀异常时立即再次攻击（每1秒最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9605,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3802_1",
+      "en": "Summon 1 [Leaf Spirit] (30% HP) every 5s. -0.1s CD per hit",
+      "zh": "每隔5秒，召唤一只30%生命值的【木灵】。攻击命中则减少0.1秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9606,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3802_2",
+      "en": "Summon 1 [Leaf Spirit] (40% HP) every 4s. -0.2s CD per hit",
+      "zh": "每隔4秒，召唤一只40%生命值的【木灵】。攻击命中则减少0.2秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9607,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3802_3",
+      "en": "Summon 1 [Leaf Spirit] (50% HP) every 3s. -0.3s CD per hit",
+      "zh": "每隔3秒，召唤一只50%生命值的【木灵】。攻击命中则减少0.3秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9608,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3803_1",
+      "en": "First attack: +100% final damage. Each hit: +3% final damage (up to 60%)",
+      "zh": "首次攻击的最终伤害增加100%。每次命中后，最终伤害提高3%（最高60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9609,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3803_2",
+      "en": "First attack: +250% final damage. Each hit: +4% final damage (up to 100%)",
+      "zh": "首次攻击的最终伤害增加250%。每次命中后，最终伤害提高4%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9610,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3803_3",
+      "en": "First attack: +400% final damage. Each hit: +5% final damage (up to 150%)",
+      "zh": "首次攻击的最终伤害增加400%。每次命中后，最终伤害提高5%（最高150%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9611,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3804_1",
+      "en": "Max HP +20, attack range +5m",
+      "zh": "生命上限+20，攻击距离+5米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9612,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3804_2",
+      "en": "Max HP +30, attack range +10m",
+      "zh": "生命上限+30，攻击距离+10米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9613,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3804_3",
+      "en": "Max HP +40, unlimited attack range. After casting [Spirit Summon], if no enemies in area, all [Leaf Spirit] summoned gain +50% attack speed, +1 attack Projectiles, and each attack costs 10 HP",
+      "zh": "生命上限+40，攻击无距离限制。释放【木灵召唤】后，若领域没有敌人，则当次召唤的所有【木灵】攻击速度增加50%，攻击弹道数+1，同时每次攻击消耗10点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9615,
+      "section": "NormalText",
+      "rawKey": "state_desc_33616_1",
+      "en": "+(n)% Skill DMG",
+      "zh": "获得(n)%技能伤害加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9616,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3701",
+      "en": "[Cloudbind Seal] DMG increased",
+      "zh": "【锁云诀】基础伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9617,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3702",
+      "en": "[Shadowbind] explodes and deals AoE DMG after taking certain Explosion DMG or when expiring",
+      "zh": "【缚影印】受到一定次数的爆炸伤害或消失后会被引爆并产生范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9618,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3703",
+      "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost Vigour to cast [Cloudbind Seal] on the nearest enemy and boost its DMG. After casting [Enhanced Cloudbind Seal], next few [Cloudbind Seal] trigger this effect with no Vigour required or cost",
+      "zh": "施放【锁云诀】命中敌人时，若气元不少于60点，则消耗气元对其最近的敌人施放【锁云诀】，并增加【锁云诀】基础伤害。施放【强化锁云诀】后，后续一定次数的【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9619,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3704",
+      "en": "[Shadowbind] duration and size increase, enemies affected deal reduced DMG",
+      "zh": "【缚影印】的持续时间和尺寸增加，被其影响的敌人造成的伤害减少",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9620,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3705",
+      "en": "Secondary Skillcapacity cap increases, charges recover when Vigour is restored or HP is lost",
+      "zh": "次要技能储存上限提高，回复气元或损失生命值可回复次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9621,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3711",
+      "en": "Increase Max HP. gain extra Max HP during [Rage Morph]. Next [Guard Stance] is free after Cost Vigour",
+      "zh": "增加生命上限。【怒罡化形】持续期间额外增加生命上限。消耗气元后下次【御势】可无消耗施放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9622,
+      "section": "NormalText",
+      "rawKey": "state_name_33709|state_name_33729",
+      "en": "Hero Core",
+      "zh": "英雄核心-墨咻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9623,
+      "section": "NormalText",
+      "rawKey": "state_name_33713",
+      "en": "Hero Core",
+      "zh": "英雄核心-凛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9624,
+      "section": "NormalText",
+      "rawKey": "state_desc_33709_1",
+      "en": "Trigger Chance (n)%",
+      "zh": "触发概率(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9625,
+      "section": "NormalText",
+      "rawKey": "state_desc_33713_1",
+      "en": "CritX +(0.1*n)x.",
+      "zh": "武器暴击倍率+(0.1*n)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9626,
+      "section": "NormalText",
+      "rawKey": "state_desc_33714_1|state_desc_33714_2",
+      "en": "+(0.01*dam)% Skill DMG",
+      "zh": "提升(0.01*dam)%技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9652,
+      "section": "NormalText",
+      "rawKey": "state_desc_33687_1|state_desc_33899_1|state_desc_33900_1",
+      "en": "Lucky Shot Chance +(n)%",
+      "zh": "子弹的幸运一击几率增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9653,
+      "section": "NormalText",
+      "rawKey": "state_desc_33729_1",
+      "en": "Hound attack speed +(n)%",
+      "zh": "碧霄攻击速度+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9656,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3807_1",
+      "en": "[Parasite] DMG +150%",
+      "zh": "【寄生】基础伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9657,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3807_2",
+      "en": "[Parasite] DMG +300%",
+      "zh": "【寄生】基础伤害增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9658,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3807_3",
+      "en": "[Parasite] DMG +450%; +50% DMG for every [Parasite] stack",
+      "zh": "【寄生】基础伤害增加450%。每层【寄生】层数造成的基础伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9659,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3808_1",
+      "en": "When [Seed] spawns, 30% chance to generate 1 Leaf Spirit nearby. This Leaf Spirit has +50% ATK SPD, no attack range limit, applies 1 stacks of Parasite on hit, and vanishes after 3 attacks",
+      "zh": "【种子】生成时有30%几率在附近生成1株【木灵】。该【木灵】无攻击距离限制，攻击速度+50%，攻击附加1层【寄生】，攻击3次后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9660,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3808_2",
+      "en": "When [Seed] spawns, 45% chance to generate 1 Leaf Spirit nearby. This Leaf Spirit has +50% ATK SPD, no attack range limit, applies 1 stacks of Parasite on hit, and vanishes after 4 attacks",
+      "zh": "【种子】生成时有45%几率在附近生成1株【木灵】。该【木灵】无攻击距离限制，攻击速度+50%，攻击附加1层【寄生】，攻击4次后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9661,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3808_3",
+      "en": "When [Seed] spawns, 60% chance to generate 1 Leaf Spirit nearby. This Leaf Spirit has +50% ATK SPD, no attack range limit, applies 2 stacks of Parasite on hit, and vanishes after 3 attacks",
+      "zh": "【种子】生成时有60%几率在附近生成1株【木灵】。该【木灵】无攻击距离限制，攻击速度+50%，攻击附加2层【寄生】，攻击3次后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9662,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3809_1",
+      "en": "[Parasite] triggers every 0.8s; 30% chance to not consume stack on trigger",
+      "zh": "【寄生】触发间隔降低至0.8秒，触发时有30%几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9663,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3809_2",
+      "en": "[Parasite] triggers every 0.6s; 50% chance to not consume stack on trigger",
+      "zh": "【寄生】触发间隔降低至0.6秒，触发时有50%几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9664,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3809_3",
+      "en": "[Parasite] triggers every 0.4s; 70% chance to not consume stack on trigger",
+      "zh": "【寄生】触发间隔降低至0.4秒，触发时有70%几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9665,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3810_1",
+      "en": "When Parasite triggers, 25% chance to attach 1 Seed to the enemy, increasing Parasite DMG taken by 20% (Max 3 stacks)",
+      "zh": "【寄生】触发时，有25%几率在该敌人身上附着1枚种子，使其受到的【寄生】伤害增加20%（最多叠加3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9666,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3810_2",
+      "en": "When Parasite triggers, 35% chance to attach 1 Seed to the enemy, increasing Parasite DMG taken by 25% (Max 4 stacks)",
+      "zh": "【寄生】触发时，有35%几率在该敌人身上附着1枚种子，使其受到的【寄生】伤害增加25%（最多叠加4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9667,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3810_3",
+      "en": "When Parasite triggers, 45% chance to attach 1 Seed to the enemy, increasing Parasite DMG taken by 30% (Max 5 stacks). When an enemy's Parasite stacks reach max, they are Rooted for 1s (per enemy, 4s cooldown)",
+      "zh": "【寄生】触发时，有45%几率在该敌人身上附着1枚种子，使其受到的【寄生】伤害增加30%（最多叠加5层）。敌人身上【寄生】层数达到上限时，受到1秒的禁锢效果（每名敌人4秒内最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9668,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3811_1",
+      "en": "Secondary Skill capacity +4. 20% chance to drop Secondary Skill supply on [Leaf Spirit]'s attack",
+      "zh": "次要技能储存上限+4。【木灵】攻击时有20%几率掉落次要技能补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9669,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3811_2",
+      "en": "Secondary Skill capacity +8. 30% chance to drop Secondary Skill supply on [Leaf Spirit]'s attack",
+      "zh": "次要技能储存上限+8。【木灵】攻击时有30%几率掉落次要技能补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9670,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3811_3",
+      "en": "Secondary Skill capacity +12. 40% chance to drop Secondary Skill supply on [Leaf Spirit]'s attack",
+      "zh": "次要技能储存上限+12。【木灵】攻击时有40%几率掉落次要技能补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9671,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3807_1",
+      "en": "+150%",
+      "zh": "增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9672,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3807_2",
+      "en": "+300%",
+      "zh": "增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9673,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3807_3",
+      "en": "+450%. +50% DMG per stack",
+      "zh": "增加450%。每层【寄生】层数造成的基础伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9674,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3808_1",
+      "en": "30% chance, applies 1 stacks of Parasite. Vanishes after 3 attacks.",
+      "zh": "30%几率。攻击附加1层【寄生】。攻击3次后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9675,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3808_2",
+      "en": "45% chance, applies 1 stacks of Parasite. Vanishes after 4 attacks.",
+      "zh": "45%几率。攻击附加1层【寄生】。攻击4次后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9676,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3808_3",
+      "en": "60% chance, applies 2 stacks of Parasite. Vanishes after 3 attacks.",
+      "zh": "60%几率。攻击附加2层【寄生】。攻击3次后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9677,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3809_1",
+      "en": "Triggers every 0.8s, 30% chance to not consume stacks on trigger",
+      "zh": "降低至0.8秒，触发时30%几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9678,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3809_2",
+      "en": "Triggers every 0.6s, 50% chance to not consume stacks on trigger",
+      "zh": "降低至0.6秒，触发时50%几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9679,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3809_3",
+      "en": "Triggers every 0.4s, 70% chance to not consume stacks on trigger",
+      "zh": "降低至0.4秒，触发时70%几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9680,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3810_1",
+      "en": "25% chance, increases DMG taken by 20% (Max 3 stacks)",
+      "zh": "25%几率，增加20%（最多叠加3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9681,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3810_2",
+      "en": "35% chance, increases DMG taken by 25% (Max 4 stacks)",
+      "zh": "35%几率，增加25%（最多叠加4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9682,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3810_3",
+      "en": "45% chance, increases DMG taken by 30% (Max 5 stacks). At max stacks, Roots enemy for 1s (per enemy, 4s cooldown)",
+      "zh": "45%几率，增加30%（最多叠加5层）。敌人身上【寄生】层数达到上限时，受到1秒的禁锢效果（每名敌人4秒内最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9683,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3811_1",
+      "en": "Capacity +4. 20% chance to drop",
+      "zh": "上限+4。20%几率掉落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9684,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3811_2",
+      "en": "Capacity +8. 30% chance to drop",
+      "zh": "上限+8。30%几率掉落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9685,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3811_3",
+      "en": "Capacity +12. 40% chance to drop",
+      "zh": "上限+12。40%几率掉落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9686,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3810",
+      "en": "When Parasite triggers, has a chance to attach 1 Seed to the enemy, increasing Parasite DMG taken",
+      "zh": "【寄生】触发时，有几率在该敌人身上附着1枚种子，使其受到的【寄生】伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9687,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13561",
+      "en": "Auto pick up seeds within 12m. +5% [Parasite] final DMG per pick up for 10s (max 200%). When [Parasite] stacks exceed the limit on an enemy, per excess stack instantly trigger 50% [Parasite] DMG",
+      "zh": "自动拾取12米范围内的种子。每拾取1枚种子，【寄生】的最终伤害提高5%，持续10秒（最高200%）。对敌人添加的【寄生】超出层数上限时，每溢出1层，立即触发1次50%的【寄生】伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9704,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3802_1",
+      "en": "Summon 1 [Leaf Spirit] (30% HP) near a random enemy in front every 5s. -0.1s [Spirit Summon] CD per hit",
+      "zh": "每隔5秒，在前方随机敌人身旁召唤1只30%生命值的【木灵】。【木灵】每攻击命中1次，【木灵召唤】冷却时间减少0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9705,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3802_2",
+      "en": "Summon 1 [Leaf Spirit] 40% HP) near a random enemy in front every 4s. -0.2s [Spirit Summon] CD per hit",
+      "zh": "每隔4秒，在前方随机敌人身旁召唤1只40%生命值的【木灵】。【木灵】每攻击命中1次，【木灵召唤】冷却时间减少0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9706,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3802_3",
+      "en": "Summon 1 [Leaf Spirit] (50% HP) near a random enemy in front every 3s. -0.3s [Spirit Summon] CD per hit",
+      "zh": "每隔3秒，在前方随机敌人身旁召唤1只50%生命值的【木灵】。【木灵】每攻击命中1次，【木灵召唤】冷却时间减少0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9707,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3802",
+      "en": "Periodically summon 1 [Leaf Spirit] near enemies. Each hit reduces [Spirit Summon] CD",
+      "zh": "每隔一定时间，在敌人身旁召唤一只【木灵】，【木灵】攻击命中时减少【木灵召唤】冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9709,
+      "section": "NormalText",
+      "rawKey": "state_desc_33735_2",
+      "en": "+100% Fire DMG, converts non-attribute Primary Skill and Secondary Skill damage into Fire DMG",
+      "zh": "火焰伤害+100%，使无属性主要技能与次要技能伤害转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9710,
+      "section": "NormalText",
+      "rawKey": "state_desc_33736_2",
+      "en": "Lightning DMG +100%, converts non-attribute Primary Skill and Secondary Skill damage to Lightning DMG",
+      "zh": "雷电伤害+100%，使无属性主要技能与次要技能伤害转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9713,
+      "section": "NormalText",
+      "rawKey": "state_desc_33623_3|state_desc_33937_3",
+      "en": "+(n*8)% Lucky Shot Chance for next shot, (n*3)% chance to deal 1 extra hit",
+      "zh": "下一次幸运一击几率+(n*8)%，有(n*3)%几率额外造成一次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9716,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3805_1",
+      "en": "Per [Leaf Spirit] summoned: +10 Shield, +10 Max Shield for 2s",
+      "zh": "每召唤1只【木灵】，回复10点护盾值，2秒内护盾上限+10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9717,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3805_2",
+      "en": "Per [Leaf Spirit] summoned: +15 Shield, +15 Max Shield for 2s. [Leaf Spirit] taunts all enemies within 5m on spawn.",
+      "zh": "每召唤1只【木灵】，回复15点护盾值，2秒内护盾上限+15。【木灵】生成时会嘲讽5米范围内的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9718,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3805_3",
+      "en": "Per [Leaf Spirit] summoned: +20 Shield, +20 Max Shield for 3s. [Leaf Spirit] taunts all enemies within 10m on spawn. On fatal damage, consume 1 [Leaf Spirit] to negate the damage and fully restore Total HP (CD 120s)",
+      "zh": "每召唤1只【木灵】，回复20点护盾值，3秒内护盾上限+20。【木灵】生成时会持续嘲讽10米范围内的敌人。受到致命伤害时，消耗1只【木灵】，免疫该伤害并回复所有生命总值（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9719,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3817_1",
+      "en": "Activate a barrier in the natural zone. The barrier blocks projectiles or absorbs damage for Yoyo within the zone, 2 total uses. Gains Invincibility for 0.3s after each block or absorb",
+      "zh": "激活自然领域的屏障。屏障可阻挡弹道，或在呦呦处于领域内时为其抵消伤害，总共2次。每次阻挡弹道或抵消伤害后屏障无敌0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9720,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3817_2",
+      "en": "Activate a barrier in the natural zone. The barrier blocks projectiles or absorbs damage for Yoyo within the zone, 4 total uses. Gains Invincibility for 0.3s after each block or absorb",
+      "zh": "激活自然领域的屏障。屏障可阻挡弹道，或在呦呦处于领域内时为其抵消伤害，总共4次。每次阻挡弹道或抵消伤害后屏障无敌0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9721,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3805_1",
+      "en": "Restore 10 Shield, +10 Max Shield for 2s",
+      "zh": "回复10点护盾值，2秒内护盾上限+10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9722,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3805_3",
+      "en": "+20 Shield, +20 Max Shield for 3s. [Leaf Spirit] taunts all enemies within 10m on spawn. On fatal damage, consume 1 [Leaf Spirit] to negate the damage and fully restore Total HP (CD 120s)",
+      "zh": "回复20点护盾值，3秒内护盾上限+20。【木灵】生成时持续嘲讽10米范围内的敌人。受到致命伤害时，消耗1株【木灵】，免疫该伤害并回复所有生命总值（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9723,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3817_1",
+      "en": "Block projectiles or absorb damage, 2 total uses",
+      "zh": "阻挡弹道或抵消伤害，总共2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9724,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3817_2",
+      "en": "Block projectiles or absorb damage, 4 total uses",
+      "zh": "阻挡弹道或抵消伤害，总共4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9725,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3817_3",
+      "en": "Block projectiles or absorb damage, 6 total uses. Restore 1 use for every 16 Weapon Skill resources spent or casting Weapon Skill with Staff 3 times",
+      "zh": "阻挡弹道或抵消伤害，总共6次。每消耗16点武器技能资源，或使用法杖类武器施放3次武器技能后，回复1次次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9726,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3716",
+      "en": "Increased firing rate when hitting elevated enemies. Reduced damage from non-elevated enemies",
+      "zh": "射击命中高处敌人时增加射速，受到来自非高处敌人的伤害降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9727,
+      "section": "NormalText",
+      "rawKey": "state_desc_33740_1|state_desc_39811_1",
+      "en": "+(dam)% Lucky Shot Chance",
+      "zh": "幸运一击几率+(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9728,
+      "section": "NormalText",
+      "rawKey": "state_desc_33743_1",
+      "en": "+ (lvl/100)% final damage to enemies within (n)m; - (dam/100)% damage taken from enemies within (n)m",
+      "zh": "对周围(n)米范围内敌人造成的最终伤害+(lvl/100)%，受到来自周围(n)米范围内敌人的伤害降低(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9729,
+      "section": "NormalText",
+      "rawKey": "state_desc_33746_1|state_desc_33823_1|state_desc_33856_1|state_desc_33765_1|state_desc_39718_1|state_desc_39899_1",
+      "en": "+(n*dam/100)% Movement Speed",
+      "zh": "移动速度+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9730,
+      "section": "NormalText",
+      "rawKey": "state_desc_33747_1|state_desc_39900_1",
+      "en": "+(n) free Dash charges",
+      "zh": "无消耗冲刺次数+(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9731,
+      "section": "NormalText",
+      "rawKey": "state_desc_33748_1",
+      "en": "Dash does not Cost Use count",
+      "zh": "冲刺技能不消耗使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9732,
+      "section": "NormalText",
+      "rawKey": "state_desc_33751_1",
+      "en": "-80% DMG taken from enemies",
+      "zh": "受到敌人的伤害降低80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9733,
+      "section": "NormalText",
+      "rawKey": "state_desc_33753_1",
+      "en": "All DMG dealt +(dam*n/100)%",
+      "zh": "造成的所有伤害增加(dam*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9734,
+      "section": "NormalText",
+      "rawKey": "state_desc_33755_1|state_desc_33942_1",
+      "en": "+ (n*20)% RoF",
+      "zh": "射击速度增加(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9735,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13562",
+      "en": "[Spirit Summon] skill range doubled. Each time a Weapon Skill is cast, Obtain 1 stack (2 stacks if cast in Nature Domain), each stack grants +15% Weapon final DMG Bonus and +7.5% skill final DMG Bonus for 10s (max 10 stacks). Primary Skill becomes Special Mode: Creates natural zone at feet and summons Leaf Spirit (toggle in Hero menu)",
+      "zh": "【木灵召唤】生成的领域范围翻倍。每施放1次武器技能，获得1层状态（在自然领域内释放时获得2层），每层状态提供15%武器最终伤害加成和7.5%技能最终伤害加成，持续10秒（最多10层）。开启主要技能特殊模式：以自身脚下为中心生成领域并召唤木灵（可在背包中的英雄界面进行切换）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9753,
+      "section": "NormalText",
+      "rawKey": "talent_name_3701",
+      "en": "Shattering Seal",
+      "zh": "摧岳劲诀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9754,
+      "section": "NormalText",
+      "rawKey": "talent_name_3702",
+      "en": "Shadow Immolation",
+      "zh": "劫印焚虚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9755,
+      "section": "NormalText",
+      "rawKey": "talent_name_3703|state_name_33808|state_name_33825",
+      "en": "Cloud Pulse",
+      "zh": "云徊脉涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9756,
+      "section": "NormalText",
+      "rawKey": "talent_name_3704",
+      "en": "Celestial Embodiment",
+      "zh": "天印延衍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9757,
+      "section": "NormalText",
+      "rawKey": "talent_name_3705",
+      "en": "Cloud Restore",
+      "zh": "精元返生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9758,
+      "section": "NormalText",
+      "rawKey": "talent_name_3706|state_name_33777",
+      "en": "Eternal Cloud",
+      "zh": "敕云永续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9759,
+      "section": "NormalText",
+      "rawKey": "talent_name_3710",
+      "en": "Cloud Momentum",
+      "zh": "行云势贯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9760,
+      "section": "NormalText",
+      "rawKey": "talent_name_3712|state_name_33835",
+      "en": "Ephemeral Brilliance",
+      "zh": "惊鸿瞬华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9761,
+      "section": "NormalText",
+      "rawKey": "talent_name_3713|suit_item_15305_3|seasonsuit_item_15229_3",
+      "en": "Profound Shadow",
+      "zh": "玄机叠数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9762,
+      "section": "NormalText",
+      "rawKey": "talent_name_3714",
+      "en": "Spirit Flow",
+      "zh": "贯气通元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9763,
+      "section": "NormalText",
+      "rawKey": "talent_name_3715",
+      "en": "Soulbind",
+      "zh": "绝影锢魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9764,
+      "section": "NormalText",
+      "rawKey": "talent_name_3716|state_name_33755|suit_item_15305_4|seasonsuit_item_15229_4|state_name_33942",
+      "en": "Versatile Fighter",
+      "zh": "凌虚御危",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9765,
+      "section": "NormalText",
+      "rawKey": "talent_name_3717|state_name_33753",
+      "en": "Vigour Burn",
+      "zh": "燃元破势",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9766,
+      "section": "NormalText",
+      "rawKey": "talent_name_3718|state_name_33754|suit_item_15305_5|seasonsuit_item_15229_5",
+      "en": "Vigour Stride",
+      "zh": "归元步影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9770,
+      "section": "NormalText",
+      "rawKey": "state_name_33771|suit_item_15305_1|benediction_name_13564|seasonsuit_item_15229_1",
+      "en": "Vigour Immolation",
+      "zh": "焚元化劫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9771,
+      "section": "NormalText",
+      "rawKey": "state_name_33772|benediction_name_13565",
+      "en": "Shadow Merge",
+      "zh": "万影归元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9772,
+      "section": "NormalText",
+      "rawKey": "state_name_33775",
+      "en": "Arcane Insight",
+      "zh": "玄枢洞明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9773,
+      "section": "NormalText",
+      "rawKey": "state_desc_33737_2",
+      "en": "Corrosion DMG +100%, converts non-attribute Primary Skill and Secondary Skill damage to Corrosion DMG",
+      "zh": "腐蚀伤害+100%，使无属性主要技能与次要技能伤害转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9774,
+      "section": "NormalText",
+      "rawKey": "state_desc_33754_1",
+      "en": "Movement Speed +30%",
+      "zh": "移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9775,
+      "section": "NormalText",
+      "rawKey": "state_desc_33762_1",
+      "en": "+ (n)% Critical chance",
+      "zh": "暴击几率+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9776,
+      "section": "NormalText",
+      "rawKey": "state_desc_33763_1",
+      "en": "Restore (n)% of current Weapon Ammo Type reserve ammo per sec",
+      "zh": "每秒补充当前武器弹药类型(n)%的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9777,
+      "section": "NormalText",
+      "rawKey": "state_desc_33763_2",
+      "en": "Restore (n)% of current Weapon Ammo Type reserve ammo per sec, and (dam)% Ammo to Magazine per sec",
+      "zh": "每秒补充当前武器弹药类型(n)%的备弹，每秒回复(dam)%的弹药到弹夹内",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9778,
+      "section": "NormalText",
+      "rawKey": "state_desc_33769_1",
+      "en": "CritX +(n*0.1)x.",
+      "zh": "暴击倍率增加(n*0.1)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9779,
+      "section": "NormalText",
+      "rawKey": "state_desc_33771_1",
+      "en": "Weapon final damage +(n*0.5)%; bonus increases by 200% when hitting targets affected by Enhanced Cloudbind Seal [Shadowbind]",
+      "zh": "武器最终伤害提高(n*0.5)%，射击命中被强化锁云诀的【缚影印】影响的目标时，加成提升200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9780,
+      "section": "NormalText",
+      "rawKey": "state_desc_33772_1",
+      "en": "Skill final damage +(6*n)%",
+      "zh": "技能最终伤害提高(6*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9781,
+      "section": "NormalText",
+      "rawKey": "state_desc_33773_1",
+      "en": "Max HP +(dam*n)",
+      "zh": "生命值上限+(dam*n)点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9782,
+      "section": "NormalText",
+      "rawKey": "state_desc_33774_3",
+      "en": "Lucky Shot Chance +(40+10*n)%",
+      "zh": "幸运一击几率+(40+10*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9783,
+      "section": "NormalText",
+      "rawKey": "state_desc_33774_4",
+      "en": "Lucky Shot Chance +(60+15*n)%",
+      "zh": "幸运一击几率+(60+15*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9784,
+      "section": "NormalText",
+      "rawKey": "state_desc_33774_5",
+      "en": "Lucky Shot Chance +(100+20*n)%",
+      "zh": "幸运一击几率+(100+20*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9785,
+      "section": "NormalText",
+      "rawKey": "state_desc_33777_1",
+      "en": "Generated (n) [Shadowbind]",
+      "zh": "已生成(n)个【缚影印】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9786,
+      "section": "NormalText",
+      "rawKey": "state_desc_33785_1",
+      "en": "Current assist Monsters Killed: (n)",
+      "zh": "当前助攻击杀怪物数量:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9787,
+      "section": "NormalText",
+      "rawKey": "state_desc_33786_1",
+      "en": "Endless Power grants extra Revival without Soul Essence:(n)",
+      "zh": "不息之力提供免精魄额外复活次数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9788,
+      "section": "NormalText",
+      "rawKey": "state_desc_33787_1",
+      "en": "+ (n/100)% RoF; - (n/100)% Primary Skill CD",
+      "zh": "射速+(n/100)%，主要技能冷却时间-(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9789,
+      "section": "NormalText",
+      "rawKey": "state_desc_33787_2",
+      "en": "+ (n/100)% RoF; - (n/100)% Primary Skill CD; + (dam/100)% Movement Speed",
+      "zh": "射速+(n/100)%，主要技能冷却时间-(n/100)%，移动速度+(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9790,
+      "section": "NormalText",
+      "rawKey": "state_desc_33788_1",
+      "en": "Immune to enemy damage and status effects for 30s",
+      "zh": "免疫敌人造成的伤害和状态，持续30秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9791,
+      "section": "NormalText",
+      "rawKey": "state_desc_33792_1",
+      "en": "Won't roll {0} or lower",
+      "zh": "投掷不会出现{0}点及以下的数字",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9792,
+      "section": "NormalText",
+      "rawKey": "state_desc_33794_1",
+      "en": "Last shot Critical DMG +(n)%",
+      "zh": "上次射击暴击伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9793,
+      "section": "NormalText",
+      "rawKey": "state_desc_33797_1",
+      "en": "+120% weapon DMG",
+      "zh": "造成的武器伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9794,
+      "section": "NormalText",
+      "rawKey": "state_desc_33801_1",
+      "en": "Movement Speed +(dam/100)%",
+      "zh": "移动速度+(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9795,
+      "section": "NormalText",
+      "rawKey": "state_desc_33802_1",
+      "en": "+(n*dam/100)% Total DMG from Dice",
+      "zh": "骰子效果直接造成的最终伤害提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9796,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13608|state_name_33792",
+      "en": "Loaded Dice",
+      "zh": "运涨骰高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9797,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13610|state_name_33802",
+      "en": "Lethal Dice",
+      "zh": "鸿运威能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9798,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13563",
+      "en": "During [Rage Morph]: +3 Vigour per second. Gain 1 stack (max 6) for every 60 Vigour spent or every 10 Combo gained. When stacks ≥6, casting Primary Skill consumes 6 stacks, fully restores HP, and enters [Unrivaled] for 20s While in [Unrivaled], casting Primary Skill again ends [Unrivaled] early. When [Unrivaled] ends, consume all stacks to cast [Swift Shadow Style], +50% final DMG per stack",
+      "zh": "【怒罡化形】持续期间，每秒回复3点气元。每消耗60点气元或连击数每增加10，获得1层状态（最多6层）。层数不小于6层时，施放主要技能可消耗6层状态，回复所有生命值并进入【无双】形态，持续20秒。【无双】期间再次施放主要技能可提前结束该形态。【无双】结束时，会消耗所有状态层数并施放【迅影式】，每层状态使最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9799,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13564",
+      "en": "Can cast [Enhanced Cloudbind Seal] when Vigour ≥ 60; casting consumes all Vigour, +0.5% final Weapon DMG per Vigour spent, lasts 12s; bonus increases by 200% when hitting enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal]; if [Shadowbind] ends early, recover 5 Vigour per second remaining",
+      "zh": "气元不少于60时即可施放【强化锁云诀】。施放【强化锁云诀】时消耗全部气元，每消耗1点气元，武器最终伤害提高0.5%，持续12秒。在射击命中被【强化锁云诀】所施加的【缚影印】影响的敌人时，该加成效果提升200%。若【强化锁云诀】所施加的【缚影印】在持续时间结束前消失，每提前1秒，回复5点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9800,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13565",
+      "en": "Each time [Shadowbind] is applied, Final Skill DMG +6% for 8s, up to 120% Every 4s, randomly applies [Shadowbind] to 3 unaffected enemies If Spiritual Blessing can't apply [Shadowbind] to enough enemies, restore 8 Vigour per missing target",
+      "zh": "每次施加【缚影印】时，技能最终伤害提高6%，持续8秒，最多提高120%。每隔4秒，随机为3个未被施加【缚影印】的敌人施加【缚影印】。若灵佑可施加【缚影印】的敌人数量不足，则每缺少一个，回复8点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9801,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13608",
+      "en": "Anchor point = 1; Dice roll always > anchor point. Every 50 total value rolled (including before Obtain Spiritual Blessing), anchor point +1, up to 10. (If anchor point > Dice max, Dice roll always max)",
+      "zh": "锚定点数为1，骰子投掷结果必定大于锚定点数。累计投掷的总点数每有50点（包括获得灵佑前的投掷点数），令锚定点数+1，最大为10点。（当锚定点数超过骰子的最大点数时，骰子投掷结果必定为最大点数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9802,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13610",
+      "en": "+100% final damage from Dice effects. When you Complete a room challenge, Obtain X count (X = Dice points for that challenge). Each time you roll, Buy, or Obtain a Dice, gain X count based on Dice points. +1% final damage from Dice effects per count, Up to +450%",
+      "zh": "骰子效果直接造成的最终伤害提高100%。完成房间挑战时获得X点计数（X为房间挑战的骰子点数），每次投掷或购买获得骰子时，根据骰子点数获得相同计数，每1点计数使骰子效果直接造成的最终伤害提高1%，最高450%（包括获得灵佑前的计数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9818,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6771",
+      "en": "Shadow Return",
+      "zh": "苍玦-凌影归元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9819,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6772",
+      "en": "Stone Guard",
+      "zh": "苍玦-磐罡返生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9820,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6773",
+      "en": "Seal Legacy",
+      "zh": "苍玦-劫印传灯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9821,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6774",
+      "en": "Shadowbreak",
+      "zh": "苍玦-贯影之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9822,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6775",
+      "en": "Arcane Insight",
+      "zh": "苍玦-玄枢洞明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9842,
+      "section": "NormalText",
+      "rawKey": "state_desc_33697_1",
+      "en": "15% chance to +300% final damage when dealing skill damage",
+      "zh": "造成技能伤害时有15%几率使最终伤害+300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9843,
+      "section": "NormalText",
+      "rawKey": "state_desc_33735_1|state_desc_39720_2",
+      "en": "+80% Fire DMG",
+      "zh": "火焰伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9844,
+      "section": "NormalText",
+      "rawKey": "state_desc_33736_1",
+      "en": "+80% Lightning DMG",
+      "zh": "雷电伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9845,
+      "section": "NormalText",
+      "rawKey": "state_desc_33737_1",
+      "en": "+80% Corrosion DMG",
+      "zh": "腐蚀伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9846,
+      "section": "NormalText",
+      "rawKey": "state_desc_33750_1",
+      "en": "+(n*15)% weapon DMG, +(n*7.5)% Skill DMG",
+      "zh": "武器最终伤害增加(n*15)%，技能最终伤害增加(n*7.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9847,
+      "section": "NormalText",
+      "rawKey": "state_desc_33793_1",
+      "en": "+ (n/100)% cooldown rate",
+      "zh": "冷却速率提升(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9848,
+      "section": "NormalText",
+      "rawKey": "state_desc_33804_1",
+      "en": "Cooldown reduction stacks +(n)",
+      "zh": "冷却缩减层数(n), 冷却速率提升(lvl/100)%",
+      "wrapFont": true
+    }
+  ]
+}

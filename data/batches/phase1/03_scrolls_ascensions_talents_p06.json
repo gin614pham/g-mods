@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p06",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 2954,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13707",
+      "en": "There is a 20% chance for any scroll to become their enhanced version when offered by a chest/dropped rewards.",
+      "zh": "出现非强化秘卷时，有20%的几率将其变成强化秘卷。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2955,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13708",
+      "en": "Guarantees elite monster at the end of a pre-BOSS stage.",
+      "zh": "在首领关卡前一关的最后区域，必定会出现精英怪。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2956,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13709",
+      "en": "There's a 75% chance to drop an [Enhanced] weapon. All weapons have at least 1 Exclusive Inscription.",
+      "zh": "掉落武器时有75%的几率掉落强化武器，获得的武器必然拥有一条专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2957,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13710",
+      "en": "Reviving or being revived grants you +2%/s HP recovery, +5% Movement Speed and +30% Weapon and Skill DMG (Up to 10 stacks). Reset at every starting stage.",
+      "zh": "复活或救助队友后，每秒生命值回复2%，移动速度增加5%，武器和技能伤害增加30%，到达每个准备室时重置（最多10层）。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2958,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13711",
+      "en": "Upon killing (or assisting on kill) an enhanced monster, you obtain their enhanced effects, which lasts for some time. Different enhanced effects will be applied at the same time while the same effect can be stacked, up to 3 stacks.",
+      "zh": "击败或协助击败强化怪后，可以获得持续一段时间的对应类型的强化效果。相同的强化效果可以叠加，最多3层；不同的强化效果可以共存。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2959,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13713|module_desc_16049",
+      "en": "You can [reroll] all inscriptions of a weapon at the craftsman. Craftsman can [reroll] each weapon up to 3 times. [reroll]Cost no copper",
+      "zh": "在工匠处可以通过【洗练】刷新武器的所有铭刻，工匠能为每把武器【洗练】3次，【洗练】不消耗铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2962,
+      "section": "NormalText",
+      "rawKey": "state_desc_32479_1|state_desc_32690_1",
+      "en": "Next time you take lethal DMG, HP is kept at 1",
+      "zh": "下一次受到致死伤害时，生命值维持在1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2965,
+      "section": "NormalText",
+      "rawKey": "state_name_32508",
+      "en": "Galloping Speed",
+      "zh": "白驹过隙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2966,
+      "section": "NormalText",
+      "rawKey": "state_name_32543|state_name_1380|suit_item_15026_2|talent_name_2222|seasonsuit_item_15026_2",
+      "en": "Unstoppable Momentum",
+      "zh": "势不可挡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2967,
+      "section": "NormalText",
+      "rawKey": "state_desc_1168_2|state_desc_1811_2",
+      "en": "75% weapon final DMG, and shield recharge can't be interrupted once started",
+      "zh": "武器的最终伤害+75%，护盾在回复时不会被打断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2968,
+      "section": "NormalText",
+      "rawKey": "state_desc_1352_1",
+      "en": "+(n*10)% Lucky Shot Chance, -(n*6)% cooldown of Dash/Primary Skill",
+      "zh": "幸运一击几率+(n*10)%，冲刺/主要技能的冷却时间-(n*6)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2969,
+      "section": "NormalText",
+      "rawKey": "state_desc_1355_1",
+      "en": "+100% Elemental DMG, and element damage will always cause an elemental effect",
+      "zh": "元素伤害+100%，且必定触发元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2970,
+      "section": "NormalText",
+      "rawKey": "state_desc_1358_1",
+      "en": "Shooting will freeze enemies for 1.5s",
+      "zh": "射击会使敌人被锁定1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2971,
+      "section": "NormalText",
+      "rawKey": "state_desc_32511_1|state_desc_1419_1|state_desc_1707_1|state_desc_33894_1",
+      "en": "Shield recharge can't be interrupted once started",
+      "zh": "护盾在回复时不会被打断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2972,
+      "section": "NormalText",
+      "rawKey": "state_desc_32512_1",
+      "en": "Max Shield +(n*(lvl+1))",
+      "zh": "护盾上限+(n*(lvl+1))",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2973,
+      "section": "NormalText",
+      "rawKey": "state_desc_32512_2",
+      "en": "+(n*4) max shield. +50% shield recharge speed when there is more than 20 layers",
+      "zh": "护盾上限+(n*4)。超过20层时，护盾回复速度+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2974,
+      "section": "NormalText",
+      "rawKey": "state_desc_32519_1",
+      "en": "+(lvl*5+10)% DMG Resistance.",
+      "zh": "伤害抗性+(lvl*5+10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2975,
+      "section": "NormalText",
+      "rawKey": "state_desc_32519_2",
+      "en": "+25% DMG Resistance, and HP can't fall below 1.",
+      "zh": "伤害抗性+25%，且生命值不会低于1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2976,
+      "section": "NormalText",
+      "rawKey": "state_desc_32521_1",
+      "en": "+(n*(lvl*5+5))% RoF, +(n*(lvl*5+5))% weapon accuracy, there is a (n*(lvl*5))% chance of not consuming ammo",
+      "zh": "射击速度+(n*(lvl*5+5))%，武器精准度+(n*(lvl*5+5))%，有(n*(lvl*5))%的几率射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2977,
+      "section": "NormalText",
+      "rawKey": "state_desc_32529_1|state_desc_32530_1",
+      "en": "Weapon DMG and skill DMG +(n*(lvl*10))%",
+      "zh": "武器伤害和技能伤害+(n*(lvl*10))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2978,
+      "section": "NormalText",
+      "rawKey": "state_desc_32532_1",
+      "en": "Weapon DMG and skill DMG +(n*(lvl*1+0.5))%",
+      "zh": "武器伤害和技能伤害+(n*(lvl*1+0.5))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2979,
+      "section": "NormalText",
+      "rawKey": "state_desc_32532_2",
+      "en": "+(n*4)% weapon DMG and skill DMG, +(n*2)% lucky shot chance",
+      "zh": "武器伤害和技能伤害+(n*4)%，幸运一击几率+(n*2)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2980,
+      "section": "NormalText",
+      "rawKey": "state_desc_32543_1",
+      "en": "Leap base DMG +(n*100)%",
+      "zh": "跃击的基础伤害+(n*100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3006,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20891|monster_name_3008_20891|monstergallery_name_2089|monstergallerycls_name_6002|frame_name_2026|pet_name_2089|hallgoods_name_1019|pet_name_2425",
+      "en": "Kung Fu Monkey",
+      "zh": "六耳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3007,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21081|monster_name_3001_21111|monster_name_3008_21081|monster_name_3008_21111|monstergallery_name_2108|monstergallerycls_name_6003",
+      "en": "Fire Jade Gunner",
+      "zh": "玉面火枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3008,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21091|monster_name_3008_21091|monstergallery_name_2109",
+      "en": "Lightning Jade Gunner​",
+      "zh": "玉面雷枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3009,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1403",
+      "en": "Money-hungry Monster",
+      "zh": "贪财小妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3010,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_2103",
+      "en": "Hydrated Asylum",
+      "zh": "妖蛰庇护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3011,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_2113",
+      "en": "Inevitable Freeze",
+      "zh": "摄魂一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3012,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1403",
+      "en": "The probability of meeting enhanced monsters will increase by 4% for every 500 copper you own",
+      "zh": "玩家每拥有500铜币，强化怪物出现的概率增加4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3013,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2103",
+      "en": "A [Jellyfish] appears and protects a random monster every 6s, granting them permanent immunity to all DMG until the [Jellyfish] is killed. ([Jellyfish] can only be eliminated by weapons.)",
+      "zh": "每隔6秒，怪物有概率被【妖蛰】保护而免疫伤害，【妖蛰】只会受到武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3014,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2113",
+      "en": "Your shot will freeze enemies for 1.5s. (CD: 6s)",
+      "zh": "每隔6秒，下次射击会锁定敌人1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3015,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5701_1",
+      "en": "+35% Weapon/Skill DMG to non Crit-Hits",
+      "zh": "未触发暴击时，本次武器/技能的伤害增加35%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3016,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5702_1",
+      "en": "-90% DMG taken from enemies over 15m away; +90% DMG taken from enemies within 15m",
+      "zh": "受到来自15米外的最终伤害降低90%，受到来自15米内的最终伤害提高90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3017,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5703_1",
+      "en": "Max HP is fixed at 1, but Max Shield/Armor gets doubled.",
+      "zh": "生命上限固定为1点，护盾/护甲上限翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3018,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5705_1",
+      "en": "When HP is reduced to 0, HP is fixed at 1 for 5s. Killing any enemy within this duration will recover 50% Max HP and 50% Max Shield/Armor. This Occult Scroll is destroyed after triggering once.",
+      "zh": "生命值归零时触发，5秒内生命值将维持在1点。持续时间内击败任意敌人，回复50%的最大值生命值和50%的最大护盾值/护甲值，效果结束后秘卷销毁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3019,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5706_1",
+      "en": "Your first purchase at any Peddler does not cost any copper.",
+      "zh": "在行脚商处购买的第一件商品不会消耗铜币（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3020,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5707_1",
+      "en": "The weapon cannot reload automatically. When the magazine is empty, you can continue to fire, but each extra shot deals DMG to yourself equal to 1% of your total HP.",
+      "zh": "武器无法自动换弹，当弹夹为空时仍可以继续射击，此时每次射击会对自身造成生命总值1%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3021,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5708_1",
+      "en": "Every sixth shot gains +80% DMG (Count is reset when reloading).",
+      "zh": "每射击5次后，下一次射击的武器伤害增加80%（换弹时重置次数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3022,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5708_2",
+      "en": "Weapon damage is increased by 160% for every sixth attack.",
+      "zh": "每射击5次后，下一次射击的武器伤害增加160%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3023,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5709_1",
+      "en": "Whenever an ammo pack is picked up, it directly refills the magazine instead of reserve ammo, and increases your Movement Speed by 25% until next reload.",
+      "zh": "拾取的弹药会直接补充至弹夹内；拾取弹药后，直到下次换弹前移动速度增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3024,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5710_1",
+      "en": "+50% Weapon DMG if magazine is full.",
+      "zh": "弹夹内的第一发子弹武器伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3025,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5711_1|monsterrelic_desc_25711_1",
+      "en": "+25% DMG Dealt when your HP is full.",
+      "zh": "当生命值为满时，造成的所有伤害增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3026,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5711_2",
+      "en": "+50% DMG Dealt when your HP is full.",
+      "zh": "当生命值为满时，造成的所有伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3027,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5712_1",
+      "en": "+50% Movement Speed and +50% DMG when your Shield/Armor is 0. +300% shield resets time before recharging.",
+      "zh": "当护盾值/护甲值为0时，移动速度增加50%，且所有伤害增加50%，护盾回复的时间间隔变为原来4倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3028,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5713_1",
+      "en": "+5% Elemental DMG for 10s whenever you kill an enemy affected by Elemental Effect.",
+      "zh": "每击败一个处于元素异常的敌人，10秒内元素伤害增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3029,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5714_1",
+      "en": "Applying elemental effects to enemies restores 1% max HP and 5 ammo for the equipped weapon (1s CD)",
+      "zh": "每造成一次元素异常，回复1%的最大生命值，并获得5发主武器相应类型的弹药补给（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3030,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5715_1",
+      "en": "+25% Elemental DMG; When triggering an Elemental Effect, it will be passed to a nearby random enemy.",
+      "zh": "元素伤害增加25%; 触发元素异常时，会将元素异常扩散给目标附近的一个随机敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3031,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5716_1",
+      "en": "Shield recharge delay is tripled, -50% recovery speed, and gain 2 extra revive. The scroll will destroy after effect ends",
+      "zh": "护盾恢复时间间隔变为原来的2倍，护盾恢复速度降低50%，同时获得2次额外的重生机会（效果结束后秘卷销毁）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3032,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5716_2",
+      "en": "Gain 2 extra revives. This occult scroll will be destroyed after the effect ends.",
+      "zh": "获得2次额外的重生机会（效果结束后秘卷销毁）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3033,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5717_1",
+      "en": "+50% Max HP, -50% DMG Resistance, recover 30% lost Total HP in each DMG dealing (CD: 0.5s).",
+      "zh": "生命上限提升50%，伤害抗性-50%。每次造成伤害会恢复已损失生命值*30%的生命值，冷却时间0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3034,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5718_1",
+      "en": "Secondary Skill Capacity gets doubled",
+      "zh": "次要技能储存上限增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3035,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5719_1",
+      "en": "Reset the cooldown of all skills when lose over 20% Total Max HP in a single hit (CD: 2s)",
+      "zh": "若玩家单次受到的伤害超过生命总上限的20%，重置所有技能的冷却时间，冷却时间2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3036,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5720_1",
+      "en": "+2.0x CritX; however, -50% weapon DMG when not triggering a Crit Hit. Weapons with a scope gain 2x zoom.",
+      "zh": "所有武器的暴击倍率+2x，但未触发暴击时，武器的最终伤害减半。拥有倍镜的武器，开镜后，倍镜的放大倍数翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3037,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5720_2",
+      "en": "+2.0x CritX; Weapons with a scope gain 2x zoom.",
+      "zh": "所有武器的暴击倍率+2x。拥有倍镜的武器，开镜后，倍镜的放大倍数翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3038,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5723_1",
+      "en": "When hitting an enemy, there is a 10% chance to deal 15% of the enemy's current HP as True DMG (Up to 2000 DMG per hit).",
+      "zh": "射击每有一发弹道命中敌人，有10%的几率额外造成其当前生命值15%的真实伤害，最高2000点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3039,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5723_2",
+      "en": "When hitting an enemy, there is a 10% chance to deal an additional 15% of the enemy's max HP as True DMG. (5000 * the number of players in your squad at most per hit)",
+      "zh": "射击每有一发弹道命中敌人，有10%的几率额外造成其当前生命值15%的真实伤害（最高造成组队人数×5000点伤害）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3040,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5724_1",
+      "en": "Alternate between the \"Yin\" and \"Yang\" state every 12s. \"Yin\" state offers +20% DMG Resistance and \"Yang\" state grants +50% DMG Dealt.",
+      "zh": "每12秒会在“阴”和“阳”状态间切换，“阴”：伤害抗性+20%，“阳”：所造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3041,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5725_1",
+      "en": "+50% elemental DMG to a random element. The element changes on reload.",
+      "zh": "每次换弹后，随机指定一种元素属性，使其元素伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3042,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5726_1",
+      "en": "Gain +1% DMG dealt and -0.2% DMG Resistance for each enemy you defeat.",
+      "zh": "每击败一个敌人，所造成的伤害增加1%，同时自身的伤害抗性-0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3043,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5727_1",
+      "en": "-50% Max HP, +50% copper gained with this scroll",
+      "zh": "生命上限减少50%，铜币获取量增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3044,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5728_1",
+      "en": "Ammo Capacity gets doubled",
+      "zh": "携弹量翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3045,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5729_1",
+      "en": "Gain immunity to Slows and -50% DMG taken from traps",
+      "zh": "免疫减速效果，受到的陷阱伤害额外降低50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3046,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5730_1",
+      "en": "+30 stacks every 3s. +0.5%Lucky Shot chance for each stack (up to 90 stacks). -10 stacks after dealing Weapon DMG",
+      "zh": "每3秒增加30层计数，每层使幸运一击几率+0.5%（最多叠加90层），造成武器伤害后减少10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3047,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5731_1",
+      "en": "After taking damage, all hits will become Crit Hits within 3s",
+      "zh": "受到伤害后，未来3秒内射击必然触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3048,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5732_1",
+      "en": "Defeating enemies or destroying objects activates shield recharge.",
+      "zh": "击败敌人或破坏物品后，护盾将立即开始回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3049,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5733_1",
+      "en": "Recover 15% Max Shield/Armor when you use Primary Skill or Dash",
+      "zh": "每次使用主要技能或冲刺技能，回复15%的最大护盾值/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3050,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5734_1",
+      "en": "-100% DMG Resistance, but DMG taken from each hit won't exceed 14% of total max HP.",
+      "zh": "伤害抗性-100%，但每次受到的伤害不会超过生命总上限的14%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3051,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5734_2",
+      "en": "-100% DMG Resistance, but DMG taken from each hit won't exceed 11% of total max HP.",
+      "zh": "伤害抗性-100%，但每次受到的伤害不会超过生命总上限的11%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3052,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5735_1",
+      "en": "When reloading, there is a 33% chance of not consuming reserve ammo and +30% weapon DMG for the reloaded magazine.",
+      "zh": "换弹时有33%的几率不消耗备弹，且此弹夹的武器伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3053,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5736_1",
+      "en": "When shooting, there is a 20% chance to add extra ammo into the magazine.",
+      "zh": "射击时有20%的几率增加弹夹内的子弹数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3054,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5738_1",
+      "en": "+75% weapon and skill DMG; -75% Max HP.",
+      "zh": "最大生命值减少75%，武器伤害和技能伤害增加75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3055,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5738_2",
+      "en": "+75% weapon and skill DMG; -2% HP/s when your HP is greater than 25% of your max HP.",
+      "zh": "技能伤害和武器伤害增加75%；当生命值大于25%时，每秒损失2%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3056,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5739_1",
+      "en": "Crits deal 50% DMG directly to enemy's HP rather than Shield or Armor",
+      "zh": "暴击伤害的50%无视护甲和护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3057,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5740_1",
+      "en": "+15% elemental DMG for each nearby enemy with Elemental Effect. (up to +75%)",
+      "zh": "自身周围，每存在一个处于元素异常的敌人，都会使自身的元素伤害增加15%，至多增加75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3058,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5741_1",
+      "en": "Swapping weapons guarantees elemental effects on hit for 3s.",
+      "zh": "切换武器后必定触发元素异常，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3059,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5742_1",
+      "en": "When picking up copper or ammo, recover 1 HP, or increase max HP by 1 for 10s if HP is full.",
+      "zh": "每次拾取铜币或弹药，生命值回复1点，若生命值已满，则生命上限增加1点，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3060,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5743_1",
+      "en": "While moving, the faster you move, the more DMG Resistance you gain. (up to +20%)",
+      "zh": "处于移动状态时，移动的速度越快，伤害抗性增加的越多，最多+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3061,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5744_1",
+      "en": "+2% weapon DMG for every 100 copper you currently have.",
+      "zh": "每持有100枚铜币，武器伤害增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3062,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5744_2",
+      "en": "+4% weapon DMG for every 100 copper you currently have.",
+      "zh": "每持有100枚铜币，武器伤害增加4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3063,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5745_1",
+      "en": "+50% DMG while being stationary. (Gradually decreases to 0% over 4s)",
+      "zh": "静止时，所造成的伤害增加50%（移动后，在4秒内衰减至0）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3064,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5745_2",
+      "en": "+80% DMG while being stationary; the bonus will remain for 4s after moving.",
+      "zh": "静止时，所造成的伤害增加80%；开始移动后，伤害加成仍会持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3065,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5746_1",
+      "en": "+0.5% DMG Resistance for every 1% HP missing",
+      "zh": "每损失1%的生命值，伤害抗性+0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3066,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5747_1",
+      "en": "Shooting won't consume any ammo for the next 2s after killing an enemy or destroying an item.",
+      "zh": "击败敌人或破坏物品后，2秒内射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3067,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5747_2",
+      "en": "Weapons do not consume ammo for 4s after defeating an enemy or destroying an item",
+      "zh": "击败敌人或破坏物品后，4秒内射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3068,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5748_1",
+      "en": "+10% DMG Resistance and +30% DMG Dealt for 10s whenever you consume 100 ammo.",
+      "zh": "每消耗100发弹药，伤害抗性+10%，武器伤害和技能伤害增加30%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3069,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5749_1",
+      "en": "Gain 3 stacks of Lightless Shield every 30s. Each stack negates incoming DMG and is consumed afterwards. You can only have up to 3 stacks at any given time.",
+      "zh": "每30秒获得3层无光之盾，每层无光之盾可以抵挡一次伤害，抵挡后消失，最多保留3层无光之盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3070,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5750_1",
+      "en": "Gain 1 stack of Phantom Skin every 10s. A stack is consumed whenever you take DMG, restoring 30% of your Shield/Armor. You can only have up to 3 stacks of Phantom Skin at any given time.",
+      "zh": "每10秒获得1层幽魂皮肤，受到伤害后会消失，每消耗一层幽魂皮肤，护盾值/护甲值回复30%，最多保留3层幽魂皮肤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3071,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5751_1",
+      "en": "There's a 33% chance to reset the cooldown every time you use Primary Skill/Dash.",
+      "zh": "每次使用冲刺/主要技能，都有33%的几率重置冲刺/主要技能的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3072,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5752_1",
+      "en": "Every 6s release an electromagnetic pulse that deals 350 Lightning DMG and inflicts the Shock effect. +50 Lightning DMG for each Ascension level",
+      "zh": "每6秒向周围施放一次电磁脉冲，对敌人造成350点雷电伤害与电击异常。觉醒等级每有1级，伤害增加50点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3073,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5753_1",
+      "en": "Weapon attacks instantly kill normal enemies with less than 15% HP remaining or bosses with less than 8% HP remaining.",
+      "zh": "武器攻击可以立即击败生命值低于15%的普通敌人或精英，或生命值低于8%的首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3074,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5754_1",
+      "en": "+3% Movement Speed for every 10% Shield/Armor you currently have.",
+      "zh": "每拥有10%的护盾值/护甲值，移动速度增加3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3075,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5755_1",
+      "en": "A corrosive damage dealing spike is triggered in retaliation to enemies hitting the hero. The damage of the spike is affected by max Shield/Armor, max HP and skill damage.",
+      "zh": "被敌人命中后，反弹腐蚀伤害。该伤害受护盾/护甲上限、生命上限、与技能伤害影响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3076,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5755_2",
+      "en": "Whenever an enemy hits you, release 2 spikes that deals Corrosive DMG to them. DMG is affected by max Shield/Armor, max HP and skill DMG.",
+      "zh": "被敌人命中后，反弹2次腐蚀伤害。该伤害受护盾/护甲上限、生命上限、与技能伤害影响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3077,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5756_1",
+      "en": "+30% Lucky Shot Chance by consuming 2 copper when you land a shot. Copper spent will be refunded if you successfully trigger a Lucky Shot.",
+      "zh": "每次射击命中敌人时，会消耗2枚铜币使本次射击的幸运一击几率增加30%；若触发幸运一击，则不消耗铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3078,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5757_1",
+      "en": "-1s for Primary Skill and Dash cooldowns on hit (triggered once every 2s).",
+      "zh": "武器射击命中时，技能剩余冷却时间-1秒（每2秒可触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3079,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5757_2",
+      "en": "-1s for Primary Skill and Dash cooldowns on hit (triggered once every 1s).",
+      "zh": "武器射击命中时，技能剩余冷却时间-1秒（每1秒可触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3080,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5758_1",
+      "en": "Use reserve ammo first rather than magazine when shooting. There is a 50% chance to consume double ammo.",
+      "zh": "射击时优先消耗备用携弹数量，射击时有50%的几率消耗双倍弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3081,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5759_1",
+      "en": "+50% DMG dealt while in the air",
+      "zh": "处在空中时，武器和技能的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3082,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5760_1",
+      "en": "Dash cooldown is reduced by 50%.",
+      "zh": "冲刺技能的冷却时间减半",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3083,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5761_1",
+      "en": "Dash has 3 charges",
+      "zh": "冲刺技能可以储存3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3084,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5762_1",
+      "en": "All picked up ammo will automatically convert to the currently equipped weapons type.",
+      "zh": "拾取的任一弹药将转化为主武器的弹药类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3085,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5763_1",
+      "en": "Enemies defeated within 7m drop double the amount of basic rewards",
+      "zh": "在自身7米范围内死亡的敌人会掉落双倍的基础奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3086,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5764_1",
+      "en": "Buns now recover full HP.",
+      "zh": "拾取包子后，生命值会回复满值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3087,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5765_1",
+      "en": "+1 Max HP for each enemy you kill within 7m.",
+      "zh": "在自身7米范围内每击败一个敌人，生命上限增加1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3088,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5765_2",
+      "en": "+1 Max Shield/Armor for each enemy you kill within 7m.",
+      "zh": "在自身7米范围内每击败一个敌人，护盾/护甲上限增加1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3089,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5766_1",
+      "en": "+10% DMG Dealt for each elite or boss you defeated or assisted in defeating.",
+      "zh": "每击败或协助击败一个精英/首领，所造成的伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3090,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5767_1",
+      "en": "+20% Lucky Shot Chance, but -20% weapon DMG when you don't make a Lucky Shot.",
+      "zh": "幸运一击几率增加20%，未造成幸运一击时，武器伤害减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3091,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5768_1",
+      "en": "+20% Lucky Shot Chance against enemies affected by Elemental Effect",
+      "zh": "攻击处于元素异常的敌人时，幸运一击几率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3092,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5769_1",
+      "en": "Gain immunity to all DMG for 1s after swapping weapons or reloading. (CD: 2s)",
+      "zh": "切换武器或换弹后，在1秒内免疫伤害（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3093,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5770_1",
+      "en": "+50% Lucky Shot Chance for 2s after dashing.",
+      "zh": "使用冲刺技能后，幸运一击几率增加50%，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3094,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5771_1",
+      "en": "+0.5% Lucky Shot Chance for each 1% HP lost",
+      "zh": "生命值每降低1%，幸运一击几率增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3095,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5772_1",
+      "en": "+50% Lucky Shot Chance on Crit Hit, -50% Lucky Shot Chance on Normal Hit.",
+      "zh": "暴击时，幸运一击几率增加50%；未暴击时，幸运一击几率减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3096,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5773_1",
+      "en": "Having shield/armor increases damage resistance by 15%. Having no shield/armor reduces damage resistance by 15%.",
+      "zh": "护盾值/护甲值不为0时，伤害抗性+15%，护盾值/护甲值为0时，伤害抗性-15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3097,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5774_1",
+      "en": "+40% Movement Speed for 3 s after using Dash",
+      "zh": "使用冲刺技能后，3秒内移动速度提升40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3098,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5775_1",
+      "en": "After not taking damage for 5s, regenerate 5% max HP per second.  Regeneration stops when taking damage, with a maximum of 50% HP regenerated per instance.",
+      "zh": "在5秒内未受到伤害时，每秒生命值恢复5%，受到伤害后会中断恢复，单次最多回复50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3099,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5776_1",
+      "en": "Gain immunity to all Cursed Scrolls.",
+      "zh": "免疫所有诅咒秘卷的负面效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3100,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5777_1",
+      "en": "+50% Movement Speed, +300% Dash Cooldown",
+      "zh": "移动速度+50%，冲刺的冷却时间增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3101,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5777_2|state_desc_33541_1",
+      "en": "+60% Movement Speed",
+      "zh": "移动速度+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3102,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5778_1",
+      "en": "Get 1 random ammo for every 1m traveled.",
+      "zh": "每移动1米，会随机恢复一发弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3103,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5779_1",
+      "en": "Every 6s release a flame pulse that deals 350 Fire DMG and inflicts the Burning Effect. +50 Fire DMG for each Ascension level",
+      "zh": "每6秒向周围施放一次火焰脉冲，对敌人造成350点火焰伤害与燃烧异常。觉醒等级每有1级，伤害增加50点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3104,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5780_1",
+      "en": "Every 6s release a corrosive pulse that deals 350 Corrosion DMG and inflicts the Decay Effect. +50 Corrosion DMG for each Ascension level",
+      "zh": "每6秒向周围施放一次腐蚀脉冲，对敌人造成350点腐蚀伤害与腐化异常。觉醒等级每有1级，伤害增加50点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3105,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5781_1",
+      "en": "Fire damage +25%, and immune to the negative effects of burning effect. The additive effect is doubled while in burning effect.",
+      "zh": "火焰伤害增加25%，并免疫燃烧异常的持续伤害。自身处于燃烧异常时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3106,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5782_1",
+      "en": "Lightning damage +25%, and immune to the negative effects of shock effect. The additive effect is doubled while in shock effect.",
+      "zh": "雷电伤害增加25%，并免疫电击异常的易伤效果。自身处于电击异常时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3107,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5783_1",
+      "en": "+25% Corrosion DMG, Immune to the negative effects of Decay Effect. The additive effect is doubled while in Decay Effect",
+      "zh": "腐蚀伤害增加25%，并免疫腐化异常的减速效果。自身处于腐化异常时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3108,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5784_1",
+      "en": "When hit by enemies, -10% Movement Speed for 10s. 40% chance to immune to all DMG (25% from Elite and Boss).",
+      "zh": "被命中后移动速度降低10%，持续10秒。有40%的几率免疫所有伤害（精英怪和boss为25%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3109,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5784_2",
+      "en": "When hit by enemies, 50% chance to immune to all DMG (30% from Elite and Boss).",
+      "zh": "被命中后，有50%的几率免疫所有伤害（精英怪和boss为30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3110,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5785_1",
+      "en": "For every cursed scroll you own, +25% Weapon DMG and Skill DMG",
+      "zh": "每携带一个诅咒秘卷，武器和技能伤害增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3111,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5786_1",
+      "en": "+75% total weapon DMG while shield/armor is recovering, +75% total DMG for the next shot when shield/armor is fully recovered.",
+      "zh": "护盾回复期间，武器的最终伤害提高75%，护盾/护甲回复满时，下一次武器射击的最终伤害提高75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3112,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5786_2",
+      "en": "+75% total weapon DMG while shield/armor is recovering, and shield recovery won't be interrupted. +75% total DMG for the next shot when shield/armor is fully recovered.",
+      "zh": "护盾回复期间，武器的最终伤害提高75%，护盾恢复无法被打断，护盾/护甲回复满时，下一次武器射击的最终伤害提高75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3113,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5787_1",
+      "en": "Recover 40% Shield/Armor instantly when the Shield/Armor is broken. (Cooldown: 10s)",
+      "zh": "护盾/护甲破碎时，会立即恢复40%的护盾值/护甲值，冷却时间10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3114,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5788_1",
+      "en": "-4% HP per second when your Shield/Armor is full. Recover 100% HP and negate excess DMG when your Shield/Armor gets fully broken.",
+      "zh": "当英雄的护盾/护甲值为100%时，每秒损失4%的生命值，当护盾/护甲值由100%变为0时，立即回复100%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3115,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5789_1",
+      "en": "Recover 15% ammo to the magazine every second for 4s after dealing DMG to an enemy. When the effect ends, instead lose 1 random type ammo from reserves every second.",
+      "zh": "对敌人造成伤害后，每秒回复15%的弹药到弹夹内，持续4秒；若4秒内未对敌人造成伤害，每秒损失1发随机类型的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3116,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5790_1",
+      "en": "When casting a Secondary Skill, there is a 50% chance to double the consumption and 50% chance to deal double DMG.",
+      "zh": "使用次要技能时，有50%的几率消耗双倍的使用次数，有50%的几率使该技能的最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3117,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5791_1",
+      "en": "+15% weapon DMG for 2s whenever hitting the enemy (Can be stacked up to 50 times).",
+      "zh": "射击每有一发弹道命中敌人，武器伤害增加15%，持续2秒，最多可以叠加50层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3118,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5792_1",
+      "en": "After swapping weapons, replenish the magazine instantly and +30% Lucky Shot Chance. (Gradually decreases to 0% over 3s)",
+      "zh": "切换武器后，立即补充满弹夹，且幸运一击几率增加30%（在3秒内衰减至0）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3119,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5793_1",
+      "en": "Fill the magazine instantly after dashing.",
+      "zh": "使用冲刺技能后，立即补充满弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3120,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5794_1",
+      "en": "Dashing after being injured recovers 50% of total DMG taken within 1s.",
+      "zh": "受到伤害后的1秒内释放冲刺技能，可以回复本次伤害50%的生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3121,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5795_1",
+      "en": "When you are in Burning Effect, every time dealing fire DMG will recover 20% lost HP (CD: 0.5s). Whenever you inflict the burning effect to enemies also inflict burning effect on yourself (take continuous DMG)",
+      "zh": "自身处于燃烧异常时，每次造成火焰伤害会回复已损失生命值*20%的生命值，冷却时间0.5秒。对敌人造成燃烧异常后，也会对自己造成燃烧异常（受到持续伤害）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3122,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5796_1",
+      "en": "+10% DMG Resistance and +40% movement speed when you are in Decay. Whenever you inflict Decay effect to enemies also inflict Decay on yourself (movement speed -50%).",
+      "zh": "自身处于腐化异常时，伤害抗性增加10%，移动速度增加40%。对敌人造成腐化异常后，也会对自己造成腐化异常（移动速度减少50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3123,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5797_1",
+      "en": "Whenever you inflict the Shock effect to enemies also inflict Shock on yourself (DMG taken +10%). When you are in Shock, +75% Lightning DMG.",
+      "zh": "自身处于电击异常时，雷电伤害增加75%。对敌人造成电击异常后，也会对自己造成电击异常（受到伤害增加10%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3124,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5798_1",
+      "en": "After dashing 3 times, gain immunity to All DMG for 2s.",
+      "zh": "每使用3次冲刺后，使自身免疫伤害，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3125,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5798_2",
+      "en": "After dashing 2 times, gain immunity to All DMG for 2s.",
+      "zh": "每使用2次冲刺后，使自身免疫伤害，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3126,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5799_1",
+      "en": "+50% Weapon DMG when secondary skill count is 0. Persists 12s above 0",
+      "zh": "当次要技能的使用次数为0时，武器伤害增加50%，且该加成最少持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3127,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5801_1",
+      "en": "Deal lightning DMG to surrounding enemies within 12m when your Shield/Armor breaks. The DMG is affected by your max shield/armor, max HP, and skill DMG.",
+      "zh": "护盾/护甲破碎时，对自身周围12米范围内的敌人造成雷电伤害。伤害受护盾/护甲上限、生命上限、与技能伤害影响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3128,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5802_1",
+      "en": "When shooting, there is a (100%-3.5% Current Projectiles)% to -50 % Total DMG but deal extra DMG once.",
+      "zh": "武器射击时，每条弹道有（100%-当前弹道数*3.5%）的几率最终伤害降低50%，但额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3129,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5802_2",
+      "en": "When shooting, there is a (100%-3.5% Current Projectiles)% to -20 % Total DMG but deal extra DMG once.",
+      "zh": "武器射击时，每条弹道有（100%-当前弹道数*3.5%）的几率最终伤害降低20%，但额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3130,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5803_1",
+      "en": "Increase weapon DMG when hitting the enemy away from you. The further they are, the larger the bonus (up to 100%)",
+      "zh": "命中敌人时增加武器伤害，与敌人之间的距离越远，获得的伤害加成越高（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3131,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5804_1",
+      "en": "+20% Movement Speed for 3s after inflicting decay effect or hurting enemies under decay effect.",
+      "zh": "造成腐化异常或伤害处于腐化异常的敌人后，移动速度提高20%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3132,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5805_1",
+      "en": "Grants +15% weapon DMG and +5% DMG Resistance to you for every [Mutual Respect] you and your nearby teammate(s) own.",
+      "zh": "周围每有一名玩家（包括自己）持有秘卷“惺惺相惜”时，自身武器伤害增加15%，伤害抗性增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3133,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5806_1",
+      "en": "Increase the amount of HP recovered from buns by +50%; when picking up/getting buns, all teammates receive 25% of the HP recovered",
+      "zh": "包子的回复量提升50%；拾取/获得包子时，所有的队友获得25%的回复效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3134,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5807_1",
+      "en": "While the holder is moving, +15% weapon damage for yourself and your teammates within 15m",
+      "zh": "处于移动状态时，自身及周围15米范围内的友军武器伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3135,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5808_1",
+      "en": "Breakable objects may drop coppers with a lower chance of dropping buns and soul essences when destroyed",
+      "zh": "击碎罐子掉落铜币，有较低的概率掉落精魄和包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3136,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5809_1",
+      "en": "First shot after each 10s will deal Crit DMG",
+      "zh": "每隔10秒，下一次射击必然暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3137,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5810_1",
+      "en": "Killing an enemy grants extra coppers and extra chance to receive supply for secondary skill",
+      "zh": "击杀敌人掉落额外的铜币，并有几率掉落次要技能补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3138,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5811_1",
+      "en": "The secondary skill can still be used when the number of uses is insufficient, but each use will cause DMG to you",
+      "zh": "次要技能的使用次数不足时仍可使用，但每点使用次数的消耗都会对自身造成一次较大伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3139,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5812_1",
+      "en": "Primary Skill Capacity +1, but cooldown +30%.",
+      "zh": "主要技能的使用次数+1，但主要技能的冷却时间增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3140,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5812_2",
+      "en": "Primary Skill Capacity +2.",
+      "zh": "主要技能的使用次数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3141,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5813_1",
+      "en": "Dash stacks 24 energy. Using Primary or Secondary Skill consumes all energy and increase Skill DMG. +1% Skill DMG for each energy consumed. (Up to 600 energy can be stacked).",
+      "zh": "每次使用冲刺时储存24点能量，使用主要技能或次要技能时消耗所有能量。每消耗1点能量增加1%的技能伤害，最高积累600点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3142,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5814_1",
+      "en": "Each Crit Hit generates 4 stacks, up to 500 in total. Using Primary or Secondary Skill consumes all energy and increase Skill DMG. +1% Skill DMG for each stacks consumed",
+      "zh": "每次暴击获得4点能量，释放主要技能或次要技能时，消耗所有能量并增强技能伤害。每消耗1点能量增加1%的技能伤害，最高积累500点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3143,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5815_1",
+      "en": "When not within 12m of a monster, gain +1% Lucky Shot chance every 0.5s (up to 20 stacks). Lose 1 stack every 0.5s when within 12m of a monster. When at 20 stacks, gain an additional 5% Lucky Shot chance.",
+      "zh": "自身周围12米内没有怪物时，每0.5秒获得1层状态（最高20层）。反之，每0.5秒失去一层状态。每层状态增加1%幸运一击几率,20层时，额外增加5%幸运一击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3144,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5816_1",
+      "en": "The fewer bullets remaining in the magazine, the higher the Weapon DMG (up to +75%).",
+      "zh": "弹夹内剩余子弹越少，武器伤害越高，最高增加75%武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3145,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5817_1",
+      "en": "+25% Lucky Shot Chance for each shot at the cost of 1 additional spare ammo. Recover consumed spare ammo upon triggering a lucky shot.",
+      "zh": "每次射击都会额外消耗1发备弹，并增加25%幸运一击几率，如果触发幸运一击，则返还消耗的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3146,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5818_1",
+      "en": "After dashing, cast a lightning bolt at your previous position, dealing DMG to nearby enemies and temporarily imprisoning them.",
+      "zh": "使用冲刺技能后，在原地释放一道雷电，造成伤害并短暂禁锢敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3147,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5819_1",
+      "en": "When reloading, +20% DMG Resistance and +30% movement speed",
+      "zh": "换弹时，伤害抗性增加20%，移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3148,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5820_1",
+      "en": "Weapons will cause an additional explosion upon shooting, dealing DMG equivalent to 50% Weapon DMG (CD: 2s).",
+      "zh": "武器射击时会造成一次额外的爆炸伤害，伤害为武器伤害的50%（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3149,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5821_1",
+      "en": "After taking DMG, restore 3% HP per second for 5s",
+      "zh": "受到伤害后，每秒回复3%的最大生命值，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3150,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5822_1",
+      "en": "Randomly get 2 undiscardable Occult Scrolls.",
+      "zh": "拾取后随机获得两个无法丢弃的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3151,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5823_1",
+      "en": "Randomly get 1-3 occult scrolls when picking up this scroll. (Extremely small chance of obtaining cursed scrolls)",
+      "zh": "拾取后随机获得1-3个秘卷（极低的概率出现诅咒秘卷）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3152,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5824_1",
+      "en": "+15% Lucky shot chance if you don't own any cursed scroll; +15 max shield/armor for each cursed scroll you own",
+      "zh": "未携带诅咒秘卷时，幸运一击几率增加15%；携带诅咒秘卷时，每个诅咒秘卷为自身提供15点护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3153,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5906_1",
+      "en": "Peddler shop prices are increased by 20%.",
+      "zh": "行脚商商品涨价20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3154,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5909_1",
+      "en": "Magazine capacity -20%.",
+      "zh": "弹夹容量减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3155,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5915_1",
+      "en": "Exponentially decrease the chance of inflicting elemental effect by the weapon",
+      "zh": "武器造成元素异常的几率大幅降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3156,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5920_1",
+      "en": "-1x Weapon CritX",
+      "zh": "武器的暴击倍率-1x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3157,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5928_1",
+      "en": "Ammo capacity -20%.",
+      "zh": "携弹量减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3158,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5929_1",
+      "en": "+100% DMG taken from Traps and -10% Movement Speed.",
+      "zh": "受到的陷阱伤害翻倍，移动速度减缓10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3159,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5935_1",
+      "en": "When reloading, there is a 33% chance to double the ammo consumption.",
+      "zh": "换弹时有33%的几率消耗双倍弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3160,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5939_1|monsterrelic_desc_25939_1",
+      "en": "-20% DMG to Shield/Armor",
+      "zh": "对护盾/护甲造成的伤害减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3161,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5946_1",
+      "en": "-0.25% DMG Resistance for each 1% HP missing.",
+      "zh": "生命值每降低1%，伤害抗性-0.25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3162,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5948_1",
+      "en": "Weapon upgrades cost much more.",
+      "zh": "武器升级将花费巨额铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3163,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5949_1",
+      "en": "When using the secondary skill, its consumption has a 50% chance to increase by 1",
+      "zh": "使用次要技能时，有50%的几率使其消耗+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3164,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5950_1",
+      "en": "Recover random HP when obtaining buns",
+      "zh": "拾取/购买的包子，回复数值随机",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3165,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5951_1",
+      "en": "15% chance to cause only 1 DMG upon shooting an enemy",
+      "zh": "射击的每一发弹道命中时有15%的几率仅造成1点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3166,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5952_1",
+      "en": "20% chance of losing 1 additional ammo in magazine for each shot",
+      "zh": "每次射击都有20%的几率使弹夹内失去一发子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3195,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5724_2",
+      "en": "Apply \"Yang\" status to yourself after dealing DMG to an enemy, which grants +50% weapon & skill DMG for 12s. Apply \"Yin\" status to yourself after taking DMG, which grants +20% DMG Resistance for 12s",
+      "zh": "对敌人造成伤害后，获得“阳”效果：武器和技能伤害增加50%，持续12秒；受到敌人的伤害后，获得“阴”效果：伤害抗性+20%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3196,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5725_2",
+      "en": "Elemental damage is increased by 50% and the elemental effect is increased by 100% for two random elements. The elements are chosen randomly on reload.",
+      "zh": "换弹后，随机指定两种元素属性，使其元素伤害增加50%，元素异常的触发概率翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3197,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5726_2",
+      "en": "Gain +1% DMG dealt and -0.2% DMG Resistance (up to -20% DMG Resistance) for each enemy you defeat.",
+      "zh": "每击败一个敌人，所造成的伤害增加1%；同时自身的伤害抗性-0.2%（最多-20%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3198,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5728_2",
+      "en": "+150% Ammo Capacity",
+      "zh": "携弹量增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3199,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5729_2",
+      "en": "Immunity to slow effects and damage from traps.",
+      "zh": "免疫减速效果和陷阱伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3200,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5730_2",
+      "en": "+30 stacks every 3s. +0.5%Lucky Shot chance for each stack (up to 120 stacks). -8 stacks after dealing Weapon DMG",
+      "zh": "每3秒增加30层计数，每层使幸运一击几率+0.5%（最多叠加120层），造成武器伤害后减少8层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3201,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5731_2",
+      "en": "After taking damage, all hits from shooting will become Crit Hits within 6s.",
+      "zh": "受到伤害后，未来6秒内射击必然触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3202,
+      "section": "NormalText",
+      "rawKey": "state_desc_1364_1|state_desc_32575_1|state_desc_32784_1",
+      "en": "+50% Shield Recharge Speed",
+      "zh": "护盾回复速度+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3203,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5732_2",
+      "en": "Your shield starts recharging with +50% shield recovery speed when you kill an enemy or destroy an item.",
+      "zh": "击败敌人或破坏物品后，护盾将立即开始回复，且护盾的回复速度增加50%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3204,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5733_2",
+      "en": "Recover 15% Max Shield/Armor when you use Primary Skill, Secondary Skill or Dash.",
+      "zh": "每次使用主要技能、次要技能或冲刺技能，回复15%的最大护盾值/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3205,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5736_2",
+      "en": "When shooting, there is a 30% chance to add extra ammo into the magazine.",
+      "zh": "射击时有30%的几率增加弹夹内的子弹数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3206,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5739_2",
+      "en": "Crit hits deal full DMG directly to enemy's HP rather than Shield/Armor",
+      "zh": "暴击伤害无视护甲和护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3207,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5740_2",
+      "en": "+15% elemental DMG for each nearby enemy with Elemental Effect.",
+      "zh": "自身周围，每存在一个处于元素异常的敌人，都会使自身的元素伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3208,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5735_2",
+      "en": "When reloading, there is a 33% chance not to consume reserve ammo, replenishment equivalent to the magazine capacity is added into reserve ammo, and +30% weapon DMG for the reloaded magazine.",
+      "zh": "换弹时有33%的几率不消耗备弹，并增加与弹夹容量相等的弹药至备弹，且此弹夹的武器伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3209,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13513|suit_item_15052_1|seasonsuit_item_15052_1",
+      "en": "Combat Elite",
+      "zh": "兵贵神速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3210,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13514",
+      "en": "Oppressor",
+      "zh": "恃强凌弱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3211,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13515|state_name_1468|suit_item_15059_1|seasonsuit_item_15059_1",
+      "en": "Sword Mastery",
+      "zh": "剑术精研",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3212,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13516|suit_item_15060_1|seasonsuit_item_15060_1",
+      "en": "Ice Blade",
+      "zh": "刺骨飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3213,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13517",
+      "en": "Blossom Enthusiast",
+      "zh": "满城飞花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3214,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13714",
+      "en": "Painkiller",
+      "zh": "苦痛逆转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3215,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13513",
+      "en": "No longer suffer movement speed reduction from Special Ammo Weapons. +25% explosion DMG when dual-wielding for every meter of explosion AoE. -0.5s duration of Dual-Wield for every explosion DMG dealt. When not dual-wielding, -3 CDs of Dual-Wield every reload or use of [Explosive Grenade]",
+      "zh": "不再受到特种弹武器带来的移动速度降低的影响。双持期间，爆炸范围每有1米，最终爆炸伤害提高25%，每造成一次爆炸伤害，精英双持的持续时间减少0.5秒。非双持期间，每次换弹或使用触爆手雷时会使精英双持的冷却时间减少3秒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3216,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13514",
+      "en": "Restoring or losing HP within the last 10 seconds increases Max Armor by the same amount of HP change (the max bonus is determined by your Max HP). Restoring or losing Armor within the last 10 seconds increases weapon DMG and Skill DMG by the same percentage of Armor change (the max bonus is determined by your Max Armor).",
+      "zh": "最近的10秒内，回复和损失生命值时会增加同等的护甲上限（增幅上限与生命上限相关），回复和损失护甲值时会增加同等百分比的武器和技能伤害（增幅上限与护甲上限相关）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3217,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13515",
+      "en": "+50% RoF while using [Swords Out], +1 extra stack of Blade Heart (up to 3) for next [Sword Out]. You can gain stacks of Blade Heart even when [Swords Out] is on cooldown",
+      "zh": "使用出鞘的过程中，射击速度+50%，每获得2层“剑心”，下一次出鞘的剑心层数额外+1，最多+3。出鞘的冷却期间也可以叠加“剑心”层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3218,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13516",
+      "en": "Flying Swords deal an additional 10% of an enemy's current HP as True DMG. (For elites/bosses, 5000 * the number of players in your squad at most per hit)",
+      "zh": "飞剑会额外造成敌人生命值10%的真实伤害（对精英/首领则最高造成组队人数*5000点伤害）。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3219,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13517",
+      "en": "Hit unmarked enemy will mark them with Fatal Bloom. -6 hits required to trigger [Fatal Bloom] additional DMG",
+      "zh": "射击命中未被飞花标记的敌人时会对其标记飞花，触发飞花额外伤害所需的伤害次数-6。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3220,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13714",
+      "en": "When inflicting an Elemental Effect to the enemy, there is a 100% chance to inflict all Elemental Effects (CD: 2s). Convert all negative Elemental Effects applied to the hero to bonus with opposite effects.",
+      "zh": "造成元素异常时，有100%的几率附加所有元素异常状态（冷却时间2秒）。自身受到的元素异常的负面效果转变为效果相反的加成效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3221,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21101|monster_name_3008_21101|monstergallery_name_2110",
+      "en": "Corrosive Jade Gunner​",
+      "zh": "玉面毒枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3222,
+      "section": "NormalText",
+      "rawKey": "state_name_32546",
+      "en": "One Dog Army",
+      "zh": "无懈可击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3223,
+      "section": "NormalText",
+      "rawKey": "state_desc_1161_2",
+      "en": "+(n*1%) DMG, and -20% DMG Resistance.",
+      "zh": "造成的伤害+(n*1%)，伤害抗性-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3224,
+      "section": "NormalText",
+      "rawKey": "state_desc_32546_1",
+      "en": "+150% DMG Dealt, -20% DMG taken, +3%/s HP recovery",
+      "zh": "造成的伤害+150%，伤害抗性+20%，每秒生命值回复3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3225,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21281|monster_name_3008_21281|monstergallery_name_2128|monstergallerycls_name_6004|monster_name_3001_21282",
+      "en": "Mountain Guard",
+      "zh": "雪山守卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3228,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21641|monster_name_3008_21641|monstergallery_name_2164|monstergallerycls_name_6005|pet_name_2164",
+      "en": "Elusive Stalker",
+      "zh": "幽冥猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3229,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21651|monster_name_3008_21651|monstergallery_name_2165|frame_name_2031|hallgoods_name_1036",
+      "en": "Thunderous Stalker",
+      "zh": "雷鸣猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3230,
+      "section": "NormalText",
+      "rawKey": "state_desc_1081_1",
+      "en": "HP is fixed at 1. Recover 50% HP and Shield/Armor afterwards",
+      "zh": "生命值维持在1点。效果结束后，生命值和护盾值/护甲值回复50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3231,
+      "section": "NormalText",
+      "rawKey": "state_desc_1088_1|state_desc_1885_1",
+      "en": "+60% weapon DMG",
+      "zh": "武器伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3232,
+      "section": "NormalText",
+      "rawKey": "state_desc_1372_1",
+      "en": "+(n*5%) Elemental DMG, +(n*5%) Elemental Effect Chance",
+      "zh": "元素伤害+(n*5%)，元素异常几率+(n*5%)",
+      "wrapFont": true
+    }
+  ]
+}

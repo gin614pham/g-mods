@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p15",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 13250,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52487_1",
+      "en": "Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. High chance of Obtaining high-quality [Cloud Scripts]",
+      "zh": "获得后立即销毁，同时随机获得3个随机品质的不同【云箓】。高概率获得高品质【云箓】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13251,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52488_1",
+      "en": "Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. Low chance of Obtaining high-quality [Cloud Scripts]",
+      "zh": "获得后立即销毁，同时随机获得3个随机品质的不同【云箓】。低概率获得高品质【云箓】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13252,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52489_1",
+      "en": "For each Normal/Rare/Legendary Occult Scroll owned, all DMG dealt increases by <color=#7aca52>$ComHarmRaido*0.01%</color>/<color=#7aca52>$RareHarmRaido*0.01%</color>/<color=#7aca52>$TaleHarmRaido*0.01%</color>\\n<color=#7aca52>$Gallery(all DMG dealt additionally +0.5%/1%/2% for each [Cloud Script])</color>",
+      "zh": "每拥有1个普通/稀有/传说秘卷，造成的所有伤害增加<color=#7aca52>$ComHarmRaido*0.01%</color>/<color=#7aca52>$RareHarmRaido*0.01%</color>/<color=#7aca52>$TaleHarmRaido*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，造成的伤害额外增加0.5%/1%/2%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13253,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52490_1",
+      "en": "For each 1 point of HP owned, all DMG dealt increases by <color=#7aca52>$HarmRaido*0.01%</color>\\n<color=#7aca52>$Gallery(all DMG dealt +0.3% for each [Cloud Script])</color>",
+      "zh": "每拥有1点生命值，造成的所有伤害增加<color=#7aca52>$HarmRaido*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，造成的伤害增加0.3%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13254,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52491_1",
+      "en": "When a Sigil Art gains [<link=\"10\"><u>Freeze</u></link>], there is a <color=#7aca52>$UnColdRaido%</color> chance to unfreeze immediately\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], unfreeze chance +10%)</color>",
+      "zh": "符术获得【<link=\"10\"><u>冻结</u></link>】时有<color=#7aca52>$UnColdRaido%</color>几率立即解冻\\n<color=#7aca52>$Gallery(每有1个本【云箓】，解冻几率额外增加10%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13255,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52493_1",
+      "en": "After a Sigil Art unfreezes, gain [<link=\"6\"><u>Haste</u></link>] for <color=#7aca52>$Time*0.01</color>s\\n<color=#7aca52>$Gallery(for each identical [Cloud Script], the [<link=\"6\"><u>Haste</u></link>] duration increases by 3s)</color>",
+      "zh": "符术解冻后获得【<link=\"6\"><u>加速</u></link>】，持续<color=#7aca52>$Time*0.01</color>秒\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】时间增加3秒)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13256,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52495_1",
+      "en": "Sigil Arts gain 1/3 points of count on trigger/unfreeze respectively. After reaching 10 points of count, the next Sigil Art to trigger gains $TriggerTimes stacks of temporary [<link=\"5\"><u>Multiple Release</u></link>]",
+      "zh": "符术触发/解冻时分别获得1/3点计数，达到10点计数后下次触发的符术获得$TriggerTimes层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13257,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52496_1",
+      "en": "When a Sigil Art enters [Yin], there is a <color=#7aca52>$Prob%</color> chance to [<link=\"7\"><u>Refund</u></link>] $Ratio*0.01% of its own CD\\n<color=#7aca52>$Gallery(For each of this [Cloud Script], additionally gain a 30% chance)</color>",
+      "zh": "符术进入【阴】时，有<color=#7aca52>$Prob%</color>几率【<link=\"7\"><u>返还</u></link>】自身$Ratio*0.01%的冷却时间\\n<color=#7aca52>$Gallery(每有1个本【云箓】，额外增加30%几率)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13258,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52498_1",
+      "en": "When a Sigil Art is in [Yang], it has a <color=#7aca52>$Rate*0.01%</color> chance to Obtain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered\\n<color=#7aca52>$Gallery(chance of obtaining temporary [<link=\"5\"><u>Multiple Release</u></link>] +50% per 1 of this [Cloud Script])</color>",
+      "zh": "符术处于【阳】时，触发时有<color=#7aca52>$Rate*0.01%</color>几率获得1层临时【<link=\"5\"><u>多重释放</u></link>】\\n<color=#7aca52>$Gallery(每有1个本【云箓】，获得临时【<link=\"5\"><u>多重释放</u></link>】的几率增加50%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13259,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52499_1",
+      "en": "[Spell] Sigil Art gains an additional enhancement effect",
+      "zh": "【法术】符术获得额外强化效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13260,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52500_1",
+      "en": "[Boon] Sigil Arts' base values +<color=#7aca52>$BaseAttMul*0.01%</color>, and additionally +<color=#7aca52>$AttMul*0.01%</color> during [<link=\"8\"><u>Fury</u></link>]\\n<color=#7aca52>$Gallery(per copy of this [Cloud Script], base values +10%/10% additionally)</color>",
+      "zh": "【增益】符术的基础数值增加<color=#7aca52>$BaseAttMul*0.01%</color>，且【<link=\"8\"><u>愤怒</u></link>】持续期间额外增加<color=#7aca52>$AttMul*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，基础数值额外增加10%/10%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13261,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52501_1",
+      "en": "When a Sigil Art enters [Yin], gain <color=#7aca52>$YangTime*0.01</color>s of [<link=\"6\"><u>Haste</u></link>]; when a Sigil Art enters [Yang], gain <color=#7aca52>$YinTime*0.01</color>s of [<link=\"6\"><u>Haste</u></link>]\\n<color=#7aca52>$Gallery(additionally gain 1/3s of [<link=\"6\"><u>Haste</u></link>] when entering [Yin]/[Yang] per copy of this [Cloud Script] owned)</color>",
+      "zh": "符术进入【阴】时，获得<color=#7aca52>$YangTime*0.01</color>秒【<link=\"6\"><u>加速</u></link>】；符术进入【阳】时，获得<color=#7aca52>$YinTime*0.01</color>秒【<link=\"6\"><u>加速</u></link>】\\n<color=#7aca52>$Gallery(每有1个本【云箓】，进入【阴】/【阳】时额外获得1/3秒【<link=\"6\"><u>加速</u></link>】)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13262,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52502_1",
+      "en": "Per 1 Sigil Art in [Yang], all DMG dealt +<color=#7aca52>$PerDamRatio%</color>\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], DMG dealt +20%)</color>",
+      "zh": "每有1个符术处于【阳】，造成的所有伤害增加<color=#7aca52>$PerDamRatio%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，造成的伤害额外增加20%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13263,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52503_1",
+      "en": "All Sigil Arts are granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after taking effect\\nYang: 40% chance to gain 1 temporary [<link=\"5\"><u>Multiple Release</u></link>] stack when triggered",
+      "zh": "所有符术均被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：生效后切换至【阳】\\n阳：触发时有40%的几率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13264,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52504_1",
+      "en": "If the Sigil Art is triggered while [<link=\"10\"><u>Freeze</u></link>], it immediately thaws",
+      "zh": "符术若处于【<link=\"10\"><u>冻结</u></link>】时被触发，则立即解冻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13265,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52505_1",
+      "en": "+50% [<link=\"6\"><u>Haste</u></link>] effect. For every 5s of [<link=\"6\"><u>Haste</u></link>] a Sigil Art has, additionally lose 1s of [<link=\"6\"><u>Haste</u></link>] per second, while the [<link=\"6\"><u>Haste</u></link>] effect is additionally increased by 10%",
+      "zh": "【<link=\"6\"><u>加速</u></link>】效果提高50%。符术每有5秒【<link=\"6\"><u>加速</u></link>】，每秒额外失去1秒【<link=\"6\"><u>加速</u></link>】，同时【<link=\"6\"><u>加速</u></link>】效果额外提高10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13266,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52506_1",
+      "en": "When a [Boon] Sigil Art's state stacks are below <color=#7aca52>$StateCount</color>, Obtain <color=#7aca52>$TriggerAdd</color> stacks of [<link=\"5\"><u>Multiple Release</u></link>]\\n<color=#7aca52>$Gallery(For each of this [Cloud Script], stack cap +5, and additionally Obtain 1 stack of [<link=\"5\"><u>Multiple Release</u></link>])</color>",
+      "zh": "【增益】符术的状态层数低于<color=#7aca52>$StateCount</color>时，获得<color=#7aca52>$TriggerAdd</color>层【<link=\"5\"><u>多重释放</u></link>】\\n<color=#7aca52>$Gallery(每有1个本【云箓】，层数上限增加5层，额外获得1层【<link=\"5\"><u>多重释放</u></link>】)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13267,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52507_1",
+      "en": "[Spell] Sigil Arts are granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: switches to [Yang] after taking effect\\nYang: [Spell] Sigil Arts' projectile count +<color=#7aca52>$AddCount*0.01%</color>\\n<color=#7aca52>$Gallery(+25% projectile count per copy of this [Cloud Script] owned)</color>",
+      "zh": "【法术】符术被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：生效后切换至【阳】\\n阳：【法术】符术的弹道数量增加<color=#7aca52>$AddCount*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，弹道数量额外增加25%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13268,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52508_1",
+      "en": "Per 1 [<link=\"8\"><u>Fury</u></link>] Cloud Script (up to 8 counted), during [<link=\"8\"><u>Fury</u></link>], Final DMG dealt additionally increased by <color=#7aca52>$ResDamAdd*0.01%</color> and Movement Speed additionally increased by <color=#7aca52>$ResSpeedAdd*0.01%</color>\\n<color=#7aca52>$Gallery(+2.5% Final DMG and +2% Movement Speed per 1 of this [Cloud Script])</color>",
+      "zh": "每有1个【<link=\"8\"><u>愤怒</u></link>】云箓（最多记入8个），【<link=\"8\"><u>愤怒</u></link>】持续期间，造成的最终伤害额外提高<color=#7aca52>$ResDamAdd*0.01%</color>、移动速度额外增加<color=#7aca52>$ResSpeedAdd*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，最终伤害额外提高2.5%，移动速度额外增加2%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13269,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52509_1",
+      "en": "[Spell] Sigil Arts' base DMG +<color=#7aca52>$BaseAttMul*0.01%</color>; during [<link=\"8\"><u>Fury</u></link>], base DMG additionally +<color=#7aca52>$AttMul*0.01%</color>\\n<color=#7aca52>$Gallery(For each of this [Cloud Script], base DMG additionally +10%/10%)</color>",
+      "zh": "【法术】符术基础伤害提高<color=#7aca52>$BaseAttMul*0.01%</color>，【<link=\"8\"><u>愤怒</u></link>】持续期间，基础伤害额外提高<color=#7aca52>$AttMul*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，基础伤害额外提高10%/10%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13270,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52510_1",
+      "en": "When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
+      "zh": "2号槽位符术触发时，1号槽位符术【<link=\"7\"><u>返还</u></link>】50%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13271,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52511_1",
+      "en": "When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
+      "zh": "3号槽位符术触发时，2号槽位符术【<link=\"7\"><u>返还</u></link>】50%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13272,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52512_1",
+      "en": "When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
+      "zh": "4号槽位符术触发时，3号槽位符术【<link=\"7\"><u>返还</u></link>】50%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13273,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52513_1",
+      "en": "When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
+      "zh": "5号槽位符术触发时，4号槽位符术【<link=\"7\"><u>返还</u></link>】50%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13274,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52514_1",
+      "en": "+<color=#7aca52>$Time%</color> to [<link=\"6\"><u>Haste</u></link>] effect\\n<color=#7aca52>$Gallery(+50% additional [<link=\"6\"><u>Haste</u></link>] effect for each identical [Cloud Script])</color>",
+      "zh": "【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加50%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13275,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52515_1",
+      "en": "[Boon] Sigil Arts' base value increases by <color=#7aca52>$BaseAttMul*0.01%</color>. For every 10 [Rage] consumed, the base value additionally increases by <color=#7aca52>$AttMul*0.01%</color> for 1s\\n<color=#7aca52>$Gallery(for each of this [Cloud Script], the base value additionally increases by 10%/5%)</color>",
+      "zh": "【增益】符术的基础数值增加<color=#7aca52>$BaseAttMul*0.01%</color>。每消耗10点【怒气】，基础数值额外增加<color=#7aca52>$AttMul*0.01%</color>，持续1秒\\n<color=#7aca52>$Gallery(每有1个本【云箓】，基础数值额外增加10%/5%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13276,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52516_1",
+      "en": "[<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 1 increased by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(each copy of this [Cloud Script] additionally increases [<link=\"6\"><u>Haste</u></link>] effect by 100%)</color>",
+      "zh": "1号槽位符术获得的【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加100%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13277,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52517_1",
+      "en": "The [<link=\"6\"><u>Haste</u></link>] effect gained by the slot 2 Sigil Art is increased by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(Per this [Cloud Script], [<link=\"6\"><u>Haste</u></link>] effect is additionally increased by 100%)</color>",
+      "zh": "2号槽位符术获得的【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加100%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13278,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52518_1",
+      "en": "The [<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 3 is increased by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(for each copy of this [Cloud Script], the [<link=\"6\"><u>Haste</u></link>] effect is additionally increased by 100%)</color>",
+      "zh": "3号槽位符术获得的【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加100%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13279,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52519_1",
+      "en": "The [<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 4 increases by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(for each of this [Cloud Script], the [<link=\"6\"><u>Haste</u></link>] effect additionally increases by 100%)</color>",
+      "zh": "4号槽位符术获得的【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加100%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13280,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52520_1",
+      "en": "[<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 5 +<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(for each of this [Cloud Script], [<link=\"6\"><u>Haste</u></link>] effect additionally +100%)</color>",
+      "zh": "5号槽位符术获得的【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加100%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13281,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52521_1",
+      "en": "The slot 1 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
+      "zh": "1号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】。符术触发后获得【<link=\"10\"><u>冻结</u></link>】，时间为自身冷却的80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13282,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52522_1",
+      "en": "The slot 2 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
+      "zh": "2号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】。符术触发后获得【<link=\"10\"><u>冻结</u></link>】，时间为自身冷却的80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13283,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52523_1",
+      "en": "The slot 3 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
+      "zh": "3号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】。符术触发后获得【<link=\"10\"><u>冻结</u></link>】，时间为自身冷却的80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13284,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52524_1",
+      "en": "The slot 4 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
+      "zh": "4号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】。符术触发后获得【<link=\"10\"><u>冻结</u></link>】，时间为自身冷却的80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13285,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52525_1",
+      "en": "The slot 5 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
+      "zh": "5号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】。符术触发后获得【<link=\"10\"><u>冻结</u></link>】，时间为自身冷却的80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13286,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52526_1",
+      "en": "The slot 1 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
+      "zh": "1号槽位符术被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：触发后切换至【阳】；\\n阳：触发时有40%概率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13287,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52527_1",
+      "en": "The slot 2 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
+      "zh": "2号槽位符术被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：触发后切换至【阳】；\\n阳：触发时有40%概率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13288,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52528_1",
+      "en": "The slot 3 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
+      "zh": "3号槽位符术被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：触发后切换至【阳】；\\n阳：触发时有40%概率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13289,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52529_1",
+      "en": "The slot 4 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
+      "zh": "4号槽位符术被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：触发后切换至【阳】；\\n阳：触发时有40%概率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13290,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52530_1",
+      "en": "The slot 5 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
+      "zh": "5号槽位符术被赋予【<link=\"9\"><u>阴阳</u></link>】：\\n阴：触发后切换至【阳】；\\n阳：触发时有40%概率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13291,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52531_1",
+      "en": "[Boon] Sigil Art's base value +<color=#7aca52>$BaseAddProb*0.01%</color>, but this bonus is reduced by 2% per stack on itself (down to a minimum of <color=#7aca52>$MinAddProb*0.01%</color>)\\n<color=#7aca52>$Gallery(For each of this [Cloud Script] owned, base value additionally +70%, minimum value +10%)</color>",
+      "zh": "【增益】符术的基础数值增加<color=#7aca52>$BaseAddProb*0.01%</color>，但其自身每有1层效果，该加成减少2%（最低减少至<color=#7aca52>$MinAddProb*0.01%</color>）\\n<color=#7aca52>$Gallery(每有1个本【云箓】，基础数值额外增加70%，数值下限增加10%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13292,
+      "section": "NormalText",
+      "rawKey": "s9carrytalisman_desc_1001|s9carrytalisman_desc_1003|s9carrytalisman_desc_1004|s9carrytalisman_desc_1005|s9carrytalisman_desc_1006|s9carrytalisman_desc_1008|s9carrytalisman_desc_1009|s9carrytalisman_desc_1011|s9carrytalisman_desc_1012|s9carrytalisman_desc_1013|s9carrytalisman_desc_1014|s9carrytalisman_desc_1015|s9carrytalisman_desc_1017|s9carrytalisman_desc_1021|s9carrytalisman_desc_1022|s9carrytalisman_desc_1023|s9carrytalisman_desc_1024|s9carrytalisman_desc_1025|s9carrytalisman_desc_1026|s9carrytalisman_desc_1027|s9carrytalisman_desc_1028|s9carrytalisman_desc_1029|s9carrytalisman_desc_1030|s9carrytalisman_desc_1031|s9carrytalisman_desc_1032|s9carrytalisman_desc_1034|s9carrytalisman_desc_1035|s9carrytalisman_desc_1036|s9carrytalisman_desc_1037|s9carrytalisman_desc_1038|s9carrytalisman_desc_1039|s9carrytalisman_desc_1040|s9carrytalisman_desc_1041|s9carrytalisman_desc_1042|s9carrytalisman_desc_1043|s9carrytalisman_desc_1044|s9carrytalisman_desc_1045|s9carrytalisman_desc_1047|s9carrytalisman_desc_1048|s9carrytalisman_desc_1049|s9carrytalisman_desc_1052|s9carrytalisman_desc_1053|s9carrytalisman_desc_1054|s9carrytalisman_desc_1055|s9carrytalisman_desc_1056|s9carrytalisman_desc_1057|s9carrytalisman_desc_1058|s9carrytalisman_desc_1059|s9carrytalisman_desc_1060|s9carrytalisman_desc_1061|s9carrytalisman_desc_1062|s9carrytalisman_desc_1063|s9carrytalisman_desc_1064|s9carrytalisman_desc_1065|s9carrytalisman_desc_1066|s9carrytalisman_desc_1067|s9carrytalisman_desc_1068|s9carrytalisman_desc_1069|s9carrytalisman_desc_1070|s9carrytalisman_desc_1071|s9carrytalisman_desc_1072|s9carrytalisman_desc_1073|s9carrytalisman_desc_1074|s9carrytalisman_desc_1075|s9carrytalisman_desc_1076|s9carrytalisman_desc_1077|s9carrytalisman_desc_1078|s9carrytalisman_desc_1079|s9carrytalisman_desc_1080|s9carrytalisman_desc_1081|s9carrytalisman_desc_1082|s9carrytalisman_desc_1084|s9carrytalisman_desc_1085|s9carrytalisman_desc_1086|s9carrytalisman_desc_1087",
+      "en": "Carry this Sigil Art and trigger it a certain number of times",
+      "zh": "携带该符术并触发一定次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13339,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15315|seasonsuit_intro_15231|seasonsuit_desc_15231_1",
+      "en": "+8% Lucky Shot chance per 1m of primary Weapon Explosion Range",
+      "zh": "主武器爆炸范围每有1米，幸运一击几率增加8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13340,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15317|seasonsuit_intro_15233|seasonsuit_desc_15233_1",
+      "en": "[Phantom Moon] and [Moonburst] deal +60% base DMG",
+      "zh": "【幻月】和【月华炮】的基础伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13341,
+      "section": "NormalText",
+      "rawKey": "suit_name_15315|seasonsuit_name_15231",
+      "en": "Spirit Moon Blessing",
+      "zh": "灵月祝福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13342,
+      "section": "NormalText",
+      "rawKey": "suit_name_15316|seasonsuit_name_15232",
+      "en": "Gathered Moonlight",
+      "zh": "皎月积蕴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13343,
+      "section": "NormalText",
+      "rawKey": "suit_name_15317|seasonsuit_name_15233",
+      "en": "Zenith Moon",
+      "zh": "极月盛放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13344,
+      "section": "NormalText",
+      "rawKey": "suit_name_15318|seasonsuit_name_15234",
+      "en": "Nebula Convergence",
+      "zh": "星云汇聚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13345,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50241|devicecomp_desc_50241_1",
+      "en": "When [Star Pivot] dissipates, it releases Datura smoke covering the same area as [Star Pivot]'s area of effect, lasting 2s",
+      "zh": "【星枢】消散时会施放岚烟烟雾，覆盖范围与【星枢】的影响范围相同，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13347,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1015",
+      "en": "Defeat Mystic Stele 30 times",
+      "zh": "累计击败30次玄碑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13348,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1016",
+      "en": "Obtain Cursed/Mythic quality Sigil Arts/Cloud Scripts 10 times in total",
+      "zh": "累计获得10次诅咒/神话品质的符术/云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13349,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1017",
+      "en": "Complete [Realm of Zhulong]",
+      "zh": "通关【烛龙之境】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13350,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1032",
+      "en": "Shield/Armor or HP changed by 160,000 points in total",
+      "zh": "护盾/护甲值或生命值累计变化160000点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13351,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1033",
+      "en": "Cumulative [Haste] Sigil Art duration: 27000s",
+      "zh": "累计【加速】符术27000秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13352,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52210|clientstate_name_1014",
+      "en": "Spike Sigil",
+      "zh": "尖刺符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13353,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52214",
+      "en": "Full Refund",
+      "zh": "全体返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13354,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52269|state_name_40131|state_name_40133",
+      "en": "Forged Fortune",
+      "zh": "百炼成金",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13355,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52253_1",
+      "en": "Grants all Sigil Arts [<link=\"9\"><u>Yin-Yang</u></link>].\\nYin: adjacent Sigil Arts gain [<link=\"6\"><u>Haste</u></link>] for 1s, and itself and adjacent Sigil Arts switch to [Yang];\\nYang: all other Sigil Arts switch to [Yang] and gain [<link=\"6\"><u>Haste</u></link>] for 2s",
+      "zh": "赋予所有符术【<link=\"9\"><u>阴阳</u></link>】。\\n阴：相邻符术【<link=\"6\"><u>加速</u></link>】1秒，自身与相邻符术切换至【阳】；\\n阳：所有其他符术切换至【阳】，并【<link=\"6\"><u>加速</u></link>】2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13356,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52253_3",
+      "en": "Grants all Sigil Arts [ <link=\"9\"><u>Yin-Yang</u></link> ].\\nYin: Adjacent Sigil Arts gain [ <link=\"6\"><u>Haste</u></link> ] for 4s, and itself and adjacent Sigil Arts switch to [Yang];\\nYang: All other Sigil Arts switch to [Yang] and gain [ <link=\"6\"><u>Haste</u></link> ] for 8s",
+      "zh": "赋予所有符术【<link=\"9\"><u>阴阳</u></link>】。\\n阴：相邻符术【<link=\"6\"><u>加速</u></link>】4秒，自身与相邻符术切换至【阳】；\\n阳：所有其他符术切换至【阳】，并【<link=\"6\"><u>加速</u></link>】8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13357,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52266_1",
+      "en": "+1% RoF (up to 30 stacks) for 12s. Every 5 overflow stacks grant a fixed +0.02 Projectiles (up to +2)",
+      "zh": "射击速度增加1%（最多30层），持续12秒。每5层溢出层数使弹道数固定增加0.02（最多增加2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13358,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52266_2",
+      "en": "+2% RoF (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.02 Projectiles (up to +2)",
+      "zh": "射击速度增加2%（最多30层），持续12秒。每3层溢出层数使弹道数固定增加0.02（最多增加2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13359,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52266_3",
+      "en": "+3% RoF (up to 30 stacks) for 12s. Every 1 overflow stack grants a fixed +0.01 Projectiles (up to +2)",
+      "zh": "射击速度增加3%（最多30层），持续12秒。每1层溢出层数使弹道数固定增加0.01（最多增加2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13360,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52267_1",
+      "en": "+1 temporary Weapon Level (up to 30 stacks) for 12s. Each overflow stack grants a fixed +1% Weapon DMG",
+      "zh": "武器临时等级+1（最多30层），持续12秒。每1层溢出层数使武器伤害固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13361,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52267_2",
+      "en": "+2 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +3% Weapon DMG",
+      "zh": "武器临时等级+2（最多30层），持续12秒。每1层溢出层数使武器伤害固定增加3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13362,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52267_3",
+      "en": "+3 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +5% Weapon DMG",
+      "zh": "武器临时等级+3（最多30层），持续12秒。每1层溢出层数使武器伤害固定增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13363,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52270_1",
+      "en": "Restore 1.2% Magazine Ammo per second (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed +1% Magazine Capacity",
+      "zh": "每秒回复1.2%的弹夹弹药（最多30层），持续8秒。每5层溢出层数使弹夹容量固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13364,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52270_2",
+      "en": "Restore 1.8% Magazine Ammo per second (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed +1% Magazine Capacity",
+      "zh": "每秒回复1.8%的弹夹弹药（最多30层），持续8秒。每3层溢出层数使弹夹容量固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13365,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52270_3",
+      "en": "Restore 3% Magazine Ammo per second (up to 30 stacks) for 8s. Every 2 overflow stacks grant a fixed +1% Magazine Capacity",
+      "zh": "每秒回复3%的弹夹弹药（最多30层），持续8秒。每2层溢出层数使弹夹容量固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13366,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52271_1",
+      "en": "Restore 1% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +0.8% Weapon Skill DMG",
+      "zh": "每秒回复1%的武器技能资源（最多30层），持续8秒。每1层溢出层数使武器技能伤害固定增加0.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13367,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52271_2",
+      "en": "Restore 2% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +1.2% Weapon Skill DMG",
+      "zh": "每秒回复2%的武器技能资源（最多30层），持续8秒。每1层溢出层数使武器技能伤害固定增加1.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13368,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52271_3",
+      "en": "Restore 3% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +2% Weapon Skill DMG",
+      "zh": "每秒回复3%的武器技能资源（最多30层），持续8秒。每1层溢出层数使武器技能伤害固定增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13369,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52272_1",
+      "en": "+20% Skill DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +1% Spell Combo chance",
+      "zh": "技能伤害增加20%（最多30层），持续12秒。每3层溢出层数使法术连击几率固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13370,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52272_2",
+      "en": "+30% skill DMG (up to 30 stacks), lasting 12s. Every 2 overflow stacks grant a fixed +1% Spell Combo chance",
+      "zh": "技能伤害增加30%（最多30层），持续12秒。每2层溢出层数使法术连击几率固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13371,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52272_3",
+      "en": "+50% Skill DMG (up to 30 stacks) for 12s. Every 1 overflow stack grants a fixed +1% Spell Combo chance",
+      "zh": "技能伤害增加50%（最多30层），持续12秒。每1层溢出层数使法术连击几率固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13372,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52273_1",
+      "en": "Secondary Skill DMG +4.8% (up to 30 stacks) for 12s. Every 8 overflow stacks grants a fixed 1% chance to Refund the Cost when casting the Secondary Skill (up to 70%)",
+      "zh": "次要技能伤害提高4.8%（最多30层），持续12秒。每8层溢出使施放次要技能时有1%的固定几率返还当次消耗（最多70%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13373,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52273_2",
+      "en": "+7.2% Secondary Skill DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)",
+      "zh": "次要技能伤害提高7.2%（最多30层），持续12秒。每5层溢出使施放次要技能时有1%的固定几率返还当次消耗（最多70%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13374,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52273_3",
+      "en": "Secondary Skill DMG +12% (up to 30 stacks), lasting 12s. Every 3 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)",
+      "zh": "次要技能伤害提高12%（最多30层），持续12秒。每3层溢出使施放次要技能时有1%的固定几率返还当次消耗（最多70%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13375,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52274_1",
+      "en": "+4.8% Primary Skill DMG (up to 30 stacks) for 8s. Every 8 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
+      "zh": "主要技能伤害提高4.8%（最多30层），持续8秒。每8层溢出层数使主要技能冷却时间固定减少1%（最多70%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13376,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52274_2",
+      "en": "+7.2% Primary Skill DMG (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
+      "zh": "主要技能伤害提高7.2%（最多30层），持续8秒。每5层溢出层数使主要技能冷却时间固定减少1%（最多70%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13377,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52274_3",
+      "en": "+12% Primary Skill DMG (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
+      "zh": "主要技能伤害提高12%（最多30层），持续8秒。每3层溢出层数使主要技能冷却时间固定减少1%（最多70%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13378,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52275_1",
+      "en": "1.2% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 8 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 1)",
+      "zh": "使用主要技能后有1.2%的几率刷新主要冷却时间（最多30层），持续8秒。每8层溢出层数使本符术生效时有1%的固定几率获得1次临时主要技能次数（最多储存1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13379,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52275_2",
+      "en": "1.8% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 2)",
+      "zh": "使用主要技能后有1.8%的几率刷新主要冷却时间（最多30层），持续8秒。每5层溢出层数使本符术生效时有1%的固定几率获得1次临时主要技能次数（最多储存2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13380,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52275_3",
+      "en": "3% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 3)",
+      "zh": "使用主要技能后有3%的几率刷新主要冷却时间（最多30层），持续8秒。每3层溢出层数使本符术生效时有1%的固定几率获得1次临时主要技能次数（最多储存3次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13381,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52276_1",
+      "en": "+20% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.2% Fire Element counter effect",
+      "zh": "火焰伤害增加20%（最多30层），持续12秒。每3层溢出层数使火焰元素克制效果固定增加0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13382,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52276_2",
+      "en": "+30% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.3% Fire Element counter effect",
+      "zh": "火焰伤害增加30%（最多30层），持续12秒。每3层溢出层数使火焰元素克制效果固定增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13383,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52276_3",
+      "en": "+50% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Fire Element counter effect",
+      "zh": "火焰伤害增加50%（最多30层），持续12秒。每3层溢出层数使火焰元素克制效果固定增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13384,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52277_1",
+      "en": "+20% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.2% Lightning Element counter effect",
+      "zh": "雷电伤害增加20%（最多30层），持续12秒。每3层溢出层数使雷电元素克制效果固定增加0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13385,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52277_2",
+      "en": "+30% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Lightning Element counter effect",
+      "zh": "雷电伤害增加30%（最多30层），持续12秒。每3层溢出层数使雷电元素克制效果固定增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13386,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52277_3",
+      "en": "+50% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Lightning Element counter effect",
+      "zh": "雷电伤害增加50%（最多30层），持续12秒。每3层溢出层数使雷电元素克制效果固定增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13387,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52278_1",
+      "en": "+20% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.2% Corrosive Element counter effect",
+      "zh": "腐蚀伤害增加20%（最多30层），持续12秒。每3层溢出层数使腐蚀元素克制效果固定增加0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13388,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52278_2",
+      "en": "+30% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Corrosive Element counter effect",
+      "zh": "腐蚀伤害增加30%（最多30层），持续12秒。每3层溢出层数使腐蚀元素克制效果固定增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13389,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52278_3",
+      "en": "+50% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Corrosive Element counter effect",
+      "zh": "腐蚀伤害增加50%（最多30层），持续12秒。每3层溢出层数使腐蚀元素克制效果固定增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13390,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52279_1",
+      "en": "Restores 1% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +3.2% skill DMG",
+      "zh": "每秒恢复1%的英雄技能资源（最多30层），持续8秒。每1层溢出使技能伤害固定增加3.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13391,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52279_2",
+      "en": "Restores 2% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +4.8% skill DMG",
+      "zh": "每秒恢复2%的英雄技能资源（最多30层），持续8秒。每1层溢出使技能伤害固定增加4.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13392,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52279_3",
+      "en": "Restores 3% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +8% skill DMG",
+      "zh": "每秒恢复3%的英雄技能资源（最多30层），持续8秒。每1层溢出使技能伤害固定增加8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13393,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52280_1",
+      "en": "+8% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
+      "zh": "换弹后首次射击造成的最终伤害提高8%（最多30层），持续12秒。每5层溢出层数使换弹时间固定减少1%（最多50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13394,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52280_2",
+      "en": "+12% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
+      "zh": "换弹后首次射击造成的最终伤害提高12%（最多30层），持续12秒。每3层溢出层数使换弹时间固定减少1%（最多50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13395,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52280_3",
+      "en": "+20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
+      "zh": "换弹后首次射击造成的最终伤害提高20%（最多30层），持续12秒。每2层溢出层数使换弹时间固定减少1%（最多50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13396,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52281_1",
+      "en": "+16% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
+      "zh": "【法术】符术基础伤害增加16%（最多30层），持续12秒。每5层溢出层数使【法术】符术弹道数固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13397,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52281_2",
+      "en": "+24% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
+      "zh": "【法术】符术基础伤害增加24%（最多30层），持续12秒。每3层溢出层数使【法术】符术弹道数固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13398,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52281_3",
+      "en": "+40% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
+      "zh": "【法术】符术基础伤害增加40%（最多30层），持续12秒。每2层溢出层数使【法术】符术弹道数固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13399,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52282_1",
+      "en": "+0.8% Movement Speed (up to 30 stacks) for 12s. Every 8 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)",
+      "zh": "移动速度增加0.8%（最多30层），持续12秒。每8层溢出层数使本符术生效时有1%的固定几率获得1次临时冲刺次数（最多储存1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13400,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52282_2",
+      "en": "+1.2% Movement Speed (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)",
+      "zh": "移动速度增加1.2%（最多30层），持续12秒。每5层溢出层数使本符术生效时有1%的固定几率获得1次临时冲刺次数（最多储存1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13401,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52282_3",
+      "en": "+2% Movement Speed (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 2)",
+      "zh": "移动速度增加2%（最多30层），持续12秒。每3层溢出层数使本符术生效时有1%的固定几率获得1次临时冲刺次数（最多储存2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13402,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52283_1",
+      "en": "Discarded after being triggered 60 times in total. Upon discard, Obtain Cloud Script [<link=\"16\"><u>Speed Firepower</u></link>]",
+      "zh": "累计触发60次后销毁。销毁后获得云箓【<link=\"16\"><u>移速火力</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13403,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52284_1",
+      "en": "+1.2% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
+      "zh": "次要技能范围和目标数量增加1.2%（最多30层），持续12秒。每5层溢出层数使当次次要技能每命中1个敌人，则伤害固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13404,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52284_2",
+      "en": "+1.8% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
+      "zh": "次要技能范围和目标数量增加1.8%（最多30层），持续12秒。每3层溢出层数使当次次要技能每命中1个敌人，则伤害固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13405,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52284_3",
+      "en": "+3% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
+      "zh": "次要技能范围和目标数量增加3%（最多30层），持续12秒。每2层溢出层数使当次次要技能每命中1个敌人，则伤害固定增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13406,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52426|state_name_39952",
+      "en": "Primary Enhancement",
+      "zh": "主要强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13407,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52532",
+      "en": "Discard Ritual",
+      "zh": "销毁术式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13408,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52533",
+      "en": "Multiple Arcana",
+      "zh": "多重秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13409,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52534",
+      "en": "Rare Transmutation",
+      "zh": "稀有质变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13410,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52535",
+      "en": "Legendary Transmutation",
+      "zh": "传说质变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13411,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52536",
+      "en": "Mythic Transmutation",
+      "zh": "神话质变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13412,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52540",
+      "en": "Combo Rhythm I",
+      "zh": "连破节奏·一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13413,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52541",
+      "en": "Combo Rhythm II",
+      "zh": "连破节奏·二",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13414,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52542",
+      "en": "Combo Rhythm III",
+      "zh": "连破节奏·三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13415,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52543",
+      "en": "Combo Rhythm IV",
+      "zh": "连破节奏·四",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13416,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52544",
+      "en": "Combo Rhythm V",
+      "zh": "连破节奏·五",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13417,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52546",
+      "en": "Dash Arcana I",
+      "zh": "冲刺秘法·一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13418,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52547",
+      "en": "Dash Arcana II",
+      "zh": "冲刺秘法·二",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13419,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52548",
+      "en": "Dash Arcana III",
+      "zh": "冲刺秘法·三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13420,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52549",
+      "en": "Dash Arcana IV",
+      "zh": "冲刺秘法·四",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13421,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52550",
+      "en": "Dash Arcana V",
+      "zh": "冲刺秘法·五",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13422,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52551",
+      "en": "Speed Firepower",
+      "zh": "移速火力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13423,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52532_1",
+      "en": "Obtain 5 random [Discard] Sigil Arts, and gain 5 stacks of [<link=\"17\"><u>One More Time</u></link>]. When the stacks are exhausted, discard this Cloud Script",
+      "zh": "获得5个随机【销毁】符术，并获得5层【<link=\"17\"><u>再来一次</u></link>】状态，状态耗尽后销毁本云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13424,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52533_1",
+      "en": "All Sigil Arts lose all sources of CD reduction effects. For every 1% lost by each Sigil Art, there is a <color=#7aca52>$Prob%</color> chance to Obtain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], chance +2%)</color>",
+      "zh": "使所有符术失去所有来源的冷却时间减少效果，各符术每失去1%，自身触发时有<color=#7aca52>$Prob%</color>的几率获得1层临时【<link=\"5\"><u>多重释放</u></link>】\\n<color=#7aca52>$Gallery(每有1个本【云箓】，几率增加2%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13425,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52534_1",
+      "en": "Discarded immediately after obtaining, then obtain 1 random Rare [Cloud Script]",
+      "zh": "获得后立即销毁，随后获得1个随机稀有【云箓】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13426,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52535_1",
+      "en": "Discarded immediately after obtaining, then obtain 1 random Legendary [Cloud Script]",
+      "zh": "获得后立即销毁，随后获得1个随机传说【云箓】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13427,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52536_1",
+      "en": "Discarded immediately after obtaining, then obtain 1 random Mythic [Cloud Script]",
+      "zh": "获得后立即销毁，随后获得1个随机神话【云箓】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13428,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52540_1",
+      "en": "When participating in defeating an enemy, the Sigil Art in slot 1 [<link=\"7\"><u>Refund</u></link>]s 100% of its CD (CD 1s)",
+      "zh": "参与击败敌人时，1号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13429,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52541_1",
+      "en": "When participating in defeating an enemy, the Sigil Art in slot 2 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
+      "zh": "参与击败敌人时，2号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13430,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52542_1",
+      "en": "When participating in defeating an enemy, the Sigil Art in slot 3 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
+      "zh": "参与击败敌人时，3号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13431,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52543_1",
+      "en": "When participating in defeating an enemy, the Sigil Art in slot 4 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
+      "zh": "参与击败敌人时，4号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13432,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52544_1",
+      "en": "When participating in defeating an enemy, the Sigil Art in slot 5 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
+      "zh": "参与击败敌人时，5号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13433,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52545_1",
+      "en": "Sigil Art slots -1; all Sigil Arts have a 50% chance to Obtain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] on trigger",
+      "zh": "符术槽位数量-1，所有符术触发有50%几率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13434,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52546_1",
+      "en": "On every 3rd Dash, the Sigil Art in slot 1 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
+      "zh": "每第3次冲刺时，1号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13435,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52547_1",
+      "en": "On every 3rd Dash, the Sigil Art in slot 2 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
+      "zh": "每第3次冲刺时，2号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13436,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52548_1",
+      "en": "On every 3rd Dash, the Sigil Art in slot 3 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
+      "zh": "每第3次冲刺时，3号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13437,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52549_1",
+      "en": "On every 3rd Dash, the Sigil Art in slot 4 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
+      "zh": "每第3次冲刺时，4号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13438,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52550_1",
+      "en": "On every 3rd Dash, the Sigil Art in slot 5 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
+      "zh": "每第3次冲刺时，5号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13439,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52551_1",
+      "en": "For each 1% Movement Speed bonus, Final DMG increases by <color=#7aca52>$AddValue*0.01%</color>\\n<color=#7aca52>$Gallery(Final DMG additionally +0.1% for each [Cloud Script])</color>",
+      "zh": "每有1%的移动速度加成，造成的最终伤害提高<color=#7aca52>$AddValue*0.01%</color>\\n<color=#7aca52>$Gallery(每有1个本【云箓】，造成的伤害额外提高0.1%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13454,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1011",
+      "en": "Trigger Legendary or higher quality Sigil Arts 200 times in total",
+      "zh": "累计触发200次传说及以上品质的符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13455,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1030",
+      "en": "Trigger 5 different Mythic/Cursed quality Sigil Arts in total",
+      "zh": "累计触发过5种神话/诅咒品质符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13456,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1037",
+      "en": "[Thaw] Sigil Arts 3000 times in total",
+      "zh": "累计【解冻】符术3000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13457,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52285_1",
+      "en": "Movement Speed -1% (up to 20 stacks), lasts 12s",
+      "zh": "移动速度减少1%（最多20层），持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13458,
+      "section": "NormalText",
+      "rawKey": "s9talisman_intro_52287_1",
+      "en": "-1% Final DMG dealt (up to 20 stacks) for 12s",
+      "zh": "造成的最终伤害降低1%（最多20层），持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13459,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52651",
+      "en": "Chain Release · X",
+      "zh": "连锁释放·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13460,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52652",
+      "en": "Slot Activation · X",
+      "zh": "槽位活化·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13461,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52653",
+      "en": "Dash Arcana · X",
+      "zh": "冲刺秘法·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13462,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52654",
+      "en": "Double Echo · X",
+      "zh": "双响连珠·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13463,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52655",
+      "en": "Linked Engine · X",
+      "zh": "联动引擎·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13464,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52656",
+      "en": "Chain Refund · X",
+      "zh": "连锁返还·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13465,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52657",
+      "en": "Combo Rhythm · X",
+      "zh": "连破节奏·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13466,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52658",
+      "en": "Haste Engine · X",
+      "zh": "加速引擎·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13467,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52659",
+      "en": "Dual-Shot Freeze · X",
+      "zh": "双响冻结·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13468,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52660",
+      "en": "Dual Yin-Yang · X",
+      "zh": "双响阴阳·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13469,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52651_1",
+      "en": "When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [<link=\"7\"><u>Refund</u></link>] of 100% Cooldown (X=2/3/4/5)",
+      "zh": "X号槽位符术触发时，X-1号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（X=2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13470,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52652_1",
+      "en": "The Sigil Art in slot X gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>] (X=1/2/3/4/5)",
+      "zh": "X号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】（X=1/2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13471,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52653_1",
+      "en": "Every 3rd dash, the Sigil Art in slot X gains a [<link=\"7\"><u>Refund</u></link>] of 100% Cooldown (X=1/2/3/4/5)",
+      "zh": "每第3次冲刺时，X号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（X=1/2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13472,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52654_1",
+      "en": "When the Sigil Art in slot X triggers, there is a <color=#7aca52>$Prob%</color> chance to temporarily gain 1 stack of [<link=\"5\"><u>Multiple Release</u></link>] (X=1/2/3/4/5)\\n<color=#7aca52>$Gallery(chance +50% for each duplicate [Cloud Script])</color>",
+      "zh": "X号槽位符术触发时，有<color=#7aca52>$Prob%</color>几率临时获得1层【<link=\"5\"><u>多重释放</u></link>】（X=1/2/3/4/5）\\n<color=#7aca52>$Gallery(每有1个相同【云箓】，几率增加50%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13473,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52655_1",
+      "en": "When the Sigil Art in slot X triggers, other Sigil Arts gain a [<link=\"7\"><u>Refund</u></link>] of <color=#7aca52>$ReduceCDRatio*0.01%</color> Cooldown (X=1/2/3/4/5)\\n<color=#7aca52>$Gallery(additionally [<link=\"7\"><u>Refund</u></link>] 10% Cooldown for each duplicate [Cloud Script])</color>",
+      "zh": "X号槽位符术触发时，其他符术【<link=\"7\"><u>返还</u></link>】<color=#7aca52>$ReduceCDRatio*0.01%</color>的冷却时间（X=1/2/3/4/5）\\n<color=#7aca52>$Gallery(每有1个相同【云箓】，额外【<link=\"7\"><u>返还</u></link>】10%的冷却时间)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13474,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52656_1",
+      "en": "When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [<link=\"7\"><u>Refund</u></link>] of 50% Cooldown (X=2/3/4/5)",
+      "zh": "X号槽位符术触发时，X-1号槽位符术【<link=\"7\"><u>返还</u></link>】50%的冷却时间（X=2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13475,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52657_1",
+      "en": "When participating in defeating an enemy, the Sigil Art in slot X gains a [<link=\"7\"><u>Refund</u></link>] of 100% Cooldown (Cooldown 1s, X=1/2/3/4/5)",
+      "zh": "参与击败敌人时，X号槽位符术【<link=\"7\"><u>返还</u></link>】100%的冷却时间（冷却时间1秒，X=1/2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13476,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52658_1",
+      "en": "The [<link=\"6\"><u>Haste</u></link>] effect gained by the Sigil Art in slot X increases by <color=#7aca52>$Time%</color> (X=1/2/3/4/5)\\n<color=#7aca52>$Gallery([<link=\"6\"><u>Haste</u></link>] effect additionally +100% for each duplicate [Cloud Script])</color>",
+      "zh": "X号槽位符术获得的【<link=\"6\"><u>加速</u></link>】效果增加<color=#7aca52>$Time%</color>（X=1/2/3/4/5）\\n<color=#7aca52>$Gallery(每有1个相同【云箓】，【<link=\"6\"><u>加速</u></link>】效果额外增加100%)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13477,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52659_1",
+      "en": "The Sigil Art in slot X gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, it gains [<link=\"10\"><u>Freeze</u></link>] for 120% of its own Cooldown (X=1/2/3/4/5)",
+      "zh": "X号槽位符术获得1层【<link=\"5\"><u>多重释放</u></link>】。符术触发后获得【<link=\"10\"><u>冻结</u></link>】，时间为自身冷却的120%（X=1/2/3/4/5）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13478,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52660_1",
+      "en": "The Sigil Art in slot X is granted [<link=\"9\"><u>Yin-Yang</u></link>]: (X=1/2/3/4/5)\\nYin: switches to [Yang] after taking effect\\nYang: 40% chance to gain 1 temporary stack of [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
+      "zh": "X号槽位符术被赋予【<link=\"9\"><u>阴阳</u></link>】：（X=1/2/3/4/5）\\n阴：生效后切换至【阳】\\n阳：触发时有40%几率获得1层临时【<link=\"5\"><u>多重释放</u></link>】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13490,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1012",
+      "en": "Equip 5 Legendary or higher quality Sigil Arts in a single run",
+      "zh": "单局游戏中装配5个传说及以上品质的符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13491,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1019",
+      "en": "Buy Sigil Art Packs and Cloud Script Packs 16 times in total in a single run",
+      "zh": "单局游戏内累计购买16次符术包和云箓包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13492,
+      "section": "NormalText",
+      "rawKey": "s9talisman_name_52264|state_name_40067",
+      "en": "Crit Damage Sigil",
+      "zh": "暴伤符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13506,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1035",
+      "en": "In a single run, simultaneously select 3 Mythic Cloud Scripts and 1 Mythic/Cursed Sigil Art",
+      "zh": "单局游戏中同时装配3个神话云箓、1个神话/诅咒符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13507,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1034",
+      "en": "Obtain 1 from Sigil Art options containing <color=#E0C480>Fury</color>, <color=#E0C480>Yin-Yang</color>, or <color=#E0C480>Freeze</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>愤怒</color>、<color=#E0C480>阴阳</color>、<color=#E0C480>冻结</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13508,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1035",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, <color=#E0C480>Yin-Yang</color>, or <color=#E0C480>Freeze</color>; Sigil Art quality is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>愤怒</color>、<color=#E0C480>阴阳</color>、<color=#E0C480>冻结</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13509,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1036",
+      "en": "Select 1 from Sigil Art options including <color=#E0C480>Fury</color>, <color=#E0C480>Yin-Yang</color>, <color=#E0C480>Freeze</color>. Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>愤怒</color>、<color=#E0C480>阴阳</color>、<color=#E0C480>冻结</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13510,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1037",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>General</color> and <color=#E0C480>Element</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>通用</color>、<color=#E0C480>元素</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13511,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1038",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>General</color>, <color=#E0C480>Element</color>, and <color=#E0C480>Discard</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>通用</color>、<color=#E0C480>元素</color>、<color=#E0C480>销毁</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13512,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1039",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>General</color> and <color=#E0C480>Element</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>通用</color>、<color=#E0C480>元素</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13513,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1042|s9good_name_1001",
+      "en": "Select 1 from Cloud Script options containing <color=#E0C480>Yin-Yang</color>; there is a small chance for a <color=#E4A747>Legendary</color> quality Cloud Script to appear",
+      "zh": "从包含<color=#E0C480>阴阳</color>的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13514,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1043",
+      "en": "Select 1 from Cloud Script options containing <color=#E0C480>Freeze</color>, with a small chance for a <color=#E4A747>Legendary</color> Cloud Script to appear",
+      "zh": "从包含<color=#E0C480>冻结</color>的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13515,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1044",
+      "en": "Select 1 from Cloud Script options containing <color=#E0C480>Fury</color>; there is a small chance for a <color=#E4A747>Legendary</color> Cloud Script to appear",
+      "zh": "从包含<color=#E0C480>愤怒</color>的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13516,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1045",
+      "en": "Select 1 from Cloud Script options containing <color=#E0C480>Spell</color>, with a small chance of <color=#E4A747>Legendary</color> Cloud Scripts appearing",
+      "zh": "从包含<color=#E0C480>法术</color>的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13517,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1046",
+      "en": "Select 1 from Cloud Script options containing <color=#E0C480>Buff</color>, with a small chance of <color=#E4A747>Legendary</color> Cloud Scripts appearing",
+      "zh": "从包含<color=#E0C480>增益</color>的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13518,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1047",
+      "en": "Obtain 1 Cloud Script option with <color=#E0C480>General</color> or <color=#E0C480>Element</color>, with a small chance of a <color=#E4A747>Legendary</color> Cloud Script appearing",
+      "zh": "从包含<color=#E0C480>通用</color>、<color=#E0C480>元素</color>的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13519,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1048",
+      "en": "Select 1 from Cloud Script options containing all tags, with a small chance of <color=#E4A747>Legendary</color> Cloud Scripts appearing",
+      "zh": "从包含所有标签的云箓选项中选择1个，有较小概率会出现<color=#E4A747>传说</color>品质的云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13520,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1051",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Spell</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>法术</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13521,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1052",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Spells</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>法术</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13522,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1053",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Spells</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>法术</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13523,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1054",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Weapons</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>武器</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13524,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1055",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Weapons</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>武器</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13525,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1056",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Weapons</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>武器</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13526,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1057",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Major</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>主要</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13527,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1058",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Major</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>主要</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13528,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1059",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Major</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>主要</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13529,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1060",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Minor</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>次要</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13530,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1061",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Minor</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>次要</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13531,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1062",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Minor</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>次要</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13532,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1063",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>愤怒</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13533,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1064",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>愤怒</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13534,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1065",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, with Sigil Art quality of <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>愤怒</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13535,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1066",
+      "en": "Select 1 from the Sigil Art options containing <color=#E0C480>Yin-Yang</color>, with Sigil Art rarity of <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>阴阳</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13536,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1067",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Yin-Yang</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>阴阳</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13537,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1068",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Yin-Yang</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>阴阳</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13538,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1069",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Freeze</color>; the Sigil Art's rarity is <color=#6BDCDC>Normal</color>",
+      "zh": "从包含<color=#E0C480>冻结</color>的符术选项中选择1个，符术品质为<color=#6BDCDC>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13539,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1070",
+      "en": "Select 1 from Sigil Art options containing <color=#E0C480>Freeze</color>, with Sigil Art quality of <color=#B56EEA>Rare</color>",
+      "zh": "从包含<color=#E0C480>冻结</color>的符术选项中选择1个，符术品质为<color=#B56EEA>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13540,
+      "section": "NormalText",
+      "rawKey": "s9good_desc_1071",
+      "en": "Select 1 from Sigil Art options that include <color=#E0C480>Freeze</color>, Sigil Art quality is <color=#E4A747>Legendary</color>",
+      "zh": "从包含<color=#E0C480>冻结</color>的符术选项中选择1个，符术品质为<color=#E4A747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13541,
+      "section": "NormalText",
+      "rawKey": "s9talismansealpreset_desc_1004",
+      "en": "Synergy Drive",
+      "zh": "联动运转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13542,
+      "section": "NormalText",
+      "rawKey": "s9talismansealpreset_desc_1005",
+      "en": "Spell Output",
+      "zh": "法术输出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13587,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1070",
+      "en": "Season room challenges have a small chance to drop Cloud Scripts",
+      "zh": "赛季房间挑战将有小概率掉落云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13588,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1066",
+      "en": "Unlock the Spiritual Blessing [Mythic Codex]",
+      "zh": "解锁灵佑【神话道册】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13590,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1024",
+      "en": "In a single run, cumulatively Obtain 2000 [Rage]",
+      "zh": "单局游戏中，累计获得2000点【怒气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13591,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1026",
+      "en": "Defeat 800 enemies in total during [Fury]",
+      "zh": "【愤怒】持续期间，累计击败800名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13592,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4009_1036",
+      "en": "Discard a total of 20 Sigil Arts",
+      "zh": "累计销毁20个符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13593,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52552",
+      "en": "Focus Refund I",
+      "zh": "集中返还·一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13594,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52553",
+      "en": "Focus Refund II",
+      "zh": "集中返还·二",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13595,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52554",
+      "en": "Focus Refund III",
+      "zh": "集中返还·三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13596,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52555",
+      "en": "Focus Refund IV",
+      "zh": "集中返还·四",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13597,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52556",
+      "en": "Focus Refund V",
+      "zh": "集中返还·五",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13598,
+      "section": "NormalText",
+      "rawKey": "s9seal_name_52661",
+      "en": "Focus Refund X",
+      "zh": "集中返还·X",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13599,
+      "section": "NormalText",
+      "rawKey": "s9seal_intro_52552_1",
+      "en": "When Sigil Arts other than the slot 1 Sigil Art are triggered, the slot 1 Sigil Art [<link=\"7\"><u>Refund</u></link>]s 10% of its CD",
+      "zh": "除1号槽位符术外的其他符术触发时，1号槽位符术【<link=\"7\"><u>返还</u></link>】10%的冷却时间",
+      "wrapFont": true
+    }
+  ]
+}

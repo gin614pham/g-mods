@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p04",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 2469,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1801",
+      "en": "No Dodge",
+      "zh": "定点火力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2470,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1802",
+      "en": "Invulnerable Dome",
+      "zh": "伤害豁免",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2471,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1803",
+      "en": "Breath of Rejuvenation",
+      "zh": "治愈之息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2472,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1811",
+      "en": "Energy Crystal",
+      "zh": "充能核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2473,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1812",
+      "en": "Fleet-footed Runner",
+      "zh": "移动装置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2474,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1813",
+      "en": "Enchanted Crystal",
+      "zh": "奥术结晶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2475,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1901",
+      "en": "Backfire",
+      "zh": "友军伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2476,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1902",
+      "en": "Inferior Gunpowder",
+      "zh": "劣质火药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2477,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1903",
+      "en": "Potential Unleashed",
+      "zh": "底力爆发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2478,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1911",
+      "en": "Gunfire Moment",
+      "zh": "枪火时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2479,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1912",
+      "en": "Precision Blast",
+      "zh": "精准制导",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2480,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1913",
+      "en": "Fusion Bomb",
+      "zh": "聚能火炮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2481,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1914",
+      "en": "Artillery Chaos",
+      "zh": "炮火连天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2482,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_2101",
+      "en": "Catch the Ringleader",
+      "zh": "擒贼擒王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2483,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_2102",
+      "en": "Fatal Error",
+      "zh": "关键失误",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2484,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_2111",
+      "en": "Lethal Tempo",
+      "zh": "连续执行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2485,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_2112",
+      "en": "Exploding Bullet",
+      "zh": "爆炸弹头",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2486,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1011",
+      "en": "Only the Crit Hit can deal DMG and corresponding effect",
+      "zh": "只有武器暴击才能造成伤害及效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2487,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1012",
+      "en": "CritX ×4",
+      "zh": "所有武器的暴击倍率×4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2488,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1021",
+      "en": "Heroes get 2 extra resurrections",
+      "zh": "英雄额外获得2次复活机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2489,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1022",
+      "en": "Enemies have a 30% chance to revive once",
+      "zh": "怪物有30%概率复活1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2490,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1031",
+      "en": "Start with [Flesh and Bones] and [Paranormality] and can not discard them",
+      "zh": "初始携带[血肉之躯]与[异能之躯]且无法丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2491,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1032",
+      "en": "Greatly decrease enemy's HP(include Armor and Shield)",
+      "zh": "怪物生命值大幅降低，普通怪物仅余1点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2492,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1033",
+      "en": "No bun for the game",
+      "zh": "无法食用包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2493,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1034",
+      "en": "Heroes get 1 extra resurrections",
+      "zh": "英雄额外获得1次复活机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2494,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1041",
+      "en": "Significantly increase the chance to get occult scrolls and golden goblets",
+      "zh": "大幅提升秘卷和金爵的掉落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2495,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1042",
+      "en": "For every 30 copper held, the hero's max HP -1 ; if the max HP is 1, the max shield/armor is deducted until both are 1",
+      "zh": "每持有30铜币，英雄的生命上限-1；若生命上限为1，则减少护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2496,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1043",
+      "en": "Lose copper after killing an enemy or completing a stage",
+      "zh": "击杀敌人或完成关卡失去铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2497,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1044",
+      "en": "Get 600 copper whenever picking up occult scrolls or golden goblets",
+      "zh": "拾取秘卷时获得额外铜币；拾取金爵时获得600铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2498,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1045",
+      "en": "When buying wares or enhancing weapons, get copper at the price indicated instead of consuming",
+      "zh": "购买物品或强化武器时，获得标注价格的铜币而非消耗铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2499,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1051",
+      "en": "+0.5% Life-steal",
+      "zh": "生命汲取+0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2500,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1052",
+      "en": "Convert all Shield/Armor to HP",
+      "zh": "护盾值/护甲值全部转化为生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2501,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1053",
+      "en": "No bun for the game",
+      "zh": "无法获得包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2502,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1061",
+      "en": "Start with 3 Legend Scrolls",
+      "zh": "随机获得3个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2503,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1062",
+      "en": "Start with 3 Cursed Scrolls",
+      "zh": "随机获得3个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2504,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1063",
+      "en": "Cannot discard any Scrolls",
+      "zh": "无法丢弃秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2505,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1071",
+      "en": "Non-elemental weapons randomly carry elemental properties",
+      "zh": "非元素武器随机携带元素属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2506,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1072",
+      "en": "Elemental effect chance of all weapons x3",
+      "zh": "所有武器的元素异常几率x3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2507,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1073",
+      "en": "When triggering Elemental Effect, the elemental effect spreads to all units within 7m of the target (including heroes)",
+      "zh": "触发元素异常时，元素异常会扩散到目标7m范围内的所有单位(包括英雄)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2508,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1076",
+      "en": "When element is restrained, only 50% damage is caused instead of 75%",
+      "zh": "元素属性被克制时，只造成50%的伤害而非75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2509,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1081",
+      "en": "Injured/killed enemies will drop a crystal.",
+      "zh": "敌人损失生命值或死亡后，会掉落结晶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2510,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1082",
+      "en": "+40% movement speed for 3s after picking up a crystal.",
+      "zh": "拾取结晶后，4秒内移动速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2511,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1083",
+      "en": "Increase movement speed for a short term after picking up a crystal. -9% Reload Time, +8% RoF & +15% Lucky Shot Chance (up to 5 stacks, and guarantees critical hits at maximum stacks)",
+      "zh": "英雄拾取结晶后会获得短暂加速，并使换弹时间减少9%、射击速度增加8%、幸运一击几率+15%（最高5层，满层时必定暴击）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2512,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1084",
+      "en": "When a crystal is untouched for 4s, it will disappear, connecting all nearby enemies together. When a connected foe gets injured, 70% of DMG taken will instead be evenly divided among all other connected ones.",
+      "zh": "若结晶在4秒内未被拾取，则会消失并链接周围的敌人，使其受到伤害时将70%伤害平分给其他被链接的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2513,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1091",
+      "en": "Only drop weapons that can trigger an explosion",
+      "zh": "只掉落可以触发爆炸的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2514,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1101",
+      "en": "-40% Weapon Accuracy, -60% Stability",
+      "zh": "武器精准度-40%,稳定性-60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2515,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1102",
+      "en": "Non-crit Hit from weapon will recover enemy's HP",
+      "zh": "来自武器的非暴击伤害都会给怪物回复生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2516,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1103",
+      "en": "Non-crit Hits from weapons will increase enemy's movement speed by 30%, which lasts for 2s",
+      "zh": "来自武器的非暴击伤害都会使怪物的移动速度增加30%持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2517,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1111",
+      "en": "+100% Weapon Accuracy, +100% Stability",
+      "zh": "武器精准度+100%,稳定性+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2518,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1112",
+      "en": "Have a chance to kill the target instantly with Crit Hit",
+      "zh": "暴击有概率秒杀怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2519,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1113",
+      "en": "+50% Lucky Shot Chance; +5% Lucky Shot Chance on each Crit Hit, but reset the bonus on miss/Normal Hit",
+      "zh": "幸运一击几率增加50%，每次暴击额外增加5%幸运一击几率，未暴击/未命中后清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2520,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1114",
+      "en": "+200% Elemental Effect Chance; +20% Elemental Effect Chance for each Crit Hit, but resets the bonus on a miss/non-crit hit.",
+      "zh": "武器元素异常的触发几率增加200%，每次暴击额外增加20%元素异常触发几率，未暴击/未命中后清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2521,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1201",
+      "en": "After revival, enemy's HP -50% while attack and movement speed greatly increase",
+      "zh": "怪物复活后生命值减少50%，但攻速与移速大幅提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2522,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1202",
+      "en": "-20% coins whenever heroes revive",
+      "zh": "英雄每次复活都会损失20%铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2523,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1203",
+      "en": "-20 Max HP whenever heroes revive",
+      "zh": "英雄每次复活都会减少20点生命值上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2524,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1211",
+      "en": "When you are revived, all enemies will be frozen for 3s",
+      "zh": "英雄复活时，所有怪物会被锁定3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2525,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1212",
+      "en": "Enemy drops extra coins whenever it dies",
+      "zh": "怪物死亡时掉落额外铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2526,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1213",
+      "en": "+20 Max Shield/Armor whenever hero revives",
+      "zh": "英雄每次复活都会增加20点护甲/护盾上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2527,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1301",
+      "en": "-50% effective space of explosive weapons and secondary skills",
+      "zh": "爆炸类武器及次要技能的作用范围减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2528,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1302",
+      "en": "When killing enemies with Non-crit Hits, their death is delayed for 1s",
+      "zh": "以非暴击伤害击杀怪物时，怪物延时1秒死亡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2529,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1303",
+      "en": "Monster has 20% chance to receive Immunization Shield",
+      "zh": "怪物有20%的概率获得免疫护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2530,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1311",
+      "en": "Shooting consumes no ammo for the next 10s when killing 3 enemies within 3s",
+      "zh": "若3秒内连续击杀3只怪物，10秒内射击不消耗子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2531,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1312",
+      "en": "Movement speed +10% for 5s after Crit(Stackable, Max +50% speed)",
+      "zh": "暴击后英雄的移动速度+10%，持续5秒（可叠加，最高50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2532,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1313",
+      "en": "Hero has 50% of chance to revive whenever he/she dies",
+      "zh": "英雄死亡时有50%的概率自动复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2533,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1401",
+      "en": "Increased the price of wares sold at Peddler by 50%",
+      "zh": "行脚商处商品的价格上涨50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2534,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1402",
+      "en": "Obtain additional 10% of copper owned whenever shield/armor is broken",
+      "zh": "英雄护盾护甲破碎时获得持有铜币10%的铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2535,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1411",
+      "en": "Items sold by the peddler: weapons: weapon level +2; occult scrolls: buy one get one free; buns: recover full HP. The craftman's ability: weapon level +2 on each enhancement",
+      "zh": "行脚商出售的物品中：武器等级+2，秘卷附赠1个其他秘卷，包子回复全部生命；工匠强化武器时，武器等级+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2536,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1413",
+      "en": "Lose 10 copper whenever an elemental effect is triggered",
+      "zh": "每触发一次元素异常失去10铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2537,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1414",
+      "en": "Cost 40% of copper owned each time when entering next stage",
+      "zh": "每次进入下一关时，扣除40%的铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2538,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1501",
+      "en": "Using dash will consume 5% HP",
+      "zh": "使用冲刺技能额外消耗5%生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2539,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1502",
+      "en": "Lower HP you have, more ammo you will consume when reloading",
+      "zh": "玩家生命值越低，换弹消耗越高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2540,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1503",
+      "en": "-1% HP/s while battling with enemies",
+      "zh": "与怪物交战时，每秒损失1%最大生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2541,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1511",
+      "en": "+1.5% Life-steal on Crit Hit",
+      "zh": "暴击时，生命汲取额外增加1.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2542,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1512",
+      "en": "Recover 5 HP whenever you kill an enemy or destroy an item",
+      "zh": "击败怪物或摧毁阻挡后回复5点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2543,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1513",
+      "en": "The DMG is counted when your HP is full, and Max HP +1 for every 5000 points of damage accumulated",
+      "zh": "生命值为满时记录造成的伤害，每累计5000点伤害，英雄的生命值上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2544,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1514",
+      "en": "+200% DMG Dealt when HP is full",
+      "zh": "生命值为满时，英雄所造成伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2545,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1515",
+      "en": "Damage taken will be dealt over 4s from a bleeding effect. Killing an enemy will stop the bleeding immediately.",
+      "zh": "受到的伤害以流血形式于4秒内扣除，击败怪物后立即停止流血",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2546,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1601",
+      "en": "Can only carry 10 Scrolls; picking an extra Scroll up causes a random deletion of a Scroll you own",
+      "zh": "秘卷的携带上限固定为10；达到上限后，每拾取一个新秘卷都会随机删除一个原有秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2547,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1602",
+      "en": "There is 50% rate that the Scrolls fallen from Treasure Boxes will be Legend Scrolls, and also 50% Cursed Scrolls",
+      "zh": "藏宝室宝箱50%掉落传说秘卷，50%掉落诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2548,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1611",
+      "en": "+50% DMG Dealt for each Cursed Scroll you own",
+      "zh": "每携带一个诅咒秘卷，英雄所造成伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2549,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1612",
+      "en": "Picking up a Legendary Scroll will randomly receive a Non-cursed Scroll",
+      "zh": "拾取传说秘卷时随机获得一个非诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2550,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1613",
+      "en": "When you have different numbers of Legendary Scrolls and Cursed Scrolls, +40% Lucky Shot Chance for each difference",
+      "zh": "传说秘卷与诅咒秘卷数量不同时，每相差1个，英雄的幸运一击几率增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2551,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1701",
+      "en": "Select a random element after elimating all enemies in an area, and the selected element deals no DMG to enemy or player in the next area.",
+      "zh": "每次清除一个区域后随机指定一种元素，下一区域内该元素无法造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2552,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1702",
+      "en": "After taking elemental DMG, +50% DMG taken for the corresponding element within next 10s",
+      "zh": "玩家受到元素伤害后，10秒内该类元素对玩家造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2553,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1703",
+      "en": "Duration of elemental effect doubled when applied to hero",
+      "zh": "玩家受到元素异常时，元素异常的持续时间翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2554,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1711",
+      "en": "Critical hit guarantees elemental effect",
+      "zh": "武器暴击时，必然触发元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2555,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1712",
+      "en": "Obtain 1 elemental [Enthusiast] and 1 elemental [Shard] randomly at the beginning of a run",
+      "zh": "开局获得一个随机的元素[狂热]秘卷和一个随机的元素[碎片]秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2556,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1713",
+      "en": "Whenever triggering an element effect, the corresponding elemental DMG +0.1% permanently",
+      "zh": "每次触发元素异常后，该元素的元素伤害提升0.1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2557,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1801",
+      "en": "Connected enemies deal an additional +50% DMG to players, but they receive -70% movement speed and cannot evade.",
+      "zh": "被链接的敌人造成的伤害提高50%，移动速度降低70%，且无法闪避",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2558,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1802",
+      "en": "When a crystal is nearby, enemies become invincible",
+      "zh": "结晶消失前，使附近的敌人获得伤害免疫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2559,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1803",
+      "en": "When crystal vanishes, it would restore nearby enemies' HP greatly",
+      "zh": "结晶消失时，使附近怪物恢复大量生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2560,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1811",
+      "en": "Instantly recover 20% shield/armor after picking up a crystal",
+      "zh": "拾取结晶后，立即回复20%的护盾/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2561,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1812",
+      "en": "Start with [Propulsion Device] and [Strategic Advantage]",
+      "zh": "玩家初始获得秘卷：【推进装置】和【战术优势】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2562,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1813",
+      "en": "Reduce cooldown of primary skill by 30% after picking up a crystal",
+      "zh": "拾取结晶后，主要技能冷却减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2563,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1901",
+      "en": "The explosion can cause damage and knockback effect on yourself",
+      "zh": "爆炸会对自己造成伤害与击退",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2564,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1902",
+      "en": "Explosion AoE -50%",
+      "zh": "爆炸范围减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2565,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1903",
+      "en": "If an enemy takes explosion DMG for 3 or more times, it won't die for the first time it takes lethal damage, and its movement speed will be increased greatly",
+      "zh": "怪物受到3次或以上的爆炸伤害后，首次受到致命伤害时免疫死亡，且移速大幅提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2566,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1904",
+      "en": "When enemies take explosion DMG, their HP would be deducted in the form of bleeding over 3s",
+      "zh": "怪物受到的爆炸伤害会在3秒内以流血的形式扣除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2567,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1911",
+      "en": "When killing at least 3 enemies with explosive DMG within 3s, shooting consumes no ammo and RoF +80% for the next 10s.",
+      "zh": "若3秒内以爆炸伤害击杀至少3名敌人，未来10秒内射击不消耗弹药，且射击速度增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2568,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1912",
+      "en": "DMG Dealt +50% and ignores armor and shield when a single explosion hits less than 2 enemies",
+      "zh": "若单次爆炸命中2名以下敌人，则伤害增加50%且无视护盾和护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2569,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1913",
+      "en": "Accumulate 60% excess DMG when defeating enemies with Explosive DMG. After 5 accumulations, the next Explosive hit will deal extra DMG accumulated.",
+      "zh": "爆炸伤害击杀敌人时，将溢出伤害的60%进行累计。累计5次伤害后，下一次爆炸命中敌人时会释放累计的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2570,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_1914",
+      "en": "The more enemies hit by explosion, the more projectiles for next shot (4 additional projectiles at most)",
+      "zh": "爆炸命中的敌人越多，下一次射击时武器的弹道数越多，至多增加4条额外弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2571,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2001",
+      "en": "Piercing +1",
+      "zh": "武器穿透+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2572,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2002",
+      "en": "Weapon damage will not decrease as the attack distance increases",
+      "zh": "武器伤害不随距离衰减",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2573,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2003",
+      "en": "Drop sniper rifles only",
+      "zh": "只掉落狙击枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2574,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2101",
+      "en": "[Leader] monsters has a 10% chance to appear in the level, and the HP and shield/armor of other monsters will be increased greatly for each living [Leader]",
+      "zh": "关卡中有10%概率刷新【头目】怪物，每个【头目】的存在都会使其他怪物的生命值及护盾/护甲值大幅提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2575,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2102",
+      "en": "For each missed shot, monsters in the area gain a stackable buff increasing their Speed, HP and Shield/Armor by 1.5% per stack (max 45%)",
+      "zh": "每次射击未命中，都会使本区域内怪物的移动速度，生命上限，及护盾/护甲值上限增加1.5%，至多增加45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2576,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2111",
+      "en": "After killing an enemy, the next hit deals higher damage and the bonus stacks when killing consecutively.The bonus will be cleared after hitting but not killing the enemy.",
+      "zh": "击杀敌人后，下一次射击命中敌人时造成更高伤害，连续击杀时，叠加加成；命中未击杀时，加成清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2577,
+      "section": "NormalText",
+      "rawKey": "playitem_desc_2200_2112",
+      "en": "Cause an explosion when the monster is hit twice or killed (explosion range and damage is positively correlated with CritX)",
+      "zh": "每当怪物被命中2次或被击败时，产生一次爆炸（爆炸的伤害和范围与暴击倍率正相关）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2579,
+      "section": "NormalText",
+      "rawKey": "state_desc_32218_1",
+      "en": "+100% weapon damage and skill damage, +50% RoF, +20% DMG Resistance.",
+      "zh": "武器伤害和技能伤害+100%，射击速度+50%，伤害抗性+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2580,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6531",
+      "en": "Military Backpack",
+      "zh": "军用背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2581,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6532",
+      "en": "Assaulter",
+      "zh": "速射专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2582,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6533",
+      "en": "Generalist",
+      "zh": "均衡专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2583,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6534",
+      "en": "Breacher",
+      "zh": "爆发专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2584,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6535",
+      "en": "Occult Maestro",
+      "zh": "秘能大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2585,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6536",
+      "en": "Emergency Protocol",
+      "zh": "防爆装甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2586,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6537|state_name_32479|state_name_32480|state_name_32481",
+      "en": "Life Guardian",
+      "zh": "生命守护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2587,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6538|roomchallenge_name_3001_1103|roomchallenge_name_3020_1103",
+      "en": "Elemental Armor",
+      "zh": "元素抵抗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2588,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6539",
+      "en": "Battlefield Support",
+      "zh": "战地补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2589,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6540|module_name_16041",
+      "en": "Reliable Bun",
+      "zh": "光盘行动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2590,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6541",
+      "en": "Glutton",
+      "zh": "狩猎行动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2591,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6542",
+      "en": "Money Maker",
+      "zh": "生财有道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2592,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6543",
+      "en": "Bounty Hunter",
+      "zh": "赏金猎人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2593,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6544|module_name_16051|state_name_1637|state_name_1638",
+      "en": "Golden Touch",
+      "zh": "物品回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2594,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6545",
+      "en": "Big Box",
+      "zh": "渠道拓展",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2595,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6546|module_name_16048",
+      "en": "Legendary Craftsman",
+      "zh": "鬼斧神工",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2596,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6547",
+      "en": "Unyielding Hero",
+      "zh": "不屈意志",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2597,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6549|module_name_16038",
+      "en": "Revitalization",
+      "zh": "焕然新生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2598,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6550",
+      "en": "Tenacious Warrior",
+      "zh": "返老还童",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2599,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6531",
+      "en": "Increase ammo capacity for all 3 types",
+      "zh": "增加三种弹药的携弹量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2600,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6532",
+      "en": "Increase weapon DMG when using rifles;Increase magazine capacity when using submachine guns;Increase lucky shot chance when using spray weapons",
+      "zh": "使用步枪时，增加武器伤害；使用冲锋枪时，增加弹夹容量；使用喷射器时，增加幸运一击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2601,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6533",
+      "en": "Increase projectile speed when using pistols; Increase the number of projectiles when using shotguns; Increase skill DMG when using staffs",
+      "zh": "使用手枪时，增加弹道速度；使用霰弹枪时，增加弹道数量；使用法杖时，增加技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2602,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6534",
+      "en": "Reduce reload time when using launchers; Increase CritX when using sniper rifles; Increase movement speed when using melee weapons",
+      "zh": "使用发射器时，减少换弹时间；使用狙击枪时，增加暴击倍率；使用近战武器时，增加移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2603,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6535",
+      "en": "When dealing skill DMG, there is a chance to increase Total DMG",
+      "zh": "造成技能伤害时，有概率提高最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2604,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6536",
+      "en": "Reduce excess DMG taken when shield/armor breaks (Reactivates when shield/armor is fully recovered.)",
+      "zh": "降低护盾/护甲破碎时受到的过量伤害（当护盾/护甲恢复满时才能再次触发）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2605,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6537",
+      "en": "If HP is more than a certain threshold, the next time you take lethal DMG, your HP will be locked at 1, and you become invincible briefly.",
+      "zh": "保持一定生命值时，受到致命伤害后生命值维持在1点，同时免疫伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2606,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6538",
+      "en": "Decrease duration of Elemental Effects inflicted on the hero",
+      "zh": "减少元素异常在自身的作用时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2607,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6539",
+      "en": "Gain a secondary skill use when consuming specific amount of ammo",
+      "zh": "消耗弹药后会回复次要技能的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2608,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6540|sublime_lvdesc_6540_1",
+      "en": "Buns dropped can recover shield/armor when HP is 100%",
+      "zh": "生命值为100%时，若护盾/护甲不满，仍可以拾取包子，恢复对应数值的护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2609,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6541|sublime_lvdesc_6541_1",
+      "en": "+10% Chance for some large monsters to drop buns upon being defeated",
+      "zh": "击杀大型怪物时掉落包子的几率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2610,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6542",
+      "en": "Copper has a chance to be doubled when obtained",
+      "zh": "在获取铜币时有几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2611,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6544",
+      "en": "Gain the ability to recycle weapons/scrolls (Recycle automatically when switching stages)",
+      "zh": "获得回收武器/秘卷的能力（切换关卡时会自动回收）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2612,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6545|sublime_lvdesc_6545_1",
+      "en": "Peddlers have a chance to sell scrolls",
+      "zh": "行脚商有几率出售秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2613,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6546|sublime_lvdesc_6546_1|module_desc_16048",
+      "en": "The Craftsman can now [etch] an additional inscription onto your weapon, but he cannot exceed the inscription upper limit of the weapon",
+      "zh": "工匠获得【蚀刻】功能，可以为武器增加一条额外铭刻，但不会超过武器的铭刻上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2614,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6547",
+      "en": "Increases time until death when you are knocked down in multiplayer.",
+      "zh": "增加可以被救助的持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2615,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6548|sublime_lvdesc_6548_1",
+      "en": "You won't be knocked while reviving a teammate in multiplayer, during which your HP will at least have 1.",
+      "zh": "救助队友时不会死亡，生命值最低降至1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2616,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6549",
+      "en": "Gain the ability to remove [Down Penalty] stacks in multiplayer.",
+      "zh": "获得降低【死亡惩罚】层数的能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2617,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6550|sublime_lvdesc_6550_1",
+      "en": "Recover 20% HP and Shield/Armor after being revived by another player in multiplayer.",
+      "zh": "倒地被复活后，回复20%的生命值和护盾/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2622,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6551|module_name_16042",
+      "en": "Arsenal Raider",
+      "zh": "武器猎人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2623,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6551|sublime_lvdesc_6551_1",
+      "en": "Drops an additional weapon after defeating a boss or an elite",
+      "zh": "击败精英怪和首领后，额外掉落一把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2624,
+      "section": "NormalText",
+      "rawKey": "state_desc_1323_1",
+      "en": "-(n*9)% Reload Time, +(n*8)% RoF, and +(n*15)% Lucky shot chance",
+      "zh": "换弹时间-(n*9)%，射击速度+(n*8)%，幸运一击几率+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2625,
+      "section": "NormalText",
+      "rawKey": "state_desc_1323_2",
+      "en": "-(n*9)% Reload Time, +(n*8)% RoF, and +(n*15)% Lucky shot chance, and guarantees crit hit when hitting an enemy",
+      "zh": "换弹时间-(n*9)%，射击速度+(n*8)%，幸运一击几率+(n*15)%，命中敌人必定触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2630,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6531_1",
+      "en": "Normal Ammo Capacity +45, Large Ammo Capacity +8, Special Ammo Capacity +3",
+      "zh": "标准弹携弹量+45，大号弹携弹量+8，特种弹携弹量+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2631,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6531_2",
+      "en": "Normal Ammo Capacity +90, Large Ammo Capacity +16, Special Ammo Capacity +6",
+      "zh": "标准弹携弹量+90，大号弹携弹量+16，特种弹携弹量+6",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2632,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6531_3",
+      "en": "Normal Ammo Capacity +135, Large Ammo Capacity +24, Special Ammo Capacity +9",
+      "zh": "标准弹携弹量+135，大号弹携弹量+24，特种弹携弹量+9",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2633,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6531_4",
+      "en": "Normal Ammo Capacity +180, Large Ammo Capacity +32, Special Ammo Capacity +12",
+      "zh": "标准弹携弹量+180，大号弹携弹量+32，特种弹携弹量+12",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2634,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6531_5",
+      "en": "Normal Ammo Capacity +225, Large Ammo Capacity +40, Special Ammo Capacity +15",
+      "zh": "标准弹携弹量+225，大号弹携弹量+40，特种弹携弹量+15",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2635,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6532_1",
+      "en": "+5% weapon DMG with rifles; +5% magazine capacity with submachine guns; +5% Lucky Shot Chance with spray weapons",
+      "zh": "使用步枪时武器伤害增加5%；使用冲锋枪时弹夹容量+5%；使用喷射器时幸运一击几率增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2636,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6532_2",
+      "en": "+10% weapon DMG with rifles; +10% magazine capacity with submachine guns; +10% Lucky Shot Chance with spray weapons",
+      "zh": "使用步枪时武器伤害增加10%；使用冲锋枪时弹夹容量+10%；使用喷射器时幸运一击几率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2637,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6532_3",
+      "en": "+15% weapon DMG with rifles; +15% magazine capacity with submachine guns; +15% Lucky Shot Chance with spray weapons",
+      "zh": "使用步枪时武器伤害增加15%；使用冲锋枪时弹夹容量+15%；使用喷射器时幸运一击几率增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2638,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6532_4",
+      "en": "+20% weapon DMG with rifles; +20% magazine capacity with submachine guns; +20% Lucky Shot Chance with spray weapons",
+      "zh": "使用步枪时武器伤害增加20%；使用冲锋枪时弹夹容量+20%；使用喷射器时幸运一击几率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2639,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6532_5",
+      "en": "+25% weapon DMG with rifles; +25% magazine capacity with submachine guns; +25% Lucky Shot Chance with spray weapons",
+      "zh": "使用步枪时武器伤害增加25%；使用冲锋枪时弹夹容量+25%；使用喷射器时幸运一击几率增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2640,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6533_1",
+      "en": "+20% projectile speed with pistols; +5% projectiles with shotguns; +5% skill DMG with staffs",
+      "zh": "使用手枪时，弹道速度增加20%；使用霰弹枪时，弹道数增加5%；使用法杖时，技能伤害增加5%；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2641,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6533_2",
+      "en": "+40% projectile speed with pistols; +10% projectiles with shotguns; +10% skill DMG with staffs",
+      "zh": "使用手枪时，弹道速度增加40%；使用霰弹枪时，弹道数增加10%；使用法杖时，技能伤害增加10%；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2642,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6533_3",
+      "en": "+60% projectile speed with pistols; +15% projectiles with shotguns; +15% skill DMG with staffs",
+      "zh": "使用手枪时，弹道速度增加60%；使用霰弹枪时，弹道数增加15%；使用法杖时，技能伤害增加15%；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2643,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6533_4",
+      "en": "+80% projectile speed with pistols; +20% projectiles with shotguns; +20% skill DMG with staffs",
+      "zh": "使用手枪时，弹道速度增加80%；使用霰弹枪时，弹道数增加20%；使用法杖时，技能伤害增加20%；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2644,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6533_5",
+      "en": "+100% projectile speed with pistols; +25% projectiles with shotguns; +25% skill DMG with staffs",
+      "zh": "使用手枪时，弹道速度增加100%；使用霰弹枪时，弹道数增加25%；使用法杖时，技能伤害增加25%；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2645,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6534_1",
+      "en": "-5% Reload Time for launchers; +0.05x CritX with sniper rifles; +5% movement speed with melee weapons",
+      "zh": "使用发射器时，换弹时间减少5%；使用狙击枪时，暴击倍率增加0.05x；使用近战武器时，移动速度增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2646,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6534_2",
+      "en": "-10% Reload Time for launchers; +0.1x CritX with sniper rifles; +10% movement speed with melee weapons",
+      "zh": "使用发射器时，换弹时间减少10%；使用狙击枪时，暴击倍率增加0.1x；使用近战武器时，移动速度增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2647,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6534_3",
+      "en": "-15% Reload Time for launchers; +0.15x CritX with sniper rifles; +15% movement speed with melee weapons",
+      "zh": "使用发射器时，换弹时间减少15%；使用狙击枪时，暴击倍率增加0.15x；使用近战武器时，移动速度增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2648,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6534_4",
+      "en": "-20% Reload Time for launchers; +0.2x CritX with sniper rifles; +20% movement speed with melee weapons",
+      "zh": "使用发射器时，换弹时间减少20%；使用狙击枪时，暴击倍率增加0.2x；使用近战武器时，移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2649,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6534_5",
+      "en": "-25% Reload Time for launchers; +0.25x CritX with sniper rifles; +25% movement speed with melee weapons",
+      "zh": "使用发射器时，换弹时间减少25%；使用狙击枪时，暴击倍率增加0.25x；使用近战武器时，移动速度增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2650,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6535_1",
+      "en": "1% chance to increase Total DMG by 300%",
+      "zh": "造成技能伤害时，有1%的概率使最终伤害提高300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2651,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6535_2",
+      "en": "2% chance to increase Total DMG by 300%",
+      "zh": "造成技能伤害时，有2%的概率使最终伤害提高300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2652,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6535_3",
+      "en": "3% chance to increase Total DMG by 300%",
+      "zh": "造成技能伤害时，有3%的概率使最终伤害提高300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2653,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6536_1",
+      "en": "-15% excess DMG taken when the Shield/Armor is broken",
+      "zh": "护盾/护甲破碎时受到的过量伤害降低15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2654,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6536_2",
+      "en": "-30% excess DMG taken when the Shield/Armor is broken",
+      "zh": "护盾/护甲破碎时受到的过量伤害降低30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2655,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6536_3",
+      "en": "-45% excess DMG taken when the Shield/Armor is broken",
+      "zh": "护盾/护甲破碎时受到的过量伤害降低45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2656,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6536_4",
+      "en": "-60% excess DMG taken when the Shield/Armor is broken",
+      "zh": "护盾/护甲破碎时受到的过量伤害降低60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2657,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6536_5",
+      "en": "-75% excess DMG taken when the Shield/Armor is broken",
+      "zh": "护盾/护甲破碎时受到的过量伤害降低75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2658,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6537_1",
+      "en": "When HP is 100%, your HP will be locked at 1 upon taking lethal DMG, and you become invincible for 1s. (CD: 120s)",
+      "zh": "生命值为100%时，受到致命伤害后生命值维持在1点，同时免疫伤害1秒（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2659,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6537_2",
+      "en": "When HP is 90% and above, your HP will be locked at 1 upon taking lethal DMG, and you become invincible for 1.5s. (CD: 120s)",
+      "zh": "生命值为90%或以上时，受到致命伤害后生命值维持在1点，同时免疫伤害1.5秒（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2660,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6537_3",
+      "en": "When HP is 80% and above, your HP will be locked at 1 upon taking lethal DMG, and you become invincible for 2s. (CD: 120s)",
+      "zh": "生命值为80%或以上时，受到致命伤害后生命值维持在1点，同时免疫伤害2秒（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2661,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6538_1",
+      "en": "-10% duration for elemental effects inflicted on the hero​",
+      "zh": "元素异常持续时间减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2662,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6538_2",
+      "en": "-20% duration for elemental effects inflicted on the hero​",
+      "zh": "元素异常持续时间减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2663,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6538_3",
+      "en": "-30% duration for elemental effects inflicted on the hero​",
+      "zh": "元素异常持续时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2664,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6538_4",
+      "en": "-40% duration for elemental effects inflicted on the hero​",
+      "zh": "元素异常持续时间减少40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2665,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6538_5",
+      "en": "-50% duration for elemental effects inflicted on the hero​",
+      "zh": "元素异常持续时间减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2666,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6539_1",
+      "en": "Gain 1 secondary skill use every time you consume 120 normal/60 large/30 special ammo",
+      "zh": "每消耗120发标准弹/60发大号弹/30发特种弹，获得一次次要技能的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2667,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6539_2",
+      "en": "Gain 1 secondary skill use every time you consume 100 normal/50 large/25 special ammo",
+      "zh": "每消耗100发标准弹/50发大号弹/25发特种弹，获得一次次要技能的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2668,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6539_3",
+      "en": "Gain 1 secondary skill use every time you consume 80 normal/40 large/20 special ammo",
+      "zh": "每消耗80发标准弹/40发大号弹/20发特种弹，获得一次次要技能的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2669,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6539_4",
+      "en": "Gain 1 secondary skill use every time you consume 60 normal/30 large/15 special ammo",
+      "zh": "每消耗60发标准弹/30发大号弹/15发特种弹，获得一次次要技能的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2670,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6539_5",
+      "en": "Gain 1 secondary skill use every time you consume 40 normal/20 large/10 special ammo",
+      "zh": "每消耗40发标准弹/20发大号弹/10发特种弹，获得一次次要技能的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2671,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6542_1",
+      "en": "5% chance to double copper you obtain",
+      "zh": "获得铜币时，有5%的几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2672,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6542_2",
+      "en": "10% chance to double copper you obtain",
+      "zh": "获得铜币时，有10%的几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2673,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6542_3",
+      "en": "15% chance to double copper you obtain",
+      "zh": "获得铜币时，有15%的几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2674,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6542_4",
+      "en": "20% chance to double copper you obtain",
+      "zh": "获得铜币时，有20%的几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2675,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6542_5",
+      "en": "25% chance to double copper you obtain",
+      "zh": "获得铜币时，有25%的几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2676,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6544_1",
+      "en": "You can recycle weapons at 10% selling price",
+      "zh": "可以对武器进行回收，回收价格为售价的10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2677,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6544_2",
+      "en": "You can recycle weapons and scrolls at 20% selling price",
+      "zh": "可以对武器/秘卷进行回收，回收价格为售价的20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2678,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6547_1",
+      "en": "Increases time until death by 10% when knocked down",
+      "zh": "可以被救助的持续时间增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2679,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6547_2",
+      "en": "Increases time until death by 20% when knocked down",
+      "zh": "可以被救助的持续时间增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2680,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6547_3",
+      "en": "Increases time until death by 30% when knocked down",
+      "zh": "可以被救助的持续时间增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2681,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6549_1",
+      "en": "Remove all stacks when reviving yourself with soul essence.",
+      "zh": "使用精魄复活会清除所有的【死亡惩罚】层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2682,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6549_2",
+      "en": "Remove all stacks when reviving yourself with soul essence, and remove 2 upon clearing an act.",
+      "zh": "使用精魄复活会清除所有的【死亡惩罚】层数；切换章节可以清除2层【死亡惩罚】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2683,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6549_3",
+      "en": "Remove all stacks when reviving yourself with soul essence, remove 3 upon clearing an act, and remove 1 upon reviving a teammate.",
+      "zh": "使用精魄复活会清除所有的【死亡惩罚】层数；切换章节可以清除3层【死亡惩罚】；每救助一次队友可以清除1层【死亡惩罚】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2696,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6691",
+      "en": "Blade in Heart",
+      "zh": "桃-心剑相依",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2697,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6692",
+      "en": "Galloping Speed",
+      "zh": "桃-白驹过隙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2698,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6693",
+      "en": "Long-lasting Bloom",
+      "zh": "桃-花谢花开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2699,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6694",
+      "en": "Superior Magazine",
+      "zh": "桃-花开千树",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2700,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6695",
+      "en": "Resilient Shield",
+      "zh": "桃-秋水无痕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2701,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6691_1|sublime_desc_6691",
+      "en": "+5% [Swords Out] DMG for every [Blade Heart] stack you have",
+      "zh": "每拥有1层“剑心”，出鞘的伤害增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2702,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6692_1|sublime_desc_6692",
+      "en": "For each enemy you kill, +10% movement speed for 8s (up to 5 stacks)",
+      "zh": "每击败一个敌人，移动速度增加10%，持续8秒（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2703,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6693_1|sublime_desc_6693",
+      "en": "Restore 1 use for every 5 enemies marked by [Fatal Bloom]",
+      "zh": "飞花每标记5个敌人，回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2704,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6694_1|sublime_desc_6694",
+      "en": "+30% Magazine Capacity and -30% Reload Time",
+      "zh": "弹夹容量增加30%，换弹时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2705,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6695_1|sublime_desc_6695",
+      "en": "Recharge shield immediately after killing an enemy, and shield recharge won't be interrupted for 3s",
+      "zh": "击败敌人后，护盾立刻开始回复，且3秒内护盾在回复时不会被打断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2706,
+      "section": "NormalText",
+      "rawKey": "talent_name_2701|suit_item_15060_5|seasonsuit_item_15060_5",
+      "en": "Sword Shadow",
+      "zh": "分光化影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2707,
+      "section": "NormalText",
+      "rawKey": "talent_name_2702",
+      "en": "Epic Swordcraft",
+      "zh": "冲宵剑典",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2708,
+      "section": "NormalText",
+      "rawKey": "talent_name_2703|suit_item_15032_2|seasonsuit_item_15032_2",
+      "en": "Amplified Sword",
+      "zh": "裂元剑罡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2709,
+      "section": "NormalText",
+      "rawKey": "talent_name_2704|state_name_32519|suit_item_15032_1|seasonsuit_item_15032_1",
+      "en": "Sword Defense",
+      "zh": "浑元剑体",
+      "wrapFont": true
+    }
+  ]
+}

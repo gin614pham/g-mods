@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p08",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 6041,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_losedesc_3020_1002|phasechallenge_losedesc_3020_2002",
+      "en": "Dragon Hunt",
+      "zh": "狩猎钱龙",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6042,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_losedesc_3020_1003|phasechallenge_losedesc_3020_2003",
+      "en": "Treasure Hunt",
+      "zh": "限时寻宝",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6043,
+      "section": "NormalText",
+      "rawKey": "rareitem_desc_7006",
+      "en": "+100% Movement Speed for all players for 20s. Nearby normal enemies will be defeated instantly for the duration.",
+      "zh": "使用后，所有玩家的移速增加100%，持续20秒。在此期间会立即击败周围的普通敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6044,
+      "section": "NormalText",
+      "rawKey": "rareitem_desc_7009",
+      "en": "+100% Weapon DMG and no ammo consumption for all players for 20s.",
+      "zh": "使用后，所有玩家的武器伤害增加100%，并且射击不消耗弹药，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6045,
+      "section": "NormalText",
+      "rawKey": "rareitem_desc_7010",
+      "en": "Increase DMG dealt to enemies affected by Elemental Effects for 20s. For every Elemental Effect, +50% DMG dealt.",
+      "zh": "使用后，20秒内所有玩家对处于元素异常的敌人造成的伤害增加。目标每有一种元素异常，伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6046,
+      "section": "NormalText",
+      "rawKey": "rareitem_desc_7011",
+      "en": "In the next 20s, players will be invincible while being stationary, and +50% Movement Speed while moving.",
+      "zh": "使用后，20秒内所有玩家在静止不动时会处于无敌状态，移动时移动速度会增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6051,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1201303|levelconfig_name_7201301|commonnotify_desc_9401|levelconfig_name_7201302",
+      "en": "Desert frontier",
+      "zh": "大漠边陲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6052,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1004",
+      "en": "Interdependent Fortunes",
+      "zh": "祸福相依",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6053,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1004",
+      "en": "Players can select additional occult scrolls in the starting stage of Anxi Desert, but the enemy will also randomly get corresponding abilities.",
+      "zh": "在准备室（除龙陵墓穴外）玩家可以选择额外的秘卷，但敌人也会随机获得相应的怪物秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6055,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1089",
+      "en": "You are about to exit this interface. Do you want to upgrade the selected occult scroll?",
+      "zh": "即将退出该界面，是否升级所选秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6056,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1090|commonnotify_desc_1368",
+      "en": "Reset (Hold)",
+      "zh": "重置（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6064,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1094",
+      "en": "Details",
+      "zh": "点击查看详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6081,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1022",
+      "en": "Total HP",
+      "zh": "生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6082,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1023",
+      "en": "Total Max HP",
+      "zh": "生命总上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6083,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1022",
+      "en": "Current HP + Current Shield/Armor",
+      "zh": "当前生命值+当前护盾/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6084,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1023",
+      "en": "Max HP + Max Shield/Armor",
+      "zh": "生命上限+护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6085,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1090|clientsg_name_1091",
+      "en": "Verification Failed",
+      "zh": "验证失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6086,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1090",
+      "en": "Verification of game access permission failed. Please check whether your account owns the game or not.",
+      "zh": "游戏访问权限验证失败，请确认当前账号是否已拥有游戏。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6087,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1091",
+      "en": "Verification of DLC failed. Please check whether your account owns the Relevant DLC or not.",
+      "zh": "游戏DLC验证失败，请确认当前账号是否已拥有相关DLC。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6095,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1096",
+      "en": "Hold {0} to reset",
+      "zh": "长按{0}重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6096,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1097|commonnotify_desc_9663",
+      "en": "Reset",
+      "zh": "重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6097,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1098",
+      "en": "Hold to reset {0}",
+      "zh": "长按重置{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6098,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1092",
+      "en": "Do you want to quit choosing Ascesions?",
+      "zh": "你确定要放弃觉醒选择和移除吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6156,
+      "section": "NormalText",
+      "rawKey": "frame_name_1012",
+      "en": "Millions of Heroes",
+      "zh": "百万豪杰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6157,
+      "section": "NormalText",
+      "rawKey": "frame_name_1014",
+      "en": "Mechanical Chest",
+      "zh": "机关秘匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6158,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1012",
+      "en": "The exclusive commemorative level frame to celebrate breaking 3 million copies sold",
+      "zh": "庆祝销量破300万份专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6159,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1013|state_desc_1791_1",
+      "en": "In solo mode at nightmare difficulty or above, use Zi Xiao to pass all acts (and defeat Pole Monarch or Gluttony) while only picking up and owning Occult Scrolls of the same quality.",
+      "zh": "使用紫鸮，只拾取并拥有同一种品质的秘卷，单人通关噩梦或以上难度（需击败极地妖王或吞天）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6160,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1014|state_desc_1792_1",
+      "en": "In solo mode at nightmare or above difficulty, Use Nona to pass all stages (and defeat Pole Monarch or Gluttony) with Iron Wing having not been defeated.",
+      "zh": "使用小玖，在铁翼没有被敌人击败的情况下，单人通关噩梦或以上难度（需击败极地妖王或吞天）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6168,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6091",
+      "en": "Backup Weapon (Hold)",
+      "zh": "备用武器（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6169,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1005",
+      "en": "Transcendent Arsenal",
+      "zh": "神兵宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6170,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1005",
+      "en": "You can visit the Vault Keeper to store or retrieve powerful weapons in the treasure vault on the stage before the Act 3/4 boss, and after defeating the Act 4/5 boss.",
+      "zh": "可在第三/四幕首领前一关的藏宝室内、击败第四/五幕首领后，访问宝库卫士以存取强力武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6178,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1093",
+      "en": "You still have remaining ascension selection opportunities. Do you want to give up",
+      "zh": "你还有剩余的觉醒选择机会，是否放弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6182,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1006",
+      "en": "Ascension Fusion",
+      "zh": "他山之石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6183,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1006",
+      "en": "In the BOSS stage of the Longling Tomb, you can choose the awakening of other heroes, and then upgrade through Golden Goblet.",
+      "zh": "可在龙陵墓穴的首领关卡中，选择其他英雄的觉醒，并在后续通过金爵进行升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6189,
+      "section": "NormalText",
+      "rawKey": "pay_name_2001",
+      "en": "Visitors of Spirit Realm",
+      "zh": "灵界来客",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6190,
+      "section": "NormalText",
+      "rawKey": "pay_name_2011",
+      "en": "Artisan and Magician",
+      "zh": "神谋巧匠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6196,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1016",
+      "en": "Card Pack Supply",
+      "zh": "卡包补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6197,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1016",
+      "en": "Refill [Astroforecast] to the maximum",
+      "zh": "补充【占星】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6199,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1513|unlock_unlockdesc_1514|unlock_unlockdesc_1515|unlock_unlockdesc_1516",
+      "en": "[Artisan and Magician] Exclusive Weapon",
+      "zh": "【神谋巧匠】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6236,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1099",
+      "en": "Exit compare",
+      "zh": "退出对比",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6237,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1100",
+      "en": "Backpack is full (Hold)",
+      "zh": "背包已满（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6257,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1017",
+      "en": "Lens Supply",
+      "zh": "镜片补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6258,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1017",
+      "en": "Refill [Hardwood Missile] to the maximum",
+      "zh": "补充【飞弹】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6268,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1321",
+      "en": "Mecha Drop",
+      "zh": "天降神兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6269,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1322",
+      "en": "Redeployment",
+      "zh": "重新部署",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6270,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1321|careerpf_desc_8507|careerpf_desc_1327",
+      "en": "<color=#FFFFFF>Iron Wing - Strike Mode charges into the target location, dealing 150% normal DMG to enemies within a 10m radius, </color><color=#E0C480>while taunting them for 3s.</color>",
+      "zh": "<color=#FFFFFF>铁翼-冲击模式会对目标点位进行俯冲攻击，对周围10米范围内的敌人造成攻击力*150%的普通伤害，</color><color=#E0C480>同时嘲讽敌人3秒。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6271,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1322|careerpf_briefdesc_1322|careerpf_desc_1339|careerpf_briefdesc_1339",
+      "en": "<color=#FFFFFF>Iron Wing - Fire Mode will </color><color=#E0C480> deploy in a defensive position at the target location.</color>",
+      "zh": "<color=#FFFFFF>铁翼-火力模式会在目标点位进行</color><color=#E0C480>阵地部署。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6272,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1323",
+      "en": "Summon a Tidal Aspis to block all attacks from enemies in front for 5s. <br><color=#E0C480> Re-casting the skill will end it and allow you to strike enemies with the Aspis, </color> dealing 1 Weapon shot DMG and 1 Striking Punch DMG. <br><br><color=#E0C480> While holding the Aspis, shooting becomes Striking Punch, and Dash is enhanced to [Fierce Charge], </color> \\nwhich doubles movement distance and knocks back enemies, dealing {0} normal DMG.",
+      "zh": "召唤水盾，格挡所有来自前方敌人的攻击，持续5秒。<br><color=#E0C480>期间再次使用可结束技能，并挥盾攻击前方敌人，</color>造成1次武器射击伤害和1次冲拳伤害。<br><br><color=#E0C480>举盾时，开火键可使用冲拳，且冲刺强化为【猛撞】，</color>移动距离翻倍，并能击退敌人和造成{0}点普通伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6293,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1101",
+      "en": "Visit Arsenal guard",
+      "zh": "访问宝库卫士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6311,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1102",
+      "en": "Fast-deposit and withdraw",
+      "zh": "快速存取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6312,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1210",
+      "en": "Victory of Zi Xiao",
+      "zh": "紫鸮之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6313,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1211",
+      "en": "Victory of Nona",
+      "zh": "小玖之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6314,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1212",
+      "en": "Destiny's Choice",
+      "zh": "天命之选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6315,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1213",
+      "en": "Shelter From Storm",
+      "zh": "遮风挡雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6316,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1214|state_name_1791",
+      "en": "Unwavering Preference",
+      "zh": "从一而终",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6317,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1215|state_name_1792",
+      "en": "Never Defeated",
+      "zh": "未尝一败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6318,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1210|frame_desc_2019|frame_desc_2045",
+      "en": "Win a game with Zi Xiao",
+      "zh": "使用紫鸮通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6319,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1211|frame_desc_2017|frame_desc_2044",
+      "en": "Win a game as Nona.",
+      "zh": "使用小玖通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6320,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1212",
+      "en": "Using 200 times of [Falling Star] of [Legendary Astrohouses].",
+      "zh": "使用紫鸮，累计释放200次拥有【传说阵图】的星落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6321,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1213",
+      "en": "Use [Mecha Drop] to taunt enemies 500 times.",
+      "zh": "使用小玖，累计使用天降神兵嘲讽敌人500次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6322,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1214",
+      "en": "Obtain Zi Xiao's exclusive level frame.",
+      "zh": "获得紫鸮的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6323,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1215",
+      "en": "Obtain Nona's exclusive level frame.",
+      "zh": "获得小玖的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6324,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1074",
+      "en": "Kill [Elite Lobster] 3 time.",
+      "zh": "击败【精英敖龙】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6325,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1075",
+      "en": "Kill [Catfish Warrior] 30 times.",
+      "zh": "击败【鲶人武士】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6326,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1076",
+      "en": "Kill [Kappa 20 times.",
+      "zh": "击败【河童】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6327,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1077",
+      "en": "Kill [Yaksha of the Seas] 15 times.",
+      "zh": "击败【巡海夜叉】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6328,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1078",
+      "en": "Kill [White Shark] 15 times.",
+      "zh": "击败【白鲛】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6329,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1079",
+      "en": "Kill [Elite Yaksha] 3 times.",
+      "zh": "击败【精英巡海夜叉】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6330,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1081",
+      "en": "Kill [Dragon Qian] 3 times on elite or higher difficulty",
+      "zh": "精英及以上难度击败【钱龙】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6339,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16071",
+      "en": "Clear [Spiritual Assault] once as [Nona].",
+      "zh": "使用【小玖】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6340,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16072",
+      "en": "Clear [Spiritual Assault] once as [Zi Xiao].",
+      "zh": "使用【紫鸮】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6341,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16073",
+      "en": "Use [Nona] to release [Mecha Drop] or [Redeployment] 50 times in [Spiritual Assault].",
+      "zh": "使用【小玖】在【灵界狂潮】中累计释放50次天降神兵或重新部署",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6342,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16074",
+      "en": "Use [Zi Xiao] to release [Astroforecast] or [Falling Star] 100 times in [Spiritual Assault].",
+      "zh": "使用【紫鸮】在【灵界狂潮】中累计释放100次占星或星落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6397,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1082",
+      "en": "Kill [Flying Saucer] 10 times on elite or higher difficulty",
+      "zh": "精英及以上难度击败【贯月仓】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6420,
+      "section": "NormalText",
+      "rawKey": "servant_name_301",
+      "en": "Iron Wing",
+      "zh": "铁翼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6480,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1112|roomchallenge_desc_3001_1131|roomchallenge_desc_3001_1135",
+      "en": "1112",
+      "zh": "1112",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6481,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1113|roomchallenge_desc_3001_1132|roomchallenge_desc_3001_1136",
+      "en": "1113",
+      "zh": "1113",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6482,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1114|roomchallenge_desc_3001_1133|roomchallenge_desc_3001_1137",
+      "en": "1114",
+      "zh": "1114",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6483,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1115|roomchallenge_desc_3001_1134|roomchallenge_desc_3001_1138",
+      "en": "1115",
+      "zh": "1115",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6484,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1112|roomchallenge_windesc_3001_1122|roomchallenge_windesc_3001_1131|roomchallenge_windesc_3001_1135",
+      "en": "1112",
+      "zh": "1112",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6485,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1113|roomchallenge_windesc_3001_1132|roomchallenge_windesc_3001_1136",
+      "en": "1113",
+      "zh": "1113",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6486,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1114|roomchallenge_windesc_3001_1133|roomchallenge_windesc_3001_1137",
+      "en": "1114",
+      "zh": "1114",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6487,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1115|roomchallenge_windesc_3001_1134|roomchallenge_windesc_3001_1138",
+      "en": "1115",
+      "zh": "1115",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6488,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1112|roomchallenge_losedesc_3001_1113|roomchallenge_losedesc_3001_1114|roomchallenge_losedesc_3001_1115|roomchallenge_losedesc_3001_1131|roomchallenge_losedesc_3001_1132|roomchallenge_losedesc_3001_1133|roomchallenge_losedesc_3001_1134|roomchallenge_losedesc_3001_1135|roomchallenge_losedesc_3001_1136|roomchallenge_losedesc_3001_1137|roomchallenge_losedesc_3001_1138|roomchallenge_losedesc_3001_1143",
+      "en": "Innumerable elite monsters are coming!",
+      "zh": "精英怪出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6489,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1112|roomchallenge_details_3001_1113|roomchallenge_details_3001_1114|roomchallenge_details_3001_1115|roomchallenge_details_3001_1131|roomchallenge_details_3001_1132|roomchallenge_details_3001_1133|roomchallenge_details_3001_1134|roomchallenge_details_3001_1135|roomchallenge_details_3001_1136|roomchallenge_details_3001_1137|roomchallenge_details_3001_1138",
+      "en": "An elite enemy has appeared!",
+      "zh": "精英怪出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6491,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1116",
+      "en": "1116",
+      "zh": "1116",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6492,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1117",
+      "en": "1117",
+      "zh": "1117",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6493,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1118|roomchallenge_desc_3001_1168|roomchallenge_desc_3001_1170",
+      "en": "1118",
+      "zh": "1118",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6494,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1116",
+      "en": "1116",
+      "zh": "1116",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6495,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1117",
+      "en": "1117",
+      "zh": "1117",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6496,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1118|roomchallenge_windesc_3001_1168|roomchallenge_windesc_3001_1170",
+      "en": "1118",
+      "zh": "1118",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6497,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1018",
+      "en": "Supply Kit",
+      "zh": "补充状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6498,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1018",
+      "en": "Recover 30% HP，Ammo,Secondary Skill uses",
+      "zh": "恢复30%上限的生命值、弹药、次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6499,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1019",
+      "en": "Drop a Golden Goblet",
+      "zh": "掉落一个金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6500,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1007",
+      "en": "Mission from Above",
+      "zh": "天降大任",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6501,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1007",
+      "en": "During the adventure, you may encounter the Training Master, from whom you can accept tasks to receive blessings and curses. Upon completion, curses are removed. (Vault and boss stages do not count towards progress.)",
+      "zh": "在冒险过程中可遇到训练大师，向其领取任务后可获得祝福与厄运。完成任务后，厄运移除。（藏宝室与首领关卡不计任务进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6502,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1119",
+      "en": "1119",
+      "zh": "1119",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6503,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1120",
+      "en": "1120",
+      "zh": "1120",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6504,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1119",
+      "en": "1119",
+      "zh": "1119",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6505,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1120",
+      "en": "1120",
+      "zh": "1120",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6506,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1119",
+      "en": "+200% Rescue Time, +100% Down Time.",
+      "zh": "救助时间增加200%，倒地时间增加100%",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6507,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1119",
+      "en": "Emergency Drill",
+      "zh": "急救演练",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6508,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1120",
+      "en": "Elemental Decay",
+      "zh": "元素衰减",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6509,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1119",
+      "en": "+200% Rescue Time, +100% Down Time.",
+      "zh": "救助时间增加200%，倒地时间增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6510,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1120",
+      "en": "When dealing elemental DMG, -25% Total DMG if the enemy's defense type has a reduction against the element.",
+      "zh": "造成元素伤害时，若敌人的防御类型对该元素具有减伤效果，则最终伤害额外-25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6511,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1121",
+      "en": "1121",
+      "zh": "1121",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6512,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1121",
+      "en": "1121",
+      "zh": "1121",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6513,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1121",
+      "en": "-25% Total DMG, +1s remaining Cooldown for each hit taken during Main Skill cooldown.",
+      "zh": "主要技能冷却期间，最终伤害-25%，每受到一次伤害，会使剩余冷却时间+1秒",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6514,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1121",
+      "en": "Adverse Reaction",
+      "zh": "不良反应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6515,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1121",
+      "en": "While Primary Skill is on cooldown: Total Damage -25%; +1s remaining cooldown per hit received.",
+      "zh": "主要技能冷却期间，最终伤害-25%，每受到1次伤害，会使剩余冷却时间+1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6533,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1122",
+      "en": "1122",
+      "zh": "1122",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6534,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1123",
+      "en": "1123",
+      "zh": "1123",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6535,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1124",
+      "en": "1124",
+      "zh": "1124",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6536,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1125",
+      "en": "1125",
+      "zh": "1125",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6537,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1126",
+      "en": "1126",
+      "zh": "1126",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6538,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1123",
+      "en": "1123",
+      "zh": "1123",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6539,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1124",
+      "en": "1124",
+      "zh": "1124",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6540,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1125",
+      "en": "1125",
+      "zh": "1125",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6541,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1126",
+      "en": "1126",
+      "zh": "1126",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6542,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1125",
+      "en": "#s(182|After monsters are injured, 80% of DMG taken to HP will be recovered over 4s|9033)",
+      "zh": "怪物受到伤害后，4秒内回复此伤害80%的生命值！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6543,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1125",
+      "en": "After monsters are injured, 80% of DMG taken to HP will be recovered over 4s",
+      "zh": "怪物受到伤害后，4秒内回复此伤害80%的生命值！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6544,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1127",
+      "en": "1127",
+      "zh": "1127",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6545,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1128",
+      "en": "1128",
+      "zh": "1128",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6546,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1127",
+      "en": "1127",
+      "zh": "1127",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6547,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1128",
+      "en": "1128",
+      "zh": "1128",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6548,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1128",
+      "en": "+20% DMG to enemies within 16m, and only deal 1 DMG to enemies beyond 16m.",
+      "zh": "对16米范围内的敌人造成的伤害提升20%，对16米范围外的敌人仅造成1点伤害！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6549,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1128",
+      "en": "+20% DMG to enemies within 16m, and only deal 1 DMG to enemies beyond 16m.",
+      "zh": "对16米范围内的敌人造成的伤害提升20%，对16米范围外的敌人仅造成1点伤害！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6550,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1129",
+      "en": "1129",
+      "zh": "1129",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6551,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1129",
+      "en": "1129",
+      "zh": "1129",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6552,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1129",
+      "en": "Enemies will be dealt True DMG of 50% Total HP by a Hit on weaknesses with <color=yellow>Foundry</color>. -90% DMG dealt with any other weapon.",
+      "zh": "敌人被熔炉命中弱点时会造成生命总值50%的真实伤害，非熔炉造成的伤害减少90%！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6553,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1129",
+      "en": "Enemies will be dealt True DMG of 50% Total HP by a Hit on weaknesses with <color=yellow>Foundry</color>. -90% DMG dealt with any other weapon.",
+      "zh": "敌人被<color=yellow>熔炉</color>命中弱点时会造成生命总值50%的真实伤害，非熔炉造成的伤害减少90%！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6560,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1103",
+      "en": "Visit Training Master",
+      "zh": "访问训练大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6561,
+      "section": "NormalText",
+      "rawKey": "task_name_1001|state_name_45008",
+      "en": "Blade Dodge (Ⅰ)",
+      "zh": "避其锋芒（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6562,
+      "section": "NormalText",
+      "rawKey": "task_name_1002",
+      "en": "Fight or Die (Ⅰ)",
+      "zh": "闪转腾挪（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6563,
+      "section": "NormalText",
+      "rawKey": "task_name_1003",
+      "en": "Precision Shot (Ⅰ)",
+      "zh": "精准射击（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6564,
+      "section": "NormalText",
+      "rawKey": "task_name_1004",
+      "en": "Elemental Reaction (Ⅰ)",
+      "zh": "元素反应（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6565,
+      "section": "NormalText",
+      "rawKey": "task_name_1005",
+      "en": "DMG Zealot (Ⅰ)",
+      "zh": "轮回不止（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6566,
+      "section": "NormalText",
+      "rawKey": "task_name_1006",
+      "en": "Fancy Position (Ⅰ)",
+      "zh": "毫发无损（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6567,
+      "section": "NormalText",
+      "rawKey": "task_name_1101",
+      "en": "Blade Dodge (Ⅱ)",
+      "zh": "避其锋芒（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6568,
+      "section": "NormalText",
+      "rawKey": "task_name_1102",
+      "en": "Fight or Die (Ⅱ)",
+      "zh": "闪转腾挪（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6569,
+      "section": "NormalText",
+      "rawKey": "task_name_1103",
+      "en": "Precision Shot (Ⅱ)",
+      "zh": "精准射击（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6570,
+      "section": "NormalText",
+      "rawKey": "task_name_1104",
+      "en": "Elemental Reaction (Ⅱ)",
+      "zh": "元素反应（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6571,
+      "section": "NormalText",
+      "rawKey": "task_name_1105",
+      "en": "DMG Zealot (Ⅱ)",
+      "zh": "轮回不止（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6572,
+      "section": "NormalText",
+      "rawKey": "task_name_1106",
+      "en": "Fancy Position (Ⅱ)",
+      "zh": "毫发无损（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6573,
+      "section": "NormalText",
+      "rawKey": "task_name_1201",
+      "en": "Blade Dodge (Ⅲ)",
+      "zh": "避其锋芒（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6574,
+      "section": "NormalText",
+      "rawKey": "task_name_1202",
+      "en": "Fight or Die (Ⅲ)",
+      "zh": "闪转腾挪（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6575,
+      "section": "NormalText",
+      "rawKey": "task_name_1203",
+      "en": "Precision Shot (Ⅲ)",
+      "zh": "精准射击（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6576,
+      "section": "NormalText",
+      "rawKey": "task_name_1204",
+      "en": "Elemental Reaction (Ⅲ)",
+      "zh": "元素反应（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6577,
+      "section": "NormalText",
+      "rawKey": "task_name_1205|state_name_45016",
+      "en": "DMG Zealot (Ⅲ)",
+      "zh": "轮回不止（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6578,
+      "section": "NormalText",
+      "rawKey": "task_name_1206|state_name_45013",
+      "en": "Fancy Position (Ⅲ)",
+      "zh": "毫发无损（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6579,
+      "section": "NormalText",
+      "rawKey": "task_desc_1001|task_desc_1101|task_desc_1201",
+      "en": "Complete 3 scenes.",
+      "zh": "完成3个房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6580,
+      "section": "NormalText",
+      "rawKey": "task_desc_1002",
+      "en": "Fall fewer than 1 times before completing 3 scenes.",
+      "zh": "完成3个房间前未倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6581,
+      "section": "NormalText",
+      "rawKey": "task_desc_1003",
+      "en": "Achieve more than 20 critical hits in the next 60 hits",
+      "zh": "接下来的60次命中敌人的射击中，造成的暴击次数超过20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6582,
+      "section": "NormalText",
+      "rawKey": "task_desc_1004",
+      "en": "Cause 20 times of Burn/Decay/Shock Effect on enemies before completing 5 scenes.",
+      "zh": "完成5个房间前，对敌人造成20次燃烧/腐化/电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6583,
+      "section": "NormalText",
+      "rawKey": "task_desc_1005|task_desc_1105|task_desc_1205|task_desc_1116",
+      "en": "Complete 4 scenes.",
+      "zh": "完成4个房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6584,
+      "section": "NormalText",
+      "rawKey": "task_desc_1006|task_desc_1009",
+      "en": "Defeat or assist 8 enemies (Elites count as 3) without taking any DMG for at least 3s before completing 3 scenes.",
+      "zh": "完成3个房间前，在至少3秒未受到伤害的情况下击败或助攻8个敌人（精英怪算3倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6585,
+      "section": "NormalText",
+      "rawKey": "task_desc_1102",
+      "en": "Fall fewer than 1 times before completing 3 scenes without triggering Talent [Life Guardian].",
+      "zh": "完成3个房间前未倒地且未触发天赋【生命守护】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6586,
+      "section": "NormalText",
+      "rawKey": "task_desc_1103",
+      "en": "Achieve more than 30 critical hits in the next 60 hits",
+      "zh": "接下来的60次命中敌人的射击中，造成的暴击次数超过30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6587,
+      "section": "NormalText",
+      "rawKey": "task_desc_1104",
+      "en": "Cause 30 times of Burn/Decay/Shock Effect on enemies before completing 5 scenes.",
+      "zh": "完成5个房间前，对敌人造成30次燃烧/腐化/电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6588,
+      "section": "NormalText",
+      "rawKey": "task_desc_1106|task_desc_1109",
+      "en": "Defeat or assist 12 enemies (Elites count as 3) without taking any DMG for at least 3s before completing 3 scenes.",
+      "zh": "完成3个房间前，在至少3秒未受到伤害的情况下击败或助攻12个敌人（精英怪算3倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6589,
+      "section": "NormalText",
+      "rawKey": "task_desc_1202",
+      "en": "Fall fewer than 1 times before completing 3 scenes without triggering Talent [Life Guard] and Passive Shield/Armor Break.",
+      "zh": "完成3个房间前未倒地、未触发天赋【生命守护】且未被动破盾/甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6590,
+      "section": "NormalText",
+      "rawKey": "task_desc_1203",
+      "en": "Achieve more than 40 critical hits in the next 60 hits",
+      "zh": "接下来的60次命中敌人的射击中，造成的暴击次数超过40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6591,
+      "section": "NormalText",
+      "rawKey": "task_desc_1204",
+      "en": "Cause 40 times of Burn/Decay/Shock Effect on enemies before completing 5 scenes.",
+      "zh": "完成5个房间前，对敌人造成40次燃烧/腐化/电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6592,
+      "section": "NormalText",
+      "rawKey": "task_desc_1206|task_desc_1209",
+      "en": "Defeat or assist 16 enemies (Elites count as 3) without taking any DMG for at least 3s before completing 3 scenes.",
+      "zh": "完成3个房间前，在至少3秒未受到伤害的情况下击败或助攻16个敌人（精英怪算3倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6593,
+      "section": "NormalText",
+      "rawKey": "task_buff_1001_1",
+      "en": "Max Shield/Armor +10, Max HP +10.",
+      "zh": "护盾/护甲上限+10，生命上限+10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6594,
+      "section": "NormalText",
+      "rawKey": "task_buff_1002_1",
+      "en": "Recover 10% of lost HP after each DMG (cooldown 0.5s)",
+      "zh": "每次造成伤害后回复10%已损失的生命值（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6595,
+      "section": "NormalText",
+      "rawKey": "task_buff_1003_1",
+      "en": "CritX +0.3x.",
+      "zh": "暴击倍率+0.3x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6596,
+      "section": "NormalText",
+      "rawKey": "task_buff_1004_1",
+      "en": "+15% Elemental DMG",
+      "zh": "元素伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6597,
+      "section": "NormalText",
+      "rawKey": "task_buff_1005_1",
+      "en": "+15% Skill DMG",
+      "zh": "技能伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6598,
+      "section": "NormalText",
+      "rawKey": "task_buff_1006_1|state_desc_45011_1",
+      "en": "Gain 1 temporary Golden Goblet refresh",
+      "zh": "获得1次临时的金爵刷新次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6599,
+      "section": "NormalText",
+      "rawKey": "task_buff_1101_1",
+      "en": "Max Shield/Armor +16, Max HP +14.",
+      "zh": "护盾/护甲上限+16，生命上限+14",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6600,
+      "section": "NormalText",
+      "rawKey": "task_buff_1102_1",
+      "en": "Recover 20% of lost HP after each DMG (cooldown 0.5s)",
+      "zh": "每次造成伤害后回复20%已损失的生命值（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6601,
+      "section": "NormalText",
+      "rawKey": "task_buff_1103_1|s6diceability_desc_51301_2|seasonpassive_desc_4007_51627_1",
+      "en": "+0.6x CritX",
+      "zh": "暴击倍率+0.6x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6602,
+      "section": "NormalText",
+      "rawKey": "task_buff_1104_1",
+      "en": "+25% Elemental DMG",
+      "zh": "元素伤害+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6603,
+      "section": "NormalText",
+      "rawKey": "task_buff_1105_1",
+      "en": "+30% Skill DMG",
+      "zh": "技能伤害+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6604,
+      "section": "NormalText",
+      "rawKey": "task_buff_1106_1|state_desc_45012_1|state_desc_45013_1",
+      "en": "Gain 2 times of temporary Golden Goblet refresh",
+      "zh": "获得2次临时的金爵刷新次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6605,
+      "section": "NormalText",
+      "rawKey": "task_buff_1201_1",
+      "en": "Max Shield/Armor +20, Max HP +20.",
+      "zh": "护盾/护甲上限+20，生命上限+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6606,
+      "section": "NormalText",
+      "rawKey": "task_buff_1202_1",
+      "en": "Recover 30% of lost HP after each DMG (cooldown 0.5s)",
+      "zh": "每次造成伤害后回复30%已损失的生命值（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6607,
+      "section": "NormalText",
+      "rawKey": "task_buff_1203_1",
+      "en": "CritX +0.9x.",
+      "zh": "暴击倍率+0.9x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6608,
+      "section": "NormalText",
+      "rawKey": "task_buff_1204_1",
+      "en": "+35% Elemental DMG",
+      "zh": "元素伤害+35%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6609,
+      "section": "NormalText",
+      "rawKey": "task_buff_1206_1",
+      "en": "Gain 3 times of temporary Golden Goblet refresh",
+      "zh": "获得3次临时的金爵刷新次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6610,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1001_1",
+      "en": "-1 Max HP for each attack taken within 10m (prioritizes reducing Shield/Armor, up to 20 points).",
+      "zh": "10米范围内每受到1次攻击，生命总上限-1（优先减少护盾/护甲上限，最多20点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6611,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1002_1",
+      "en": "Lose 6% HP per second if no DMG is dealt in 2s.",
+      "zh": "若2秒未造成伤害则每秒损失6%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6612,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1003_1|task_debuff_1103_1|task_debuff_1203_1",
+      "en": "-20% Non-critical DMG.",
+      "zh": "非暴击伤害-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6613,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1004_1|task_debuff_1104_1|task_debuff_1204_1",
+      "en": "-15% Non-elemental DMG.",
+      "zh": "非元素伤害-15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6614,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1005_1",
+      "en": "Enemies revive once with 15% of Max HP after being defeated (10% for elite enemies).",
+      "zh": "敌人被击败后会按15%生命总上限复活1次（精英怪10%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6615,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1101_1",
+      "en": "-2 Max HP for each attack taken within 10m (prioritizes reducing Shield/Armor, up to 30 points).",
+      "zh": "10米范围内每受到1次攻击，生命总上限-2（优先减少护盾/护甲上限，最多30点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6616,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1102_1",
+      "en": "Lose 8% HP per second if no DMG is dealt in 2s.",
+      "zh": "若2秒未造成伤害则每秒损失8%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6617,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1105_1",
+      "en": "Enemies revive once with 30% of Max HP after being defeated (15% for elite enemies).",
+      "zh": "敌人被击败后会按30%生命总上限复活1次（精英怪15%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6618,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1201_1",
+      "en": "-4 Max HP for each attack taken within 10m (prioritizes reducing Shield/Armor, up to 40 points).",
+      "zh": "10米范围内每受到1次攻击，生命总上限-4（优先减少护盾/护甲上限，最多40点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6619,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1202_1",
+      "en": "Lose 10% HP per second if no DMG is dealt in 2s.",
+      "zh": "若2秒未造成伤害则每秒损失10%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6620,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1205_1",
+      "en": "Enemies revive once with 45% of Max HP after being defeated (20% for elite enemies).",
+      "zh": "敌人被击败后会按45%生命总上限复活1次（精英怪20%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6621,
+      "section": "NormalText",
+      "rawKey": "task_punishment_1106",
+      "en": "-1 Golden Goblet awakening choice of next 2 times",
+      "zh": "下2次金爵可选择的觉醒选项-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6622,
+      "section": "NormalText",
+      "rawKey": "task_punishment_1206",
+      "en": "-1 Golden Goblet awakening choice of next 3 times",
+      "zh": "下3次金爵可选择的觉醒选项-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6626,
+      "section": "NormalText",
+      "rawKey": "task_punishment_1006",
+      "en": "-1 next Golden Goblet awakening choice",
+      "zh": "下1次金爵可选择的觉醒选项-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6632,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1003_2|task_restriction_1103_2|task_restriction_1203_2|task_restriction_1008_2|task_restriction_1108_2|task_restriction_1208_2",
+      "en": "Hit Count:",
+      "zh": "命中次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6651,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1003_1|task_restriction_1103_1|task_restriction_1203_1",
+      "en": "Critical Hit Count:",
+      "zh": "暴击次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6652,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1004_1|task_restriction_1104_1|task_restriction_1204_1",
+      "en": "Elemental Effect :",
+      "zh": "元素异常：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6653,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1006_1|task_restriction_1106_1|task_restriction_1206_1|task_restriction_1009_2|task_restriction_1302_2|task_restriction_1109_2|task_restriction_1209_2|task_restriction_1301_2|task_restriction_1015_2|task_restriction_1115_2|task_restriction_1215_2",
+      "en": "Defeat or Assist:",
+      "zh": "击败或助攻：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6654,
+      "section": "NormalText",
+      "rawKey": "task_punishment_1002|task_punishment_1003|task_punishment_1004|task_punishment_1102|task_punishment_1103|task_punishment_1104|task_punishment_1202|task_punishment_1203|task_punishment_1204|task_punishment_1007|task_punishment_1008|task_punishment_1009|task_punishment_1010|task_punishment_1011|task_punishment_1012|task_punishment_1107|task_punishment_1108|task_punishment_1109|task_punishment_1110|task_punishment_1111|task_punishment_1112|task_punishment_1207|task_punishment_1208|task_punishment_1209|task_punishment_1210|task_punishment_1211|task_punishment_1212",
+      "en": "The curse of this task becomes permanent.",
+      "zh": "该任务的厄运效果保留",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6655,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1094",
+      "en": "New",
+      "zh": "解锁提示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6656,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1094",
+      "en": "Reincarnation Level 9 Unlocked!",
+      "zh": "轮回第9层开放！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6657,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1002_2|task_restriction_1102_2|task_restriction_1202_2",
+      "en": "Failure Conditions:",
+      "zh": "失败条件：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6658,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1001_1|task_restriction_1005_1|task_restriction_1101_1|task_restriction_1105_1|task_restriction_1201_1|task_restriction_1205_1|task_restriction_1002_1|task_restriction_1004_2|task_restriction_1006_2|task_restriction_1102_1|task_restriction_1104_2|task_restriction_1106_2|task_restriction_1202_1|task_restriction_1204_2|task_restriction_1206_2|task_restriction_1009_1|task_restriction_1302_1|task_restriction_1007_1|task_restriction_1010_1|task_restriction_1012_1|task_restriction_1107_1|task_restriction_1109_1|task_restriction_1207_1|task_restriction_1209_1|task_restriction_1110_1|task_restriction_1112_1|task_restriction_1210_1|task_restriction_1212_1|task_restriction_1301_1|task_restriction_1011_1|task_restriction_1111_1|task_restriction_1211_1",
+      "en": "Progression :",
+      "zh": "进度：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6659,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2021",
+      "en": "As your adventure deepens, you will encounter the new boss - GLUTTONY in the Hyperborean Jokul",
+      "zh": "随着冒险的深入，你将有机会在终北雪山中遭遇新首领-吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6660,
+      "section": "NormalText",
+      "rawKey": "task_reward_1002|task_reward_1003|task_reward_1004|task_reward_1102|task_reward_1103|task_reward_1104|task_reward_1202|task_reward_1203|task_reward_1204|task_reward_1007|task_reward_1008|task_reward_1009|task_reward_1010|task_reward_1011|task_reward_1012|task_reward_1107|task_reward_1108|task_reward_1109|task_reward_1110|task_reward_1111|task_reward_1112|task_reward_1207|task_reward_1208|task_reward_1209|task_reward_1210|task_reward_1211|task_reward_1212",
+      "en": "Remove the curse of this task.",
+      "zh": "移除该任务的厄运效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6661,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1130",
+      "en": "1130",
+      "zh": "1130",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6662,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1130",
+      "en": "1130",
+      "zh": "1130",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6674,
+      "section": "NormalText",
+      "rawKey": "task_name_1007",
+      "en": "Work Rest Balance (Ⅰ)",
+      "zh": "劳逸结合（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6675,
+      "section": "NormalText",
+      "rawKey": "task_name_1008",
+      "en": "Aggressive Firepower (Ⅰ)",
+      "zh": "高效火力（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6676,
+      "section": "NormalText",
+      "rawKey": "task_name_1009|state_name_45027",
+      "en": "Swift as the wind (Ⅰ)",
+      "zh": "迅捷如风（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6677,
+      "section": "NormalText",
+      "rawKey": "task_name_1010",
+      "en": "Weakness Expose (Ⅰ)",
+      "zh": "揭露弱点（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6678,
+      "section": "NormalText",
+      "rawKey": "task_name_1011",
+      "en": "Weapon Forge (Ⅰ)",
+      "zh": "武器锻造（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6679,
+      "section": "NormalText",
+      "rawKey": "task_name_1012",
+      "en": "Backup Energy (Ⅰ)",
+      "zh": "后备能源（1级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6680,
+      "section": "NormalText",
+      "rawKey": "task_name_1107",
+      "en": "Work Rest Balance (Ⅱ)",
+      "zh": "劳逸结合（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6681,
+      "section": "NormalText",
+      "rawKey": "task_name_1108",
+      "en": "Aggressive Firepower (Ⅱ)",
+      "zh": "高效火力（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6682,
+      "section": "NormalText",
+      "rawKey": "task_name_1109|state_name_45028",
+      "en": "Swift as the wind (Ⅱ)",
+      "zh": "迅捷如风（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6683,
+      "section": "NormalText",
+      "rawKey": "task_name_1110",
+      "en": "Weakness Expose (Ⅱ)",
+      "zh": "揭露弱点（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6684,
+      "section": "NormalText",
+      "rawKey": "task_name_1111",
+      "en": "Weapon Forge (Ⅱ)",
+      "zh": "武器锻造（2级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6685,
+      "section": "NormalText",
+      "rawKey": "task_name_1112",
+      "en": "Backup Energy (Ⅱ)",
+      "zh": "后备能源（2级）",
+      "wrapFont": true
+    }
+  ]
+}

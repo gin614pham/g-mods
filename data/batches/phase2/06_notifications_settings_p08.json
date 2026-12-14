@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p08",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 9454,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2463",
+      "en": "Not identical name, cannot be placed",
+      "zh": "非同名令牌，不可装配",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9455,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2464",
+      "en": "Not legendary quality, cannot reforge",
+      "zh": "非传说品质，不可重铸",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9459,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2465",
+      "en": "unrolled, cannot Select",
+      "zh": "未投掷点数，无法装配",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9460,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2489",
+      "en": "Dice",
+      "zh": "骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9466,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2466",
+      "en": "No suitable Talisman available now",
+      "zh": "暂无合适的令牌",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9467,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2467",
+      "en": "No suitable Material available now",
+      "zh": "暂无合适的素材",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9469,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2469",
+      "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>鸿运商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9470,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2470",
+      "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>鸿运商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9471,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2471",
+      "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>鸿运商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9472,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2472",
+      "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>鸿运商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9473,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2473",
+      "en": "Fortune Merchant",
+      "zh": "鸿运商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9474,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2474",
+      "en": "$$playername-has found a <color=yellow>Fortune Merchant</color>",
+      "zh": "$$playername-标记了一个<color=yellow>鸿运商人</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9475,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2475",
+      "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>骰子【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9476,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2476",
+      "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>骰子【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9477,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2477",
+      "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>骰子【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9478,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2478",
+      "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>骰子【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9479,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2479",
+      "en": "$$playername-has found a <color=yellow>Dice【$name】</color>",
+      "zh": "$$playername-标记了一个<color=yellow>骰子【$name】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9482,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2480",
+      "en": "A maximum of 2 affixes can be locked",
+      "zh": "最多只能锁定2个词条",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9525,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2481",
+      "en": "No Affix Set data available, cannot Select",
+      "zh": "暂无词条组数据，不可选择",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9531,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2483",
+      "en": "Reset points: $num",
+      "zh": "重置点数为$num",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9532,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2484",
+      "en": "Reset points: $num, Dice discard",
+      "zh": "重置点数为$num，骰子已销毁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9533,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2486",
+      "en": "Copy successful",
+      "zh": "骰子复制成功！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9534,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2487",
+      "en": "<color=yellow>$name</color> is active",
+      "zh": "<color=yellow>$name</color>已生效",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9563,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2490",
+      "en": "Details",
+      "zh": "点击显示装配详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9564,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2491",
+      "en": "Reforge Result ({0})",
+      "zh": "重铸结果（{0}）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9569,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2492",
+      "en": "Rolled <color=yellow>[$point]</color>, can reroll",
+      "zh": "投掷出点数<color=yellow>【$point】</color>，可以重新投掷一次",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9570,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2493",
+      "en": "Roll <color=yellow>【$point】</color>Point, Obtain a <color=yellow>Dice 【$name】</color>",
+      "zh": "投出<color=yellow>【$point】</color>点，获得一个<color=yellow>骰子【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9590,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2496",
+      "en": "Fuse succeeded, ObtainDice<color=#E4A747>[$name]</color>",
+      "zh": "合成成功，获得骰子<color=#E4A747>【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9614,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9716",
+      "en": "Bind to <color=#9F885A>[{0}]</color> twice to clear the key binding",
+      "zh": "重复绑定<color=#9F885A>[{0}]</color>可清除键位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9650,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2498",
+      "en": "Target Box - Large",
+      "zh": "索敌框-大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9651,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2499",
+      "en": "Target Box - Small",
+      "zh": "索敌框-小",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9703,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9720",
+      "en": "Dice Panel",
+      "zh": "骰子面板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9736,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2500",
+      "en": "Not enough Use times for item[$name]",
+      "zh": "道具【$name】使用次数不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9737,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2501",
+      "en": "Dice Points +$num",
+      "zh": "骰子点数+$num",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9738,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2502",
+      "en": "Dice Points +$num. Exceeds max points, recalculate",
+      "zh": "骰子点数+$num。超出最大点数，重新计算",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9739,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2503",
+      "en": "Up to $num Select",
+      "zh": "最多只能装配$num个",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9740,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9721",
+      "en": "Trigger [Data Blackhole], this roll won't show $point",
+      "zh": "本次投掷不会出现$point",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9741,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2504",
+      "en": "<sprite name=icon_4520>Spirit SeedFull",
+      "zh": "<sprite name=icon_4520>灵种已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9742,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2505",
+      "en": "<sprite name=icon_4520>Spirit Seed Low",
+      "zh": "<sprite name=icon_4520>灵种不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9743,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9722",
+      "en": "slotFull",
+      "zh": "槽位已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9836,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2508",
+      "en": "<sprite name=icon_4519>Cloud Pattern Full",
+      "zh": "<sprite name=icon_4519>云纹已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9837,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2509",
+      "en": "<sprite name=icon_4519>Not enough Cloud Pattern",
+      "zh": "<sprite name=icon_4519>云纹不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9838,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2510",
+      "en": "<color=yellow>$name</color> effect triggered",
+      "zh": "触发<color=yellow>$name</color>效果",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9839,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9733",
+      "en": "<color=#E0C480>Reward: </color>>$Num<sprite name=icon_DiceCoin>, a $Quality Dice",
+      "zh": "<color=#E0C480>奖励：</color>$Num点<sprite name=icon_energy_S6>，一个$Quality品质的骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9840,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_124",
+      "en": "Language Expansion Pack",
+      "zh": "语言拓展包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9841,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_124",
+      "en": "<b>Language Expansion Pack:</b>\\nSets the main game language, overriding in-game selected Language settings.",
+      "zh": "<b>语言拓展包：</b>\\n调整游戏的主要语言，优先级高于游戏内原本的语言选择。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9866,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2512",
+      "en": "Obtain <color=yellow>$count</color> points of Dice <color=yellow>[$name]</color>",
+      "zh": "获得<color=yellow>$count</color>点骰子<color=yellow>【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9869,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_124_1",
+      "en": "Disabled",
+      "zh": "禁用拓展包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9876,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2513",
+      "en": "Target Box - Hidden",
+      "zh": "索敌框-隐藏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9924,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2514",
+      "en": "$num1 Throw Points. Trigger Fortune Relic: +$num2",
+      "zh": "投掷点数为$num1。触发鸿运灵宝，点数+$num2",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10355,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9734",
+      "en": "Not enough Vigour",
+      "zh": "气元不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10356,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_125",
+      "en": "Text Validation Mode",
+      "zh": "文本校验模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10357,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_125",
+      "en": "<b>Text Validation Mode:</b>\\nAfter turning on, players can check the current interface text anytime using hotkey \"F11\"",
+      "zh": "<b>文本校验模式：</b>\\n开启后玩家可随时通过快捷键“F11”校验当前界面的文本",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10480,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2517",
+      "en": "Unlock at Season Level $level",
+      "zh": "赛季等级达到$level后解锁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10570,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2518",
+      "en": "Custom {0}",
+      "zh": "自定义{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10571,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2519",
+      "en": "Plan Limit Reached",
+      "zh": "已到达存档上限，无法继续创建",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10712,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2523",
+      "en": "Selection Limit Reached",
+      "zh": "已达到装配上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10713,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2524",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>符石商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10714,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2525",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>符石商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10715,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2526",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>符石商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10716,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2527",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>符石商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10717,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2528",
+      "en": "Rune Stone Merchant",
+      "zh": "符石商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10718,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2529",
+      "en": "$$playername-has found a <color=yellow>Rune Stone Merchant</color>",
+      "zh": "$$playername-标记了一个<color=yellow>符石商人</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10719,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2530",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
+      "zh": "$$playername：这里有<color=yellow>符石【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10720,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2531",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
+      "zh": "$$playername：这里有<color=yellow>符石【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10721,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2532",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
+      "zh": "$$playername：这里有<color=yellow>符石【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10722,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2533",
+      "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
+      "zh": "$$playername：这里有<color=yellow>符石【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10723,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2534",
+      "en": "$$playername-has found a <color=yellow>Rune Stone [$name]</color>",
+      "zh": "$$playername-标记了一个<color=yellow>符石【$name】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10724,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2535",
+      "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
+      "zh": "$$playername：这里有<color=yellow>符能</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10725,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2536",
+      "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
+      "zh": "$$playername：这里有<color=yellow>符能</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10726,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2537",
+      "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
+      "zh": "$$playername：这里有<color=yellow>符能</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10727,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2538",
+      "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
+      "zh": "$$playername：这里有<color=yellow>符能</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10728,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2539",
+      "en": "$$playername-has found a <color=yellow>Runic Energy</color>",
+      "zh": "$$playername-标记了一个<color=yellow>符能</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10729,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2540",
+      "en": "Runic Energy",
+      "zh": "符能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10730,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2541",
+      "en": "Rune Stone",
+      "zh": "符石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10731,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9735",
+      "en": "The next roll will not result in {0} or lower",
+      "zh": "下次投掷不会出现{0}点及以下的数字",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10732,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9736",
+      "en": "The next roll will not result in $point or lower",
+      "zh": "下次投掷不会出现$point点及以下的数字",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10764,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9737",
+      "en": "Corrupted Monster: $count/{$max}",
+      "zh": "异化怪数量：$count/{$max}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10765,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9738",
+      "en": "Mutated [Shadow Gale] area of effect expanded.",
+      "zh": "异化【幽岚】覆盖范围扩大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10800,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9739",
+      "en": "Spray Pack",
+      "zh": "喷漆包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10801,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9740",
+      "en": "[Lightning Blade] launch and flight speed increased.",
+      "zh": "【雷刃】的发射、飞行速度变快",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10802,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9741",
+      "en": "[Meteor] summon quantity increased",
+      "zh": "【流星】召唤数量增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10803,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9742",
+      "en": "Restores 20% Total HP when Total HP falls below 50% (each Corrupted Monster up to 2 times)",
+      "zh": "生命总值低于50%会回复20%的生命总值（每个异化怪最多2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10918,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2542",
+      "en": "Insufficient General Runic Energy",
+      "zh": "缺少通用符能",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10919,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2543",
+      "en": "All Enhancements Canceled",
+      "zh": "已卸载全部通用符能",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10920,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2544",
+      "en": "General Runic Energy allocation completed",
+      "zh": "通用符能已分配完毕",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 10921,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2546",
+      "en": "Rune Stone Selection Pack",
+      "zh": "符石自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10922,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2547",
+      "en": "Runic Energy Selection Pack",
+      "zh": "符能自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10923,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2548",
+      "en": "General Runic Energy",
+      "zh": "通用符能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10924,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9743",
+      "en": "Corruption assimilates other Monsters into Corrupted Monsters. When Corrupted Monster count reaches <color=#E0C480>$limit</color>:",
+      "zh": "异化会将其他怪物同化为异化怪。异化怪数量达到<color=#E0C480>$limit</color>时：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10925,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9744",
+      "en": "Rune Stone Details",
+      "zh": "符石面板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11315,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1338",
+      "en": "Move Speed",
+      "zh": "移速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11316,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1342",
+      "en": "Lotus",
+      "zh": "莲花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11317,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1343",
+      "en": "Survival",
+      "zh": "生存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11329,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1344",
+      "en": "$iconpath",
+      "zh": "$iconpath",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11493,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2552",
+      "en": "Select Success",
+      "zh": "装配成功",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11494,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2553",
+      "en": "Select Failed, Rune Stone panel is Full",
+      "zh": "装配失败，符石面板已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11505,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1346",
+      "en": "Save data is abnormal, unable to enter the game",
+      "zh": "存档情况异常，无法进入游戏",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11520,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1347",
+      "en": "Soul Pendant DMG",
+      "zh": "魂坠伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11521,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1348",
+      "en": "Energy",
+      "zh": "能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11522,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1349",
+      "en": "Energy Cost",
+      "zh": "能量消耗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11523,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1350",
+      "en": "Energy Restore:",
+      "zh": "能量回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11524,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1351",
+      "en": "Duration",
+      "zh": "持续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11525,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1353|commontag_name_1002|commontag_desc_1002",
+      "en": "AoE",
+      "zh": "范围",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11526,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1354",
+      "en": "Defense",
+      "zh": "防御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11527,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1357",
+      "en": "Others",
+      "zh": "其他",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11661,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1355",
+      "en": "Summon",
+      "zh": "召唤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11662,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1360",
+      "en": "Gather",
+      "zh": "聚集",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11663,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1361",
+      "en": "Melee",
+      "zh": "近战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11725,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1362",
+      "en": "Language Expansion Pack is abnormal, please close the excel document in the \"language\" folder in the game directory and restart the game",
+      "zh": "语言拓展包异常，请关闭游戏目录下“language”文件夹的excel文档，并重启游戏",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11726,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9748",
+      "en": "The next {0} purchased Rune Stones will gain 3 Initial activation points, but points required to trigger the highest level effect +2",
+      "zh": "所购买的下{0}个符石将获得3点初始激活点数，但触发最高级效果所需要的点数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11727,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9749",
+      "en": "When too far from [Moonshadow], Flight energy consumption increases",
+      "zh": "与【月影】距离过远，飞行耗能增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11728,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9750",
+      "en": "When the distance from [Moonshadow] reaches its maximum, Flight will end",
+      "zh": "与【月影】距离达到最大值，将结束飞行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11832,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2555",
+      "en": "Max limit reached for this type of Soul Jade",
+      "zh": "同类魂玉已达装配上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11833,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2556",
+      "en": "Same type Soul Jade has reached Select limit and is locked, please unlock Soul Jade first",
+      "zh": "同类魂玉已达装配上限且被锁定，请先解除魂玉锁定",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11834,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2558",
+      "en": "Unlock {0} new slots to gain lock chances",
+      "zh": "获得锁定次数还需解锁{0}个新槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11840,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2559|commonnotify_desc_2633",
+      "en": "Not enough Soul Sand to Buy",
+      "zh": "购买所需魂砂不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11849,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_126",
+      "en": "<b>Brisk Steps:</b>Min Movement Speed temporarily increases after opening portal until switching stages.",
+      "zh": "<b>轻快步伐：</b>\\n传送门开启后，最低移动速度临时提高，切换关卡后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11850,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2021",
+      "en": "Portal has been opened",
+      "zh": "传送门已开启",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11868,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2560",
+      "en": "Empty",
+      "zh": "空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11869,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9754",
+      "en": "<color=#E0C480>reward:</color>$reward<sprite name=icon_energy_S6>",
+      "zh": "<color=#E0C480>奖励：</color>$reward点<sprite name=icon_energy_S6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11870,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_220|remapkey_name_555|remapkey_desc_555",
+      "en": "Magnet Loot",
+      "zh": "吸附掉落物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11892,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2561",
+      "en": "Soul Jade Select Pack",
+      "zh": "魂玉自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11941,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1367",
+      "en": "Please Select Occult Scroll: ({0}/{1})",
+      "zh": "请选择秘卷：（{0}/{1}）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11942,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1369",
+      "en": "Reforge (Hold)",
+      "zh": "回炉重造（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11943,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2563",
+      "en": "Not enough Soul Jade Select Pack uses",
+      "zh": "魂玉自选包获取次数不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11944,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2564",
+      "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>魂坠商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11945,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2565",
+      "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>魂坠商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11946,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2566",
+      "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>魂坠商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11947,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2567",
+      "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>魂坠商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11948,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2568",
+      "en": "Soul Pendant Merchant",
+      "zh": "魂坠商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11949,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2569",
+      "en": "$$playername-has found a <color=yellow>Soul Pendant Merchant</color>",
+      "zh": "$$playername-标记了一个<color=yellow>魂坠商人</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11950,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2570",
+      "en": "Slot {0}",
+      "zh": "槽位{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11951,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2571",
+      "en": "Boss defeated, Soul Pendant quality upgraded, +1 Affix retrieval chance, 1 slot unlocked",
+      "zh": "击败首领，魂坠品质已提升，增加1次获取词条的次数，解锁1格槽位",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11952,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9755",
+      "en": "No target available to Select",
+      "zh": "无可选目标",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11966,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2572",
+      "en": "Boss defeated, +1 Affix retrieval chance, 1 slot unlocked",
+      "zh": "击败首领，增加1次获取词条的次数，解锁1格槽位",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 11967,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2573",
+      "en": "Boss defeated, +1 Affix replacement chance",
+      "zh": "击败首领，增加替换词条的次数",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12008,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2574",
+      "en": "Retrieve Affix",
+      "zh": "获取词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12009,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2575",
+      "en": "Retrieve Affix",
+      "zh": "获得技能词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12010,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2576",
+      "en": "Replace Affix",
+      "zh": "替换词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12011,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2577",
+      "en": "Replace existing Affix",
+      "zh": "替换已选的技能词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12012,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2578",
+      "en": "New slot Unlocked",
+      "zh": "已解锁新槽位",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12013,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9756",
+      "en": "Currently gained {0} extra Golden Goblet refresh counts, deducted first when refreshing",
+      "zh": "当前获得{0}次额外金爵刷新次数，刷新时优先扣除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12014,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9757",
+      "en": "Soul Pendant Panel",
+      "zh": "魂坠面板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12268,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9758",
+      "en": "Sealed Object",
+      "zh": "封印物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12289,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_556|remapkey_desc_556",
+      "en": "Soul Pendant",
+      "zh": "魂坠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12299,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2579",
+      "en": "Soul Pendant: Unlocks at Season Level {0}",
+      "zh": "魂坠：赛季等级{0}级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12300,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2580",
+      "en": "Affix: Unlocks at Season Level {0}",
+      "zh": "词条：赛季等级{0}级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12326,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9759",
+      "en": "Affixes Count: {0}/3",
+      "zh": "词条数量：{0}/3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12351,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2581",
+      "en": "Max Sigil Art Select limit reached for this Sigil Art",
+      "zh": "同名符术已达装配上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12352,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2582",
+      "en": "Max Sigil Art Select limit reached",
+      "zh": "符术已达装配上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12353,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9760",
+      "en": "Wants to obtain <color=yellow>$name</color>",
+      "zh": "希望获得<color=yellow>$name</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12354,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9761",
+      "en": "Request rejected",
+      "zh": "请求已被拒绝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12355,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9762",
+      "en": "<color=yellow>$name</color> gifted to you",
+      "zh": "<color=yellow>$name</color>赠与你",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12356,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9763",
+      "en": "$playername wants to Obtain your <color=yellow>$name</color>",
+      "zh": "$playername希望获得你的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12357,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9764",
+      "en": "$playername's request accepted",
+      "zh": "已同意$playername的请求",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12358,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9765",
+      "en": "$playername's request rejected",
+      "zh": "已拒绝$playername的请求",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12359,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9766",
+      "en": "$playername gifted you <color=yellow>$name</color>",
+      "zh": "$playername将<color=yellow>$name</color>赠予你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12360,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9767",
+      "en": "$playername rejected your request",
+      "zh": "$playername拒绝了你的请求",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12361,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9768",
+      "en": "Unable to trade with $playername right now",
+      "zh": "暂时无法与$playername交易",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12362,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9769",
+      "en": "Request sent, awaiting teammate's response",
+      "zh": "申请已发送，待队友响应",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12363,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9770",
+      "en": "$playername1 wants to obtain $playername2's <color=yellow>$name</color>",
+      "zh": "$playername1希望获得$playername2的<color=yellow>$name</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12364,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9771",
+      "en": "Request Cooling down",
+      "zh": "索要冷却中",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12365,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9772",
+      "en": "This Occult Scroll cannot be Discarded and cannot be requested",
+      "zh": "该秘卷无法丢弃，不可申请",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12366,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9773",
+      "en": "Trade request is no longer effective",
+      "zh": "交易申请已失效",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12367,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9774",
+      "en": "$$playername: <color=yellow>$name</color> gifted to you",
+      "zh": "$$playername：<color=yellow>$name</color>赠予你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12368,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9775",
+      "en": "$$playername: <color=yellow>$name</color> gifted to you",
+      "zh": "$$playername：<color=yellow>$name</color>赠予你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12369,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9776",
+      "en": "$$playername: <color=yellow>$name</color> gifted to you",
+      "zh": "$$playername：<color=yellow>$name</color>赠予你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12370,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9777",
+      "en": "$$playername: Request rejected",
+      "zh": "$$playername：请求已被拒绝",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12371,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9778",
+      "en": "$$playername: Request rejected",
+      "zh": "$$playername：请求已被拒绝",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12372,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9779",
+      "en": "$$playername: Request rejected",
+      "zh": "$$playername：请求已被拒绝",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12373,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9780",
+      "en": "$$playername: Wants to Obtain <color=yellow>$name</color>",
+      "zh": "$$playername：希望获得<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12374,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9781",
+      "en": "$$playername: Wants to obtain <color=yellow>$name</color>",
+      "zh": "$$playername：希望获得<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12375,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9782",
+      "en": "$$playername: Wants to obtain <color=yellow>$name</color>",
+      "zh": "$$playername：希望获得<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12379,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_415|clientsg_name_1140",
+      "en": "Microphone Voice Changer",
+      "zh": "麦克风变声",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12452,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2583",
+      "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12453,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2584",
+      "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12454,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2585",
+      "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12455,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2586",
+      "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12456,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2587",
+      "en": "Sigil Merchant",
+      "zh": "符术商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12457,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2588",
+      "en": "$$playername pinged a <color=yellow>Sigil Merchant</color>",
+      "zh": "$$playername-标记了一个<color=yellow>符术商人</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12458,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2589",
+      "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12459,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2590",
+      "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12460,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2591",
+      "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12461,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2592",
+      "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>符术【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12462,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2593",
+      "en": "Sigil Art",
+      "zh": "符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12463,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2594",
+      "en": "$$playername pinged the Sigil Art <color=yellow>[$name]</color>",
+      "zh": "$$playername-标记了一个<color=yellow>符术【$name】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12464,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2595",
+      "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12465,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2596",
+      "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12466,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2597",
+      "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12467,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2598",
+      "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12468,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2599",
+      "en": "Cloud Script",
+      "zh": "云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12469,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2600",
+      "en": "$$playername pinged the Cloud Script <color=yellow>[$name]</color>",
+      "zh": "$$playername-标记了一个<color=yellow>云箓【$name】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12470,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2601",
+      "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓自选包</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12471,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2602",
+      "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓自选包</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12472,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2603",
+      "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓自选包</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12473,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2604",
+      "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
+      "zh": "$$playername：这里有<color=yellow>云箓自选包</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12474,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2605",
+      "en": "Cloud Script Choice Pack",
+      "zh": "云箓自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12475,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2606",
+      "en": "$$playername pinged a <color=yellow>Cloud Script Choice Pack</color>",
+      "zh": "$$playername-标记了一个<color=yellow>云箓自选包</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12476,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9783",
+      "en": "Request failed, trade request limit reached",
+      "zh": "请求失败，交易申请已达上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12477,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9784",
+      "en": "$playername1 initiated a gifting request for <color=yellow>$name</color>, awaiting $playername2's confirmation",
+      "zh": "$playername1发起<color=yellow>$name</color>赠予申请，待$playername2确认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12478,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9785",
+      "en": "Gift request sent, waiting for teammate's response",
+      "zh": "赠予申请已发送，待队友响应",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12560,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2032",
+      "en": "You obtained the Exquisite Chest!",
+      "zh": "你得到了 玲珑宝匣 ！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12599,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2607",
+      "en": "Defeat the Boss to unlock 1 Sigil Art slot",
+      "zh": "击败首领，解锁1格符术槽位",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12600,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2608",
+      "en": "Sigil Art unlock progression requirement met",
+      "zh": "符术解锁进度已满足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12601,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9786",
+      "en": "$ChallengeName",
+      "zh": "$ChallengeName",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12602,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9787",
+      "en": "$ChallengeName",
+      "zh": "$ChallengeName",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12603,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9788",
+      "en": "$$playername: Thanks for gifting <color=yellow>$name</color>",
+      "zh": "$$playername：谢谢你赠予的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12604,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9789",
+      "en": "$$playername: Thanks for gifting <color=yellow>$name</color>",
+      "zh": "$$playername：谢谢你赠予的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12605,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9790",
+      "en": "$$playername: Thanks for gifting <color=yellow>$name</color>",
+      "zh": "$$playername：谢谢你赠予的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12660,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9791",
+      "en": "\"$suitname\" activated. Check the Backpack - Occult Scrolls interface for details",
+      "zh": "已激活\"$suitname\"，可在背包-秘卷界面查看",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12752,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2610",
+      "en": "Won the <color=#00FF36>[Small Prize]</color>, +5 Max HP, +10% DMG dealt!",
+      "zh": "抽中<color=#00FF36>【小奖】</color>，增加5点生命上限、10%造成的伤害！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12753,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2611",
+      "en": "Won the <color=#00FF36>[Grand Prize]</color>, drops a [Curiosity Box]!",
+      "zh": "抽中<color=#00FF36>【大奖】</color>，掉落【秘密魔匣】！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12754,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2612",
+      "en": "Won the <color=#00FF36>[Jackpot]</color>! Drops [Enhanced Curiosity Box]!",
+      "zh": "抽中<color=#00FF36>【特等奖】</color>，掉落【强化·秘密魔匣】！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12755,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2613",
+      "en": "Not enough [Lucky Points]!",
+      "zh": "【好运值】不足！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12756,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2614",
+      "en": "Dragon Qian's magic resonates with good luck, raising the temporary Level by an extra <color=#00FF36> $grades Level(s)</color>!",
+      "zh": "钱龙的魔法与好运气共鸣，使临时等级额外提高<color=#00FF36> $grades 级</color>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12757,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2615",
+      "en": "Not enough Artisan Soul Seal uses",
+      "zh": "天工魂印次数不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12758,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2616",
+      "en": "Sigil Art <color=yellow>[$name1]</color> discarded, obtained Cloud Script <color=yellow>[$name2]</color>",
+      "zh": "符术<color=yellow>【$name1】</color>已销毁，获得云箓<color=yellow>【$name2】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12759,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2617",
+      "en": "HP: {0}\\nShield: {1}%\\nMovement Speed: {2}%\\nElemental Damage: {3}%\\nSkill DMG: {4}%\\nWeaponDMG: {5}%",
+      "zh": "生命值：{0}\\n护盾值：{1}\\n移动速度：{2}%\\n元素伤害：{3}%\\n技能伤害：{4}%\\n武器伤害：{5}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12790,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2618",
+      "en": "Gain +5 Max HP, +10% DMG dealt",
+      "zh": "玩家获得5点生命上限，造成的伤害增加10%",
+      "wrapFont": true
+    }
+  ]
+}

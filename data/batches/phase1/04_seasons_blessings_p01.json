@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p01",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 5199,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15003",
+      "en": "DMG type of current Weapon converts into Lightning DMG.",
+      "zh": "主武器的伤害类型转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5200,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15001",
+      "en": "The Primary Weapon's DMG Type is converted to Fire DMG",
+      "zh": "主武器的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5201,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15002",
+      "en": "DMG type of current Weapon converts into Corrosion DMG.",
+      "zh": "主武器的伤害类型转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5202,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15004",
+      "en": "Crit Hits will Penetrate the enemy's Armor/Shield.",
+      "zh": "暴击时可以直接击碎普通敌人的护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5203,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15005",
+      "en": "+100 Magazine Capacity for current Weapon.",
+      "zh": "主武器的弹夹容量+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5204,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15006",
+      "en": "+2% RoF for every ammo consumed, lasts for 10s. (Up to 30 stacks)",
+      "zh": "每消耗1发弹药，射击速度增加2%，持续10秒（最多30层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5205,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15007",
+      "en": "33% chance to trigger Crit Hit in the air.",
+      "zh": "处在空中时，攻击敌人有33%的几率触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5206,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15008",
+      "en": "+20% Projectile on current Weapon. For every 30 Weapon DMG caused, deal True DMG that is equivalent to 15% of its current HP. (Up to team member * 5000 DMG)",
+      "zh": "主武器的弹道数增加20%。对敌人每造成30次武器伤害，会额外造成其当前生命值15%的真实伤害（最高等于队伍人数*5000点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5207,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15009",
+      "en": "+3 current Weapon Level. After 2 shots, +50% Lucky Shot Chance for next shot.",
+      "zh": "主武器的等级+3。每射击2次，下一次射击的幸运一击几率+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5208,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15010",
+      "en": "Continue to fire with an empty magazine if the Fire button is held, and each extra shot restores 1% of Max HP and Armor/Shield.",
+      "zh": "弹夹为空时按住射击键仍可继续射击，此时每次射击会回复1%的最大生命值和1%的护盾/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5209,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15011",
+      "en": "-1s CD for Primary Skill and Dash when landing a Crit Hit. (CD:1s)",
+      "zh": "造成暴击时，主要技能和冲刺技能的剩余冷却时间-1秒（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5210,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15012",
+      "en": "All players gain +30% Weapon and Skill DMG, +30% Movement Speed and restore 3% of Max HP every second.",
+      "zh": "所有玩家的武器和技能伤害+30%，移动速度+30%，每秒回复3%的最大生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5211,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15013",
+      "en": "+60% Elemental DMG",
+      "zh": "元素伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5212,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15014",
+      "en": "-75% CD for Elemental Pulse Occult Scrolls.",
+      "zh": "元素脉冲的冷却时间减少75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5213,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15015|seasonsuit_intro_15207|seasonsuit_desc_15207_1",
+      "en": "Become immune to Movement Speed decreases.+1% Weapon and Skill DMG for every extra 1% Movement Speed.",
+      "zh": "免疫减速效果，移动速度每额外增加1%都会使武器和技能伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5214,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15016|suit_desc_15026|seasonsuit_intro_15026|seasonsuit_desc_15026_1",
+      "en": "+60% Skill DMG",
+      "zh": "技能伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5215,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15017",
+      "en": "-25% DMG dealt and +25% DMG taken to enemies within 12m",
+      "zh": "自身周围12米范围内的敌人造成的最终伤害降低25%，受到的最终伤害提高25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5216,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15018",
+      "en": "Max HP +30%. Max Shield/Armor +30%.",
+      "zh": "生命上限+30%，护盾/护甲上限+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5217,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15019|seasonsuit_intro_15019|seasonsuit_desc_15019_1",
+      "en": "+60% Base DMG of Explosive Grenade. For every grenade used, lose 1 copper; For every grenade acquired, gain 1 copper",
+      "zh": "触爆手雷基础伤害增加60%。每消耗一颗手雷，会损失1枚铜币；每获得一颗手雷，会获得1枚铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5218,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15020|seasonsuit_intro_15020|seasonsuit_desc_15020_1",
+      "en": "Max HP +50%.",
+      "zh": "生命上限+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5219,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15021|seasonsuit_intro_15021|seasonsuit_desc_15021_1",
+      "en": "Using Primary Skill will trigger Sustained Fire, and +30% Weapon and Skill DMG.",
+      "zh": "使用主要技能后也可以触发持续火力，且武器和技能伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5220,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15022|seasonsuit_intro_15022|seasonsuit_desc_15022_1",
+      "en": "+20% Elemental Effect chance, every time you deal Weapon DMG while not infliciting Elemental Effect. Reset when Elemental Effect inflicted",
+      "zh": "每次武器造成伤害但未触发元素异常时，元素异常几率增加20%，触发后清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5221,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15023|seasonsuit_intro_15023|seasonsuit_desc_15023_1",
+      "en": "Freeze enemies within the effect range for 2s when Smoke Grenade explodes",
+      "zh": "烟雾手雷爆炸时会禁锢范围内的敌人2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5222,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15024|seasonsuit_intro_15024|seasonsuit_desc_15024_1",
+      "en": "Advanced Shield and Elemental Shield will both be triggered by using Primary and Secondary Skills. +75% Max Shield when it is in effect.",
+      "zh": "使用主要技能/次要技能后也可以触发高阶护盾和元素神盾，且护盾上限+75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5223,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15025|seasonsuit_intro_15025|seasonsuit_desc_15025_1",
+      "en": "33% chance that Leap deals 200% DMG",
+      "zh": "跃击有33%的几率造成2倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5224,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15027|seasonsuit_intro_15027|seasonsuit_desc_15027_1",
+      "en": "+100% Lucky Shot chance for the next shot after using Cleave",
+      "zh": "使用挥砍后，下次射击的幸运一击几率+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5225,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15028|seasonsuit_intro_15028|seasonsuit_desc_15028_1",
+      "en": "CritX +1.0x.",
+      "zh": "暴击倍率+1.0x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5226,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15029|seasonsuit_intro_15029|seasonsuit_desc_15029_1",
+      "en": "+3s duration of Fatal Current. +15% DMG Resistance in the duration.",
+      "zh": "惊雷引的持续时间+3秒，持续期间伤害抗性+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5227,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15030|seasonsuit_intro_15030|seasonsuit_desc_15030_1",
+      "en": "+1 bounce for Chain Lighting",
+      "zh": "连环闪电弹射次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5228,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15031|seasonsuit_intro_15031|seasonsuit_desc_15031_1",
+      "en": "+60% [Fatal Bloom] base DMG",
+      "zh": "飞花的基础伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5229,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15032|seasonsuit_intro_15032|seasonsuit_desc_15032_1",
+      "en": "+1 use for Swords Out",
+      "zh": "出鞘的使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5230,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15033|seasonsuit_intro_15033|seasonsuit_desc_15033_1",
+      "en": "+5% RoF and Movement Speed for every 1 stack [Blade Heart] you have",
+      "zh": "每拥有1层“剑心”，射击速度和移动速度+5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5231,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15034|seasonsuit_intro_15034|seasonsuit_desc_15034_1",
+      "en": "+1 duration of [Power of Ocean]",
+      "zh": "“定海之力”状态的持续时间增加1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5232,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15035|seasonsuit_intro_15035|seasonsuit_desc_15035_1",
+      "en": "+2% Lucky Hit Chance for every stack of \"Fist Sensation\".",
+      "zh": "每有1层“拳意”，幸运一击几率+2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5233,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15036|seasonsuit_intro_15036|seasonsuit_desc_15036_1",
+      "en": "+60% Base DMG and +3 uses for Striking Punch",
+      "zh": "冲拳基础伤害+60%，储存上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5234,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15037|seasonsuit_intro_15037|seasonsuit_desc_15037_1",
+      "en": "+60% Blazing Meteor Base DMG.",
+      "zh": "火陨的基础伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5235,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15038|seasonsuit_intro_15038|seasonsuit_desc_15038_1",
+      "en": "There is 33% chance that Spiritual Flame deals 200% DMG",
+      "zh": "炽炎有灵有33%的几率造成2倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5236,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15039|seasonsuit_intro_15039|seasonsuit_desc_15039_1",
+      "en": "Weapon DMG +50%, Lucky Shot Chance +50%",
+      "zh": "武器伤害+50%，幸运一击+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5237,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15040|seasonsuit_desc_15040_1",
+      "en": "+5 current Weapon Level",
+      "zh": "主武器等级+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5238,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15041|seasonsuit_intro_15041|seasonsuit_desc_15041_1",
+      "en": "+60% Essence Chain Base DMG.",
+      "zh": "镇妖的基础伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5239,
+      "section": "NormalText",
+      "rawKey": "suit_item_15001_1|suit_item_15002_1|suit_item_15003_1",
+      "en": "The current weapon's DMG type is turned into normal DMG",
+      "zh": "主武器的伤害类型为普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5240,
+      "section": "NormalText",
+      "rawKey": "suit_item_15004_1",
+      "en": "Sniper",
+      "zh": "主武器为狙击武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5241,
+      "section": "NormalText",
+      "rawKey": "suit_item_15005_1",
+      "en": "Launcher",
+      "zh": "主武器为发射器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5242,
+      "section": "NormalText",
+      "rawKey": "suit_item_15006_1",
+      "en": "Spray Weapon",
+      "zh": "主武器为喷射武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5243,
+      "section": "NormalText",
+      "rawKey": "suit_item_15007_1",
+      "en": "Melee Weapons",
+      "zh": "主武器为近战武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5244,
+      "section": "NormalText",
+      "rawKey": "suit_item_15008_1",
+      "en": "Shotgun",
+      "zh": "主武器为霰弹枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5245,
+      "section": "NormalText",
+      "rawKey": "suit_item_15009_1",
+      "en": "Rifle",
+      "zh": "主武器为步枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5246,
+      "section": "NormalText",
+      "rawKey": "suit_item_15010_1",
+      "en": "Submachine gun",
+      "zh": "主武器为冲锋枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5247,
+      "section": "NormalText",
+      "rawKey": "suit_item_15011_1",
+      "en": "Pistol",
+      "zh": "主武器为手枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5248,
+      "section": "NormalText",
+      "rawKey": "suit_item_15016_1|relic_name_5867|suit_item_15081_3|state_name_1874|state_name_1883|suit_item_15098_3|seasonsuit_item_15081_3|seasonsuit_item_15098_3|suit_item_15303_3|suit_item_15308_2|seasonsuit_item_15222_2|seasonsuit_item_15227_3|suit_item_15317_3|seasonsuit_item_15233_3|suit_item_15324_5",
+      "en": "Divine Energy",
+      "zh": "神兵聚能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5249,
+      "section": "NormalText",
+      "rawKey": "suit_item_15016_5|relic_name_5862|suit_item_15067_2|suit_item_15081_2|seasonsuit_item_15067_2|seasonsuit_item_15081_2|monsterrelic_name_25862|suit_item_15302_3|suit_item_15308_5|seasonsuit_item_15222_5|seasonsuit_item_15226_3",
+      "en": "Piercing Bullet",
+      "zh": "破法子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5250,
+      "section": "NormalText",
+      "rawKey": "suit_item_15017_1|seasonsuit_item_15200_1|seasonsuit_item_15200_2|seasonsuit_item_15200_3",
+      "en": "Hold a Cursed Scroll",
+      "zh": "任意1个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5251,
+      "section": "NormalText",
+      "rawKey": "suit_item_15034_2|seasonsuit_item_15034_2",
+      "en": "Dominating Fist (Ⅲ)",
+      "zh": "霸道寸劲（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5252,
+      "section": "NormalText",
+      "rawKey": "suit_item_15035_2|seasonsuit_item_15035_2",
+      "en": "Restless Torrent (Ⅲ)",
+      "zh": "绵延不绝（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5265,
+      "section": "NormalText",
+      "rawKey": "suit_name_15001|module_name_16005|s8gemitem_name_2027|s8ability_name_51727",
+      "en": "Fire Conversion",
+      "zh": "火焰转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5266,
+      "section": "NormalText",
+      "rawKey": "suit_name_15002|module_name_16006|s8gemitem_name_2028|s8ability_name_51728",
+      "en": "Corrosion Conversion",
+      "zh": "腐蚀转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5267,
+      "section": "NormalText",
+      "rawKey": "suit_name_15003|module_name_16004|s8gemitem_name_2029|s8ability_name_51729",
+      "en": "Lightning Conversion",
+      "zh": "雷电转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5268,
+      "section": "NormalText",
+      "rawKey": "suit_name_15004",
+      "en": "Explosive Ammo",
+      "zh": "爆裂弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5269,
+      "section": "NormalText",
+      "rawKey": "suit_name_15005|module_name_16013|seasonsuit_name_15152|s6diceability_name_51307|state_name_33763",
+      "en": "Extended Magazine",
+      "zh": "扩容弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5270,
+      "section": "NormalText",
+      "rawKey": "suit_name_15007",
+      "en": "Hang-time Trick",
+      "zh": "会心剑法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5271,
+      "section": "NormalText",
+      "rawKey": "suit_name_15008|seasonsuit_name_15154",
+      "en": "Shattering Strike",
+      "zh": "破碎之击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5272,
+      "section": "NormalText",
+      "rawKey": "suit_name_15009",
+      "en": "Top Gun",
+      "zh": "顶级军火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5273,
+      "section": "NormalText",
+      "rawKey": "suit_name_15010",
+      "en": "Strive to Survive",
+      "zh": "过载保护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5274,
+      "section": "NormalText",
+      "rawKey": "suit_name_15011",
+      "en": "Critical Rush",
+      "zh": "时间管理",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5275,
+      "section": "NormalText",
+      "rawKey": "suit_name_15012",
+      "en": "Core Member",
+      "zh": "团队之光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5276,
+      "section": "NormalText",
+      "rawKey": "suit_name_15013|seasonsuit_name_15105|state_name_45041",
+      "en": "Elemental Enthusiast",
+      "zh": "元素狂热",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5277,
+      "section": "NormalText",
+      "rawKey": "suit_name_15014|seasonsuit_name_15126",
+      "en": "Elemental Nova",
+      "zh": "元素新星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5278,
+      "section": "NormalText",
+      "rawKey": "suit_name_15015|seasonsuit_name_15207",
+      "en": "Speedrunner",
+      "zh": "长跑健将",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5279,
+      "section": "NormalText",
+      "rawKey": "suit_name_15016",
+      "en": "The Sorcerer",
+      "zh": "魔术大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5280,
+      "section": "NormalText",
+      "rawKey": "suit_name_15017",
+      "en": "Misfortune Aura",
+      "zh": "厄运扩散",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5281,
+      "section": "NormalText",
+      "rawKey": "suit_name_15018",
+      "en": "Heavily Armoured",
+      "zh": "全面防护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5282,
+      "section": "NormalText",
+      "rawKey": "suit_name_15019|seasonsuit_name_15019",
+      "en": "Golden Grenade",
+      "zh": "铜币易爆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5283,
+      "section": "NormalText",
+      "rawKey": "suit_name_15020|seasonsuit_name_15020",
+      "en": "Robust Body",
+      "zh": "健壮体魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5284,
+      "section": "NormalText",
+      "rawKey": "suit_name_15021|seasonsuit_name_15021",
+      "en": "Perpetual Fire",
+      "zh": "无限续航",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5285,
+      "section": "NormalText",
+      "rawKey": "suit_name_15023|seasonsuit_name_15023",
+      "en": "Smoke Confinement",
+      "zh": "禁锢烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5286,
+      "section": "NormalText",
+      "rawKey": "suit_name_15024|seasonsuit_name_15024",
+      "en": "Infinite Shield",
+      "zh": "无限护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5287,
+      "section": "NormalText",
+      "rawKey": "suit_name_15025|seasonsuit_name_15025",
+      "en": "Undefeatable",
+      "zh": "所向披靡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5288,
+      "section": "NormalText",
+      "rawKey": "suit_name_15026|seasonsuit_name_15026",
+      "en": "Internal Force",
+      "zh": "内力爆破",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5289,
+      "section": "NormalText",
+      "rawKey": "suit_name_15027|seasonsuit_name_15027",
+      "en": "Gun Fighter",
+      "zh": "拳枪无双",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5290,
+      "section": "NormalText",
+      "rawKey": "suit_name_15028|seasonsuit_name_15028",
+      "en": "Ultimate Violence",
+      "zh": "力中暴力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5291,
+      "section": "NormalText",
+      "rawKey": "suit_name_15029|seasonsuit_name_15029",
+      "en": "Current Protection",
+      "zh": "电流屏障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5292,
+      "section": "NormalText",
+      "rawKey": "suit_name_15030|seasonsuit_name_15030",
+      "en": "Lightning Whip",
+      "zh": "闪电鞭索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5293,
+      "section": "NormalText",
+      "rawKey": "suit_name_15031|seasonsuit_name_15031",
+      "en": "Phantom Blossom",
+      "zh": "乱花迷眼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5294,
+      "section": "NormalText",
+      "rawKey": "suit_name_15032|seasonsuit_name_15032",
+      "en": "Unsheathed Blade",
+      "zh": "利刃出鞘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5295,
+      "section": "NormalText",
+      "rawKey": "suit_name_15033|seasonsuit_name_15033",
+      "en": "Blade Aura",
+      "zh": "剑气互御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5296,
+      "section": "NormalText",
+      "rawKey": "suit_name_15034|seasonsuit_name_15034",
+      "en": "Breaker of the Ocean",
+      "zh": "开山破浪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5297,
+      "section": "NormalText",
+      "rawKey": "suit_name_15035|seasonsuit_name_15035",
+      "en": "Alaksana Fist",
+      "zh": "无相神拳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5298,
+      "section": "NormalText",
+      "rawKey": "suit_name_15036|seasonsuit_name_15036",
+      "en": "Wrath of Sea",
+      "zh": "怒海神拳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5299,
+      "section": "NormalText",
+      "rawKey": "suit_name_15037|seasonsuit_name_15037",
+      "en": "Sky Burner",
+      "zh": "焚天之石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5300,
+      "section": "NormalText",
+      "rawKey": "suit_name_15038|seasonsuit_name_15038",
+      "en": "Trace of Firefox",
+      "zh": "烈火狐踪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5301,
+      "section": "NormalText",
+      "rawKey": "suit_name_15039|seasonsuit_name_15039",
+      "en": "Quenched Arm",
+      "zh": "淬火神兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5302,
+      "section": "NormalText",
+      "rawKey": "suit_name_15040|seasonsuit_name_15040",
+      "en": "Mighty Firearm",
+      "zh": "如意神兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5303,
+      "section": "NormalText",
+      "rawKey": "suit_name_15041|seasonsuit_name_15041",
+      "en": "Demon Executioner",
+      "zh": "伏魔之索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5304,
+      "section": "NormalText",
+      "rawKey": "suit_name_15042|seasonsuit_name_15042",
+      "en": "Guardian Warrior",
+      "zh": "霸体金刚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5307,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15043|seasonsuit_intro_15043|seasonsuit_desc_15043_1",
+      "en": "DMG taken from each hit won't exceed 25% of Total Max HP.",
+      "zh": "每次受到的伤害不会超过生命总上限（生命上限+护盾/护甲上限）的25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5308,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15044|seasonsuit_intro_15044|seasonsuit_desc_15044_1",
+      "en": "Have a 25% chance to get double Copper.",
+      "zh": "获取铜币时，有25%的几率获得双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5309,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15046|seasonsuit_intro_15202|seasonsuit_desc_15202_1",
+      "en": "After switching a stage, one of the following effects will be activated, with a chance for both. \\n1. +50% DMG; 2. +25 Max HP/Shield/Armor",
+      "zh": "切换关卡后，以下效果随机生效1个，有几率同时生效。1、增加50%伤害；2、生命/护盾/护甲上限增加25点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5310,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15047|seasonsuit_intro_15204|seasonsuit_desc_15204_1",
+      "en": "Weapon DMG and skill DMG +60%",
+      "zh": "武器和技能伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5311,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15048|seasonsuit_intro_15203|seasonsuit_desc_15203_1",
+      "en": "+1 Revive Chance",
+      "zh": "复活次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5312,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15049",
+      "en": "+2 Max HP upon taking damage, up to 150. This bonus expires when you are knocked down.",
+      "zh": "每受到一次伤害，生命上限+2，最多150点。倒地后重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5313,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15050",
+      "en": "+80% normal DMG",
+      "zh": "普通伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5314,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15051|seasonsuit_intro_15051|seasonsuit_desc_15051_1",
+      "en": "Increases the max bonus of Spiritual Blessing [Life Power] by 25%.",
+      "zh": "灵佑【生命之力】的增幅上限增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5315,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15052|seasonsuit_intro_15052|seasonsuit_desc_15052_1",
+      "en": "+5% Explosion DMG for every 1m Explosion AoE",
+      "zh": "每1米爆炸范围额外提高5%爆炸伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5316,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15053|seasonsuit_intro_15053|seasonsuit_desc_15053_1",
+      "en": "Increases the buff duration of Spiritual Blessing [Elemental Orb] to 60 seconds.",
+      "zh": "灵佑【元素之球】的增益效果的持续时间延长至60秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5317,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15054|seasonsuit_intro_15054|seasonsuit_desc_15054_1",
+      "en": "Reduces the DMG triggering interval of the Smoke Grenade by 25%.",
+      "zh": "烟雾手雷伤害触发间隔额外减少25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5318,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15055|seasonsuit_intro_15055|seasonsuit_desc_15055_1",
+      "en": "+5% bonus of Leap DMG for each point of consumed Armor.",
+      "zh": "每消耗1点护甲值，跃击的伤害加成提升5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5319,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15056|seasonsuit_intro_15056|seasonsuit_desc_15056_1",
+      "en": "- 0.2s cooldown for Spiritual Blessing [Double Tap].",
+      "zh": "灵佑【避无可避】的冷却时间-0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5320,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15057|seasonsuit_intro_15057|seasonsuit_desc_15057_1",
+      "en": "Crit Hits inflict Shock effect to enemies within 12m.",
+      "zh": "暴击时造成电击异常的范围扩大至12米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5321,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15058|seasonsuit_intro_15058|seasonsuit_desc_15058_1",
+      "en": "Increases the duration of Spiritual Blessing [Thunder & Glory] to 60 seconds.",
+      "zh": "灵佑【电光神曜】的持续时间延长至60秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5322,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15059|seasonsuit_intro_15059|seasonsuit_desc_15059_1",
+      "en": "Shooting will restore the ammo consumed while using Sword Out. This effect lasts 3 more seconds after Sword Out ends.",
+      "zh": "使用出鞘的过程中，射击时会返还消耗的弹药。出鞘结束后，该效果仍持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5323,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15060|seasonsuit_intro_15060|seasonsuit_desc_15060_1",
+      "en": "Spiritual Blessing [Ice Blade] deals True DMG equal to 10% of the target's Max HP.",
+      "zh": "灵佑【刺骨飞剑】造成的真实伤害变为敌人生命总值（生命值+护盾/护甲值）的10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5324,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15061|seasonsuit_intro_15061|seasonsuit_desc_15061_1",
+      "en": "Deal DMG of [Fierce Charge] to all enemies within 7m after dashing",
+      "zh": "冲刺后对自身周围7米范围内的所有敌人造成1次【猛撞】的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5325,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15062|seasonsuit_intro_15062|seasonsuit_desc_15062_1",
+      "en": "Max Shield +100",
+      "zh": "护盾上限+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5326,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15063|seasonsuit_intro_15063|seasonsuit_desc_15063_1",
+      "en": "+5 max stacks for Spiritual Blessing [Flame Dance].",
+      "zh": "灵佑【与火共舞】的上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5327,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15064|seasonsuit_intro_15064|seasonsuit_desc_15064_1",
+      "en": "Additionally increases Spiritual Blessing [Raging Inferno] DMG bonus by 5% against enemies affected by Spiritual Flame.",
+      "zh": "灵佑【怒焰奔腾】对炽炎有灵的伤害额外增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5328,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15065|seasonsuit_desc_15065_1",
+      "en": "Increases the bonuses from the talents Assaulter, Generalist, and Breacher by 50%.",
+      "zh": "天赋中的速射专精、均衡专精、爆发专精效果额外提高50%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5329,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15066|seasonsuit_intro_15066|seasonsuit_desc_15066_1",
+      "en": "When taking DMG, you will only lose 1 Spiritual Blessing [Dimensional Strike] stack instead of all stacks.",
+      "zh": "灵佑【次元法阵】的层数在受到伤害时不再清零，而是会减少1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5330,
+      "section": "NormalText",
+      "rawKey": "suit_item_15044_1|suit_item_15083_3|relic_name_5877|seasonsuit_item_15044_1|seasonsuit_item_15083_3|monsterrelic_name_25877|suit_item_15301_3|seasonsuit_item_15225_3|suit_item_15312_5",
+      "en": "Priced HP",
+      "zh": "火中取栗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5331,
+      "section": "NormalText",
+      "rawKey": "suit_name_15043|seasonsuit_name_15043",
+      "en": "Ethereal Feline",
+      "zh": "灵猫四命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5332,
+      "section": "NormalText",
+      "rawKey": "suit_name_15044|seasonsuit_name_15044",
+      "en": "Lucky Copper",
+      "zh": "财源滚滚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5333,
+      "section": "NormalText",
+      "rawKey": "suit_name_15045",
+      "en": "Special Offer",
+      "zh": "折扣商店",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5334,
+      "section": "NormalText",
+      "rawKey": "suit_name_15047|seasonsuit_name_15204",
+      "en": "Wicked Power",
+      "zh": "邪恶力量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5335,
+      "section": "NormalText",
+      "rawKey": "suit_name_15048|seasonsuit_name_15203",
+      "en": "Soul Ferryman",
+      "zh": "灵魂摆渡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5336,
+      "section": "NormalText",
+      "rawKey": "suit_name_15049",
+      "en": "Bloodbath",
+      "zh": "血战到底",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5337,
+      "section": "NormalText",
+      "rawKey": "suit_name_15050",
+      "en": "Traditional Tactic",
+      "zh": "传统战法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5338,
+      "section": "NormalText",
+      "rawKey": "suit_name_15051|seasonsuit_name_15051",
+      "en": "Steel Skin",
+      "zh": "钢筋铁骨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5339,
+      "section": "NormalText",
+      "rawKey": "suit_name_15052|seasonsuit_name_15052",
+      "en": "Refined Powder",
+      "zh": "精炼火药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5340,
+      "section": "NormalText",
+      "rawKey": "suit_name_15053|seasonsuit_name_15053",
+      "en": "Elemental Overload",
+      "zh": "元素过载",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5341,
+      "section": "NormalText",
+      "rawKey": "suit_name_15054|seasonsuit_name_15054",
+      "en": "Lethal Smog",
+      "zh": "迷雾重重",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5342,
+      "section": "NormalText",
+      "rawKey": "suit_name_15055|seasonsuit_name_15055",
+      "en": "Army Breaker",
+      "zh": "破军之威",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5343,
+      "section": "NormalText",
+      "rawKey": "suit_name_15056|seasonsuit_name_15056",
+      "en": "Heart Piercer",
+      "zh": "万箭穿心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5344,
+      "section": "NormalText",
+      "rawKey": "suit_name_15057|seasonsuit_name_15057",
+      "en": "Boundless Lightning",
+      "zh": "雷动四方",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5345,
+      "section": "NormalText",
+      "rawKey": "suit_name_15058|seasonsuit_name_15058",
+      "en": "Thunder Dominator",
+      "zh": "雷打不动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5346,
+      "section": "NormalText",
+      "rawKey": "suit_name_15059|seasonsuit_name_15059",
+      "en": "Swordplay",
+      "zh": "剑法小成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5347,
+      "section": "NormalText",
+      "rawKey": "suit_name_15060|seasonsuit_name_15060",
+      "en": "Shadow Broom",
+      "zh": "剑光花影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5348,
+      "section": "NormalText",
+      "rawKey": "suit_name_15061|seasonsuit_name_15061",
+      "en": "Rational Rush",
+      "zh": "合理冲撞",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5349,
+      "section": "NormalText",
+      "rawKey": "suit_name_15062|seasonsuit_name_15062",
+      "en": "Aqua Formation",
+      "zh": "水行法阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5350,
+      "section": "NormalText",
+      "rawKey": "suit_name_15063|seasonsuit_name_15063",
+      "en": "Pyrodancer",
+      "zh": "火焰舞者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5351,
+      "section": "NormalText",
+      "rawKey": "suit_name_15064|seasonsuit_name_15064",
+      "en": "Flame Totem",
+      "zh": "灵火图腾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5352,
+      "section": "NormalText",
+      "rawKey": "suit_name_15065|seasonsuit_name_15065",
+      "en": "Total Mastery",
+      "zh": "武器宗师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5353,
+      "section": "NormalText",
+      "rawKey": "suit_name_15066|seasonsuit_name_15066",
+      "en": "Exorcism Formation",
+      "zh": "伏魔阵法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5354,
+      "section": "NormalText",
+      "rawKey": "suit_item_15046_2|relic_name_5859|suit_item_15098_5|seasonsuit_item_15098_5|seasonsuit_item_15202_2|relic_name_15710|suit_item_15303_5|seasonsuit_item_15227_5",
+      "en": "Blessing in Disguise",
+      "zh": "塞翁失马",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5355,
+      "section": "NormalText",
+      "rawKey": "suit_item_15046_3|suit_item_15069_5|relic_name_5874|seasonsuit_item_15069_5|seasonsuit_item_15202_3|monsterrelic_name_25874",
+      "en": "Greedy Choice",
+      "zh": "顺手牵羊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5356,
+      "section": "NormalText",
+      "rawKey": "suit_item_15046_4|relic_name_5865|state_name_1820|suit_item_15067_5|suit_item_15081_4|seasonsuit_item_15067_5|seasonsuit_item_15081_4|seasonsuit_item_15202_4",
+      "en": "Convergent Paths",
+      "zh": "殊途同归",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5357,
+      "section": "NormalText",
+      "rawKey": "suit_item_15050_5|relic_name_5864|suit_item_15069_3|suit_item_15072_3|seasonsuit_item_15069_3|seasonsuit_item_15072_3|monsterrelic_name_25864",
+      "en": "Masterful Craftsmanship",
+      "zh": "匠心独运",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5358,
+      "section": "NormalText",
+      "rawKey": "suit_item_15051_2|seasonsuit_item_15051_2",
+      "en": "Golden Comeback (Ⅲ)",
+      "zh": "绝处逢生（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5359,
+      "section": "NormalText",
+      "rawKey": "suit_item_15052_2|seasonsuit_item_15052_2",
+      "en": "Explosion Enhancement (Ⅲ)",
+      "zh": "强化爆炸（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5360,
+      "section": "NormalText",
+      "rawKey": "suit_item_15053_2|seasonsuit_item_15053_2",
+      "en": "Wildfire (Ⅲ)",
+      "zh": "火上浇油（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5361,
+      "section": "NormalText",
+      "rawKey": "suit_item_15054_2|seasonsuit_item_15054_2",
+      "en": "Smoke Genius (Ⅲ)",
+      "zh": "烟雾大师（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5362,
+      "section": "NormalText",
+      "rawKey": "suit_item_15055_1|benediction_name_13535|seasonsuit_item_15055_1",
+      "en": "All or Nothing",
+      "zh": "孤注一掷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5363,
+      "section": "NormalText",
+      "rawKey": "suit_item_15055_2|seasonsuit_item_15055_2",
+      "en": "Gigantic Explosion (Ⅲ)",
+      "zh": "巨型爆破（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5364,
+      "section": "NormalText",
+      "rawKey": "suit_item_15056_1|benediction_name_13536|seasonsuit_item_15056_1",
+      "en": "Double Tap",
+      "zh": "避无可避",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5365,
+      "section": "NormalText",
+      "rawKey": "suit_item_15056_2|seasonsuit_item_15056_2",
+      "en": "Hail of Bullets (Ⅲ)",
+      "zh": "子弹风暴（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5366,
+      "section": "NormalText",
+      "rawKey": "suit_item_15057_2|seasonsuit_item_15057_2",
+      "en": "Thunder Turbo (Ⅲ)",
+      "zh": "雷耀法纹（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5367,
+      "section": "NormalText",
+      "rawKey": "suit_item_15058_2|seasonsuit_item_15058_2",
+      "en": "Voltaic Aegis (Ⅲ)",
+      "zh": "护法雷衣（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5368,
+      "section": "NormalText",
+      "rawKey": "suit_item_15059_2|seasonsuit_item_15059_2",
+      "en": "Warlike Blade (Ⅲ)",
+      "zh": "兵戈武意（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5369,
+      "section": "NormalText",
+      "rawKey": "suit_item_15060_2|seasonsuit_item_15060_2",
+      "en": "Epic Swordcraft (Ⅲ)",
+      "zh": "冲宵剑典（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5370,
+      "section": "NormalText",
+      "rawKey": "suit_item_15063_2|seasonsuit_item_15063_2",
+      "en": "Molten Meteor (Ⅲ)",
+      "zh": "兵火交融（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5371,
+      "section": "NormalText",
+      "rawKey": "suit_item_15064_2|seasonsuit_item_15064_2",
+      "en": "Energetic Spirit (Ⅲ)",
+      "zh": "火焰解放（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5372,
+      "section": "NormalText",
+      "rawKey": "suit_item_15065_2|seasonsuit_item_15065_2",
+      "en": "Ancient Etching (Ⅲ)",
+      "zh": "上古蚀刻（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5373,
+      "section": "NormalText",
+      "rawKey": "suit_item_15066_2|seasonsuit_item_15066_2",
+      "en": "Raging Waves (Ⅲ)",
+      "zh": "狂澜棒法（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5796,
+      "section": "NormalText",
+      "rawKey": "suit_item_15070_1|seasonsuit_item_15070_1|talent_name_3305",
+      "en": "Wood Armor",
+      "zh": "神木装甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5798,
+      "section": "NormalText",
+      "rawKey": "suit_item_15071_1|seasonsuit_item_15071_1|talent_name_3308",
+      "en": "Heat Core",
+      "zh": "高热核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6249,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_item_15075_1",
+      "en": "Pair of Us",
+      "zh": "心有灵犀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6251,
+      "section": "NormalText",
+      "rawKey": "suit_item_15076_1|seasonsuit_item_15076_1|roomchallenge_name_3001_1156|benediction_name_13542",
+      "en": "Same Boat",
+      "zh": "同舟共济",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6426,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15067|seasonsuit_intro_15067|seasonsuit_desc_15067_1",
+      "en": "+60% Base DMG of [Falling Star].",
+      "zh": "星落的基础伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6427,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15068|seasonsuit_intro_15068|seasonsuit_desc_15068_1",
+      "en": "Summon extra 6 cards when casting [Astroforecast].",
+      "zh": "使用占星时，会额外召唤6张卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6428,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15069|seasonsuit_intro_15069|seasonsuit_desc_15069_1",
+      "en": "+2% Weapon DMG for every scroll.",
+      "zh": "每有一个秘卷，武器伤害增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6429,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15070|seasonsuit_intro_15070|seasonsuit_desc_15070_1",
+      "en": "+50% Max HP of Iron Wing.",
+      "zh": "铁翼的生命上限+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6430,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15071|seasonsuit_intro_15071|seasonsuit_desc_15071_1",
+      "en": "There is a 33% to deal 200% DMG of [Hardwood Missile].",
+      "zh": "硬木飞弹有33%的几率造成2倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6431,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15072|seasonsuit_desc_15072_1",
+      "en": "When using a pistol, Grant the first shot a crit hit after reloading.",
+      "zh": "使用手枪时，换弹后的下一次射击必定暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6432,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15073|seasonsuit_intro_15073|seasonsuit_desc_15073_1",
+      "en": "The tracking range of cards increased to 20m.",
+      "zh": "卡牌自动追踪的范围增加至20米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6433,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15074|seasonsuit_intro_15074|seasonsuit_desc_15074_1",
+      "en": "+2 capacity of [Falling Star].",
+      "zh": "【星落】使用次数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6434,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15075|seasonsuit_desc_15075_1",
+      "en": "-4s cooldown of [Charging Crush].",
+      "zh": "【聚能冲击】的冷却时间-4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6435,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15076|seasonsuit_intro_15076|seasonsuit_desc_15076_1",
+      "en": "After Iron Wing deals DMG to enemies, +50% Crit DMG to them dealt by Nona, -50% DMG they dealt. Effects last for 5s.",
+      "zh": "铁翼对敌人造成伤害后，会使其受到来自小玖的暴击伤害增加50%，造成的伤害减少50%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6436,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15077",
+      "en": "-30% revive time when reviving teammates.",
+      "zh": "救助队友所用的时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6437,
+      "section": "NormalText",
+      "rawKey": "suit_item_15073_2|seasonsuit_item_15073_2",
+      "en": "Card Printer (Ⅲ)",
+      "zh": "私印卡包（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6438,
+      "section": "NormalText",
+      "rawKey": "suit_item_15074_2|seasonsuit_item_15074_2",
+      "en": "Endless Stardome (Ⅲ)",
+      "zh": "无尽星空（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6439,
+      "section": "NormalText",
+      "rawKey": "suit_item_15075_2|seasonsuit_item_15075_2",
+      "en": "Charging Crush (Ⅲ)",
+      "zh": "聚能冲击（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6440,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_item_15076_2",
+      "en": "Magazine Modification (Ⅲ)",
+      "zh": "弹夹改造（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6441,
+      "section": "NormalText",
+      "rawKey": "suit_item_15077_4|relic_name_5869|state_name_1878|state_name_1884",
+      "en": "Energy Transfer",
+      "zh": "趁势而为",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6442,
+      "section": "NormalText",
+      "rawKey": "suit_item_15077_5|relic_name_5871|state_name_33034|state_name_33035|state_name_33069|state_name_33070",
+      "en": "Undivided Attention",
+      "zh": "心无二用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6443,
+      "section": "NormalText",
+      "rawKey": "suit_name_15067|seasonsuit_name_15067",
+      "en": "Starburst",
+      "zh": "瀚海星光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6444,
+      "section": "NormalText",
+      "rawKey": "suit_name_15068|seasonsuit_name_15068",
+      "en": "More Cards",
+      "zh": "牌力雄厚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6445,
+      "section": "NormalText",
+      "rawKey": "suit_name_15069|seasonsuit_name_15069",
+      "en": "Power Accumulation",
+      "zh": "聚沙成塔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6446,
+      "section": "NormalText",
+      "rawKey": "suit_name_15070|seasonsuit_name_15070",
+      "en": "Armor Modification",
+      "zh": "合理改装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6447,
+      "section": "NormalText",
+      "rawKey": "suit_name_15071|seasonsuit_name_15071",
+      "en": "Harder Missiles",
+      "zh": "火力压制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6449,
+      "section": "NormalText",
+      "rawKey": "suit_name_15073|seasonsuit_name_15073",
+      "en": "No Way Out",
+      "zh": "飞牌摘叶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6450,
+      "section": "NormalText",
+      "rawKey": "suit_name_15074|seasonsuit_name_15074",
+      "en": "Falling StarS",
+      "zh": "星汉灿烂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6451,
+      "section": "NormalText",
+      "rawKey": "suit_name_15075|seasonsuit_name_15075",
+      "en": "Strike Evolution",
+      "zh": "究极进化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6452,
+      "section": "NormalText",
+      "rawKey": "suit_name_15076|seasonsuit_name_15076",
+      "en": "Fear of Chick",
+      "zh": "鸡械威慑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6453,
+      "section": "NormalText",
+      "rawKey": "suit_name_15077",
+      "en": "Pro Aid",
+      "zh": "但行好事",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7024,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1001",
+      "en": "Defeat 2,000 enemies.",
+      "zh": "累计击败2000个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7025,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1002|seasontask_3_desc_1045|seasontask_desc_4004_1044",
+      "en": "Defeated 1,000 Enhanced enemies",
+      "zh": "累计击败1000只强化怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7026,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1003",
+      "en": "Defeated 200 Elites",
+      "zh": "累计击败200个精英怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7027,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1004",
+      "en": "Defeated 10 bosses",
+      "zh": "累计击败10个首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7028,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1005",
+      "en": "Triggered Elemental Effects 2,000 times",
+      "zh": "累计触发2000次元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7029,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1006",
+      "en": "Triggered Fusion Effects 1,000 times",
+      "zh": "累计触发1000次混合异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7030,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1008",
+      "en": "Defeated Lu Wu without him jumping back onto the platform",
+      "zh": "在陆吾未跳回过高台的情况下击败陆吾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7031,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1009",
+      "en": "Defeated Golem without being hit by any laser",
+      "zh": "在未受到激光伤害的情况下击败连城",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7032,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1010",
+      "en": "Defeated Ichthyosaurus Offspring without being hit by any shockwave",
+      "zh": "在未受到冲击波伤害的情况下击败鱼龙后裔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7033,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1011",
+      "en": "Defeated Wind God without being hit by any tornado",
+      "zh": "在未受到龙卷风伤害的情况下击败风神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7034,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1012",
+      "en": "Defeated Yoruhime-Maru without being hit by any artillery strike",
+      "zh": "在未受到炮弹轰炸伤害的情况下击败夜姬丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7035,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1013",
+      "en": "Defeated Abyssal Serpent without being hit by any charge",
+      "zh": "在未受到冲撞伤害的情况下击败虬蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7036,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1014",
+      "en": "Defeated Pole Monarch with the energy is fully charged",
+      "zh": "在极地妖王的能量充满的情况下击败极地妖王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7037,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1015",
+      "en": "Defeated Gluttony without being hit by any of its Devour attacks",
+      "zh": "在未受到吞天吞噬攻击的伤害的情况下击败吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7038,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1016",
+      "en": "Recycled 20 Occult Scrolls",
+      "zh": "累计回收20个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7039,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1017",
+      "en": "Recycled 150 weapons",
+      "zh": "累计回收150把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7040,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1018",
+      "en": "Spent 30,000 copper",
+      "zh": "累计消耗30000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7041,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1019",
+      "en": "Spent 3,000 Soul Essence",
+      "zh": "累计消耗3000精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7042,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1020",
+      "en": "Broke 1,000 jars",
+      "zh": "累计击碎1000个罐子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7043,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1021",
+      "en": "Opened 10 Peculiar Chests",
+      "zh": "累计开启10个神秘宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7044,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1022|seasontask_desc_4006_1022|seasontask_desc_4007_1022|seasontask_desc_4008_1022|seasontask_desc_4009_1022",
+      "en": "Enhance Weapon 60 times in total",
+      "zh": "累计强化武器60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7045,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1023",
+      "en": "Consumed 1,500 ammo in a single run",
+      "zh": "单局游戏中，消耗1500发弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7046,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1024",
+      "en": "Consumed 100 secondary skill uses in a single run",
+      "zh": "单局游戏中，消耗100次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7047,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1025",
+      "en": "Carried over 25,000 copper in a single run",
+      "zh": "单局游戏中，结束时携带超过25000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7048,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1026",
+      "en": "Carried a level 50 or higher weapon in a single run",
+      "zh": "单局游戏中，持有一把不低于50级的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7049,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1027",
+      "en": "Held 50 Occult Scrolls in a single run",
+      "zh": "单局游戏中，结束时携带超过50个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7050,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1028",
+      "en": "Obtained four level 3 Ascensions in a single run",
+      "zh": "单局游戏中，获得4个3级觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7051,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1029",
+      "en": "Dealt a total of 10,000,000,000 DMG",
+      "zh": "累计造成100亿伤害",
+      "wrapFont": true
+    }
+  ]
+}

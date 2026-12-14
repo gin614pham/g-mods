@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p06",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 3913,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1059",
+      "en": "Kill 50 Desert worms without taking any damage.",
+      "zh": "累计50次，未被大漠沙虫击中的情况下将其击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3914,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1060",
+      "en": "Kill Yoruhime-Maru without taking any damage from Elysian Artillery.",
+      "zh": "未被夜姬丸的天降炮弹击中的情况下将其击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3915,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1061",
+      "en": "With Qing Yan, kill 5 or more enemies in a single Leap 50 times.",
+      "zh": "使用青燕，累计使用跃击同时击败5个或以上的敌人50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3916,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1062",
+      "en": "Kill 50 Rogue Arsonists by breaking the oil barrels on their backs.",
+      "zh": "累计50次，通过破坏流寇纵火者背后的油桶将其击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3917,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1063",
+      "en": "Encounter all elite monsters.",
+      "zh": "解锁所有的精英怪图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3918,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1064",
+      "en": "Unlock all monsters in the logbook.",
+      "zh": "解锁所有的怪物图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3919,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1065",
+      "en": "Win a game as Crown Prince.",
+      "zh": "使用太子通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3920,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1066|frame_desc_2002|frame_desc_2037",
+      "en": "Win a game as Ao Bai.",
+      "zh": "使用獒乌通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3921,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1067|frame_desc_2003|frame_desc_2038",
+      "en": "Win a game as Qing Yan.",
+      "zh": "使用青燕通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3922,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1068",
+      "en": "Unlock all weapons.",
+      "zh": "解锁所有的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3923,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1069",
+      "en": "Unlock all Occult Scrolls.",
+      "zh": "解锁所有的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3924,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1070",
+      "en": "Kill 100 enemies by Explosive/Corrosive Barrels.",
+      "zh": "累计通过爆炸木桶/腐蚀爆桶的爆炸击败100个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3925,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1071|frame_desc_2004|frame_desc_2039",
+      "en": "Win a game as Lei Luo.",
+      "zh": "使用雷落通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3926,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1072",
+      "en": "With Lei Luo, use Fatal Current for more than 1000 seconds in total.",
+      "zh": "使用雷落，累计使用惊雷引超过1000秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3927,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1073|seasontask_1_desc_1034",
+      "en": "Shared 100 drops",
+      "zh": "累计分享100个掉落物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3928,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1074",
+      "en": "Obtain a weapon with two or more exclusive inscriptions.",
+      "zh": "获得一把拥有2条或以上专属铭刻的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3929,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1075",
+      "en": "Complete Normal difficulty in 30 minutes.",
+      "zh": "30分钟内通关普通难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3930,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1076",
+      "en": "Complete Elite difficulty in 30 minutes.",
+      "zh": "30分钟内通关精英难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3931,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1077",
+      "en": "Complete Nightmare difficulty in 30 minutes.",
+      "zh": "30分钟内通关噩梦难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3932,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1078",
+      "en": "Complete one Daily Challenge.",
+      "zh": "完成1次每日试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3933,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1079",
+      "en": "Complete five different Daily Challenges.",
+      "zh": "累计完成5个不同主题的每日试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3934,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1080",
+      "en": "Deals more than 300,000 damage in a single hit.",
+      "zh": "单次伤害超过30万",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3935,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1081",
+      "en": "Carry a weapon which level is higher than 12.",
+      "zh": "携带一把等级超过+12的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3936,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1082|frame_desc_2010",
+      "en": "Kill Golem for the first time.",
+      "zh": "第一次击败连城",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3937,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1083|frame_desc_2011",
+      "en": "Kill Wind God for the first time.",
+      "zh": "第一次击败风神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3938,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1084|frame_desc_2005|frame_desc_2040",
+      "en": "Win a game as Tao.",
+      "zh": "使用桃通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3939,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1085",
+      "en": "With Tao, summon more than 10,000 flying swords.",
+      "zh": "使用桃，累计发出超过一万把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3940,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1086|frame_desc_2012",
+      "en": "Defeat Abyssal Serpent for the first time.",
+      "zh": "第一次击败虬蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3941,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1087",
+      "en": "Complete Nightmare difficulty for the first time.",
+      "zh": "第一次通关噩梦难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3942,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1088",
+      "en": "Complete any difficulty without spending any soul essence to revive.",
+      "zh": "未消耗精魄来复活的情况下，通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3943,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1089",
+      "en": "Obtain Crown Prince's exclusive level frame.",
+      "zh": "获得太子的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3944,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1090",
+      "en": "Obtain Ao Bai's exclusive level frame.",
+      "zh": "获得獒乌的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3945,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1091",
+      "en": "Obtain Qing Yan's exclusive level frame.",
+      "zh": "获得青燕的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3946,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1092",
+      "en": "Obtain Lei Luo's exclusive level frame.",
+      "zh": "获得雷落的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3947,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1093",
+      "en": "Obtain Tao's exclusive level frame.",
+      "zh": "获得桃的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3948,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1094",
+      "en": "Obtain Qian Sui's exclusive level frame.",
+      "zh": "获得千岁的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3949,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1082",
+      "en": "<sprite name=icon_cash>{0}<space=10>Switch",
+      "zh": "<sprite name=icon_cash>{0}<space=10>替换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3954,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1095",
+      "en": "Qian Sui's Win",
+      "zh": "千岁之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3955,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1096",
+      "en": "Absolute Defense",
+      "zh": "绝对防御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3956,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1097",
+      "en": "Breaking Dawn",
+      "zh": "破晓黎明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3957,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1098",
+      "en": "Hold Your Breath",
+      "zh": "屏住呼吸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3958,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1099",
+      "en": "Fully in Control",
+      "zh": "我命由我",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3959,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1100",
+      "en": "Efficient Utilization",
+      "zh": "高效利用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3960,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1101",
+      "en": "Diligence and Thrift",
+      "zh": "勤俭节约",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3961,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1102",
+      "en": "Thrifty Expert",
+      "zh": "吃干抹净",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3962,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1095|frame_desc_2006|frame_desc_2041",
+      "en": "Win a game as Qian Sui.",
+      "zh": "使用千岁通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3963,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1096",
+      "en": "With Qian Sui, block attacks 500 times in total with Tidal Aspis.",
+      "zh": "使用千岁，累计使用潮汐之盾格挡500次攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3964,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1097|frame_desc_2013",
+      "en": "Defeat Pole Monarch for the first time.",
+      "zh": "第一次击败极地妖王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3965,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1098",
+      "en": "When the Polar Monarch attempts to shatter the spiritual jade, take it down within the last 3s before his charging process is finished.",
+      "zh": "在极地妖王企图击碎灵玉时，在蓄力时间的最后3秒内将其击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3966,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1099",
+      "en": "Complete any reincarnation difficulty without ever purchasing any spiritual blessing.",
+      "zh": "不购买灵佑的情况下通关轮回难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3967,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1100",
+      "en": "Recycle an item.",
+      "zh": "进行一次回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3968,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1101",
+      "en": "Obtain a total of 10,000 copper by recycling items.",
+      "zh": "累计通过回收获得10000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3969,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1102",
+      "en": "Obtain 1,000 copper by recycling items in a single run.",
+      "zh": "单局游戏中，通过回收获得1000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3970,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1079|roomchallenge_desc_3020_1079",
+      "en": "1079",
+      "zh": "1079",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3971,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1080|roomchallenge_desc_3020_1080",
+      "en": "1080",
+      "zh": "1080",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3972,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1081|roomchallenge_desc_3020_1081",
+      "en": "1081",
+      "zh": "1081",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3973,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1082|roomchallenge_desc_3020_1082",
+      "en": "1082",
+      "zh": "1082",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3974,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1083|roomchallenge_desc_3020_1083",
+      "en": "1083",
+      "zh": "1083",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3975,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1084|roomchallenge_desc_3020_1084",
+      "en": "1084",
+      "zh": "1084",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3976,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1085|roomchallenge_desc_3001_1139|roomchallenge_desc_3020_1085",
+      "en": "1085",
+      "zh": "1085",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3977,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1086|roomchallenge_desc_3020_1086",
+      "en": "1086",
+      "zh": "1086",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3978,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1079|roomchallenge_windesc_3020_1079",
+      "en": "1079",
+      "zh": "1079",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3979,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1080|roomchallenge_windesc_3020_1080",
+      "en": "1080",
+      "zh": "1080",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3980,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1081|roomchallenge_windesc_3020_1081",
+      "en": "1081",
+      "zh": "1081",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3981,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1082|roomchallenge_windesc_3020_1082",
+      "en": "1082",
+      "zh": "1082",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3982,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1083|roomchallenge_windesc_3020_1083",
+      "en": "1083",
+      "zh": "1083",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3983,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1084|roomchallenge_windesc_3020_1084",
+      "en": "1084",
+      "zh": "1084",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3984,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1085|roomchallenge_windesc_3001_1139|roomchallenge_windesc_3020_1085",
+      "en": "1085",
+      "zh": "1085",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3985,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1086|roomchallenge_windesc_3020_1086",
+      "en": "1086",
+      "zh": "1086",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3986,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1085|roomchallenge_losedesc_3001_1139|roomchallenge_losedesc_3020_1085",
+      "en": "All enemies become Nihilation Monk!",
+      "zh": "敌人都变成虚无僧了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3987,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1086|roomchallenge_losedesc_3020_1086",
+      "en": "Monsters will rage and be immune to death upon taking lethal DMG. They'll be killed only when all monsters rage.",
+      "zh": "怪物被击败时，免疫死亡并进入狂暴状态，区域内的怪物均进入狂暴状态时才能被消灭!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4017,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1004",
+      "en": "In solo mode, freeze the same elite monster with Energy Orbs for over 10 consecutive seconds.",
+      "zh": "单人游戏下，使用源力法球使一个精英怪持续处于锁定状态超过10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4018,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1005",
+      "en": "Have the duration of a single Dual-Wield last more than 300 seconds.",
+      "zh": "单次精英双持的持续时间超过300秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4019,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1006",
+      "en": "Gain at least 3,000 stacks of [Easy Kill] in a single run.",
+      "zh": "残羹盛宴的效果达到3000层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4020,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1007",
+      "en": "In solo mode, beat all acts up to Pole Monarch or Gluttony with Lei Luo using only snipers/foundry and Skills in nightmare difficulty or above.",
+      "zh": "使用雷落并全程只用狙击武器/熔炉单人通关噩梦或以上难度（需击败极地妖王或吞天）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4021,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1008",
+      "en": "Summon at least 45 flying swords in a single [Swords Out].",
+      "zh": "单次出鞘所发出的飞剑达到45把以上",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4022,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1009",
+      "en": "Punch your enemy with at least 80 stacks of \"Fist Sensation\".",
+      "zh": "使用一次“拳意”达到80层以上的冲拳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4027,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1013",
+      "en": "Shell Resupply",
+      "zh": "贝壳补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4028,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1013",
+      "en": "Refill [Striking Punch] to the maximum",
+      "zh": "补充【冲拳】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4030,
+      "section": "NormalText",
+      "rawKey": "model_desc_2361|model_desc_5643",
+      "en": "Keep your distance and avoid them when they vault. Grenades and other AoE skills can take them out efficaciously.",
+      "zh": "保持距离，在它起跳时及时躲闪。使用手雷或其它范围伤害的技能可以迅速清理掉这种怪物。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4031,
+      "section": "NormalText",
+      "rawKey": "model_desc_2381",
+      "en": "The combination of mobility and firepower makes the snow cavalry difficult to cope. It's recommended to focus on one of them, which can significantly weaken their strength.",
+      "zh": "兼有机动性和火力使魈骑兵难以应付，应优先击杀它的一部分，可以大幅削弱它的实力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4032,
+      "section": "NormalText",
+      "rawKey": "model_desc_3381",
+      "en": "Keep your distance and pay close attention to dead ends around you. You'd better save enough bullets before eliminating the mandrill for a showdown between the Elite Mutant Penguin. Otherwise the fallen mandrill will be summoned and brought back into play.",
+      "zh": "保持一定距离，并时刻注意地形的死角。同时应当保存足够的火力，集火击败精英黄眉枪手，以免再次召唤山魈卷土重来。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4033,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1087|roomchallenge_desc_3020_1087|roomchallenge_desc_3008_1087",
+      "en": "1087",
+      "zh": "1087",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4034,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1088|roomchallenge_desc_3020_1088|roomchallenge_desc_3001_1110",
+      "en": "1088",
+      "zh": "1088",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4035,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1089|roomchallenge_desc_3020_1089",
+      "en": "1089",
+      "zh": "1089",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4036,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1090|roomchallenge_desc_3020_1090",
+      "en": "1090",
+      "zh": "1090",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4037,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1091|roomchallenge_desc_3020_1091|roomchallenge_desc_3001_1169",
+      "en": "1091",
+      "zh": "1091",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4038,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1092|roomchallenge_desc_3020_1092",
+      "en": "1092",
+      "zh": "1092",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4039,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1093|roomchallenge_desc_3020_1093",
+      "en": "1093",
+      "zh": "1093",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4040,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1094|roomchallenge_desc_3020_1094",
+      "en": "1094",
+      "zh": "1094",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4041,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1095|roomchallenge_desc_3020_1095",
+      "en": "1095",
+      "zh": "1095",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4042,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1096|roomchallenge_desc_3020_1096",
+      "en": "1096",
+      "zh": "1096",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4043,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1097|roomchallenge_desc_3020_1097",
+      "en": "1097",
+      "zh": "1097",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4044,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1087|roomchallenge_windesc_3020_1087|roomchallenge_windesc_3008_1087",
+      "en": "1087",
+      "zh": "1087",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4045,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1088|roomchallenge_windesc_3020_1088|roomchallenge_windesc_3001_1110",
+      "en": "1088",
+      "zh": "1088",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4046,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1089|roomchallenge_windesc_3020_1089",
+      "en": "1089",
+      "zh": "1089",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4047,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1090|roomchallenge_windesc_3020_1090",
+      "en": "1090",
+      "zh": "1090",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4048,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1091|roomchallenge_windesc_3020_1091|roomchallenge_windesc_3001_1169",
+      "en": "1091",
+      "zh": "1091",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4049,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1092|roomchallenge_windesc_3020_1092",
+      "en": "1092",
+      "zh": "1092",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4050,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1093|roomchallenge_windesc_3020_1093",
+      "en": "1093",
+      "zh": "1093",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4051,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1094|roomchallenge_windesc_3020_1094",
+      "en": "1094",
+      "zh": "1094",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4052,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1095|roomchallenge_windesc_3020_1095",
+      "en": "1095",
+      "zh": "1095",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4053,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1096|roomchallenge_windesc_3020_1096",
+      "en": "1096",
+      "zh": "1096",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4054,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1097|roomchallenge_windesc_3020_1097",
+      "en": "1097",
+      "zh": "1097",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4055,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1087|roomchallenge_losedesc_3020_1087|roomchallenge_losedesc_3008_1087",
+      "en": "All enemies will transform into Arctic Walrus after being defeated!",
+      "zh": "敌人被击败后化身雪地原住！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4056,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1088|roomchallenge_losedesc_3001_1089|roomchallenge_losedesc_3001_1090|roomchallenge_losedesc_3001_1091|roomchallenge_losedesc_3001_1116|roomchallenge_losedesc_3001_1117|roomchallenge_losedesc_3001_1118|roomchallenge_losedesc_3020_1088|roomchallenge_losedesc_3020_1089|roomchallenge_losedesc_3020_1090|roomchallenge_losedesc_3020_1091|roomchallenge_losedesc_3001_1146|roomchallenge_losedesc_3001_1147|roomchallenge_losedesc_3001_1148|roomchallenge_losedesc_3001_1149|roomchallenge_losedesc_3001_1150|roomchallenge_losedesc_3001_1151|roomchallenge_losedesc_3001_1157|roomchallenge_losedesc_3001_1158|roomchallenge_losedesc_3001_1110|roomchallenge_losedesc_3001_1168|roomchallenge_losedesc_3001_1169|roomchallenge_losedesc_3001_1170",
+      "en": "Innumerable elite monsters are coming!",
+      "zh": "大量精英怪出现！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4057,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1093|roomchallenge_losedesc_3001_1094|roomchallenge_losedesc_3020_1093|roomchallenge_losedesc_3020_1094",
+      "en": "Elite Mandrill Cavalry appears!",
+      "zh": "精英魈骑兵出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4058,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1095|roomchallenge_losedesc_3001_1096|roomchallenge_losedesc_3020_1095|roomchallenge_losedesc_3020_1096",
+      "en": "The Elite Thunderous Stalker appears! ",
+      "zh": "精英雷鸣猎手出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4059,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1097|roomchallenge_losedesc_3020_1097",
+      "en": "All enemies become Kung Fu Monkey!",
+      "zh": "敌人都变成六耳了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4065,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1023",
+      "en": "Service Unavailable",
+      "zh": "功能不可用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4066,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1023",
+      "en": "Multiplayer Server Connection Failed",
+      "zh": "组队服务器连接失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4069,
+      "section": "NormalText",
+      "rawKey": "model_desc_2385",
+      "en": "A considerable distance is required to deal with it safe and sound. Their weakness is their furry head.",
+      "zh": "保持距离，攻击它的头部弱点。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4070,
+      "section": "NormalText",
+      "rawKey": "summon_name_3001_1060|summon_name_3008_1060",
+      "en": "Tornado",
+      "zh": "龙卷风",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4074,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1083",
+      "en": "Go to Jade Summit",
+      "zh": "前往碎玉台",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4076,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1062",
+      "en": "Kill [Elite Beetle] 5 time.",
+      "zh": "击败【精英独角金龟】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4077,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1063",
+      "en": "Kill [Dragon Qian] 3 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【钱龙】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4078,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1064",
+      "en": "Kill [Venomous Lizard] 20 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【剧毒沙蜥】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4079,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1065",
+      "en": "Kill [Lightning Lizard] 20 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【雷霆沙蜥】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4080,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1066",
+      "en": "Kill [Elite Monk] 3 times",
+      "zh": "击败【精英虚无僧】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4081,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1067",
+      "en": "Kill [ABYSSAL SERPENT] 3 times",
+      "zh": "击败【虬蛇】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4082,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1068|unlock_unlockdesc_1080",
+      "en": "Kill [Elite Kappa] 3 times",
+      "zh": "击败【精英河童】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4083,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1259",
+      "en": "Kill [GOLEM] 2 times.",
+      "zh": "击败【连城】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4084,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1260",
+      "en": "Kill [Arrogant Lobster] 5 times.",
+      "zh": "击败【敖龙】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4085,
+      "section": "NormalText",
+      "rawKey": "model_desc_3382|model_desc_3385",
+      "en": "Keep your distance and pay close attention to dead ends around you. A corrosive weapon is your go-to choice to break its armor.",
+      "zh": "保持一定距离，并时刻注意地形的死角。使用腐蚀伤害的武器更容易击碎它的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4086,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1070",
+      "en": "Return to the Inn",
+      "zh": "返回客栈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4087,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1071|clientsg_name_1082|clientsg_name_1083",
+      "en": "Report Player",
+      "zh": "举报系统",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4088,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1070",
+      "en": "Are you sure you want to return to the Inn?\\n<size=18><color=red>(Your run will end here and soul essence you've earned will be secured.)</color></size>",
+      "zh": "你确定要返回客栈吗?\\n<size=18><color=red>(即将结束冒险并结算进度)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4089,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1071",
+      "en": "Are you sure you want to report <color=yellow>{0}</color>? They will be removed from the game if their cheating behavior is confirmed.",
+      "zh": "你确定举报<color=yellow>{0}</color>吗？若检测到该玩家存在作弊行为，则会将其移出队伍。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4100,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6081",
+      "en": "Hold {0} to skip",
+      "zh": "长按{0}跳过",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4147,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1093",
+      "en": "Total HP refers to the sum of HP and Shield/Armor.",
+      "zh": "生命总值为当前生命值与护盾/护甲值之和。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4148,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1094",
+      "en": "Total Max HP refers to the sum of max HP and max Shield/Armor.",
+      "zh": "生命总上限为生命上限与护盾/护甲上限之和。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4149,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1095",
+      "en": "Hitting an enemy's weakness is not the only way to trigger Crit Hits.",
+      "zh": "命中弱点只是触发暴击的其中一种方式。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4150,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1096",
+      "en": "Normally, explosion DMG does not trigger Critical Hit.",
+      "zh": "通常情况下，爆炸伤害和法杖伤害无法触发暴击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4151,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1097",
+      "en": "The teammate who has been knocked down can be revived immediately if the others complete the main stage.",
+      "zh": "击败首领敌人时，可以被救助的队友将立刻复活。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4152,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1098",
+      "en": "The Pole Monarch has put a curse on the Golden Goblet to suppress its original power.",
+      "zh": "极地妖王封印了金爵，压制了其原本的力量。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4153,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1099",
+      "en": "Somehow, the Spiritual Remnant came to this land and blessed all the adventurers pursuing a greater cause.",
+      "zh": "灵佑使不知为何来到大陆中，为追求强大的冒险者带来祝福。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4154,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1100",
+      "en": "The Phantom Peddler, who used to travel around the Spirit Realm, is capable of offering unprecedented powerful weapons and scrolls.",
+      "zh": "奇货商是云游的灵界商人，能为玩家带来前所未有的强力武器及秘卷。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4155,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1101",
+      "en": "Every spiritual blessing has its price.",
+      "zh": "不同强度的灵佑所需要的精魄也会有所不同。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4156,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1102",
+      "en": "Enhanced weapons were all elaborately designed by skilled craftsmen from the Spirit Realm.",
+      "zh": "强化武器出自于灵界中技艺高超的匠人之手。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4157,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1103",
+      "en": "The Combustion triggered by a combination of Burn and Decay cannot benefit from other explosion bonuses.",
+      "zh": "混合异常-爆炸并不能受到爆炸相关的加成效果。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4158,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1104",
+      "en": "Peculiar Chests are hidden in corners everywhere. Be careful when trading with them, as they can often cause harm as payment!",
+      "zh": "神秘宝箱会躲藏在各个角落中，与他们进行交易时需要保持清醒的大脑。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4159,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1105",
+      "en": "Recycling can make you rich!",
+      "zh": "不断回收装备，也能获得一笔可观的收益。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4160,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1106",
+      "en": "The more times you fall when with teammates, the shorter the time they have to revive you.",
+      "zh": "倒地次数越多，可被队友救助的状态的持续时间也会越短。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4161,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1107",
+      "en": "You can mark your own or your teammate's items in Team Information.",
+      "zh": "你可以在队友信息界面中标记自己或队友的装备。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4162,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1108",
+      "en": "The Rogue Arsonist, Octopus, White Shark, Arrogant Lobster, Flying Saucer, Elite Arsonist and Elite Lobster are all giant monsters.",
+      "zh": "大型怪物包括 流寇纵火者、八腕目、白鲛、敖龙、贯月仓、精英流寇纵毒者、精英敖龙。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4163,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1109",
+      "en": "The Horned Beetle, Bomber, Desert Boar, Lantern Spirit and Fiddler Crab are all minitype monsters.",
+      "zh": "小型怪物包括 魔化独角金龟、魔化硝石勇士、大漠幼豚、灯笼鬼、招潮蟹。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4164,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1072",
+      "en": "Missing resources! Please check the integrity of the client or reinstall the game.",
+      "zh": "检测到资源缺失，无法进入下一关，建议你检测客户端完整性或重新安装客户端后进行游戏。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4165,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1073",
+      "en": "Skip the Dialogue",
+      "zh": "跳过对话",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4166,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1073",
+      "en": "Are you sure that you want to skip the dialogue?",
+      "zh": "确认要跳过对话吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4517,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6109",
+      "en": "Bleed",
+      "zh": "流血的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4518,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6110",
+      "en": "Armored",
+      "zh": "披甲的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4519,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6111",
+      "en": "Loyal",
+      "zh": "忠诚的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4529,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1315",
+      "en": "Soul Strike",
+      "zh": "破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4530,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1315",
+      "en": "Pull out a hair and blow it to an enemy. When it lands on the enemy, summon a clone that performs [Cudgel] up to 4 times to enemies within a 10m radius. <color=#E0C480> Cudgel deals Weapon DMG based on the current weapon, not Skill DMG. </color><br><br><color=#E0C480> Soul Strike will gain different bonuses based on the Weapon Type. </color>Each enemy can be struck by [Cudgel] once in a single Soul Strike.",
+      "zh": "拔下一根毫毛吹出，命中敌人后化为分身对其周围10米范围内的敌人进行最多4次【猛击】。<color=#E0C480>猛击会基于主武器造成武器伤害，而非技能伤害。</color><br><br><color=#E0C480>破魂会基于武器类型获得不同加成。</color>单次技能内一个敌人最多被【猛击】一次。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4531,
+      "section": "NormalText",
+      "rawKey": "throw_name_1422|state_name_1520",
+      "en": "Essence Chain",
+      "zh": "镇妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4532,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1422",
+      "en": "Draw out Soul Essence from your bracelet, dealing {0} normal DMG to up to 4 enemies in front, and extracting their souls to enhance your own weapon. <color=#E0C480>Gain 1 stack of [Qi] for each enemy affected by Essence Chain, up to 6 stacks</color><br><br>Qi: Each stack of [Qi] grants Weapon +1 Temporary Level. Each shot or [Cudgel] consumes 1 stack",
+      "zh": "使用灵镯生成镇妖锁，对前方最多4名敌人造成{0}点普通伤害，并吸取其真气以<color=#E0C480>强化自身武器。镇妖每作用于一名敌人，获得一层【真气】</color>，最多储存6层。<br><br>【真气】：<color=#E0C480>每层【真气】使武器+1临时等级</color>，每次射击或【猛击】都消耗1层【真气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4650,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1098|roomchallenge_desc_3020_1098",
+      "en": "1098",
+      "zh": "1098",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4651,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1099|roomchallenge_desc_3020_1099",
+      "en": "1099",
+      "zh": "1099",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4652,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1098|roomchallenge_windesc_3020_1098",
+      "en": "1098",
+      "zh": "1098",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4653,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1099|roomchallenge_windesc_3020_1099",
+      "en": "1099",
+      "zh": "1099",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4654,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1098|roomchallenge_losedesc_3001_1127|roomchallenge_losedesc_3020_1098",
+      "en": "All enemies transform into Mountain Guard or Arctic Walrus upon being defeated.",
+      "zh": "敌人被击败后化身雪山守卫或雪地原住！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4655,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1099|roomchallenge_losedesc_3020_1099",
+      "en": "Increase hero's movement speed, but take DMG equivalent to 10% of your total HP upon using Dash.",
+      "zh": "英雄移动速度增加，但使用冲刺技能会受到当前生命总值10%的伤害！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4656,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1100|roomchallenge_desc_3020_1100",
+      "en": "1100",
+      "zh": "1100",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4657,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1100|roomchallenge_windesc_3020_1100",
+      "en": "1100",
+      "zh": "1100",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4658,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1100|roomchallenge_losedesc_3020_1100",
+      "en": "Enemies gain a large movement speed bonus upon taking DMG, but the bonus will decay quickly.",
+      "zh": "敌人受到伤害时会获得大幅移动速度加成，加成会迅速衰减！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4660,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1101|roomchallenge_desc_3020_1101",
+      "en": "1101",
+      "zh": "1101",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4661,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1101|roomchallenge_windesc_3020_1101",
+      "en": "1101",
+      "zh": "1101",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4662,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1101",
+      "en": "+50% DMG to enemies within 16m, and only deal 1 DMG to enemies beyond 16m.",
+      "zh": "对16米范围内的敌人造成的伤害提升50%，对16米范围外的敌人仅造成1点伤害！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4663,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1102|roomchallenge_desc_3020_1102",
+      "en": "1102",
+      "zh": "1102",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4664,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1102|roomchallenge_windesc_3020_1102",
+      "en": "1102",
+      "zh": "1102",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4665,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1102|roomchallenge_losedesc_3020_1102",
+      "en": "When keep dealing Weapon DMG or Skill DMG, the DMG dealt will decrease gradually. This effect will disappear if the other kind of DMG is dealt.",
+      "zh": "持续造成武器伤害（或技能伤害）时，该种伤害会减少。造成另一种伤害后该效果消失！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4668,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1103|roomchallenge_desc_3020_1103",
+      "en": "1103",
+      "zh": "1103",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4669,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1104|roomchallenge_desc_3020_1104",
+      "en": "1104",
+      "zh": "1104",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4670,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1103|roomchallenge_windesc_3020_1103",
+      "en": "1103",
+      "zh": "1103",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4671,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1104|roomchallenge_windesc_3020_1104",
+      "en": "1104",
+      "zh": "1104",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4672,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1103|roomchallenge_losedesc_3020_1103",
+      "en": "The more types of Elemental Effects on one enemy, the less DMG it will tak",
+      "zh": "敌人身上的元素异常类型越多，受到的伤害越少！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4673,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1104|roomchallenge_losedesc_3020_1104",
+      "en": "Enemies will be instantly defeated by a Crit Hit with Foundry. -90% DMG dealt with any other weapon.",
+      "zh": "敌人被熔炉命中弱点时会被立即击败，非熔炉造成的伤害减少90%！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4677,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1316",
+      "en": "Spiritual Flame",
+      "zh": "炽炎有灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4678,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1316",
+      "en": "Fire a shockwave, dealing {0} Fire DMG to enemies along its path.<color=#E0C480>DMG +2% per 1 Energy Cost during charge, up to 60 points.</color><br><br><color=#E0C480>Skill [Evolves] when 30 Energy is Cost,</color> Final DMG +100%, DMG Range +100%. Initial Energy cap is 60, regenerates 2% per second.<color=#E0C480>Restore 2 points when defeating an enemy with Fire DMG.</color>",
+      "zh": "发射一道冲击波对沿途的敌人造成{0}点火焰伤害。<color=#E0C480>每蓄力消耗1点能量都会使伤害提高2%，最多消耗60点。</color><br><br><color=#E0C480>消耗30点能量时技能【进化】，</color>最终伤害提高100%，伤害范围增加100%。能量初始上限为60，每秒回复2%，<color=#E0C480>通过火焰伤害击败敌人时回复2点。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4679,
+      "section": "NormalText",
+      "rawKey": "throw_name_1423",
+      "en": "Blazing Meteor",
+      "zh": "火陨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4680,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1423",
+      "en": "Summon Meteors to strike enemies, dealing {0} Fire DMG within 4 meters. Each enemy hit by Meteor will provide<color=#E0C480> 2 energy restoration.</color>",
+      "zh": "召唤火球从天而降，命中时对其4米范围内的敌人造成{0}点火焰伤害。火陨每命中一名敌人，<color=#E0C480>回复2点能量。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4770,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1105|roomchallenge_desc_3020_1105",
+      "en": "1105",
+      "zh": "1105",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4771,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1105|roomchallenge_windesc_3020_1105",
+      "en": "1105",
+      "zh": "1105",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4772,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1105|roomchallenge_losedesc_3020_1105",
+      "en": "60% of the DMG an enemy takes will take effect in the next 6s instead of immediately. The enemy will be exempted from remaining DMG that hasn't taken effect, once it deals DMG to a player.",
+      "zh": "敌人所受的60%伤害会在6秒内持续扣除，对玩家造成伤害后会减免剩余伤害",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4774,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1317",
+      "en": "Falling Star",
+      "zh": "星落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4775,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1317",
+      "en": "<color=#E0C480> Randomly gain [Astroaspects] until all slots are filled to obtain [Astrohouse]. Based on the [Astrohouse], </color> call down falling stars to deal DMG to enemies within a certain range. Afterwards, the [Astrohouse] is cleared.",
+      "zh": "<color=#E0C480>随机获得【星象】直到填满槽位获得【阵图】，根据【阵图】</color>接引星辰坠落，对一定范围内的敌人造成伤害，随后清空【阵图】。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4829,
+      "section": "NormalText",
+      "rawKey": "throw_name_1424",
+      "en": "Astroforecast",
+      "zh": "占星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4830,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1424",
+      "en": "<color=#E0C480> Randomly gain [Astroaspects] </color> and summon 3 cards for protection. Cards can track enemies within a 7m radius automatically and deal 500 DMG for each card.",
+      "zh": "<color=#E0C480>随机获得【星象】</color>并召唤3张卡牌守护自身，卡牌会自动追踪7米范围内的敌人，每张卡牌可造成500点伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4849,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1106|roomchallenge_desc_3020_1106",
+      "en": "Weapons won't trigger $text in this area. The limited effect will be changed upon using Dash.",
+      "zh": "当前区域武器无法触发$text，使用冲刺技能后切换随机元素异常类型!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4854,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2065",
+      "en": "Fishing experts wandering in the Hyperborean area. Their skills in fishing are only matched by their ability to manipulate explosives.",
+      "zh": "游荡在极北之地的捕鱼专家，比捕鱼更擅长的是对爆炸物的操控。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4855,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2089",
+      "en": "An agile Snow monkey who possesses extremely keen ears and usually appears in groups.",
+      "zh": "为非作歹身手敏捷的雪地猕猴，喜欢成群出现。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4856,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2108",
+      "en": "A snow fox that lives in the polar region. It carries a Fire skeleton-made gun and has a nature of suspicion and carefulness.",
+      "zh": "生性多疑小心谨慎的极地雪狐，善用火焰长枪。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4857,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2109",
+      "en": "A snow fox that lives in the polar region. It carries a Lightning skeleton-made gun and has a nature of suspicion and carefulness.",
+      "zh": "生性多疑小心谨慎的极地雪狐，善用雷霆长枪。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4858,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2110",
+      "en": "A snow fox that lives in the polar region. It carries a Corrosive skeleton-made gun and has a nature of suspicion and carefulness.",
+      "zh": "生性多疑小心谨慎的极地雪狐，善用剧毒长枪。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4859,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2128",
+      "en": "The white bear, once guarded the Jokul peacefully, has become extremely ferocious after being corroded by the demonic aura.",
+      "zh": "原本守护雪山与世无争的白熊被妖气侵蚀后变得异常凶残。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4860,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2164",
+      "en": "The Elusive Stalkers are agile and always hide in the shadows, making them hard to track.",
+      "zh": "躲藏在阴影之中的幽冥猎手，身手敏捷神出鬼没。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4861,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2165",
+      "en": "The Thunderous Stalkers always use the power of thunder and lightning to ambush enemies in the dark. They are one of the most deadly creatures on the Hyperborean Jokul.",
+      "zh": "擅用雷电之力在暗处伏击敌人的雷鸣猎手，是终北雪山里最让人讨厌的存在之一。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4862,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2361",
+      "en": "The aborigine living on the Hyperborean Jokul. Although their behavior is rather predictable, they overwhelm rivals with their numbers and cannot be easily ignored.",
+      "zh": "终北雪山最常见的原住民，虽然行为单一，但是数量众多，不可大意。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4863,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2381",
+      "en": "The most troublesome combination on the Hyperborean Jokul. Even if one has fallen, the other can still fight relentlessly.",
+      "zh": "终北雪山里最让人头疼的组合，即使一方倒下了，另一方也能继续战斗。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4864,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2385",
+      "en": "A shorty troublemaker. Mutated yellow penguins always equip themselves with a strange weapon that can endlessly spray frozen air.",
+      "zh": "虽然身形矮小，但擅长制造麻烦。持有一把能持续喷发风霜寒气的怪异武器。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4865,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2401",
+      "en": "A mysterious aircraft that appears in the aurora. It can transmit stored energy to other monsters and provide them with a steady stream of life energy.",
+      "zh": "在极光中诞生的神秘飞行器，除了拥有强大的空中火力，还能给其他怪物输送源源不断的生命能量。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4866,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3164",
+      "en": "The enigmatic elites among Thunderous Stalkers. They can conjure identical mirror images to fight together.",
+      "zh": "雷鸣猎手中的精锐，能够制造镜像和本体一同战斗。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4867,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3382",
+      "en": "In addition to being brave in battle when at an advantage, the most troublesome aspect of the Elite Mandrill Cavalry is his tactics in retreat when the battle turns against him.",
+      "zh": "除了骁勇善战之外，精英魈骑兵最令人头疼之处是他以退为进的战术。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4868,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3924",
+      "en": "The Pole Monarch who perches on top of the Jokul can not only strafe with a variety of weapons transformed from the Demonic Aura, but can also quickly approach and slash its enemy with an ice sword. In combat, the Pole Monarch can take advantage of spiritual aura to enhance itself. All your firepower will be needed to achieve a quick victory.",
+      "zh": "盘踞在雪山之巅的极地妖王-熊霸，既能凝聚妖力幻化出各式枪械进行扫射轰击，也能迅速靠近敌人使用冰晶大剑挥砍。极地妖王在战斗中会不断吸食妖气强化自身，需要以极高的输出速战速决。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4881,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1001|roomchallenge_name_3001_1005|roomchallenge_name_3001_1024|roomchallenge_name_3001_1025|roomchallenge_name_3001_1027|roomchallenge_name_3001_1073|roomchallenge_name_3001_1074|roomchallenge_name_3001_1075|roomchallenge_name_3001_1087|roomchallenge_name_3001_1098|roomchallenge_name_3001_1122|roomchallenge_name_3001_1123|roomchallenge_name_3001_1127|roomchallenge_name_3020_1001|roomchallenge_name_3020_1005|roomchallenge_name_3020_1024|roomchallenge_name_3020_1025|roomchallenge_name_3020_1027|roomchallenge_name_3020_1073|roomchallenge_name_3020_1074|roomchallenge_name_3020_1075|roomchallenge_name_3020_1087|roomchallenge_name_3020_1098|roomchallenge_name_3008_1001|roomchallenge_name_3008_1005|roomchallenge_name_3008_1024|roomchallenge_name_3008_1025|roomchallenge_name_3008_1027|roomchallenge_name_3008_1087|roomchallenge_name_3001_1141|roomchallenge_name_3001_1140",
+      "en": "Demonic Aura Nirvana",
+      "zh": "妖气转生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4882,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1002|roomchallenge_name_3001_1006|roomchallenge_name_3001_1007|roomchallenge_name_3001_1016|roomchallenge_name_3001_1017|roomchallenge_name_3001_1018|roomchallenge_name_3001_1034|roomchallenge_name_3001_1035|roomchallenge_name_3001_1036|roomchallenge_name_3001_1037|roomchallenge_name_3001_1060|roomchallenge_name_3001_1063|roomchallenge_name_3001_1065|roomchallenge_name_3001_1067|roomchallenge_name_3001_1093|roomchallenge_name_3001_1095|roomchallenge_name_3020_1002|roomchallenge_name_3020_1006|roomchallenge_name_3020_1007|roomchallenge_name_3020_1016|roomchallenge_name_3020_1017|roomchallenge_name_3020_1018|roomchallenge_name_3020_1034|roomchallenge_name_3020_1035|roomchallenge_name_3020_1036|roomchallenge_name_3020_1037|roomchallenge_name_3020_1060|roomchallenge_name_3020_1063|roomchallenge_name_3020_1065|roomchallenge_name_3020_1067|roomchallenge_name_3020_1093|roomchallenge_name_3020_1095|roomchallenge_name_3008_1002|roomchallenge_name_3008_1006|roomchallenge_name_3008_1007|roomchallenge_name_3008_1016|roomchallenge_name_3008_1017|roomchallenge_name_3008_1018|roomchallenge_name_3008_1034|roomchallenge_name_3008_1035|roomchallenge_name_3008_1036|roomchallenge_name_3008_1037|roomchallenge_name_3008_1060|roomchallenge_name_3008_1063|roomchallenge_name_3008_1065|roomchallenge_name_3008_1067|roomchallenge_name_3001_1163",
+      "en": "Elite Guardian",
+      "zh": "精英坐镇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4883,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1003|roomchallenge_name_3001_1030|roomchallenge_name_3020_1003|roomchallenge_name_3020_1030|roomchallenge_name_3008_1003|roomchallenge_name_3008_1030",
+      "en": "Demonic Aura Possession",
+      "zh": "妖气附体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4884,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1004|roomchallenge_name_3001_1008|roomchallenge_name_3001_1009|roomchallenge_name_3001_1019|roomchallenge_name_3001_1026|roomchallenge_name_3001_1028|roomchallenge_name_3001_1029|roomchallenge_name_3001_1048|roomchallenge_name_3001_1049|roomchallenge_name_3001_1085|roomchallenge_name_3001_1097|roomchallenge_name_3001_1111|roomchallenge_name_3001_1139|roomchallenge_name_3020_1004|roomchallenge_name_3020_1008|roomchallenge_name_3020_1009|roomchallenge_name_3020_1019|roomchallenge_name_3020_1026|roomchallenge_name_3020_1028|roomchallenge_name_3020_1029|roomchallenge_name_3020_1048|roomchallenge_name_3020_1049|roomchallenge_name_3020_1085|roomchallenge_name_3020_1097|roomchallenge_name_3008_1004|roomchallenge_name_3008_1008|roomchallenge_name_3008_1009|roomchallenge_name_3008_1019|roomchallenge_name_3008_1026|roomchallenge_name_3008_1028|roomchallenge_name_3008_1029|roomchallenge_name_3008_1048|roomchallenge_name_3008_1049",
+      "en": "Demonic Aura Diffusion",
+      "zh": "妖气惊变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4885,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1010|roomchallenge_name_3001_1012|roomchallenge_name_3001_1020|roomchallenge_name_3001_1023|roomchallenge_name_3001_1031|roomchallenge_name_3001_1032|roomchallenge_name_3001_1033|roomchallenge_name_3020_1010|roomchallenge_name_3020_1012|roomchallenge_name_3020_1020|roomchallenge_name_3020_1023|roomchallenge_name_3020_1031|roomchallenge_name_3020_1032|roomchallenge_name_3020_1033|roomchallenge_name_3008_1010|roomchallenge_name_3008_1012|roomchallenge_name_3008_1020|roomchallenge_name_3008_1023|roomchallenge_name_3008_1032|roomchallenge_name_3008_1033|relic_name_5884|state_name_32404|suit_item_15317_2|seasonsuit_item_15233_2",
+      "en": "Rampage Time",
+      "zh": "争分夺秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4886,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1011|roomchallenge_name_3001_1038|roomchallenge_name_3001_1039|roomchallenge_name_3001_1040|roomchallenge_name_3001_1041|roomchallenge_name_3001_1042|roomchallenge_name_3001_1043|roomchallenge_name_3001_1044|roomchallenge_name_3001_1045|roomchallenge_name_3001_1046|roomchallenge_name_3001_1047|roomchallenge_name_3001_1061|roomchallenge_name_3001_1064|roomchallenge_name_3001_1066|roomchallenge_name_3001_1068|roomchallenge_name_3001_1094|roomchallenge_name_3001_1096|roomchallenge_name_3001_1112|roomchallenge_name_3001_1113|roomchallenge_name_3001_1114|roomchallenge_name_3001_1115|roomchallenge_name_3020_1011|roomchallenge_name_3020_1038|roomchallenge_name_3020_1039|roomchallenge_name_3020_1040|roomchallenge_name_3020_1041|roomchallenge_name_3020_1042|roomchallenge_name_3020_1043|roomchallenge_name_3020_1044|roomchallenge_name_3020_1045|roomchallenge_name_3020_1046|roomchallenge_name_3020_1047|roomchallenge_name_3020_1061|roomchallenge_name_3020_1064|roomchallenge_name_3020_1066|roomchallenge_name_3020_1068|roomchallenge_name_3020_1094|roomchallenge_name_3020_1096|roomchallenge_name_3008_1011|roomchallenge_name_3008_1038|roomchallenge_name_3008_1039|roomchallenge_name_3008_1040|roomchallenge_name_3008_1041|roomchallenge_name_3008_1042|roomchallenge_name_3008_1043|roomchallenge_name_3008_1044|roomchallenge_name_3008_1045|roomchallenge_name_3008_1046|roomchallenge_name_3008_1047|roomchallenge_name_3008_1061|roomchallenge_name_3008_1064|roomchallenge_name_3008_1066|roomchallenge_name_3008_1068|roomchallenge_name_3001_1143",
+      "en": "Elite Invasion",
+      "zh": "精英突入",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4887,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1013|roomchallenge_name_3001_1014|roomchallenge_name_3001_1059|roomchallenge_name_3020_1013|roomchallenge_name_3020_1014|roomchallenge_name_3020_1059|roomchallenge_name_3008_1013|roomchallenge_name_3008_1014|roomchallenge_name_3008_1059",
+      "en": "Protecting Seal",
+      "zh": "守护封印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4888,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1015|roomchallenge_name_3020_1015|roomchallenge_name_3008_1015",
+      "en": "Vital Strike",
+      "zh": "弱点打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4889,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1051|roomchallenge_name_3020_1051|roomchallenge_name_3008_1051",
+      "en": "Second Wind",
+      "zh": "延时退场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4890,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1053|roomchallenge_name_3001_1081|roomchallenge_name_3001_1125|roomchallenge_name_3020_1053|roomchallenge_name_3020_1081|roomchallenge_name_3008_1053",
+      "en": "Emergency Heal",
+      "zh": "战损修复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4891,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1054|roomchallenge_name_3001_1082|roomchallenge_name_3020_1054|roomchallenge_name_3020_1082|roomchallenge_name_3008_1054",
+      "en": "Glazed Barrier",
+      "zh": "琉璃屏障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4892,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1055|roomchallenge_name_3001_1092|roomchallenge_name_3020_1055|roomchallenge_name_3020_1092|roomchallenge_name_3008_1055",
+      "en": "Corrosion Backfire",
+      "zh": "腐蚀反噬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4893,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1056|roomchallenge_name_3001_1083|roomchallenge_name_3001_1126|roomchallenge_name_3020_1056|roomchallenge_name_3020_1083|roomchallenge_name_3008_1056",
+      "en": "Last Stand",
+      "zh": "愈战愈艰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4894,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1058|roomchallenge_name_3001_1071|roomchallenge_name_3001_1072|roomchallenge_name_3001_1107|roomchallenge_name_3001_1108|roomchallenge_name_3001_1109|phasechallenge_name_3020_1001|phasechallenge_name_3020_2001|roomchallenge_name_3020_1058|roomchallenge_name_3020_1071|roomchallenge_name_3020_1072|roomchallenge_name_3008_1058|roomchallenge_name_3008_1071|roomchallenge_name_3008_1072",
+      "en": "Dragon Treasure",
+      "zh": "钱龙秘藏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4895,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1062|roomchallenge_name_3020_1062|roomchallenge_name_3008_1062",
+      "en": "Living Statue",
+      "zh": "沉睡石像",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4896,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1076|roomchallenge_name_3001_1106|roomchallenge_name_3020_1076|roomchallenge_name_3020_1106",
+      "en": "Elemental Seal",
+      "zh": "元素失效",
+      "wrapFont": true
+    }
+  ]
+}

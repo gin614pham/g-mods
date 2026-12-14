@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p09",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 15611,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1760",
+      "en": "This Season, we introduce a new gameplay: Myriad Souls. Obtain Soul Pendants and Soul Jades, and combine them to create unique build effects. We also offer Season Rewards for you to claim.",
+      "zh": "本赛季我们引入了全新的玩法——妖魂万象。获取魂坠以施放独特技能，并在冒险中获取魂玉来丰富构筑。同时我们还提供了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15612,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1761",
+      "en": "Available only in Nightmare and Reincarnation Difficulty. The Soul Jade Merchant will appear during the adventure, selling various Soul Pendants and Soul Jades. Special challenges will also appear occasionally; defeat enemies empowered by special demon souls as soon as possible",
+      "zh": "仅在噩梦和轮回难度开放。魂玉商人将出现在冒险途中，出售各式各样的魂坠与魂玉。特殊挑战也不时出现，需尽快击败受特殊妖魂加持的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15613,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1762",
+      "en": "You will lose the selection opportunity after exiting",
+      "zh": "退出后将失去选择机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15614,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1763",
+      "en": "Magnet Progression",
+      "zh": "吸附进度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15615,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1764",
+      "en": "Click to view the Codex. Each Soul Pendant and Soul Jade has unique effects",
+      "zh": "点击后可查看图鉴，每个魂坠、魂玉均有独特的效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15616,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1765",
+      "en": "Inlay Soul Jade into selected slot, the original Soul Jade disappears",
+      "zh": "将魂玉镶嵌至选中槽位，原魂玉消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15617,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1766",
+      "en": "Use to select and obtain any Soul Jade. Soul Jade quality will gradually increase.\\nSpend <sprite name=icon_energy_S6> Soul Sand to accumulate uses",
+      "zh": "使用后可挑选并获得任意一个魂玉，且魂玉品质会逐渐提高。\\n消耗<sprite name=icon_energy_S6>魂砂可积攒使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15618,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1767",
+      "en": "Chance to unlock the slot when obtaining a Soul Jade",
+      "zh": "获得魂玉时，有概率解锁该槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15619,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1768",
+      "en": "Soul Jade Inlay",
+      "zh": "魂玉镶嵌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15620,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1769",
+      "en": "Unlock new slot:",
+      "zh": "解锁新槽位：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15621,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1770",
+      "en": "Soul Jade Select",
+      "zh": "魂玉装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15622,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1771",
+      "en": "Click a Soul Jade to lock it, its slot will not be selected",
+      "zh": "点击魂玉将其锁定，其槽位不会被选中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15623,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1772",
+      "en": "Locked Soul Jade:",
+      "zh": "已锁定魂玉：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15624,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1773",
+      "en": "New slot chance:",
+      "zh": "新槽位概率：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15625,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1774",
+      "en": "Select and Obtain 1 Soul Jade",
+      "zh": "选择并获得1个魂玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15626,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1775",
+      "en": "Magnet Loot (Hold)",
+      "zh": "吸附掉落物（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15627,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1776",
+      "en": "Reset Affix",
+      "zh": "重置词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15628,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1777",
+      "en": "Select 1 Affix to replace",
+      "zh": "选择1条词条替换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15629,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1778",
+      "en": "LU WU Shield",
+      "zh": "陆吾护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15630,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1779",
+      "en": "WIND GOD Tornado",
+      "zh": "风神龙卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15631,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1780",
+      "en": "GLUTTONY'S Devour",
+      "zh": "吞天之噬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15632,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1781",
+      "en": "Demon King Orb",
+      "zh": "妖王法球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15633,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1782",
+      "en": "Update Roadmap 2026",
+      "zh": "2026更新计划",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15634,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1783",
+      "en": "Myriad Souls",
+      "zh": "妖魂万象",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15635,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1784",
+      "en": "Season 8",
+      "zh": "第八赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15636,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1785",
+      "en": "Season 9",
+      "zh": "第九赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15637,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1786",
+      "en": "Update Roadmap 2024",
+      "zh": "2024更新计划",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15638,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1787",
+      "en": "Update Roadmap 2023",
+      "zh": "2023更新计划",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15639,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1788",
+      "en": "Update Roadmap 2022",
+      "zh": "2022更新计划",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15640,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1789",
+      "en": "Update Roadmap 2021",
+      "zh": "2021更新计划",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15641,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1790",
+      "en": "Fall 2020",
+      "zh": "2020年·秋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15642,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1791",
+      "en": "Spring 2021",
+      "zh": "2021年·春",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15643,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1792",
+      "en": "Summer 2021",
+      "zh": "2021年·夏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15644,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1793",
+      "en": "New Stage of Act 4",
+      "zh": "四幕新关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15645,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1794",
+      "en": "Soul Jade Select Pack",
+      "zh": "魂玉自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15646,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1795",
+      "en": "Increased Explosion Range for [Grenade Shot], guaranteed to trigger Elemental Effect, increase Movement Speed",
+      "zh": "技能【榴弹射击】的爆炸范围增大且必定触发元素异常，提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15647,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1796",
+      "en": "Non-weakspot parts gain DMG reduction, casting [Dive] will not reduce airborne duration",
+      "zh": "非弱点部位获得伤害减免，释放技能【俯冲】将不会减少在空中的时长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15648,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1797",
+      "en": "Increase cast frequency of [Leap Slash], non-weakspot parts gain DMG reduction",
+      "zh": "提高技能【跳劈】的释放频率，非弱点部位获得伤害减免",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15649,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1798",
+      "en": "Recommended Build:",
+      "zh": "推荐流派：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15650,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1799",
+      "en": "Add Tag Affixes",
+      "zh": "添加标记词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15651,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1800",
+      "en": "Available Affixes：",
+      "zh": "可抽取词条：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15652,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1801",
+      "en": "Custom List",
+      "zh": "自定义列表",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15653,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1802",
+      "en": "Add Affix Tag",
+      "zh": "添加词条标记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15654,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1803",
+      "en": "Select Preset Soul Pendant",
+      "zh": "选择预设魂坠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15655,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1804",
+      "en": "Soul Pendant Logbook",
+      "zh": "魂坠图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15656,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1805",
+      "en": "Visit Soul Pendant Merchant",
+      "zh": "访问魂坠商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15657,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1806",
+      "en": "Soul Pendant Inlay",
+      "zh": "魂坠镶嵌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15658,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1807",
+      "en": "Soul Pendant Panel",
+      "zh": "魂坠面板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15659,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1808",
+      "en": "Soul Pendant Affix",
+      "zh": "魂坠词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15660,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1809",
+      "en": "Soul Pendant DMG",
+      "zh": "魂坠伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15661,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1810",
+      "en": "Defeat the Boss to gain 1 chance to acquire or switch an Affix",
+      "zh": "击败首领后可增加1次获取或替换词条的机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15662,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1811",
+      "en": "When obtaining Soul Jade, multiple slots will be randomly drawn. Select one slot to Inlay Soul Jade",
+      "zh": "获得魂玉时，将随机抽取多个槽位。可从中选择一个槽位镶嵌入魂石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15663,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1812",
+      "en": "Bird Knight",
+      "zh": "飞鸟骑士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15664,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1813",
+      "en": "Non-weak points take reduced DMG. Restore full HP after switching forms",
+      "zh": "非弱点部位获得伤害减免，转换形态后回复全部生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15665,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1814",
+      "en": "Snow Bird",
+      "zh": "雪地飞鸟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15666,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1815",
+      "en": "Occasionally encounter Special Challenges when entering a new room. Defeat enemies empowered by soul power as soon as possible, proceed with caution",
+      "zh": "进入新房间时偶尔会遇到特殊挑战，需尽快击败受妖魂力量加持的敌人，务必小心应对。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15667,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1816",
+      "en": "Quantity:",
+      "zh": "数量：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15668,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1817",
+      "en": "New Soul Pendant",
+      "zh": "新魂坠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15669,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1818",
+      "en": "Projectiles:",
+      "zh": "弹道数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15670,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1819",
+      "en": "Soul Pendant Mark",
+      "zh": "魂坠标记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15671,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1820",
+      "en": "+Range:",
+      "zh": "增加范围：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15672,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1821",
+      "en": "Attack count:",
+      "zh": "攻击次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15673,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1822",
+      "en": "Occult Scrolls placed in this slot gain temporary Enhancement. Right-click an Occult Scroll to place it in or remove it from this slot",
+      "zh": "放入该槽位的秘卷获得临时强化。右键点击秘卷，可以放入/移出该槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15674,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1823",
+      "en": "HP: {0}\\nShield: {1}%\\nMovement Speed: {2}%\\nElemental Damage: {3}%\\nSkill DMG: {4}%\\nWeaponDMG: {5}%",
+      "zh": "生命值：{0}\\n护盾值：{1}%\\n移动速度：{2}%\\n元素伤害：{3}%\\n技能伤害：{4}%\\n武器伤害：{5}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15675,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1824",
+      "en": "Soul Seal Select",
+      "zh": "魂印装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15676,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1825",
+      "en": "Soul Seal List",
+      "zh": "魂印列表",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15677,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1826",
+      "en": "Soul Seal Details",
+      "zh": "魂印详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15678,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1827",
+      "en": "Select Soul Seals to gain unique effects in game",
+      "zh": "装配魂印，在游戏内获得独特效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15679,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1828",
+      "en": "Soul Jade Forging",
+      "zh": "魂玉锻造",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15680,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1829",
+      "en": "Forge",
+      "zh": "锻造",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15681,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1830",
+      "en": "Artisan Soul Seal",
+      "zh": "天工魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15682,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1831",
+      "en": "Lucky Points：",
+      "zh": "好运值：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15683,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1832",
+      "en": "Excess Lucky Points：",
+      "zh": "溢出好运值：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15684,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1833",
+      "en": "Come draw!",
+      "zh": "来抽奖！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15685,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1834",
+      "en": "New Soul Seal",
+      "zh": "新魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15686,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1835",
+      "en": "Take my sword!",
+      "zh": "看剑！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15687,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1836",
+      "en": "Get stronger!",
+      "zh": "变强！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15688,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1837",
+      "en": "Spin around!",
+      "zh": "转圈圈！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15689,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1838",
+      "en": "Select a Soul Jade and spend Soul Sand to upgrade its quality",
+      "zh": "选择一个魂玉，消耗魂砂使其品质提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15690,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1839",
+      "en": "Unlock Level not reached",
+      "zh": "未达到解锁等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15691,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1840",
+      "en": "Chain Blast",
+      "zh": "连爆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15692,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1841",
+      "en": "Chord",
+      "zh": "弦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15693,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1842",
+      "en": "Rhythm",
+      "zh": "律动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15694,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1843",
+      "en": "Cannon Ammo:",
+      "zh": "炮击弹药：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15695,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1844",
+      "en": "Deals 100% extra DMG to all enemies",
+      "zh": "对所有敌人造成100%的额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15696,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1845",
+      "en": "<sprite name=sck325>Cancel",
+      "zh": "<sprite name=sck325>中断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15697,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1846",
+      "en": "Sigil Art",
+      "zh": "符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15698,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1847",
+      "en": "Sigil Art Codex",
+      "zh": "符术图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15699,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1848",
+      "en": "Initial Sigil Art",
+      "zh": "初始符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15700,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1849",
+      "en": "Owned:",
+      "zh": "已持有：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15701,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1850",
+      "en": "Mythic",
+      "zh": "神话",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15702,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1851",
+      "en": "Cloud Script: Pick 1 of 3",
+      "zh": "云箓三选一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15703,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1852",
+      "en": "Cannot be Discarded in the Act Ready Room",
+      "zh": "一幕准备室内不可丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15704,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1853",
+      "en": "New Sigil Arts Unlocked:",
+      "zh": "新解锁符术数量：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15705,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1854",
+      "en": "Ping Function",
+      "zh": "标记功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15706,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1855",
+      "en": "Sigil Art Select",
+      "zh": "符术装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15707,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1856",
+      "en": "Auto-cast when Sigil Art CD ends",
+      "zh": "符术冷却结束后自动释放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15708,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1857",
+      "en": "Sigil Art Backpack",
+      "zh": "符术背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15709,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1858",
+      "en": "CD: {0}s",
+      "zh": "冷却时间：{0}秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15710,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1859",
+      "en": "Next time you take lethal DMG, HP is kept at 1",
+      "zh": "下一次受到致死伤害时，生命值维持在1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15711,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1860",
+      "en": "Life Guardian",
+      "zh": "生命守护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15712,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1861",
+      "en": "Mystic Stele Challenge",
+      "zh": "玄碑挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15713,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1862",
+      "en": "Progression :",
+      "zh": "进度：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15714,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1863",
+      "en": "Wonder Sigils",
+      "zh": "玄符造化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15715,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1864",
+      "en": "Each merchant has its own currency amount",
+      "zh": "每个商人的货币数量独立",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15716,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1865",
+      "en": "Sigil Art Shop",
+      "zh": "符术商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15717,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1866",
+      "en": "Extra Effect",
+      "zh": "额外效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15718,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1867",
+      "en": "Unlock <color=#B56EEA>Rare</color> quality:",
+      "zh": "解锁<color=#B56EEA>稀有</color>品质：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15719,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1868",
+      "en": "Select Initial Sigil Art",
+      "zh": "选择初始符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15720,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1869",
+      "en": "Unlimited",
+      "zh": "无限制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15721,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1870",
+      "en": "Defeat [Demonized Left Spearman] ×10 with Corrosion DMG",
+      "zh": "使用腐蚀伤害击败【魔化 左矛兵】×10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15722,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1871",
+      "en": "Failed to obtain achievement info, related Function Unavailable. Please try restarting the game or platform",
+      "zh": "成就信息获取失败，相关功能不可用。请尝试重启游戏或平台",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15723,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1872",
+      "en": "Clear this room without taking DMG",
+      "zh": "不受到伤害通过本房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15724,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1873",
+      "en": "Level Up to",
+      "zh": "等级提升至",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15725,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1874",
+      "en": "Achievement Name",
+      "zh": "成就名称",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15726,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1875",
+      "en": "Challenge Starting Soon",
+      "zh": "挑战即将开始",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15727,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1876",
+      "en": "Challenge General Mechanics",
+      "zh": "挑战通用机制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15728,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1877",
+      "en": "Challenge Unique Mechanics",
+      "zh": "挑战独特机制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15729,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1878",
+      "en": "This Occult Scroll cannot be placed in the Enhance slot",
+      "zh": "该秘卷无法放入强化槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15730,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1879",
+      "en": "New!!",
+      "zh": "新解锁！！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15731,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1880",
+      "en": "<sprite name=sck323>Selected",
+      "zh": "<sprite name=sck323>选中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15732,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1881",
+      "en": "<sprite name=sck324>Downgrade",
+      "zh": "<sprite name=sck324>降级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15733,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1882",
+      "en": "Each weapon's DMG Type is converted to Fire DMG",
+      "zh": "逐武器的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15734,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1883",
+      "en": "Fire Conversion",
+      "zh": "火焰转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15735,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1884",
+      "en": "During Quest:",
+      "zh": "任务期间：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15736,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1885",
+      "en": "Spiritual Blessing Name",
+      "zh": "灵佑名称",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15737,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1886",
+      "en": "<sprite name=sck323>Enhanced",
+      "zh": "<sprite name=sck323>强化描述",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15738,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1887",
+      "en": "<sprite name=sck324>Unenhanced",
+      "zh": "<sprite name=sck324>未强化描述",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15739,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1888",
+      "en": "Invincibility",
+      "zh": "无敌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15740,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1889",
+      "en": "Zhulong",
+      "zh": "烛龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15741,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1890",
+      "en": "Hurry to the floating island above!",
+      "zh": "快前往上空浮岛！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15742,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1891",
+      "en": "Go chase Zhulong!",
+      "zh": "快去追击烛龙！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15743,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1892",
+      "en": "Destroy the crystal pillars!",
+      "zh": "快破坏晶柱！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15744,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1893",
+      "en": "Attack the floating crystals!",
+      "zh": "快攻击漂浮晶石！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15745,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1894",
+      "en": "Monsters keep coming, go chase Zhulong!",
+      "zh": "怪物源源不绝，快追击烛龙！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15746,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1895",
+      "en": "Spectating <color=#ff9b00>Teammate Name</color>",
+      "zh": "观看<color=#ff9b00>队友名字</color>中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15747,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1896",
+      "en": "Spectate",
+      "zh": "观战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15748,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1897",
+      "en": "General Azure Wolf",
+      "zh": "苍狼将军",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15749,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1898",
+      "en": "Season 9 is now On!",
+      "zh": "第九赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15750,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1899",
+      "en": "Activated",
+      "zh": "已激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15751,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1900",
+      "en": "During Flight, 1 pair of <color=#BF9DFD>[Phantom Moon]</color> hovers in front; each <color=#BF9DFD>[Phantom Moon]</color> attacks once every 2s, firing 3 moonlight projectiles that deal 100 normal DMG",
+      "zh": "飞行期间，身前悬浮1对<color=#BF9DFD>【幻月】</color>，<color=#BF9DFD>【幻月】</color>每2秒攻击1次，各发射3个月光弹道，造成100点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15752,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1901",
+      "en": "Phantom Moon",
+      "zh": "幻月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15753,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1902",
+      "en": "During Flight, Loong projects 1 <color=#BF9DFD>[Moonshadow]</color> on the ground. The <color=#BF9DFD>[Moonshadow]</color> cannot be defeated, and 50% of the damage it takes is transferred to Loong. When Flight ends, Loong instantly appears at the <color=#BF9DFD>[Moonshadow]</color>'s location.",
+      "zh": "飞行期间，胧会在地面上投影出1个<color=#BF9DFD>【月影】</color>。<color=#BF9DFD>【月影】</color>不会被击败，其所受伤害的50%会传导至胧。飞行结束时，胧会立刻出现在<color=#BF9DFD>【月影】</color>处。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15754,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1903",
+      "en": "Moonshadow",
+      "zh": "月影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15755,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1904",
+      "en": "Scattered Radiance",
+      "zh": "散华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15756,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1905",
+      "en": "During Flight, when enemies are nearby, 2 <color=#BF9DFD>[Star Pivot]</color> are automatically generated every 3s. <color=#BF9DFD>[Star Pivot]</color> immediately pulls enemies within 4m, and when <color=#BF9DFD>[Star Toss]</color> hits this area, <color=#BF9DFD>[Star Pivot]</color> is activated and consumed, dealing 800 normal DMG to enemies within 8m.",
+      "zh": "飞行期间，附近存在敌人时，每隔3秒会自动生成2个<color=#BF9DFD>【星枢】</color>。<color=#BF9DFD>【星枢】</color>会立刻牵引4米范围内的敌人，并且<color=#BF9DFD>【掷星】</color>命中该范围时，<color=#BF9DFD>【星枢】</color>会被激发消耗，对8米范围内的敌人造成800点普通伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15757,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1906",
+      "en": "Star Pivot",
+      "zh": "星枢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15758,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1907",
+      "en": "Moon Radiance",
+      "zh": "月华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15759,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1908",
+      "en": "Flight",
+      "zh": "飞行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15760,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1909",
+      "en": "Gain 1 stack of <color=#7FE4D9>[Rhythm]</color> every 3s, up to 3 stacks. When casting <color=#7FE4D9>[Chord Strike]</color> and <color=#7FE4D9>[Ensemble]</color>, <color=#7FE4D9>[Rhythm]</color> is converted into <color=#7FE4D9>[Note Bubble]</color>",
+      "zh": "每3秒获得1层<color=#7FE4D9>【律动】</color>，最多3层。施放<color=#7FE4D9>【拨弦】</color>和<color=#7FE4D9>【共奏】</color>时，可将<color=#7FE4D9>【律动】</color>转化为<color=#7FE4D9>【音符泡】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15761,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1910",
+      "en": "<color=#7FE4D9>[Note Bubble]</color> has 4 durability. Hits from non-charged weapon shots deal 1 damage to it; fully charged weapon shots or <color=#7FE4D9>[Chord Strike]</color> hits deal 4 damage. When <color=#7FE4D9>[Note Bubble]</color>'s durability reaches 0, it triggers an Explosion and disappears, dealing 500 normal DMG to enemies within 4m",
+      "zh": "<color=#7FE4D9>【音符泡】</color>拥有4点耐久，非蓄力武器射击命中时对其造成1点伤害，满蓄力武器射击或<color=#7FE4D9>【拨弦】</color>命中时造成4点伤害。<color=#7FE4D9>【音符泡】</color>耐久为0时会触发爆炸并消失，触发爆炸时会对4米范围内的敌人造成500点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15762,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1911",
+      "en": "When a <color=#7FE4D9>[Note Bubble]</color> is popped by a Weapon, if you have <color=#7FE4D9>[Chord]</color>, consume 1 stack, deal 4 DMG to the nearest <color=#7FE4D9>[Note Bubble]</color>, and cause it to immediately trigger 1 Explosion (this Explosion can trigger this effect)",
+      "zh": "通过武器击破<color=#7FE4D9>【音符泡】</color>时，若拥有<color=#7FE4D9>【弦】</color>则消耗1层，同时对距其最近的1个<color=#7FE4D9>【音符泡】</color>造成4点伤害，并使其立即造成1次爆炸（该次爆炸可以触发此效果）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15763,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1912",
+      "en": "Obtained through <color=#7FE4D9>[Chord Strike]</color>, up to 12 stacks. While having <color=#7FE4D9>[Chord]</color>, +30% charge speed, and each completed charge level consumes 1 stack",
+      "zh": "通过<color=#7FE4D9>【拨弦】</color>获得，最多12层。拥有<color=#7FE4D9>【弦】</color>时，蓄力速度增加30%，每完成1级蓄力消耗1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15764,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1913",
+      "en": "Gain 1 stack of <color=#7FE4D9>[Chain Blast]</color> each time <color=#7FE4D9>[Note Bubble]</color> explodes, increasing its DMG by 0.5% (up to 900%). If <color=#7FE4D9>[Chain Blast]</color> gains no new stacks within 1.5s, it will continuously decay. Per 200 stacks of <color=#7FE4D9>[Chain Blast]</color>, <color=#7FE4D9>[Note Bubble]</color> Explosion Range is increased by 50% (up to 150%) and <color=#7FE4D9>[Chain Blast]</color> gain efficiency is increased by 100%",
+      "zh": "<color=#7FE4D9>【音符泡】</color>爆炸时获得1层<color=#7FE4D9>【连爆】</color>，使其基础伤害增加0.5%（最高900%），若<color=#7FE4D9>【连爆】</color>在1.5秒内无新增，则会持续衰减。<color=#7FE4D9>【连爆】</color>每有200层，<color=#7FE4D9>【音符泡】</color>爆炸范围增加50%（最高150%），<color=#7FE4D9>【连爆】</color>获取效率提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15765,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1914",
+      "en": "Note Bubble",
+      "zh": "音符泡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15766,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1915",
+      "en": "<sprite name=sck511>Next Page",
+      "zh": "<sprite name=sck511>下一页",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15767,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1916",
+      "en": "<sprite name=sck510>Previous Page",
+      "zh": "<sprite name=sck510>上一页",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15768,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1917",
+      "en": "Move Model",
+      "zh": "移动模型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15769,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1918",
+      "en": "Show Brief",
+      "zh": "显示简述",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15770,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1919",
+      "en": "· Phantom Moon",
+      "zh": "· 幻月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15771,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1920",
+      "en": "· Moonshadow",
+      "zh": "· 月影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15772,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1921",
+      "en": "· Scattered Radiance",
+      "zh": "· 散华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15773,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1922",
+      "en": "· Star Pivot",
+      "zh": "· 星枢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15774,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1923",
+      "en": "· Moon Radiance",
+      "zh": "· 月华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15775,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1924",
+      "en": "· Rhythm",
+      "zh": "· 律动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15776,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1925",
+      "en": "· Note Bubble",
+      "zh": "· 音符泡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15777,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1926",
+      "en": "· Chord",
+      "zh": "· 弦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15778,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1927",
+      "en": "· Chain Blast",
+      "zh": "· 连爆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15779,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1928",
+      "en": "Tap anywhere to close the interface",
+      "zh": "点击任意位置关闭界面",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15780,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1929",
+      "en": "This Occult Scroll cannot be Discarded",
+      "zh": "该秘卷无法丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15781,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1930",
+      "en": "Expand",
+      "zh": "展开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15782,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1931",
+      "en": "Sigil Art DMG",
+      "zh": "符术伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15783,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1932",
+      "en": "Total Monsters Killed:",
+      "zh": "击杀怪物总数:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15784,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1933",
+      "en": "<sprite name=sck102>Pin View",
+      "zh": "<sprite name=sck102>固定查看",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15785,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1934",
+      "en": "Initial Sigil Art cannot be Discarded",
+      "zh": "初始符术不可丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15786,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1935",
+      "en": "Consume Sigil Art",
+      "zh": "消耗符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15787,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1936",
+      "en": "<sprite name=sck323>Continue",
+      "zh": "<sprite name=sck323>继续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15788,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1937",
+      "en": "Select the room to enter",
+      "zh": "选择前往的房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15789,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1938",
+      "en": "Teammates Ready (0/3)",
+      "zh": "队友就绪（0/3）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15790,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1939",
+      "en": "All Ready (3/3)",
+      "zh": "全员就绪（3/3）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15791,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1940",
+      "en": "Teammates Ready (2/3)",
+      "zh": "队友就绪（2/3）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15792,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1941",
+      "en": "Teammates Ready (1/3)",
+      "zh": "队友就绪（1/3）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15793,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1942",
+      "en": "Wonder Sigils descend upon the world, carrying the power of the Dao. Folk legend holds that when this mystic essence settles onto paper, it becomes a sigil brimming with wonders of its own; and if you find a Cloud Script to pair with it, the two can give rise to extraordinary power. Drawn by this path, adventurers have set out to hunt for sigils. Yet many monsters have been nourished by the same essence, so their road is bound to be full of twists and turns...",
+      "zh": "玄符降世，道衍造化。大道玄力落于世间，传闻其落纸为符，具有种种妙处；若得以寻获云箓，两者搭配更可衍化出玄奇伟力。为求此道，少侠们纷纷踏上觅符之路。然而诸多怪物也得到玄力滋养，觅符之路注定波折频生……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15794,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1943",
+      "en": "Obtain various Sigil Arts and Cloud Scripts during your adventure, and combine them wisely to build different buffs. Meanwhile, players must take on Special enemies.",
+      "zh": "冒险途中可获得各类符术与云箓，通过合理搭配构筑不同的增益能力。与此同时，玩家需要挑战特殊的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15795,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1944",
+      "en": "Each Sigil Art has its own unique effect, and combining them can unlock all kinds of wonders.",
+      "zh": "每个符术都有其独特效果，彼此搭配更能激发出诸多玄妙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15796,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1945",
+      "en": "Cloud Scripts grant various effects to Sigil Arts. Pair them together, and the possibilities are endless.",
+      "zh": "可为符术提供诸多效果，两者搭配可以衍生出万般造化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15797,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1946",
+      "en": "Sigil Merchant",
+      "zh": "符术商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15798,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1947",
+      "en": "A new merchant—the Sigil Merchant—will appear during your adventure, offering various Sigil Arts and Cloud Scripts to help you grow quickly. Explore in-game to discover their exact effects",
+      "zh": "全新商人——符术商人将在冒险途中出现，提供各类符术、云箓，帮助玩家快速成长。具体效果请在局内探索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15799,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1948",
+      "en": "This Season, we introduce a new gameplay—Wonder Sigils. Obtain Sigil Arts to cast spells and gain buffs, and combine them with Cloud Scripts to create a unique build. We've also prepared some Season Rewards for you to claim",
+      "zh": "本赛季我们引入了全新的玩法——玄符造化。获取符术以施放法术、获取增益，并与云箓一同组成独一无二的构筑。同时我们还提供了一些赛季奖励以待少侠获取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15800,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1949",
+      "en": "Only available on Nightmare and Reincarnation Difficulty. The Sigil Merchant will appear during your adventure, selling a wide variety of Sigil Arts and Cloud Scripts. Special challenges also appear from time to time—defeat the Special enemies as quickly as possible",
+      "zh": "仅在噩梦和轮回难度开放。符术商人将出现在冒险途中，出售各式各样的符术与云箓。特殊挑战也不时出现，需尽快击败特殊敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15801,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1950",
+      "en": "Occasionally encounter Special challenges when entering a new room—defeat the Special enemies as quickly as possible, and proceed with caution",
+      "zh": "进入新房间时偶尔会遇到特殊挑战，需尽快击败特殊敌人，务必小心应对",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15802,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1951",
+      "en": "Season 9—Wonder Sigils. Each Season features its own unique gameplay, which bids players farewell when the Season ends.",
+      "zh": "第九赛季——玄符造化。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15803,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1952",
+      "en": "New Unlocks:",
+      "zh": "新解锁：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15804,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1953",
+      "en": "Cloud Script Choice Pack",
+      "zh": "云箓自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15805,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1954",
+      "en": "During Flight, every 5 shots fired grants 1 stack of <color=#BF9DFD>[Scattered Radiance]</color>. When firing, can consume 1 stack of <color=#BF9DFD>[Scattered Radiance]</color> to make that shot deal 80% Final DMG and fire 2 extra projectiles, and consumes 2% of primary Weapon reserve ammo (if insufficient, randomly consumes reserve ammo of other Ammo types)",
+      "zh": "飞行期间，每开火5次，获得1层<color=#BF9DFD>【散华】</color>。射击时可消耗1层<color=#BF9DFD>【散华】</color>，使当次射击造成80%最终伤害、额外发射2个弹道，并消耗2%的主武器备弹（不足时则随机消耗其他类型的弹药备弹）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15806,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1955",
+      "en": "During Flight, 1 pair of <color=#BF9DFD>[Phantom Moon]</color> hovers in front of you. Each <color=#BF9DFD>[Phantom Moon]</color> attacks once every 2 seconds, firing 2 moonlight projectiles each, dealing 200 normal DMG",
+      "zh": "飞行期间，身前悬浮1对<color=#BF9DFD>【幻月】</color>，<color=#BF9DFD>【幻月】</color>每2秒攻击1次，各发射2个月光弹道，造成200点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15807,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1956",
+      "en": "During Flight, Loong projects 1 [Moonshadow] onto the ground. <color=#E0C480>The [Moonshadow] cannot be defeated, and 50% of the damage it takes is transferred to Loong. When Flight ends, Loong instantly appears at the [Moonshadow]'s location</color>",
+      "zh": "飞行期间，胧会在地面上投影出1个【月影】。<color=#E0C480>【月影】不会被击败，其所受伤害的50%会传导至胧。飞行结束时，胧会立刻出现在【月影】处</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15808,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1957",
+      "en": "During Flight, when enemies are nearby, 2 [Star Pivots] are automatically generated every 3s. [Star Pivots] immediately <color=#E0C480>pull enemies within 4m, and when [Star Toss] hits this area, the [Star Pivot] is activated and consumed, dealing 800 normal DMG to enemies within 8m.</color>",
+      "zh": "飞行期间，附近存在敌人时，每隔3秒会自动生成2个【星枢】。【星枢】会立刻<color=#E0C480>牵引4米范围内的敌人，并且【掷星】命中该范围时，【星枢】会被激发消耗，对8米范围内的敌人造成800点普通伤害。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15809,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1958",
+      "en": "Chosen Note",
+      "zh": "择音定命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15810,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1959",
+      "en": "Initial Sigil Art cannot be Discarded and does not participate in Reset",
+      "zh": "初始符术不可丢弃，不参与重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15811,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1960",
+      "en": "Application Result",
+      "zh": "申请结果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15812,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1961",
+      "en": "No Sigil Art DMG data yet",
+      "zh": "暂无符术的伤害数据",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15813,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1962",
+      "en": "Gain 1 stack of [Chain Blast] when a [Note Bubble] explodes, <color=#E0C480>increasing its DMG by 0.5% (up to 900%)</color>; if no new [Chain Blast] stacks are gained within 1.5s, the stacks continuously decay. For every 200 stacks of [Chain Blast], <color=#E0C480>[Note Bubble] explosion range +50% (up to 150%), and the [Chain Blast] bonus effect is increased by 100%</color>",
+      "zh": "【音符泡】爆炸时获得1层【连爆】，使其<color=#E0C480>基础伤害增加0.5%（最高900%）</color>，若【连爆】在1.5秒内无新增，则会持续衰减。【连爆】每有200层，<color=#E0C480>【音符泡】爆炸范围增加50%（最高150%），【连爆】加成效果提高100%</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15814,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1963",
+      "en": "During Flight, <color=#E0C480>obtain 1 stack of [Scattered Radiance] for every 5 shots fired.</color> When firing, consume 1 stack of [Scattered Radiance] to make that shot <color=#E0C480>deal 80% Final DMG and fire 2 extra projectiles</color>, and consume 2% of the main Weapon's reserve ammo (if insufficient, randomly consume reserve ammo of other Ammo types instead)",
+      "zh": "飞行期间，<color=#E0C480>每开火5次，获得1层【散华】。</color>射击时可消耗1层【散华】，使当次射击<color=#E0C480>造成80%最终伤害、额外发射2个弹道</color>，并消耗2%的主武器备弹（不足时则随机消耗其他类型的弹药备弹）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15815,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1964",
+      "en": "<color=#E0C480>Restores 4 points per second</color>, <color=#E0C480>restores 3 points</color> per 15 Normal Ammo/5 Large Ammo/1 Special Ammo consumed, cap of 150 points",
+      "zh": "<color=#E0C480>每秒恢复4点</color>，每消耗15发标准弹/5发大号弹/1发特种弹时<color=#E0C480>恢复3点</color>，上限150点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15816,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1965",
+      "en": "During Flight, <color=#E0C480>Unlock [Moon Radiance], [Scattered Radiance], [Phantom Moon], [Moonshadow], and [Star Pivot]</color>",
+      "zh": "飞行期间，<color=#E0C480>解锁【月华】【散华】【幻月】【月影】【星枢】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15817,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1966",
+      "en": "When a [Note Bubble] is popped by a Weapon, <color=#E0C480>if you have [Chord], consume 1 stack, deal 4 DMG to the nearest [Note Bubble]</color>, and cause it to immediately trigger 1 Explosion (this Explosion can trigger this effect)",
+      "zh": "通过武器击破【音符泡】时，<color=#E0C480>若拥有【弦】则消耗1层，同时对距其最近的1个【音符泡】造成4点伤害</color>，并使其立即造成1次爆炸（该次爆炸可以触发此效果）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15818,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1967",
+      "en": "[Note Bubble] has 4 durability. <color=#E0C480>Hits from non-charged weapon shots deal 1 damage to it; fully charged weapon shots or [Chord Strike] hits deal 4 damage.</color> When [Note Bubble]'s durability reaches 0, it triggers an Explosion and disappears, dealing 500 normal DMG to enemies within 4m\\n",
+      "zh": "【音符泡】拥有4点耐久，<color=#E0C480>非蓄力武器射击命中时对其造成1点伤害，满蓄力武器射击或【拨弦】命中时造成4点伤害。</color>【音符泡】耐久为0时会触发爆炸并消失，触发爆炸时会对4米范围内的敌人造成500点普通伤害\\n",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15819,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1968",
+      "en": "Obtained via [Chord Strike], up to 12 stacks. While [Chord] is held, <color=#E0C480>charge speed +30%</color>, consuming 1 stack per charge level completed",
+      "zh": "通过【拨弦】获得，最多12层。拥有【弦】时，<color=#E0C480>蓄力速度增加30%</color>，每完成1级蓄力消耗1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15820,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1969",
+      "en": "Restores 4 points per second, restores 3 points per 15 Normal Ammo/5 Large Ammo/1 Special Ammo consumed, cap of 150 points",
+      "zh": "每秒恢复4点，每消耗15发标准弹/5发大号弹/1发特种弹时恢复3点，上限150点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15821,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1970",
+      "en": "During Flight, unlock <color=#BF9DFD>[Moon Radiance] [Scattered Radiance] [Phantom Moon] [Moonshadow] [Star Pivot]</color>",
+      "zh": "飞行期间，解锁<color=#BF9DFD>【月华】【散华】【幻月】【月影】【星枢】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15822,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1971",
+      "en": "Gain 1 stack of <color=#7FE4D9>[Chain Blast]</color> when a <color=#7FE4D9>[Note Bubble]</color> explodes, increasing its DMG by 0.5% (up to 900%); if no new <color=#7FE4D9>[Chain Blast]</color> stacks are gained within 1.5s, the stacks continuously decay. For every 200 stacks of <color=#7FE4D9>[Chain Blast]</color>, <color=#7FE4D9>[Note Bubble]</color> explosion range +50% (up to 150%), and the <color=#7FE4D9>[Chain Blast]</color> bonus effect is increased by 100%",
+      "zh": "<color=#7FE4D9>【音符泡】</color>爆炸时获得1层<color=#7FE4D9>【连爆】</color>，使其基础伤害增加0.5%（最高900%），若<color=#7FE4D9>【连爆】</color>在1.5秒内无新增，则会持续衰减。<color=#7FE4D9>【连爆】</color>每有200层，<color=#7FE4D9>【音符泡】</color>爆炸范围增加50%（最高150%），<color=#7FE4D9>【连爆】</color>加成效果提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15823,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1972",
+      "en": "Quests 20/40",
+      "zh": "任务20/40",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15824,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1973",
+      "en": "Season Level:",
+      "zh": "赛季等级:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15825,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1974",
+      "en": "Each Season Task completed grants 1 Season Experience. At 5 Experience, Season Level increases by 1 and unlocks the corresponding Season Reward",
+      "zh": "每完成1个赛季任务可获得1点赛季经验，满5点经验便能提升1个赛季等级，并解锁对应等级的赛季奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15826,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1975",
+      "en": "Cloud Script",
+      "zh": "云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15827,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1976",
+      "en": "For each Boss defeated, the Mystic Stele absorbs the Boss's residual demonic aura, <color=#DAC383>obtaining 1 Enhancement</color> in subsequent stages, up to \\n4 in total",
+      "zh": "每击败1位首领，玄碑便会吸取首领残留的妖气，在后续关卡中<color=#DAC383>获得1种强化</color>，最多拥有\\n4种",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15828,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1977",
+      "en": "Select and Obtain 1 Cloud Script",
+      "zh": "选择并获得1个云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15829,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1978",
+      "en": "1. Inscription quality unchanged after Reset\\n2. Red Inscriptions cannot be Reset before obtaining a Spiritual Blessing",
+      "zh": "1、重置后的刻印品质不变\\n2、未持有灵佑前无法重置红色刻印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15830,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1979",
+      "en": "Insert Sigil Arts with a total quality Level of 3 (Normal: 1; Rare: 2; Legendary: 3; Mythic: 4)",
+      "zh": "放入品质等级总和达到3的符术（普通：1；稀有：2；传说：3；神话：4）",
+      "wrapFont": true
+    }
+  ]
+}

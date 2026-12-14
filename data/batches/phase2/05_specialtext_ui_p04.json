@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p04",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 14511,
+      "section": "SpecialText",
+      "rawKey": "specialtext_660",
+      "en": "Players can select <color=yellow> additional occult scrolls </color> in the starting stage. <color=yellow> (Start from Anxi Desert)</color>.",
+      "zh": "在准备室<color=yellow>（除龙陵墓穴外）</color>可以选择额外的<color=yellow>秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14512,
+      "section": "SpecialText",
+      "rawKey": "specialtext_661",
+      "en": "The enemy will also randomly get corresponding <color=yellow> abilities of occult scrolls </color>.",
+      "zh": "敌人会随机获得相应<color=yellow>秘卷的能力</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14513,
+      "section": "SpecialText",
+      "rawKey": "specialtext_662",
+      "en": "Select Map",
+      "zh": "选择地图",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14514,
+      "section": "SpecialText",
+      "rawKey": "specialtext_663",
+      "en": "Li",
+      "zh": "璃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14515,
+      "section": "SpecialText",
+      "rawKey": "specialtext_664",
+      "en": "Xing Zhe",
+      "zh": "行者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14516,
+      "section": "SpecialText",
+      "rawKey": "specialtext_665",
+      "en": "Choose another hero's ascensions.",
+      "zh": "选择其他英雄的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14517,
+      "section": "SpecialText",
+      "rawKey": "specialtext_666",
+      "en": "Transcendent Arsenal",
+      "zh": "神兵宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14518,
+      "section": "SpecialText",
+      "rawKey": "specialtext_667",
+      "en": "Ascension Fusion",
+      "zh": "他山之石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14519,
+      "section": "SpecialText",
+      "rawKey": "specialtext_668",
+      "en": "Nona",
+      "zh": "小玖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14520,
+      "section": "SpecialText",
+      "rawKey": "specialtext_669",
+      "en": "Zi Xiao",
+      "zh": "紫鸮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14521,
+      "section": "SpecialText",
+      "rawKey": "specialtext_670",
+      "en": "Deal 800 DMG to nearby enemies within a 3.5m radius of the target.",
+      "zh": "对目标周围3.5米范围内的敌人造成800点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14522,
+      "section": "SpecialText",
+      "rawKey": "specialtext_671",
+      "en": "Deal 800 DMG twice to nearby enemies within a 3.5m radius of the target.",
+      "zh": "对目标周围3.5米范围内的敌人造成2次800点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14523,
+      "section": "SpecialText",
+      "rawKey": "specialtext_672",
+      "en": "Deal 800 DMG twice to nearby enemies within a 3.5m radius of the target, then deal 1600 DMG within 7m.",
+      "zh": "对目标周围3.5米范围内的敌人造成2次800点伤害，之后对7米范围内的敌人造成1600点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14524,
+      "section": "SpecialText",
+      "rawKey": "specialtext_673",
+      "en": "Deal 800 DMG twice to nearby enemies within a 3.5m radius of the target, then deal 1600 DMG within 7m. Finally deal 1000 DMG per second and reduce Movement Speed by 50%.",
+      "zh": "对目标周围3.5米范围内的敌人造成2次800点伤害，之后对7米范围内的敌人先造成1600点伤害。后续每秒造成1000点伤害并减少50%的移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14525,
+      "section": "SpecialText",
+      "rawKey": "specialtext_674",
+      "en": "Iron Wing fights alongside Nona. After Iron Wing is knocked down, there is a 12s revive time. If it is not successfully revived within the time, it requires 20s for reassembly. Iron Wing inherits the Skill DMG bonuses from Nona.",
+      "zh": "名为铁翼的木质机甲会伴随小玖战斗。铁翼倒地后有12秒救助时间，若未被成功救助，则需要花费20秒进行重新组装。铁翼的伤害会继承小玖技能伤害加成。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14526,
+      "section": "SpecialText",
+      "rawKey": "specialtext_675",
+      "en": "Use the 'Interrupt Charging' key (assigned to the middle mouse button by default) to switch Iron Wing between Strike Mode and Fire Mode. Strike Mode: Melee attacks. Fire Mode: Remain in place and shoot [Hardwood Missile] to perform ranged attacks.",
+      "zh": "可使用“打断蓄力”键（默认为鼠标中键）控制铁翼在冲击模式和火力模式间切换。冲击模式：近战攻击。火力模式：驻守原地，发射硬木飞弹进行远程攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14527,
+      "section": "SpecialText",
+      "rawKey": "specialtext_676",
+      "en": "+40 points for every Ascension obtained.",
+      "zh": "每提升1级觉醒，增加40点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14528,
+      "section": "SpecialText",
+      "rawKey": "specialtext_677",
+      "en": "Affect the DMG of Iron Wing - Strike Mode (DMG of Iron Wing - Fire Mode is equal to Nona's [Hardwood Missile]).",
+      "zh": "影响铁翼-冲击模式的伤害（铁翼-火力模式的伤害与小玖的硬木飞弹相同）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14529,
+      "section": "SpecialText",
+      "rawKey": "specialtext_678",
+      "en": "Inherit Movement Speed bonuses from Nona.",
+      "zh": "会继承小玖移动速度的加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14530,
+      "section": "SpecialText",
+      "rawKey": "specialtext_679",
+      "en": "Attack Power",
+      "zh": "攻击力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14531,
+      "section": "SpecialText",
+      "rawKey": "specialtext_680",
+      "en": "Movement Speed",
+      "zh": "移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14532,
+      "section": "SpecialText",
+      "rawKey": "specialtext_681",
+      "en": "Iron Wing",
+      "zh": "铁翼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14533,
+      "section": "SpecialText",
+      "rawKey": "specialtext_682",
+      "en": "Backup Weapon",
+      "zh": "备用武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14534,
+      "section": "SpecialText",
+      "rawKey": "specialtext_683",
+      "en": "[Astrohouse] Quality",
+      "zh": "阵图品质",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14535,
+      "section": "SpecialText",
+      "rawKey": "specialtext_684",
+      "en": "Upgrade Times :",
+      "zh": "升级次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14536,
+      "section": "SpecialText",
+      "rawKey": "specialtext_685",
+      "en": "Reset Times :",
+      "zh": "重置次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14537,
+      "section": "SpecialText",
+      "rawKey": "specialtext_686",
+      "en": "[Astroaspects] drawing probability",
+      "zh": "【星象】抽取概率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14538,
+      "section": "SpecialText",
+      "rawKey": "specialtext_687",
+      "en": "Upgrade Strategy:",
+      "zh": "升级策略：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14539,
+      "section": "SpecialText",
+      "rawKey": "specialtext_688",
+      "en": "Normal Least",
+      "zh": "普通最低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14540,
+      "section": "SpecialText",
+      "rawKey": "specialtext_689",
+      "en": "Rare Most",
+      "zh": "稀有最高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14541,
+      "section": "SpecialText",
+      "rawKey": "specialtext_690",
+      "en": "Legendary Most",
+      "zh": "传说最高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14542,
+      "section": "SpecialText",
+      "rawKey": "specialtext_691",
+      "en": "Effect occurence chance:",
+      "zh": "当前概率：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14543,
+      "section": "SpecialText",
+      "rawKey": "specialtext_692",
+      "en": "Effect occurence chance depends on the number of owned occult scrolls.",
+      "zh": "概率会随着秘卷数量的变化而改变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14544,
+      "section": "SpecialText",
+      "rawKey": "specialtext_693",
+      "en": "Select All",
+      "zh": "全 选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14545,
+      "section": "SpecialText",
+      "rawKey": "specialtext_694",
+      "en": "Base Probability:",
+      "zh": "基础概率：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14546,
+      "section": "SpecialText",
+      "rawKey": "specialtext_695",
+      "en": "Assembling",
+      "zh": "组装中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14547,
+      "section": "SpecialText",
+      "rawKey": "specialtext_696",
+      "en": "Arsenal guard",
+      "zh": "宝库卫士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14548,
+      "section": "SpecialText",
+      "rawKey": "specialtext_697",
+      "en": "The arsenal guard protect the arsenal of mighty weapons all the year round. You can hand over your weapon to them for next use with no worries.",
+      "zh": "宝库卫士常年守护着神兵宝库。你可以放心地将武器交给他们，以便下次使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14549,
+      "section": "SpecialText",
+      "rawKey": "specialtext_698",
+      "en": "[Artisan and Magician]",
+      "zh": "【神谋巧匠】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14550,
+      "section": "SpecialText",
+      "rawKey": "specialtext_699",
+      "en": "[Artisan and Magician] Exclusive Weapon",
+      "zh": "【神谋巧匠】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14551,
+      "section": "SpecialText",
+      "rawKey": "specialtext_700",
+      "en": "Astroaspects",
+      "zh": "星象",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14552,
+      "section": "SpecialText",
+      "rawKey": "specialtext_701",
+      "en": "Obtain [Astroaspects] randomly according to initial chance and quality of occult scrolls，<color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Cursed</color>occult scrolls correspond to<color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Wild</color> [Astroaspects]. <color=#CC000A>[Wild Astroaspects]</color>are regarded as any kind of [Astroaspect], <color=#CC000A>[Wild Astrohouse]</color>is regarded as a<color=#E4A747>[Legendary Astrohouse]</color>.",
+      "zh": "根据初始概率和背包秘卷品质随机获得【星象】，<color=#6BDCDC>普通</color>/<color=#B56EEA>稀有</color>/<color=#E4A747>传说</color>/<color=#CC000A>诅咒</color>秘卷分别对应<color=#6BDCDC>普通</color>/<color=#B56EEA>稀有</color>/<color=#E4A747>传说</color>/<color=#CC000A>幻变</color>星象。<color=#CC000A>【幻变星象】</color>可视为其他任意1种【星象】，<color=#CC000A>【幻变阵图】</color>视为<color=#E4A747>【传说阵图】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14553,
+      "section": "SpecialText",
+      "rawKey": "specialtext_702",
+      "en": "[Astrohouse]",
+      "zh": "阵图",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14554,
+      "section": "SpecialText",
+      "rawKey": "specialtext_703",
+      "en": "forms by filling slots with [Astroaspects]. if [Astroaspects] are same, they form a <color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color> [Astrohouse]；If [Astroaspects] are different, they form an <color=#9496AD>[Impure Astrohouse]</color>.",
+      "zh": "槽位填满【星象】时会构成【阵图】。如果【星象】一致，可分为<color=#6BDCDC>普通</color>/<color=#B56EEA>稀有</color>/<color=#E4A747>传说</color>阵图；若【星象】不一致时，则构成<color=#9496AD>斑驳阵图</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14555,
+      "section": "SpecialText",
+      "rawKey": "specialtext_704",
+      "en": "Cards Holding Capacity",
+      "zh": "卡牌持有上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14556,
+      "section": "SpecialText",
+      "rawKey": "specialtext_705",
+      "en": "Duration of reserve cards",
+      "zh": "备用卡牌持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14557,
+      "section": "SpecialText",
+      "rawKey": "specialtext_706",
+      "en": "30s",
+      "zh": "30秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14558,
+      "section": "SpecialText",
+      "rawKey": "specialtext_707",
+      "en": "Astroforecast",
+      "zh": "占星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14559,
+      "section": "SpecialText",
+      "rawKey": "specialtext_708",
+      "en": "Reincarnation LEVEL 9",
+      "zh": "轮回第九层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14560,
+      "section": "SpecialText",
+      "rawKey": "specialtext_709",
+      "en": "DMG Type",
+      "zh": "伤害类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14561,
+      "section": "SpecialText",
+      "rawKey": "specialtext_710",
+      "en": "Battle Skill",
+      "zh": "战斗技巧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14562,
+      "section": "SpecialText",
+      "rawKey": "specialtext_711",
+      "en": "Elemental Effect",
+      "zh": "元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14563,
+      "section": "SpecialText",
+      "rawKey": "specialtext_712",
+      "en": "Basic Property",
+      "zh": "基础属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14564,
+      "section": "SpecialText",
+      "rawKey": "specialtext_713",
+      "en": "Monsters Weak Spot",
+      "zh": "怪物特性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14565,
+      "section": "SpecialText",
+      "rawKey": "specialtext_714",
+      "en": "Adventure Handbook",
+      "zh": "冒险手册",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14566,
+      "section": "SpecialText",
+      "rawKey": "specialtext_715",
+      "en": "Withdraw",
+      "zh": "取出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14567,
+      "section": "SpecialText",
+      "rawKey": "specialtext_716",
+      "en": "Store",
+      "zh": "商店",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14568,
+      "section": "SpecialText",
+      "rawKey": "specialtext_717",
+      "en": "Exchange",
+      "zh": "交换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14569,
+      "section": "SpecialText",
+      "rawKey": "specialtext_718",
+      "en": "Task success :",
+      "zh": "任务成功：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14570,
+      "section": "SpecialText",
+      "rawKey": "specialtext_719",
+      "en": "Task failure :",
+      "zh": "任务失败：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14571,
+      "section": "SpecialText",
+      "rawKey": "specialtext_720",
+      "en": "Longling Tomb",
+      "zh": "龙陵墓穴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14572,
+      "section": "SpecialText",
+      "rawKey": "specialtext_721",
+      "en": "Anxi Desert",
+      "zh": "安西大漠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14573,
+      "section": "SpecialText",
+      "rawKey": "specialtext_722",
+      "en": "Duo Fjord",
+      "zh": "山海双屿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14574,
+      "section": "SpecialText",
+      "rawKey": "specialtext_723",
+      "en": "Hyperborean Jokul",
+      "zh": "终北雪山",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14575,
+      "section": "SpecialText",
+      "rawKey": "specialtext_724",
+      "en": "Training Master",
+      "zh": "训练大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14576,
+      "section": "SpecialText",
+      "rawKey": "specialtext_725",
+      "en": "Horned Beetle",
+      "zh": "魔化独角金龟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14577,
+      "section": "SpecialText",
+      "rawKey": "specialtext_726",
+      "en": "Grenadier",
+      "zh": "魔化投雷散兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14578,
+      "section": "SpecialText",
+      "rawKey": "specialtext_727",
+      "en": "Foot Soldier",
+      "zh": "魔化徒甲兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14579,
+      "section": "SpecialText",
+      "rawKey": "specialtext_728",
+      "en": "Spearman",
+      "zh": "魔化右矛兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14580,
+      "section": "SpecialText",
+      "rawKey": "specialtext_729",
+      "en": "Crossbowman",
+      "zh": "魔化左弩兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14581,
+      "section": "SpecialText",
+      "rawKey": "specialtext_730",
+      "en": "Shielded Crossbowman",
+      "zh": "魔化徒盾弩兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14582,
+      "section": "SpecialText",
+      "rawKey": "specialtext_731",
+      "en": "Horsehead",
+      "zh": "魔化马头锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14583,
+      "section": "SpecialText",
+      "rawKey": "specialtext_732",
+      "en": "Heavy Crossbowman",
+      "zh": "魔化重弩锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14584,
+      "section": "SpecialText",
+      "rawKey": "specialtext_733",
+      "en": "Longbowman",
+      "zh": "魔化长弩锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14585,
+      "section": "SpecialText",
+      "rawKey": "specialtext_734",
+      "en": "Bomber",
+      "zh": "魔化硝石勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14586,
+      "section": "SpecialText",
+      "rawKey": "specialtext_735",
+      "en": "Spear-Thrower",
+      "zh": "魔化投戟兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14587,
+      "section": "SpecialText",
+      "rawKey": "specialtext_736",
+      "en": "LU WU",
+      "zh": "陆吾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14588,
+      "section": "SpecialText",
+      "rawKey": "specialtext_737",
+      "en": "GOLEM",
+      "zh": "连城",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14589,
+      "section": "SpecialText",
+      "rawKey": "specialtext_738",
+      "en": "Desert Boar",
+      "zh": "大漠幼豚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14590,
+      "section": "SpecialText",
+      "rawKey": "specialtext_739",
+      "en": "Desert Coyote",
+      "zh": "大漠土狼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14591,
+      "section": "SpecialText",
+      "rawKey": "specialtext_740",
+      "en": "Desert Worm",
+      "zh": "大漠沙虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14592,
+      "section": "SpecialText",
+      "rawKey": "specialtext_741",
+      "en": "Lightning Swordsman",
+      "zh": "流寇电刀手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14593,
+      "section": "SpecialText",
+      "rawKey": "specialtext_742",
+      "en": "Dark-faced Bandit",
+      "zh": "黑面流寇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14594,
+      "section": "SpecialText",
+      "rawKey": "specialtext_743",
+      "en": "Rogue Villain",
+      "zh": "流寇恶徒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14595,
+      "section": "SpecialText",
+      "rawKey": "specialtext_744",
+      "en": "Rogue Henchman",
+      "zh": "流寇帮凶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14596,
+      "section": "SpecialText",
+      "rawKey": "specialtext_745",
+      "en": "Rogue Arsonist",
+      "zh": "流寇纵火者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14597,
+      "section": "SpecialText",
+      "rawKey": "specialtext_746",
+      "en": "Bandit Gunner",
+      "zh": "马贼枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14598,
+      "section": "SpecialText",
+      "rawKey": "specialtext_747",
+      "en": "Bandit Hermit",
+      "zh": "马贼隐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14599,
+      "section": "SpecialText",
+      "rawKey": "specialtext_748",
+      "en": "Bandit Tactician",
+      "zh": "马贼军师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14600,
+      "section": "SpecialText",
+      "rawKey": "specialtext_749",
+      "en": "Bandit Retainer",
+      "zh": "马贼门客",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14601,
+      "section": "SpecialText",
+      "rawKey": "specialtext_750",
+      "en": "Fire Lizard",
+      "zh": "烈焰沙蜥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14602,
+      "section": "SpecialText",
+      "rawKey": "specialtext_751",
+      "en": "WIND GOD",
+      "zh": "风神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14603,
+      "section": "SpecialText",
+      "rawKey": "specialtext_752",
+      "en": "ICHTHYOSAURUS OFFSPRING",
+      "zh": "鱼龙后裔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14604,
+      "section": "SpecialText",
+      "rawKey": "specialtext_753",
+      "en": "Catfish Warrior",
+      "zh": "鲶人武士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14605,
+      "section": "SpecialText",
+      "rawKey": "specialtext_754",
+      "en": "Catfish Gunner",
+      "zh": "鲶人枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14606,
+      "section": "SpecialText",
+      "rawKey": "specialtext_755",
+      "en": "Catfish Grunt",
+      "zh": "鲶人蚌兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14607,
+      "section": "SpecialText",
+      "rawKey": "specialtext_756",
+      "en": "Lantern Spirit",
+      "zh": "灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14608,
+      "section": "SpecialText",
+      "rawKey": "specialtext_757",
+      "en": "White Shark",
+      "zh": "白鲛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14609,
+      "section": "SpecialText",
+      "rawKey": "specialtext_758",
+      "en": "Octopus",
+      "zh": "八腕目",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14610,
+      "section": "SpecialText",
+      "rawKey": "specialtext_759",
+      "en": "Arrogant Lobster",
+      "zh": "敖龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14611,
+      "section": "SpecialText",
+      "rawKey": "specialtext_760",
+      "en": "Yaksha of the Seas",
+      "zh": "巡海夜叉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14612,
+      "section": "SpecialText",
+      "rawKey": "specialtext_761",
+      "en": "Catfish Man",
+      "zh": "奔波儿灞",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14613,
+      "section": "SpecialText",
+      "rawKey": "specialtext_762",
+      "en": "Kappa",
+      "zh": "河童",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14614,
+      "section": "SpecialText",
+      "rawKey": "specialtext_763",
+      "en": "Corrupt Monk",
+      "zh": "虚妄僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14615,
+      "section": "SpecialText",
+      "rawKey": "specialtext_764",
+      "en": "Nihilation Monk",
+      "zh": "虚无僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14616,
+      "section": "SpecialText",
+      "rawKey": "specialtext_765",
+      "en": "Umbrella Spirit",
+      "zh": "伞妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14617,
+      "section": "SpecialText",
+      "rawKey": "specialtext_766",
+      "en": "Fiddler Crab",
+      "zh": "招潮蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14618,
+      "section": "SpecialText",
+      "rawKey": "specialtext_767",
+      "en": "YORUHIME-MARU",
+      "zh": "夜姬丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14619,
+      "section": "SpecialText",
+      "rawKey": "specialtext_768",
+      "en": "ABYSSAL SERPENT",
+      "zh": "虬蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14620,
+      "section": "SpecialText",
+      "rawKey": "specialtext_769",
+      "en": "Mission from Above",
+      "zh": "天降大任",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14621,
+      "section": "SpecialText",
+      "rawKey": "specialtext_770",
+      "en": "Claim 1 mission at a time, up to 3 missions simultaneously. Vault and boss stages do not count in mission progress",
+      "zh": "每次可领取1个任务，最多同时执行3个任务。藏宝室与首领关卡不计任务进度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14622,
+      "section": "SpecialText",
+      "rawKey": "specialtext_771",
+      "en": "Increase movement speed",
+      "zh": "提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14623,
+      "section": "SpecialText",
+      "rawKey": "specialtext_772",
+      "en": "Increase the frequency of [Dash Strike], increase movement speed",
+      "zh": "提高技能【冲刺斩击】的释放频率，提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14624,
+      "section": "SpecialText",
+      "rawKey": "specialtext_773",
+      "en": "Increase shooting accuracy",
+      "zh": "提高射击精度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14625,
+      "section": "SpecialText",
+      "rawKey": "specialtext_774",
+      "en": "Increase shooting accuracy, reduce shield recovery interval time",
+      "zh": "提高射击精度，减少护盾回复间隔时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14626,
+      "section": "SpecialText",
+      "rawKey": "specialtext_775",
+      "en": "Increase the bullet speed",
+      "zh": "提高子弹飞行速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14627,
+      "section": "SpecialText",
+      "rawKey": "specialtext_776",
+      "en": "Post-Grenade Explosion: Spawns 3 Additional Grenades at Random in Explosion Range",
+      "zh": "投掷的手雷爆炸后会在爆炸范围内的随机位置额外生成3个新的手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14628,
+      "section": "SpecialText",
+      "rawKey": "specialtext_777",
+      "en": "When the player hits a shield, the DMG will bounce back",
+      "zh": "玩家命中盾牌时会受到一次反击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14629,
+      "section": "SpecialText",
+      "rawKey": "specialtext_778",
+      "en": "Shield can block all DMG",
+      "zh": "盾牌能抵挡所有伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14630,
+      "section": "SpecialText",
+      "rawKey": "specialtext_779",
+      "en": "Upon defeat, bombs will move toward players",
+      "zh": "被击败时，炸弹会朝玩家的方向移动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14631,
+      "section": "SpecialText",
+      "rawKey": "specialtext_780",
+      "en": "+2 throwing spears",
+      "zh": "投掷手戟数量+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14632,
+      "section": "SpecialText",
+      "rawKey": "specialtext_781",
+      "en": "Continuously summon Bombers in battle, gain DMG reduction while shield recharging",
+      "zh": "战斗中将持续召唤硝石勇士，护盾回复期间获得伤害减免；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14633,
+      "section": "SpecialText",
+      "rawKey": "specialtext_782",
+      "en": "Reduce laser aiming time, increase the number of flying stones, and their HP",
+      "zh": "减少激光的瞄准时间，增加飞石数量和生命值；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14634,
+      "section": "SpecialText",
+      "rawKey": "specialtext_783",
+      "en": "Increase movement speed, attacks trigger elemental effect",
+      "zh": "提高移动速度，攻击必定触发元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14635,
+      "section": "SpecialText",
+      "rawKey": "specialtext_784",
+      "en": "Attack frequency substantially increased",
+      "zh": "大幅提高攻击频率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14636,
+      "section": "SpecialText",
+      "rawKey": "specialtext_785",
+      "en": "Increase the number of consecutive shots and attack all targets in front",
+      "zh": "增加连射次数，并攻击面前的所有目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14637,
+      "section": "SpecialText",
+      "rawKey": "specialtext_786",
+      "en": "Increase attack speed",
+      "zh": "提高攻击速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14638,
+      "section": "SpecialText",
+      "rawKey": "specialtext_787",
+      "en": "Increase the frequency of the skill [Dash Bite]",
+      "zh": "提高技能【突进撕咬】的释放频率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14639,
+      "section": "SpecialText",
+      "rawKey": "specialtext_788",
+      "en": "Substantially reduce charging time",
+      "zh": "大幅减少蓄力时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14640,
+      "section": "SpecialText",
+      "rawKey": "specialtext_789",
+      "en": "Gain DMG reduction, greatly extending flamethrowing duration",
+      "zh": "获得伤害减免，喷火时间大幅延长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14641,
+      "section": "SpecialText",
+      "rawKey": "specialtext_790",
+      "en": "Can do Minor Steering during charge",
+      "zh": "冲撞过程中可小幅度转向",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14642,
+      "section": "SpecialText",
+      "rawKey": "specialtext_791",
+      "en": "Attacks inflict slowing effect",
+      "zh": "攻击附带减速效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14643,
+      "section": "SpecialText",
+      "rawKey": "specialtext_792",
+      "en": "Increase movement speed, remain invisible with shield, reduce shield recovery interval time",
+      "zh": "提高移动速度，拥有护盾时将保持隐身状态，并减少护盾回复间隔时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14644,
+      "section": "SpecialText",
+      "rawKey": "specialtext_793",
+      "en": "+2 fireball projectile count, increase the evasion ability",
+      "zh": "投掷火球数量+2，提高躲闪能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14645,
+      "section": "SpecialText",
+      "rawKey": "specialtext_794",
+      "en": "Increase the turning rate during jetting, enlarge the DMG radius of the skill [Fish Leap], and make the corrosion ball indestructible",
+      "zh": "提高喷射时的转向速率，增大技能【鱼跃】的伤害范围，毒球无法被击破；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14646,
+      "section": "SpecialText",
+      "rawKey": "specialtext_795",
+      "en": "Transforms into a storm more frequently.",
+      "zh": "会更加频繁的化身风暴；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14647,
+      "section": "SpecialText",
+      "rawKey": "specialtext_796",
+      "en": "Promote to Pyro Lantern Spirit",
+      "zh": "进阶为炎爆灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14648,
+      "section": "SpecialText",
+      "rawKey": "specialtext_797",
+      "en": "Increase the frequency of the skill [Jump Chop], attacks will 100% inflict elemental effect, immune to all DMG during roll",
+      "zh": "提高技能【跳劈】的释放频率，攻击必定触发元素异常，翻滚时免疫伤害和控制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14649,
+      "section": "SpecialText",
+      "rawKey": "specialtext_798",
+      "en": "Increase firing accuracy and consecutive shots count, attack all targets up-front",
+      "zh": "提高射击精度，增加连射次数，并攻击面前的所有目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14650,
+      "section": "SpecialText",
+      "rawKey": "specialtext_799",
+      "en": "Summon Pyro Lantern Spirits, +3 summon count",
+      "zh": "召唤炎爆灯笼鬼，且召唤数量+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14651,
+      "section": "SpecialText",
+      "rawKey": "specialtext_800",
+      "en": "Increase the consecutive shots count, frequency and speed",
+      "zh": "增加火炮的连射次数、频率和飞行速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14652,
+      "section": "SpecialText",
+      "rawKey": "specialtext_801",
+      "en": "Gain DMG reduction while in the air",
+      "zh": "在空中时获得伤害减免",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14653,
+      "section": "SpecialText",
+      "rawKey": "specialtext_802",
+      "en": "Increase skill release frequency",
+      "zh": "提高技能释放频率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14654,
+      "section": "SpecialText",
+      "rawKey": "specialtext_803",
+      "en": "Gain DMG reduction on non-weak points",
+      "zh": "非弱点部位获得伤害减免",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14655,
+      "section": "SpecialText",
+      "rawKey": "specialtext_804",
+      "en": "Increase attack frequency, +2 projectiles of launched water ball",
+      "zh": "攻击频率加快，发射的水球数量+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14656,
+      "section": "SpecialText",
+      "rawKey": "specialtext_805",
+      "en": "Gain DMG reduction when receiving non-corrosion DMG, +2 shockwave count, increase movement speed",
+      "zh": "受到非腐蚀伤害时获得伤害减免，冲击波数量+2，提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14657,
+      "section": "SpecialText",
+      "rawKey": "specialtext_806",
+      "en": "Gain DMG reduction on receiving non-fire DMG, increase movement speed",
+      "zh": "受到非火焰伤害时获得伤害减免，提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14658,
+      "section": "SpecialText",
+      "rawKey": "specialtext_807",
+      "en": "Random hit point for the [Heavenly Artillery], greatly increase Octopus count",
+      "zh": "技能【天降炮火】全程随机选取落点，大幅增加八腕目数量；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14659,
+      "section": "SpecialText",
+      "rawKey": "specialtext_808",
+      "en": "Increase the Frequency of [Triple Water Cannon] and [Sweep], the attacks become more agile",
+      "zh": "提高技能【三连发水炮】、【横扫】的释放频率，攻击动作更加敏捷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14660,
+      "section": "SpecialText",
+      "rawKey": "specialtext_809",
+      "en": "Increase frequency of [Charge], recover to max HP after transformation, and obtain 5s DMG reduction",
+      "zh": "提高技能【冲锋】的释放频率，转换形态后回复全部生命值，并获得伤害减免持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14661,
+      "section": "SpecialText",
+      "rawKey": "specialtext_810",
+      "en": "Attacks Inflict slowing effect, increase movement speed",
+      "zh": "攻击附带减速效果，提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14662,
+      "section": "SpecialText",
+      "rawKey": "specialtext_811",
+      "en": "Non-weak points obtain DMG reduction, increase movement speed",
+      "zh": "非弱点部位获得伤害减免，提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14663,
+      "section": "SpecialText",
+      "rawKey": "specialtext_812",
+      "en": "Increase the frequency of skill [Charge]",
+      "zh": "提高技能【冲锋】的释放频率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14664,
+      "section": "SpecialText",
+      "rawKey": "specialtext_813",
+      "en": "While healing enemies, split DMG taken with the healing enemies",
+      "zh": "治疗怪物的同时，会将自身受到的伤害平摊给正在接受治疗的怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14665,
+      "section": "SpecialText",
+      "rawKey": "specialtext_814",
+      "en": "Shorten bomb detonation time and inflict 1s of slowing effect",
+      "zh": "炸弹引爆时间缩短，并造成1秒减速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14666,
+      "section": "SpecialText",
+      "rawKey": "specialtext_815",
+      "en": "Enter Berserk stage faster",
+      "zh": "会更快地进入狂暴阶段；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14667,
+      "section": "SpecialText",
+      "rawKey": "specialtext_816",
+      "en": "Increase recovery rate of skill [Devour] and decrease the CD",
+      "zh": "提高了技能【吞噬】的回复效率，并减少释放间隔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14668,
+      "section": "SpecialText",
+      "rawKey": "specialtext_817",
+      "en": "Skill Enhancement",
+      "zh": "技能强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14669,
+      "section": "SpecialText",
+      "rawKey": "specialtext_818",
+      "en": "Fisherman",
+      "zh": "渔夫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14670,
+      "section": "SpecialText",
+      "rawKey": "specialtext_819",
+      "en": "Kung Fu Monkey",
+      "zh": "六耳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14671,
+      "section": "SpecialText",
+      "rawKey": "specialtext_820",
+      "en": "Fire Jade Gunner",
+      "zh": "玉面火枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14672,
+      "section": "SpecialText",
+      "rawKey": "specialtext_821",
+      "en": "Mountain Guard",
+      "zh": "雪山守卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14673,
+      "section": "SpecialText",
+      "rawKey": "specialtext_822",
+      "en": "Elusive Stalker",
+      "zh": "幽冥猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14674,
+      "section": "SpecialText",
+      "rawKey": "specialtext_823",
+      "en": "Arctic Walrus",
+      "zh": "雪地原住",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14675,
+      "section": "SpecialText",
+      "rawKey": "specialtext_824",
+      "en": "Mandrill Cavalry",
+      "zh": "魈骑兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14676,
+      "section": "SpecialText",
+      "rawKey": "specialtext_825",
+      "en": "Mutant Penguin",
+      "zh": "黄眉枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14677,
+      "section": "SpecialText",
+      "rawKey": "specialtext_826",
+      "en": "Snowy Mandrill",
+      "zh": "雪地山魈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14678,
+      "section": "SpecialText",
+      "rawKey": "specialtext_827",
+      "en": "Flying Saucer",
+      "zh": "贯月仓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14679,
+      "section": "SpecialText",
+      "rawKey": "specialtext_828",
+      "en": "POLE MONARCH",
+      "zh": "极地妖王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14680,
+      "section": "SpecialText",
+      "rawKey": "specialtext_829",
+      "en": "Increase the Evasion ability",
+      "zh": "提高躲闪能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14681,
+      "section": "SpecialText",
+      "rawKey": "specialtext_830",
+      "en": "Upgrade Strategy",
+      "zh": "升级策略",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14682,
+      "section": "SpecialText",
+      "rawKey": "specialtext_831",
+      "en": "Upgrade Times",
+      "zh": "升级次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14683,
+      "section": "SpecialText",
+      "rawKey": "specialtext_832",
+      "en": "Weapons imprinting with spirits will return to the Transcendent Arsenal after the game ends. Each Arsenal Guardian can imprint a maximum of one weapon, and you can have a maximum of two imprinted weapons in a single game.",
+      "zh": "被注灵的武器将在游戏结束后返回到神兵宝库中，每个宝库卫士最多为1把武器注灵，当局游戏最多同时拥有2把注灵武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14684,
+      "section": "SpecialText",
+      "rawKey": "specialtext_833",
+      "en": "DMG Resistance",
+      "zh": "伤害抗性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14685,
+      "section": "SpecialText",
+      "rawKey": "specialtext_834",
+      "en": "Affects the DMG you take",
+      "zh": "影响玩家最终受到的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14686,
+      "section": "SpecialText",
+      "rawKey": "specialtext_835",
+      "en": "Imprinting",
+      "zh": "注灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14687,
+      "section": "SpecialText",
+      "rawKey": "specialtext_836",
+      "en": "Remove Imprinting",
+      "zh": "移除注灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14688,
+      "section": "SpecialText",
+      "rawKey": "specialtext_837",
+      "en": "This weapon has been Imprinted",
+      "zh": "该武器已被注灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14689,
+      "section": "SpecialText",
+      "rawKey": "specialtext_838",
+      "en": "Imprinted weapons will be sent back to the arsenal after the game ends. You can have up to 2 weapons inspected",
+      "zh": "被注灵的武器将在游戏结束后返回到神兵宝库中，最多存在两个注灵武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14690,
+      "section": "SpecialText",
+      "rawKey": "specialtext_839",
+      "en": "Imprint successfully",
+      "zh": "注灵成功",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14691,
+      "section": "SpecialText",
+      "rawKey": "specialtext_840",
+      "en": "Imprint removed successfully",
+      "zh": "注灵效果已移除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14692,
+      "section": "SpecialText",
+      "rawKey": "specialtext_841",
+      "en": "The number of imprinting has reached its maximum",
+      "zh": "注灵次数已达上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14693,
+      "section": "SpecialText",
+      "rawKey": "specialtext_842",
+      "en": "Replace all <color=#5ADF89>normal inscriptions</color=#5ADF89> of the selected weapon with <color=#7DCAF7>rare inscriptions</color=#7DCAF7>.",
+      "zh": "提升所有<color=#5ADF89>普通铭刻</color=#5ADF89>为<color=#7DCAF7>稀有铭刻</color=#7DCAF7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14694,
+      "section": "SpecialText",
+      "rawKey": "specialtext_843",
+      "en": "Choose One Enhancement！",
+      "zh": "选择一项能力进行提升！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14695,
+      "section": "SpecialText",
+      "rawKey": "specialtext_844",
+      "en": "Rooms Passed:",
+      "zh": "累计通关：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14696,
+      "section": "SpecialText",
+      "rawKey": "specialtext_845",
+      "en": "Bosses Defeated:",
+      "zh": "累计击败首领：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14697,
+      "section": "SpecialText",
+      "rawKey": "specialtext_846",
+      "en": "DMG Resistance of the enemy:",
+      "zh": "敌人伤害抗性：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14698,
+      "section": "SpecialText",
+      "rawKey": "specialtext_847",
+      "en": "The portal to the next act is about to close",
+      "zh": "通往下一幕的传送门即将关闭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14699,
+      "section": "SpecialText",
+      "rawKey": "specialtext_848",
+      "en": "The portal to the next act has closed",
+      "zh": "通往下一幕的传送门已关闭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14700,
+      "section": "SpecialText",
+      "rawKey": "specialtext_849",
+      "en": "Haven't started the journey yet.",
+      "zh": "尚未踏上无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14701,
+      "section": "SpecialText",
+      "rawKey": "specialtext_850",
+      "en": "Teammate Offline Hosting.",
+      "zh": "队友离队托管",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14702,
+      "section": "SpecialText",
+      "rawKey": "specialtext_851",
+      "en": "If a teammate leaves the game midway, it will not reduce the game difficulty but will automatically replenish robot teammates.",
+      "zh": "队友中途离开游戏将不会降低游戏难度，而是会自动补充机器人队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14703,
+      "section": "SpecialText",
+      "rawKey": "specialtext_852",
+      "en": "Bot Ally",
+      "zh": "机器人队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14704,
+      "section": "SpecialText",
+      "rawKey": "specialtext_853",
+      "en": "Endless Journey",
+      "zh": "无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14705,
+      "section": "SpecialText",
+      "rawKey": "specialtext_854",
+      "en": "You are about to begin the Endless Journey. Please note:",
+      "zh": "你即将踏上无尽的冒险旅途，请留意：",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14706,
+      "section": "SpecialText",
+      "rawKey": "specialtext_855",
+      "en": "- Enemies will become <color=#F15626>increasingly powerful</color> as the journey progresses!",
+      "zh": "·敌人会随着旅途的深入而<color=#F15626>愈发强大！</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14707,
+      "section": "SpecialText",
+      "rawKey": "specialtext_856",
+      "en": "- After clearing the Endless Journey, obtained Ascensions can only replace existing ones.",
+      "zh": "·通关终北雪山后，获得的觉醒只能替换已有的觉醒",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14708,
+      "section": "SpecialText",
+      "rawKey": "specialtext_857",
+      "en": "- Scrolls will have a carrying limit.",
+      "zh": "·秘卷将存在持有上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14709,
+      "section": "SpecialText",
+      "rawKey": "specialtext_858",
+      "en": "- Recycling scrolls can provide <color=#4FD8F1>permanent benefits</color>, and after clearing the Endless Journey, Golden Goblet can also be recycled for benefits.",
+      "zh": "·回收秘卷可以获得<color=#4FD8F1>永久增益</color>，通关终北雪山后金爵也可回收并获得增益",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14710,
+      "section": "SpecialText",
+      "rawKey": "specialtext_859",
+      "en": "<cspace=0.1em>Endless Journey",
+      "zh": "<cspace=0.1em>无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14711,
+      "section": "SpecialText",
+      "rawKey": "specialtext_860",
+      "en": "Recycle",
+      "zh": "回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14712,
+      "section": "SpecialText",
+      "rawKey": "specialtext_861",
+      "en": "Boundless Dream",
+      "zh": "无垠梦境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14713,
+      "section": "SpecialText",
+      "rawKey": "specialtext_862",
+      "en": "Select <color=#4FD8F1>New</color> Ascension",
+      "zh": "选择<color=#4FD8F1>新增</color>觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14714,
+      "section": "SpecialText",
+      "rawKey": "specialtext_863",
+      "en": "<color=#F15626>Replace</color> an existing Ascension",
+      "zh": "<color=#F15626>替换</color>已有觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14715,
+      "section": "SpecialText",
+      "rawKey": "specialtext_864",
+      "en": "Replace the Ascension",
+      "zh": "请选择降级和升级的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14716,
+      "section": "SpecialText",
+      "rawKey": "specialtext_865",
+      "en": "In [Boundless Dream], golden goblets <color=#F15626> dropped by non-boss enemies </color> are corrupted by demonic energy, and can only be used to replace existing ascensions with new ones.",
+      "zh": "在无垠梦境之中，<color=#F15626>非首领掉落</color>的金爵因长期被妖气侵蚀，仅能将已拥有的觉醒替换成新的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14717,
+      "section": "SpecialText",
+      "rawKey": "specialtext_866",
+      "en": "In [Boundless Dream]:",
+      "zh": "在无边无际的梦土之中：",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14718,
+      "section": "SpecialText",
+      "rawKey": "specialtext_867",
+      "en": "- Enemies will become <color=#F15626> stronger increasingly! </color>",
+      "zh": "·敌人会随着关卡的深入而<color=#F15626>愈发强大！</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14719,
+      "section": "SpecialText",
+      "rawKey": "specialtext_868",
+      "en": "- After [Hyperborean Jokul], golden goblets <color=#F15626> dropped by non-boss enemies </color> are corrupted by demonic energy, and can only be used to replace existing ascensions with new ones.",
+      "zh": "·通关终北雪山后，<color=#F15626>非首领掉落</color>的金爵被妖气侵蚀，仅能将已拥有的觉醒替换成新的觉醒",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14720,
+      "section": "SpecialText",
+      "rawKey": "specialtext_869",
+      "en": "- The frequency of Spiritual Remnant will decrease, and The Training Master will no longer appear.",
+      "zh": "·灵佑使减少出现的频率，训练大师将不再出现",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14721,
+      "section": "SpecialText",
+      "rawKey": "specialtext_870",
+      "en": "Long Press <color=#FFCA00> Ping </color> button in game to access the emotes wheel",
+      "zh": "游戏内长按<color=#FFCA00>标记信号</color>键唤出表情轮盘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14722,
+      "section": "SpecialText",
+      "rawKey": "specialtext_871",
+      "en": "Equip",
+      "zh": "装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14723,
+      "section": "SpecialText",
+      "rawKey": "specialtext_872",
+      "en": "Avatar",
+      "zh": "头像",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14724,
+      "section": "SpecialText",
+      "rawKey": "specialtext_873",
+      "en": "Avatar frame",
+      "zh": "头像框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14725,
+      "section": "SpecialText",
+      "rawKey": "specialtext_874",
+      "en": "Emoticon",
+      "zh": "表情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14726,
+      "section": "SpecialText",
+      "rawKey": "specialtext_875",
+      "en": "Only playable on Reincarnation 9.",
+      "zh": "仅限轮回第9层难度游玩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14727,
+      "section": "SpecialText",
+      "rawKey": "specialtext_876",
+      "en": "Idle Animation",
+      "zh": "待机动作",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14728,
+      "section": "SpecialText",
+      "rawKey": "specialtext_877",
+      "en": "Weapon Skin",
+      "zh": "武器皮肤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14729,
+      "section": "SpecialText",
+      "rawKey": "specialtext_878",
+      "en": "Season I Has Begun",
+      "zh": "第一赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14730,
+      "section": "SpecialText",
+      "rawKey": "specialtext_879",
+      "en": "This season, we have introduced a brand new mechanism - Arcane Ascension, which enhances occult scrolls to provide assistance in battles. Meanwhile, we have prepared some season rewards for you to obtain.",
+      "zh": "该赛季我们引入了全新的机制——秘能觉醒，对指定秘卷极尽升华，在战斗中提供帮助。同时我们还准备了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    }
+  ]
+}

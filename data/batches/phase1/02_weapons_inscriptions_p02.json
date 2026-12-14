@@ -1,0 +1,1768 @@
+{
+  "batchId": "02_weapons_inscriptions_p02",
+  "phase": "phase1",
+  "category": "02_weapons_inscriptions",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 2156,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4947",
+      "en": "The lightning ball will automatically detonate and trigger 2 explosions when there are multiple enemies within the attack range.",
+      "zh": "电球在攻击范围内存在多名敌人时会自动引爆，并触发两次爆炸。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2216,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4948",
+      "en": "All split arrows will go after the same target",
+      "zh": "分裂出的箭矢会飞向同一敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2217,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1409",
+      "en": "Deafening Mortar",
+      "zh": "震山镈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2218,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1409",
+      "en": "Fire a series of explosive barrages at close range.\\n<sprite name=icon_wpskill>Fire three mortar shells after a brief charge.",
+      "zh": "发射近距离的爆炸屏障\\n<sprite name=icon_wpskill>蓄力后发射三枚曲射炮弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2336,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4949",
+      "en": "There is a 30% chance to deal DMG twice and a 20% chance to deal DMG 3 times when only one enemy is within 3m.",
+      "zh": "3米范围内只存在1个敌人时，攻击有30%的几率造成2次伤害，20%几率造成3次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2337,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4956",
+      "en": "After killing the enemy, +30% movement speed for 5s and +100% Lucky Shot Chance for next hit",
+      "zh": "击败敌人后，5秒内移动速度增加30%，下次命中敌人时的幸运一击几率+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2338,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4957",
+      "en": "Increase total weapon DMG by 50% if there are more than 1 enemy within 5m.",
+      "zh": "5米范围内每存在1个敌人，武器最终伤害提高25%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2359,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13000",
+      "en": "+25% Attack Speed",
+      "zh": "攻击速度增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2360,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13001",
+      "en": "Refill 1 ammo to the magazine after hitting more than 2 enemies",
+      "zh": "攻击命中2个以上敌人后，回复一发伤害增加30%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2361,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13002",
+      "en": "Refill 1 ammo to the magazine after triggering elemental effect",
+      "zh": "触发元素异常时，回复一发弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2362,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13003",
+      "en": "+80% Weapon base DMG to the first attack after reloading",
+      "zh": "换弹后的首次攻击，武器基础伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2363,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13005",
+      "en": "+50% Attack Speed for 5s after killing the enemy",
+      "zh": "击败敌人后，5秒内攻击速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2364,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13006",
+      "en": "+50% total weapon DMG against enemies in Burning Effect.",
+      "zh": "攻击处于燃烧异常的敌人时，武器最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2365,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13007",
+      "en": "+50% total weapon DMG against enemies in Decay Effect.",
+      "zh": "攻击处于腐化异常的敌人时，武器最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2366,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13008",
+      "en": "+50% total weapon DMG against enemies in Shock Effect.",
+      "zh": "攻击处于电击异常的敌人时，武器最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2367,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13009",
+      "en": "Increase total weapon DMG by 40% against Elites and Bosses.",
+      "zh": "攻击精英/首领时，武器最终伤害提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2368,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13010|inscription_desc_13092",
+      "en": "When defeating an enemy, +50% Lucky Shot chance next hit",
+      "zh": "击败敌人后，下次命中敌人时，幸运一击几率+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2369,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4950",
+      "en": "Increase total DMG with the number of thrusts hit when using the weapon skill.",
+      "zh": "武器技能的最终伤害随刺击命中次数的增加而提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2370,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13011",
+      "en": "Increase total weapon DMG by 65% when attacking the enemy with elemental effect.",
+      "zh": "攻击处于元素异常的敌人时，武器最终伤害提高65%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2399,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4510",
+      "en": "Thunder Orb",
+      "zh": "雷珠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2618,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13012",
+      "en": "Recover consumed ammo to reserve ammo on a miss",
+      "zh": "普通攻击未命中时，返还消耗的弹药至备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2619,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13013",
+      "en": "+30% Lucky shot chance, -25% elemental effect chance",
+      "zh": "幸运一击几率+30%，元素异常几率降低25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2620,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13014",
+      "en": "Drops ammo for current weapon when killing enemies with burning effect",
+      "zh": "击败处于燃烧异常的敌人时，会掉落当前武器的弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2621,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13015",
+      "en": "Double elemental effect chance on the next hit after killing an enemy.",
+      "zh": "击败敌人后，下次命中敌人时，元素异常几率增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2626,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13016",
+      "en": "+100% Lucky shot chance on the second-phase attack when attacking enemies with more than 50% HP",
+      "zh": "第二段攻击命中生命值高于50%的敌人时，幸运一击几率+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2627,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13017",
+      "en": "+100% Lucky shot chance on the next hit after hitting an enemy twice.",
+      "zh": "命中敌人两次后，下次命中敌人时，幸运一击几率+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2628,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13018",
+      "en": "Weapon skill DMG increases with the number of enemies it passes.",
+      "zh": "武器技能每穿过一个敌人，造成的伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2876,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1213",
+      "en": "Icy Spear",
+      "zh": "寒霜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2877,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1213",
+      "en": "Hurl ice thorns that cause continuous AoE DMG.\\n<sprite name=icon_wpskill>Retrieve all ice thorns. Returning thorns deal guaranteed crit DMG after piercing an enemy.",
+      "zh": "发射造成持续范围伤害的冰刺\\n<sprite name=icon_wpskill>收回所有冰刺，返回中的冰刺穿透敌人后必定造成暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2983,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4511",
+      "en": "Peach Blossom",
+      "zh": "桃花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3276,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13019",
+      "en": "+100% Lucky Shot Chance for 6s when hitting enemies 10 times within 1s. (Hits do not count during the bonus)",
+      "zh": "若1秒内命中敌人10次，幸运一击几率+100%，持续6秒（效果持续期间不累计次数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3439,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4951",
+      "en": "Piercing +1. Guarantees critical explosion DMG after piercing a weakness.",
+      "zh": "子弹穿透+1，穿透弱点后的爆炸能造成暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3464,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1002_2|weapon_shotstyle_1514_2|weapon_shotstyle_1509_2|weapon_shotstyle_1512_2|weapon_shotstyle_1020_1",
+      "en": "Semi-auto",
+      "zh": "半自动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3473,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4952",
+      "en": "There is a 30% chance to consume 0 ammo when shooting. If no ammo is consumed, +100% total DMG for the next shot.",
+      "zh": "有30%的几率射击不消耗弹药。如果未消耗弹药，则下一次射击的最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3719,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13020",
+      "en": "+3% basic Weapon DMG of the next magazine for each 10% hit rate of current magazine.",
+      "zh": "当前弹夹的命中率每有10%，下一个弹夹的武器基础伤害增加3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3720,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13021",
+      "en": "Each hit gains +3% weapon DMG for 5s (Up to 15 stacks), but you will lose 1 stack on a miss.",
+      "zh": "每命中一个敌人，武器伤害增加3%，持续5秒（最高15层，未命中时层数-1）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3760,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4953",
+      "en": "+0.5x CritX (up to +10.0x) on each Crit Hit within the first 2s after scoping in.",
+      "zh": "开镜后，2秒内每暴击一次，暴击倍率+0.5x（最高+10.0x）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3951,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4954",
+      "en": "Increase total weapon DMG by 10% for each enemy passed through; Increase final weapon DMG by extra 50% for returning ice thorns.",
+      "zh": "每穿过一个敌人，武器最终伤害提高10%，返回中的冰刺，武器最终伤害额外提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3952,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4955",
+      "en": "Up 50% weapon damage, on the next shot for every ice thorn returned.",
+      "zh": "每收回一把冰刺，下次射击时，武器伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4023,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4512",
+      "en": "Shell",
+      "zh": "贝壳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4280,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13023",
+      "en": "A split arrow leaves a mark upon hitting an enemy. +100% Lucky Shot Chance of the split arrow if it is generated through hitting an marked enemy.",
+      "zh": "分裂出的箭矢命中敌人后会留下标记，命中被标记的敌人所分裂出的箭矢，幸运一击几率+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4497,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4958",
+      "en": "Explosion AoE +3m, and explosions generated by hitting a block share explosion bonus.",
+      "zh": "爆炸范围+3米，命中阻挡所产生的爆炸可以受到爆炸加成效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4498,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4959",
+      "en": "+50% magazine capacity, and reloading grants stacks of Weapon Base DMG bonus. The number of stacks is equal to the magazine capacity. Lose one bonus stack for every shot you fire.",
+      "zh": "弹夹容量增加50%，且换弹后获得等同于弹夹容量的武器基础伤害加成层数，每次射击层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4499,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4960",
+      "en": "Weapon skill consumes all magazine ammo and deal higher DMG.",
+      "zh": "武器技能可消耗所有的弹夹弹药，造成更高的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4500,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13024",
+      "en": "A lava area that continuously deals DMG to enemies in it will be generated upon the bomb hitting ground.",
+      "zh": "爆弹落地后会生成一个熔岩区，持续对其中的敌人造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4501,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13025",
+      "en": "Grenade does not detonate over time, but detonates when there is an enemy within the blast radius.",
+      "zh": "榴弹在爆炸范围内存在敌人时会引爆，且榴弹不会随时间而引爆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4502,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13026",
+      "en": "Weapon Skill can Select 2 additional sub-targets",
+      "zh": "武器技能可以额外选择2个副目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4503,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13027",
+      "en": "Increase total AoE over time.",
+      "zh": "范围伤害随时间逐渐提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4506,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13028",
+      "en": "The farther the mark is, the higher the ray DMG toward the locked mark.",
+      "zh": "信标距离越远，锁定信标的射线伤害越高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4507,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13029",
+      "en": "Weapon skill consumes all magazine ammo and fires more mortar shells.",
+      "zh": "武器技能可消耗所有的弹夹弹药，发射更多的炮弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4508,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13030",
+      "en": "-90% projectile speed of lightning ball, +300% total DMG of the powered arc, and every lightning ball shot increases powered arc total DMG and AoE(Up to 4 stacks).",
+      "zh": "电球的弹道速度减少90%，所发出电弧的最终伤害提高300%。每次射击电球都会提高电弧的最终伤害和伤害范围（最高4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4509,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13031",
+      "en": "A mark will be generated upon Crit Hit on a normal enemy. Hitting the mark will directly defeat the enemy.",
+      "zh": "命中普通敌人的弱点后会生成一个标记，命中标记会直接击败敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4512,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13032",
+      "en": "Generate a spirit upon your first hit on an enemy.The spirit will deal DMG to the enemies in a line when you hit a random enemy.",
+      "zh": "首次命中敌人时生成一个灵体，再次命中任意敌人时灵体会对其和路径上的其他敌人造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4513,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13033",
+      "en": "Own different elemental properties simultaneously.",
+      "zh": "可同时持有不同元素的符咒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4525,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13035",
+      "en": "Launch 3 marks and all shots home in on the marks in sequence.",
+      "zh": "可发射3个信标，子弹会依次飞向所有信标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4647,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1214",
+      "en": "Cloud Weaver",
+      "zh": "织云",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4648,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1214",
+      "en": "Launches 5 controllable spiritual spikes. DMG of the next attack increases with flight distance.",
+      "zh": "发射5枚可控制的灵针，下次攻击造成的伤害会随着飞行距离增加而增加\\n<sprite name=icon_wpskill>召回所有灵针",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4649,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1414",
+      "en": "Fires a corrosive laser that auto-locks onto a nearby enemy. <sprite name=icon_wpskill>Activate it at the right timing will fire an Enhanced Laser. Enemies hit by the Enhanced Laser will refract the Laser to 3 additional enemies near the main target within 6m",
+      "zh": "发射会自动锁敌的腐蚀射线\\n<sprite name=icon_wpskill>特定时间激活，可发射强化射线。被强化射线命中的敌人将向周围6米范围内的3名敌人发射一条射线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5001,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1514",
+      "en": "Inflict lightning that automatically attacks nearby enemies. Every 4 hits with lightning or daggers grants 1 use of Dagger Fan\\n<sprite name=icon_wpskill>Resource Cap:$num. Cast a fan of daggers, marking hit enemies. Inflict 2 extra lightnings when a dagger or lighting hits the marked enemy.",
+      "zh": "命中敌人时会生成1道自动攻击附近其他敌人的闪电。飞镖和闪电每造成4次伤害，获得1发镖扇\\n<sprite name=icon_wpskill>资源上限：$num。发射镖扇并标记被命中的敌人。飞镖或闪电命中标记目标时会额外触发2道闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5033,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13036",
+      "en": "+80% Lucky Shot Chance.",
+      "zh": "幸运一击几率+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5075,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13039",
+      "en": "+40% Lucky Shot Chance.",
+      "zh": "幸运一击几率+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5086,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1514",
+      "en": "Arc Light",
+      "zh": "弧光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5087,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13040",
+      "en": "Inflict 1 extra lightning when hitting the enemy.",
+      "zh": "普通攻击命中敌人时，可额外触发1道闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5091,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1513",
+      "en": "Lightning Ksana",
+      "zh": "雷刹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5092,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13043",
+      "en": "+1.0x CritX and trigger an extra 30% DMG when dealing DMG to enemies have been hit by Cloud Weaver. Reset after reloading.",
+      "zh": "对被织云攻击过的敌人造成伤害时，暴击倍率+1.0x并额外触发一次30%的伤害，换弹后效果重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5093,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13044",
+      "en": "Increases the DMG to the same target by 20% for every attack (Up to 100%).",
+      "zh": "灵针对同一目标造成伤害时，伤害逐次增加20%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5103,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4513",
+      "en": "Bell",
+      "zh": "铃铛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5104,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4514",
+      "en": "Bracelet",
+      "zh": "灵镯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5113,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1007",
+      "en": "Hexagon",
+      "zh": "六方",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5114,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4899",
+      "en": "(Gemini) Both weapons combine their Weapon Levels.",
+      "zh": "（双子）两把武器共享等级加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5125,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1007",
+      "en": "Consume resources to deploy a shield\\n<sprite name=icon_wpskill>Resource limit: $num. Creates a shield that blocks attacks and can be closed early by activating it again. Enter the enhance state for 10s after blocking: +50% Total Weapon DMG, +20% RoF",
+      "zh": "可消耗资源展开1道屏障\\n<sprite name=icon_wpskill>资源上限：$num。生成一个能阻挡攻击的屏障，再次使用可提前关闭。屏障阻挡攻击后进入强化状态：武器最终伤害提高50%，射击速度增加20%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5161,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13041",
+      "en": "Shield retraction fires 3 powerful shots, but they no longer seek enemies.",
+      "zh": "屏障关闭时发射三枚强力子弹但不再追踪敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5401,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1016|weapon_desc_1019",
+      "en": "<sprite name=icon_wpskill>Slightly decrease the RoF when tapping ADS and hitting the enemy multiple times will cause it to enter the state of \"Weakspot\": any received weapon DMG will trigger a critical hit",
+      "zh": "<sprite name=icon_wpskill>瞄准时射速小幅降低，且瞄准时多次命中敌人可使其进入缺陷状态：受到的武器伤害均会触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5429,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1310",
+      "en": "Gain 1 stack of enhancement on hit, enhancing the next Weapon Skill, increasing DMG and Area effect\\n<sprite name=icon_wpskill>Fire a saw blade that deals continuous DMG and complete reload",
+      "zh": "射击命中后获得1层强化层数，强化下1次武器技能，提高伤害与范围效果\\n<sprite name=icon_wpskill>发射造成持续伤害的锯片并完成换弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5531,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13047",
+      "en": "Weapon Skill breaks normal enemy's Shield/Armor and deals DMG.",
+      "zh": "武器技能可以击碎普通敌人的护盾/护甲并造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5550,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1310",
+      "en": "Wheel Saw",
+      "zh": "锯轮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5670,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1414",
+      "en": "Radioactive Gauntlet",
+      "zh": "辐射手套",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5717,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13048",
+      "en": "Every time the Enhanced Laser is activated, +20% Lucky Shot Chance, up to 100%. Reset when Enhanced Laser ends.",
+      "zh": "每次激活强化射线，幸运一击几率增加20%，最高100%。强化射线结束后重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5774,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1108",
+      "en": "Hitting on enemies applies a stack of \"Voracity\". At 6 stacks, trigger higher damage and apply a stack of \"Howl\".\\n<sprite name=icon_wpskill>Hitting on enemies applies a stack of \"Howl\". At 3 stacks, trigger to scatter projectiles in surrounding area which can apply stacks of \"Voracity\".",
+      "zh": "命中敌人后对其叠加1层“噬”，叠加至6层时触发：造成较高的武器伤害并叠加1层“嚎”\\n<sprite name=icon_wpskill>命中敌人后对其叠加1层“嚎”，叠加至3层时触发：向周围散射可叠加“噬”的弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5775,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1218",
+      "en": "After a crit hit, a Starlight drops that, when picked up, grants the next attack a crit hit with higher CritX.",
+      "zh": "暴击后掉落1个星辉，拾取后获得星辉强化：攻击必定暴击且暴击倍率更高，命中后对周围一定范围内的敌人造成暴击伤害。星辉强化层数越高，射击速度越快",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5859,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1415",
+      "en": "Star Ring expands, dealing DMG to enemies along its path.\\n<sprite name=icon_wpskill>Star Ring contracts, dealing high DMG to the enemies it hits.",
+      "zh": "星环扩散，对沿途的敌人造成伤害\\n<sprite name=icon_wpskill>星环收束，收束过程中会对命中的敌人造成高额伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6054,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1312",
+      "en": "Absorb energy from enemies within a cone-shaped area in the front.\\n<sprite name=icon_wpskill>Resource Cap:$num. Consume energy to shoot water column.",
+      "zh": "从前方锥形范围的敌人身上吸收能量\\n<sprite name=icon_wpskill>资源上限：$num。消耗能量，射出水柱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6061,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13049",
+      "en": "More times the enemies' Weakness got hit, the stronger the Weakspot effect.",
+      "zh": "命中敌人弱点的次数越多，其缺陷状态的效果越强",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6062,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13050",
+      "en": "When hitting an enemy in the Weakspot status, +80% chance of lucky shot for this shot.",
+      "zh": "命中缺陷状态下的敌人时，此次射击的幸运一击几率+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6078,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4962",
+      "en": "+4s Starlight Enhancement duration. +0.8x CritX per Starlight Pick up (Max +4x)",
+      "zh": "星辉强化时间+4秒，每拾取1个星辉，暴击倍率额外+0.8x（最高+4x)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6089,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13055",
+      "en": "(Gemini) Magazine capacity is fixed at 1. +50% total Weapon DMG for 5s when reloading (Up to 150%). When basic DMG of current weapon is greater than or equal to the other one, -50% reload time; When basic DMG of current weapon is less than or equal to the other one, +70% Lucky Shot chance.",
+      "zh": "（双子）弹夹容量固定为1。每次换弹会使武器最终武器伤害提高50%（最高150%），持续5秒。当主武器基础伤害大于等于副武器时，换弹时间-50%；当主武器基础伤害小于等于副武器时，幸运一击+70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6090,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13056",
+      "en": "Defeating enemies causes an extra scatter shot. The enemies hit by the scatter shot will also receive an extra high DMG.",
+      "zh": "击败敌人后，额外触发1次散射，被该散射命中的敌人还会额外受到1次高额伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6091,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13051",
+      "en": "(Gemini) Weapons share magazine capacity. Gain 10 stacks every second while firing, and 5 stacks on hitting enemies. Every stack lasts for 10s. The maximum number of stacks is equal to the shared magazine capacity. Each stack ＋0.75% weapon DMG",
+      "zh": "（双子）两把武器共享弹夹容量。每持续射击1秒获得10层状态，命中敌人时获得5层状态，每层状态持续10秒。层数上限为共享弹夹容量，每有1层状态，武器最终伤害提高0.75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6092,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4964",
+      "en": "Each hit on an enemy ＋20% total damage of the next Weapon Skill (up to 100%).",
+      "zh": "每命中一个敌人，下次武器技能最终伤害提高20%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6093,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13059",
+      "en": "60% chance to restore one unit of energy when water column hits the weakness.",
+      "zh": "水柱命中弱点时，有60%的几率回复一点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6094,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13060",
+      "en": "-50% movement speed of enemies hit by water column or water jet and +100% Crit hit DMG taken.",
+      "zh": "被水柱命中的敌人减少50%的移动速度，且受到的暴击伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6184,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1312",
+      "en": "Jet Octopus",
+      "zh": "望潮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6185,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13061",
+      "en": "Each time the Weapon Skill deals damage, +10% Lucky Shot Chance in the next 2s (up to 200%).",
+      "zh": "武器技能每造成一次伤害，接下来2秒内的幸运一击几率都会增加10%（最高200%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6186,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13062",
+      "en": "Hitting enemies with projectiles will accumulate stacks. When the stack count reaches 25, a certain amount of additional projectiles will be generated and fired at the same targets.",
+      "zh": "弹道命中敌人时会累积层数，层数到达25层时会生成一定数量的弹道攻击该目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6191,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13057",
+      "en": "Each Projectile hit on an enemy +1.2% basic Weapon DMG for 3s (up to 120%).",
+      "zh": "每有一发弹道命中敌人，都会使3秒内的武器基础伤害增加1.2%（最高120%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6192,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4515",
+      "en": "Card Pack",
+      "zh": "卡包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6195,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1108",
+      "en": "Wolf Gaze",
+      "zh": "狼顾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6238,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1215",
+      "en": "Brick",
+      "zh": "藏拙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6239,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1415",
+      "en": "Star Ring",
+      "zh": "星环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6241,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4516",
+      "en": "Lens",
+      "zh": "镜片",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6744,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13064",
+      "en": "-40% Base Weapon DMG. Fires 3 grenades with less AoE.",
+      "zh": "武器基础伤害减少40%，每次射击会发射三颗范围较小的爆弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6745,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13065",
+      "en": "The orb can penetrate enemies. +50% lightning arc DMG and +20% Target Acquisition range",
+      "zh": "电球可穿透敌人，电弧的最终伤害提高50%，索敌范围增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6746,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13066",
+      "en": "The lightning can break normal enemy's Shield and +100% final DMG of explosion.",
+      "zh": "电球可击碎普通敌人的护盾，且爆炸的最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6747,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1211",
+      "en": "Launch an electric orb that emits lightning arcs upon impact with the surroundings",
+      "zh": "发射一枚对周围激发电弧的电球，命中后爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6778,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13069",
+      "en": "+1 stack each time the weapon is activated. +1 weapon explosion when stack is full (Up to 3 stacks, clear all the stacks if fail to charge)",
+      "zh": "每激活1次武器，层数+1（最高3层，激活失败则层数清零）。满层时，武器爆炸次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6783,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13071",
+      "en": "Maintaining \"Accelerate\" state will gradually increase the Total Weapon DMG, up to 70%. Reset when exiting \"Accelerate\"",
+      "zh": "保持“加速”状态可逐渐提高武器的最终伤害，最高70%。退出“加速”状态时重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6786,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1016",
+      "en": "Revealer",
+      "zh": "示缺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6787,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1606",
+      "en": "Storm Chaser",
+      "zh": "逐风",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6791,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1606",
+      "en": "Enter the state of \"Accelerate\" when moving forward: increasing movement speed, weapon DMG and DMG Resistance. Immune to all monster-caused slow effects. In this state, attacks can knock back normal enemies. If not, Weapon DMG will further increase. Deal true DMG equal to 25% Total Max Hp to normal enemies after a certain number of consecutive hits",
+      "zh": "正向移动时会进入“加速”状态：提升移动速度、武器伤害、伤害抗性，并免疫所有怪物造成的减速效果。攻击可以击退普通敌人，当敌人无法被击退时武器伤害进一步提升。攻击持续命中一定次数后会对普通敌人造成25%生命总上限的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7019,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13072",
+      "en": "(Gemini) The Explosion AoE of the current weapon scales proportionally with remaining ammo in the magazine (0.8m AoE minimum). Additional explosion count is equal to the other weapon's AoE, divided by the AoE of the current weapon, rounded down.",
+      "zh": "（双子）主手武器的爆炸范围随弹夹内剩余子弹数等比例缩小，最低不小于0.8米。主手武器的爆炸范围每低于副手武器1倍，子弹爆炸时将额外爆炸一次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7176,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1017",
+      "en": "<sprite name=icon_wpskill>Resource Cap:$num. Hold to auto-target marked enemies. Fire rate +50% during this time, and every 5 shots fire an extra projectile that causes slow effect",
+      "zh": "<sprite name=icon_wpskill>资源上限：$num。长按会自动定位至被标记敌人，期间射击速度增加50%，且每射击5次会发射1条可造成减速效果的额外弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7187,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4965",
+      "en": "Any projectile going through will bounce to other enemies with 50% weapon DMG within 10m after hitting an enemy, up to two bounces",
+      "zh": "穿过力场的子弹在命中敌人后会弹向10m范围内的其他敌人，造成50%武器基础伤害，至多弹射两次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7662,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1703",
+      "en": "Starfly",
+      "zh": "璇玑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7663,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1703",
+      "en": "Auto-lock target area and fire randomly distributed barrage\\n<sprite name=icon_wpskill>Resource Cap:$num. Skill DMG can charge weapon. When fully charged, enter enhanced mode, consuming energy to increase projectile count and RoF",
+      "zh": "对目标区域发射随机分布的弹道\\n<sprite name=icon_wpskill>资源上限：$num。技能伤害可为武器充能。能量蓄满后可开启强化模式，持续消耗能量并使弹道数增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7666,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4518",
+      "en": "Scroll",
+      "zh": "卷轴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7676,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4966",
+      "en": "+25% mark DMG each mark detonation on enemies in the domain, up to 300%",
+      "zh": "灵域内，敌人每被引爆1次自身的标记，受到的标记伤害提高25%，最高300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7681,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1701",
+      "en": "Phoenix Roar",
+      "zh": "凤鸣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7682,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1701",
+      "en": "Attacks mark enemies. Targets take AoE DMG when hit by Phoenix Roar or skill DMG\\n<sprite name=icon_wpskill>Resource Cap:$num. Skill DMG can charge the weapon. When fully charged, expand a domain that auto-marks enemies within",
+      "zh": "攻击会对敌人进行标记。目标受到凤鸣伤害或技能伤害时，会被引爆标记并受到范围伤害\\n<sprite name=icon_wpskill>资源上限：$num。技能伤害可为武器充能。能量蓄满后可释放灵域，自动对灵域内的敌人进行标记，引爆标记可造成单体伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7684,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1417",
+      "en": "Tempest",
+      "zh": "骤雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7689,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13075",
+      "en": "Gain energy during weapon skill, consumption rate increases over time",
+      "zh": "武器技能期间可获得能量，能量的消耗速度随时间增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7700,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13076",
+      "en": "During the weapon skill, higher energy consumption grants a faster firing rate (up to 150%)",
+      "zh": "武器技能期间能量消耗越多射击速度越快（最高150%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7711,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1417",
+      "en": "Hit cause a small explosion and restore weapon ressources <sprite name=icon_wpskill>Resource Cap:$num. Hold to mark enemies, mark duration affected by attack speed. Release to deal massive DMG to the locked target",
+      "zh": "造成小范围爆炸，并在命中敌人后回复能量\\n<sprite name=icon_wpskill>资源上限：$num。长按可对敌人进行标记，标记时间受射击速度影响。松开后对锁定目标造成大量伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7718,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4967",
+      "en": "Hitting an enemy marks another enemy within 8 meters. Bullets can shuttle between up to 5 marked enemies",
+      "zh": "命中敌人时会对其周围8米范围内的另一个敌人进行额外标记。子弹最多可在5个标记敌人间穿梭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7719,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4968",
+      "en": "Each mark on an enemy grants +40% chance of lucky shot per hit when firing weapon skill, +30% at 3 marks",
+      "zh": "武器技能开火时敌人身上每有1层标记，对该名敌人每次伤害幸运一击几率+40%，3层标记时额外+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7720,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4969",
+      "en": "Lock-on time is reduced by 70%. Each enemy marked by alternate fire restores 7% weapon ressources.",
+      "zh": "标记时间-70%。武器技能开火时，每有1个敌人被标记，能量返还7%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7721,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13077",
+      "en": "+30% weapon energy cap, +20% chance for an extra projectile",
+      "zh": "武器能量上限增加30%，额外增加1条弹道的几率+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7722,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13080",
+      "en": "+50% lucky shot chance when not using weapon skills",
+      "zh": "未使用武器技能时，幸运一击几率+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7723,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13081",
+      "en": "+30% hero skill DMG during weapon skill activation",
+      "zh": "武器技能激活期间，对敌人造成的英雄技能伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7724,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13082",
+      "en": "+20% lucky shot chance each defeat/assist within 15s after using weapon skill, up to +100%",
+      "zh": "使用武器技能后的15秒内，每击败/助攻1个敌人，幸运一击几率+20%，最高+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7725,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13083",
+      "en": "+30% lucky shot chance for 6s after using primary or secondary skill (up to 5 stacks)",
+      "zh": "使用主要技能或次要技能后，幸运一击几率+30%，持续6秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7726,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13084",
+      "en": "+50% total DMG to enemies hit by hero skills within 5s",
+      "zh": "对5秒内受到过英雄技能伤害的敌人造成的最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7739,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1017",
+      "en": "Tracker",
+      "zh": "追猎",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7763,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13070",
+      "en": "When firing additional projectiles, there is a chance to fire 1, 2, 3, or 6 extra projectiles",
+      "zh": "发射额外弹道时，将有几率发射1、2、3、6条额外弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7764,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13078",
+      "en": "During non-weapon skills, weapon skill restores 30% energy cap for every 5 times of hero skill hit",
+      "zh": "非武器技能期间，英雄技能每造成5次技能伤害，武器技能额外回复30%能量上限的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7765,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13085",
+      "en": "After hitting weaknesses 10 times, the number of shots required to fire additional projectiles is reduced by 1 for 4s",
+      "zh": "命中10次弱点后，发射额外弹道所需的射击次数减少1次，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7875,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13086",
+      "en": "+20% Weapon DMG for each enemy hit by hero skill (up to 100%, resets if hero skill misses)",
+      "zh": "英雄技能每命中一个敌人，武器伤害增加20%（最高100%，英雄技能未命中时重置）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7876,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13087",
+      "en": "During weapon skill duration, base Weapon DMG will continuously increase (+10% Weapon DMG per second, up to 100%)",
+      "zh": "武器技能期间，持续增加武器的基础伤害（每秒10%，最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7877,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13088",
+      "en": "+80% Base Weapon DMG of next hit for every 2 consecutive Lucky Shots",
+      "zh": "每连续触发2次幸运一击，下一次命中时武器的基础伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7878,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13089",
+      "en": "+100% Projectile speed, +30% Weapon DMG",
+      "zh": "弹道速度增加100%，武器伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7890,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13079",
+      "en": "25% chance to generate a sticky ball on the enemy upon dealing DMG. Sticky balls deal DMG every 0.5s for 3s (CD: 0.5s)",
+      "zh": "每次造成伤害时有25%几率在敌人身上生成一个法球，法球每0.5秒造成1次伤害，持续3秒（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7891,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13090",
+      "en": "When attacking enemies within 10m, +35% Final Weapon DMG; When attacking enemies enemies beyond 10m, +30% Lucky Shot",
+      "zh": "攻击10米范围内的敌人，武器最终伤害提高35%；攻击10米范围外的敌人，幸运一击几率+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7892,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13094",
+      "en": "(Gemini) Weapon skill resource cap will be a half of the sum of both weapons' caps. Obtain 1 stack for every 5% weapon skill resource cost.  +6% (up\\nto +150%) Final Weapon DMG for each stack  for 15s",
+      "zh": "（双子）武器技能的资源上限变为两把武器上限之和的一半。每消耗5%武器技能资源获得1层状态。每层状态可使武器的最终伤害提高6%（最高150%），持续15秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7916,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13091",
+      "en": "+25% Final Weapon DMG for each enemy within 8m (up to 100%)",
+      "zh": "8米范围内每存在1个敌人，武器最终伤害提高25%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8153,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1017_3",
+      "en": "Pulling Ability: Slight",
+      "zh": "吸附力度-较弱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8289,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1017_1",
+      "en": "Pulling Ability: Medium",
+      "zh": "吸附力度-中等",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8290,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1017_2",
+      "en": "Pulling Ability: Strong",
+      "zh": "吸附力度-强力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8303,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1704|weapon_desc_1710",
+      "en": "Fires plum blossoms that slightly track enemies. Gains weapon resources when shooting or using Hero Skills\\n <sprite name=icon_wpskill>Resource cap: $num. Releases a shadow crane causing AoE damage",
+      "zh": "发射可小幅追踪敌人的梅花，射击或使用英雄技能时将获得武器资源\\n <sprite name=icon_wpskill>资源上限：$num。放出造成范围伤害的鹤影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8548,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13093",
+      "en": "+25% total DMG and +10% AoE for each hit by shadow crane, up to 4 times",
+      "zh": "鹤影每命中1个敌人，最终伤害提高25%，伤害范围提高10%，最多提高4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8581,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13095",
+      "en": "Shooting changes to fire 4 plum blossoms at 50% DMG, +1 Weapon Resource recovery for each shot",
+      "zh": "射击时武器资源恢复额外+1，且发射4枚50%基础伤害的梅花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8583,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13096",
+      "en": "+100% Bubble expansion speed and total explosion DMG",
+      "zh": "水泡的膨胀速度和爆炸的最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8638,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13099",
+      "en": "The grenade will track enemies within a certain range after every bounce. Grenade DMG will not decrease after hitting enemies",
+      "zh": "榴弹弹射后会对一定范围内敌人进行追踪，且命中敌人后，下次弹跳爆炸伤害不再降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8649,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13098",
+      "en": "After arrows hit enemy's weak point, generate extra arrows to attack weak points again",
+      "zh": "箭矢命中敌人弱点后，会生成额外箭矢再次攻击敌人弱点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8650,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13101",
+      "en": "The shield will mark the enemy after blocking its attacks. +100% Lucky Shot Chance when dealing Weapon DMG to the marked enemy",
+      "zh": "屏障阻挡敌人攻击后会标记该名敌人，对其造成武器伤害时幸运一击几率增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8652,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1418",
+      "en": "Shoot water jets. Hitting enemies will attach a bubble to them. Continuous hits will cause the bubble to expand until it explodes.",
+      "zh": "发射水柱，持续命中敌人会使其附着水泡，并逐渐膨胀直至爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8664,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13103",
+      "en": "-50% energy cost speed during shield deployment",
+      "zh": "屏障展开期间能量消耗速度减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8694,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13102",
+      "en": "Launch high-pressure water jet, +60% RoF.",
+      "zh": "发射高压水柱，射速+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8718,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1418",
+      "en": "Clawspray",
+      "zh": "素湍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8771,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1704",
+      "en": "Crane Chant",
+      "zh": "鹤吟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8912,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1007_1",
+      "en": "Press",
+      "zh": "单击开盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8913,
+      "section": "NormalText",
+      "rawKey": "weapon_shotstyle_1007_2",
+      "en": "hold",
+      "zh": "长按开盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8920,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13097",
+      "en": "For each 1% movement speed bonus, +1% Weapon Lucky Shot Chance (up to 120%)",
+      "zh": "每获得1%移速加成，武器幸运一击几率+1%（最高120%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8979,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1107",
+      "en": "<sprite name=icon_wpskill>Throw the weapon to create an explosion and consume all the Ammo in the magazine. The more Ammo remains in the magazine when thrown, the higher the DMG is.",
+      "zh": "<sprite name=icon_wpskill>投掷武器弹夹进行换弹，弹夹命中敌人后产生爆炸，投掷消耗弹药数量越多爆炸伤害越高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8981,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1516",
+      "en": "Resource Cap: $num. Gain energy when hitting. When energy is full, fire tracking arrows",
+      "zh": "<sprite name=icon_wpskill>资源上限：$num。射击命中时积攒能量，能量充满后可发射追踪箭矢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8984,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4970",
+      "en": "Every 3 hits trigger 1 additional enhanced explosion with +100% DMG and +4m AoE",
+      "zh": "每造成3次伤害，可额外造成1次爆炸。该次爆炸的最终伤害提高100%，范围增加4米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9065,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1406",
+      "en": "Guarantees Critical explosion DMG after hitting a weakness. Hitting a weakness or barrier causes a massive explosion.",
+      "zh": "命中阻挡或弱点能产生大范围爆炸，且命中弱点后的爆炸能造成暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9067,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4910",
+      "en": "When your weapon skills hit an enemy, resume half of the ammo spent to reserves and increase your next Weapon Skill damage by 30%.",
+      "zh": "武器技能命中敌人后，回收一半消耗的弹药到备弹且下一次武器技能伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9070,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1020",
+      "en": "Store 50% of the current shot's DMG when shooting. After 10 shots, the next shot becomes a Power Shot: consume stored DMG to deal an equal amount of True DMG. If the Power Shot crits, the shot's damage is split equally among enemies within 10m of the target.",
+      "zh": "射击时储存当次伤害的50%。10次射击后，下次射击消耗并额外造成等量的真实伤害，若暴击则会对目标10米范围内的敌人均分此次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9071,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1314",
+      "en": "After every 8 shots, obtain random effect bonus",
+      "zh": "每射击八次后将在多个效果中随机抽取并赋予至下八次射击上",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9072,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1407",
+      "en": "Shoots a gravity orb that pulls in nearby enemies and triggers multiple explosions on hit",
+      "zh": "发射一枚重力球，命中后持续牵引周围的敌人并造成多次爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9125,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4519",
+      "en": "Cloud Pattern",
+      "zh": "云纹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9126,
+      "section": "NormalText",
+      "rawKey": "bullet_name_4520",
+      "en": "Spirit Seed",
+      "zh": "灵种",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9312,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13104",
+      "en": "On Critical hit, +0.1x CritX for 5s. +5% stored damage ratio per 1x CritX",
+      "zh": "暴击时，暴击倍率+0.1x，持续5秒。暴击倍率每有1x，储存伤害比例+5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9313,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13106",
+      "en": "Stores 100% of the damage dealt per shot. Powerful Shot requirement reduced to 4.",
+      "zh": "射击时储存当次伤害的100%，储存伤害的射击次数降低为4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9314,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13107",
+      "en": "Gain at least two effects simultaneously",
+      "zh": "抽取效果时，至少获得两种效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9315,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13108",
+      "en": "Each draw effect gains extra boost: Projectiles +25%, Final DMG +50%, Explosion Range +2m",
+      "zh": "各效果将分别获得额外增强：弹道数额外增加25%、最终伤害额外增加50%、爆炸半径额外+2m",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9380,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13110",
+      "en": "Weapon Skill can fires two waves of homing arrows",
+      "zh": "武器技能可连续发射两波追踪箭矢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9381,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13111",
+      "en": "10% chance to fire 3 extra tracking arrows per shot",
+      "zh": "每次射击时，有10%几率额外发射3枚追踪箭矢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9441,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13112",
+      "en": "Element DMG dealt unaffected by Element counter; 50% chance to deal 1 extra hit per mark detonation",
+      "zh": "武器造成的元素伤害不受元素克制影响，每层标记被引爆时，都有50%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9442,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13113",
+      "en": "After 3 shots, next shot: chain limit +3, guaranteed to trigger Elemental Effect",
+      "zh": "射击3次后，下一次射击传导上限+3，且必定造成元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9456,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1602",
+      "en": "<sprite name=icon_wpskill>Can be charged up to 3 times, each charge performs 5 forward thrusts",
+      "zh": "<sprite name=icon_wpskill>最多进行3段蓄力，每段蓄力可向前方刺击5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9527,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13114",
+      "en": "Scatter Projectiles +3; scatter range +100%",
+      "zh": "散射弹道数+3，散射范围增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9528,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13115",
+      "en": "Weak points are exposed without aiming. After hitting an enemy, CritX +0.6x for 5s (up to 3.0x)",
+      "zh": "未开镜时也会暴露敌人弱点，射击命中敌人后暴击倍率+0.6x（最高3.0x）持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9744,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1217",
+      "en": "Viper Sight",
+      "zh": "王蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9745,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1314",
+      "en": "Jackpot",
+      "zh": "天机铳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9746,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1516|state_name_33768",
+      "en": "Drift Shard",
+      "zh": "碎珏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9747,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1709|state_name_33099",
+      "en": "Armillary Sash",
+      "zh": "缚妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9748,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1217",
+      "en": "After triggering 3 Critical Hits, next Critical Hit fires a spread shot, dealing Critical DMG to the 3 nearest enemies within 8m of the target\\n<sprite name=icon_wpskill>While aiming, reveals weak points of enemies in sight",
+      "zh": "触发3次暴击后，下1次暴击会进行弹道散射，对目标周围8米范围内最近的3名敌人造成暴击伤害\\n<sprite name=icon_wpskill>开启瞄准镜后，会暴露瞄准镜内敌人的弱点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9749,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1709",
+      "en": "Shots chain to up to 3 enemies. On hit: enemy Obtain 1 Ping stack; on Elemental Effect: enemy Obtain 2 Ping stacks (max 8 stacks)\\n<sprite name=icon_wpskill>Detonate Ping. More Ping stacks = higher DMG, more hits\\n<sprite name=icon_wptype>Fire DMG|Corrosion DMG|Lightning DMG",
+      "zh": "射击命中后弹道会在至多3名敌人间传导，射击命中时敌人获得1层标记，造成元素异常时敌人获得2层标记（最高8层）\\n<sprite name=icon_wpskill>引爆标记。标记层数越高，造成伤害越高，伤害次数越多\\n<sprite name=icon_wptype>火焰伤害|腐蚀伤害|雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9767,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13116",
+      "en": "+10% RoF for 6s when all four shots hit (up to +50%)",
+      "zh": "四连发全部命中时，射击速度增加10%，持续6秒（最高+50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10581,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1316",
+      "en": "Gain 1 stack of Enhance after hitting a weak spot. Enhance the next Weapon Skill, increasing DMG and area effects\\n<sprite name=icon_wpskill>Fire a saw blade that deals continuous DMG and Complete Reload",
+      "zh": "射击命中弱点后获得1层强化层数，强化下1次武器技能，提高伤害与范围效果\\n<sprite name=icon_wpskill>发射造成持续伤害的锯片并完成换弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10582,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1416",
+      "en": "Charge to fire a laser that explodes upon hitting enemies. Weapon enters a charging state after firing\\n<sprite name=icon_wpskill>Activating at the right time will fire a sky laser at enemies hit by this shot",
+      "zh": "蓄力发射激光，命中敌人时爆炸。武器开火后进入充能状态\\n<sprite name=icon_wpskill>在特定时间激活将对本次射击命中的敌人发射天降激光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10583,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1608",
+      "en": "Quickly cleave enemies, hitting enemies restores Weapon Skill resource. Also restores Weapon Skill resource while moving.\\n<sprite name=icon_wpskill>Resource capacity: $num. After energy is fully charged, enter Enhanced Status to enhance attacks",
+      "zh": "快速斩击敌人，命中敌人或移动时会为武器充能\\n<sprite name=icon_wpskill>资源上限：$num。能量蓄满后可进入强化状态，强化斩击范围与效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10584,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1513",
+      "en": "After hitting a teammate, grant them a damage reduction Shield. When the Shield is applied or hit, it triggers 1 Lightning Chain\\n<sprite name=icon_wpskill>Max resources: $num. Charge when applying a Shield or scoring a Critical hit without aiming. Aiming and shooting consumes energy to Enhance the next shot with higher CritX. Upon hit, grant yourself a Shield and extend the duration of the ally with the shortest Shield duration. If an enemy is hit, all Shields trigger 1 Lightning Chain against them",
+      "zh": "命中队友后为其添加减伤护盾，护盾在添加或受击时会触发1道闪电链\\n<sprite name=icon_wpskill>资源上限：$num。添加护盾或未开镜暴击时充能。开镜射击时消耗能量使下次射击获得强化，暴击倍率更高，命中时为自身添加护盾，并为护盾持续时间最少的友方延长持续时间；若命中敌人，所有护盾对其触发1次闪电链",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10770,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1020",
+      "en": "Purgator",
+      "zh": "彻幽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10841,
+      "section": "NormalText",
+      "rawKey": "weapon_name_1608|state_name_33886",
+      "en": "Cloud Edge",
+      "zh": "凌云",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10882,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4945",
+      "en": "+4m Bleed spread range. When Critical hit lands on an enemy, enemies within the spread range that are already Bleeding immediately take 3 ticks of Bleed DMG",
+      "zh": "流血扩散范围+4米，范围内敌人若处于流血效果则额外受到3次流血伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10883,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4946",
+      "en": "Critical hit spreads Bleed 2 times. +50% Bleed DMG",
+      "zh": "暴击时扩散2次流血效果，流血伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10884,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13121",
+      "en": "After attack hits an enemy, +6% attack speed for 10s (up to 30%, up to 60% when in enhanced state).",
+      "zh": "斩击命中敌人后，攻击速度提高6%，持续10秒（最高30%，强化状态最高60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10885,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13122",
+      "en": "Attacks can Cleave out sword energy with longer Range",
+      "zh": "斩击可以挥砍出射程较远的剑气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10886,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13123",
+      "en": "Shooting hit triggers Reload Time -50%. After reloading, Lucky Shot Chance +50% for 5s (max 150%)",
+      "zh": "命中敌人即可激活快速换弹。换弹后，幸运一击几率+50%（最高150%），持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10887,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13124",
+      "en": "For every 2 Projectiles from this shot that hit an enemy, next shot's Projectiles +1 (max +8)",
+      "zh": "当次射击每有2发弹道命中敌人，下次射击的弹道数+1（最高+8）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10888,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13125",
+      "en": "50% chance to produce 1 extra Starlight when hitting weak points. After Pick up, the Starlight bounces towards the enemy that produced it or the nearest enemy, dealing Critical DMG",
+      "zh": "命中弱点时有50%概率额外产出1枚星辉。拾取星辉后，星辉会弹向产出星辉的敌人或是最近的敌人，造成暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10889,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13126",
+      "en": "-40% charge time. Gain Lucky Shot Chance based on charge time (Max 100%)",
+      "zh": "蓄力时间降低40%，蓄力可额外提高幸运一击几率（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10890,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13127",
+      "en": "If a shot at 100% charge deals a Critical hit, the next 5 shots are guaranteed to have 100% charge effect",
+      "zh": "蓄满力射击并造成暴击后，接下来5次射击固定拥有满蓄效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11325,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1215",
+      "en": "After a Critical, drops 1 Starlight. Pick up to gain 1 stack of Starlight Enhancement: Attacks are guaranteed to be Critical with higher CritX, dealing Critical DMG to enemies within a certain range upon hit. Higher Starlight Enhancement stacks increase RoF",
+      "zh": "暴击时掉落1个星辉，拾取星辉后8秒内射击必定暴击。星辉层数越高，射击速度越快，暴击倍率越高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11362,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1306",
+      "en": "Shoots when pressing and releasing the Fire Button. After defeating an enemy or having 2 bullets from the same Magazine hit an enemy, the next reload's Reload Time is reduced by 50%",
+      "zh": "按下和松开开火键时都会射击。击败敌人或同一弹夹内两次射击命中敌人，可激活快速换弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11363,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1503",
+      "en": "After charging, fires a powerful bolt. CritX increases with charge duration.",
+      "zh": "蓄力后发射强力弩箭。蓄力时间越长，暴击倍率越高，弩箭半径越大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11364,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4961",
+      "en": "50% chance to drop 1 extra Star Radiance on Critical. After picking up Star Radiance, it bounces to the enemy who dropped it or the nearest enemy, dealing Critical DMG",
+      "zh": "暴击时有50%概率额外掉落1个星辉。拾取星辉后，星辉会飞向敌人，造成暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11367,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13128",
+      "en": "For every 1 enemy hit by a single Explosion, the falling laser deals an additional instance of 60% Final DMG.",
+      "zh": "单次爆炸每命中1个敌人，天降激光额外造成1次最终伤害为60%的伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11383,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13045",
+      "en": "When Lightning Chain deals damage to the same enemy, the damage increases with each hit",
+      "zh": "闪电链对同一个敌人造成伤害时，伤害逐次提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11384,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13130",
+      "en": "Energy gain efficiency doubled. Each time you aim and shoot, consume up to 8 additional energy to Enhance the current shot and increase the Shield's damage reduction ratio",
+      "zh": "能量获取效率翻倍。每次开镜射击时额外消耗最多8点能量，强化当次射击并提高护盾的减伤比例",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11385,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13131",
+      "en": "After the saw blade defeats a hit enemy, it deals DMG to surrounding enemies and gains 1 stack of Enhance",
+      "zh": "锯片击败命中的敌人后会对周围其他敌人造成伤害，并获得1层强化层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11386,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_13132",
+      "en": "For each stack of Enhance, fire 1 additional saw blade when using Weapon Skill, but its final DMG is reduced",
+      "zh": "每有1层强化层数，使用武器技能时额外发射1枚锯片，其造成的最终伤害降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11548,
+      "section": "NormalText",
+      "rawKey": "weapon_desc_1421",
+      "en": "Charge to fire 1 sustained laser that deals multiple hits, with the last hit dealing the highest DMG\\n<sprite name=icon_wpskill>Resources limit: $num. Hits grant Weapon Recharge. When fully charged, activate the Enhanced state: laser DMG increased, and summons 4 Glow Sprites that attack alongside your shots",
+      "zh": "蓄力发射1条持续型激光，可造成多段伤害，最后1段伤害最高\\n<sprite name=icon_wpskill>资源上限：$num。射击命中时可为武器充能，能量蓄满后可开启强化状态：激光伤害增加，并召唤4个荧光精灵，它们会在射击时协同攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11692,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4971",
+      "en": "After charging, next shot projectile penetration +2, and deals additional DMG on hit",
+      "zh": "蓄力完成后，本次射击弹道穿透+2，且在命中时额外造成一次武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11693,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4972",
+      "en": "While charging, deal 5% Weapon DMG to enemies within 6 meters every 0.2s",
+      "zh": "蓄力时，每0.2秒对6米范围内的敌人造成5%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11694,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4973",
+      "en": "-10% Charge time. +30% Lucky Shot Chance",
+      "zh": "蓄力时间减少10%，幸运一击几率+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11695,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4974",
+      "en": "Attack Range +2m. For every 1 enemy hit by a single attack, Lucky Shot Chance of next attack +30% (up to 100%)",
+      "zh": "攻击范围+2米。单次攻击每命中1名敌人，下次攻击的幸运一击几率+30%（最高150%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11696,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4975",
+      "en": "When a single explosion hits 3 or more enemies, trigger 1 additional explosion",
+      "zh": "单次爆炸命中3名及以上敌人时，额外造成1次爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11697,
+      "section": "NormalText",
+      "rawKey": "inscription_desc_4976",
+      "en": "After reloading, +2m Explosion Range and +50% Lucky Shot Chance for the next shot",
+      "zh": "换弹后，下次射击的爆炸范围+2米，幸运一击几率+50%",
+      "wrapFont": true
+    }
+  ]
+}

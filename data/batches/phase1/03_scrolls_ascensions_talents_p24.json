@@ -1,0 +1,1392 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p24",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 173,
+  "items": [
+    {
+      "rowIndex": 12820,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3904_2",
+      "en": "Gain 2 count stacks per 2 [Scattered Radiance] stacks obtained. Flight duration extended by up to 10s",
+      "zh": "每获得2层【散华】获得2层计数。飞行时间最多延长10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12821,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3904_3",
+      "en": "Gain 3 stacks of count for every 2 [Scattered Radiance] stacks obtained. Flight time extended by up to 15s",
+      "zh": "每获得2层【散华】获得3层计数。飞行时间最多延长15秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12822,
+      "section": "NormalText",
+      "rawKey": "state_desc_40066_1|state_desc_40096_1",
+      "en": "+(ResAttMul/100)% Sigil Art base value",
+      "zh": "符术基础数值增加(ResAttMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12823,
+      "section": "NormalText",
+      "rawKey": "state_desc_40095_1",
+      "en": "When using Secondary Skill, has a (FinalValue)% chance to Refund the use consumed",
+      "zh": "消耗次要技能使用时有(FinalValue)%几率返还消耗次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12847,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_29011",
+      "en": "Mystic Stele",
+      "zh": "玄碑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12850,
+      "section": "NormalText",
+      "rawKey": "talent_name_3901|suit_item_15314_3|seasonsuit_item_15230_3",
+      "en": "Refined Radiance",
+      "zh": "炼华妙法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12851,
+      "section": "NormalText",
+      "rawKey": "talent_name_3902|suit_item_15314_5|seasonsuit_item_15230_5",
+      "en": "Boundless Radiance",
+      "zh": "华光万丈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12852,
+      "section": "NormalText",
+      "rawKey": "talent_name_3903|state_name_39788",
+      "en": "Cloud Catcher",
+      "zh": "捉云妙手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12853,
+      "section": "NormalText",
+      "rawKey": "talent_name_3905",
+      "en": "Darkmoon Munitions",
+      "zh": "玄月弹库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12854,
+      "section": "NormalText",
+      "rawKey": "talent_name_3906|suit_item_15315_1|seasonsuit_item_15231_1",
+      "en": "Moonflare",
+      "zh": "月华迸发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12855,
+      "section": "NormalText",
+      "rawKey": "talent_name_3907",
+      "en": "Brilliant Stars",
+      "zh": "星曜昭昭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12856,
+      "section": "NormalText",
+      "rawKey": "talent_name_3908",
+      "en": "Moon Among Stars",
+      "zh": "众星捧月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12857,
+      "section": "NormalText",
+      "rawKey": "talent_name_3909|suit_item_15318_1|seasonsuit_item_15234_1",
+      "en": "Interwoven Radiance",
+      "zh": "交相辉映",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12858,
+      "section": "NormalText",
+      "rawKey": "talent_name_3910",
+      "en": "Star River Mirage",
+      "zh": "星河重影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12859,
+      "section": "NormalText",
+      "rawKey": "talent_name_3911|state_name_34007",
+      "en": "Star Confluence",
+      "zh": "星元汇流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12860,
+      "section": "NormalText",
+      "rawKey": "talent_name_3913|suit_item_15316_3|state_name_34011|seasonsuit_item_15232_3",
+      "en": "Moon Impact",
+      "zh": "辉月冲击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12861,
+      "section": "NormalText",
+      "rawKey": "talent_name_3914|state_name_33973",
+      "en": "Moonshadow Raiment",
+      "zh": "月影霓裳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12862,
+      "section": "NormalText",
+      "rawKey": "talent_name_3915|suit_item_15317_1|state_name_33304|seasonsuit_item_15233_1",
+      "en": "Moonlit Ascent",
+      "zh": "胧月增辉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12863,
+      "section": "NormalText",
+      "rawKey": "talent_name_3916|suit_item_15316_4|seasonsuit_item_15232_4",
+      "en": "Phantom Moon Cycle",
+      "zh": "幻月流转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12864,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3906_1",
+      "en": "Primary weapon Explosion Range +20%. If a Monster is within 50% of the explosion radius from the explosion center, +50% DMG dealt to it",
+      "zh": "主武器的爆炸范围增加20%。若怪物距离爆炸中心小于爆炸半径的50%，对其造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12865,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3906_2",
+      "en": "Primary weapon Explosion Range +40%. If a Monster is within 70% of the explosion radius from the explosion center, +50% DMG dealt to it; if within 30%, +100% DMG dealt to it",
+      "zh": "主武器的爆炸范围增加40%。若怪物距离爆炸中心小于爆炸半径的70%，对其造成的伤害增加50%；若距离小于30%，对其造成的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12866,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3906_3",
+      "en": "+60% Explosion Range for primary Weapon. +100% DMG to Monsters within 70% of the Explosion radius from the center; +200% DMG within 30%",
+      "zh": "主武器的爆炸范围增加60%。若怪物距离爆炸中心小于爆炸半径的70%，对其造成的伤害增加100%；若距离小于30%，对其造成的伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12869,
+      "section": "NormalText",
+      "rawKey": "state_name_40099",
+      "en": "Hero Core - Loong",
+      "zh": "英雄核心-胧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12870,
+      "section": "NormalText",
+      "rawKey": "state_desc_1929_1",
+      "en": "Floating Cannon Projectiles +(n*1)",
+      "zh": "浮游炮弹道数+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12871,
+      "section": "NormalText",
+      "rawKey": "state_desc_1937_1",
+      "en": "CritX +(n*1.0)x",
+      "zh": "暴击倍率+(n*1.0)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12872,
+      "section": "NormalText",
+      "rawKey": "state_desc_34064_1",
+      "en": "Consumes (15+10*n) points of [Moon Radiance] per second and fires (8+4*n) projectiles, Final DMG increased by (100*n)%",
+      "zh": "每秒消耗(15+10*n)点【月华】并发射(8+4*n)发弹道，最终伤害提高(100*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12873,
+      "section": "NormalText",
+      "rawKey": "state_desc_34065_1",
+      "en": "[Rhythm] no longer generates [Note Bubble]s, but is Converted into [Chord] instead. Charged weapons consuming [Chord] to fire can also inflict [Vulnerable]",
+      "zh": "【律动】不再生成【音符泡】，而是会转换为【弦】。蓄力武器消耗【弦】进行射击时也能施加【易损】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12874,
+      "section": "NormalText",
+      "rawKey": "state_desc_39995_1",
+      "en": "+(DamValue/100)% Weapon DMG, +(LuckyValue)% Lucky Shot Chance",
+      "zh": "武器伤害+(DamValue/100)%，幸运一击几率+(LuckyValue)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12875,
+      "section": "NormalText",
+      "rawKey": "state_desc_40099_1",
+      "en": "Ally projectiles gain +(n*3)% final DMG after passing through the barrier",
+      "zh": "友方投射物穿过屏障后最终伤害提高(n*3)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12876,
+      "section": "NormalText",
+      "rawKey": "state_desc_40102_1",
+      "en": "Restores (cnt) [Rage] per second",
+      "zh": "每秒恢复(cnt)点【怒气】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12877,
+      "section": "NormalText",
+      "rawKey": "state_desc_40103_1",
+      "en": "Actively used Secondary Skill (n) times",
+      "zh": "已主动使用(n)次次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12878,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13568|suit_item_15314_1|seasonsuit_item_15230_1",
+      "en": "Clear Shadow Radiance",
+      "zh": "清影散华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12879,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13569|state_name_34043|state_name_34059",
+      "en": "Phantom Stars",
+      "zh": "幻影星辰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12880,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13570|state_name_34002|suit_item_15316_1|seasonsuit_item_15232_1",
+      "en": "Moon Detonation",
+      "zh": "皎月爆发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12881,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13742",
+      "en": "For each [Sigil Art] selected, +6% Final DMG dealt; the bonus is doubled for Legendary/Mythic-quality [Sigil Art]. For each Boss defeated in the first three acts (including those defeated before acquiring the Spiritual Blessing), 1 random off-field [Sigil Art] brought into the run is upgraded to Legendary quality",
+      "zh": "每装配1个【符术】，造成的最终伤害提高6%，传说/神话品质【符术】的加成效果翻倍。每击败1个前三幕的首领（包括获取灵佑前的击败），可将1个随机的场外带入【符术】提升为传说品质",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12905,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6791",
+      "en": "Loong - Water Moon",
+      "zh": "胧-镜花水月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12906,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6792",
+      "en": "Loong - Windstride",
+      "zh": "胧-御风而行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12907,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6793|state_name_40061|state_name_40134",
+      "en": "Loong - Breeze Ward",
+      "zh": "胧-清风御体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12908,
+      "section": "NormalText",
+      "rawKey": "state_name_34057|sublime_name_6795",
+      "en": "Loong - Waxing Moon",
+      "zh": "胧-月渐满盈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12909,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6791",
+      "en": "During Flight, [Moonshadow] can Pick up nearby drops, with a 50% increased pickup range. When Flight ends, enemies within 5m of [Moonshadow] are knocked back",
+      "zh": "飞行期间，【月影】可拾取附近的掉落物，且拾取范围增加50%。飞行结束时，会击退【月影】5米范围内的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12910,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6792|herogradepf_desc_6932",
+      "en": "During Flight, +4m Dash distance, +30% Movement Speed, +50% Ballistic Speed",
+      "zh": "飞行期间，冲刺距离增加4米，移动速度增加30%，弹道速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12911,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6795",
+      "en": "For every 1500 [Moon Radiance] consumed, +33% chance for Launcher Exclusive Inscriptions to appear, +33% Moonburst charge speed (up to 3 stacks)",
+      "zh": "每消耗1500点【月华】，发射器专属铭刻的出现几率增加33%、【月华炮】的蓄力速度增加33%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13161,
+      "section": "NormalText",
+      "rawKey": "state_name_40066",
+      "en": "Fury Boon",
+      "zh": "愤怒增益",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13295,
+      "section": "NormalText",
+      "rawKey": "talent_name_3904|suit_item_15314_4|state_name_34068|seasonsuit_item_15230_4",
+      "en": "Radiant Billow",
+      "zh": "光华云涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13296,
+      "section": "NormalText",
+      "rawKey": "talent_name_3912",
+      "en": "Nebula Bane",
+      "zh": "星云布厄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13297,
+      "section": "NormalText",
+      "rawKey": "talent_name_3917|state_name_39972|suit_item_15316_5|seasonsuit_item_15232_5",
+      "en": "Phantom Moon Gleam",
+      "zh": "幻月凝辉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13298,
+      "section": "NormalText",
+      "rawKey": "talent_name_3918|state_name_34012",
+      "en": "Moonwind Cycle",
+      "zh": "风月流转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13299,
+      "section": "NormalText",
+      "rawKey": "talent_name_5046|state_name_34046",
+      "en": "Twin Shadow Moon",
+      "zh": "双影虚月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13300,
+      "section": "NormalText",
+      "rawKey": "talent_name_5047",
+      "en": "Starry Surge",
+      "zh": "星空潮汐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13301,
+      "section": "NormalText",
+      "rawKey": "talent_name_5048|state_name_34051",
+      "en": "Dark Moon Glow",
+      "zh": "玄月散华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13302,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3917_1",
+      "en": "During Flight, 10% of DMG dealt is stored. Each projectile fired by [<link=\"20\"><u>Phantom Moon</u></link>] additionally deals 1% of the stored DMG. When Flight ends, stored DMG is reduced by 100%",
+      "zh": "飞行期间，所造成伤害的10%会被储存。【<link=\"20\"><u>幻月</u></link>】发射的每个弹道将额外造成1%的储存伤害。飞行结束时，储存伤害减少100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13303,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3917_2",
+      "en": "During Flight, 15% of DMG dealt is stored. Each projectile fired by [<link=\"20\"><u>Phantom Moon</u></link>] additionally deals 1% of the stored DMG. When Flight ends, stored DMG is reduced by 75%",
+      "zh": "飞行期间，所造成伤害的15%会被储存。【<link=\"20\"><u>幻月</u></link>】发射的每个弹道将额外造成1%的储存伤害。飞行结束时，储存伤害减少75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13304,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3917_3",
+      "en": "During Flight, 20% of DMG dealt is stored. Each projectile fired by [<link=\"20\"><u>Phantom Moon</u></link>] additionally deals 1% of the stored DMG. When Flight ends, stored DMG is reduced by 50%",
+      "zh": "飞行期间，所造成伤害的20%会被储存。【<link=\"20\"><u>幻月</u></link>】发射的每个弹道将额外造成1%的储存伤害。飞行结束时，储存伤害减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13305,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3917_1",
+      "en": "Stores 10% of DMG dealt. When Flight ends, reduces by 100%",
+      "zh": "储存10%的造成伤害。飞行结束时，减少100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13306,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3917_2",
+      "en": "Stores 15% of DMG dealt. When Flight ends, reduced by 75%",
+      "zh": "储存15%的造成伤害。飞行结束时，减少75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13307,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3917_3",
+      "en": "Stores 20% of DMG dealt. When Flight ends, reduced by 50%",
+      "zh": "储存20%的造成伤害。飞行结束时，减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13309,
+      "section": "NormalText",
+      "rawKey": "state_name_39923|state_name_40108|s9talisman_name_52231|s9talisman_name_52273",
+      "en": "Spirit Enhance",
+      "zh": "灵力强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13310,
+      "section": "NormalText",
+      "rawKey": "state_name_39942",
+      "en": "Rage",
+      "zh": "怒气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13311,
+      "section": "NormalText",
+      "rawKey": "state_name_39979|state_name_40110|s9talisman_name_52222|s9talisman_name_52274",
+      "en": "Magic Enhance",
+      "zh": "魔法强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13312,
+      "section": "NormalText",
+      "rawKey": "state_name_40019|s9seal_name_52446",
+      "en": "Weapon Resources",
+      "zh": "武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13313,
+      "section": "NormalText",
+      "rawKey": "state_name_40047|s9talisman_name_52248",
+      "en": "Qi Armor",
+      "zh": "聚气成甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13314,
+      "section": "NormalText",
+      "rawKey": "state_name_40064|state_name_40116|s9talisman_name_52255|s9talisman_name_52281",
+      "en": "Spell Surge",
+      "zh": "法术涌动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13315,
+      "section": "NormalText",
+      "rawKey": "state_name_40073",
+      "en": "Spell Expansion - Meteor Sigil",
+      "zh": "法术拓展-流星符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13316,
+      "section": "NormalText",
+      "rawKey": "state_name_40078|s9talisman_name_52267",
+      "en": "Level Sigil",
+      "zh": "等级符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13317,
+      "section": "NormalText",
+      "rawKey": "state_name_40086|state_name_40088|s9talisman_name_52257",
+      "en": "Spirit-Burn Arcana",
+      "zh": "燃灵秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13318,
+      "section": "NormalText",
+      "rawKey": "state_name_40096|s9seal_name_52515",
+      "en": "Rage Boon",
+      "zh": "怒气增益",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13319,
+      "section": "NormalText",
+      "rawKey": "state_name_40102|s9seal_name_52431",
+      "en": "Fury Extension",
+      "zh": "愤怒延长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13320,
+      "section": "NormalText",
+      "rawKey": "state_name_40107|s9talisman_name_52268",
+      "en": "Minion Summon",
+      "zh": "仆从召唤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13321,
+      "section": "NormalText",
+      "rawKey": "state_name_40119|s9talisman_name_52283",
+      "en": "Speed Sigil",
+      "zh": "移速符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13322,
+      "section": "NormalText",
+      "rawKey": "state_name_40120",
+      "en": "Swiftness",
+      "zh": "移速之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13323,
+      "section": "NormalText",
+      "rawKey": "state_desc_40077_1",
+      "en": "+(FinalValue/100)% RoF, +(ExtraFinalValue/100) Weapon Projectiles",
+      "zh": "射击速度增加(FinalValue/100)%，武器弹道数增加(ExtraFinalValue/100)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13324,
+      "section": "NormalText",
+      "rawKey": "state_desc_40078_1",
+      "en": "+(FinalValue) temporary Weapon Level, +(ExtraFinalValue/100)% Weapon DMG",
+      "zh": "武器临时等级增加(FinalValue)，武器伤害增加(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13325,
+      "section": "NormalText",
+      "rawKey": "state_desc_40104_1",
+      "en": "+(FireDamValue/100)% Fire DMG, +(FireCountValue/100)% Fire Element counter effect",
+      "zh": "火焰伤害+(FireDamValue/100)%，火焰元素克制效果+(FireCountValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13326,
+      "section": "NormalText",
+      "rawKey": "state_desc_40105_1",
+      "en": "+(ThunDamValue/100)% Lightning DMG, +(ThunCountValue/100)% Lightning Element counter effect",
+      "zh": "雷电伤害+(ThunDamValue/100)%，雷电元素克制效果+(ThunCountValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13327,
+      "section": "NormalText",
+      "rawKey": "state_desc_40106_1",
+      "en": "+(CorDamValue/100)% Corrosion DMG, +(CorCountValue/100)% Corrosive Element counter effect",
+      "zh": "腐蚀伤害+(CorDamValue/100)%，腐蚀元素克制效果+(CorCountValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13328,
+      "section": "NormalText",
+      "rawKey": "state_desc_40107_1",
+      "en": "Triggered (n) times, discards itself and Obtain a Cloud Script after (TriggerCnt) total triggers",
+      "zh": "已触发(n)次，累计触发(TriggerCnt)次后销毁获得云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13329,
+      "section": "NormalText",
+      "rawKey": "state_desc_40108_1",
+      "en": "Secondary Skill DMG increased by (FinalValue/100)%; when casting Secondary Skill, (ExtraFinalValue)% chance to Refund the consumed use",
+      "zh": "次要技能伤害提高(FinalValue/100)%,施放次要技能时有(ExtraFinalValue)%几率返还消耗的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13330,
+      "section": "NormalText",
+      "rawKey": "state_desc_40109_1",
+      "en": "Restores (FinalValue/10000)% Hero resources per second, +(SDFinalValue/100)% Skill DMG",
+      "zh": "每秒回复(FinalValue/10000)%点英雄资源，技能伤害增加(SDFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13331,
+      "section": "NormalText",
+      "rawKey": "state_desc_40110_1",
+      "en": "+(FinalValue/100)% Primary Skill DMG, -(ExtraFinalValue/100)% Primary Skill CD",
+      "zh": "主要技能伤害提高(FinalValue/100)%,主要技能冷却时间减少(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13332,
+      "section": "NormalText",
+      "rawKey": "state_desc_40111_1",
+      "en": "+(FinalValue/100)% Skill DMG, (ExtraFinalValue/100)% chance to deal 1 extra hit of DMG when dealing Skill DMG",
+      "zh": "技能伤害增加(FinalValue/100)%，造成技能伤害时(ExtraFinalValue/100)%的几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13333,
+      "section": "NormalText",
+      "rawKey": "state_desc_40112_1",
+      "en": "After using Primary Skill, (FinalValue/100)% chance to reset Primary Skill CD; when a Sigil Art takes effect, (ExtraFinalValue/100)% chance to gain 1 temporary Primary Skill use",
+      "zh": "使用主要技能后有(FinalValue/100)%几率刷新主要技能冷却，符术生效时有(ExtraFinalValue/100)%几率获得1次临时主要技能次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13334,
+      "section": "NormalText",
+      "rawKey": "state_desc_40114_1",
+      "en": "+(FinalValue/100)% final DMG of the 1st bullet, -(ExtraFinalValue/100)% Reload Time",
+      "zh": "第1发子弹的最终伤害提高(FinalValue/100)%，换弹时间减少(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13335,
+      "section": "NormalText",
+      "rawKey": "state_desc_40116_1",
+      "en": "+(FinalValue/100)% Sigil Art base DMG, +(ExtraFinalValue/100)% Projectiles",
+      "zh": "符术基础伤害增加(FinalValue/100)%，弹道数量增加(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13336,
+      "section": "NormalText",
+      "rawKey": "state_desc_40117_1",
+      "en": "+(FinalValue/100)% Movement Speed, (ExtraFinalValue/100)% chance to gain 1 temporary Dash use when a Sigil Art takes effect",
+      "zh": "移动速度增加(FinalValue/100)%，符术生效时有(ExtraFinalValue/100)%几率获得1次临时的冲刺技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13337,
+      "section": "NormalText",
+      "rawKey": "state_desc_40119_1",
+      "en": "Triggered (n) times. After triggering (TriggerCnt) times in total, discards itself and Obtain Cloud Script [Speed Firepower]",
+      "zh": "已触发(n)次，累计触发(TriggerCnt)次后销毁自身，同时获得云箓【移速火力】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13338,
+      "section": "NormalText",
+      "rawKey": "state_desc_40122_1",
+      "en": "+(FinalValue/100)% Secondary Skill range and target count. Each enemy hit by this Secondary Skill cast: +(ExtraFinalValue/100)% DMG for that hit",
+      "zh": "次要技能范围和目标数量增加(FinalValue/100)%，当次次要技能每命中1个敌人，则该次伤害增加(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13346,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6794",
+      "en": "When using [Star Toss], [Wind Rider] CD -1s. Primary Weapon Explosion Range +2m; if the Primary Weapon has no Explosion attribute, Weapon DMG +60%",
+      "zh": "使用【掷星】时，【凭虚御风】的冷却时间减少1秒。主武器爆炸范围+2米，若主武器无爆炸属性，则武器伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13440,
+      "section": "NormalText",
+      "rawKey": "state_name_39949|s9seal_name_52405",
+      "en": "Spell Enhance",
+      "zh": "法术强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13443,
+      "section": "NormalText",
+      "rawKey": "state_name_39955|benediction_name_13739",
+      "en": "Sigil Mastery",
+      "zh": "符法精通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13444,
+      "section": "NormalText",
+      "rawKey": "state_name_40124|s9talisman_name_52285",
+      "en": "Weakness Sigil",
+      "zh": "虚弱符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13445,
+      "section": "NormalText",
+      "rawKey": "state_name_40125|s9talisman_name_52287",
+      "en": "Deceit Sigil",
+      "zh": "虚妄符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13446,
+      "section": "NormalText",
+      "rawKey": "state_desc_40124_1",
+      "en": "-(FinalValue/100)% Movement Speed",
+      "zh": "移动速度减少(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13447,
+      "section": "NormalText",
+      "rawKey": "state_desc_40125_1",
+      "en": "-(FinalValue/100)% Final DMG",
+      "zh": "最终伤害降低(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13448,
+      "section": "NormalText",
+      "rawKey": "state_desc_40126_1",
+      "en": "Restores (FinalValue/100)% of Magazine Ammo per second. +(ExtraFinalValue/100)% Weapon Magazine Capacity",
+      "zh": "每秒回复(FinalValue/100)%的弹夹弹药。武器弹夹容量增加(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13449,
+      "section": "NormalText",
+      "rawKey": "state_desc_40127_1",
+      "en": "Restores (FinalValue)% Weapon Resources per second, +(ExtraFinalValue/100)% Weapon Skill DMG",
+      "zh": "每秒回复(FinalValue)%的武器资源，武器技能伤害增加(ExtraFinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13450,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13740",
+      "en": "Sigil Dojo",
+      "zh": "灵符道场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13451,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13741",
+      "en": "Mythic Codex",
+      "zh": "神话道册",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13452,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13742|state_name_40128",
+      "en": "Midas Sigil",
+      "zh": "点符成金",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13479,
+      "section": "NormalText",
+      "rawKey": "state_name_8178",
+      "en": "Scorch",
+      "zh": "灼伤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13480,
+      "section": "NormalText",
+      "rawKey": "state_name_8179",
+      "en": "Burn",
+      "zh": "灼烧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13481,
+      "section": "NormalText",
+      "rawKey": "state_desc_8178_1",
+      "en": "When [Scorch] reaches 100, gains the [Burn] status",
+      "zh": "【灼伤】达到100后，获得【灼烧】状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13482,
+      "section": "NormalText",
+      "rawKey": "state_desc_8179_1",
+      "en": "Take (20+8% max Total HP) True DMG every 0.5s",
+      "zh": "每0.5秒受到(20+8%最大生命总值)的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13493,
+      "section": "NormalText",
+      "rawKey": "state_desc_40128_1",
+      "en": "Final DMG +(dam)%",
+      "zh": "最终伤害提高(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13495,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13571|state_name_34064",
+      "en": "Moonfall",
+      "zh": "月华倾泻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13546,
+      "section": "NormalText",
+      "rawKey": "talent_name_2603|state_name_34055",
+      "en": "Rhythm Tide",
+      "zh": "弦酣浪涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13547,
+      "section": "NormalText",
+      "rawKey": "talent_name_2604",
+      "en": "Hidden Note",
+      "zh": "弦外之音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13548,
+      "section": "NormalText",
+      "rawKey": "talent_name_2606|suit_item_15323_5",
+      "en": "Gale Fingers",
+      "zh": "疾风指法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13549,
+      "section": "NormalText",
+      "rawKey": "talent_name_2609|state_name_39811",
+      "en": "Chord Rush",
+      "zh": "急弦快射",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13550,
+      "section": "NormalText",
+      "rawKey": "talent_name_2610|state_name_39810",
+      "en": "Crescendo",
+      "zh": "循律强击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13551,
+      "section": "NormalText",
+      "rawKey": "talent_name_2611|suit_item_15322_5",
+      "en": "Fermata",
+      "zh": "屏息凝神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13552,
+      "section": "NormalText",
+      "rawKey": "talent_name_2612|state_name_34019|suit_item_15322_3",
+      "en": "Symphonic Cadenza",
+      "zh": "交响华彩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13553,
+      "section": "NormalText",
+      "rawKey": "talent_name_2613",
+      "en": "Power Chord",
+      "zh": "弹响激音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13554,
+      "section": "NormalText",
+      "rawKey": "talent_name_2615",
+      "en": "Piercing Note",
+      "zh": "透体清音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13555,
+      "section": "NormalText",
+      "rawKey": "talent_name_2616|state_name_33996",
+      "en": "Echo Surge",
+      "zh": "叠韵激荡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13556,
+      "section": "NormalText",
+      "rawKey": "talent_name_2617",
+      "en": "Unending Melody",
+      "zh": "弦歌不辍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13557,
+      "section": "NormalText",
+      "rawKey": "talent_name_2618",
+      "en": "Layered Chord",
+      "zh": "重弦叠影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13558,
+      "section": "NormalText",
+      "rawKey": "talent_name_5043|state_name_33987",
+      "en": "Note Swell",
+      "zh": "音潮迭起",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13559,
+      "section": "NormalText",
+      "rawKey": "talent_name_5044|state_name_34048|state_name_34049",
+      "en": "Wild Chord",
+      "zh": "狂弦潮音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13560,
+      "section": "NormalText",
+      "rawKey": "talent_name_5045|state_name_34060",
+      "en": "Golden Echo",
+      "zh": "金韵回音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13561,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2606_1|talent_briefdesc_2606_1|talent_intro_2606",
+      "en": "Shots from non-fully-charged Weapons deal 2 DMG when hitting [Note Bubbles]. During [Ensemble], [Chord] gains are doubled",
+      "zh": "非满蓄力武器射击命中【音符泡】时将造成2点伤害。【共奏】持续期间，【弦】的获取翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13562,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2612_1|talent_briefdesc_2612_1|talent_intro_2612",
+      "en": "During [Ensemble], +100% weapon Stability, and the Final DMG bonus provided by [Chord] to charge weapons is increased to 50%",
+      "zh": "【共奏】持续期间，武器的稳定性提高100%，【弦】提供的蓄力武器最终伤害加成提高至50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13563,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2618_1|talent_briefdesc_2618_1|talent_intro_2618",
+      "en": "Obtain 6 [Chord] stacks when entering [Ensemble]. During [Ensemble], the stack limit of [Chord] is doubled",
+      "zh": "进入【共奏】时获得6层【弦】，【共奏】持续期间，【弦】的层数上限翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13564,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5043_1",
+      "en": "+50% to the bonus effects obtained by [Chain Blast]. Breaking 3 [Note Bubbles] generates 1 [Resonant Note]\\nResonant Note: causes 1 Explosion per second with 100% Final DMG and 150% Explosion Range; [Resonant Notes] continuously track enemies for 10s",
+      "zh": "【连爆】获得的加成效果增加50%。每击破3个【音符泡】会生成一个【共鸣音符】\\n共鸣音符：每秒造成1次100%最终伤害、150%爆炸范围的爆炸，【共鸣音符】会持续追踪敌人，持续10秒\\n共鸣音符：每秒造成1次100%最终伤害、150%爆炸范围的爆炸，【共鸣音符】会持续追踪敌人，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13570,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13573|state_name_34009|state_name_34028",
+      "en": "Unbidden Notes",
+      "zh": "弦音自起",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13571,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13574|state_name_34023|state_name_39780|suit_item_15322_1",
+      "en": "Presto Rain",
+      "zh": "急弦快雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13572,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13575",
+      "en": "Sustained Presto",
+      "zh": "长弦快奏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13575,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6801|herogradepf_desc_6936",
+      "en": "During [Ensemble], +50% Movement Speed, and [Note Bubble] base DMG +200",
+      "zh": "【共奏】持续期间，移动速度增加50%，【音符泡】的基础伤害增加200",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13576,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6802|herogradepf_desc_6937",
+      "en": "+20 Max Shield. After defeating an enemy, +20% Shield recovery speed for 8s (up to 3 stacks)",
+      "zh": "护盾上限+20。击败敌人后，护盾恢复速度增加20%，持续8秒（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13577,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6803|herogradepf_desc_6938",
+      "en": "When [Note Bubble] deals DMG to an enemy, applies 1 stack of [Vulnerable]: +5% DMG taken, -10% Movement Speed (up to 6 stacks)",
+      "zh": "【音符泡】对敌人造成伤害时为其叠加1层【易损】：受到的伤害提高5%、移动速度减少10%（最多6层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13578,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6804",
+      "en": "In Act 2's Ready room, Select 1 of 3 Enhancements to Obtain (triggers only once)",
+      "zh": "可在二幕准备室从3个强化中选择1个获取（仅触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13579,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6805|herogradepf_desc_6940",
+      "en": "When [Note Bubble] spawns, it triggers 1 Explosion, and has a 30% chance to Obtain 1 [Chord] stack when it disappears",
+      "zh": "【音符泡】生成时会造成1次爆炸，且消失时有30%几率获得1层【弦】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13605,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3907_2",
+      "en": "+400% Base DMG, +1m DMG range",
+      "zh": "基础伤害增加400%，伤害范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13606,
+      "section": "NormalText",
+      "rawKey": "state_name_40097|s9seal_name_52562",
+      "en": "Growth Cooldown",
+      "zh": "成长冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13607,
+      "section": "NormalText",
+      "rawKey": "state_desc_40097_1",
+      "en": "Sigil Art CD -(FinalCDReduce/100)%",
+      "zh": "符术冷却时间-(FinalCDReduce/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13608,
+      "section": "NormalText",
+      "rawKey": "state_desc_40133_1",
+      "en": "Triggered (n) times; after triggering (TriggerCnt) times in total, discard and upgrade quality",
+      "zh": "已触发(n)次，累计触发(TriggerCnt)次后销毁并提升品质",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13631,
+      "section": "NormalText",
+      "rawKey": "state_desc_40053_1|state_desc_40054_1",
+      "en": "+(FinalValue/100)% all DMG",
+      "zh": "所有伤害增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13646,
+      "section": "NormalText",
+      "rawKey": "state_name_33980",
+      "en": "Chord",
+      "zh": "弦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13647,
+      "section": "NormalText",
+      "rawKey": "state_name_34031",
+      "en": "Chain Blast",
+      "zh": "连爆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13648,
+      "section": "NormalText",
+      "rawKey": "state_name_34037|module_name_16109",
+      "en": "Rushing Score",
+      "zh": "急浪乐谱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13649,
+      "section": "NormalText",
+      "rawKey": "state_name_34042|module_name_16108",
+      "en": "String Guard",
+      "zh": "清弦护体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13650,
+      "section": "NormalText",
+      "rawKey": "state_desc_34028_1|state_desc_34049_1",
+      "en": "[Rhapsody] Count",
+      "zh": "【扫弦】计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13651,
+      "section": "NormalText",
+      "rawKey": "state_desc_39794_1|state_desc_39911_1",
+      "en": "+(dam)% final DMG dealt by charged attacks",
+      "zh": "蓄力攻击造成的最终伤害+(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13671,
+      "section": "NormalText",
+      "rawKey": "state_name_39971",
+      "en": "Bloom Count",
+      "zh": "散华次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13673,
+      "section": "NormalText",
+      "rawKey": "state_name_40121",
+      "en": "Try Again",
+      "zh": "再来一次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13674,
+      "section": "NormalText",
+      "rawKey": "state_desc_34011_1",
+      "en": "[Phantom Moon] and [Moonburst] deal an additional (10*n)% base DMG",
+      "zh": "【幻月】和【月华炮】的基础伤害额外增加(10*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13675,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3905_1|talent_briefdesc_3905_1|talent_intro_3905",
+      "en": "+100% Ammo capacity. Consuming Ammo of non-primary Weapons also grants 25% [Moon Radiance]",
+      "zh": "携弹量增加100%。消耗非主武器弹药时，也可以获得25%的【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13676,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3910_1|talent_intro_3910",
+      "en": "[Star Pivot] pull range +2m. Enemies within range take 30% more DMG and are inflicted with 50% slow. These effects persist for 2s after leaving the range",
+      "zh": "【星枢】的牵引范围+2米。范围内的敌人受到的伤害增加30%，并获得50%的迟缓效果。离开该范围后上述效果仍持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13677,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3918_1|talent_briefdesc_3918_1|talent_intro_3918",
+      "en": "When [Flight] ends, -15% [Wind Rider] CD per 100 [Moon Radiance] consumed during that [Flight] (up to 60%)",
+      "zh": "飞行结束时，该次飞行期间每消耗100点【月华】，【凭虚御风】的冷却时间减少15%（最多60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13683,
+      "section": "NormalText",
+      "rawKey": "state_desc_39993_1",
+      "en": "Final DMG dealt +(n)%",
+      "zh": "造成的最终伤害提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13684,
+      "section": "NormalText",
+      "rawKey": "state_desc_39924_1|state_desc_40013_1",
+      "en": "Next (n) attacks are Enhanced",
+      "zh": "下(n)次攻击获得强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13685,
+      "section": "NormalText",
+      "rawKey": "state_desc_39990_1|state_desc_40006_1",
+      "en": "[Yin-Yang] has been switched (n) times",
+      "zh": "已切换(n)次【阴阳】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13686,
+      "section": "NormalText",
+      "rawKey": "state_desc_40064_1|state_desc_40076_1",
+      "en": "+(AddAttack/100)% Sigil Art base DMG, +(AddTrajectory/100)% Projectiles",
+      "zh": "符术基础伤害增加(AddAttack/100)%，弹道数增加(AddTrajectory/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13699,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6794",
+      "en": "Loong - Moonlit Armament",
+      "zh": "胧-月华兵魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13700,
+      "section": "NormalText",
+      "rawKey": "state_desc_39941_1|state_desc_39978_1",
+      "en": "All Sigil Arts: -(ColdReduce/100)% CD; +(DamMul/100)% Final DMG; +(SpeedMul/100)% Movement Speed",
+      "zh": "所有符术冷却时间减少(ColdReduce/100)%；最终伤害提高(DamMul/100)%；移动速度提高(SpeedMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13705,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5046_1|talent_intro_5046|talent_briefdesc_5046_1",
+      "en": "After [Moonburst] explodes, it leaves a Burn area for 5s, dealing 30% of that hit's DMG to enemies inside every 0.5s. Gain 1 stack per 100 enemies defeated (up to 6 stacks). Each stack increases [Moonburst]'s Final DMG and range by 10%, and on hit it splits into 1 projectile with 50% of [Moonburst]'s Final DMG and Explosion Range",
+      "zh": "【月华炮】爆炸后将留下持续5秒的灼烧区域，每0.5秒对其中的敌人造成本次伤害的30%。每击败100个敌人获得1层状态（最多6层），每层状态使【月华炮】的最终伤害和范围提高10%，且命中时分裂出1发弹道，其最终伤害和爆炸范围均为【月华炮】的50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13706,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5047_1|talent_intro_5047|talent_briefdesc_5047_1",
+      "en": "For every 2 [Star Pivot] activations, the next activation's damage range is increased by 300% and its Final DMG is increased by 200%",
+      "zh": "每激发2次【星枢】，下次激发所造成伤害的范围增加300%、最终伤害提高200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13715,
+      "section": "NormalText",
+      "rawKey": "state_name_40068",
+      "en": "Spell Expansion - Bullet Rain Sigil",
+      "zh": "法术拓展-弹雨符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13716,
+      "section": "NormalText",
+      "rawKey": "state_name_40069",
+      "en": "Spell Expansion - Spirit Sigil",
+      "zh": "法术拓展-灵璇符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13720,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3906_1",
+      "en": "+20% Explosion Range. +50% DMG when within 50% of the Explosion radius",
+      "zh": "爆炸范围增加20%。小于爆炸半径的50%时，造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13721,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3906_2",
+      "en": "+40% Explosion Range. +50% DMG when within 70% of the Explosion radius; +100% DMG when within 30%",
+      "zh": "爆炸范围增加40%。小于爆炸半径的70%时，造成的伤害增加50%；小于30%时，造成的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13722,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3906_3",
+      "en": "+60% Explosion Range. +100% DMG when within 70% of the Explosion radius; +200% DMG when within 30%",
+      "zh": "爆炸范围增加60%。小于爆炸半径的70%时，造成的伤害增加100%；小于30%时，造成的伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13725,
+      "section": "NormalText",
+      "rawKey": "state_desc_39788_1",
+      "en": "+(dam*n)% Lucky Shot Chance",
+      "zh": "幸运一击几率增加(dam*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13726,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3910_1",
+      "en": "[<link=\"18\"><u>Star Pivot</u></link>] pull range +2m. Enemies within the range take +30% DMG and are inflicted with 50% slow. These effects persist for 2s after leaving the range",
+      "zh": "【<link=\"18\"><u>星枢</u></link>】的牵引范围+2米。范围内的敌人受到的伤害增加30%，并获得50%的迟缓效果。离开该范围后上述效果仍持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13733,
+      "section": "NormalText",
+      "rawKey": "module_name_16110",
+      "en": "Cloudstride",
+      "zh": "御云妙法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13734,
+      "section": "NormalText",
+      "rawKey": "module_name_16111",
+      "en": "Cloud and Moon in Reflection",
+      "zh": "云月相映",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13762,
+      "section": "NormalText",
+      "rawKey": "state_desc_39972_1|state_desc_39972_2|state_desc_39972_3",
+      "en": "(StoreDamage) DMG stored, +(ExtraDamage) bonus DMG",
+      "zh": "已存储伤害(StoreDamage)点，附加伤害(ExtraDamage)点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13774,
+      "section": "NormalText",
+      "rawKey": "state_desc_40088_1",
+      "en": "+(FinalValue/100)% Secondary Skill DMG",
+      "zh": "次要技能伤害提高(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13777,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5048_1|talent_briefdesc_5048_1|talent_intro_5048",
+      "en": "Each shot that hits an enemy grants 1 stack of status (max 20 stacks). The next shot consumes all stacks; each stack consumed increases Final DMG by 10% and Explosion Range by 5%. Shots that consume [Scattered Radiance] fire +3 extra projectiles, but accuracy decreases",
+      "zh": "射击每命中1名敌人获得1层状态（最多20层），下次射击消耗所有状态，每消耗1层，最终伤害提高10%、爆炸范围提高5%。消耗【散华】的射击弹道数额外+3，但精准度下降",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13778,
+      "section": "NormalText",
+      "rawKey": "state_desc_40121_1|commonnotify_desc_2643",
+      "en": "[Discard] When a Sigil Art is discarded, it consumes 1 stack of status and has a 50% chance to obtain 1 random [Discard] Sigil Art",
+      "zh": "【销毁】符术销毁时会消耗1层状态，并有50%几率获得1个随机的【销毁】符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13779,
+      "section": "NormalText",
+      "rawKey": "state_name_39991|s9seal_name_52438",
+      "en": "Boon Execute",
+      "zh": "增益处决",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13843,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5044_1|talent_briefdesc_5044_1|talent_intro_5044",
+      "en": "Each time [Chord Strike] is cast, [Chord Strike] Final DMG +30% (up to 150%) for 5s. For each note fired or each stack of [Chord] consumed, gain 1 count (up to 8). When the count reaches 8, casting [Ensemble] enters [Rhapsody]: unable to shoot, randomly fires 4 notes per second around you; Obtain 1 stack of [Chord] for every 10 notes fired, lasting until [Ensemble] ends (for each 50% Charge Speed bonus, or each level of [Piercing Note], the number of notes fired +100%)",
+      "zh": "每施放1次【拨弦】，【拨弦】的最终伤害提高30%（最高150%），持续5秒。每发射1个音符或消耗1层【弦】会获得1层计数（最高为8），计数达到8时，施放【共奏】会进入【扫弦】：无法射击，每秒向周围随机发射4个音符，每发射10个音符可获得1层【弦】，持续至【共奏】结束（蓄力速度加成每有50%，或【透体清音】每有1级，发射数量增加100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13845,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5045_1|talent_briefdesc_5045_1|talent_intro_5045",
+      "en": "Charged shots that hit an enemy increase Weapon DMG by 10% (up to 100%), lasting 5s. Fully charged shots deal True DMG to enemies within 4m equal to 100% of that shot's Weapon DMG",
+      "zh": "蓄力射击命中敌人时会增加10%的武器伤害（最高100%），持续5秒。满蓄力射击命中时会对4米范围内的敌人造成100%当次武器伤害的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13847,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_5043_1|talent_intro_5043",
+      "en": "+50% to the bonus effects obtained by [Chain Blast]. Breaking 3 [Note Bubbles] generates 1 [Resonant Note]\\nResonant Note: causes 1 Explosion per second with 100% Final DMG and 150% Explosion Range; [Resonant Notes] continuously track enemies for 10s",
+      "zh": "【连爆】获得的加成效果增加50%。每击破3个【音符泡】会生成一个【共鸣音符】\\n共鸣音符：每秒造成1次100%最终伤害、150%爆炸范围的爆炸，【共鸣音符】会持续追踪敌人，持续10秒",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p09",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 6686,
+      "section": "NormalText",
+      "rawKey": "task_name_1207",
+      "en": "Work Rest Balance (Ⅲ)",
+      "zh": "劳逸结合（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6687,
+      "section": "NormalText",
+      "rawKey": "task_name_1208",
+      "en": "Aggressive Firepower (Ⅲ)",
+      "zh": "高效火力（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6688,
+      "section": "NormalText",
+      "rawKey": "task_name_1209",
+      "en": "Swift as the wind (Ⅲ)",
+      "zh": "迅捷如风（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6689,
+      "section": "NormalText",
+      "rawKey": "task_name_1210",
+      "en": "Weakness Expose (Ⅲ)",
+      "zh": "揭露弱点（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6690,
+      "section": "NormalText",
+      "rawKey": "task_name_1211",
+      "en": "Weapon Forge (Ⅲ)",
+      "zh": "武器锻造（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6691,
+      "section": "NormalText",
+      "rawKey": "task_name_1212",
+      "en": "Backup Energy (Ⅲ)",
+      "zh": "后备能源（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6692,
+      "section": "NormalText",
+      "rawKey": "task_name_1302",
+      "en": "Scroll Vault",
+      "zh": "秘卷宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6693,
+      "section": "NormalText",
+      "rawKey": "task_desc_1007",
+      "en": "Complete 4 rooms and get hit no more than 15 times while the Primary Skill is cooling down",
+      "zh": "完成4个房间，且在主要技能冷却期间受击不超过15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6694,
+      "section": "NormalText",
+      "rawKey": "task_desc_1008",
+      "en": "Hit at least 40 times in the next 100 shots",
+      "zh": "接下来的100次射击中，命中至少40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6695,
+      "section": "NormalText",
+      "rawKey": "task_desc_1010",
+      "en": "Defeat or assist in defeating 3 enemies within 5s. This task has to be finished 3 times before clearing 3 rooms",
+      "zh": "完成3个房间前，完成3次：5秒内击败/助攻3个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6696,
+      "section": "NormalText",
+      "rawKey": "task_desc_1011",
+      "en": "Before completing 3 rooms, achieve the following 3 times: Defeat/Assist 3 enemies using the weapon within 4 seconds. (Refresh time after defeat/assist)",
+      "zh": "完成3个房间前，完成3次：4秒内使用武器击败/助攻3个敌人（击败/助攻后刷新时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6697,
+      "section": "NormalText",
+      "rawKey": "task_desc_1012",
+      "en": "Defeat/Assist 12 enemies with Secondary Skills (Elite kills count as 3) before clearing 3 stages.",
+      "zh": "完成3个房间前，使用次要技能击败/助攻12个敌人（精英怪算3倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6698,
+      "section": "NormalText",
+      "rawKey": "task_desc_1107",
+      "en": "Complete 4 rooms and get hit no more than 10 times while the Primary Skill is cooling down",
+      "zh": "完成4个房间，且在主要技能冷却期间受击不超过10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6699,
+      "section": "NormalText",
+      "rawKey": "task_desc_1108",
+      "en": "Hit at least 50 times in the next 100 shots",
+      "zh": "接下来的100次射击中，命中至少50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6700,
+      "section": "NormalText",
+      "rawKey": "task_desc_1110",
+      "en": "Before completing 3 rooms, finish 3 times: Defeat/Assist in 3 enemies within 5s",
+      "zh": "完成3个房间前，完成5次：5秒内击败/助攻3个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6701,
+      "section": "NormalText",
+      "rawKey": "task_desc_1111",
+      "en": "Before completing 3 rooms, achieve the following 5 times: Defeat/Assist 3 enemies using the weapon within 4 seconds. (Refresh time after defeat/assist)",
+      "zh": "完成3个房间前，完成5次：4秒内使用武器击败/助攻3个敌人（击败/助攻后刷新时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6702,
+      "section": "NormalText",
+      "rawKey": "task_desc_1112",
+      "en": "Defeat/Assist 16 enemies with Secondary Skills (Elite kills count as 3) before clearing 3 stages.",
+      "zh": "完成3个房间前，使用次要技能击败/助攻16个敌人（精英怪算3倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6703,
+      "section": "NormalText",
+      "rawKey": "task_desc_1207",
+      "en": "Complete 4 rooms and get hit no more than 5 times while the Primary Skill is cooling down",
+      "zh": "完成4个房间，且在主要技能冷却期间受击不超过5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6704,
+      "section": "NormalText",
+      "rawKey": "task_desc_1208",
+      "en": "Hit at least 60 times in the next 100 shots",
+      "zh": "接下来的100次射击中，命中至少60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6705,
+      "section": "NormalText",
+      "rawKey": "task_desc_1210",
+      "en": "Before completing 4 rooms, finish 8 times: Defeat/Assist in 3 enemies within 5s",
+      "zh": "完成4个房间前，完成8次：5秒内击败/助攻3个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6706,
+      "section": "NormalText",
+      "rawKey": "task_desc_1211",
+      "en": "Before completing 4 rooms, achieve the following 8 times: Defeat/Assist 3 enemies using the weapon within 4 seconds. (Refresh time after defeat/assist)",
+      "zh": "完成4个房间前，完成8次：4秒内使用武器击败/助攻3个敌人（击败/助攻后刷新时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6707,
+      "section": "NormalText",
+      "rawKey": "task_desc_1212",
+      "en": "Defeat/Assist 20 enemies with Secondary Skills (Elite kills count as 3) before clearing 3 stages.",
+      "zh": "完成3个房间前，使用次要技能击败/助攻20个敌人（精英怪算3倍进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6708,
+      "section": "NormalText",
+      "rawKey": "task_desc_1301",
+      "en": "Complete 4 scenes. + 1 counting each defeat/assist (Elites count as 3), +1 Golden Goblet option from task for every 20 counting",
+      "zh": "完成4个房间。每击败/助攻1个敌人增加1点计数（精英怪算3倍进度），每20点计数可使任务所给的金爵选项+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6709,
+      "section": "NormalText",
+      "rawKey": "task_desc_1302",
+      "en": "Complete 4 scenes. + 1 counting each defeat/assist (Elites count as 3), upgrade the quality of the Secret Scroll from task 1 time for every 20 counting",
+      "zh": "完成4个房间。每击败/助攻1个敌人增加1点计数（精英怪算3倍进度），每20点计数可使任务所给的秘卷品质提升1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6710,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1008_1|task_restriction_1108_1|task_restriction_1208_1",
+      "en": "Number of shots:",
+      "zh": "射击次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6711,
+      "section": "NormalText",
+      "rawKey": "task_buff_1007_1",
+      "en": "-5% Primary Skill cooldown.",
+      "zh": "主要技能冷却时间-5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6712,
+      "section": "NormalText",
+      "rawKey": "task_buff_1008_1",
+      "en": "+15% weapon DMG",
+      "zh": "武器伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6713,
+      "section": "NormalText",
+      "rawKey": "task_buff_1010_1",
+      "en": "Enemies take 10% more DMG for 3s when hit (stacks with same-series tasks, up to 50% total). If this task has already been completed before or if it is already in progress when accepting this task, the DMG bonus is decreased to 5%.",
+      "zh": "对敌人造成伤害后，会使其3秒内受到的伤害增加10%（同系列任务可叠加，总上限50%）。如果接取任务时，已完成或正在执行同系列任务，则伤害加成变为5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6714,
+      "section": "NormalText",
+      "rawKey": "task_buff_1012_1",
+      "en": "10% chance to recover all charges when you pick up a Secondary Skill. (Up to 80%) If you have completed or are completing a target of the same series, the chance becomes 5%.",
+      "zh": "拾取次要技能时，有10%的几率补充至上限（总上限80%）。如果接取任务时，已完成或正在执行同系列任务，则几率加成变为5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6715,
+      "section": "NormalText",
+      "rawKey": "task_buff_1107_1",
+      "en": "-10% Primary Skill cooldown.",
+      "zh": "主要技能冷却时间-10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6716,
+      "section": "NormalText",
+      "rawKey": "task_buff_1110_1",
+      "en": "+15% Enemies DMG taken for 3s when they get hit (Can be stacked with other target in the same series, up to 50%.) DMG bonus is reduced to 8% if the task is already complete or in progress when this task is accepted.",
+      "zh": "对敌人造成伤害后，会使其3秒内受到的伤害增加15%（同系列任务可叠加，总上限50%）。如果接取任务时，已完成或正在执行同系列任务，则伤害加成变为8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6717,
+      "section": "NormalText",
+      "rawKey": "task_buff_1112_1",
+      "en": "20% chance to recover all charges when you pick up a Secondary Skill. (Up to 80%) If you have completed or are completing a target of the same series, the chance becomes 10%.",
+      "zh": "拾取次要技能时，有20%的几率补充至上限（总上限80%）。如果接取任务时，已完成或正在执行同系列任务，则几率加成变为10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6718,
+      "section": "NormalText",
+      "rawKey": "task_buff_1207_1",
+      "en": "-15% Primary Skill cooldown.",
+      "zh": "主要技能冷却时间-15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6719,
+      "section": "NormalText",
+      "rawKey": "task_buff_1210_1",
+      "en": "+20% Enemies DMG taken for 3s when they get hit (Can be stacked with other target in the same series, up to 50%.) DMG bonus is reduced to 10% if the task is already complete or in progress when this task is accepted.",
+      "zh": "对敌人造成伤害后，会使其3秒内受到的伤害增加20%（同系列任务可叠加，总上限50%）。如果接取任务时，已完成或正在执行同系列任务，则伤害加成变为10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6720,
+      "section": "NormalText",
+      "rawKey": "task_buff_1212_1",
+      "en": "30% chance to recover all charges when you pick up a Secondary Skill. (Up to 80%) If you have completed or are completing a target of the same series, the chance becomes 15%.",
+      "zh": "拾取次要技能时，有30%的几率补充至上限（总上限80%）。如果接取任务时，已完成或正在执行同系列任务，则几率加成变为15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6721,
+      "section": "NormalText",
+      "rawKey": "task_buff_1301_1",
+      "en": "Obtain a Golden Goblet with an initial option count of 1 after 4 scenes",
+      "zh": "4个房间后，根据任务计数，至多获得1个完整金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6722,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1007_1",
+      "en": "-5% Movement Speed while the Primary Skill is cooling down",
+      "zh": "主要技能冷却期间移动速度-5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6723,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1008_1",
+      "en": "Magazine capacity -10%.",
+      "zh": "弹夹容量-10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6724,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1009_1",
+      "en": "-10% Movement Speed for 3s when taking DMG from enemies",
+      "zh": "受到敌人的伤害后，移动速度-10%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6725,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1010_1",
+      "en": "-10% DMG resistance for 4s when taking DMG from enemies. (Can be stacked with other target in the same series, up to 50%.) DMG resistance bonus is reduced to -8% if the task is already complete or in progress when this task is accepted.",
+      "zh": "受到敌人的伤害后，伤害抗性-10%，持续4秒（同系列任务可叠加，总上限50%）。如果接取任务时，已完成或正在执行同系列任务，则伤害抗性加成变为-8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6726,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1011_1",
+      "en": "Randomly remove 1 Inscription of your primary weapon and lower the weapon level by 1",
+      "zh": "主武器随机失效1条铭刻，武器等级-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6727,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1012_1",
+      "en": "30% chance to consume an additional charge when you pick up a Secondary Skill. (Up to 100%) If you have completed or are completing a target of the same series, the chance becomes 15%.",
+      "zh": "使用次要技能时，有30%的几率额外消耗1次使用次数（总上限100%）。如果接取任务时，已完成或正在执行同系列任务，则几率加成变为15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6728,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1107_1",
+      "en": "-10% Movement Speed while the Primary Skill is cooling down",
+      "zh": "主要技能冷却期间移动速度-10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6729,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1108_1",
+      "en": "Magazine capacity -20%.",
+      "zh": "弹夹容量-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6730,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1109_1",
+      "en": "-15% Movement Speed for 3s when taking DMG from enemies",
+      "zh": "受到敌人的伤害后，移动速度-15%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6731,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1110_1",
+      "en": "-20% DMG resistance for 4s when taking DMG from enemies. (Can be stacked with other target in the same series, up to 50%.) DMG resistance bonus is reduced to -10% if the task is already complete or in progress when this task is accepted.",
+      "zh": "受到敌人的伤害后，伤害抗性-20%，持续4秒（同系列任务可叠加，总上限50%）。如果接取任务时，已完成或正在执行同系列任务，则伤害抗性加成变为-10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6732,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1111_1",
+      "en": "Randomly remove 1 Inscription of your primary weapon and lower the weapon level by 2",
+      "zh": "主武器随机失效1条铭刻，武器等级-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6733,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1112_1",
+      "en": "40% chance to consume an additional charge when you pick up a Secondary Skill. (Up to 100%) If you have completed or are completing a target of the same series, the chance becomes 20%.",
+      "zh": "使用次要技能时，有40%的几率额外消耗1次使用次数（总上限100%）。如果接取任务时，已完成或正在执行同系列任务，则几率加成变为20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6734,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1207_1",
+      "en": "-15% Movement Speed while the Primary Skill is cooling down",
+      "zh": "主要技能冷却期间移动速度-15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6735,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1208_1",
+      "en": "Magazine capacity -30%.",
+      "zh": "弹夹容量-30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6736,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1209_1",
+      "en": "-20% Movement Speed for 3s when taking DMG from enemies",
+      "zh": "受到敌人的伤害后，移动速度-20%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6737,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1210_1",
+      "en": "-30% DMG resistance for 4s when taking DMG from enemies. (Can be stacked with other target in the same series, up to 50%.) DMG resistance bonus is reduced to -10% if the task is already complete or in progress when this task is accepted.",
+      "zh": "受到敌人的伤害后，伤害抗性-30%，持续4秒（同系列任务可叠加，总上限50%）。如果接取任务时，已完成或正在执行同系列任务，则伤害抗性加成变为-10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6738,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1211_1",
+      "en": "Randomly remove 1 Inscription of your primary weapon and lower the weapon level by 3",
+      "zh": "主武器随机失效1条铭刻，武器等级-3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6739,
+      "section": "NormalText",
+      "rawKey": "task_debuff_1212_1",
+      "en": "50% chance to consume an additional charge when you pick up a Secondary Skill. (Up to 100%) If you have completed or are completing a target of the same series, the chance becomes 25%.",
+      "zh": "使用次要技能时，有50%的几率额外消耗1次使用次数（总上限100%）。如果接取任务时，已完成或正在执行同系列任务，则几率加成变为25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6740,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1007_2|task_restriction_1107_2|task_restriction_1207_2",
+      "en": "Number of Hits:",
+      "zh": "受击数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6741,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1010_2|task_restriction_1110_2|task_restriction_1210_2|task_restriction_1011_2|task_restriction_1111_2|task_restriction_1211_2",
+      "en": "Consecutive kills/assists:",
+      "zh": "连续击败或助攻：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6742,
+      "section": "NormalText",
+      "rawKey": "task_restriction_1012_2|task_restriction_1112_2|task_restriction_1212_2",
+      "en": "Secondary Skill kills/assists:",
+      "zh": "次要技能击败或助攻：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6748,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2022",
+      "en": "Ascension Replacement",
+      "zh": "觉醒替换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6749,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2022",
+      "en": "Golden goblets can only be used to replace existing ascensions with ones",
+      "zh": "在无尽旅途中获取的金爵只能替换已有的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6750,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1008",
+      "en": "Boundless Dream",
+      "zh": "无垠梦境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6751,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1008",
+      "en": "In [Boundless Dream], as long as the heroes stand, their adventure will never cease.",
+      "zh": "在无边无际的梦土之中，只要英雄尚未倒下，他们的冒险将永无止境。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6779,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1024",
+      "en": "Main Weapon",
+      "zh": "主武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6780,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1025",
+      "en": "Sub Weapon",
+      "zh": "副武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6797,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1095",
+      "en": "Do you want to return the lobby?\\n<size=18><color=#17a002>(Game progress has been saved at the entrance of Endless Journey stage {0}.)</color></size>",
+      "zh": "你确定要返回大厅吗?\\n<size=18><color=#17a002>(游戏进度已于无尽旅途第{0}关入口处保存)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6798,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1263",
+      "en": "Kill [Desert Coyote] 15 times with a Crit.",
+      "zh": "暴击击败【大漠土狼】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6799,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1264",
+      "en": "Kill [Flame Bomber] 15 times.",
+      "zh": "击败【魔化 火硝勇士】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6800,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1265",
+      "en": "Defeat [Catfish Warrior] within 10 meters of yourself for 15 times",
+      "zh": "击败自身10米范围内的【鲶人武士】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6801,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1131|roomchallenge_name_3001_1132|roomchallenge_name_3001_1133|roomchallenge_name_3001_1134|roomchallenge_name_3001_1135|roomchallenge_name_3001_1136|roomchallenge_name_3001_1137|roomchallenge_name_3001_1138",
+      "en": "Elite Invasion",
+      "zh": "精英突入(无尽)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6802,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6092",
+      "en": "<sprite name=Lock>The portal is closed",
+      "zh": "<sprite name=Lock>传送门已关闭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6803,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2023|coursewindows_name_2024|achievement_name_1104|c_syschat_name_1027",
+      "en": "Endless Journey",
+      "zh": "无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6804,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2024",
+      "en": "You have once again reached the top of the Hyperborean Jokul, defeating another boss here and proving yourself. Before the countdown ends, you can still continue this <color=#F15626>increasingly perilous</color> journey.",
+      "zh": "你已再次登顶雪山，击败了另一位终北雪山的首领证明了自己。在倒计时结束之前，你仍将可以继续这<color=#F15626>愈发凶险</color>的旅程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6805,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1105",
+      "en": "Back-to-Back",
+      "zh": "手下败将",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6806,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1104",
+      "en": "The first time into the Endless Journey.",
+      "zh": "第一次踏上无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6807,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1105",
+      "en": "Defeat the Pole Monarch and the Gluttony Sands in a single run of Endless Journey",
+      "zh": "在一次无尽旅途中分别击败极地妖王与吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6809,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1096|frame_name_1015|newseason_name_1001|hallgoods_name_1006",
+      "en": "Arcane Ascensions",
+      "zh": "秘能觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6810,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1096|clientsg_desc_1102|clientsg_desc_1137",
+      "en": "Exiting this interface will randomly select an option. Confirm?",
+      "zh": "退出该界面后将随机选择一项，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6923,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1015|frame_desc_2020|frame_desc_2021|emoticon_unlockdesc_1044|emoticon_unlockdesc_1045|emoticon_unlockdesc_1046|emoticon_unlockdesc_1047|emoticon_unlockdesc_1048|frame_desc_2022|frame_desc_2023|frame_desc_2026|frame_desc_2027|emoticon_unlockdesc_1059|emoticon_unlockdesc_1060|frame_desc_1016|frame_desc_1017|frame_desc_1020|frame_desc_1021|frame_desc_1022|frame_desc_2028|frame_desc_2029|frame_desc_2030|frame_desc_2031|frame_desc_2034|frame_desc_2035|emoticon_unlockdesc_1061|emoticon_unlockdesc_1062|emoticon_unlockdesc_1063|emoticon_unlockdesc_1064|emoticon_unlockdesc_1071|emoticon_unlockdesc_1072|frame_desc_1025|frame_desc_2050|frame_desc_2051|emoticon_unlockdesc_1107|emoticon_unlockdesc_1108|emoticon_unlockdesc_1109|emoticon_unlockdesc_1110|emoticon_unlockdesc_1111|emoticon_unlockdesc_1112|emoticon_unlockdesc_1113|emoticon_unlockdesc_1114|emoticon_unlockdesc_1115|emoticon_unlockdesc_1116|emoticon_unlockdesc_1117|emoticon_unlockdesc_1118|emoticon_unlockdesc_1119|emoticon_unlockdesc_1120|emoticon_unlockdesc_1121|emoticon_unlockdesc_1122|emoticon_unlockdesc_1123|emoticon_unlockdesc_1124|weaponskin_desc_10001|weaponskin_desc_10002|weaponskin_desc_10003|weaponskin_desc_10004|weaponskin_desc_10005|weaponskin_desc_10006|weaponskin_desc_10007|weaponskin_desc_10008|weaponskin_desc_10009|weaponskin_desc_10010|weaponskin_desc_10011|weaponskin_desc_10012|weaponskin_desc_10013|weaponskin_desc_10015|weaponskin_desc_10017|frame_desc_1026|frame_desc_2054|frame_desc_2055|emoticon_unlockdesc_1143|emoticon_unlockdesc_1144|emoticon_unlockdesc_1145|emoticon_unlockdesc_1146|emoticon_unlockdesc_1147|emoticon_unlockdesc_1148|emoticon_unlockdesc_1149|emoticon_unlockdesc_1150|emoticon_unlockdesc_1151|emoticon_unlockdesc_1152|emoticon_unlockdesc_1153|emoticon_unlockdesc_1154|emoticon_unlockdesc_1155|emoticon_unlockdesc_1156|emoticon_unlockdesc_1157|emoticon_unlockdesc_1158|emoticon_unlockdesc_1159|emoticon_unlockdesc_1160",
+      "en": "Seasonal Store Purchase",
+      "zh": "赛季商店购买",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6924,
+      "section": "NormalText",
+      "rawKey": "frame_desc_2001|frame_desc_2036",
+      "en": "Default Avatar",
+      "zh": "默认头像",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6926,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1097|coursewindows_desc_2025",
+      "en": "When [Endless Journey] is selected, you will only be matched with players who have also selected [Endless Journey]",
+      "zh": "勾选了【无尽旅途】后，你将只能匹配到同样勾选了【无尽旅途】的玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6927,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1098",
+      "en": "Do you want to return the lobby?\\n<size=18><color=#17a002>(Game progress has been saved at the entrance of Boundless Dream stage {0}.)</color></size>",
+      "zh": "你确定要返回大厅吗？\\n<size=18><color=#17a002>(游戏进度已于无垠梦境第{0}关入口处保存)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6933,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5528|commondrop_name_5529|commondrop_name_5530|commonnotify_desc_9467",
+      "en": "Arcane Jade",
+      "zh": "秘能玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6934,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5528",
+      "en": "The jade contains mysterious power. Pick up to obtain 1 Arcane Ascension",
+      "zh": "蕴含神秘力量的玉石。拾取可获得一个秘能觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6942,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1027",
+      "en": "Welcome to the Eternal nightmare of demonic bane. You may start your journey of endless adventure after defeating the Boss in the last fight of Hyperborean Jokul",
+      "zh": "妖祸不尽，长梦罔极。击败终北雪山终结战的首领后，可以继续踏上<color=#F15626>愈发艰险</color>的无尽旅程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6943,
+      "section": "NormalText",
+      "rawKey": "frame_name_2021|hallgoods_name_1005",
+      "en": "Uncle Bao",
+      "zh": "宝叔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6944,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1099",
+      "en": "About to exit the interface",
+      "zh": "即将退出当前界面，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6946,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5529",
+      "en": "The jade contains mysterious power. Pick up to select 1 of 2 Arcane Ascensions",
+      "zh": "蕴含神秘力量的玉石。拾取可在2个秘能觉醒中选择1项获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6947,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5530",
+      "en": "The jade contains mysterious power. Pick up to select 1 of 3 Arcane Ascensions",
+      "zh": "蕴含神秘力量的玉石。拾取可在3个秘能觉醒中选择1项获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6950,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1001|emoticon_name_1004|emoticon_name_1007|emoticon_name_1010|emoticon_name_1013|emoticon_name_1016|emoticon_name_1030|emoticon_name_1033|emoticon_name_1036|emoticon_name_1040|emoticon_name_1049|emoticon_name_1053|emoticon_name_1065|emoticon_name_1068|emoticon_name_1088|emoticon_name_1084",
+      "en": "Thumbs Up",
+      "zh": "点赞",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6951,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1003|emoticon_name_1006|emoticon_name_1009|emoticon_name_1012|emoticon_name_1015|emoticon_name_1018|emoticon_name_1032|emoticon_name_1035|emoticon_name_1038|emoticon_name_1042|emoticon_name_1051|emoticon_name_1055|emoticon_name_1067|emoticon_name_1070|emoticon_name_1090|emoticon_name_1093",
+      "en": "Cheer Up",
+      "zh": "加油",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6952,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1019",
+      "en": "Laugh out loud",
+      "zh": "大笑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6953,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1020",
+      "en": "Sad",
+      "zh": "沮丧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6954,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1021",
+      "en": "Confused",
+      "zh": "疑惑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6955,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1022",
+      "en": "Wait for me",
+      "zh": "等等我",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6956,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1024",
+      "en": "Unstoppable",
+      "zh": "破千军",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6957,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1025",
+      "en": "Angry",
+      "zh": "生气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6958,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1026",
+      "en": "Finger Heart",
+      "zh": "爱心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6959,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1027",
+      "en": "Daze",
+      "zh": "发呆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6960,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1028",
+      "en": "Shrugging",
+      "zh": "耸肩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6961,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1029",
+      "en": "Clapping",
+      "zh": "鼓掌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6962,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1039",
+      "en": "Smirk",
+      "zh": "得意",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6963,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1044|hallgoods_name_1001",
+      "en": "Sly",
+      "zh": "坏笑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6964,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1045|hallgoods_name_1002",
+      "en": "Cry",
+      "zh": "哭泣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6965,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1046|hallgoods_name_1003",
+      "en": "Desire",
+      "zh": "渴望",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6966,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1001|emoticon_unlockdesc_1002|emoticon_unlockdesc_1003|emoticon_unlockdesc_1004|emoticon_unlockdesc_1005|emoticon_unlockdesc_1006|emoticon_unlockdesc_1007|emoticon_unlockdesc_1008|emoticon_unlockdesc_1009|emoticon_unlockdesc_1010|emoticon_unlockdesc_1011|emoticon_unlockdesc_1012|emoticon_unlockdesc_1013|emoticon_unlockdesc_1014|emoticon_unlockdesc_1015|emoticon_unlockdesc_1016|emoticon_unlockdesc_1017|emoticon_unlockdesc_1018|emoticon_unlockdesc_1030|emoticon_unlockdesc_1031|emoticon_unlockdesc_1032|emoticon_unlockdesc_1033|emoticon_unlockdesc_1034|emoticon_unlockdesc_1035|emoticon_unlockdesc_1036|emoticon_unlockdesc_1037|emoticon_unlockdesc_1038|emoticon_unlockdesc_1040|emoticon_unlockdesc_1041|emoticon_unlockdesc_1042|emoticon_unlockdesc_1049|emoticon_unlockdesc_1050|emoticon_unlockdesc_1051|emoticon_unlockdesc_1053|emoticon_unlockdesc_1054|emoticon_unlockdesc_1055|emoticon_unlockdesc_1065|emoticon_unlockdesc_1066|emoticon_unlockdesc_1067|emoticon_unlockdesc_1068|emoticon_unlockdesc_1069|emoticon_unlockdesc_1070|emoticon_unlockdesc_1088|emoticon_unlockdesc_1089|emoticon_unlockdesc_1090|emoticon_unlockdesc_1084|emoticon_unlockdesc_1086|emoticon_unlockdesc_1093",
+      "en": "Varies with your hero.",
+      "zh": "跟随当前英雄变化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6967,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1019|newunlock_desc_16077|emoticon_unlockdesc_1077|emoticon_unlockdesc_1079|emoticon_unlockdesc_1081|emoticon_unlockdesc_1083|emoticon_unlockdesc_1085|emoticon_unlockdesc_1087|emoticon_unlockdesc_1095|emoticon_unlockdesc_1098|emoticon_unlockdesc_1099|emoticon_unlockdesc_1103|newunlock_desc_16106|newunlock_desc_16108|newunlock_desc_16110|newunlock_desc_16112|newunlock_desc_16114|newunlock_desc_16116|newunlock_desc_16124|newunlock_desc_16127|newunlock_desc_16128|newunlock_desc_16132",
+      "en": "Start a game.",
+      "zh": "进行一场游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6968,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1022|newunlock_desc_16080",
+      "en": "Pass a challenge under any difficulty with teammates.",
+      "zh": "组队通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6969,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1023|newunlock_desc_16081",
+      "en": "Revive teammates 3 times",
+      "zh": "救助队友3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6970,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1024|newunlock_desc_16082",
+      "en": "Defeat 1000 enemies.",
+      "zh": "击败1000个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6971,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1025|newunlock_desc_16083",
+      "en": "Unlock Lei Luo",
+      "zh": "解锁雷落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6972,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1026|newunlock_desc_16084",
+      "en": "Unlock Tao",
+      "zh": "解锁桃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6973,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1027|newunlock_desc_16085",
+      "en": "Unlock Qian Sui",
+      "zh": "解锁千岁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6974,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1028|newunlock_desc_16086",
+      "en": "Unlock Xing Zhe",
+      "zh": "解锁行者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6975,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1029|newunlock_desc_16087",
+      "en": "Unlock Li",
+      "zh": "解锁璃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6976,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1039|newunlock_desc_16088",
+      "en": "Unlock Nona",
+      "zh": "解锁小玖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6977,
+      "section": "NormalText",
+      "rawKey": "emoticon_unlockdesc_1043|newunlock_desc_16089",
+      "en": "Unlock Zi Xiao",
+      "zh": "解锁紫鸮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7081,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_1303|standbyaction_name_205|weaponskin_name_1205|weaponskin_name_1411|standbyaction_name_212|weaponskin_name_1004|weaponskin_name_1409|standbyaction_name_201|weaponskin_name_1504|weaponskin_name_1603|standbyaction_name_207|weaponskin_name_1211|weaponskin_name_1107|standbyaction_name_206|weaponskin_name_1104|weaponskin_name_1505|standbyaction_name_213|weaponskin_name_1404|weaponskin_name_1503|weaponskin_name_1016|weaponskin_name_1102|weaponskin_name_1209|weaponskin_name_1416",
+      "en": "Initial",
+      "zh": "初始",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7082,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10001|hallgoods_name_1008",
+      "en": "Phantom",
+      "zh": "梦影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7083,
+      "section": "NormalText",
+      "rawKey": "weaponskin_desc_1303|weaponskin_desc_1205|weaponskin_desc_1411|weaponskin_desc_1004|weaponskin_desc_1409|weaponskin_desc_1504|weaponskin_desc_1603|weaponskin_desc_1211|weaponskin_desc_1107|weaponskin_desc_1104|weaponskin_desc_1505|weaponskin_desc_1404|weaponskin_desc_1503|weaponskin_desc_1016|weaponskin_desc_1102|weaponskin_desc_1209|weaponskin_desc_1416",
+      "en": "Original Look of the Weapon",
+      "zh": "武器最原本的模样",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7084,
+      "section": "NormalText",
+      "rawKey": "standbyaction_name_10001|hallgoods_name_1007",
+      "en": "Magic Scroll",
+      "zh": "魔法卷轴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7085,
+      "section": "NormalText",
+      "rawKey": "standbyaction_unlock_205|standbyaction_desc_205|standbyaction_unlock_212|standbyaction_desc_212|standbyaction_unlock_201|standbyaction_desc_201|standbyaction_unlock_207|standbyaction_desc_207|standbyaction_unlock_206|standbyaction_desc_206|standbyaction_unlock_213|standbyaction_desc_213",
+      "en": "Default Idle Animation",
+      "zh": "默认待机动作",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7109,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1100",
+      "en": "Beginners Guide",
+      "zh": "引导指示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7110,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1100",
+      "en": "Do you want to skip the guide?",
+      "zh": "是否跳过新手引导？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7115,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3020_1101",
+      "en": "+50% DMG to enemies within 12m, and only deal 1 DMG to enemies beyond 12m.",
+      "zh": "对12米范围内的敌人造成的伤害提升50%，对12米范围外的敌人仅造成1点伤害！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7116,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3020_1101",
+      "en": "+50% DMG to enemies within 12m, and only deal 1 DMG to enemies beyond 12m.",
+      "zh": "对12米范围内的敌人造成的伤害提升50%，对12米范围外的敌人仅造成1点伤害！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7124,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1083",
+      "en": "Kill [Elite Catfish Warrior] 6 times",
+      "zh": "击败【精英鲶人武士】6次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7125,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1084",
+      "en": "Kill [ICHTHYOSAURUS OFFSPRING] 10 times on elite or higher difficulty",
+      "zh": "精英及以上难度击败【鱼龙后裔】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7126,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1085",
+      "en": "Kill [Dragon Qian] 5 times on elite or higher difficulty",
+      "zh": "精英及以上难度击败【钱龙】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7127,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1086",
+      "en": "Kill [GOLEM] 2 times on elite or higher difficulty",
+      "zh": "精英及以上难度击败【连城】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7128,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1087",
+      "en": "Kill [Elite Beetle] 3 time.",
+      "zh": "击败【精英独角金龟】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7129,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1088",
+      "en": "Kill [Horned Beetle] 100 times.",
+      "zh": "击败【魔化 独角金龟】100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7130,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1089",
+      "en": "Kill [WIND GOD] 2 times on elite or higher difficulty",
+      "zh": "精英及以上难度击败【风神】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7131,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1090",
+      "en": "Kill [WIND GOD] 1 time on elite or higher difficulty.",
+      "zh": "精英及以上难度击败【风神】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7132,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1091",
+      "en": "Kill [Lightning Lizard] 10 times.",
+      "zh": "击败【雷霆沙蜥】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7133,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1092",
+      "en": "Kill [Elite Horsehead] 15 times",
+      "zh": "击败【魔化 精英马头锐士】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7140,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1093",
+      "en": "Kill [Elite Coyote] 3 times",
+      "zh": "击败【精英土狼】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7151,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1104",
+      "en": "Pickup All (Hold)",
+      "zh": "全部拾取（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7155,
+      "section": "NormalText",
+      "rawKey": "device_name_1001",
+      "en": "Datura",
+      "zh": "岚烟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7156,
+      "section": "NormalText",
+      "rawKey": "device_name_1002",
+      "en": "Hound",
+      "zh": "碧霄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7157,
+      "section": "NormalText",
+      "rawKey": "device_name_1003",
+      "en": "Matrix",
+      "zh": "守矩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7160,
+      "section": "NormalText",
+      "rawKey": "device_desc_1001",
+      "en": "After deploying, cost 10 energy every 2s to release a smoke within 4m. The smoke lasts for 5s, causing a 'Pollen' status to enemies within the smoke every 3s, up to 5 stacks. This status deals DMG equal to Datura's base DMG * number of stacks per second",
+      "zh": "部署后每2秒消耗10点能量释放1道半径为4米的烟雾。烟雾持续时间5秒，每秒可对烟雾中的敌人施加1层“岚”状态（持续3秒，最多5层），该状态每秒对敌人造成岚烟基础伤害*状态层数的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7161,
+      "section": "NormalText",
+      "rawKey": "device_desc_1002",
+      "en": "Automatically attack enemies with two modes: follow and stationary. Follow mode: moves with the player, costing 6 energy points per attack. Stationary mode: deployed at a target location, increasing range and costing 4 energy points per attack",
+      "zh": "可对敌人进行自动攻击，有自动跟随和定点部署2种模式。跟随模式：可跟随玩家移动，每次攻击消耗6点能量。部署模式：在目标点位进行部署，射程增加，每次攻击消耗4点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7162,
+      "section": "NormalText",
+      "rawKey": "device_desc_1003",
+      "en": "Create a barrier that costs 2 energy points per second. The barrier additionally costs 20% of projectile DMG (8% in Reincarnation Level) in energy to block enemy projectiles, dealing DMG and slowing enemies upon contact. +20% total DMG of projectiles from players passing through the barrier",
+      "zh": "在自身前方生成一道每秒消耗2点能量的屏障。屏障会额外消耗投射物伤害20%（轮回难度下8%）的能量阻挡敌方投射物，并对接触屏障的敌人造成伤害和减速。友方投射物穿过屏障时最终伤害提高20%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7163,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1102|newseason_name_1002|frame_name_1016|hallgoods_name_1013",
+      "en": "Destiny Mechanism",
+      "zh": "天枢秘器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7164,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1028",
+      "en": "Matching unavailable in past season",
+      "zh": "非当季赛季无法匹配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7175,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1105",
+      "en": "Level Up (long press)",
+      "zh": "升级（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7177,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1103",
+      "en": "Occult scroll discarded. Are you sure you want to skip the upgrade opportunity?",
+      "zh": "秘卷已销毁，确定要放弃本次升级机会吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7193,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10002|hallgoods_name_1015",
+      "en": "Blossom",
+      "zh": "繁花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7194,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10003|hallgoods_name_1016",
+      "en": "Dream Star",
+      "zh": "梦幻之星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7196,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1047|hallgoods_name_1009",
+      "en": "Charge",
+      "zh": "冲锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7197,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1048|hallgoods_name_1010",
+      "en": "Comfort",
+      "zh": "安逸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7198,
+      "section": "NormalText",
+      "rawKey": "model_desc_3421",
+      "en": "Keep distance, dodge its jump smash and web attacks. Hitting its weak points on the head and tail would help to defeat it faster.",
+      "zh": "保持一定距离，注意躲避它的跳砸和蛛网攻击。攻击头部和尾部弱点能更快地解决它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7200,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1106",
+      "en": "Discard 1 (long press)",
+      "zh": "丢弃一级（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7201,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1107",
+      "en": "Discard all (long press)",
+      "zh": "全部丢弃（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7202,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1108",
+      "en": "Equip/Unequip",
+      "zh": "装配/卸载",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7203,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1109|commonnotify_desc_9484",
+      "en": "Deploy",
+      "zh": "部署",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7204,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1104",
+      "en": "Do you want to return the lobby?\\n<size=18><color=#FF1717>(Game progress is not saved in the entrance)</color></size>",
+      "zh": "你确定要返回大厅吗？\\n<size=18><color=#FF1717>(游戏进度未在当前准备室保存)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7207,
+      "section": "NormalText",
+      "rawKey": "standbyaction_name_10002|hallgoods_name_1014",
+      "en": "Falling Petals",
+      "zh": "落英缤纷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7210,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1111|commonnotify_desc_9487",
+      "en": "Follow",
+      "zh": "跟随",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7211,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1112",
+      "en": "Uninstall",
+      "zh": "卸载",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7226,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1113",
+      "en": "Pick up and equip",
+      "zh": "拾取并装备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7227,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1204",
+      "en": "Artillery Trap",
+      "zh": "火炮陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7476,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1105_1",
+      "en": "button combom",
+      "zh": "组合键",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7482,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1052",
+      "en": "Please",
+      "zh": "请便",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7483,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1020",
+      "en": "Refill [Frozen Grenades] to the maximum",
+      "zh": "补充【霜冻手雷】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7495,
+      "section": "NormalText",
+      "rawKey": "clientstate_desc_1011",
+      "en": "+(n*5)% weapon DMG",
+      "zh": "武器伤害+(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7496,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1201",
+      "en": "Spider Egg",
+      "zh": "蜘蛛卵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7501,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1019",
+      "en": "Staff",
+      "zh": "法杖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7506,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1114",
+      "en": "Subdue",
+      "zh": "降伏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7508,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1106",
+      "en": "Some actions are not bound to the button. Move to Controller Configuration interface?",
+      "zh": "检测到部分操作未绑定键位，是否跳转到手柄按钮配置界面",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7509,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1324",
+      "en": "Harnesses the power of frost and snow, dealing 700 normal DMG to the target. The higher the target's [Lethal Line], the higher the DMG.<color=#E0C480>If the target's HP is below the [Lethal Line], it will be [executed]. </color><br><br>When the target of Frost Burial is in a [Lethal] or unbalanced state, it deals additional AoE DMG that decreases with distance.",
+      "zh": "汇聚霜雪之力，对目标造成700点普通伤害，且目标的【终结线】越高则伤害越高。<color=#E0C480>若目标的生命总值低于【终结线】，则会对其进行【终结】。</color><br><br>霜葬的目标处于可【终结】或失衡状态时，后续还会造成随距离递减的范围伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7510,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5536",
+      "en": "Rare Spirit Egg",
+      "zh": "稀有妖灵蛋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7511,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5536",
+      "en": "Hatch a mysterious and powerful demon spirit",
+      "zh": "可孵化出神秘且强大的妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7512,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1107",
+      "en": "Demon Spirit",
+      "zh": "妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7517,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1115",
+      "en": "Release",
+      "zh": "放生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7522,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1325",
+      "en": "Ink Form",
+      "zh": "灵墨化形",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7523,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1325",
+      "en": "Transform into Ink Spirit for 16s. During this period, <color=#E0C480> generate 2 Ink Orbs on the field, +10 \"Ink Point\" after picking them up. <br><br> Fire button can consume 15 \"Ink Point\" to release [Ink Splash], </color> dealing 450 Ink DMG to all enemies within 5m.",
+      "zh": "化身墨灵，持续16秒。此时场内会<color=#E0C480>生成2颗墨珠，拾取后可增加10点“墨韵”。<br><br>按下开火键可消耗15点“墨韵”释放【墨锋四散】，</color>对自身周围5米范围的所有敌人造成450点浊墨伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7524,
+      "section": "NormalText",
+      "rawKey": "throw_name_1431",
+      "en": "Drawing Come True",
+      "zh": "挥墨成卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7525,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1431",
+      "en": "Unleash an Ink Scroll forward for 15m that blocks enemy projectiles, dealing 500 normal DMG, and knocking back normal enemies within 5m. <br><br><color=#E0C480> The Ink Scroll generates [Blank Domain] along its path, </color> last for 10s. Movement speed will affect Ink Scroll speed.",
+      "zh": "向前挥出一副墨卷，推进15米，可阻挡敌方投射物，命中敌人可造成500点普通伤害并击退自身5米范围内的普通敌人。<br><br><color=#E0C480>墨卷沿途会生成【清域】，</color>持续10秒。墨卷的推进速度受自身移动速度影响。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7664,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1021",
+      "en": "Scroll Supply",
+      "zh": "卷轴补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7665,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1021",
+      "en": "Refill [Drawing Come True] to the maximum",
+      "zh": "补充【挥墨成卷】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7667,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1324",
+      "en": "Frost Burial",
+      "zh": "霜葬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7668,
+      "section": "NormalText",
+      "rawKey": "throw_name_1429",
+      "en": "Frozen Grenades",
+      "zh": "霜冻手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7669,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1429",
+      "en": "Throw a frost-infused grenade, which explodes on contact with enemies or obstacles, creating a 5m explosion. It deals 500 normal DMG to enemies in the area<color=#E0C480> and causes a slow effect to them for 2s.</color>",
+      "zh": "投掷拥有寒气的手雷，在触碰敌人或阻挡时造成5米的爆炸，对范围内的敌人造成500点普通伤害<color=#E0C480>并赋予其2秒的迟缓效果。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7680,
+      "section": "NormalText",
+      "rawKey": "emoticon_name_1056",
+      "en": "Unamused",
+      "zh": "嫌弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7690,
+      "section": "NormalText",
+      "rawKey": "monstergallery_name_2086|monster_name_3001_20861|pet_name_2086|pet_name_2424",
+      "en": "Rogue Torchbearer",
+      "zh": "流寇火炬手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7691,
+      "section": "NormalText",
+      "rawKey": "monstergallery_name_2182|monster_name_3001_21821|frame_name_2027|monstergallerycls_name_2018|pet_name_2182|hallgoods_name_1020",
+      "en": "Desert Titan",
+      "zh": "荒漠泰坦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7692,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1140",
+      "en": "Defeated enemies will transform into venomous spiderlings or spider hunters",
+      "zh": "敌人被击败后会化身剧毒幼蛛或蜘蛛猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7693,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1141",
+      "en": "Defeated enemies will transform into venomous spiderlings",
+      "zh": "敌人被击败后会化身剧毒幼蛛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7694,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1140",
+      "en": "Defeated enemies will transform into venomous spiderlings or spider hunters",
+      "zh": "敌人被击败后会化身大漠蜘蛛或蜘蛛卫士",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7695,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1141",
+      "en": "Defeated enemies will transform into venomous spiderlings or spider hunters",
+      "zh": "敌人被击败后会化身大漠蜘蛛",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7696,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1140",
+      "en": "1140",
+      "zh": "1140",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7697,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1141",
+      "en": "1141",
+      "zh": "1141",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7698,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1140",
+      "en": "1140",
+      "zh": "1140",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7699,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1141",
+      "en": "1141",
+      "zh": "1141",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7705,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1142",
+      "en": "1142",
+      "zh": "1142",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7706,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1143",
+      "en": "1143",
+      "zh": "1143",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7707,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1142",
+      "en": "1142",
+      "zh": "1142",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7708,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1143",
+      "en": "1143",
+      "zh": "1143",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7709,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1142",
+      "en": "Defeated enemies will generate quicksand traps at their location",
+      "zh": "敌人被击败后原地生成流沙陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7710,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1143",
+      "en": "Elite invade! Spider-type monsters will boost gain health and speed, other monsters are weakened",
+      "zh": "精英怪出现了！蜘蛛类怪物生命值和移速获得加强，其余怪物受到削弱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7727,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10004|hallgoods_name_1023",
+      "en": "Koi",
+      "zh": "锦鲤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7728,
+      "section": "NormalText",
+      "rawKey": "weaponskin_name_10005|hallgoods_name_1024",
+      "en": "Glitz",
+      "zh": "珍宝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7771,
+      "section": "NormalText",
+      "rawKey": "model_desc_2422",
+      "en": "Dodge the Spider Hunter's rolling attack and shoot weak point on the tail to defeat it faster.",
+      "zh": "及时躲避蜘蛛猎手的翻滚攻击，绕到它的身后射击尾部弱点能更快地解决它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7794,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2043",
+      "en": "It has a distant relative of the Desert Worm. The longing for the sky grants it wings. Its ability to attack enemies is somewhat reduced due to the need to stabilize itself in the air.",
+      "zh": "大漠沙虫的远亲，对天空的向往让其长出了膜翼。由于需要在空中稳住身形，所以对敌人的打击能力有所减弱。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7795,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2086",
+      "en": "Facing the insect clan, Rogue Swordsman switched to torches and took on the daily task of driving away thoes insects.",
+      "zh": "面对未知的虫族，作为底层的流寇刀手们换上火把，负责起了驱赶虫族的日常任务。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7796,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2131",
+      "en": "As the vanguard warrior of the ant clan, it has comprehensive attack through using spears, shields, firearms and any other possible ways. However, due to the backward productivity, it can only use fragile shields to cover vital points.",
+      "zh": "作为蚁族的先锋战士，拥有全方面的攻击手段，矛、盾、枪械无所不用。但碍于蚁族落后的生产力，只能用易碎的盾牌遮掩要害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7797,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2205",
+      "en": "The uncommon bandit accidentally discovered a way to store electricity. After improvement, it could use the thunder barrel to emit currents and suppress enemies.",
+      "zh": "流亡盗匪无意中发现了储存雷电的方法。改良之后便能借助其背后的雷桶喷吐电流，以压制敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7798,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2421",
+      "en": "Juvenile spider warriors, they can evolve into spider hunters when fully grown. If disturbed early, they will punish enemies with explosions and venom.",
+      "zh": "幼年体的蜘蛛战士，正常生长至壮年可进化为蜘蛛猎手。若是提前被打搅，他们将以爆炸和毒液教训敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7799,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2422",
+      "en": "The main power of the spider clan. Even in the desert, their webs help them hunt precisely: approach quickly and attack with their forelimbs",
+      "zh": "蜘蛛族群的中坚力量，飞溅的蛛网让其在沙漠里也能精准捕猎，快速接近后使用前肢攻击猎物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7800,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3421",
+      "en": "Great talents within spider hunters. Through hundreds of combats, they evolve with tougher shells while retaining agility.",
+      "zh": "百里挑一的蜘蛛猎手，身经百战的它们在保留灵活性的同时，也进化出了更为坚硬的甲壳。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7801,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1116",
+      "en": "Visit Demon Spirit Merchant",
+      "zh": "访问妖灵商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7802,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1117",
+      "en": "Summon/Recall",
+      "zh": "出战/休战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7803,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1118",
+      "en": "Add/Remove (Spirit Fusion)",
+      "zh": "添加/移除（聚灵）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7804,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1119",
+      "en": "Hook",
+      "zh": "勾住",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7805,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1120",
+      "en": "Release",
+      "zh": "松开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7806,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1109",
+      "en": "You still have remaining ascension removal opportunities. Do you want to give up",
+      "zh": "你还有剩余的觉醒移除机会，是否放弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7807,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1110",
+      "en": "You still have remaining ascension selection and removal opportunities. Do you want to give up",
+      "zh": "你还有剩余的觉醒选择和移除机会，是否放弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7808,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1029",
+      "en": "Unable to begin the challenge",
+      "zh": "无法开始挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7809,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1034|c_syschat_name_1035",
+      "en": "Reincarnation Unlocked",
+      "zh": "轮回难度解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7810,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1017",
+      "en": "•Enhanced Enemies Appear\\n•Powerful Traps Appear\\n•Slightly increased drop rate of soul essence",
+      "zh": "•出现强化怪\\n•出现强力陷阱\\n•小幅提升精魄掉落",
+      "wrapFont": true
+    }
+  ]
+}

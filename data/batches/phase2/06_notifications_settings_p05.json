@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p05",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 3497,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3016",
+      "en": "It's time to try your luck, prize guaranteed!",
+      "zh": "来试试自己的运气吧，保证有奖！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3498,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3017",
+      "en": "There are legendary scrolls, try your luck?",
+      "zh": "传说秘卷大奖，来碰碰运气？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3499,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3018",
+      "en": "Oh, it's the brave you! You must like this~",
+      "zh": "噢，是勇敢的你啊，这个你一定喜欢吧~",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3500,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3019",
+      "en": "Hurry up and say what you wanna say immediately, or stay away from me!",
+      "zh": "有事说，赶紧的，没事离我远点！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3501,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3020",
+      "en": "What else do you want? I don't think you can provide what I want!",
+      "zh": "怎么，你还要什么？ 可我看你也拿不出我想要的东西了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3502,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3021",
+      "en": "Perfect for you, my hero.",
+      "zh": "这可太适合你了，我的英雄。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3503,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3022",
+      "en": "Bye~Have a nice day~",
+      "zh": "善哉善哉~",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3504,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3136",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want to stay away from the curse]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想让诅咒远离我]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3505,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3137",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want copper]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想要铜币]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3506,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3138",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want to exchange my HP for copper]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想用生命换取铜币]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3507,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3139",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Lucky Draw]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[抽奖]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3508,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3140",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Offer an occult scroll]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[献出秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3509,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3141",
+      "en": "All inscriptions on this weapon are upgraded!",
+      "zh": "武器的所有铭刻都得到了提升！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3510,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3142",
+      "en": "You will no longer be cursed by $reward !",
+      "zh": "你不再被 $reward 诅咒！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3511,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3143",
+      "en": "You got a big bag of copper",
+      "zh": "你得到了一大袋铜币",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3512,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3144",
+      "en": "With the incantation of $cost, the weapon got an exclusive inscription!",
+      "zh": "伴随着 $cost 的咒语，武器获得了专属铭刻！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3513,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3145",
+      "en": "With the incantation of $cost, you seem to have the power you desire.",
+      "zh": "伴随着 $cost 的咒语，你仿佛得到了渴求的力量",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3514,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3147",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Choose the red magic potion]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[选择红色秘药]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3515,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3148",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Choose the blue magic potion]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[选择蓝色秘药]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3516,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3149",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Buy a legend gift box]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[购买传说礼盒]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3517,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3150",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Buy a rare gift box]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[购买稀有礼盒]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3518,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3151",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Buy a normal gift box]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[购买普通礼盒]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3519,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3152",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Change the offer]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[换一个秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3520,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3153",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Take this]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[拿走这个]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3521,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3154",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Explore]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[探索]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3522,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3155",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Just buy it]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[直接买]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3523,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3156",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Try my luck]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[相信运气]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3524,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3157",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want an amazing inscription]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想要强大的铭刻]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3525,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3411",
+      "en": "Hand out 3 <color=#ee972e>occult scrolls</color=#ee972e><space=0.5em>",
+      "zh": "交出3个<color=#ee972e>秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3526,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3711|task_buff_1011_1",
+      "en": "Replace a random <color=#5ADF89>normal inscription</color=#5ADF89> of the selected weapon with a <color=#7DCAF7>rare inscription</color=#7DCAF7>.",
+      "zh": "提升1条<color=#5ADF89>普通铭刻</color=#5ADF89>为<color=#7DCAF7>稀有铭刻</color=#7DCAF7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3527,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3712",
+      "en": "<color=#BCA56C>Reroll</color=#BCA56C> all inscriptions of the selected weapon.",
+      "zh": "<color=#BCA56C>刷新</color=#BCA56C>指定武器的所有铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3528,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3713",
+      "en": "Obtain [5520]",
+      "zh": "获得[5520]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3529,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3714",
+      "en": "Gain a random <color=#A841FF>rare scroll</color=#A841FF>.",
+      "zh": "随机获得1个<color=#A841FF>稀有秘卷</color=#A841FF>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3530,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3715",
+      "en": "Gain a random <color=#7DCAF7>normal scroll</color=#7DCAF7>.",
+      "zh": "随机获得1个<color=#7DCAF7>普通秘卷</color=#7DCAF7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3531,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3716|task_buff_1111_1",
+      "en": "Replace all <color=#5ADF89>normal inscriptions</color=#5ADF89> of the selected weapon with <color=#7DCAF7>rare inscriptions</color=#7DCAF7>.",
+      "zh": "提升所有<color=#5ADF89>普通铭刻</color=#5ADF89>为<color=#7DCAF7>稀有铭刻</color=#7DCAF7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3532,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3717",
+      "en": "Upgrade the selected weapon's <color=#BCA56C> level by +$replace </color=#BCA56C>",
+      "zh": "使指定武器的<color=#BCA56C>等级+$replace</color=#BCA56C>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3533,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3718",
+      "en": "<color=#BCA56C>Destroy</color=#BCA56C> a selected <color=#CC0000>cursed scroll</color=#CC0000>.",
+      "zh": "<color=#BCA56C>销毁</color=#BCA56C>1个指定<color=#CC0000>诅咒秘卷</color=#CC0000>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3534,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3719",
+      "en": "Gain <sprite name=icon_warcash> <color=#3ac35a>$replace</color=#3ac35a> (the more cursed scrolls you have, the more copper you will get)",
+      "zh": "获得<sprite name=icon_warcash> <color=#3ac35a>$replace</color=#3ac35a>（诅咒秘卷越多，铜币越多）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3535,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3720",
+      "en": "Explore for another scroll",
+      "zh": "探寻另一个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3536,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3721",
+      "en": "Gain a random prize",
+      "zh": "获得随机奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3537,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3722",
+      "en": "Gain a random <color=#FF8500>legendary scroll</color=#FF8500>.",
+      "zh": "随机获得1个<color=#FF8500>传说秘卷</color=#FF8500>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3538,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3723|task_buff_1211_1",
+      "en": "Replace a random non-exclusive inscription of the selected weapon with an <color=#FF8500> exclusive inscription </color=#FF8500>.",
+      "zh": "提升1条铭刻为<color=#FF8500>专属铭刻</color=#FF8500>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3539,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3724",
+      "en": "Gain a weapon with an <color=#FF8500> exclusive inscription </color=#FF8500>.",
+      "zh": "获得1把带有<color=#FF8500>专属铭刻</color=#FF8500>的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3553,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9269",
+      "en": "<color=#FF6C00>Burning Effect</color>",
+      "zh": "<color=#FF6C00>燃烧异常</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3554,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9270",
+      "en": "<color=#00F9FF>Shock Effect</color>",
+      "zh": "<color=#00F9FF>电击异常</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3555,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9271",
+      "en": "<color=#00D000>Decay Effect</color>",
+      "zh": "<color=#00D000>腐化异常</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3669,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2347",
+      "en": "Going to Jade Summit",
+      "zh": "即将前往碎玉台",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3677,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3158",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want a deadly weapon]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想要强大的武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3678,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3159",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want to make my weapon more powerful]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想让武器变强]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3679,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3160",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want to be stronger]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想变强壮]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3680,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3161",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want to decrease the damage I will take afterwards]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想减少受到的伤害]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3681,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3162",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I want to get an amazing occult scroll]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[我想要强大的秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3682,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3163",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Give me a weapon]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[来把武器吧]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3683,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3164",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Request to upgrade inscriptions]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[请求升级铭刻]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3684,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3165",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Request to reroll inscriptions]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[请求洗练武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3685,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3166",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Want to exchange your treasured scrolls]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[想交换前辈珍藏的秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3686,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3167",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Request to enhance a weapon]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[请求强化武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3687,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3168",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray for HP]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求生命]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3688,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3169",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Snatch the weapon he is building]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[拿起锻造完成的武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3689,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3170",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[I heard you have a treasure……]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[听说前辈有一件宝贝……]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3690,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3171",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Close eyes and pray]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[闭眼祈求]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3691,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3172",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray randomly]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[随意祈求]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3692,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3173",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray for shield]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求护盾]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3693,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3174",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Offer Copper]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[供奉铜币]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3694,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3175",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray for wealth]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求富贵]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3695,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3176",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray sincerely]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[诚心祈求]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3696,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3177",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray for power]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求力量]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3697,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3178",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Take the offering]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[现取现用]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3698,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3179",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray to eliminate the curse]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求消咒]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3699,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3180",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray to enhance a weapon]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求强化武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3700,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3181",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Pray to upgrade inscriptions]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求升级铭刻]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3701,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3182",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Reroll inscriptions]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祈求洗练武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3702,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3184|commonnotify_desc_3185",
+      "en": "you drink the <color=yellow>magic potion</color=yellow> and feel your body change greatly",
+      "zh": "你喝下了<color=yellow>秘药</color=yellow>，感觉身体有了明显的变化",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3703,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3725",
+      "en": "Obtain [5521]",
+      "zh": "获得[5521]",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3704,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3726",
+      "en": "Gain a <color=#BCA56C>Golden Goblet</color=#BCA56C>",
+      "zh": "获得1个<color=#BCA56C>金爵<color=#BCA56C>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3725,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9278",
+      "en": "Select the occult scroll(s) you want to reroll ({0}/{1}).",
+      "zh": "选择需要重置的秘卷({0}/{1})",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3726,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9279",
+      "en": "Obtain Scroll",
+      "zh": "获得秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3727,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9280",
+      "en": "The seal is loose. Be careful!",
+      "zh": "这里的封印松动了，小心应对！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3728,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9281",
+      "en": "The seal is loose. Be careful!",
+      "zh": "这里的封印松动了，小心应对！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3729,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9282",
+      "en": "The seal is loose. Be careful!",
+      "zh": "这里的封印松动了，小心应对！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3730,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9283",
+      "en": "The seal is loose. Be careful!",
+      "zh": "这里的封印松动了，小心应对！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3731,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3727",
+      "en": "Give one<color=#ee972e> Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "交出1个<color=#ee972e>秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3734,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3186",
+      "en": "No upgradeable inscription on this weapon.",
+      "zh": "该武器没有可升级的铭刻",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3735,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3187",
+      "en": "The number of exclusive inscriptions on this weapon has reached the limit.",
+      "zh": "该武器的专属铭刻数量已达到上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3736,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3728",
+      "en": "Gain a weapon with at least 1 <color=#FF8500>exclusive inscription</color=#FF8500>.",
+      "zh": "获得一把至少带有1条<color=#FF8500>专属铭刻</color=#FF8500>的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3737,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3729",
+      "en": "Get a <color=red>Cursed Scroll</color><space=0.5em>",
+      "zh": "获得1个<color=#CC0000>诅咒秘卷</color=#CC0000><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3950,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9284",
+      "en": "$$playername：<color=yellow>I've found the Vault!</color>",
+      "zh": "$$playername：<color=yellow>这里有藏宝室！</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4015,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9285",
+      "en": "Grants you another chance of reviving yourself using soul essence. ",
+      "zh": "获得一次额外的复活机会！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4016,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9286",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止怪物破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4024,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2348",
+      "en": "<sprite name=icon_4512>Insufficient Shell",
+      "zh": "<sprite name=icon_4512>贝壳不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4025,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2349",
+      "en": "<sprite name=icon_4512>Shell is Full",
+      "zh": "<sprite name=icon_4512>贝壳已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4026,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7255",
+      "en": "Lucky Shot Chance",
+      "zh": "幸运一击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4067,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1229",
+      "en": "Since you are not ready for a long time, you have been removed from the team",
+      "zh": "由于长时间未准备就绪，已离开匹配队伍",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4068,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9287",
+      "en": "You already own a spiritual gem.",
+      "zh": "你已拥有蕴灵晶石",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4071,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2028",
+      "en": "Quitting the battle",
+      "zh": "即将退出战场",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4072,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_407",
+      "en": "Low Ammo Sound",
+      "zh": "低弹夹音效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4073,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_407",
+      "en": "The firing sound will change as the ammo in the current magazine decreases.",
+      "zh": "<b>低弹夹音效：</b>\\n开启后，射击音效会随着弹夹弹药的降低而发生变化。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4075,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9288",
+      "en": "Network conflicts detected, please try to matchmake again.",
+      "zh": "对方网络异常，请尝试重新匹配！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4090,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_522",
+      "en": "Cursor Speed",
+      "zh": "光标移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4091,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_523",
+      "en": "Display Cursor by Left Stick",
+      "zh": "左摇杆唤出光标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4092,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_522",
+      "en": "Adjust the speed of cursor displayed via left stick.",
+      "zh": "<b>光标移动速度：</b>\\n调整左摇杆所唤出光标的移动速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4093,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_523",
+      "en": "Select the way to display cursor via left stick.\\n\\nAuto:\\nDisplay cursor automatically by pushing left stick.\\n\\nManual:\\nDisplay cursor by pressing <sprite name=Xbox_613>.",
+      "zh": "<b>左摇杆唤出光标：</b>\\n选择左摇杆唤出光标的方式。\\n\\n自动：\\n推动左摇杆时自动唤出光标。\\n\\n手动：\\n通过<sprite name=Xbox_613>唤出光标。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4094,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_523_1|weapon_shotstyle_1415_2|commonnotify_desc_9527",
+      "en": "Auto",
+      "zh": "自动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4095,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_523_2|weapon_shotstyle_1415_1|weapon_shotstyle_1701_1|commonnotify_desc_9526|weapon_shotstyle_1708_1|weapon_shotstyle_1711_1",
+      "en": "Manual",
+      "zh": "手动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4096,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9290",
+      "en": "Spiritual Remnant ignores you...",
+      "zh": "灵佑使没有回应你...",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4097,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9291",
+      "en": "Violation Report",
+      "zh": "违规举报",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4098,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9292",
+      "en": "Report completed. We will investigate the behaviors of this player.",
+      "zh": "举报完成，系统会对该玩家进行作弊检测",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4099,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9293",
+      "en": "None",
+      "zh": "空位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4112,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9294",
+      "en": "Deal {0} DMG additionally",
+      "zh": "额外附加{0}点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4118,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1321",
+      "en": "Failed to sync achievement data. Achievements are unable to be unlocked.Restart the game/steam and try again.",
+      "zh": "成就信息获取失败，相关功能不可用。请尝试重启游戏或平台",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4249,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_525",
+      "en": "Left Stick Deadzone",
+      "zh": "左摇杆死区",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4250,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_526",
+      "en": "Right Stick Deadzone",
+      "zh": "右摇杆死区",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4251,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_525",
+      "en": "The amount the left stick can move before being registered. (a too-small value may lead to stick drift)",
+      "zh": "<b>左摇杆死区：</b>\\n左摇杆被忽略的活动范围大小。（过小的死区数值可能导致摇杆漂移）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4252,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_526",
+      "en": "The amount the right stick can move before being registered. (a too-small value may lead to stick drift)",
+      "zh": "<b>右摇杆死区：</b>\\n右摇杆被忽略的活动范围大小。（过小的死区数值可能导致摇杆漂移）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4495,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_521_4",
+      "en": "Fine Aim",
+      "zh": "高精准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4496,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_521_5",
+      "en": "High Velocity",
+      "zh": "高速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4510,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_118",
+      "en": "Adjustable Magnification",
+      "zh": "开镜倍率缩放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4511,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_118",
+      "en": "<b>Adjustable Magnification</b>\\nAllows adjusting the magnification through mousewheel when scope is on.",
+      "zh": "<b>开镜倍率缩放</b>\\n开启后在开镜下可以通过滚轮对缩放倍率进行调整。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4659,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9296",
+      "en": "ID:{0}",
+      "zh": "玩家编号:{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4674,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2351",
+      "en": "Cannot teleport during Fake Death",
+      "zh": "起死回生持续期间无法传送！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4675,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_524|clientsg_name_1074",
+      "en": "Calibrate Hotkey Mapping",
+      "zh": "映射校准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4676,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_524",
+      "en": "<b>Calibrate Hotkey Mapping:</b>\\nMapping and calibration for buttons. Used when the buttons are incorrectly mapped.",
+      "zh": "<b>映射校准：</b>\\n对按钮进行映射校准，用于按钮出现映射错误的时候。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4773,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9297",
+      "en": "{0} not owned. Cannot proceed.",
+      "zh": "未拥有{0}，无法继续游戏!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4838,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9298",
+      "en": "Failed to acquire purchase information, \\ncurrently cannot access {0}.",
+      "zh": "获取英雄购买信息失败，\\n暂时无法使用{0}",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4852,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9299",
+      "en": "Spikes Loaded",
+      "zh": "灵针已齐",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4853,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9300",
+      "en": "ID:",
+      "zh": "玩家编号:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4869,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9301",
+      "en": "{0}h",
+      "zh": "{0}时",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4870,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9302",
+      "en": "{0}m",
+      "zh": "{0}分",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4871,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9303",
+      "en": "<color=yellow>$$name</color> has entered the Vault.",
+      "zh": "<color=yellow>$$name</color>已进入藏宝室",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4872,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9304",
+      "en": "Unable to teleport when being knocked down.",
+      "zh": "倒地状态下，无法快速传送",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4994,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2229",
+      "en": "Insufficient Stacks",
+      "zh": "镖扇使用次数不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4995,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9305",
+      "en": "No teammates in the Vault. Unable to teleport.",
+      "zh": "当前藏宝室内没有队友，无法快速传送",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5028,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9306",
+      "en": "$iconpath1",
+      "zh": "$iconpath1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5035,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3188",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Obtain Enhanced Occult Scroll]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[获得强化秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5036,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3189",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Your money is mine]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[你的钱就是我的钱]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5037,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3190",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Hand over Enhanced Occult Scroll]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[献出强化秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5038,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3191",
+      "en": "Occult Scroll is enhanced",
+      "zh": "秘卷被强化了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5039,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3192",
+      "en": "The weapon's Enhanced attribute is changed",
+      "zh": "武器的强化属性被改变了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5040,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3412",
+      "en": "Obtain 2 <color=red>Cursed Scroll</color><space=0.5em>",
+      "zh": "获得2个<color=red>诅咒秘卷</color><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5041,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3413",
+      "en": "Give <sprite name=icon_cash><color=#19C49E>$replace</color=#19C49E><space=0.5em>",
+      "zh": "交出<sprite name=icon_cash> <color=#19C49E>$replace</color=#19C49E><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5042,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3414",
+      "en": "Hand over an <color=#ee972e>Enhanced Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "交出1个<color=#ee972e>强化秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5043,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3730",
+      "en": "Obtain a random <color=#ee972e>Enhanced Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "随机获得1个<color=#ee972e>强化秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5044,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3731",
+      "en": "Upgrade a scroll to <color=#ee972e>Enhanced Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "将指定秘卷升级为<color=#ee972e>强化秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5045,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3732",
+      "en": "Obtain a random <color=#ee972e>Enhanced Weapon</color=#ee972e><space=0.5em>",
+      "zh": "随机获得一把<color=#ee972e>强化武器</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5046,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3733",
+      "en": "Reroll a weapon's <color=#DBDB52>Enhanced attribute</color=#ee972e><space=0.5em>",
+      "zh": "刷新指定武器的<color=#DBDB52>强化属性</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5047,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3734",
+      "en": "Search for <color=#ee972e>Enhanced Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "探寻<color=#ee972e>强化秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5048,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9307",
+      "en": "Insufficient Shield Charge",
+      "zh": "屏障能量不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5052,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9308",
+      "en": "Please fill in the description.",
+      "zh": "描述不得为空！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5053,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9309",
+      "en": "Image upload failed. Please try again later.",
+      "zh": "图片上传失败，请稍后再试。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5054,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9310",
+      "en": "Please fill in the E-mail address.",
+      "zh": "邮箱不得为空。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5055,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9311",
+      "en": "The feedback interval should be no less than 3 minutes. Please try again later.",
+      "zh": "反馈间隔不得少于3分钟，请稍后再试。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5056,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9312",
+      "en": "Invaild email address.",
+      "zh": "邮箱格式错误。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5061,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9313",
+      "en": "Failed to submit feedback, please try again later.",
+      "zh": "反馈提交失败，请稍后再试！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5089,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9314",
+      "en": "【{0}】",
+      "zh": "【{0}】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5090,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9315",
+      "en": "[{0}] Exclusive Hero",
+      "zh": "【{0}】专属英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5094,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9316",
+      "en": "<sprite name=icon_4513>Bells are maxed.",
+      "zh": "<sprite name=icon_4513>铃铛已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5095,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9317",
+      "en": "<sprite name=icon_4513>Insufficient Bells.",
+      "zh": "<sprite name=icon_4513>铃铛不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5096,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9318",
+      "en": "<sprite name=icon_4514>Bracelets are maxed.",
+      "zh": "<sprite name=icon_4514>灵镯已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5097,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9319",
+      "en": "<sprite name=icon_4514>Insufficient Bracelets.",
+      "zh": "<sprite name=icon_4514>灵镯不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5098,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9320",
+      "en": "<color=#DAC383>$suitname</color> Activated ",
+      "zh": "<color=#DAC383>$suitname</color> 已激活 ",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5112,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9321",
+      "en": "You have already changed the Spiritual Blessing!",
+      "zh": "你已经替换过灵佑了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5115,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_527",
+      "en": "Enable Calibrate Hotkey Mapping Data",
+      "zh": "启用映射校准数据",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5116,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_527",
+      "en": "<b>Enable Calibrate Hotkey Mapping Data:</b>\\nApply the Calibrate Hotkey Mapping data to the current one",
+      "zh": "<b>启用映射校准数据：</b>\\n使用映射校准数据作为当前手柄映射方案",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5121,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3415",
+      "en": "<color=#DAC383>Choose a enhanced scroll$times</color>",
+      "zh": "<color=#DAC383>选择你要强化的秘卷$times</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5122,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3416|commonnotify_desc_9617|commonnotify_desc_9692|conversation_desc_1146",
+      "en": "Enhance",
+      "zh": "强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5123,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3417",
+      "en": "Hand over a enhanced scroll$times</color>",
+      "zh": "<color=#DAC383>选择你要交出的强化秘卷$times</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5124,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3418",
+      "en": "Enhanced Occult Scroll",
+      "zh": "强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5262,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9322",
+      "en": "You already have $name.",
+      "zh": "你已拥有【$name】",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5305,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9323",
+      "en": "<color=yellow>$$name</color> <color=#DAC383>$suitname</color> Activated ",
+      "zh": "<color=yellow>$$name</color> <color=#DAC383>$suitname</color> 已激活 ",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5378,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9324",
+      "en": "Reason: Excluded by the current Inscription",
+      "zh": "原因：与当前铭刻互斥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5379,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9325",
+      "en": "Reason: Excluded by the current Weapon",
+      "zh": "原因：与当前武器互斥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5384,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9326",
+      "en": "Operation already complete.",
+      "zh": "请勿重复操作！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5386,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9327",
+      "en": "Remaining Revive",
+      "zh": "英雄剩余复活次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5403,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9330",
+      "en": "Report received. Thank you for your report. We will investigate it as soon as possible.",
+      "zh": "举报成功，感谢你的反馈，我们将及时查证",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5404,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9331",
+      "en": "You are muted temporarily.",
+      "zh": "处于失声状态，暂时无法发言。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5501,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9332",
+      "en": "Report failed. Please try again later",
+      "zh": "举报提交失败，请稍后再试！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5505,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9333",
+      "en": "Battle Start",
+      "zh": "战斗开始",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5506,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9334",
+      "en": "Craftsman and Peddler have arrived.",
+      "zh": "工匠和行脚商已到达战场！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5507,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9335",
+      "en": "Craftsman and Peddler have left. Mysterious Chest disappeared.",
+      "zh": "工匠和行脚商已离开，神秘宝箱已消失！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5508,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9336",
+      "en": "Mysterious Chest spawned.",
+      "zh": "神秘宝箱已刷新！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5509,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9337",
+      "en": "Reach Talent Level 60 to unlock",
+      "zh": "天赋等级达到60级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5513,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9338",
+      "en": "Massive Elite Monsters Incoming!",
+      "zh": "大量精英怪即将来袭！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5514,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9339",
+      "en": "Spirit Concentrator {0}",
+      "zh": "聚灵阵{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5518,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9340",
+      "en": "$text",
+      "zh": "$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5519,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9341",
+      "en": "Unstuck is unavailable for the current situation.",
+      "zh": "当前状态无法使用卡住脱离",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5520,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9342",
+      "en": "Teleport in cooldown, please try again in $target seconds!",
+      "zh": "传送冷却中，请$target秒后再试!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5527,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9344",
+      "en": "Intense game mode - fight against constant monster invasion.",
+      "zh": "紧张刺激的游戏模式，在敌人汹涌的攻势中进退周旋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5528,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9345|unlock_unlockdesc_1510",
+      "en": "Talent reaches Lv. 60.",
+      "zh": "天赋到达60级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5529,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9346",
+      "en": "60/60",
+      "zh": "60/60",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5537,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9347",
+      "en": "Enemy Assault becomes fiercer!",
+      "zh": "敌人的攻势变强了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5538,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9349",
+      "en": "Incoming assault. Get ready.",
+      "zh": "敌人即将来袭，请做好准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5663,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9350",
+      "en": "Your teammates haven't reach level 60. Spiritual Assault is unavailable.",
+      "zh": "队友等级不足60级，无法开启灵界狂潮",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5664,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9351",
+      "en": "You cannot edit Spirit Concentrator when ready.",
+      "zh": "准备中无法修改聚灵阵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5665,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2352",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Goblet</color>",
+      "zh": "$$playername：这里有<color=yellow>灵爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5666,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2353",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Goblet</color>",
+      "zh": "$$playername：这里有<color=yellow>灵爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5667,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2354",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Goblet</color>",
+      "zh": "$$playername：这里有<color=yellow>灵爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5668,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2355",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Goblet</color>",
+      "zh": "$$playername：这里有<color=yellow>灵爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5669,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2356",
+      "en": "$$playername-has found a <color=yellow>Spiritual Goblet</color>",
+      "zh": "$$playername-标记了一尊<color=yellow>灵爵</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5671,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9352",
+      "en": "Hero is changed automatically.",
+      "zh": "备战大厅已自动切换英雄",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5705,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9353",
+      "en": "You cannot edit Spirit Concentrator when ready.",
+      "zh": "准备中不可修改聚灵阵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5707,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9354",
+      "en": "Monster defeated:",
+      "zh": "击杀怪物数量：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5708,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9355",
+      "en": "Elites killed:",
+      "zh": "击杀精英数量：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5713,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_324",
+      "en": "Special Effects",
+      "zh": "特效质量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5714,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_327",
+      "en": "Teammate Visual Effects",
+      "zh": "队友特效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5715,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_324",
+      "en": "<b>Special Effects: </b>\\nAdjust Special Effects level. The higher Special Effects level is, the better Special Effects quality is.",
+      "zh": "<b>特效质量：</b>\\n调整特效质量，等级越高游戏的特效质量越高。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5716,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_327",
+      "en": "<b>Teammate Visual Effects: </b>\\nTeammate Visual Effects is unavailable when disabled. Optimize the performance.",
+      "zh": "<b>队友特效：</b>\\n关闭后可不显示队友特效，降低硬件负载",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5720,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2213",
+      "en": "$text",
+      "zh": "$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5721,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2218",
+      "en": "Prompt Sound: Enabled",
+      "zh": "提示音效：开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5722,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2219",
+      "en": "Prompt Sound: Disabled",
+      "zh": "提示音效：关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5723,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9356|commonnotify_desc_7261",
+      "en": "Spiritual Goblet",
+      "zh": "灵爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5724,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9357",
+      "en": " <color=yellow>$$name</color>: I've found a Spiritual Goblet",
+      "zh": " <color=yellow>$$name</color>：这里有灵爵，快来",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5725,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9358",
+      "en": "Press C to select a reward",
+      "zh": "c查看升级奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5726,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9359",
+      "en": "Drag to select a reward",
+      "zh": "移动光标，选择你的奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5727,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9360",
+      "en": "Assault starts when you leave the safe area. Get ready.",
+      "zh": "敌人会在你离开安全区后发动进攻！请做好准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5732,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7259",
+      "en": "Revive this player",
+      "zh": "复活该队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5770,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9361",
+      "en": "Get ready! The challenge is about to begin!",
+      "zh": "准备好！挑战即将开始！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5771,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9362",
+      "en": "Spirit Concentrator is saved automatically.",
+      "zh": "聚灵阵已自动保存",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5773,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9363",
+      "en": "Gunfire Reborn will be experience server downtime due to maintenance during $time.(Maintenance time may vary due to the progression, prevailing the in-game finish time)",
+      "zh": "$starttime — $endtime 将进行维护，届时无法进入游戏",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5776,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9364",
+      "en": "FPS unstable. Graphic quality is about to be lowered.",
+      "zh": "帧率波动较大，即将降低画面质量",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5777,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_328",
+      "en": "Dynamic Graphic Adjustment",
+      "zh": "画面动态调整",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p18",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 8460,
+      "section": "NormalText",
+      "rawKey": "state_desc_33338_1",
+      "en": "Lose 1 Exclusive Inscription",
+      "zh": "失去一条专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8461,
+      "section": "NormalText",
+      "rawKey": "state_desc_33383_1",
+      "en": "+100% Elemental Effect Chance of Demon Spirit",
+      "zh": "妖灵元素异常翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8462,
+      "section": "NormalText",
+      "rawKey": "state_desc_33385_1",
+      "en": "+(30*n)% Skill DMG",
+      "zh": "技能伤害+(30*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8463,
+      "section": "NormalText",
+      "rawKey": "state_desc_33398_1",
+      "en": "+{0}% weapon DMG. Lucky Shot Chance +{1}%",
+      "zh": "武器伤害加成为{0}%，幸运一击加成为{1}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8464,
+      "section": "NormalText",
+      "rawKey": "state_desc_33406_1",
+      "en": "Spiritual Flame damage increases by (n*15)%",
+      "zh": "炽炎有灵伤害+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8465,
+      "section": "NormalText",
+      "rawKey": "state_desc_33408_1",
+      "en": "Current speed bonus: (n)%",
+      "zh": "移速加成为(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8466,
+      "section": "NormalText",
+      "rawKey": "state_desc_33408_2",
+      "en": "Current speed bonus: (n)%",
+      "zh": "移速加成为(n)%，武器/技能伤害加成为(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8467,
+      "section": "NormalText",
+      "rawKey": "state_desc_33409_1",
+      "en": "+(n*50)% weapon DMG",
+      "zh": "武器伤害+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8468,
+      "section": "NormalText",
+      "rawKey": "state_desc_33411_1",
+      "en": "RoF +(n*30)%",
+      "zh": "射击速度+(n*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8469,
+      "section": "NormalText",
+      "rawKey": "state_desc_33412_1",
+      "en": "+(n*50)% Movement Speed, there is a (n*40)% chance to add 1 projectile when shooting",
+      "zh": "移动速度+(n*50)%，射击时有(n*40)%的几率使弹道数加1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8470,
+      "section": "NormalText",
+      "rawKey": "state_desc_33418_1",
+      "en": "Max shield +(n*1%)",
+      "zh": "护盾上限+(n*1%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8471,
+      "section": "NormalText",
+      "rawKey": "state_desc_32632_1",
+      "en": "+((50*lvl)*n)% weapon DMG",
+      "zh": "武器伤害+((50*lvl)*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8485,
+      "section": "NormalText",
+      "rawKey": "relic_name_5887|relic_name_5888|relic_name_5889",
+      "en": "Mysterious Occult Scrolls",
+      "zh": "神秘秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8486,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5878_1",
+      "en": "50% chance to get 1 extra recovery time when the secondary skill use < 50%; +60% secondary skill DMG when secondary skill use ≥ 50%",
+      "zh": "次要技能使用次数小于50%，在回复使用次数时有50%的几率额外回复1次；使用次数大于等于50%时，次要技能伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8487,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5878_2",
+      "en": "50% chance to get 1 extra recovery time when the secondary skill recovers its usage times. +100% secondary skill DMG when the secondary skill use ≥ 50%.",
+      "zh": "次要技能回复使用次数时有50%的几率额外回复1次。次要技能使用次数大于等于50%时，次要技能伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8488,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5879_1",
+      "en": "Peddler always has 1 Occult Scrolls",
+      "zh": "行脚商的商品栏至少出售一个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8489,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5880_1",
+      "en": "+0.5% movement speed for every 100m moved (up to 60 stacks). +10% movement speed when reaching 60 stacks",
+      "zh": "每移动100米，移动速度增加0.5%（最多60层）。当层数达到60后，移动速度增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8490,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5880_2",
+      "en": "+0.5% movement speed for every 50m moved (up to 120 stacks). +20% movement speed when reaching 60 stacks",
+      "zh": "每移动50米，移动速度增加0.5%（最多120层）。当层数达到60后，移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8491,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5881_1",
+      "en": "Obtain 3 Cursed Scrolls immediately. 50% chance to replace 1 Cursed Scroll with random scroll when completing the stages",
+      "zh": "立即获得3个诅咒秘卷。当关卡完成时，有50%的几率将1个诅咒秘卷替换为随机秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8492,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5881_2",
+      "en": "Obtain 3 Cursed Scrolls immediately. Switch 1 Cursed Scroll with random scroll when completing the stages",
+      "zh": "立即获得3个诅咒秘卷。当关卡完成时，将1个诅咒秘卷替换为随机秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8493,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5882_1",
+      "en": "Foundry hits can defeat normal enemies directly or deal 8%/4% max HP True DMG to Elites/Bosses (CD: 5s)",
+      "zh": "熔炉射击命中后可直接击败普通敌人，或对精英怪/首领造成8%/4%生命上限的真实伤害（冷却时间5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8494,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5882_2",
+      "en": "Foundry hits can defeat normal enemies directly or deal 8%/4% max HP True DMG to Elites/Bosses every 5s, , stores up to 3 times",
+      "zh": "每过5秒，熔炉射击命中后可直接击败普通敌人，或对精英怪/首领造成8%/4%生命上限的真实伤害，最多存储3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8495,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5884_1",
+      "en": "After entering the stages, -40% Primary Skill cooldown, +40% RoF, lasts 40s",
+      "zh": "进入关卡后，主要技能冷却时间减少40%，射击速度增加40%，持续40秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8496,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5884_2",
+      "en": "After entering the stages, -40% Primary Skill cooldown, +40% RoF, +20% movement speed, lasts 40s. +5s duration for each completed scene",
+      "zh": "进入关卡后，主要技能冷却时间减少40%，射击速度增加40%，移动速度增加20%，持续40秒。每完成1个房间，持续时间+5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8497,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5885_1",
+      "en": "With this Secret Scroll, the chance of [It Takes Two] reappearing increases. Taking [It Takes Two] again destroys both scrolls and increases the level of the last chosen ascension by 1",
+      "zh": "当携带该秘卷的情况下，再次出现【好事成双】的概率增加，且再次拾取【好事成双】后会将上次选择的觉醒提升1级，并销毁所有【好事成双】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8498,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5885_2",
+      "en": "Obtain 1 Golden Goblet immediately, and ascension options prioritize the owned ascension",
+      "zh": "立即获得1个金爵，且觉醒选项优先是已拥有的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8499,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5886_1",
+      "en": "Can pick up buns when HP is full. The overflowing recovery provided by buns will be converted into an equal amount of excess shield/armor (Max 10% of shield/armor per overflowing recovery)",
+      "zh": "生命值为满时，仍可以拾取包子。包子提供的溢出回复会转化为等量的过量护盾/护甲（单次溢出的回复量最多为护盾/护甲值的10%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8500,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5886_2",
+      "en": "Increases chance for monsters to drop buns. Can pick up buns when HP is full. The overflowing recovery provided by buns will be converted into 1.5 times the amount of excess shield/armor (Max 15% of shield/armor per overflowing recovery).",
+      "zh": "怪物掉落包子的几率增加。生命值为满时，仍可以拾取包子。包子提供的溢出回复会转化为1.5倍的过量护盾/护甲（单次溢出的回复量最多为护盾/护甲值的15%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8501,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5966_1",
+      "en": "Picking up an occult scroll might turn it into a different scroll of the same quality.",
+      "zh": "在获得秘卷时，有概率变为同品质秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8502,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5967_1",
+      "en": "-7% copper amount after switching stages",
+      "zh": "切换关卡后，铜币数量减少7%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8503,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5968_1",
+      "en": "-10% movement speed. The final bonus to movement speed won't exceed 80%",
+      "zh": "移动速度降低10%。移动速度的最终加成最高不会超过80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8504,
+      "section": "NormalText",
+      "rawKey": "state_desc_1102_1|state_desc_1354_1",
+      "en": "Lucky Shot Chance +(n*0.5%)",
+      "zh": "幸运一击几率+(n*0.5%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8508,
+      "section": "NormalText",
+      "rawKey": "state_name_33433|seasonsuit_name_15129",
+      "en": "Thirsty Fighter",
+      "zh": "游刃有余",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8510,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25778_1",
+      "en": "+30% movement speed, creates a corrosive area along the path",
+      "zh": "移动速度增加30%，并在移动的路径上生成腐蚀区域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8511,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25964_1",
+      "en": "Monsters become weaker as their number decreases in a single scene",
+      "zh": "同一房间内，怪物会随着数量减少而变得更加弱小",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8521,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6732",
+      "en": "If [Falling Star] deals no DMG, recover 100% cooldown (CD: 15s). If it is [Impure Astrohouse], increase Astrohouse Level based on [Astroaspects] in slot before casting Falling Star.",
+      "zh": "星落未造成伤害时，返还100%冷却时间（冷却时间15秒）。若为【斑驳阵图】，则根据释放星落前槽位中拥有的【星象】有概率提升阵图等级。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8522,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20061|monster_name_3001_20071|monstergallery_name_2006|monstergallerycls_name_3019",
+      "en": "Hermit Crab",
+      "zh": "寄居蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8523,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21121|monstergallery_name_2112|monstergallerycls_name_3017",
+      "en": "Venomous Catfish",
+      "zh": "剧毒鲶兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8524,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21451|monstergallery_name_2145|monstergallerycls_name_3016",
+      "en": "Baboerben",
+      "zh": "灞波儿奔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8525,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21831|monstergallery_name_2183|monstergallerycls_name_3020",
+      "en": "Crab Vanguard",
+      "zh": "蟹先锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8526,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31831|monstergallerycls_name_4018|monstergallery_name_3183|monster_name_3001_31832",
+      "en": "Elite Crab Vanguard",
+      "zh": "精英蟹先锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8527,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3109_1",
+      "en": "Cast 1 Blazing Meteor when you shoot an enemy on hit, dealing 50% DMG (CD: 1.5s). Each Blazing Meteor casting will accumulate stacks, and each stack will increase weapon DMG by 50%, up to 3 stacks. Each hit will consume 1 stack",
+      "zh": "射击命中敌人会释放1次50%伤害的火陨（冷却时间1.5秒）。释放火陨时会累积层数，每层使下一次武器伤害增加50%，最多3层。武器每次命中都会减少1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8528,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13725",
+      "en": "+5% [Thunderstorm] [Corrosive Thorns] [Elemental Nova] [Streaking Meteor] DMG for each Occult Scroll carried; after reaching max Level for these sets, +30% their DMG for each additional activation condition",
+      "zh": "每携带1个秘卷，【电闪雷鸣】【腐蚀棘刺】【元素新星】【迅影流星】基础伤害+5%；这四个套装达到最高等级后，每多出1个激活条件，它们的基础伤害额外+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8529,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13726",
+      "en": "Select 3 Links to increase their Activate Progression by 1. Obtain 1 extra Blank Scroll after defeating Boss, and +1 synthesis count at Star Envoy in Boss Stage",
+      "zh": "选择3个套装使其所需激活条件-1；击败首领后额外获得1个空白秘卷，且首领房间中星光使处的激活次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8531,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5890_1",
+      "en": "Auto-destroys after being discarded. Can select 2 Cursed Scrolls to be ineffective.",
+      "zh": "丢弃该秘卷后自动销毁，可以选择2个诅咒秘卷使其失效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8532,
+      "section": "NormalText",
+      "rawKey": "state_name_33435|benediction_name_13725",
+      "en": "Super Link",
+      "zh": "威能连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8533,
+      "section": "NormalText",
+      "rawKey": "state_desc_33432_1",
+      "en": "+(n*15)% DMG, -(n*1.5)% Dash/Primary Skill/Set skill CD, Shield/Armor max and +(n*3) HP max.",
+      "zh": "武器/技能伤害+(n*15)%,冲刺/主要技能/套装技能冷却-(n*1.5)%，生命和护盾/护甲上限增加(n*3)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8534,
+      "section": "NormalText",
+      "rawKey": "state_desc_33434_1",
+      "en": "Weapon DMG and skill DMG +(n*1%)",
+      "zh": "武器/技能伤害+(n*1%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8540,
+      "section": "NormalText",
+      "rawKey": "state_desc_33433_1",
+      "en": "Max Shield/Armor +(n)",
+      "zh": "护盾/护甲增加(n)点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8547,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13726",
+      "en": "Prepare Ahead",
+      "zh": "未雨绸缪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8550,
+      "section": "NormalText",
+      "rawKey": "state_name_33414|seasonsuit_name_15134",
+      "en": "Elemental Reaction",
+      "zh": "元素反应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8555,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25961_1",
+      "en": "When being defeated, remove 1 stack of [Down Penalty]",
+      "zh": "被击败时，玩家减少1层【死亡惩罚】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8570,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5890_2",
+      "en": "Auto-destroys after being discarded. Can select 3 Cursed Scrolls to be ineffective.",
+      "zh": "丢弃该秘卷后自动销毁，可以选择3个诅咒秘卷使其失效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8580,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25745_1",
+      "en": "Cannot be knocked back",
+      "zh": "不会被击退",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8582,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5841_2",
+      "en": "Peculiar Chests offer multiple options",
+      "zh": "神秘宝箱可以选择多个选项",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8634,
+      "section": "NormalText",
+      "rawKey": "state_desc_33414_1|state_desc_33550_1",
+      "en": "Trigger Elemental Effect (n) times",
+      "zh": "造成元素异常(n)次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8637,
+      "section": "NormalText",
+      "rawKey": "state_desc_33457_1",
+      "en": "Movement speed +(n*3+dam*5)%",
+      "zh": "移动速度+(n*3+dam*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8639,
+      "section": "NormalText",
+      "rawKey": "state_name_33409",
+      "en": "Functional Deck (Weapon)",
+      "zh": "万用套牌（武器）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8640,
+      "section": "NormalText",
+      "rawKey": "state_name_33410",
+      "en": "Functional Deck (Blie)",
+      "zh": "万用套牌（蓝）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8641,
+      "section": "NormalText",
+      "rawKey": "state_name_33411",
+      "en": "Functional Deck (Purple)",
+      "zh": "万用套牌（紫）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8642,
+      "section": "NormalText",
+      "rawKey": "state_name_33412",
+      "en": "Functional Deck (Yellow)",
+      "zh": "万用套牌（黄）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8643,
+      "section": "NormalText",
+      "rawKey": "state_desc_33407_3",
+      "en": "+(n*25)% Lucky Shot Chance.",
+      "zh": "幸运一击+(n*25)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8644,
+      "section": "NormalText",
+      "rawKey": "state_desc_33462_1",
+      "en": "Current damage bonus: (n*9)%",
+      "zh": "当前伤害加成:(n*9)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8645,
+      "section": "NormalText",
+      "rawKey": "state_desc_33462_2",
+      "en": "Current damage bonus: (n*15)%",
+      "zh": "当前伤害加成:(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8646,
+      "section": "NormalText",
+      "rawKey": "state_desc_33463_1",
+      "en": "RoF +(1*n)%",
+      "zh": "武器射速+(1*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8647,
+      "section": "NormalText",
+      "rawKey": "state_name_33462|seasonsuit_name_15172",
+      "en": "Elemental Codex",
+      "zh": "元素宝典",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8648,
+      "section": "NormalText",
+      "rawKey": "state_desc_33464_1",
+      "en": "HP +(n)",
+      "zh": "生命值+(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8651,
+      "section": "NormalText",
+      "rawKey": "state_desc_33465_1",
+      "en": "-30% Reload Time. +15% RoF.",
+      "zh": "换弹时间减少30%，射击速度增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8653,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3214",
+      "en": "When consuming the last ammo in the magazine, clear 1 random [Astroaspect] and increase Lucky Shot Chance.",
+      "zh": "射击消耗弹夹内最后1发子弹时，会随机清空1个【星象】并增加幸运一击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8654,
+      "section": "NormalText",
+      "rawKey": "state_name_1888|seasonsuit_name_15180",
+      "en": "Business Genius",
+      "zh": "商道奇才",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8665,
+      "section": "NormalText",
+      "rawKey": "state_desc_33407_1",
+      "en": "+(n*15)% Lucky Shot Chance.",
+      "zh": "幸运一击+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8666,
+      "section": "NormalText",
+      "rawKey": "state_desc_33407_2",
+      "en": "+(n*20)% Lucky Shot Chance.",
+      "zh": "幸运一击+(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8667,
+      "section": "NormalText",
+      "rawKey": "state_desc_33472_1",
+      "en": "+(5*n)% Skill DMG",
+      "zh": "技能伤害+(5*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8670,
+      "section": "NormalText",
+      "rawKey": "state_desc_33474_1",
+      "en": "Max Shield/Armor +(n*8)",
+      "zh": "护盾/护甲上限+(n*8)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8673,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3215_1",
+      "en": "When clearing slots, +10% Base Weapon DMG for every slot for 6s, up to 6 stacks.",
+      "zh": "槽位清空时，每拥有1个槽位会使武器的基础伤害增加10%，最多6层，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8674,
+      "section": "NormalText",
+      "rawKey": "state_desc_32754_1|state_desc_32754_2|state_desc_32892_1|state_desc_32892_2",
+      "en": "+(n*10)% Base Weapon DMG.",
+      "zh": "武器基础伤害+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8675,
+      "section": "NormalText",
+      "rawKey": "state_desc_32754_3|state_desc_32892_3",
+      "en": "+(n*15)% Base Weapon DMG.",
+      "zh": "武器基础伤害+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8676,
+      "section": "NormalText",
+      "rawKey": "state_desc_32893_1",
+      "en": "Lucky Shot Chance +(n*10)%",
+      "zh": "幸运一击几率+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8677,
+      "section": "NormalText",
+      "rawKey": "state_desc_32893_2",
+      "en": "Lucky Shot Chance +(n*15)%",
+      "zh": "幸运一击几率+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8678,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13727",
+      "en": "Obtain 3 Blank Scrolls immediately. For each activated Link (including Manual Off Link), all damage +20%, Dash/Primary Skill/set cooldown recovery speed +5%, Shield/Armor and HP cap +10 points each",
+      "zh": "立即获得3个空白秘卷。每激活1个套装（包括手动关闭的套装），所有伤害增加20%，主要技能/冲刺技能/套装的冷却恢复速度+5%，护盾/护甲和生命值上限各增加10点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8680,
+      "section": "NormalText",
+      "rawKey": "state_desc_33478_1",
+      "en": "+(n*20)% DMG, -(n*5)% Dash/Primary Skill/Set skill CD, Shield/Armor max and +(n*10) HP max.",
+      "zh": "伤害+(n*20)%，主要技能/冲刺技能/套装的冷却恢复速度+(n*5)%，护盾/护甲上限和生命值上限+(n*10)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8681,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3111_1",
+      "en": "Gain 5 stacks; +20% Fire DMG bonus",
+      "zh": "可获得5层；20%火焰伤害加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8682,
+      "section": "NormalText",
+      "rawKey": "relic_name_5878|suit_item_15302_2|suit_item_15307_5|seasonsuit_item_15221_5|seasonsuit_item_15226_2|suit_item_15318_2|seasonsuit_item_15234_2|suit_item_15324_4",
+      "en": "Efficient Firepower",
+      "zh": "见机行事",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8683,
+      "section": "NormalText",
+      "rawKey": "relic_name_5879|state_name_32374|suit_item_15312_2",
+      "en": "Stable Supply",
+      "zh": "应有尽有",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8684,
+      "section": "NormalText",
+      "rawKey": "relic_name_5880|state_name_32373|suit_item_15327_5",
+      "en": "Speedy Traveler",
+      "zh": "愈行愈速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8685,
+      "section": "NormalText",
+      "rawKey": "relic_name_5881|suit_item_15326_5",
+      "en": "Pain for Gain",
+      "zh": "先苦后甜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8686,
+      "section": "NormalText",
+      "rawKey": "relic_name_5882|state_name_32383",
+      "en": "Foundry Blessing",
+      "zh": "熔炉赐福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8687,
+      "section": "NormalText",
+      "rawKey": "relic_name_5885|suit_item_15317_4|seasonsuit_item_15233_4|suit_item_15327_4",
+      "en": "It Takes Two",
+      "zh": "好事成双",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8688,
+      "section": "NormalText",
+      "rawKey": "relic_name_5886|state_name_32405|suit_item_15325_3",
+      "en": "Big Eater",
+      "zh": "大饱口福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8689,
+      "section": "NormalText",
+      "rawKey": "relic_name_5890|suit_item_15325_1",
+      "en": "Curse Away",
+      "zh": "恶咒退散",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8690,
+      "section": "NormalText",
+      "rawKey": "relic_name_5966",
+      "en": "Mistaken Delivery",
+      "zh": "货不对板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8691,
+      "section": "NormalText",
+      "rawKey": "relic_name_5967",
+      "en": "Leaky Pocket",
+      "zh": "破洞口袋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8692,
+      "section": "NormalText",
+      "rawKey": "relic_name_5968",
+      "en": "Shackled Steps",
+      "zh": "枷锁缠身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8695,
+      "section": "NormalText",
+      "rawKey": "state_desc_33393_1|state_desc_39672_1",
+      "en": "Current speed bonus {0}%, exceeded by {1}%, Shield/Armor cap +{2}",
+      "zh": "当前移速加成{0}%，已超出{1}%，护盾/护甲上限+{2}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8696,
+      "section": "NormalText",
+      "rawKey": "state_desc_33435_1",
+      "en": "Carry (n) Occult Scrolls, gain (dam) additional required Occult Scrolls. +(5*n+30*dam)% Link DMG.",
+      "zh": "携带(n)个秘卷,同时已额外达成(dam)个条件,基础伤害增加(5*n+30*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8697,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5887_1|relic_desc_5888_1|relic_desc_5889_1",
+      "en": "The Occult Scrolls with unknown effects, can be recycled to gain an Occult Scroll of the same quality. However, they might be useful elsewhere...",
+      "zh": "未知效果的秘卷，回收后可获得一个同品质秘卷，但也许在其他地方会有用处...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8713,
+      "section": "NormalText",
+      "rawKey": "state_desc_32373_1",
+      "en": "Movement speed +(dam*0.1)%",
+      "zh": "移动速度+(dam*0.1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8714,
+      "section": "NormalText",
+      "rawKey": "state_desc_32374_1",
+      "en": "+(n*10)% DMG",
+      "zh": "伤害+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8715,
+      "section": "NormalText",
+      "rawKey": "state_desc_32404_1",
+      "en": "-40% Primary Skill cooldown. RoF +40%.",
+      "zh": "主要技能冷却减少40%，射击速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8719,
+      "section": "NormalText",
+      "rawKey": "state_name_33422",
+      "en": "Mana Flux (Primary Skill)",
+      "zh": "法力涌动（主要技能）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8720,
+      "section": "NormalText",
+      "rawKey": "state_name_33480",
+      "en": "Mana Flux (Secondary Skill)",
+      "zh": "法力涌动（次要技能）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8721,
+      "section": "NormalText",
+      "rawKey": "state_desc_33336_1",
+      "en": "移動速度-(10*n)%",
+      "zh": "移动速度降低(10*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8722,
+      "section": "NormalText",
+      "rawKey": "state_desc_33449_1",
+      "en": "移動速度-20%",
+      "zh": "移动速度降低20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8725,
+      "section": "NormalText",
+      "rawKey": "state_desc_33390_1",
+      "en": "Invincibility",
+      "zh": "处于无敌状态中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8726,
+      "section": "NormalText",
+      "rawKey": "state_desc_33391_1|state_desc_40061_1|state_desc_40134_1",
+      "en": "Teleport Rescue",
+      "zh": "拥有远程救助的能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8727,
+      "section": "NormalText",
+      "rawKey": "state_desc_33397_1",
+      "en": "Shadowfade",
+      "zh": "处于隐身状态中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8728,
+      "section": "NormalText",
+      "rawKey": "state_desc_33422_1",
+      "en": "+60% Next Primary Skill DMG when the count equals 3",
+      "zh": "计数为3时，下一次主要技能伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8729,
+      "section": "NormalText",
+      "rawKey": "state_desc_33480_1",
+      "en": "+60% Next Secondary Skill DMG when the count equals 3",
+      "zh": "计数为3时，下一次次要技能伤害提高90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8730,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13727|state_name_33478",
+      "en": "More is Better",
+      "zh": "积少成多",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8733,
+      "section": "NormalText",
+      "rawKey": "state_desc_33460_1",
+      "en": "+20% DMG for next shot or skill.",
+      "zh": "下一次射击或技能造成的最终伤害提高(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8734,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3214_1",
+      "en": "When consuming the last ammo in the magazine, clear 1 random [Astroaspect] and +15% Lucky Shot Chance for 3s.",
+      "zh": "射击消耗弹夹内最后1发子弹时，会随机清空1个【星象】并增加15%幸运一击几率，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8735,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3214_2",
+      "en": "When consuming the last ammo in the magazine, clear 1 random [Astroaspect] and +20% Lucky Shot Chance for 4s.",
+      "zh": "射击消耗弹夹内最后1发子弹时，会随机清空1个【星象】并增加20%幸运一击几率，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8736,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3214_3",
+      "en": "When consuming the last ammo in the magazine, clear all [Astroaspects], +25% Lucky Shot Chance for 4s for every [Astroaspects]. If it's [Wild Astroaspects], the bonus effect doubles.",
+      "zh": "射击消耗弹夹内最后1发子弹时，会清空所有【星象】，每有1个【星象】则幸运一击几率增加25%，持续4秒。若为【幻变星象】则加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8737,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3215_2",
+      "en": "When clearing slots, +10% Base Weapon DMG for every slot for 7s, different [Astroaspects] provide different bonuses, up to 6 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +10% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color> or <color=#E4A747>[Legendary Astroaspect]</color>: +10% Lucky Shot Chance. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus",
+      "zh": "槽位清空时，每个槽位会使武器的基础伤害增加10%，不同【星象】也会提供不同加成，最多6层，持续7秒。<color=#6BDCDC>【普通星象】</color>：基础伤害增加10%。<color=#B56EEA>【稀有星象】</color>或<color=#E4A747>【传说星象】</color>：幸运一击几率增加10%。<color=#CC000A>【幻变星象】</color>：随机获得1个加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8738,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3215_3",
+      "en": "When clearing slots, +15% Base Weapon DMG for every slot for 8s, different [Astroaspects] provide different bonuses, up to 8 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +15% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color>: +15% Lucky Shot Chance. <color=#E4A747>[Legendary Astroaspect]</color>: +0.3x Weapon CritX. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus, and there is a chance to obtain all bonuses",
+      "zh": "槽位清空时，每个槽位会使武器的基础伤害增加15%，不同【星象】也会提供不同加成，最多8层，持续8秒。<color=#6BDCDC>【普通星象】</color>：基础伤害增加15%。<color=#B56EEA>【稀有星象】</color>：幸运一击几率增加15%。<color=#E4A747>【传说星象】</color>：武器暴击倍率增加0.3x。<color=#CC000A>【幻变星象】</color>：随机获得1个加成，有概率获得所有加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8739,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3214_1",
+      "en": "+15% Lucky Shot Chance for 3s",
+      "zh": "幸运一击几率增加15%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8740,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3214_2",
+      "en": "+20% Lucky Shot Chance for 4s",
+      "zh": "幸运一击几率增加20%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8741,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3214_3",
+      "en": "Clear all [Astroaspects], +25% Lucky Shot Chance for 4s for every [Astroaspects]. If it's [Wild Astroaspects], the bonus effect doubles.",
+      "zh": "清空所有【星象】，每有1个【星象】则幸运一击几率增加25%，持续4秒。若为【幻变星象】则加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8742,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3215_1",
+      "en": "+10% Base Weapon DMG for every slot for 6s, up to 6 stacks.",
+      "zh": "每个槽位会使武器的基础伤害增加10%，最多6层，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8743,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3215_2",
+      "en": "+10% Base Weapon DMG for every slot for 7s, different [Astroaspects] provide different bonuses, up to 6 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +10% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color> or <color=#E4A747>[Legendary Astroaspect]</color>: +10% Lucky Shot Chance. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus",
+      "zh": "每个槽位会使武器的基础伤害增加10%，不同【星象】也会提供不同加成，最多6层，持续7秒。<color=#6BDCDC>【普通星象】</color>：基础伤害增加10%。<color=#B56EEA>【稀有星象】</color>或<color=#E4A747>【传说星象】</color>：幸运一击几率增加10%。<color=#CC000A>【幻变星象】</color>：随机获得1个加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8744,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3215_3",
+      "en": "+15% Base Weapon DMG for every slot for 8s, different [Astroaspects] provide different bonuses, up to 8 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +15% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color>: +15% Lucky Shot Chance. <color=#E4A747>[Legendary Astroaspect]</color>: +0.3x Weapon CritX. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus, and there is a chance to obtain all bonuses",
+      "zh": "每个槽位会使武器的基础伤害增加15%，不同【星象】也会提供不同加成，最多8层，持续8秒。<color=#6BDCDC>【普通星象】</color>：基础伤害增加15%。<color=#B56EEA>【稀有星象】</color>：幸运一击几率增加15%。<color=#E4A747>【传说星象】</color>：武器暴击倍率增加0.3x。<color=#CC000A>【幻变星象】</color>：随机获得1个加成，有概率获得所有加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8745,
+      "section": "NormalText",
+      "rawKey": "state_name_33464|seasonsuit_name_15165",
+      "en": "Mystic Shield",
+      "zh": "活力之源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8746,
+      "section": "NormalText",
+      "rawKey": "state_name_33481|seasonsuit_name_15187",
+      "en": "Crippling Strike",
+      "zh": "致残打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8747,
+      "section": "NormalText",
+      "rawKey": "state_name_33482|seasonsuit_name_15199",
+      "en": "Borrowing Power",
+      "zh": "狐假虎威",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8748,
+      "section": "NormalText",
+      "rawKey": "state_name_33483|seasonsuit_name_15192",
+      "en": "Leverage",
+      "zh": "以小博大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8749,
+      "section": "NormalText",
+      "rawKey": "state_name_33484|seasonsuit_name_15196",
+      "en": "Balance Law",
+      "zh": "彼竭我盈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8750,
+      "section": "NormalText",
+      "rawKey": "state_desc_33468_1",
+      "en": "After consuming the Secondary Skill Uses, there's a 100% chance to refund the consumption.",
+      "zh": "释放次要技能会返还消耗次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8751,
+      "section": "NormalText",
+      "rawKey": "state_desc_33482_1",
+      "en": "Max Shield/Armor +(n)*15",
+      "zh": "护盾/护甲上限+(n)*15",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8752,
+      "section": "NormalText",
+      "rawKey": "state_desc_33483_1",
+      "en": "(n) Corrupted Golden Goblet",
+      "zh": "已拾取(n)个被侵蚀的金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8753,
+      "section": "NormalText",
+      "rawKey": "state_desc_33486_1",
+      "en": "+(n*0.6)% cooldown recovery speed of Primary Skill/Link Skill/Dash",
+      "zh": "主要技能/冲刺/套装的冷却恢复速度+(1.2*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8754,
+      "section": "NormalText",
+      "rawKey": "state_desc_33487_1",
+      "en": "+30% cooldown recovery speed of Primary Skill/Link Skill/Dash",
+      "zh": "主要技能/冲刺/套装的冷却恢复速度+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8768,
+      "section": "NormalText",
+      "rawKey": "state_desc_33488_1",
+      "en": "Current speed bonus: (n)%",
+      "zh": "当前移速加成(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8772,
+      "section": "NormalText",
+      "rawKey": "state_desc_33495_1",
+      "en": "+40% Secondary Skill DMG",
+      "zh": "次要技能伤害+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8778,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25740_1",
+      "en": "Release a random Element attack, (CD: 10s). -0.5s CD for each Elemental Effect taken",
+      "zh": "释放1次随机元素攻击，冷却时间10秒。每受到1次元素异常，冷却时间-0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8779,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3216_1|talent_briefdesc_3216_1|talent_intro_3216",
+      "en": "Without [Astroaspects], obtain 1 [Astroaspect] and have a chance to obtain an extra one (trigger at most once per second)",
+      "zh": "没有【星象】时，会获得1个【星象】，并有概率额外获得1个（1秒内最多触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8780,
+      "section": "NormalText",
+      "rawKey": "state_desc_32405_1",
+      "en": "Overflow healing from buns is converted into extra Shield/Armor",
+      "zh": "包子提供的溢出回复会转化为过量护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8783,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5879_2",
+      "en": "Peddler always has 2 Occult Scrolls",
+      "zh": "行脚商的商品栏固定出售两个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8788,
+      "section": "NormalText",
+      "rawKey": "state_desc_33459_1",
+      "en": "+60% cooldown recovery speed of Primary Skill/Link Skill/Dash",
+      "zh": "主要技能/冲刺/套装冷却恢复速度+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8791,
+      "section": "NormalText",
+      "rawKey": "state_name_33497|seasonsuit_name_15201",
+      "en": "Spiritual Echo",
+      "zh": "灵力回响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8792,
+      "section": "NormalText",
+      "rawKey": "state_desc_33497_1",
+      "en": "Max Shield/Armor +(n*10), +(n*6)% cooldown recovery speed of Primary Skill/Link Skill/Dash",
+      "zh": "护盾/护甲上限+(n*10)，主要技能/冲刺/套装的冷却恢复速度+(6*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8801,
+      "section": "NormalText",
+      "rawKey": "state_desc_33502_1",
+      "en": "Still need (n) Golden Goblet",
+      "zh": "还需获得(n)个金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8892,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2225_1",
+      "en": "+20%/40%/60% Weapon DMG for 5s when the number of hits caused by a single shot is greater than or equal to 1/4/8.",
+      "zh": "单次射击造成的伤害次数大于等于1/4/8时，武器伤害增加20%/40%/60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8914,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3112_1",
+      "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 3 stacks when taking DMG from enemies. If have enough stacks, immune to the DMG and be invincible for 2s (CD: 10s)",
+      "zh": "造成燃烧异常时可获得1层标记，最多5层。受到敌人伤害时会消耗3层，如果消耗时有足够层数则免疫本次伤害并无敌2秒（冷却时间10秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8915,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3112_2",
+      "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 3 stacks when taking DMG from enemies. If have enough stacks when consuming, be immune to the DMG and be invincible for 2s (CD: 6s)",
+      "zh": "造成燃烧异常时可获得1层标记，最多5层。受到敌人伤害时会消耗3层，如果消耗时有足够层数则免疫本次伤害并无敌2秒（冷却时间6秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8916,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3112_3",
+      "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 2 stacks when taking DMG from enemies. If have enough stacks when consuming, be immune to the DMG and be invincible for 2s (CD: 2s)",
+      "zh": "造成燃烧异常时可获得1层标记，最多5层。受到敌人伤害时会消耗2层，如果消耗时有足够层数则免疫本次伤害并无敌2秒（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8917,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3112_2",
+      "en": "CD: 6s",
+      "zh": "冷却时间6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8918,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3112_1",
+      "en": "CD: 10s",
+      "zh": "冷却时间10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8919,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3112",
+      "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 3 stacks when taking DMG from enemies. If have enough stacks, immune to the DMG and be invincible for 2s. The effect has a cooldown",
+      "zh": "造成燃烧异常时获得1层标记，最多5层。受到敌人伤害时会消耗3层，如果消耗时有足够层数则免疫本次伤害并无敌2秒，该效果具有冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8922,
+      "section": "NormalText",
+      "rawKey": "state_name_33509|seasonsuit_name_15213",
+      "en": "Further Growth",
+      "zh": "各得其宜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8923,
+      "section": "NormalText",
+      "rawKey": "state_name_33512|seasonsuit_name_15212",
+      "en": "Quick Reaction",
+      "zh": "快速反应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8924,
+      "section": "NormalText",
+      "rawKey": "state_name_33513|seasonsuit_name_15210",
+      "en": "Momentum Conversion",
+      "zh": "迅捷转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8925,
+      "section": "NormalText",
+      "rawKey": "state_desc_33509_1",
+      "en": "Weapon DMG and skill DMG +(n*15)%",
+      "zh": "技能/武器伤害+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8926,
+      "section": "NormalText",
+      "rawKey": "state_desc_33509_3|state_desc_33511_1|state_desc_33535_1|state_desc_33588_1|state_desc_33539_1",
+      "en": "Movement speed +(n*5)%",
+      "zh": "移动速度+(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8927,
+      "section": "NormalText",
+      "rawKey": "state_desc_33512_1",
+      "en": "-20% Movement Speed, +80% DMG dealt",
+      "zh": "移动速度-20%、造成的伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8936,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3109_1",
+      "en": "Cast 1 Blazing Meteor when you shoot an enemy on hit, dealing 50% DMG (CD: 1.5s). Each stack will increase weapon DMG by 50%",
+      "zh": "射击命中敌人会触发1次50%伤害的火陨（冷却时间1.5秒）。每层增加50%武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8937,
+      "section": "NormalText",
+      "rawKey": "state_desc_33516_1",
+      "en": "+(n*1.5)% weapon DMG",
+      "zh": "武器伤害+(n*1.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8938,
+      "section": "NormalText",
+      "rawKey": "state_desc_33517_1|state_desc_1520_1",
+      "en": "+ (max) Temporary Weapon Level",
+      "zh": "临时武器等级+(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8946,
+      "section": "NormalText",
+      "rawKey": "module_desc_16075",
+      "en": "The Reward Roulette always contains at least 1 Sniper Rifle",
+      "zh": "奖励轮盘中的武器奖励有更高概率出现1把狙击枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8956,
+      "section": "NormalText",
+      "rawKey": "state_desc_33518_1",
+      "en": "+(2*n)% cooldown recovery speed of Primary Skill/Link Skill/Dash",
+      "zh": "主要技能/冲刺/套装的冷却恢复速度+(2*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8960,
+      "section": "NormalText",
+      "rawKey": "state_desc_33524_1",
+      "en": "Your next hit is guaranteed to apply 3 types of Elemental Effect",
+      "zh": "下次伤害必定附带3种元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8961,
+      "section": "NormalText",
+      "rawKey": "state_desc_33525_1",
+      "en": "(n)% chance to deal Critical hit",
+      "zh": "有(n)%概率触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8962,
+      "section": "NormalText",
+      "rawKey": "state_desc_33529_1",
+      "en": "+(n*80)% Lucky Shot Chance for your next shot",
+      "zh": "下次射击时，幸运一击几率+(n*80)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8963,
+      "section": "NormalText",
+      "rawKey": "state_desc_33530_1",
+      "en": "Next damage dealt + (n)%.",
+      "zh": "下次使用主要技能/次要技能或射击造成的伤害提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8964,
+      "section": "NormalText",
+      "rawKey": "state_desc_33532_1",
+      "en": "Your next hit will deal additional DMG, equaling your current weapon's DMG",
+      "zh": "下次造成的伤害附带手持武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8965,
+      "section": "NormalText",
+      "rawKey": "state_desc_33533_1",
+      "en": "Your next hit will deal additional DMG, equaling your current weapon's DMG and consider it a Critical hit",
+      "zh": "下次攻击时，造成的伤害附带手持武器伤害，且视为暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8966,
+      "section": "NormalText",
+      "rawKey": "state_desc_33537_1",
+      "en": "Increase Skill DMG by (n*10)%",
+      "zh": "技能伤害增加(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8972,
+      "section": "NormalText",
+      "rawKey": "state_desc_33540_1|state_desc_33826_1",
+      "en": "Increase Weapon DMG by (n*10)%.",
+      "zh": "武器伤害增加(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8983,
+      "section": "NormalText",
+      "rawKey": "module_desc_16103",
+      "en": "Ascension options increased from 3 to 4",
+      "zh": "觉醒选项由3个变为4个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8985,
+      "section": "NormalText",
+      "rawKey": "state_desc_32634_2",
+      "en": "+(30*n)% Fire DMG",
+      "zh": "火焰伤害+(30*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8986,
+      "section": "NormalText",
+      "rawKey": "state_desc_32634_3",
+      "en": "+(40*n)% Fire DMG",
+      "zh": "火焰伤害+(40*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9064,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3112_3",
+      "en": "CD: 2s, -2 stacks only when taking DMG from enemies",
+      "zh": "冷却时间2秒，受到敌人伤害时层数仅减少2层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9068,
+      "section": "NormalText",
+      "rawKey": "state_desc_33572_1",
+      "en": "+(dam*n*10)% Final DMG from Talismans and Power Gems",
+      "zh": "令牌和增幅玉直接造成的最终伤害提高(dam*n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9077,
+      "section": "NormalText",
+      "rawKey": "state_desc_33536_1",
+      "en": "+(n*(0.5+0.5*lvl))% DMG dealt.",
+      "zh": "伤害增加(n*(0.5+0.5*lvl))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9078,
+      "section": "NormalText",
+      "rawKey": "state_desc_33573_1",
+      "en": "+(n*5)% RoF.",
+      "zh": "射击速度增加(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9079,
+      "section": "NormalText",
+      "rawKey": "state_desc_33574_1|state_desc_39768_1",
+      "en": "+(n*10)% Elemental DMG",
+      "zh": "元素伤害增加(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9080,
+      "section": "NormalText",
+      "rawKey": "state_desc_33577_1",
+      "en": "+(n)% weapon damage",
+      "zh": "武器造成的伤害提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9081,
+      "section": "NormalText",
+      "rawKey": "state_desc_33582_1",
+      "en": "CritX +(0.4*n)x.",
+      "zh": "武器暴击倍率+(0.4*n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9082,
+      "section": "NormalText",
+      "rawKey": "state_desc_33583_1",
+      "en": "+(dam)% Range of secondary skills",
+      "zh": "次要技能的范围增加(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9083,
+      "section": "NormalText",
+      "rawKey": "state_desc_33585_1",
+      "en": "weapon's hit will have a (n)% chance to deal DMG one more time",
+      "zh": "武器射击有(n)%概率造成一次额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9086,
+      "section": "NormalText",
+      "rawKey": "state_desc_33581_1",
+      "en": "CritX +(0.5*n)x.",
+      "zh": "武器暴击倍率+(0.5*n)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9087,
+      "section": "NormalText",
+      "rawKey": "state_desc_33595_1",
+      "en": "+(n*10)% Secondary skill DMG",
+      "zh": "次要技能伤害增加(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9088,
+      "section": "NormalText",
+      "rawKey": "state_desc_33596_1",
+      "en": "+(n*10)% Final DMG to enemies within (dam) meters",
+      "zh": "对(dam)米范围内的敌人造成的最终伤害提高(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9089,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13728",
+      "en": "+100% Final DMG of Talismans and Power Gems. +2 Stacks for participating in every Monster enhanced by Talisman. +3% Final DMG of Talismans and Power Gems for each stack, up to 100 stacks (including the previous defeating)",
+      "zh": "令牌和增幅玉直接造成的最终伤害提高100%。每击败或协助击败一个令牌强化怪计数+2，每层计数使令牌和增幅玉直接造成的最终伤害提高3%，最多100层（包括获得灵佑前的击败）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9095,
+      "section": "NormalText",
+      "rawKey": "state_desc_33579_1",
+      "en": "CritX +(0.3*n)x.",
+      "zh": "武器暴击倍率+(0.3*n)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9096,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13729",
+      "en": "+1 Power Gem Slot of Talisman. Obtain a condition [Cycle]: Auto-trigger condition for every 4/3/2 seconds(based on Talisman quality)",
+      "zh": "令牌可装配的增幅玉槽位+1，获得一个条件【定时】：每隔4/3/2秒自动满足条件（随令牌品质变化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9104,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3801",
+      "en": "Increase [Leaf Spirit] DMG",
+      "zh": "【木灵】基础伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9105,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3803",
+      "en": "[Leaf Spirit]'s first attack deals increased final damage; Each [Leaf Spirit] hit increases enemies' [Leaf Spirit] DMG taken",
+      "zh": "【木灵】首次攻击的最终伤害提高，敌人被【木灵】攻击命中次数越多，受到的【木灵】伤害越高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9106,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3804",
+      "en": "[Leaf Spirit] max HP and attack range increased",
+      "zh": "【木灵】生命上限与攻击距离提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9107,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3807",
+      "en": "Increase [Parasite] DMG",
+      "zh": "【寄生】基础伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9108,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3808",
+      "en": "When [Seed] spawns, chance to generate 1 [Leaf Spirit] nearby. This [Leaf Spirit] has +50% attack speed, no attack range limit, applies Parasite on hit, and vanishes after a certain number of attacks",
+      "zh": "【种子】生成时有几率在附近生成1株【木灵】。该【木灵】攻击速度+50%，无攻击距离限制，攻击附加【寄生】，攻击一定次数后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9109,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3809",
+      "en": "[Parasite] trigger interval reduced; chance to not reduce stacks on trigger",
+      "zh": "【寄生】触发间隔降低，触发时有几率不降低层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9110,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3811",
+      "en": "Secondary Skill capacity increased. [Leaf Spirit]'s attacks have a chance to drop Secondary Skill supply",
+      "zh": "次要技能储存上限提高。【木灵】攻击时有几率掉落次要技能补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9111,
+      "section": "NormalText",
+      "rawKey": "state_name_33609",
+      "en": "Flame Enchant",
+      "zh": "火焰附着",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9112,
+      "section": "NormalText",
+      "rawKey": "state_name_33610",
+      "en": "Lightning Enchant",
+      "zh": "雷电附着",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9113,
+      "section": "NormalText",
+      "rawKey": "state_name_33611",
+      "en": "Corrosive Enchant",
+      "zh": "腐蚀附着",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9114,
+      "section": "NormalText",
+      "rawKey": "state_desc_33601_1",
+      "en": "+100% Elemental Effect chance",
+      "zh": "元素异常概率提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9115,
+      "section": "NormalText",
+      "rawKey": "state_desc_33609_1",
+      "en": "Convert your non-attribute Primary and Secondary skills to Fire attribute",
+      "zh": "无属性主要技能和次要技能转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9116,
+      "section": "NormalText",
+      "rawKey": "state_desc_33609_2",
+      "en": "Convert your non-attribute Primary and Secondary skills to Fire attribute, +25% Fire counter effect",
+      "zh": "无属性主要技能和次要技能转化为火焰伤害，火焰克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9117,
+      "section": "NormalText",
+      "rawKey": "state_desc_33610_1",
+      "en": "Convert your non-attribute Primary and Secondary skills to Lightning attribute",
+      "zh": "无属性主要技能和次要技能转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9118,
+      "section": "NormalText",
+      "rawKey": "state_desc_33610_2",
+      "en": "Convert your non-attribute Primary and Secondary skills to Lightning attribute, +25% Lightning counter effect",
+      "zh": "无属性主要技能和次要技能转化为雷电伤害，雷电克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9119,
+      "section": "NormalText",
+      "rawKey": "state_desc_33611_1",
+      "en": "Convert your non-attribute Primary and Secondary skills to Corrosive attribute, +25% Corrosive counter-effect",
+      "zh": "无属性主要技能和次要技能转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9120,
+      "section": "NormalText",
+      "rawKey": "state_desc_33611_2",
+      "en": "Convert your non-attribute Primary and Secondary skills to Corrosive attribute, +25% Corrosive counter-effect",
+      "zh": "无属性主要技能和次要技能转化为腐蚀伤害，腐蚀克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9121,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13730",
+      "en": "The first item of the Talisman Peddler in the Boss stage will always be Legendary Power Gem, and there will be a higher chance to occur Legendary Power Gem on other item positions. When you get your first Legendary Talisman, you will obtain a Power Gem [Copy Magic]: Copy the effect of the Power Gem to the right. This Power Gem will be additionally triggered once when triggered",
+      "zh": "首领关卡的令牌商人首个栏位必定是传说增幅玉，其余格子出现传说增幅玉的概率提升；首次拥有传说品质的令牌时，获得一个增幅玉【复制秘法】：视为右侧相邻的增幅玉。自身被触发时会额外触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9172,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21331|monstergallery_name_2133|monstergallerycls_name_3021",
+      "en": "Wavefin",
+      "zh": "浪鳍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9173,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3814",
+      "en": "Gain stacks when casting aWeapon Skillor spendingWeapon Skillresources. Upon reaching a certain number of stacks, restore 100%Weapon Skillresourcesand refund 100% resourcecostfor a period. Stacks can be gained again 6s after the effect ends",
+      "zh": "施放武器技能或消耗武器技能资源可获得计数。累计一定层数后，获得100%的武器技能资源，并在一段时间内返还100%的资源消耗。效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9174,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3815",
+      "en": "Increase Lucky Shot Chance and the chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
+      "zh": "主武器每有1点武器技能资源上限，武器技能幸运一击几率增加，并有几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9175,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3816",
+      "en": "Increase DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy",
+      "zh": "敌人每拥有1%减速效果时，其受到呦呦自身和【木灵】的伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9199,
+      "section": "NormalText",
+      "rawKey": "state_name_33522",
+      "en": "Coin Vulnerability",
+      "zh": "投币易伤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9311,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3805",
+      "en": "Per [Leaf Spirit] summoned: Recover Shield and Increase Max Shield",
+      "zh": "每召唤1只【木灵】，都会回复护盾值并增加护盾上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9316,
+      "section": "NormalText",
+      "rawKey": "state_desc_33520_1",
+      "en": "Weapon DMG and skill DMG +(dam/100)%",
+      "zh": "武器/技能伤害增加(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9317,
+      "section": "NormalText",
+      "rawKey": "state_desc_33523_1",
+      "en": "+(dam/100)% for your next Primary skill, secondary Skill, or next shot",
+      "zh": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9318,
+      "section": "NormalText",
+      "rawKey": "state_desc_33552_1",
+      "en": "Increase the rotation speed of Spiral Arms",
+      "zh": "星轨旋转速度增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9319,
+      "section": "NormalText",
+      "rawKey": "state_desc_33556_1|state_desc_33576_1",
+      "en": "In Shadowfade state",
+      "zh": "处于隐身状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9320,
+      "section": "NormalText",
+      "rawKey": "state_desc_33571_1",
+      "en": "Final damage dealt directly by Talisman and Power Gem +(100+n*3)%.",
+      "zh": "令牌和增幅玉直接造成的最终伤害提高(100+n*3)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9321,
+      "section": "NormalText",
+      "rawKey": "state_desc_33578_1",
+      "en": "Using Secondary skills will not consume its uses",
+      "zh": "使用次要技能不消耗使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9322,
+      "section": "NormalText",
+      "rawKey": "state_desc_33580_1",
+      "en": "CritX +(0.4*n)x.",
+      "zh": "武器暴击倍率+(0.4*n)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9323,
+      "section": "NormalText",
+      "rawKey": "state_desc_33619_1|state_desc_33634_1",
+      "en": "+ (n*3)% DMG of Weapon and skill, -(n*0.5)% Primary Skill CD, + (n) Max HP and Shield/Armor, +(n*0.5)% Movement Speed",
+      "zh": "武器和技能伤害增加(n*3)%，主要技能冷却时间减少(n*0.5)%，生命和护盾/护甲上限各增加(n)点，移动速度增加(n*0.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9324,
+      "section": "NormalText",
+      "rawKey": "state_desc_33620_1",
+      "en": "Weapon DMG and skill DMG +(n*0.5)%",
+      "zh": "武器和技能伤害+(n*0.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9325,
+      "section": "NormalText",
+      "rawKey": "state_desc_33630_1|state_desc_39918_1",
+      "en": "+(n)% weapon DMG",
+      "zh": "武器伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9326,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13729",
+      "en": "Extra Slot",
+      "zh": "灵玉拓位",
+      "wrapFont": true
+    }
+  ]
+}

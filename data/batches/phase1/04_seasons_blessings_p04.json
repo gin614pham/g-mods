@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p04",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 8549,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15132|seasonsuit_name_15158|state_name_33502",
+      "en": "Ascension Reallocation",
+      "zh": "奇门遁甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8551,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15135|wandcomp_name_2001|state_name_33537|s6diceability_name_51312",
+      "en": "Skill Boost",
+      "zh": "技能增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8552,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15136|seasonsuit_name_15157|wandcomp_name_2005|state_name_33540",
+      "en": "Weapon Boost",
+      "zh": "武器增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8553,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15138|wandcomp_name_2120",
+      "en": "Corrosion Arcana",
+      "zh": "腐蚀秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8554,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15139|wandcomp_name_2119",
+      "en": "Lightning Arcana",
+      "zh": "雷电秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8584,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15140",
+      "en": "Mana Storm",
+      "zh": "法力风暴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8585,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15141",
+      "en": "Extinct Magic",
+      "zh": "绝迹魔法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8586,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15142",
+      "en": "Rapid Casting",
+      "zh": "快速吟唱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8587,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15143",
+      "en": "Taboo Spell",
+      "zh": "禁忌术式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8588,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15144",
+      "en": "Dual Spells",
+      "zh": "双生法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8589,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15145|state_name_33495",
+      "en": "Energy Burst",
+      "zh": "爆能强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8590,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15146|state_name_33472",
+      "en": "Mana Craving",
+      "zh": "魔力渴求",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8591,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15148",
+      "en": "Mutual Benefit",
+      "zh": "各取所需",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8592,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15162|state_name_33460",
+      "en": "Dash Charge",
+      "zh": "冲刺蓄能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8593,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15166|state_name_33459",
+      "en": "Stealth Recovery",
+      "zh": "幽影无暇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8594,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15167|state_name_33461",
+      "en": "Charged Projectiles",
+      "zh": "充能弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8595,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15169|state_name_33458",
+      "en": "Superior Judgment",
+      "zh": "高阶审判",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8596,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1002",
+      "en": "Break 30 jars or barrels",
+      "zh": "累计击碎30个罐子或爆桶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8597,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1003",
+      "en": "Enhanced weapons 20 times",
+      "zh": "累计强化武器20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8598,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1005|seasontask_desc_4005_1005|seasontask_desc_4006_1005|seasontask_desc_4007_1005",
+      "en": "Defeated 4 bosses",
+      "zh": "累计击败4个首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8599,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1007",
+      "en": "Shatter 1 billion enemy shield/armor",
+      "zh": "累计击碎敌人10亿点护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8600,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1008",
+      "en": "Hit 8 enemies with the secondary skill simultaneously",
+      "zh": "使用次要技能同时命中8名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8601,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1009",
+      "en": "Spent 2,500 Soul Essence",
+      "zh": "累计消耗2500精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8602,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1010",
+      "en": "Equip 2 weapons with a level over 10 simultaneously",
+      "zh": "同时装备2把等级不小于10级的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8603,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1011",
+      "en": "Perform Starlight Receptions 10 times",
+      "zh": "累计进行10次星光接引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8604,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1012",
+      "en": "Obtain 4 Legendary Occult Scrolls via Starlight Reception in a run",
+      "zh": "单局游戏内，通过星光接引获得4个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8605,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1013",
+      "en": "Dash 10,000m",
+      "zh": "累计冲刺10000米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8606,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1014|seasontask_desc_4005_1014",
+      "en": "Select Mystery Chest option 10 times",
+      "zh": "累计选择神秘宝箱的选项10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8607,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1015",
+      "en": "Activate 6 Link effects simultaneously",
+      "zh": "同时激活6个套装效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8608,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1016",
+      "en": "Obtain 10 Blank Scrolls (excluding Blank Scrolls at the beginning of a run)",
+      "zh": "累计获得10个空白秘卷（不包括游戏开局获得的空白秘卷）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8609,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1017",
+      "en": "In Reincarnation Level, defeat/assist 1 Boss without taking any DMG in Boss stage",
+      "zh": "轮回难度下，自身在首领关卡未受到伤害的情况下击败/助攻1次首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8610,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1019",
+      "en": "Obtain Orange Starlight 3 times in a run",
+      "zh": "单局游戏内，获得3次橙色星光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8611,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1020",
+      "en": "Activate 6 Links having active skills (each Link counts once per run)",
+      "zh": "累计激活6次拥有主动技能的套装（单局游戏内每个套装只累计1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8612,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1021",
+      "en": "Complete a run and spent 6,000 copper at Peddler",
+      "zh": "通关游戏，且本局在行脚商处消耗6000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8613,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1022",
+      "en": "Complete the game with Clawspray or Crane Chant for twice",
+      "zh": "累计携带素湍或鹤吟通关游戏2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8614,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1023",
+      "en": "Gain Level 3 Ascension 25 times",
+      "zh": "累计获得3级觉醒25次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8615,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1025",
+      "en": "Destroy 8 Cursed Scrolls",
+      "zh": "累计销毁8个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8616,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1026",
+      "en": "Spend 40 Blank Scrolls at Star Envoy",
+      "zh": "累计在星光使处消耗40个空白秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8617,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1027",
+      "en": "Collect 150 weapons with exclusive inscription",
+      "zh": "累计回收150把拥有专属铭刻的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8618,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1029",
+      "en": "Activate max-level Core Links 8 times (each Link counts once per run)",
+      "zh": "累计激活8次最高等级的核心套装（单局游戏内每个套装只累计1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8619,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1031",
+      "en": "Carry no less than 70 occult scrolls in a run",
+      "zh": "单局游戏内，携带不少于70个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8620,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1032",
+      "en": "Select 3 different Season Spiritual Blessings at Longling Tomb entrance and complete the game",
+      "zh": "累计在龙陵墓穴入口处选择3个不同的赛季灵佑，并通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8621,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1033",
+      "en": "Defeat 1000 enemies with 'Link Damage' Star Links",
+      "zh": "累计通过“套装伤害”类的星光连接击败1000个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8622,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1034",
+      "en": "Equip 20 Legend Scrolls when completing Reincarnation Level 9",
+      "zh": "轮回第9层通关时，携带20个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8623,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1035",
+      "en": "Cost 6 Blank Scrolls when finishing Reincarnation 9",
+      "zh": "轮回第9层通关时，累计消耗6个空白秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8624,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1037",
+      "en": "Acquire all new Occult Scrolls",
+      "zh": "累计获得所有新增秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8625,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1038|seasontask_desc_4007_1041|seasontask_desc_4009_1041",
+      "en": "Deal 40,000 Lucky Shots",
+      "zh": "累计造成40000次幸运一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8626,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1039",
+      "en": "Increase Link's Activate progression by 1 at Star Envoy 35 times",
+      "zh": "累计35次在星光使处使套装的激活进度+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8627,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1041",
+      "en": "Reforge weapons at the craftsman 35 times",
+      "zh": "累计在工匠处重铸35次武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8628,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1043",
+      "en": "Carry 8 Cursed Scrolls and 8 Legendary Scrolls in Reincarnation Level 9",
+      "zh": "轮回第9层，同时携带8个诅咒秘卷和8个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8629,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1045",
+      "en": "Activate Link 120 times (each Link counts only once per run)",
+      "zh": "累计激活120次套装（单局游戏内每个套装只累计1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8630,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1046|seasontask_desc_4005_1032|seasontask_desc_4006_1030|seasontask_desc_4007_1030",
+      "en": "Deal a total of 5 billion Elemental DMG to Boss",
+      "zh": "累计对首领造成50亿元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8631,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1047",
+      "en": "Recycled 35 Occult Scrolls",
+      "zh": "累计回收35个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8632,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1049",
+      "en": "Get Corrupted Golden Goblet 60 times",
+      "zh": "累计获得被侵蚀的金爵60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8633,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1050",
+      "en": "Accumulate 1300 uses of Secondary skills",
+      "zh": "累计获得1300次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8635,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15170",
+      "en": "Turbo Shield",
+      "zh": "超频护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8636,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15171|state_name_33415",
+      "en": "Elemental Infusion",
+      "zh": "元素蕴能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8655,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15176|state_name_33466",
+      "en": "Storm Raid",
+      "zh": "破空追击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8656,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15178",
+      "en": "Peak Mastery",
+      "zh": "登峰造极",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8671,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15184|state_name_33477",
+      "en": "Repetition Cycle",
+      "zh": "循环往复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8672,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15185",
+      "en": "Reinforcement Power",
+      "zh": "重装之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8679,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1016",
+      "en": "Open Custom Pack Function",
+      "zh": "解锁更多套装，并提供自定义组合包功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8693,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1024",
+      "en": "Activate 3 'Link DMG' Star Links to max level in Reincarnation 9",
+      "zh": "轮回第9层，同时激活3个“套装伤害”类的套装到最高等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8698,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15101|state_name_33374",
+      "en": "Critical Eye",
+      "zh": "暴击之眼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8699,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15112|state_name_33397",
+      "en": "Shadow Strike",
+      "zh": "破隐一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8700,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15120",
+      "en": "Mana Flux",
+      "zh": "法力涌动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8701,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15149",
+      "en": "Spirit-Magic Synergy",
+      "zh": "灵法双修",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8702,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15150",
+      "en": "Reckless Shot",
+      "zh": "鲁莽射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8703,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15151",
+      "en": "Power Pierce",
+      "zh": "以力降会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8704,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15155",
+      "en": "Weapon Boost",
+      "zh": "兵武缀华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8705,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15168|state_name_33457",
+      "en": "Elemental Step",
+      "zh": "元素步伐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8706,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15173",
+      "en": "Fusion Ammo",
+      "zh": "融合弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8707,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15175",
+      "en": "Keen Strike",
+      "zh": "灵犀一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8708,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15177|state_name_33467|state_name_33468|state_name_33469|state_name_33470",
+      "en": "Swift Adaption",
+      "zh": "因势制宜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8709,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15179|state_name_33471",
+      "en": "Weapon Fusion",
+      "zh": "熔兵炼法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8710,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15181",
+      "en": "Arcane Study",
+      "zh": "法术研习",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8711,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15182|wandcomp_name_2007|state_name_33811|s6diceability_name_51353|state_name_40033|s9talisman_name_52244",
+      "en": "Spirit Recovery",
+      "zh": "灵力回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8712,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15183",
+      "en": "Dimensional Defense",
+      "zh": "立体防御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8716,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1017",
+      "en": "More Star Envoys appear in the game",
+      "zh": "提供星光接引的星光使出现得更加频繁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8717,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1014",
+      "en": "Boss drops 1 Blank Scroll when defeated",
+      "zh": "击败首领后掉落1个空白秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8723,
+      "section": "NormalText",
+      "rawKey": "newseason_name_1004|frame_name_1020|hallgoods_name_1029",
+      "en": "Star Link",
+      "zh": "星光连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8724,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1004",
+      "en": "Occult Scrolls can form even more powerful set effects! Players can Select different combination packs before battle based on different playstyles.",
+      "zh": "秘卷可以组成更加强力的套装效果！玩家可以在开战前根据不同流派选择使用不同的组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8732,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1018",
+      "en": "Unlock all Preset Packs, Unlock Spiritual Blessing [Super Link]",
+      "zh": "解锁更多可用【预设组合包】和1个赛季专属灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8755,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15188|state_name_33488",
+      "en": "Light Equipment",
+      "zh": "轻装上阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8756,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15190",
+      "en": "Worthful Sacrifice",
+      "zh": "舍身求法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8757,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15191|state_name_33492",
+      "en": "Copper Bank",
+      "zh": "铜币银行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8758,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15193|state_name_33487",
+      "en": "Calm and Composed",
+      "zh": "从容不迫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8759,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15194",
+      "en": "Backup Energy",
+      "zh": "后备能源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8760,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15195",
+      "en": "Spirit Conversion",
+      "zh": "灵力流转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8761,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15197",
+      "en": "Paralyzing Attack",
+      "zh": "寸步难移",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8762,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15198",
+      "en": "Arcane Conversion",
+      "zh": "新旧交替",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8763,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15200",
+      "en": "Sweet After Bitter",
+      "zh": "苦尽甘来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8782,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4004_1048",
+      "en": "Activate Mysterious Link 1 time",
+      "zh": "激活1次神秘连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8796,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15205",
+      "en": "Element Arcana",
+      "zh": "元素秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8797,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15206",
+      "en": "Spiritual Supply",
+      "zh": "灵力补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8805,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15101",
+      "en": "Obtain status stacks over time. Cost 2 layers to ensure current shot is Critical and +30% Critical DMG when weapon deals DMG",
+      "zh": "随时间获得状态层数，武器造成伤害时消耗2层状态使当次射击必定暴击，且暴击伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8806,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15102|seasonsuit_desc_15102_1",
+      "en": "The DMG type of non-attribute current weapon and skill convert to Fire DMG",
+      "zh": "无属性主武器和技能伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8807,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15106",
+      "en": "Periodically lose HP during Battle. Deals (500+Total HP decrease*20) Lightning DMG to enemies when Total HP decreases (CD: <color=orange>0.5s (<sprite name=img_hourglass>)</color>, Total HP decrease accumulates during cooldown). +125 DMG for each Ascension Level",
+      "zh": "战斗时周期性对自身造成伤害。自身生命总值减少时，对敌人造成（500+生命总值减少值*20）点雷电伤害（冷却时间<color=orange>0.5秒（<sprite name=img_hourglass>）</color>，冷却期间自身减少的生命总值仍会累计）。觉醒等级每有1级，基础伤害额外增加125点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8808,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15111",
+      "en": "Every 15s, your next shot will slow the first target and additionally deal continuous damage, equaling 100% main weapon damage each time. If the target is defeated during the effect period, this effect will spread to nearby enemies, deal 10% of original damage, and reset cooldown immediately.",
+      "zh": "每15秒，下一次射击命中的第一个目标会在一段时间内受到持续伤害，每次伤害与手持武器相同，并获得迟缓效果。期间目标被击败，则套装效果传导至附近敌人，伤害变为10%，且该套装的冷却时间立即刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8809,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15112",
+      "en": "Press the \"{0}\" key to Cost all set skill uses and activate Shadowfade. In Shadowfade state, +30% Movement Speed and unnoticed by enemies. Attacking immediately ends Shadowfade and increases Total DMG for 2s. Not attacking in 4s allows keep Shadowfade state without Costing skill uses; Staying close to enemies for a while would end Shadowfade",
+      "zh": "按下“{0}”键后消耗全部套装技能次数并开启隐身。隐身状态下移动速度+30%且不会被敌人注意。攻击会立刻结束隐身，并提高2秒内的最终伤害。4秒内不攻击，可不消耗技能次数自动隐身，持续靠近敌人会结束隐身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8810,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15116|seasonsuit_desc_15116_1",
+      "en": "+40% Movement Speed. If Movement Speed > 140%, +3 Shield/Armor cap for each 1% over.",
+      "zh": "移动速度增加40%。移动速度加成大于140%时，每超过1%，护盾/护甲上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8811,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15120|seasonsuit_desc_15120_1",
+      "en": "Every 3 uses of Primary Skill, +60% next Primary Skill DMG. Every 3 uses of Secondary Skill, +90% next Secondary Skill DMG",
+      "zh": "每释放3次主要技能，下一次主要技能伤害提高60%；每释放3次次要技能，下一次次要技能伤害提高90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8812,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15124",
+      "en": "Summon meteors periodically or by moving a certain distance. Meteors will deal 500 Fire DMG to enemies within 20m, and have 30% of chance to cause Burning. Enemies will be [imprisoned] for 2s when meteors causing Buring. +125 Meteor base DMG for each Ascension Level.",
+      "zh": "每经过一段时间或移动一段距离后，释放多颗陨石，对自身周围20米范围内的敌人造成500点火焰伤害，并有30%的几率造成燃烧异常。陨石造成燃烧异常时，会禁锢目标2秒。觉醒等级每有1级，基础伤害额外增加125",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8813,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15129|seasonsuit_desc_15129_1",
+      "en": "+15/45/150 Shield/Armor cap for each Normal/Elite/Boss enemy within 12m",
+      "zh": "自身周围12米范围内每存在一个普通敌人/精英/首领，护盾/护甲上限增加15/45/150点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8814,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15130|seasonsuit_desc_15130_1",
+      "en": "Every 20 skill hits obtain 1 count (max 6). Primary Skill costs all counts, releasing meteors equal to cost. At 3/6 cost, meteor damage doubles and deals 4m AoE damage.",
+      "zh": "每造成20次技能伤害获得1点计数（最多6点）。使用主要技能时会消耗所有计数，对目标释放与消耗计数相同的陨石。消耗计数为3/6时，陨石伤害提升至原来的2倍，并造成半径4米的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8815,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15134|seasonsuit_desc_15134_1",
+      "en": "+25% Elemental Effect Chance. For every 12 Elemental Effects caused, next DMG dealt will deal 3 Elemental Effects to the target",
+      "zh": "元素异常几率提升25%。每造成12次元素异常，下一次造成伤害后对目标造成3种元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8816,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15138|seasonsuit_desc_15138_1",
+      "en": "The DMG type of non-attribute current weapon and skill convert to Corrosion DMG",
+      "zh": "无属性主武器和技能伤害类型转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8817,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15139|seasonsuit_desc_15139_1",
+      "en": "The DMG type of non-attribute current weapon and skill convert to Lightning DMG",
+      "zh": "无属性主武器和技能伤害类型转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8818,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15140|seasonsuit_desc_15140_1",
+      "en": "When using Primary Skill, +15% Skill DMG for every available Primary Skill use",
+      "zh": "使用主要技能时，每有1次主要技能使用次数可用，当次技能伤害提高15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8819,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15141|seasonsuit_desc_15141_1",
+      "en": "For every 1x CritX of the current weapon, there is a 5% (up to 40%) chance to increase the Total DMG of the Primary Skill by 100%",
+      "zh": "主武器暴击倍率每有1x，主要技能伤害就有5%（最多40%）的几率提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8820,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15142|seasonsuit_desc_15142_1",
+      "en": "+60% DMG when using Primary Skill. -1% DMG bonus for every 0.1s elapsed since the last use of Primary Skill, with a minimum reduction to 20%",
+      "zh": "使用主要技能时，伤害提高60%。距离上一次主要技能的使用每有0.1秒，伤害加成减少1%，最低减少至20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8821,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15143|seasonsuit_desc_15143_1",
+      "en": "-25% Total HP and +40% DMG when using the Primary Skill",
+      "zh": "使用主要技能时，扣除25%生命总值，伤害提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8822,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15145|seasonsuit_desc_15145_1",
+      "en": "After using primary skill, the next 5 secondary skill DMG increase by 40%",
+      "zh": "使用主要技能后，下5次次要技能伤害提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8823,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15148|seasonsuit_desc_15148_1",
+      "en": "When Secondary Skill Use is full, +50% Primary Skill DMG. When Primary Skill Use is full, +50% Secondary Skill DMG.",
+      "zh": "次要技能使用次数为满时，主要技能伤害提高50%。主要技能使用次数为满时，次要技能伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8824,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15150|seasonsuit_desc_15150_1",
+      "en": "Each shot deals 1% of Total HP to self, +40% Weapon DMG of that shot",
+      "zh": "每次射击对自身造成生命总值1%的伤害，使当次射击武器伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8825,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15151|seasonsuit_desc_15151_1",
+      "en": "For every 1x CritX, 5% of Crit DMG (up to 50%) ignores Armor and Shields",
+      "zh": "每有1x暴击倍率，暴击伤害的5%（最多50%）无视护甲和护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8826,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15152|seasonsuit_desc_15152_1",
+      "en": "+30% Magazine Capacity of current weapon ( +15 ammo at least)",
+      "zh": "主武器弹夹容量提升30%（最少增加15发）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8827,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15153|seasonsuit_desc_15153_1",
+      "en": "+1% RoF for every ammo consumed, lasts for 10s. (Up to 20 stacks)",
+      "zh": "每消耗1发弹药，射击速度+1%，持续10秒（最多20层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8828,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15154|seasonsuit_desc_15154_1",
+      "en": "+20% projectiles of current weapon",
+      "zh": "主武器弹道数增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8829,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15155|seasonsuit_desc_15155_1",
+      "en": "If the current weapon lacks an Enhance attribute, obtain a random Enhance attribute.",
+      "zh": "主武器如果没有强化属性，则获得随机一个强化属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8830,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15156|seasonsuit_desc_15156_1",
+      "en": "When Inscriptions are below the limit, the weapon can be etched multiple times. Extra etch cost depends on the number of Inscriptions.",
+      "zh": "当铭刻数量未达到上限时，武器可以被多次蚀刻。额外蚀刻的价格与铭刻数量有关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8831,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15159|seasonsuit_desc_15159_1",
+      "en": "Place any non-Enhanced Occult Scroll from the backpack to treat it as an Enhanced Occult Scroll",
+      "zh": "可将背包内任意非强化秘卷放入，使其视为强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8832,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15160|seasonsuit_desc_15160_1",
+      "en": "Aim at 1 downed teammate to immediately rescue it regardless of distance (CD<color=orange>120 (<sprite name=img_hourglass>) seconds</color>). After immediate rescue, both parties fully recover total HP, get invincibility for 2 seconds. -30% Rescue time for teammates",
+      "zh": "瞄准1个倒地的队友，可无视距离将其立即救助（冷却时间<color=orange>120（<sprite name=img_hourglass>）秒</color>）。立即救助后，双方回满生命总值，无敌2秒。救助队友所需的时间-30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8833,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15161|seasonsuit_desc_15161_1",
+      "en": "+10% Movement Speed for 4s after using Hero Skills or defeating enemies (up to 5 stacks)",
+      "zh": "使用英雄技能或击败敌人后，4秒内移动速度+10%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8834,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15163|seasonsuit_desc_15163_1",
+      "en": "+50% DMG to enemies within 10m",
+      "zh": "对10米范围内的敌人造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8835,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15166|seasonsuit_desc_15166_1",
+      "en": "+60% Primary skill/Dash/Set CD recovery speed when total HP is full or unnoticed by enemies",
+      "zh": "生命总值为满或未被敌人注意时，主要技能/冲刺技能/套装的冷却恢复速度+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8836,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15167|seasonsuit_desc_15167_1",
+      "en": "For every 20% of ammo consumed in the magazine, +0.1x CritX for 5s (up to 1x)",
+      "zh": "每消耗弹夹内20%的子弹，5秒内暴击倍率+0.1x（最多1x）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8837,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15168|seasonsuit_desc_15168_1",
+      "en": "+3% Movement Speed for 3s for dealing every Fusion Elemental Effect to enemies. +5% Movement Speed for each enemy with Fusion Elemental Effect on the field",
+      "zh": "每对敌人造成1次混合元素异常，3秒内移动速度增加3%；场上每有1名敌人携带混合元素异常，移动速度增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8838,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15170|seasonsuit_desc_15170_1",
+      "en": "+50% Shield recovery speed, +50% extra recovery speed if movement speed bonus is not below 100%",
+      "zh": "护盾回复速度提升50%，移动速度加成不低于100%时，护盾回复速度额外提升50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8839,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15171|seasonsuit_desc_15171_1",
+      "en": "+25% Elemental DMG. +25% Total DMG of next shot/skill after defeating enemies with Elemental DMG",
+      "zh": "元素伤害增加25%。使用元素伤害击败敌人后，下一次射击/技能的最终伤害提高25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8840,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15172",
+      "en": "Increases DMG when inflicting Elemental Effects. There is a 50% chance to inflict a random Elemental Effect on enemies when dealing DMG to them without inflicting Elemental Effect",
+      "zh": "每造成1次元素异常，自身伤害则会增加。对没有元素异常的敌人造成伤害时，有50%的概率对其造成1种随机元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8841,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15173|seasonsuit_desc_15173_1",
+      "en": "25% chance to consume 1 ammo and deal an extra 50% DMG to enemies when shooting",
+      "zh": "射击时有25%的概率额外消耗1发子弹并对目标额外造成1次50%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8842,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15174|seasonsuit_desc_15174_1",
+      "en": "-30% Reload Time and +15% RoF for 3s after dealing a Crit Hit",
+      "zh": "造成暴击后，3秒内换弹时间减少30%，射击速度增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8843,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15177",
+      "en": "Increase Secondary Skill storage limit. Obtain effect based on Secondary Skill storage status when using Secondary Skill",
+      "zh": "增加次要技能存储上限。使用次要技能时，根据次要技能存储情况获得效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8844,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15178|seasonsuit_desc_15178_1",
+      "en": "Select the Ascension to seal. +40% Skill DMG for each level of Ascension sealed",
+      "zh": "可选择觉醒进行封印，每封印1级觉醒，技能伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8845,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15179|seasonsuit_desc_15179_1",
+      "en": "+1% Skill DMG for each weapon recycled (including recycled weapons before Link Activation)",
+      "zh": "每回收一把武器，技能伤害增加1%（激活套装前的回收武器也会计入）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8846,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15180|seasonsuit_desc_15180_1",
+      "en": "+1% Skill DMG for every 100 Copper",
+      "zh": "每拥有100铜币，技能伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8847,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15181",
+      "en": "Chance to increase Total DMG of Primary Skill.",
+      "zh": "使用主要技能时，有概率使当次主要技能伤害提高并返还冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8848,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15182|seasonsuit_desc_15182_1",
+      "en": "Restore 20% of Secondary Skill uses when it is less than 50% (triggered at most once every 5s)",
+      "zh": "次要技能使用次数小于50%时，回复20%的次要技能使用次数（每5秒最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8849,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15183|seasonsuit_desc_15183_1",
+      "en": "-20% DMG Resistance. +1 Shield/Armor for each 1% when DMG Resistance is positive; +3 Shield/Armor for each 1% when negative.",
+      "zh": "伤害抗性-20%，伤害抗性为正时，每有1%，护盾/护甲上限+1点；伤害抗性为负时，每有1%，护盾/护甲上限+3点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8850,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15185|seasonsuit_desc_15185_1",
+      "en": "+1% Weapon and skill DMG for every 5 Total Max HP.",
+      "zh": "每拥有5点生命总上限，武器和技能伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8851,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15188|seasonsuit_desc_15188_1",
+      "en": "+80% Movement Speed, -1% bonus for every 5 points of Total Max HP",
+      "zh": "移动速度+80%，生命总上限每有5点，加成-1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8852,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15190|seasonsuit_desc_15190_1",
+      "en": "When Total HP is above 50%, Cost Weapon Skill resources will deduct an equal amount of Total HP and return 30% resources",
+      "zh": "生命总值大于50%时，消耗武器技能资源会扣除等量的生命总值并返还30%资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8853,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15191|seasonsuit_desc_15191_1",
+      "en": "Obtain 500 points, gain 5 points for each enemy defeated/assisted. Obtain Copper equal to the points after switching stages",
+      "zh": "获得500点计数，每击败/助攻1个敌人获得5点计数。切换关卡后获得与计数等量的铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8854,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15192|seasonsuit_desc_15192_1",
+      "en": "There is a 50% chance that Golden Goblet becomes Corrupted Golden Goblet. +1 level to a randomly selected highest-level Ascension for every 2 Corrupted Golden Goblets picked",
+      "zh": "金爵有50%的概率变为被侵蚀的金爵。每拾取2个被侵蚀的金爵后，随机使1个最高等级觉醒提高1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8855,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15193|seasonsuit_desc_15193_1",
+      "en": "+30% CD recovery speed of Primary Skill/Dash/set for 6 seconds after taking DMG",
+      "zh": "受到伤害后，主要技能/冲刺技能/套装的冷却恢复速度+30%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8856,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15195|seasonsuit_desc_15195_1",
+      "en": "Select a Ascension to decrease it by 1 level and obtain 2 random Occult Scrolls",
+      "zh": "可选择觉醒使其降低1级，并获得2个随机秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8857,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15196|seasonsuit_desc_15196_1",
+      "en": "When reducing enemy movement speed, gain a speed boost equal to 15% of the reduction, up to 30%, lasting 3s. Immobilization is considered -100% movement speed",
+      "zh": "使敌人移动速度减少时，自身可获得此次减速效果15%的加速效果，每次最多30%，持续3秒。禁锢视为移动速度-100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8858,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15199|seasonsuit_desc_15199_1",
+      "en": "obtain 15 temporary shield/armor points for 3s when allies within 15m use primary or secondary skills",
+      "zh": "15米范围内的队友使用主要技能或次要技能时，获得15点临时护盾/护甲上限，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8859,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15201|seasonsuit_desc_15201_1",
+      "en": "Each time secondary skill use is restored, +10 temporary shield/armor points, +6% primary skill/Dash/Set CD recovery speed, lasting 5s (up to 10 stacks)",
+      "zh": "每回复1次次要技能使用次数，获得10点临时护盾/护甲上限，主要技能/冲刺技能/套装的冷却恢复速度+6%，持续5秒（最多10层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8860,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15205|seasonsuit_desc_15205_1",
+      "en": "Convert the DMG Type of the non-elemental main Weapon and Skill to Elemental DMG. This set is divided into Fire Arcana, Corrosion Arcana, and Lightning Arcana in the game",
+      "zh": "无属性主武器和技能伤害类型转化为元素伤害。该套装在游戏内会分成火焰秘法、腐蚀秘法和雷电秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8861,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15101_1",
+      "en": "Obtain 1 stack every <color=orange>5s(<sprite name=img_hourglass>)</color>, up to 5 stacks",
+      "zh": "每<color=orange>5秒（<sprite name=img_hourglass>）</color>获得1层状态，最多5层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8862,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15101_2",
+      "en": "Obtain 1 stack every <color=orange>4s(<sprite name=img_hourglass>)</color>, up to 5 stacks. Costing stacks ensures weapon Critical for 3s, +30% Critical DMG",
+      "zh": "每<color=orange>4秒（<sprite name=img_hourglass>）</color>获得1层状态，最多5层。消耗层数可使武器3秒内必定暴击，暴击伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8863,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15101_3",
+      "en": "Obtain 1 stack every <color=orange>3s(<sprite name=img_hourglass>)</color>, up to 10 stacks. Costing stacks ensures weapon Critical for 3s, +60% Critical DMG",
+      "zh": "每<color=orange>3秒（<sprite name=img_hourglass>）</color>获得1层状态，最多10层。消耗层数可使武器3秒内必定暴击，暴击伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8864,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15106_1",
+      "en": "Take 15% of Total HP as True DMG when enemies are within 8m (triggers at most once every 3s). Deal Lightning DMG to enemies within 8m when Total HP decreases",
+      "zh": "8米范围内有敌人时，自身受到生命总值15%的真实伤害（每3秒最多触发1次）。自身生命总值减少时，对8米范围内的敌人造成雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8865,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15106_2",
+      "en": "Take 15% of Total HP as True DMG when enemies are within 12m (triggers at most once every 2s). Deal Lightning DMG to enemies within 12m when Total HP decreases. +100% DMG",
+      "zh": "12米范围内有敌人时，自身受到生命总值15%的真实伤害（每2秒最多触发1次）。自身生命总值减少时，对12米范围内的敌人造成雷电伤害。基础伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8866,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15106_3",
+      "en": "Take 15% of Total HP as True DMG when enemies are within 16m (triggers at most once every 2s). Deal Lightning DMG to enemies within 16m when Total HP decreases. +100% DMG. Recover 2% of Total HP when causing Lightning anomaly",
+      "zh": "16米范围内有敌人时，自身受到生命总值15%的真实伤害（每2秒最多触发1次）。自身生命总值减少时，对16米范围内的敌人造成雷电伤害。基础伤害提高100%。若造成雷电异常，则回复生命总上限的2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8867,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15111_1",
+      "en": "Duration 8s, DMG frequency <color=orange>1s (<sprite name=img_hourglass>)</color>, -20% enemy movement speed. Transfers to the nearest 2 enemies",
+      "zh": "持续时间8秒，伤害频率<color=orange>1秒（<sprite name=img_hourglass>）</color>，敌人行动迟缓20%。传导给最近的2名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8868,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15111_2",
+      "en": "Duration 10s, DMG frequency <color=orange>0.8s (<sprite name=img_hourglass>)</color>, -40% enemy movement speed. Transfers to the nearest 3 enemies",
+      "zh": "持续时间10秒，伤害频率<color=orange>0.8秒（<sprite name=img_hourglass>）</color>，敌人行动迟缓40%。传导给最近的3名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8869,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15112_1",
+      "en": "Shadowfade CD: <color=orange>4s(<sprite name=img_hourglass>)</color>, can store up to 3 uses. Increases Total DMG by (40% + 8% * Cost uses) * Cost uses",
+      "zh": "隐身冷却时间<color=orange>4秒（<sprite name=img_hourglass>）</color>，最多可存储3次，提高（40%+8%*消耗次数）*消耗次数的最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8870,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15112_2",
+      "en": "Shadowfade CD: <color=orange>3s(<sprite name=img_hourglass>)</color>, can store up to 5 uses. Increases Total DMG by (40% + 8% * Cost uses) * Cost uses",
+      "zh": "隐身冷却时间<color=orange>3秒（<sprite name=img_hourglass>）</color>，最多可存储5次，提高（40%+8%*消耗次数）*消耗次数的最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8871,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15112_3",
+      "en": "Shadowfade CD: <color=orange>2s(<sprite name=img_hourglass>)</color>, can store up to 5 uses. +60% Movement Speed during Shadowfade. Increases Total DMG by (50% + 10% * Cost uses) * Cost uses",
+      "zh": "隐身冷却时间<color=orange>2秒（<sprite name=img_hourglass>）</color>，最多可存储5次。隐身状态下移动速度+60%。提高（50%+10%*消耗次数）*消耗次数的最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8872,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15124_1",
+      "en": "+30% Movement Speed. Every <color=orange>8s (<sprite name=img_hourglass>)</color> or after moving 25m, release 2 meteors",
+      "zh": "移动速度+30%。每<color=orange>8秒（<sprite name=img_hourglass>）</color>或移动25米后，释放2颗陨石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8873,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15124_2",
+      "en": "+40% Movement Speed. Every <color=orange>7s (<sprite name=img_hourglass>)</color> or after moving 25m, drop 2 meteors. For every 100% speed bonus, the chance of meteors causing the Burning Effect increases by 15%",
+      "zh": "移动速度+40%。每<color=orange>7秒（<sprite name=img_hourglass>）</color>或移动25米后，落下2颗陨石。每有100%移速加成，陨石造成燃烧异常的几率+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8874,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15146_1|seasonsuit_intro_15146",
+      "en": "DMG dealt to the same enemy by Secondary Skill will gradually increase by 6% (up to 30%)",
+      "zh": "次要技能对同一个敌人造成的伤害，会逐渐递增6%（最高30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8875,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15172_1",
+      "en": "+9% DMG for 5s (up to 30 stacks)",
+      "zh": "自身伤害增加9%，持续5秒（最多30层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8876,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15172_2",
+      "en": "+9% DMG for 5s (up to 30 stacks). +25% Elemental counter effect",
+      "zh": "自身伤害增加9%，持续5秒（最多30层）。元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8877,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15172_3",
+      "en": "+15% DMG for 5s (up to 30 stacks). +25% Elemental counter effect. There is a 100% chance to inflict an Elemental Effect when dealing DMG to enemies without an existing Elemental Effect; +30%/45% Total DMG to enemies with 2/3 types of Elemental Effects",
+      "zh": "自身伤害增加15%，持续5秒（最多30层）。元素克制效果增加25%。对没有元素异常的敌人造成伤害时有100%几率造成元素异常；对拥有2/3种元素异常的敌人的最终伤害提高30%/45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8878,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15177_1",
+      "en": "+2 Storage limit. +3% current Secondary Skill DMG for each remaining use",
+      "zh": "存储上限+2。每剩余1次使用次数，当次次要技能伤害提高3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8879,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15177_2",
+      "en": "+2 Storage limit. +4% current Secondary Skill DMG for each remaining use. There is a chance to restore 1 Use when using Secondary Skill, chance equals 20% of the proportion of Secondary Skill already Cost",
+      "zh": "存储上限+2。每剩余1次使用次数，当次次要技能伤害提高4%。使用次要技能时，有概率回复1次使用次数，概率等于次要技能已消耗的占比*20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8880,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15177_3",
+      "en": "+4 Storage limit. +5% current Secondary Skill DMG for each remaining use. There is a chance to restore 1 Use when using Secondary Skill, chance equals 40% of the proportion of Secondary Skill already cost",
+      "zh": "存储上限+4。每剩余1次使用次数，当次次要技能伤害提高5%。使用次要技能时，有概率回复1次使用次数，概率等于次要技能已消耗的占比*40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8881,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15181_1",
+      "en": "20% Chance to increase DMG by 100% and return 50% CD",
+      "zh": "有20%几率使伤害提高100%并返还50%冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8882,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15181_2",
+      "en": "80% chance to increase Total DMG by 30%; 20% chance to increase Total DMG by 100% and return 40% CD.",
+      "zh": "有80%几率使伤害提高30%；20%几率使伤害提高100%并返还75%冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8883,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15181_3",
+      "en": "80% chance to increase final damage by 60% and return 20% CD; 20% chance to increase final damage by 200% and Obtain 1 temporary Primary Skill Use.",
+      "zh": "有80%几率使伤害提高60%并返还20%冷却时间；20%几率使伤害提高200%、并获得1次临时的主要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8893,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15198|seasonsuit_desc_15198_1",
+      "en": "Place any Occult Scroll from the temporary backpack or discardable one from backpack, making it ineffective and turning it into a random scroll when switching stages",
+      "zh": "可将临时背包中任意或背包内可丢弃的秘卷放入，秘卷放入后会失效并在切换关卡时变为随机秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8894,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15144|seasonsuit_desc_15144_1",
+      "en": "When using a secondary skill, there is a 20% chance to release it once additionally. If the secondary skill capacity is not less than 20, this chance will be increased by 50%",
+      "zh": "使用次要技能有20%几率额外释放1次。当次要技能存储上限不小于20时，使用次要技能有50%几率额外释放1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8901,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15200|seasonsuit_desc_15200_1",
+      "en": "There is a 20% chance to refund the occult scroll cost for each starlight reception. +5% refund chance for each cursed scroll carried, up to 50%",
+      "zh": "每次星光接引有20%的概率返还消耗的秘卷。每携带1个诅咒秘卷，返还概率+5%，最多增加至50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8902,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15123|seasonsuit_desc_15123_1",
+      "en": "Gain 5 random Enhanced Occult Scrolls (at least 2 Legendary quality)",
+      "zh": "可获得5个随机强化秘卷（至少有2个传说品质）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8903,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15149|seasonsuit_desc_15149_1",
+      "en": "There is a 20% chance to refund the cost after using Secondary Skill. -15% Primary Skill CD",
+      "zh": "主要技能冷却时间-15%。消耗次要技能使用次数后，有20%几率返还消耗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8904,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15175|seasonsuit_desc_15175_1",
+      "en": "A Crit Hit will deal an additional True DMG equivalent to 10%/5%/2% of the Total Max HP to normal enemies/elites/bosses (CD: <color=orange>5s (<sprite name=img_hourglass>)</color>. -0.1s remaining CD for every 10 hits or consuming 10% ammo in the magazine",
+      "zh": "暴击会对普通敌人/精英/首领额外造成1次生命总上限10%/5%/2%的真实伤害（冷却时间<color=orange>5秒（<sprite name=img_hourglass>）</color>）。每造成10次伤害或消耗弹夹内10%的弹药，剩余冷却时间-0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8905,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15194|seasonsuit_desc_15194_1",
+      "en": "Obtain 1 temporary Primary Skill Use every <color=orange>20s (<sprite name=img_hourglass>)</color> (can store up to 1). -2s CD when defeating an enemy or reducing enemy's Total Max HP by 25% in a single hit",
+      "zh": "每<color=orange>20秒（<sprite name=img_hourglass>）</color>获得1次临时的主要技能使用次数（最多存储1次），击败敌人或单次伤害每使敌人减少生命总上限的25%，剩余冷却-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8906,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15197|seasonsuit_desc_15197_1",
+      "en": "Every <color=orange>10s (<sprite name=img_hourglass>)</color>, the next Primary Skill immobilizes all hit targets for 2s",
+      "zh": "每隔<color=orange>10秒（<sprite name=img_hourglass>）</color>，下一次主要技能会禁锢命中的所有目标2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8907,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15107|seasonsuit_desc_15107_1",
+      "en": "After damaging an enemy, shoot 2 thorn spikes at the target with DMG of (60+Total Max HP*0.5) (up to 4 times every <color=orange>1.5 seconds (<sprite name=img_hourglass>)</color>. +20 thorn spike DMG for each AscensionLevel. Obtain 8 temporary Shield/Armor for 3s when thorn spikes deal DMG; +1.5% DMG each time when damaging the same enemy.",
+      "zh": "对敌人造成伤害后，会向目标发射2枚基础伤害为（60+生命总上限*0.5）的荆棘针刺（每<color=orange>1.5秒（<sprite name=img_hourglass>）</color>最多触发4次）。觉醒等级每有1级，荆棘针刺的基础伤害+20。荆棘针刺造成伤害时，获得8点临时护盾/护甲上限，持续3秒；对同一个敌人造成伤害时，伤害每次+1.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8908,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15126|seasonsuit_desc_15126_1",
+      "en": "-75% Element pulse CD, +300% pulse DMG. Can release carried Element pulse at target when dealing damage (trigger once every <color=orange>4 seconds(<sprite name=img_hourglass>)</color>)",
+      "zh": "元素脉冲的冷却时间减少75%，脉冲基础伤害+300%。造成伤害时依据携带的元素脉冲，可在目标处进行释放（<color=orange>4秒（<sprite name=img_hourglass>）</color>最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8909,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15176|seasonsuit_desc_15176_1",
+      "en": "Obtain 1 stack every <color=orange>4s(<sprite name=img_hourglass>)</color> or by moving 15m (up to 10 stacks). Automatically cost stacks and fire tracking projectiles equal to the number of stacks during battle, dealing Secondary Skill effects to the target",
+      "zh": "每<color=orange>4秒（<sprite name=img_hourglass>）</color>或移动25米获得1层状态（最多5层）。战斗时会自动消耗层数并发射等同于层数的追踪弹道，对目标造成次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8910,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15186|seasonsuit_desc_15186_1",
+      "en": "When Total HP < 50%, instantly restore 25% of Total Max HP and obtain 100 excess Shield/Armor, CD: <color=orange>15 seconds (<sprite name=img_hourglass>)</color>",
+      "zh": "生命总值低于50%时，会立即回复生命总上限的25%并获得100点过量护盾/护甲，冷却时间<color=orange>15秒（<sprite name=img_hourglass>）</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8911,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15165|seasonsuit_desc_15165_1",
+      "en": "+1/7 Max HP for each Occult Scroll/Ascension",
+      "zh": "每拥有1个秘卷/觉醒，生命上限+1/+7点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8928,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15208|talent_name_3814|state_name_33817",
+      "en": "New Dawn",
+      "zh": "柳暗花明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8929,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15211",
+      "en": "Fettering Dash",
+      "zh": "平波缓进",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8930,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15214",
+      "en": "Stalwart Stride",
+      "zh": "稳健步伐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8931,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15124_3",
+      "en": "+50% Movement Speed. Every <color=orange>6s (<sprite name=img_hourglass>)</color> or after moving 20m, drop 3 meteors, and the targeting range of meteors increases to 25m. For every 100% speed bonus, the chance of meteors causing the Burning Effect increases by 15%",
+      "zh": "移动速度+50%。每<color=orange>6秒（<sprite name=img_hourglass>）</color>或移动20米后，落下3颗陨石，且陨石的索敌范围增加至25米。每有100%移速加成，陨石造成燃烧异常的几率+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8939,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15216|state_name_33519",
+      "en": "Alchemy Magic",
+      "zh": "炼金魔法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8940,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15217|state_name_33518",
+      "en": "Spirit Empower",
+      "zh": "灵力赋能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8941,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15218",
+      "en": "Star Shift",
+      "zh": "移星换月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8942,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_desc_15111_3",
+      "en": "Duration 12s, DMG frequency <color=orange>0.6s (<sprite name=img_hourglass>)</color>, -60% enemy movement speed. Transfers to the nearest 4 enemies",
+      "zh": "持续时间12秒，伤害频率<color=orange>0.6秒（<sprite name=img_hourglass>）</color>，敌人行动迟缓60%。传导给最近的4名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8971,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15219|state_name_33517",
+      "en": "Rampage Reaper",
+      "zh": "胜续锐锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8973,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15158|seasonsuit_desc_15158_1",
+      "en": "Collecting every 2 Golden Goblets will give you 1 stackable chance to reroll your Ascension. (Including Golden Goblets collected before)",
+      "zh": "每有2个金爵可获得1次使用次数（包括套装激活前的金爵）。消耗1次使用次数可选择1个觉醒降低1级，然后随机将1个觉醒提高1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8974,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15162|seasonsuit_desc_15162_1",
+      "en": "+20% Total DMG of the next shot or skill after Dash (up to +40%)",
+      "zh": "冲刺后的下一次射击或技能的最终伤害提高20%（最多提高40%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8975,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15169|seasonsuit_desc_15169_1",
+      "en": "Every <color=orange>5s (<sprite name=img_hourglass>)</color> gain 1 stack (up to 3 stacks). Attacking will consume 1 stack and instantly defeats Normal enemies/Elite/Boss with HP below 40%/20%/10%.",
+      "zh": "每<color=orange>5秒（<sprite name=img_hourglass>）</color>获得1层状态（最多3层）。攻击时会消耗1层状态并立即击败生命值低于40%/20%/10%的普通敌人/精英/首领。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8976,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15184|seasonsuit_desc_15184_1",
+      "en": "For every 5 Total HP change (overflow recovery counts as double), increase DMG dealt by 1% for 8s (up to 100%).",
+      "zh": "生命总值每变化5点（溢出的回复，视为2倍变化），8秒内造成的伤害增加1%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8977,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15189|seasonsuit_desc_15189_1",
+      "en": "+1.2% Primary Skill/Dash/set CD recovery speed for every 1% HP lost (up to +60%)",
+      "zh": "每损失1%的生命值，主要技能/冲刺技能/套装的冷却恢复速度+1.2%（最多+60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8978,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15206|seasonsuit_desc_15206_1",
+      "en": "Restore 10% of main Weapon's total skill resource when Secondary Skill deals DMG (triggers at most once every 0.5s). Restore 1 Secondary Skill use for every 50% of Weapon Skill resource Costed (Reset after switching Weapon)",
+      "zh": "次要技能造成伤害时，回复主要武器10%的武器技能资源（每0.5秒最多触发1次）。每累计消耗50%的武器技能资源（切换武器后重置），回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8987,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15187|seasonsuit_desc_15187_1|seasonsuit_intro_15208|seasonsuit_desc_15208_1",
+      "en": "Movement Speed reduction effect converts to Movement Speed bonus. After dealing DMG to enemies, -30% their Movement Speed for 3s (with 3s CD for each enemy)",
+      "zh": "移动速度减少效果转化为移动速度加成，对敌人造成伤害后会使其3秒内移动速度-30%（对每个敌人有3秒冷却时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8988,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15117|seasonsuit_desc_15117_1",
+      "en": "Total Max HP is fixed at 1 point; +50% Movement Speed, +25% Total DMG. Every <color=orange>10s(<sprite name=img_hourglass>)</color> gain 1 stack (up to 5 stacks), stacks are replenished to the limit after switching stages. Each stack can block 1 enemy attack and grants Invincibility for 0.5s",
+      "zh": "生命总上限固定为1点，移动速度增加50%，最终伤害提高25%。每<color=orange>10秒（<sprite name=img_hourglass>）</color>可获得1层状态（最多5层），切换关卡后层数补充至上限。每层状态可以抵挡1次敌人的伤害，并且无敌0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9028,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15104|seasonsuit_desc_15104_1",
+      "en": "Increase 10 stacks per second, +1.5% Weapon DMG for each stack (up to 60 stacks), reduce 5 stacks after active Fire",
+      "zh": "每秒增加10层状态，每层状态可使武器伤害增加1.5%（最多60层），主动开火后减少5层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9029,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15209|seasonsuit_desc_15209_1",
+      "en": "All slowed or hindered normal enemies/Elite/Boss will take True DMG equal to 3%/1.5%/0.5% of their Total Max HP per second, and DMG doubles for immobilized enemies",
+      "zh": "所有处于减速或迟缓的普通敌人/精英/首领，每秒会受到生命总上限3%/1.5%/0.5%的真实伤害，处于禁锢状态的敌人每秒受到的伤害翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9030,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15210|seasonsuit_desc_15210_1",
+      "en": "For each 1% speed bonus, +0.2% base DMG of DMG-type Links, and +0.2% cooldown recovery speed of Primary Skill/Dash/Link. Movement Speed bonus will not exceed 140%, excess provides 3x bonus effect",
+      "zh": "移速加成每有1%，则套装伤害类的套装基础伤害提高0.2%、主要技能/冲刺技能/套装的冷却恢复速度+0.2%。移动速度加成不会超过140%，超出部分将提供3倍的加成效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9031,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15211|seasonsuit_desc_15211_1",
+      "en": "When immobilized enemies are re-immobilized, +15% DMG taken for 3s. Dash can immobilize the nearest 5 enemies within 20m for 2s, CD: <color=orange>8s (<sprite name=img_hourglass>)</color>",
+      "zh": "处于禁锢状态的敌人被重复禁锢时，其3秒内受到的伤害增加15%。冲刺可禁锢自身周围20米范围内最近的5个敌人2秒，冷却时间<color=orange>8秒（<sprite name=img_hourglass>）</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9032,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15212|seasonsuit_desc_15212_1",
+      "en": "After taking DMG, -20% Movement Speed for 3s, +80% DMG dealt",
+      "zh": "受到伤害后，3秒内移动速度减少20%，造成的伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9033,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15213|seasonsuit_desc_15213_1",
+      "en": "Gain 1 count for each level of Ascension. Each count grants: +15% Skill/Weapon DMG; +15 Shield/Armor cap; +5% Movement Speed. (Only one attribute can be selected for enhancement)",
+      "zh": "觉醒每有1级则获得1点计数，每点计数可使：技能/武器伤害+15%；护盾/护甲上限+15点；移动速度+5%。（仅能选择一项属性进行提升）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9034,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15214|seasonsuit_desc_15214_1",
+      "en": "-20% Final Movement Speed, +30% cooldown recovery speed of Primary Skill/Dash/Link",
+      "zh": "最终移动速度-20%，主要技能/冲刺技能/套装的冷却恢复速度+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9035,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15215|seasonsuit_desc_15215_1",
+      "en": "If no HP loss from enemy attacks within 3s, recover 5% HP per second and +40% Movement Speed",
+      "zh": "若3秒内未因敌人的攻击而造成生命值损失，则每秒回复5%的生命值且移动速度+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9036,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15217|seasonsuit_desc_15217_1",
+      "en": "Obtain cooldown recovery speed equal to main Weapon Level*2% for Primary Skill/Dash/Link",
+      "zh": "获得等于主武器等级*2%的主要技能/冲刺技能/套装的冷却恢复速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9037,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15218|seasonsuit_desc_15218_1",
+      "en": "Cost 1200 Copper to swap Enhance Level of any two weapons in the backpack",
+      "zh": "可消耗1200铜币，将背包中任意两把武器的强化等级互换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9038,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_intro_15219|seasonsuit_desc_15219_1",
+      "en": "After defeating an enemy with Weapon DMG, +1 Weapon temporary Level for 6s",
+      "zh": "通过武器伤害击败敌人后，武器临时等级+1，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9063,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1019",
+      "en": "Unlock Single-Core Pack (1+6)",
+      "zh": "解锁单核组合包（1+6）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9123,
+      "section": "NormalText",
+      "rawKey": "newseason_name_1005|frame_name_1021|hallgoods_name_1037",
+      "en": "Arcane Talisman",
+      "zh": "玄玉敕令",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9124,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1005",
+      "en": "You can collect various Talismans and Power Gems during the adventure. Try to combine them and experience their unique abilities. Meanwhile, enemies will be enhanced by Talismans, so get ready to challenge them.",
+      "zh": "冒险途中可获得各类不同的令牌和增幅玉，战斗中满足特定触发条件时，刻录玄机的令牌便会自动运转，触发增幅玉的效果。通过调换令牌的触发条件与增幅玉，或许能找到最适合自己的令牌运转节奏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9176,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1002|wandcomp_name_1013",
+      "en": "Shoot",
+      "zh": "射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9177,
+      "section": "NormalText",
+      "rawKey": "wandcomp_name_1004",
+      "en": "Defeat Enemies",
+      "zh": "击败",
+      "wrapFont": true
+    }
+  ]
+}

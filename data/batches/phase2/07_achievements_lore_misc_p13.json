@@ -1,0 +1,704 @@
+{
+  "batchId": "07_achievements_lore_misc_p13",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 87,
+  "items": [
+    {
+      "rowIndex": 12903,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2049",
+      "en": "Final Act unlocked",
+      "zh": "最终幕解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12904,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2049",
+      "en": "You now have the chance to challenge the Final Act — find the source of the demonic aura and defeat it!\\nEntering the Final Act will end Endless Journey/Boundless Dream",
+      "zh": "你已拥有挑战最终幕的机会——寻找妖气的源头，然后击败它！\\n进入最终幕将结束无尽旅途/无垠梦境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12918,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1189",
+      "en": "Eruption",
+      "zh": "岩浆爆发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13453,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1165",
+      "en": "Go to the Realm of Zhulong",
+      "zh": "前往烛龙之境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13483,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3023|monstergallery_name_2423|monster_name_3001_22261",
+      "en": "Lava Bat",
+      "zh": "熔岩飞蝠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13484,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3024|monstergallery_name_2424|monster_name_3001_22461",
+      "en": "Lava Lizard",
+      "zh": "熔岩蜥蜴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13485,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3025|monstergallery_name_2425|monster_name_3001_20451",
+      "en": "Lava Flyer",
+      "zh": "熔岩飞虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13486,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3026|monstergallery_name_2426|monster_name_3001_22081",
+      "en": "Lava Arsonist",
+      "zh": "熔岩纵火者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13487,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3027|monstergallery_name_2427|monster_name_3001_22071",
+      "en": "Scorched Octopus",
+      "zh": "火炙八腕目",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13488,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3028|monstergallery_name_2428|monster_name_3001_22861",
+      "en": "Lying Monk",
+      "zh": "虚言僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13489,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_3029|monstergallery_name_2429|monster_name_3001_24241",
+      "en": "Lava Spider Hunter",
+      "zh": "熔岩蜘蛛猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13494,
+      "section": "NormalText",
+      "rawKey": "clientstate_desc_1014",
+      "en": "Remaining [Corrosive Spike] count",
+      "zh": "剩余【腐蚀尖刺】数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13496,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2423",
+      "en": "Born in the primordial Lava lands, this flying bat is infused with molten essence and carries a more powerful saltpeter Bomb.",
+      "zh": "诞生于原初熔岩之地的飞蝠，被熔火气息浸染，携带有更强大的硝石炸弹。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13497,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2424",
+      "en": "A lizard sorcerer born in the primordial land of Lava, wielding part of the Lava's power and able to summon terrifying molten orbs.",
+      "zh": "诞生于原初熔岩之地的蜥蜴巫师，掌握了熔岩的部分力量，能召出恐怖的熔火法球。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13498,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2425",
+      "en": "A flying insect born in the primordial Lava land. It can achieve free Flight through scorching fumes and spew an endless stream of deadly hellfire.",
+      "zh": "诞生于原初熔岩之地的飞虫，可在灼热地气中自由飞行，并喷吐出源源不断的致命狱火。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13499,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2426",
+      "en": "An arsonist born in the primordial land of Lava, who modified the fire lance with molten breath, spewing terrifying flames enough to blanket the battlefield.",
+      "zh": "诞生于原初熔岩之地的纵火者，用熔火气息改造了火枪，能喷出足以覆盖战场的恐怖火舌。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13500,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2427",
+      "en": "An Octopus born in the primordial Lava land, seared by scorching geothermal heat, its temper growing fiercer and its firepower ever more ferocious.",
+      "zh": "诞生于原初熔岩之地的八腕目，被灼热地气炙烤，使得脾气更加暴躁，火力也愈发凶猛。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13501,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2428",
+      "en": "A monk born in the primordial land of Lava, more adept at manipulating and summoning Lava, capable of reshaping the battlefield more thoroughly.",
+      "zh": "诞生于原初熔岩之地的僧侣，更擅于熔岩的操纵与召唤，能更彻底地改造战场。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13502,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2429",
+      "en": "Born in the primordial land of Lava, this Spider Hunter was forged by molten breath into a fiercer predator, ever more skilled at the kill.",
+      "zh": "诞生于原初熔岩之地的蜘蛛猎手，被熔火气息锻造出了更凶猛的习性，更精于捕猎。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13503,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2430",
+      "en": "Young spiders born in the primordial land of Lava. The harsh environment of the molten land makes it harder for them to grow up, and makes them all the more explosive now.",
+      "zh": "诞生于原初熔岩之地的幼年蜘蛛，熔火之地的恶劣环境让它们更难长大，也让现在的它们更容易爆炸。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13504,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3422",
+      "en": "A floating rock spirit born in the primordial Lava land. It holds a crystal orb condensed from molten essence in its mouth, and after charging, it spews out terrifying fireballs.",
+      "zh": "诞生于原初熔岩之地的漂浮岩灵，口中含有熔火精华凝成的晶球，会在蓄力后喷出恐怖的火球。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13543,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1342",
+      "en": "Enter [Ensemble] for 9s. During [Ensemble], [Rhythm] is consumed to generate an equal amount of [Note Bubbles], the charge speed bonus provided by [Chord] is doubled, and charged attacks deal 25% more Final DMG",
+      "zh": "进入持续9秒的【共奏】。【共奏】持续期间，会消耗【律动】生成等量【音符泡】，同时【弦】提供的蓄力速度加成翻倍，且蓄力攻击造成的最终伤害提高25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13544,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_8509",
+      "en": "Deal 500 normal DMG to enemies within 4m",
+      "zh": "对4米范围内的敌人造成500点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13545,
+      "section": "NormalText",
+      "rawKey": "careerpf_briefdesc_1342",
+      "en": "Enter [Ensemble]. During this period, [Note Bubbles] will be generated continuously, and charged Weapons gain a buff",
+      "zh": "进入【共奏】，期间可源源不断地生成【音符泡】，同时蓄力武器获得增益",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13565,
+      "section": "NormalText",
+      "rawKey": "throw_name_1442",
+      "en": "Chord Strike",
+      "zh": "拨弦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13566,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1442",
+      "en": "After charging, launch 1 note forward and obtain 6 [Chord] stacks. On hit, deal 500 normal DMG to enemies within 4m and can pierce 1 enemy, while consuming [Rhythm] to generate an equal number of [Note Bubble]s",
+      "zh": "蓄力后向前方发射1个音符，获得6层【弦】，命中后对4米范围内的敌人造成500点普通伤害并可穿透1名敌人，同时会消耗【律动】生成等量【音符泡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13567,
+      "section": "NormalText",
+      "rawKey": "throw_briefdesc_1442",
+      "en": "Charge and fire 1 Note to obtain [Chord], which can pierce enemies and deal AoE DMG, and can also generate [Note Bubble]",
+      "zh": "蓄力发射1个音符并获得【弦】，可穿透敌人造成范围伤害，同时可生成【音符泡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13580,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1530|unlock_unlockdesc_1531|unlock_unlockdesc_1532|unlock_unlockdesc_1533",
+      "en": "[Lunar Melody] Exclusive Weapon",
+      "zh": "【月海弦音】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13581,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16136|newunlock_desc_16137|emoticon_unlockdesc_1094|emoticon_unlockdesc_1096",
+      "en": "Unlock Loong",
+      "zh": "解锁胧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13582,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16138|newunlock_desc_16139|emoticon_unlockdesc_1091|emoticon_unlockdesc_1092",
+      "en": "Unlock Lang Yao",
+      "zh": "解锁浪谣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13583,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16140",
+      "en": "Clear [Spiritual Assault] once with Loong",
+      "zh": "使用胧通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13584,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16141",
+      "en": "Cast [Star Toss] or [Moonburst] 100 times in total with Loong in [Spiritual Assault]",
+      "zh": "使用胧在【灵界狂潮】中累计释放100次【掷星】或【月华炮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13585,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16142",
+      "en": "Clear [Spiritual Assault] once with Lang Yao",
+      "zh": "使用浪谣通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13586,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16143",
+      "en": "Cast [Chord Strike] or [Ensemble] 100 times in total with Lang Yao in [Spiritual Assault]",
+      "zh": "使用浪谣在【灵界狂潮】中累计释放100次【拨弦】或【共奏】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13589,
+      "section": "NormalText",
+      "rawKey": "pay_name_2041",
+      "en": "Lunar Melody",
+      "zh": "月海弦音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13610,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1089",
+      "en": "Quick-select room (hold)",
+      "zh": "快速选择房间（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13611,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1116",
+      "en": "If the game stutters, go to [Settings]-[Video] and turn on [Dynamic Graphic Adjustment]",
+      "zh": "如果游戏卡顿，可进入【设置】-【视频】界面，开启【画面动态调整】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13625,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1026",
+      "en": "Starlight Supply",
+      "zh": "星芒补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13626,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1027",
+      "en": "Note Supply",
+      "zh": "音符补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13627,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1026",
+      "en": "Refill [Star Toss] to full capacity",
+      "zh": "补充【掷星】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13628,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1027",
+      "en": "Refill [Chord Strike] to full capacity",
+      "zh": "补充【拨弦】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13632,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3931",
+      "en": "The ancient domain has a master, named Zhulong. When its eyes open, it is day; when they close, it is night. Its breath is summer, its exhale winter. But since it fell into the path of demonic energy, the ancient domain has been upended—earthly energies erupting, light and dark thrown into chaos, and the creatures within have fallen one after another into monsters… Though Zhulong has long been absent from the world, its demonic power has not weakened in the slightest. You must sever the crystal pillar links to harm its true form. Moreover, its vitality is immense and it resists blades and bullets alike—a swift victory is impossible. Exercise extreme caution when hunting it.",
+      "zh": "古域有主，名曰烛龙。其视为昼，其瞑为夜，其呼为夏，其吹为冬。然自其堕入妖气之道，古域自此颠覆，地气喷涌、明晦错乱，其中生灵也纷纷堕落化作妖物……烛龙虽久未现世，妖力却未衰弱分毫，需切断晶柱链接才能伤及本体；且其生机旺盛、刀枪难侵，无法速战速决，讨伐之时需万分小心。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13638,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1166",
+      "en": "Resume trading (hold)",
+      "zh": "恢复交易（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13678,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1028",
+      "en": "Each [Chord Strike] fires 12 notes",
+      "zh": "单次【拨弦】发射12个音符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13679,
+      "section": "NormalText",
+      "rawKey": "frame_desc_2059|frame_desc_2060|achievement_desc_1229",
+      "en": "Complete any difficulty with Lang Yao",
+      "zh": "使用浪谣通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13680,
+      "section": "NormalText",
+      "rawKey": "monstergallery_name_3422|monster_name_3001_32091|monstergallerycls_name_4021",
+      "en": "Flame Hound",
+      "zh": "焱犼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13681,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1167",
+      "en": "Visit the Sigil Merchant",
+      "zh": "访问符术商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13689,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1228|frame_desc_2056|frame_desc_2057",
+      "en": "Complete any difficulty with Loong",
+      "zh": "使用胧通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13690,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1504001|levelconfig_name_1504003|levelconfig_name_1504002|build_name_3001_1186|build_name_3001_1188",
+      "en": "Realm of Zhulong",
+      "zh": "烛龙之境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13691,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1501101|levelconfig_name_1501102|levelconfig_name_1501103|levelconfig_name_1502110",
+      "en": "Ancient Emberreach - Stage 1",
+      "zh": "古燧烛洲-第一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13747,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1027",
+      "en": "During a single Flight, fire [Moonburst] 8 times in total",
+      "zh": "单次飞行中，累计发射8次【月华炮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13748,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1230",
+      "en": "Use Loong, accumulate 1000s of Flight",
+      "zh": "使用胧，累计飞行1000秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13749,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1233",
+      "en": "Obtain Lang Yao's Exclusive Level Frame",
+      "zh": "获得浪谣的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13750,
+      "section": "NormalText",
+      "rawKey": "model_desc_2246",
+      "en": "Dodge left and right or find cover to avoid attacks. Aim for the head to take it down quickly.",
+      "zh": "左右躲避或者寻找掩体来避开攻击，瞄准头部以将其快速消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13751,
+      "section": "NormalText",
+      "rawKey": "model_desc_2286",
+      "en": "Use Lava obstacles to dodge Monster attacks. Aim for the head to take it down quickly.",
+      "zh": "可以利用熔岩障碍躲避怪物攻击，瞄准头部可将其快速消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13752,
+      "section": "NormalText",
+      "rawKey": "model_desc_2424",
+      "en": "Dodge the Lava Spider Hunter's rolling attacks in time. Flank behind it and shoot its tail weak point to take it down faster.",
+      "zh": "及时躲避熔岩蜘蛛猎手的翻滚攻击，绕到它的身后射击尾部弱点能更快地解决它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13753,
+      "section": "NormalText",
+      "rawKey": "model_desc_2425",
+      "en": "Kill it quickly or stay alert and dodge! Do not step into the lingering Fire left after the Explosion.",
+      "zh": "快速击败或注意躲避，不要踏入爆炸后的火焰残留。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13754,
+      "section": "NormalText",
+      "rawKey": "model_desc_3209",
+      "en": "Keep your distance and stay out of its Burning range. Attack its core while it charges up to take it down quickly.",
+      "zh": "保持距离，不要进入它的燃烧范围，在它蓄力时攻击核心以将其快速消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13755,
+      "section": "NormalText",
+      "rawKey": "model_desc_3931",
+      "en": "[Zhulong]'s attacks inflict heavy [Scorch], which ordinary means can hardly withstand. Watch out and dodge!",
+      "zh": "【烛龙】的攻击会施加高额【灼伤】，寻常手段难以抵御，注意躲避！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13756,
+      "section": "NormalText",
+      "rawKey": "model_desc_3932",
+      "en": "Pay attention to avoid attacks, and finish the fight fast! [Zhulong] cannot be damaged until [Time-Lost Phantom - LU WU] is defeated.",
+      "zh": "注意躲避攻击，同时速战速决！在击败【滞时虚影-陆吾】前无法对【烛龙】造成伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13757,
+      "section": "NormalText",
+      "rawKey": "model_desc_3933",
+      "en": "Pay attention to avoid attacks, and finish the fight fast! [Zhulong] cannot be damaged until [Time-Lost Phantom - WIND GOD] is defeated.",
+      "zh": "注意躲避攻击，同时速战速决！在击败【滞时虚影-风神】前无法对【烛龙】造成伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13758,
+      "section": "NormalText",
+      "rawKey": "model_desc_3934",
+      "en": "Dodge attacks and finish the fight fast! [Zhulong] cannot be damaged until [Time-Lost Phantom - POLE MONARCH] is defeated.",
+      "zh": "注意躲避攻击，同时速战速决！在击败【滞时虚影-极地妖王】前无法对【烛龙】造成伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13759,
+      "section": "NormalText",
+      "rawKey": "model_desc_4317",
+      "en": "Watch out for the magma underfoot. Touching it deals damage and accumulates [Scorch]. Once full, it will rapidly Burn away your life force—ordinary means can hardly withstand it",
+      "zh": "注意躲避脚下岩浆，触碰会受伤并累积【灼伤】，累计满后会迅速灼烧生机，寻常手段难以抵御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13760,
+      "section": "NormalText",
+      "rawKey": "model_desc_7075",
+      "en": "The crystal pillar's energy pulses also deal damage. Keep your distance.",
+      "zh": "晶柱的能量波动也会造成伤害，注意保持距离。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13761,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1117|commonnotify_desc_9802",
+      "en": "Influenced by the ancient ember fire, both Monster and environmental damage within [Ancient Emberreach] can stack \"Scorch\" on players. Once fully stacked, it rapidly Burns life away—ordinary means can hardly withstand it",
+      "zh": "受远古燧火影响，【古燧烛洲】内怪物与环境的伤害均能对玩家叠加“灼伤”，累积满后会迅速灼烧生机，寻常手段难以抵御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13773,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1447",
+      "en": "Each time [Chord Strike] is cast, [Chord Strike]'s final DMG +30% (up to 150%) for 5s. Each note fired or each [Chord] stack consumed grants 1 count (up to 8). When the count reaches 8, casting [Ensemble] enters [Rhapsody]: unable to shoot, fires 1 wave of notes at surrounding enemies every 0.5s, and casting [Chord Strike] fires 1 extra wave of notes, lasting until [Ensemble] ends",
+      "zh": "每施放1次【拨弦】，【拨弦】的最终伤害提高30%（最高150%），持续5秒。每发射1个音符或消耗1层【弦】会获得1层计数（最高为8），计数达到8时，施放【共奏】会进入【扫弦】：无法射击，每0.5秒向周围发射1波音符，施放【拨弦】会额外发射1波音符，持续至【共奏】结束",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13775,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1143",
+      "en": "Confirm to enter the Final Act\\n<size=18><color=red>(Completing the Final Act will end the adventure and settle Progression)</color></size>",
+      "zh": "确认后进入最终幕\\n<size=18><color=red>(完成最终幕后会结束冒险并结算进度)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13776,
+      "section": "NormalText",
+      "rawKey": "model_desc_4276",
+      "en": "Aiming for the head weak point and taking it down is the best way to dodge.",
+      "zh": "瞄准头部弱点消灭它才是最好的躲避方式。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13780,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1001|commontag_desc_1001",
+      "en": "Spell",
+      "zh": "法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13781,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1003|commontag_desc_1003",
+      "en": "Single-Target",
+      "zh": "单体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13782,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1004|commontag_desc_1004",
+      "en": "Boon",
+      "zh": "增益",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13783,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1005",
+      "en": "Haste",
+      "zh": "加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13784,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1009|commontag_desc_1009",
+      "en": "Special",
+      "zh": "特殊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13785,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1010",
+      "en": "Refund",
+      "zh": "返还",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13786,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1011|commontag_desc_1011",
+      "en": "Cooldown",
+      "zh": "冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13787,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1012|commontag_desc_1012",
+      "en": "Primary",
+      "zh": "主要",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13788,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1013|commontag_desc_1013",
+      "en": "Secondary",
+      "zh": "次要",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13789,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1016",
+      "en": "Yin-Yang",
+      "zh": "阴阳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13790,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1017",
+      "en": "Freeze",
+      "zh": "冻结",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13791,
+      "section": "NormalText",
+      "rawKey": "commontag_name_1018",
+      "en": "Discard",
+      "zh": "销毁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13792,
+      "section": "NormalText",
+      "rawKey": "commontag_desc_1015",
+      "en": "When [Rage] reaches 100, enter [Fury]. During [Fury], [Rage] does not recover and decreases by 10 per second (every 10s it lasts, the per-second decrease increases by 10), and the following bonuses are gained:\\n① All Sigil Arts' Cooldown -10%; ② Final DMG dealt +10%; ③ Movement Speed +8%",
+      "zh": "【怒气】达到100时进入【愤怒】。【愤怒】持续期间，【怒气】不会恢复且每秒减少10（每持续10秒，每秒额外减少10），同时获得以下加成：\\n①所有符术的冷却时间减少10%；②造成的最终伤害提高10%；③移动速度增加8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13793,
+      "section": "NormalText",
+      "rawKey": "commontag_desc_1016",
+      "en": "All Sigil Arts possess a [Yin-Yang] state and start in [Yin]. A Sigil Art in [Yang] switches to [Yin] after taking effect\\nWhen a Sigil Art triggers, it applies the corresponding extra effect based on its [Yin]/[Yang] state",
+      "zh": "所有符术均拥有【阴阳】状态，初始处于【阴】。【阳】状态下的符术生效后会切换至【阴】\\n符术触发时，会根据所处的【阴】/【阳】状态生效对应的额外效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13794,
+      "section": "NormalText",
+      "rawKey": "commontag_desc_1017",
+      "en": "While in [Freeze], a Sigil Art's Cooldown does not decrease naturally and it does not trigger naturally, but it can be triggered via [Refund]",
+      "zh": "处于【冻结】时，符术的冷却时间不会自然减少，不会自然触发，但可以通过【返还】触发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13795,
+      "section": "NormalText",
+      "rawKey": "commontag_desc_1018",
+      "en": "After a [Discard]-type Sigil Art is discarded, 1 [Discard]-type Sigil Art from the backpack is automatically equipped",
+      "zh": "【销毁】类符术被销毁后，会自动装配一个背包内的【销毁】类符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13848,
+      "section": "NormalText",
+      "rawKey": "frame_desc_2058|achievement_desc_1106",
+      "en": "Defeat Zhulong for the first time",
+      "zh": "第一次击败烛龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13849,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1106",
+      "en": "Primeval Embers",
+      "zh": "荒古余烬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13850,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1118",
+      "en": "Zhulong transforms its demonic-aura scale armor into armor that blocks damage transfer. It cannot be defeated quickly, so be extremely careful when hunting it.",
+      "zh": "烛龙化妖气鳞甲为胄，能阻隔伤害传递，无法速战速决，讨伐之时需万分小心。",
+      "wrapFont": true
+    }
+  ]
+}

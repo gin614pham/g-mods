@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p04",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 1966,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9174",
+      "en": "$$playername：I found a <color=yellow>craftsman</color>",
+      "zh": "$$playername：我遇到了<color=yellow>工匠</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1967,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9175",
+      "en": "$$playername：<color=yellow>Craftsman</color> is here",
+      "zh": "$$playername：<color=yellow>工匠</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1968,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9176",
+      "en": "$$playername：I found a <color=yellow>chest</color>",
+      "zh": "$$playername：我发现了<color=yellow>宝箱</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1969,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9177",
+      "en": "$$playername：<color=yellow>Chest</color>！",
+      "zh": "$$playername：<color=yellow>宝箱</color>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1970,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9178",
+      "en": "$$playername：Pick up the <color=red>Shell</color>",
+      "zh": "$$playername：快捡起<color=red>炮弹</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1971,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9179|commonnotify_desc_9183",
+      "en": "$$playername:I've found a <color=yellow>$name</color>",
+      "zh": "$$playername：这里有<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1972,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9180",
+      "en": "$$playername:I've found a <color=yellow>Golden Goblet</color>",
+      "zh": "$$playername：这里有<color=yellow>金爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1973,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9181",
+      "en": "$$playername:I've found a <color=yellow>peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>行脚商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1974,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9182",
+      "en": "$$playername:I've found a <color=yellow>craftsman</color>",
+      "zh": "$$playername：这里有<color=yellow>工匠</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1975,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9184",
+      "en": "$$playername:I've found a <color=yellow>switch</color>",
+      "zh": "$$playername：这里有<color=yellow>开关</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1976,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9185",
+      "en": "$$playername:Fire bullets to <color=red>$monster</color>",
+      "zh": "$$playername：集火<color=red>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1977,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9186",
+      "en": "$$playername：Thank you!",
+      "zh": "$$playername：谢谢",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1978,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9187",
+      "en": "$$playername：I appreciated it!",
+      "zh": "$$playername：感激不尽",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1979,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9188",
+      "en": "$$playername：Thanks",
+      "zh": "$$playername：感谢",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1980,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9189",
+      "en": "$$playername：Good job!",
+      "zh": "$$playername：干得漂亮",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1981,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9190",
+      "en": "$$playername：You are amazing!",
+      "zh": "$$playername：不愧是你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1982,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9191",
+      "en": "$$playername：Great!",
+      "zh": "$$playername：太棒了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1983,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9192",
+      "en": "$$playername：I need help!",
+      "zh": "$$playername：我需要帮忙",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1984,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9193",
+      "en": "$$playername：SOS",
+      "zh": "$$playername：帮帮我",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1985,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9194",
+      "en": "$$playername：I have some troubles",
+      "zh": "$$playername：我遇到了麻烦",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1986,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9195",
+      "en": "$$playername：<color=yellow>$name</color> is not bad",
+      "zh": "$$playername：<color=yellow>$name</color>还可以",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1987,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9196",
+      "en": "$$playername：Need <color=yellow>$name</color>？",
+      "zh": "$$playername：需要<color=yellow>$name</color>吗？",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1988,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9197",
+      "en": "$$playername：I found a <color=yellow>peddler</color>",
+      "zh": "$$playername：我遇到了<color=yellow>行脚商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1989,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9198",
+      "en": "$$playername：<color=yellow>Peddler</color> is here",
+      "zh": "$$playername：<color=yellow>行脚商</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1990,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9199",
+      "en": "$$playername：I found a <color=yellow>craftsman</color>",
+      "zh": "$$playername：我遇到了<color=yellow>工匠</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1991,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9200",
+      "en": "$$playername：<color=yellow>Craftsman</color> is here",
+      "zh": "$$playername：<color=yellow>工匠</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1992,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9201",
+      "en": "$$playername：I found a <color=yellow>chest</color>",
+      "zh": "$$playername：我发现了<color=yellow>宝箱</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1993,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9202",
+      "en": "$$playername：<color=yellow>Chest</color>！",
+      "zh": "$$playername：<color=yellow>宝箱</color>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1994,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9203",
+      "en": "$$playername：Pick up the <color=red>Shell</color>",
+      "zh": "$$playername：快捡起<color=red>炮弹</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1997,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2292",
+      "en": "Prevent enemies from destroying the seal({0})",
+      "zh": "阻止怪物破坏封印({0})",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1998,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2293",
+      "en": "The enemy is coming({0})",
+      "zh": "敌人即将来袭({0})",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1999,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2294",
+      "en": "Insufficient Soul Essences",
+      "zh": "精魄不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2000,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9204",
+      "en": "$$playername：Pick up the <color=red>Shell</color>",
+      "zh": "$$playername：快捡起<color=red>炮弹</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2001,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9205|commonnotify_desc_9209",
+      "en": "$$playername:I've found a <color=yellow>$name</color>",
+      "zh": "$$playername：这里有<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2002,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9206",
+      "en": "$$playername:I've found a <color=yellow>peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>金爵</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2003,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9207",
+      "en": "$$playername:I've found a <color=yellow>peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>行脚商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2004,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9208",
+      "en": "$$playername:I've found a <color=yellow>craftsman</color>",
+      "zh": "$$playername：这里有<color=yellow>工匠</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2005,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9210",
+      "en": "$$playername:I've found a <color=yellow>switch</color>",
+      "zh": "$$playername：这里有<color=yellow>开关</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2006,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9211",
+      "en": "$$playername:Fire bullets to <color=red>$monster</color>",
+      "zh": "$$playername：集火<color=red>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2007,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9212",
+      "en": "$$playername：Thank you!",
+      "zh": "$$playername：谢谢",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2008,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9213",
+      "en": "$$playername：I appreciated it!",
+      "zh": "$$playername：感激不尽",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2009,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9214",
+      "en": "$$playername：Thanks",
+      "zh": "$$playername：感谢",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2010,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9215",
+      "en": "$$playername：Good job!",
+      "zh": "$$playername：干得漂亮",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2011,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9216",
+      "en": "$$playername：You are amazing!",
+      "zh": "$$playername：不愧是你",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2012,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9217",
+      "en": "$$playername：Great!",
+      "zh": "$$playername：太棒了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2013,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9218",
+      "en": "$$playername：I need help!",
+      "zh": "$$playername：我需要帮忙",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2014,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9219",
+      "en": "$$playername：SOS",
+      "zh": "$$playername：帮帮我",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2015,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9220",
+      "en": "$$playername：I have some troubles",
+      "zh": "$$playername：我遇到了麻烦",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2016,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9221",
+      "en": "$$playername：<color=yellow>$name</color> is not bad",
+      "zh": "$$playername：<color=yellow>$name</color>还可以",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2017,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9222",
+      "en": "$$playername：Need <color=yellow>$name</color>？",
+      "zh": "$$playername：需要<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2018,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9223",
+      "en": "$$playername：I found a <color=yellow>peddler</color>",
+      "zh": "$$playername：我遇到了<color=yellow>行脚商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2019,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9224",
+      "en": "$$playername：<color=yellow>Peddler</color> is here",
+      "zh": "$$playername：<color=yellow>行脚商</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2020,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9225",
+      "en": "$$playername：I found a <color=yellow>craftsman</color>",
+      "zh": "$$playername：我遇到了<color=yellow>工匠</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2021,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9226",
+      "en": "$$playername：<color=yellow>Craftsman</color> is here",
+      "zh": "$$playername：<color=yellow>工匠</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2022,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9227",
+      "en": "$$playername：I found a <color=yellow>chest</color>",
+      "zh": "$$playername：我发现了<color=yellow>宝箱</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2023,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9228",
+      "en": "$$playername：<color=yellow>Chest</color>！",
+      "zh": "$$playername：<color=yellow>宝箱</color>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2025,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2295",
+      "en": "<sprite name=icon_4508>Grenades are full",
+      "zh": "<sprite name=icon_4508>手雷已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2026,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2296",
+      "en": "<sprite name=icon_4509>Magical Feathers are full",
+      "zh": "<sprite name=icon_4509>灵羽已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2042,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2131",
+      "en": "Guard the seal until stable",
+      "zh": "守护封印直至稳定",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2055,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2297",
+      "en": "#s(208|$$playername:I've found the Vault|9072)",
+      "zh": "$$playername：这里有藏宝室",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2056,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2298",
+      "en": "#s(209|$$playername:I've found the Vault|9072)",
+      "zh": "$$playername：这里有藏宝室",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2057,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2299",
+      "en": "#s(210|$$playername:I've found the Vault|9072)",
+      "zh": "$$playername：这里有藏宝室",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2064,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2132",
+      "en": "Dragon Qian's pouch is shot down, causing treasure to scatter across the ground",
+      "zh": "钱龙的藏宝袋被击落了，大量珍宝散落一地",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2065,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2133",
+      "en": "Dragon Qian escapes, leaving only a few treasures",
+      "zh": "钱龙轻松离去，少量宝物遗落在地",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2066,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2134",
+      "en": "Dragon Qian flees away and leaves behind lots of treasure",
+      "zh": "钱龙仓皇逃窜，大量宝物飞溅而出",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2154,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9229",
+      "en": "<sprite name=Lock> Need to activate the talent<b>“Arms Support”</b>",
+      "zh": "<sprite name=Lock> 需要在大厅处激活10级天赋<b>「军火支援」</b>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2176,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_6020",
+      "en": "Choose One Enhancement！",
+      "zh": "选择一项能力进行提升！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2180,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2300",
+      "en": "Total Damage: {0}({1}%)",
+      "zh": "累计造成伤害：{0}({1}%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2181,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2301",
+      "en": "Crit Rate: {0}%",
+      "zh": "暴击率：{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2182,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2302",
+      "en": "Element Effects Triggered: {0}",
+      "zh": "触发元素异常次数：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2183,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2303|clientsg_name_1061",
+      "en": "Daily Challenge",
+      "zh": "每日试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2184,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2305",
+      "en": "Short and exciting gameplay with randomly refreshed themes every day.",
+      "zh": "简短爽快的游戏模式，每天随机刷新不同的主题玩法。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2185,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2306|unlock_unlockdesc_1500",
+      "en": "Talent reaches Lv. 35.",
+      "zh": "天赋到达35级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2186,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2307",
+      "en": "35/35",
+      "zh": "35/35",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2187,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2308",
+      "en": "Reach Talent Level 35 to unlock",
+      "zh": "天赋等级达到35级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2188,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2309",
+      "en": "Connecting to the server",
+      "zh": "正在连接活动服务器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2189,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2310",
+      "en": "Unplayable in team mode",
+      "zh": "组队时无法进入",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2190,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2311",
+      "en": "Max Capacity: {0}",
+      "zh": "携带上限：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2191,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2312",
+      "en": "You lost ",
+      "zh": "你失去了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2192,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2313",
+      "en": "You obtain ",
+      "zh": "你获得了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2193,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2314",
+      "en": "You have obtained ",
+      "zh": "你获得了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2194,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2315",
+      "en": "Remaining time：{0}",
+      "zh": "剩余时间：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2195,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3135",
+      "en": "You destroyed $reward!",
+      "zh": "你销毁了 $reward！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2196,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7218",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>Sell a scroll</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[回收秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2197,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7219",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>Destroy a scroll</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[销毁秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2198,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7220",
+      "en": "Select an occult scroll to destroy",
+      "zh": "选择一个秘卷进行销毁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2199,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7221",
+      "en": "Obtain a random <color=#FF8500>legendary scroll</color=#FF8500> or <color=#CC0000>cursed scroll</color=#CC0000>",
+      "zh": "随机获得一个<color=#FF8500>传说秘卷</color=#FF8500>或<color=#CC0000>诅咒秘卷</color=#CC0000>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2200,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7222",
+      "en": "Everyone has something useless, so why not get rid of it?",
+      "zh": "人有附赘悬疣，何不却之以享自在！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2209,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7223|clientsg_button_1078_1|clientsg_button_1079_1|clientsg_button_1085_1|clientsg_button_1118_1|clientsg_name_1129|clientsg_button_1129_1|clientsg_name_1136|clientsg_button_1136_1",
+      "en": "Save",
+      "zh": "保存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2210,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7224",
+      "en": "In Use",
+      "zh": "使用中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2211,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7225",
+      "en": "Locked",
+      "zh": "未拥有",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2215,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7226",
+      "en": "In Use",
+      "zh": "已使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2339,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2316",
+      "en": "You obtain ",
+      "zh": "你获得了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2342,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3410",
+      "en": "Lose <sprite name=icon_warcash><color=#3ac35a>$replace</color=#3ac35a>",
+      "zh": "失去<sprite name=icon_warcash><color=#3ac35a>$replace</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2357,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2317",
+      "en": "Current version is too old, please check your update!",
+      "zh": "当前版本过旧，请检查游戏更新！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2358,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2322",
+      "en": "Due to the effect of [Economic pressure],you receive <sprite name=icon_warcash>$warcash",
+      "zh": "由于经济压力的影响，同时获得了<sprite name=icon_warcash>$warcash",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2372,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2323",
+      "en": "Highest DMG Dealt:{0}",
+      "zh": "最高伤害：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2373,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2324",
+      "en": "Hit Rate:{0}%",
+      "zh": "命中率：{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2374,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2325",
+      "en": "Total damage:{0}",
+      "zh": "累计总伤害：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2390,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9230|frame_name_2035|hallgoods_name_1043",
+      "en": "PEDDLER",
+      "zh": "行脚商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2391,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9232",
+      "en": "Chest",
+      "zh": "宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2392,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9233",
+      "en": "The Vault",
+      "zh": "藏宝室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2393,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9234",
+      "en": "Remaining [Leader]:{0}",
+      "zh": "剩余【头目】：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2394,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9235",
+      "en": "Missed Shots: {0}",
+      "zh": "未命中次数：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2397,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2326",
+      "en": "<sprite name=icon_4510>Thunder orbs are full",
+      "zh": "<sprite name=icon_4510>雷珠已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2398,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2327",
+      "en": "<sprite name=icon_4510>Insufficient thunder orb",
+      "zh": "<sprite name=icon_4510>雷珠不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2406,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3710",
+      "en": "You lost $cost！",
+      "zh": "你失去了$cost！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2415,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_317",
+      "en": "FPS Counter",
+      "zh": "帧率显示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2416,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_317",
+      "en": "Display FPS counter in game.",
+      "zh": "<b>帧率显示：</b>\\n开启后显示游戏的实时帧率。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2418,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9237",
+      "en": "The weapon you carry cannot be dual-wielded",
+      "zh": "携带的武器无法双持",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2421,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1318",
+      "en": "The player is in the Daily Challenge so you cannot join him/her now!",
+      "zh": "对方处于每日试炼模式，无法加入游戏！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2423,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2328",
+      "en": "The number of skill uses is insufficient",
+      "zh": "武器技能使用次数不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2424,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2135",
+      "en": "You already have this Occult Scroll!",
+      "zh": "你已拥有该秘卷！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2427,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9238|commonnotify_desc_2394|commonnotify_desc_2395|commonnotify_desc_2396|commonnotify_desc_2397|commonnotify_desc_2549",
+      "en": "Out of Energy",
+      "zh": "能量不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2894,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7236",
+      "en": "The number of inscriptions for the current weapon has reached the upper limit",
+      "zh": "当前武器的铭刻数量已达到上限，无法进行蚀刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2895,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7237",
+      "en": "This weapon had been etched, you can not re-etch it",
+      "zh": "当前武器已经进行过蚀刻，无法重复蚀刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2896,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7238",
+      "en": "Frame",
+      "zh": "边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2897,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2329",
+      "en": "You obtain ",
+      "zh": "你获得了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2898,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2330",
+      "en": "You've already had a spiritual blessing!",
+      "zh": "你已经获得一个灵佑了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2903,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2027",
+      "en": "Get [Down Penalty] which decreases time until death by {0}s every time you get knocked down. The time until death will not drop below {1}s\\n[Down Penalty]: {2} stacks\\nTime until death:{3}s",
+      "zh": "每次倒地都会获得【死亡惩罚】使可以被救助的持续时间-{0}秒，可以被救助的持续时间不会低于{1}秒\\n当前【死亡惩罚】层数：{2}\\n可以被救助的持续时间：{3}秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2906,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7239",
+      "en": "Reincarnation",
+      "zh": "轮回",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2907,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7240",
+      "en": "LEVEL {0}",
+      "zh": "第{0}层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2908,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9239|frame_name_2050|hallgoods_name_1067",
+      "en": "Spiritual Remnant",
+      "zh": "灵佑使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2909,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9240",
+      "en": "Phantom Peddler",
+      "zh": "奇货商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2910,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7241",
+      "en": "Reincarnation{0}",
+      "zh": "轮回  第{0}层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2911,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7242",
+      "en": "[Enhanced] Scroll and normal version of the scroll cannot be owned at the same time",
+      "zh": "普通秘卷无法和【强化】秘卷共存",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2914,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7243",
+      "en": "Requires <sprite name=icon_cash>{0}",
+      "zh": "消耗<sprite name=icon_cash>{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2915,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7244",
+      "en": "Not enough soul essence, need <sprite name=icon_cash>{0} more",
+      "zh": "精魄不足，还需<sprite name=icon_cash>{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2960,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7245",
+      "en": "Requires <sprite name=icon_cash><color=red>{0}</color>",
+      "zh": "消耗<sprite name=icon_cash><color=red>{0}</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2961,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7246",
+      "en": "Enhanced·{0}",
+      "zh": "强化·{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2964,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1319",
+      "en": "Reincarnation Level {0} Unlocked!",
+      "zh": "轮回第{0}层开放！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2986,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2334",
+      "en": "<sprite name=icon_4511>Peach Blossom is full",
+      "zh": "<sprite name=icon_4511>桃花已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2987,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2335",
+      "en": "<sprite name=icon_4511>Insufficient Peach Blossom",
+      "zh": "<sprite name=icon_4511>桃花不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3167,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2337",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：这里有<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3168,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2338",
+      "en": "$$playername：I found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3169,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2339",
+      "en": "$$playername：<color=yellow>Spiritual Remnant</color> is here",
+      "zh": "$$playername：<color=yellow>灵佑使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3170,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2340",
+      "en": "$$playername:I've found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：<color=yellow>奇货商</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3171,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2341",
+      "en": "$$playername：I found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：我遇到了<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3172,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2342",
+      "en": "$$playername：<color=yellow>Phantom Peddler</color> is here",
+      "zh": "$$playername：这里有<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3173,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2343",
+      "en": "$$playername-has found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername-标记了一处<color=yellow>灵佑使</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3174,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2344",
+      "en": "$$playername-has found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername-标记了一处<color=yellow>奇货商</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3175,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9241",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：这里有<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3176,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9242",
+      "en": "$$playername：I found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3177,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9243",
+      "en": "$$playername：<color=yellow>Spiritual Remnant</color> is here",
+      "zh": "$$playername：<color=yellow>灵佑使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3178,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9244",
+      "en": "$$playername:I've found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3179,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9245",
+      "en": "$$playername：I found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：我遇到了<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3180,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9246",
+      "en": "$$playername：<color=yellow>Phantom Peddler</color> is here",
+      "zh": "$$playername：<color=yellow>奇货商</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3181,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9247",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：这里有<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3182,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9248",
+      "en": "$$playername：I found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3183,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9249",
+      "en": "$$playername：<color=yellow>Spiritual Remnant</color> is here",
+      "zh": "$$playername：<color=yellow>灵佑使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3184,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9250",
+      "en": "$$playername:I've found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3185,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9251",
+      "en": "$$playername：I found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：我遇到了<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3186,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9252",
+      "en": "$$playername：<color=yellow>Phantom Peddler</color> is here",
+      "zh": "$$playername：<color=yellow>奇货商</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3187,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9253",
+      "en": "$$playername:I've found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：这里有<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3188,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9254",
+      "en": "$$playername：I found a <color=yellow>Spiritual Remnant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>灵佑使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3189,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9255",
+      "en": "$$playername：<color=yellow>Spiritual Remnant</color> is here",
+      "zh": "$$playername：<color=yellow>灵佑使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3190,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9256",
+      "en": "$$playername:I've found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3191,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9257",
+      "en": "$$playername：I found a <color=yellow>Phantom Peddler</color>",
+      "zh": "$$playername：我遇到了<color=yellow>奇货商</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3192,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9258",
+      "en": "$$playername：<color=yellow>Phantom Peddler</color> is here",
+      "zh": "$$playername：<color=yellow>奇货商</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3194,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2345",
+      "en": "The craftsman etched a new inscription on your weapon！",
+      "zh": "工匠为你的武器增加了新的铭刻！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3233,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9259",
+      "en": "I marked my <color=yellow>$name</color>",
+      "zh": "标记了自己的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3234,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9260",
+      "en": "I marked my <color=yellow>$name</color>",
+      "zh": "标记了自己的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3235,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9261",
+      "en": "I marked my <color=yellow>$name</color>",
+      "zh": "标记了自己的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3236,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9262",
+      "en": "I marked my <color=yellow>$name</color>",
+      "zh": "标记了自己的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3237,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9263",
+      "en": "I marked $$playername's <color=yellow>$name</color>",
+      "zh": "标记了$$playername的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3238,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9264",
+      "en": "I marked $$playername's <color=yellow>$name</color>",
+      "zh": "标记了$$playername的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3239,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9265",
+      "en": "I marked $$playername's <color=yellow>$name</color>",
+      "zh": "标记了$$playername的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3240,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9266",
+      "en": "I marked $$playername's <color=yellow>$name</color>",
+      "zh": "标记了$$playername的<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3241,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9267",
+      "en": "$$playername-marked their <color=yellow>$name</color>",
+      "zh": "$$playername-标记了自己的<color=yellow>$name</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3242,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9268",
+      "en": "$$playername-marked $$playername1's <color=yellow>$name</color>",
+      "zh": "$$playername-标记了$$playername1的<color=yellow>$name</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3272,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_406",
+      "en": "Spatial Reverb",
+      "zh": "空间混响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3273,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_406",
+      "en": "Activates to improve the spatial reverb effect of the audio.",
+      "zh": "<b>空间混响：</b>\\n开启后将提升音效的空间感。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3277,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_505",
+      "en": "Left Stick Deadzone",
+      "zh": "左摇杆死区（废弃占位）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3278,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_506",
+      "en": "Right Stick Deadzone",
+      "zh": "右摇杆死区（废弃占位）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3279,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_507",
+      "en": "Turning Boost",
+      "zh": "额外转向移动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3280,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_508",
+      "en": "Turning Boost Ramp Time",
+      "zh": "额外转向启动时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3281,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_509",
+      "en": "Turning Boost Ramp Delay",
+      "zh": "额外转向启动延迟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3282,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_507",
+      "en": "Left/right or up/down sensitivity boost when the stick is tilted to the maximum",
+      "zh": "<b>额外转向移动：</b>\\n当摇杆输入达到最大时，视角向左右或上下方向移动的加快程度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3283,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_508",
+      "en": "The time it takes to add maximum extra sensitivity to left/right or up/down look when the stick is tilted to the maximum",
+      "zh": "<b>额外转向启动时间：</b>\\n当摇杆输入达到最大时，向左右或上下方向额外移动至极限需要的时间。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3284,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_509",
+      "en": "The time it takes to add extra sensitivity to left/right or up/down look when the stick is tilted to the maximum",
+      "zh": "<b>额外转向启动延迟：</b>\\n当摇杆输入达到最大时，向左右或上下方向额外移动之前的等待时间。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3309,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7250",
+      "en": "No Rerolls remaining",
+      "zh": "剩余洗练次数不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3310,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_516",
+      "en": "Horizontal Sensitivity",
+      "zh": "水平视角灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3311,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_517",
+      "en": "Vertical Sensitivity",
+      "zh": "垂直视角灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3312,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_514",
+      "en": "Left Stick Outer Threshold",
+      "zh": "左摇杆阈值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3313,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_515",
+      "en": "Right Stick Outer Threshold",
+      "zh": "右摇杆阈值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3314,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_521",
+      "en": "Response Curve",
+      "zh": "响应模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3315,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_516",
+      "en": "Determines how fast the X-axis moves",
+      "zh": "<b>水平视角灵敏度：</b>\\n调整水平方向的视角旋转速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3316,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_517",
+      "en": "Determines how fast the Y-axis moves",
+      "zh": "<b>垂直视角灵敏度：</b>\\n调整垂直方向的视角旋转速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3317,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_518",
+      "en": "Adjusts zoom sensitivity, which defines how much stick movement affects in-game aim when in zoom.",
+      "zh": "<b>武器开镜灵敏度:</b>\\n调整武器在开镜状态下的视角的灵敏度大小，影响玩家处于武器开镜状态下的视角旋转速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3318,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_514",
+      "en": "The external buffer area to determine the boundary of the maximum registered zone of the left stick",
+      "zh": "<b>左摇杆阈值：</b>\\n用于定义左摇杆最大活动界限的外部缓冲区宽度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3319,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_515",
+      "en": "The external buffer area to determine the boundary of the maximum registered zone of the right stick",
+      "zh": "<b>右摇杆阈值：</b>\\n用于定义右摇杆最大活动界限的外部缓冲区宽度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3320,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_521",
+      "en": "The relationship between actual response speed and stick displacement, which influences analog stick sensitivity within registered range.\\n\\nStandard: \\nSimple curve ratio between the speed of analog sticks and ADS.\\n\\nLinear:\\n Direct ratio between the speed of analog sticks and ADS.\\n\\nDynamic: \\nReverse S-curve mapping for more accurate aim rate control.\\n\\nFine Aim: \\nSpecialized for small, gradual adjustments.\\n\\nHigh Velocity: \\nQuick response for the very even-handed.",
+      "zh": "<b>响应模式：</b>\\n实际的响应速度和摇杆位移的对应关系，影响摇杆在其活动范围内的灵敏值。\\n\\n标准：\\n为瞄准摇杆与瞄准速率之间提供简单的曲线比例。\\n\\n线性：\\n为瞄准摇杆与瞄准速率之间提供直接比例。\\n\\n动态：\\n反S型曲线比例，提供更精确的瞄准速率控制。\\n\\n高精准：\\n适用于小幅度渐进调整。\\n\\n高速：\\n反应快速，适合控制稳定者。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3321,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_521_1",
+      "en": "Standard",
+      "zh": "标准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3322,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_521_2",
+      "en": "Linear",
+      "zh": "线性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3326,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2346",
+      "en": "A teammate already owns ",
+      "zh": "已有队友拥有",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3328,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7251",
+      "en": "Remaining Reroll(s): {0}",
+      "zh": "剩余洗练次数：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3346,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_111",
+      "en": "Non-firing Crosshair Transparency",
+      "zh": "不可开火时透明度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3347,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_111",
+      "en": "Adjust the crosshair transparency when the weapon cannot be fired.",
+      "zh": "<b>不可开火时透明度：</b>\\n调整武器处于不可开火状态时准星的透明程度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3351,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1320",
+      "en": "This ascension is maxed out.",
+      "zh": "觉醒已满级",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3433,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_112",
+      "en": "Default Crosshair Color",
+      "zh": "默认准星颜色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3434,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_113",
+      "en": "Aim Crosshair Color",
+      "zh": "瞄准准星颜色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3435,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_114",
+      "en": "Hit Indicator Color",
+      "zh": "命中准星颜色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3436,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_112",
+      "en": "Adjust the default crosshair color",
+      "zh": "<b>默认准星颜色：</b>\\n调整默认准星颜色。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3437,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_113",
+      "en": "Adjust the crosshair color when aiming at an enemy.",
+      "zh": "<b>瞄准准星颜色：</b>\\n调整瞄准敌人时准星颜色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3438,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_114",
+      "en": "Adjust the crosshair color when hitting an enemy.",
+      "zh": "<b>命中准星颜色：</b>\\n调整命中敌人后准星颜色。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3442,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_521_3",
+      "en": "Dynamic",
+      "zh": "动态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3447,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1227",
+      "en": "<color=yellow>{0}</color> has been removed from the game for cheating.",
+      "zh": "检测到<color=yellow>{0}</color>使用修改器，已将其移出游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3484,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_115",
+      "en": "Show DMG Number",
+      "zh": "显示伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3485,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_116",
+      "en": "DMG Number Size",
+      "zh": "伤害字体大小",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3486,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_117",
+      "en": "DMG Number Opacity",
+      "zh": "伤害字体不透明度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3487,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_115",
+      "en": "Show DMG Number",
+      "zh": "<b>显示伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3488,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_116",
+      "en": "DMG Number Size",
+      "zh": "<b>伤害字体大小",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3489,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_117",
+      "en": "DMG Number Opacity",
+      "zh": "<b>伤害字体不透明度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3490,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_115_1",
+      "en": "On",
+      "zh": "开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3491,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_115_2",
+      "en": "Off",
+      "zh": "关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3492,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_116_1",
+      "en": "Small",
+      "zh": "小",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3493,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_116_3",
+      "en": "Large",
+      "zh": "大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3494,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3013",
+      "en": "My hero, please make your wish~",
+      "zh": "强大的英雄，许下你的愿望吧~",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3495,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3014",
+      "en": "I only need occult scrolls, and I do have what you dream of.",
+      "zh": "我只要秘卷，我这有你梦寐以求的东西。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3496,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3015",
+      "en": "<color=yellow>Magic potions</color=yellow> for a stronger physique! Come before everything is taken!",
+      "zh": "强身健体<color=yellow>秘药</color=yellow>！手快有手慢无！",
+      "wrapFont": true
+    }
+  ]
+}

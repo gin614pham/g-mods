@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p01",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 649,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1001",
+      "en": "Deal 50% Extra DMG to Health",
+      "zh": "对生命造成50%的额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 650,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1002",
+      "en": "Deal 50% Extra DMG to Armor",
+      "zh": "对护甲造成50%的额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 651,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1003",
+      "en": "Deal 50% Extra DMG to Shield",
+      "zh": "对护盾造成50%的额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 652,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1004",
+      "en": "Deals damage to the target, and the target takes 10% Extra DMG",
+      "zh": "对目标造成伤害，且目标受到的伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 653,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1005",
+      "en": "Deals continuous DMG to the enemy",
+      "zh": "使目标受到持续伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 654,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1006",
+      "en": "Decreases enemy's movement speed by 50%.",
+      "zh": "使目标移动速度减缓50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 655,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1007",
+      "en": "Determine the damage of the Crit Hit.",
+      "zh": "提升武器命中弱点时的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 656,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1008|wordtips_desc_1012",
+      "en": "The chance to deal several times the amount of damage.",
+      "zh": "有几率造成多倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 657,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1009",
+      "en": "Determines the amount of bullets fired in a single shot.",
+      "zh": "决定单次射击所射出的子弹数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 658,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1010",
+      "en": "The effect dealt by corresponding Elemental DMG include Decay, Burning and Shock.",
+      "zh": "元素伤害所造成的对应异常状态，包括腐化，燃烧，及电击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 659,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1011",
+      "en": "Determines the number of enemies that bullets can pierce.",
+      "zh": "决定子弹可以穿过并造成伤害的敌人数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 660,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1001|c_syschat_name_1004|advancedmanual_name_1001",
+      "en": "Fire DMG",
+      "zh": "火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 661,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1002|c_syschat_name_1006|advancedmanual_name_1002",
+      "en": "Corrosion DMG",
+      "zh": "腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 662,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1003|c_syschat_name_1005|advancedmanual_name_1003",
+      "en": "Lightning DMG",
+      "zh": "雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 663,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1004",
+      "en": "Shock",
+      "zh": "电击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 664,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1005",
+      "en": "Burning",
+      "zh": "燃烧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 665,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1006",
+      "en": "Decay",
+      "zh": "腐化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 666,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1008|wordtips_name_1012|c_syschat_name_1024|advancedmanual_name_1010|state_name_33774|s6diceability_name_51345|state_name_39833|s8gemitem_name_2016|s8gemitem_name_2062|s8ability_name_51716|s8ability_name_51762",
+      "en": "Lucky Shot",
+      "zh": "幸运一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 667,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1010|wandcomp_name_1014|s8gemitem_name_2030|s8ability_name_51730|state_name_39958|s9seal_name_52432",
+      "en": "Elemental Effect",
+      "zh": "元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 668,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1011",
+      "en": "Piercing",
+      "zh": "子弹穿透",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 669,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1301",
+      "en": "Dual-Wield",
+      "zh": "精英双持",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 670,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1302",
+      "en": "Energy Orb",
+      "zh": "源力法球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 671,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1303",
+      "en": "Charge",
+      "zh": "冲锋（废弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 672,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1304",
+      "en": "Leap",
+      "zh": "跃击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 673,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1310|remapkey_name_535|remapkey_desc_535|wandcomp_name_1007|settinginfopc_name_261",
+      "en": "Dash",
+      "zh": "冲刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 674,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1301",
+      "en": "Take out a spare gun, <color=#E0C480> wield both weapons at the same time, </color>pump the enemies full of bullets for {0}s.",
+      "zh": "拿出备用的枪械，<color=#E0C480>同时操控两把武器，</color>向敌人疯狂地倾泻子弹，持续{0}秒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 675,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1302",
+      "en": "Launch an energy orb forward, the energy orb will explode when hit, dealing {0} normal DMG to enemies within 5 meters <color=#E0C480>and imprisoning them for 2s.</color>",
+      "zh": "向前发射一颗能量球，能量球命中后会爆炸，对其5米范围内的敌人造成{0}点普通伤害并<color=#E0C480>禁锢范围内的敌人2秒。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 676,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1303",
+      "en": "Leap forward and deal a heavy blow to all enemies within range.",
+      "zh": "向前方跃击，对范围内的敌人重击并造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 677,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1304",
+      "en": "Leap forward with a hard kick, dealing {0} normal DMG to all enemies within 7m. Each hit can recover 20% armor. </color>",
+      "zh": "奋力跃起施展飞踢，落地时对7米范围内的敌人造成{0}点普通伤害，<color=#E0C480>且每命中一个目标，护甲值回复20%。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 678,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1310",
+      "en": "Dash toward any direction.",
+      "zh": "向任意方向快速突进一段距离",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 767,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1009|build_name_3008_1009|build_name_3001_1181|build_name_3008_1181",
+      "en": "Explosive Barrel",
+      "zh": "爆炸木桶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 768,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1020|build_name_3008_1020|build_name_3001_1182|build_name_3008_1182",
+      "en": "Corrosive Barrel",
+      "zh": "腐蚀爆桶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 769,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1021|build_name_3001_1025|build_name_3001_1115|build_name_3001_1140|build_name_3001_1141|build_name_3008_1021|build_name_3008_1025|build_name_3008_1115|build_name_3008_1140|build_name_3008_1141",
+      "en": "Fire Spout",
+      "zh": "火焰陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 770,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1022|build_name_3001_1120|build_name_3001_1138|build_name_3001_1139|build_name_3008_1022|build_name_3008_1120|build_name_3008_1138|build_name_3008_1139",
+      "en": "Rolling Stone",
+      "zh": "滚石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 771,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1023|build_name_3008_1023",
+      "en": "Toxic Smog",
+      "zh": "毒雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 772,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1024|build_name_3008_1024",
+      "en": "Needlebit Trap",
+      "zh": "地刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 773,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1122|build_name_3008_1122",
+      "en": "Lightning Trap",
+      "zh": "闪电陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 787,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5501",
+      "en": "Small Bullet Pack",
+      "zh": "小子弹包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 788,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5502|commonnotify_desc_7123",
+      "en": "Copper",
+      "zh": "铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 789,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5503",
+      "en": "Remnant",
+      "zh": "遗物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 790,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5504",
+      "en": "Bun",
+      "zh": "包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 791,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5505",
+      "en": "Key",
+      "zh": "钥匙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 792,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5507",
+      "en": "Soul Essence",
+      "zh": "精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 793,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5508|state_name_45200|state_name_45212",
+      "en": "Armor-piercing Shell",
+      "zh": "穿甲弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 794,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5501|commondrop_desc_5545",
+      "en": "Contains a small amount of ammo.",
+      "zh": "包含少量子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 795,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5502",
+      "en": "Contains a small amount of copper.",
+      "zh": "包含少量铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 796,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5504",
+      "en": "Specialty bun of the tomb. One bite is enough to restore your HP.",
+      "zh": "墓穴特产大包子，吃一口恢复你的元气。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 797,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5505",
+      "en": "Open Hidden Treasure Chest",
+      "zh": "开启隐藏宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 798,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5508",
+      "en": "Can pierce the barrier of large ships.",
+      "zh": "可以穿透大型船舶的屏障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 799,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1001",
+      "en": "Ammo Supply",
+      "zh": "弹药补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 800,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1002|shopitem_desc_1002",
+      "en": "Refresh Item",
+      "zh": "商品刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 801,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1007|shopitem_name_1010",
+      "en": "Magic Bun",
+      "zh": "神奇包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 802,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1008|shopitem_name_1020",
+      "en": "Grenades Supply",
+      "zh": "手雷补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 803,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1001",
+      "en": "Refills all ammo.",
+      "zh": "补充满所有弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 804,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1007",
+      "en": "A mysterious bun filled with an unknown filling. Recovers 30% HP.",
+      "zh": "神奇的包子，不知道里面是什么，但可以恢复30%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 805,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1008",
+      "en": "Refills all grenades.",
+      "zh": "补充手雷至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 806,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6101",
+      "en": "Fiery",
+      "zh": "烈焰的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 807,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6102",
+      "en": "Corrosive",
+      "zh": "腐蚀的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 808,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6103",
+      "en": "Lightning",
+      "zh": "雷霆的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 809,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6104",
+      "en": "Shielding",
+      "zh": "守护的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 810,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6105",
+      "en": "Resistive",
+      "zh": "坚韧的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 811,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6106",
+      "en": "Defensive",
+      "zh": "坚固的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 812,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6107",
+      "en": "Immortal",
+      "zh": "不朽的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 813,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6108",
+      "en": "Healing",
+      "zh": "治愈的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 814,
+      "section": "NormalText",
+      "rawKey": "attrplus_name_6201",
+      "en": "Agile",
+      "zh": "轻盈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 815,
+      "section": "NormalText",
+      "rawKey": "attrplus_name_6202",
+      "en": "Robust",
+      "zh": "铁甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 816,
+      "section": "NormalText",
+      "rawKey": "attrplus_name_6203",
+      "en": "Powerful",
+      "zh": "利刃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 817,
+      "section": "NormalText",
+      "rawKey": "attrplus_name_6204",
+      "en": "Aggressive",
+      "zh": "高效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 818,
+      "section": "NormalText",
+      "rawKey": "monstergallery_name_3123|monstergallerycls_name_4001",
+      "en": "Elite Horsehead",
+      "zh": "魔化 精英马头锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 819,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2001",
+      "en": "A winged beetle that appears in underground tombs that has grown a horn due to the stimulation of demonic aura. Despite its weak constitution, it is extremely aggressive and tends to appear in groups.",
+      "zh": "散见于地宫墓穴的鞘翅金龟，因感妖气而蜕变出独角。身躯脆弱，但攻击性强，往往成群结队出现。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 820,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2002",
+      "en": "A unique mammal of the Anxi Desert. Rumored to have been domesticated by exiled bandits, it usually appears in a group to plunder caravans. Don't be deceived by its petite, tender appearance and weak body as it is extremely aggressive.",
+      "zh": "安西大漠中的独特哺乳动物。传闻曾被流亡的匪类驯化，在劫掠时成群的冲击商队。其外表娇小粉嫩且身躯脆弱，但攻击性极强。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 821,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2021",
+      "en": "A common coyote species of the Anxi Desert known to be more ferocious than bandits. These coyotes have mastered the ability to sting their enemies from afar with their tail stinger, and have terrified many with their vicious bite.",
+      "zh": "安西大漠常见的土狼一族，其凶名更胜沙匪。土狼们不仅善用尾部针刺远距离打击敌人，又能突进撕咬，让许多人尝尽苦头。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 822,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2041",
+      "en": "This primitive desert creature that lives under the desert likes to stick its head out to observe its surroundings. When it feels threatened, it will attack its enemies with a fluid it secretes from its mouth.",
+      "zh": "生活在大漠地下的某种原始生物，喜欢伸出头部远望四周。在感到威胁时，会从口中连续喷吐出分泌物打击敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 823,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2061",
+      "en": "A terracotta soldier that throws powerful explosives. No one knows why these rare terracotta soldiers were awakened. An un-ending supply of strong explosives is their only means of attack.",
+      "zh": "配备了烈性炸药的投掷兵俑，本来少见的兵俑，不知道为什么被大批量的唤醒了。 永远扔不完的烈性炸药，是他们的唯一攻击手段。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 824,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2062",
+      "en": "A terracotta soldier that throws fire grenades. Unlike normal explosives, the fire caused by these grenades Burns for a long time.",
+      "zh": "配备了火雷的投掷兵俑，不同于普通的烈性炸药，火雷往往能在爆炸后持续燃烧一段时间。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 825,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2063",
+      "en": "A terracotta soldier that throws lightning grenades. Unlike normal explosives, the lightning unleashed by these grenades paralyzes enemies.",
+      "zh": "配备了电雷的投掷兵俑，不同于普通的烈性炸药，电雷往往能在爆炸后麻痹被击中的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 826,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2064",
+      "en": "A terracotta soldier that throws poison grenades. Unlike normal explosives, these grenades leave a pool of venom after exploding.",
+      "zh": "配备了毒雷的投掷兵俑，不同于普通的烈性炸药，毒雷往往能在爆炸后留下一滩毒液。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 827,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2081",
+      "en": "A sword-wielding terracotta soldier that should be more common than Crossbowmen, but for some reason very few Foot Soldiers were awakened by the demonic aura. Foot Soldiers seem to only be able to charge the enemy and swing their swords.",
+      "zh": "身披重甲的持剑兵俑，本应比左弩兵更为常见，但不知什么原因，只有很少的徒甲兵可以被妖气唤醒。 魔化后的徒甲兵，似乎也只懂得冲向敌人并挥舞长剑。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 828,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2083",
+      "en": "A heavily armored terracotta soldier that has forgotten its guard responsibilities after being awakened by the demonic aura. Demonized right spearmen are skilled at charging its enemies and attacking them.",
+      "zh": "身披重甲的执戟兵俑，被妖气唤醒后，忘记了门前值守的责任。 魔化后的右矛兵，似乎能熟练的运用蓄力冲锋以冲向远处的敌人并挥戟打击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 829,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2085",
+      "en": "This type of rogue swordsman has learned martial arts and awakened the power of thunder and lightning with the inspiration of its gods.",
+      "zh": "流寇刀手中的异类，少数习有武艺的他们，在本教神明的启迪下，觉醒了雷电的力量。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 830,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2101",
+      "en": "Crossbowman is the most common type of terracotta soldier and can be seen everywhere in the tomb. After the awakening, Crossbowmen lifted their millennia-old crossbows to continue performing their duty.",
+      "zh": "弩兵作为兵俑中最为常见的一类兵种，散见于地宫的各个地方。被妖气唤醒的他们，端起了陪伴千年的弩，履行着守卫的职责。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 831,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2102",
+      "en": "This common terracotta soldier is the vanguard in the army and is responsible for defending against arrows from enemies.",
+      "zh": "一种常见的兵俑，弩兵队中的先锋，负担着防御敌方箭矢攒射的职责。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 832,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2103",
+      "en": "A bandit with a primitive weapon who no longer lives in the danger of poverty. They always keep their distance.",
+      "zh": "端着简易土枪的盗匪，不复处于底层的凶险，持枪远远地射击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 833,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2122",
+      "en": "As a bully among other bandits, the dark-faced bandit is massive and have the authority which matches his size. The heavy armor makes him a nightmare to fight, only the scar on the back of his armor represents the past mistake due to being arrogant and reckless.",
+      "zh": "作为流寇中的恶霸，黑面流寇有着与庞大体型相匹配的地位。 处在重甲中的他们极难对付，唯有背后破损铠甲处的伤疤，昭示着曾经自大鲁莽的失误。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 834,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2123",
+      "en": "After their awakening by the demonic aura, Horseheads raised their giant shields to continue guarding the most important door of the palace.",
+      "zh": "被妖气唤醒的马头兵俑，手持巨盾的他们，守护着长生殿前最后的门扉。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 835,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2141",
+      "en": "This giant terracotta soldier is equipped with a giant heavy crossbow. There seems to be nothing special about them other than their massive size and powerful crossbows that match their size.",
+      "zh": "匹配了重弩的大型兵俑，作为弩兵一员的他们，除了拥有与更大的体型相匹配的大威力弩箭，似乎显得有些平平无奇。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 836,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2142",
+      "en": "A type of bandit that claims to be a hermit. Their noble demeanor they wear is something used to cover up their despicable actions and nature.",
+      "zh": "以隐士自居的马贼。自诩的高士之风，更多为了掩盖常常隐匿身形所做的卑劣行为。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 837,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2161",
+      "en": "Unlike Crossbowman, Longbowmen wear heavy armor to match their cumbersome crossbow. Longbowmen are able to shoot powerful arrows consecutively, which makes them a dangerous presence in the Longling Army.",
+      "zh": "完全不同于普通弩兵的长弩兵俑，为了匹配不易移动的大型弩箭披上了相应铠甲。能连续发射的大威力箭矢的长弩锐士，是龙陵军中最危险的存在。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 838,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2162",
+      "en": "This tactician loves hiding in the dark to sneakily attack and terrorize its enemies.",
+      "zh": "躲在暗处击敌以虚的军师，深明背孤击虚的道理，懂得运用自身明若娄离的眼眸一枪破敌。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 839,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2163",
+      "en": "Although it has no idea about the art of war, it has erratic skills. Bandit retainers have just as good eyes as tacticians and enjoy attacking enemies remotely.",
+      "zh": "不谙兵法，却有着飘忽的身手。马贼门客能仗着不输军师的眼眸，闪进到合适的方位远程打击敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 840,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2201",
+      "en": "This uncommon bandit is large and stupid, but will charge its targets fearlessly. This terracotta soldier often carries an explosive oil barrel and will suppress their enemies with a stream of burning oil.",
+      "zh": "流亡盗匪中的异类，身形高大且笨拙，却也能偶尔进行冲锋。 他们往往携带着易爆的油桶，借使其中的燃油喷吐火焰压制敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 841,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2221",
+      "en": "This terracotta soldier's head is made of saltpeter, with the demonic aura filling up the empty space in their head. This soldier exists only for explosions and sacrifice.",
+      "zh": "以硝石作为头部的兵俑，妖气充塞了他们空洞的脑袋。他们就是为了爆炸和牺牲，而存在的。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 842,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2222",
+      "en": "Flames and demonic aura fill their hollow heads. Could there be anything else in their heads other than explosions and sacrifice?",
+      "zh": "妖气夹杂着烈焰，充塞了本是硝石的空洞脑袋。他们除了爆炸和牺牲，还能在爆炸后残留些什么。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 843,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2223",
+      "en": "Lightning and demonic aura fill their hollow heads. Could there be anything else in their heads other than explosions and sacrifice?",
+      "zh": "妖气夹杂着雷电，充塞了本是硝石的空洞脑袋。他们除了爆炸和牺牲，还能在爆炸后残留些什么。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 844,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2224",
+      "en": "Poison and demonic aura fill their hollow heads. Could there be anything else in their heads other than explosions and sacrifice?",
+      "zh": "妖气夹杂着毒素，充塞了本是硝石的空洞脑袋。他们除了爆炸和牺牲，还能在爆炸后残留些什么。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 845,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2241",
+      "en": "A terracotta soldier that was awakened alongside the Horseheads. The throwing spear wielded in his hand is offered unlimitedly by the demonic aura.",
+      "zh": "以手戟作为武器的兵俑，随着马头锐士一同被妖气唤醒，并被妖气赋予了永远扔不完的手戟。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 846,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2242",
+      "en": "A lizard tribe that excels in witchcraft and flame manipulation. They have a powerful body unlike other wizards and attack enemies who try to approach them with their bone staves.",
+      "zh": "精通巫术的沙蜥一族，善用烈焰的他们，拥有不同于其他巫师的强健身躯，善用珍藏的头骨法杖，狠狠敲击试图靠近的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 847,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3021",
+      "en": "A mutant among coyotes that was demonized by the dense demonic aura. It has strong attacks and can even launch magic orbs.",
+      "zh": "土狼中的异种，因妖气的浓重而黑化，不止拥有了更加强大的攻击性，还具备了投射法球的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 848,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3123",
+      "en": "An extremely rare type of terracotta soldier. Demonic aura fills their giant bodies and makes them stronger than most ordinary Horseheads.",
+      "zh": "极其稀少的大型马头兵俑，妖气充塞着他们巨大的身躯，使得他们拥有比普通马头锐士更强大的力量。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 849,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3241",
+      "en": "Sand Lizard Priest. Its superb magic proficiency allows it to use multiple orbs at the same time. It also loves to summon giant fireballs with its chant. Naturally, it inherited the same habit of collecting skulls.",
+      "zh": "沙蜥一族的祭师。高超的巫术技巧使得他能同时使用多种元素法球，且能通过吟唱制造巨型火球砸向敌人。 当然，珍藏头骨的习惯总是一脉相承的。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 850,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3901",
+      "en": "Mythic Beast-Lu Wu. This tiger-shaped beast has three tails, a human face and tiger claws. It can move stones and pass freely through the mountains. For some reason, it stands guard inside the palace.",
+      "zh": "山海奇兽——陆吾。其形状虎而九尾，人面而虎爪，搬山移石，纵跃往来于山海之间。不知何故，驻守于长生殿内。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 851,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3903",
+      "en": "The Ichthyosaurus was originally a mount of the gods. It resides deep within the sea of clouds and is extremely hard to track. Its offspring made their way into the desert sea for some reason. Having lost the ability to ride the clouds, they can only swim in the sand.",
+      "zh": "鱼龙本是神人坐骑，尝隐于云海之间，倏忽不见踪影。其后裔不知何故流落于沙海，失去了乘云的能力，只能在黄沙中遨游。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 852,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1001",
+      "en": "The Craftsman seems to know a lot about the Peddler, but the Peddler, on the other hand, despises him.",
+      "zh": "工匠似乎很了解行脚商，但行脚商并不喜欢工匠。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 853,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1002",
+      "en": "According to the Craftsman, the Peddler used to drop by to have his weapons inscribed, but he never had much luck.",
+      "zh": "据工匠所说，行脚商以前经常在他那里重铸武器，但运气一直不怎么好。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 854,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1003",
+      "en": "The Craftsman denies that the Peddler's weapon was forged by him.",
+      "zh": "工匠否认行脚商的武器出自他的手里。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 855,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1004",
+      "en": "There is no strongest inscription, only the most appropriate build.",
+      "zh": "没有最强大的铭刻，只有最合理的搭配。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 856,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1005",
+      "en": "Gemini inscriptions can be re-inscribed by the Craftsman.",
+      "zh": "双子铭刻的特性决定它可以被反复更换。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 857,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1006",
+      "en": "Elemental weapons are the perfect combination of alchemy and artifice.",
+      "zh": "元素武器是方术与机关术的完美结合。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 858,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1007",
+      "en": "The Spirit Realm was built by the Ancients.",
+      "zh": "灵界是由远古的炼气士们建立的。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 859,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1008",
+      "en": "The Spirit Realm was first established with the purpose of fighting against the Demonic Aura and protect the world.",
+      "zh": "灵界最早是为了抗衡妖气，保护世间而建立的。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 860,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1009",
+      "en": "The Spirit Realm has been still and silent for a long span of time, until now.",
+      "zh": "灵界已经很久没有传来消息了。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 861,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1010",
+      "en": "Soul Essence is refined by using your will and energy to introspect rather than just looting your enemies.",
+      "zh": "精魄是意志与能量的结合体，炼化精魄是对自身能力与天赋的探索而非掠夺。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 862,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1011",
+      "en": "Heroes from all over the world gather together in the inn, among whom Master Bao was well respected.",
+      "zh": "客栈里聚集着来自四面八方的英雄，宝叔则主持着大局。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 863,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1013",
+      "en": "The Yoruhime-Maru's keel was taken from an ancient dynasty's ship.",
+      "zh": "夜姬丸的龙骨来自前朝的楼船。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 864,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1014",
+      "en": "The Craftsman's sledgehammer which is used to inscribe weapons terrifies the Justice!",
+      "zh": "修枪的工匠为什么要带着大锤？蜥燚露出惊恐的眼神。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 865,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1015",
+      "en": "Evil is rooted in the heart of every being's spirit.",
+      "zh": "某种意义上讲，妖气根植在每个生灵的深处。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 866,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1016",
+      "en": "Not every weapon is made to be dual-wielded by Ao Bai.",
+      "zh": "对于獒乌来讲，并不是所有武器都可以双持。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 867,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1017",
+      "en": "Every weapon has its own unique traits and abilities. Read the weapon's description carefully to fully understand its use!",
+      "zh": "每把武器都有自己的独特效果，拾取武器后请仔细阅读武器描述。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 868,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1020",
+      "en": "Some weapons have different firing modes.",
+      "zh": "部分武器可以在多种不同的射击模式间切换。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 869,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1022",
+      "en": "Both of your weapons must have the same Gemini Inscription for it to take effect.",
+      "zh": "只有当两把武器拥有同一条双子铭刻时，双子铭刻才会生效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 870,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1023",
+      "en": "Every weapon type has its own exclusive Inscription.",
+      "zh": "每种类型的武器，都拥有相应的专属铭刻。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 871,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1024",
+      "en": "The Craftsman has the ability to enhance a weapon's power or re-inscribe its Gemini Inscription.",
+      "zh": "工匠可以强化武器威力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 872,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1025",
+      "en": "The right inscription can greatly enhance your weapon's power.",
+      "zh": "一条合适的铭刻，可以极大地提升武器的威力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 873,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1027",
+      "en": "Inscriptions can be divided into 4 types: Common Inscriptions, Rare Inscriptions, Exclusive Inscriptions, and Gemini Inscriptions.",
+      "zh": "铭刻的种类分为4种：<color=#5ADF89>普通铭刻</color=#5ADF89>、<color=#7BE0E6>稀有铭刻</color=#7BE0E6>、<color=#FF8500>专属铭刻</color=#FF8500>、以及<color=#A043FF>双子铭刻</color>。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 874,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1028",
+      "en": "Weapons with the piercing inscription allow it to pierce shields.",
+      "zh": "带有子弹穿透的铭刻可以使子弹穿透盾牌。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 875,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1029",
+      "en": "Choosing the right combination of Ascensions is of the utmost importance when adventuring.",
+      "zh": "选择合理的觉醒组合，是冒险路上最直观的提升。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 876,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1030",
+      "en": "Level 3 Ascensions are extremely powerful, and usually give you a secondary bonus or take away a negative effect.",
+      "zh": "3级觉醒非常强大，但难以追寻。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 877,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1032",
+      "en": "Carefully select which Occult Scrolls to hold onto. More Occult Scrolls does not always equal more power.",
+      "zh": "谨慎选择所携带的秘卷，秘卷并不是越多越强。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 878,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1033",
+      "en": "Some Occult Scrolls are not suitable for your current play-style, and it would be a good idea to discard them.",
+      "zh": "有些秘卷并不适用于当前的冒险，你可以尝试暂时丢弃部分秘卷。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 879,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1034",
+      "en": "An Occult Scroll's power lies not only in its rarity or effect, but also in whether the Occult Scroll itself is suited to your current Ascension path.",
+      "zh": "秘卷的好坏不只是由稀有度决定，而在于秘卷本身是否适合你选择的成长方向。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 880,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1035",
+      "en": "Due to your backpack having limited space, you're only allowed to carry two weapons at a time, so choose them wisely!",
+      "zh": "背包的空间并不充裕，只能再携带两把武器，请谨慎地选择。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 881,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1036",
+      "en": "If you're having a hard time choosing your play-style, consider the weapons, scrolls and Ascensions you have.",
+      "zh": "当你难以作出选择的时候，看看你已经拥有的武器、秘卷以及觉醒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 882,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1037",
+      "en": "All Weapon DMG bonuses and some Skill DMG bonuses are applied to explosive weapons.",
+      "zh": "爆炸类武器和法杖类武器可以获得武器伤害加成和部分的技能伤害加成。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 883,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1038",
+      "en": "Breaking the glowing cracks on the walls will reveal a portal to a hidden area called “The Vault”.",
+      "zh": "任何地方都可能出现发光裂隙，据说击碎之后可以找到通往隐秘区域的传送门。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 884,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1039",
+      "en": "Don't be greedy! Peculiar Chests should be opened in moderation, as they don't just always contain good things.",
+      "zh": "不要贪婪！神秘宝箱不一定能带来收获。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 885,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1040",
+      "en": "Sometimes a Cursed Occult Scroll is a present. Try to turn it into an assistance in your journey.",
+      "zh": "在有些情况下，诅咒秘卷并不可怕，反倒会成为冒险途中的助力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 886,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1042",
+      "en": "Some Occult Scrolls will be useless or even harmful to your play-style and can be freely discarded most of the time.",
+      "zh": "大部分的秘卷都可以被丢弃。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 887,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1043",
+      "en": "The Ichthyosaurus Offspring's scaly armor protects it from most damage, so you need to discover its weakness in order to defeat it!",
+      "zh": "鱼龙后裔的鳞甲可以为其抵御大部分的伤害，只有找到弱点才能轻松击败它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 888,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1044",
+      "en": "Well-timed dashing can help you escape all kinds of danger.",
+      "zh": "灵活地使用冲刺技能，可以帮助你脱离各种险境。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 889,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1045",
+      "en": "There are plenty of objects that can be broken all over the map, and you'll usually find various supplies in them.",
+      "zh": "各地存在着很多可以被击碎的箱子和罐子，其中存在着各种补给。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 890,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1046",
+      "en": "Hitting the weakness of an enemy will cause massive damage, this is usually called a \"Crit\".",
+      "zh": "命中敌人的弱点，更容易对其造成重创，游戏中称之为“暴击”。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 891,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1047",
+      "en": "As your Lucky Shot Chance increases, so does your maximum damage.",
+      "zh": "随着幸运一击几率的提升，武器伤害的上限也会提升。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 892,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1048",
+      "en": "All monsters have weakness, and the Monster section in your Logbook may reveal these weaknesses to you.",
+      "zh": "所有的敌人都存在弱点，部分图鉴中保留着部分敌人的弱点线索。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 893,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1049",
+      "en": "You can only purchase one Occult Scroll from the Peddler every encounter, unlike other supplies.",
+      "zh": "即便行脚商允许你多次翻看他的存货，但是每个栏位的武器和秘卷只能购买一次。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 894,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1050",
+      "en": "Weapons and scrolls can be dropped and shared with your teammates. Effective communication and teamwork are keys to success.",
+      "zh": "武器或者秘卷可以分享给同伴，交流与合作能让团队走得更远。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 895,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1051",
+      "en": "Explosive barrels often appear on adventures, and they can either be a help or a hindrance.",
+      "zh": "易爆的木桶时常出现在冒险途中，它们既是帮助也可能是危机。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 896,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1052",
+      "en": "Lightning damage has a chance to deal Shock, Fire damage has a chance to deal Burn, and Corrosive damage has a chance to deal Decay.",
+      "zh": "雷电伤害有概率造成电击异常，火焰伤害有概率造成燃烧异常，腐蚀伤害有概率造成腐化异常。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 897,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1053",
+      "en": "There are 5 types of damage: Normal damage, Fire damage, Corrosive damage, Lightning damage, and True damage.",
+      "zh": "伤害类型有五种：普通伤害、火焰伤害、腐蚀伤害、雷电伤害和真实伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 898,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1055",
+      "en": "It's hard to penetrate armor with Normal damage, try to use a weapon that deals Corrosive damage!",
+      "zh": "普通伤害难以击碎护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 899,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1058",
+      "en": "Lightning damage can effectively break Shields, but is less effective against Flesh and Armor.",
+      "zh": "雷电伤害能有效地击碎护盾，但对生命和护甲不那么有效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 900,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1059",
+      "en": "Fire damage can effectively damage Flesh, but is less effective against Shields and Armor.",
+      "zh": "火焰伤害能有效地削弱生命，但对护盾和护甲不那么有效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 901,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1060",
+      "en": "Corrosive damage can effectively penetrate Armor, but is less effective against Flesh and Shields.",
+      "zh": "腐蚀伤害能有效地击碎护甲，但对生命和护盾不那么有效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 902,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1061",
+      "en": "True damage won't get affected by the defense type",
+      "zh": "真实伤害不会因防御类型而衰减。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 903,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1062",
+      "en": "Different elemental effects can be triggered at the same time to create an entirely new effect.",
+      "zh": "不同的元素异常可以被同时触发并组合出全新的混合异常。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 904,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1064",
+      "en": "There are three Fusion Effects: Miasma, Combustion, and Manipulation.",
+      "zh": "有三种混合异常：瘴气、爆炸、傀儡。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 905,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1068",
+      "en": "Heroes are not affected by Fusion Effects.",
+      "zh": "英雄并不会被混合异常所影响。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 910,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1001|roomchallenge_desc_3020_1001|roomchallenge_desc_3008_1001",
+      "en": "1001",
+      "zh": "1001",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 911,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1002|roomchallenge_desc_3020_1002|roomchallenge_desc_3008_1002|roomchallenge_desc_3001_1163",
+      "en": "1002",
+      "zh": "1002",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 912,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1003|roomchallenge_desc_3020_1003|roomchallenge_desc_3008_1003",
+      "en": "1003",
+      "zh": "1003",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 913,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1004|roomchallenge_desc_3020_1004|roomchallenge_desc_3008_1004",
+      "en": "1004",
+      "zh": "1004",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 914,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1005|roomchallenge_desc_3020_1005|roomchallenge_desc_3008_1005",
+      "en": "1005",
+      "zh": "1005",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 915,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1006|roomchallenge_desc_3020_1006|roomchallenge_desc_3008_1006",
+      "en": "1006",
+      "zh": "1006",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 916,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1007|roomchallenge_desc_3020_1007|roomchallenge_desc_3008_1007",
+      "en": "1007",
+      "zh": "1007",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 917,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1008|roomchallenge_desc_3001_1111|roomchallenge_desc_3020_1008|roomchallenge_desc_3008_1008",
+      "en": "1008",
+      "zh": "1008",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 918,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1009|roomchallenge_desc_3020_1009|roomchallenge_desc_3008_1009",
+      "en": "1009",
+      "zh": "1009",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 919,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1010|roomchallenge_desc_3001_1032|roomchallenge_desc_3001_1033|roomchallenge_desc_3020_1010|roomchallenge_desc_3020_1032|roomchallenge_desc_3020_1033|roomchallenge_desc_3008_1010|roomchallenge_desc_3008_1032|roomchallenge_desc_3008_1033",
+      "en": "Complete stage within limited time to obtain additional rewards",
+      "zh": "限时通过获得额外奖励",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 920,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1011|roomchallenge_desc_3020_1011|roomchallenge_desc_3008_1011",
+      "en": "1011",
+      "zh": "1011",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 921,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1012|roomchallenge_desc_3020_1012|roomchallenge_desc_3008_1012",
+      "en": "Escort target to designated destination!",
+      "zh": "限定时间护送目标到达终点!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 922,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1013|roomchallenge_desc_3020_1013|roomchallenge_desc_3008_1013",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止怪物破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 923,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1014|roomchallenge_desc_3020_1014|roomchallenge_desc_3008_1014",
+      "en": "Seal is stabilizing",
+      "zh": "封印稳定中",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 924,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1015|roomchallenge_desc_3020_1015|roomchallenge_desc_3008_1015",
+      "en": "1015",
+      "zh": "1015",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 938,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1100001|levelconfig_name_1100002|levelconfig_name_1100011|levelconfig_name_7100001",
+      "en": "Longling Tomb Entrance",
+      "zh": "龙陵墓穴-入口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 939,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_9200101|levelconfig_name_9200110",
+      "en": "Mountain Road",
+      "zh": "幽山曲径",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 940,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1101166|levelconfig_name_1101167|levelconfig_name_1101168|levelconfig_name_1101174|levelconfig_name_1101175|levelconfig_name_1101141|levelconfig_name_1101133|levelconfig_name_1101176|levelconfig_name_1101177|levelconfig_name_1101178|levelconfig_name_1101179|levelconfig_name_1101180|levelconfig_name_1101181|levelconfig_name_1101142|levelconfig_name_1101182|levelconfig_name_1101183|levelconfig_name_1101184|levelconfig_name_1101185|levelconfig_name_1101186",
+      "en": "Longling Tomb-Stage 1",
+      "zh": "龙陵墓穴-第一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 941,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1102133|levelconfig_name_1102134|levelconfig_name_1102135|levelconfig_name_1102137|levelconfig_name_1102138|levelconfig_name_1102139|levelconfig_name_1102140|levelconfig_name_1102136",
+      "en": "Longling Tomb-Stage 2",
+      "zh": "龙陵墓穴-第二关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 942,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1103145|levelconfig_name_1103146|levelconfig_name_1103147|levelconfig_name_1103148|levelconfig_name_1103149|levelconfig_name_1103150|levelconfig_name_1103152|levelconfig_name_1103701|levelconfig_name_1103801|levelconfig_name_1103154|levelconfig_name_1103155|levelconfig_name_1103156|levelconfig_name_1103157|levelconfig_name_1103158|levelconfig_name_1103159|levelconfig_name_1103160|levelconfig_name_1103151|levelconfig_name_1103161|levelconfig_name_1103702|levelconfig_name_1103802|levelconfig_name_1103162|levelconfig_name_1103164|levelconfig_name_1103163|levelconfig_name_1103777|levelconfig_name_1103165|levelconfig_name_1103703|levelconfig_name_7103703|levelconfig_name_7103154|levelconfig_name_7103165|levelconfig_name_7103157|levelconfig_name_7103159|levelconfig_name_7103155|levelconfig_name_7103158|levelconfig_name_7103160|levelconfig_name_7103162|levelconfig_name_7103161|levelconfig_name_1103101|levelconfig_name_1103169",
+      "en": "Longling Tomb-Stage 3",
+      "zh": "龙陵墓穴-第三关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 943,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1104171|levelconfig_name_1104172|levelconfig_name_1104173|levelconfig_name_1104174|levelconfig_name_1104175|levelconfig_name_1105161|levelconfig_name_1105162|levelconfig_name_1105163|levelconfig_name_1105164|levelconfig_name_1105165|levelconfig_name_1105101|levelconfig_name_1105102|levelconfig_name_1105103|levelconfig_name_1105104|levelconfig_name_1105105|levelconfig_name_1105405|levelconfig_name_1105106|levelconfig_name_1105107|levelconfig_name_1105108|levelconfig_name_7105105|levelconfig_name_7105102|levelconfig_name_7105104|levelconfig_name_7105103|levelconfig_name_7105101|levelconfig_name_7105106|levelconfig_name_7105107",
+      "en": "Longling Tomb-Stage 4",
+      "zh": "龙陵墓穴-第四关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 944,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1101005|levelconfig_name_1201005|levelconfig_name_1301005|levelconfig_name_1101006|levelconfig_name_1101008|levelconfig_name_1101009|levelconfig_name_1101010|levelconfig_name_1101011",
+      "en": "Eternal Palace-Final stage",
+      "zh": "龙陵墓穴-长生殿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 945,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1100004|levelconfig_name_1100006|levelconfig_name_1100012",
+      "en": "Anxi Desert-Entrance",
+      "zh": "安西大漠-入口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 946,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1201101|levelconfig_name_1201102|levelconfig_name_1202108|levelconfig_name_1202109|levelconfig_name_1202110|levelconfig_name_1202111|levelconfig_name_1202112|levelconfig_name_1202120|levelconfig_name_1202113|levelconfig_name_1202114|levelconfig_name_1202116|levelconfig_name_1202115|levelconfig_name_7202114|levelconfig_name_7202111|levelconfig_name_7202115|levelconfig_name_7202108|levelconfig_name_7202109|levelconfig_name_7202116|levelconfig_name_7202110|levelconfig_name_7202112|levelconfig_name_7202113|levelconfig_name_1202117|levelconfig_name_1202118|levelconfig_name_1202119|levelconfig_name_7202117|levelconfig_name_7202118|levelconfig_name_7202119",
+      "en": "Anxi Desert-Stage 1",
+      "zh": "安西大漠-第一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 947,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1201103|levelconfig_name_1201104|levelconfig_name_1201105|levelconfig_name_1201106|levelconfig_name_1201112|levelconfig_name_1201114|levelconfig_name_1204103|levelconfig_name_1201602|levelconfig_name_1201901|levelconfig_name_1201601|levelconfig_name_1201603|levelconfig_name_1201115|levelconfig_name_1201116|levelconfig_name_1201902|levelconfig_name_1201117|levelconfig_name_1201118|levelconfig_name_1201202|levelconfig_name_1201604|levelconfig_name_1201203|levelconfig_name_1201903|levelconfig_name_1201119|levelconfig_name_1201904|levelconfig_name_1201703|levelconfig_name_7201603|levelconfig_name_7201604|levelconfig_name_1201905|levelconfig_name_1201701|levelconfig_name_7201202|levelconfig_name_7201203|levelconfig_name_7201119|levelconfig_name_1201220|levelconfig_name_1201213|levelconfig_name_1201221|levelconfig_name_1201906|levelconfig_name_1201704|levelconfig_name_1201222|levelconfig_name_1201223|levelconfig_name_1201224|levelconfig_name_1201705|levelconfig_name_1201226|levelconfig_name_1201227|levelconfig_name_1201225",
+      "en": "Desert Ruins",
+      "zh": "大漠遗址",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 948,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1202103|levelconfig_name_1202104|levelconfig_name_1202105|levelconfig_name_1202106|levelconfig_name_1202107|levelconfig_name_1203141|levelconfig_name_1203142|levelconfig_name_1203143|levelconfig_name_1203144|levelconfig_name_1203145|levelconfig_name_1203146|levelconfig_name_1203147|levelconfig_name_1202701|levelconfig_name_1201501|levelconfig_name_1202702|levelconfig_name_1202703|levelconfig_name_7202701|levelconfig_name_7201703|levelconfig_name_7203141|levelconfig_name_7203143|levelconfig_name_7203147|levelconfig_name_7203142|levelconfig_name_7203144|levelconfig_name_7203145|levelconfig_name_7203146",
+      "en": "Anxi Desert-Stage 2",
+      "zh": "安西大漠-第二关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 949,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1204101",
+      "en": "Anxi Desert-Stage 4",
+      "zh": "安西大漠-第四关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 950,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1204102",
+      "en": "Anxi Desert-Stage 4",
+      "zh": "安西大漠-行刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 951,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1205101|levelconfig_name_1205102|levelconfig_name_1205103|levelconfig_name_1205104|levelconfig_name_1205401|levelconfig_name_1205402|levelconfig_name_1205105|levelconfig_name_1205501|levelconfig_name_1205106|levelconfig_name_1205107|levelconfig_name_1205108|levelconfig_name_7205101|levelconfig_name_7205104|levelconfig_name_7205103|levelconfig_name_7205107|levelconfig_name_7205102|levelconfig_name_7205108|levelconfig_name_7205105|levelconfig_name_7205106|levelconfig_name_1205109|levelconfig_name_1205110|levelconfig_name_7205109|levelconfig_name_7205110",
+      "en": "Anxi Desert-Stage 3",
+      "zh": "安西大漠-第三关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 952,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1202001|levelconfig_name_1202002|levelconfig_name_1202003|levelconfig_name_1202004",
+      "en": "Quicksand Pool-Final Stage",
+      "zh": "安西大漠-流沙泊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 953,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1100005|levelconfig_name_1100013",
+      "en": "Duo Fjord—Entrance",
+      "zh": "山海双屿—入口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 954,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1301101|levelconfig_name_1301102|levelconfig_name_1301103|levelconfig_name_1301104|levelconfig_name_1301105|levelconfig_name_1301143|levelconfig_name_1301107|levelconfig_name_1301106|levelconfig_name_1301108|levelconfig_name_7301104|levelconfig_name_7301108|levelconfig_name_7301107|levelconfig_name_7301101|levelconfig_name_7301102|levelconfig_name_7301103|levelconfig_name_7301105|levelconfig_name_7301106",
+      "en": "Duo Fjord-Stage 1",
+      "zh": "山海双屿-第一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 955,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1302101|levelconfig_name_1302102|levelconfig_name_1302103|levelconfig_name_1302104|levelconfig_name_1302105|levelconfig_name_1302120|levelconfig_name_1302107|levelconfig_name_1302160|levelconfig_name_1302108|levelconfig_name_1302162|levelconfig_name_1302701|levelconfig_name_1302161|levelconfig_name_1302702|levelconfig_name_7302101|levelconfig_name_7302701|levelconfig_name_7302702|levelconfig_name_7302107|levelconfig_name_7302161|levelconfig_name_7302162|levelconfig_name_7302104|levelconfig_name_7302103|levelconfig_name_7302102|levelconfig_name_7302105|levelconfig_name_7302108|levelconfig_name_7302120",
+      "en": "Duo Fjord-Stage 2",
+      "zh": "山海双屿-第二关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 956,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1303101|levelconfig_name_1303102|levelconfig_name_1303103|levelconfig_name_1303104|levelconfig_name_1303105|levelconfig_name_1303106|levelconfig_name_1303107|levelconfig_name_1303108|levelconfig_name_7303106|levelconfig_name_7303105|levelconfig_name_7303102|levelconfig_name_7303104|levelconfig_name_7303101|levelconfig_name_7303103|levelconfig_name_7303108|levelconfig_name_7303107",
+      "en": "Duo Fjord-Stage 3",
+      "zh": "山海双屿-第三关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 957,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1301002|levelconfig_name_1301003",
+      "en": "Dinghai Bay-Final Stage",
+      "zh": "山海双屿-定海湾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 958,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1101301|levelconfig_name_1101302|levelconfig_name_1101303|levelconfig_name_1101304|levelconfig_name_1101305",
+      "en": "Longling Tomb-Stage 1",
+      "zh": "龙陵墓穴-第一层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 959,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1102301|levelconfig_name_1102302|levelconfig_name_1102303|levelconfig_name_1102304|levelconfig_name_1102305",
+      "en": "Longling Tomb-Stage 2",
+      "zh": "龙陵墓穴-第二层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 960,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1101211|levelconfig_name_1101212|levelconfig_name_1101213|levelconfig_name_1101224|levelconfig_name_1102211|levelconfig_name_1102212|levelconfig_name_1101214|levelconfig_name_1101201|levelconfig_name_1101202|levelconfig_name_1101203|levelconfig_name_1101204|levelconfig_name_1101231|levelconfig_name_1101232|levelconfig_name_1101601|levelconfig_name_1101602|levelconfig_name_1101603|levelconfig_name_1101604|levelconfig_name_1101233|levelconfig_name_1101234|levelconfig_name_1101605|levelconfig_name_1101606|levelconfig_name_1101111|levelconfig_name_1101205|levelconfig_name_1101206|levelconfig_name_1101251|levelconfig_name_1101207|levelconfig_name_1101208|levelconfig_name_1101252|levelconfig_name_1101209|levelconfig_name_1101210|levelconfig_name_1101112|levelconfig_name_7101602|levelconfig_name_7101603|levelconfig_name_7101604|levelconfig_name_1101703|levelconfig_name_1101702|levelconfig_name_7101208|levelconfig_name_7101205|levelconfig_name_7101111|levelconfig_name_7101112|levelconfig_name_1103199|levelconfig_name_1101215|levelconfig_name_1101216|levelconfig_name_1101217|levelconfig_name_1101219|levelconfig_name_1101220|levelconfig_name_1101221|levelconfig_name_1101225|levelconfig_name_1101704|levelconfig_name_1101226|levelconfig_name_1101229|levelconfig_name_1101227|levelconfig_name_1101228|levelconfig_name_1101235|levelconfig_name_1101230|levelconfig_name_1101706|levelconfig_name_1101237|levelconfig_name_1101236|levelconfig_name_1101238|levelconfig_name_1101240|levelconfig_name_1101241|levelconfig_name_1101239",
+      "en": "Basement of Longling",
+      "zh": "龙陵邃室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 961,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_9000002",
+      "en": "Trial Stage",
+      "zh": "测试关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 962,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1101007|levelconfig_name_1403003|levelconfig_name_1403004|levelconfig_name_7101007",
+      "en": "Chaos Realm",
+      "zh": "混沌之界",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 966,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1001",
+      "en": "Submachine gun",
+      "zh": "冲锋枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 967,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1002",
+      "en": "Rifle",
+      "zh": "步枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 968,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1003",
+      "en": "Shotgun",
+      "zh": "霰弹枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 969,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1004",
+      "en": "Pistol",
+      "zh": "手枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 970,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1005",
+      "en": "Melee Weapons",
+      "zh": "近战武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 971,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1007",
+      "en": "Toss equipment",
+      "zh": "投掷装置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 972,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1008",
+      "en": "Basic Weapon",
+      "zh": "基础武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 973,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1009",
+      "en": "Sniper",
+      "zh": "狙击武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 974,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1010",
+      "en": "Launcher",
+      "zh": "发射器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 975,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1011",
+      "en": "Spray Weapon",
+      "zh": "喷射武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 976,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1015",
+      "en": "Function",
+      "zh": "功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 977,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1016|commonnotify_desc_7105",
+      "en": "Hero",
+      "zh": "英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 978,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1017|commonnotify_desc_7114|s6dicepresettemplate_name_1001|commonnotify_desc_1335|commontag_name_1014|commontag_desc_1014",
+      "en": "Weapon",
+      "zh": "武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 979,
+      "section": "NormalText",
+      "rawKey": "itemtype_name_1018|commonnotify_desc_7110|commonnotify_desc_7115",
+      "en": "Occult Scroll",
+      "zh": "秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 999,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1001|roomchallenge_windesc_3020_1001|roomchallenge_windesc_3008_1001",
+      "en": "1001",
+      "zh": "1001",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1000,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1002|roomchallenge_windesc_3020_1002|roomchallenge_windesc_3008_1002|roomchallenge_windesc_3001_1163",
+      "en": "1002",
+      "zh": "1002",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1001,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1003|roomchallenge_windesc_3020_1003|roomchallenge_windesc_3008_1003",
+      "en": "1003",
+      "zh": "1003",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1002,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1004|roomchallenge_windesc_3020_1004|roomchallenge_windesc_3008_1004",
+      "en": "1004",
+      "zh": "1004",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1003,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1005|roomchallenge_windesc_3020_1005|roomchallenge_windesc_3008_1005",
+      "en": "1005",
+      "zh": "1005",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1004,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1006|roomchallenge_windesc_3020_1006|roomchallenge_windesc_3008_1006",
+      "en": "1006",
+      "zh": "1006",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1005,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1007|roomchallenge_windesc_3020_1007|roomchallenge_windesc_3008_1007",
+      "en": "1007",
+      "zh": "1007",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1006,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1008|roomchallenge_windesc_3001_1111|roomchallenge_windesc_3020_1008|roomchallenge_windesc_3008_1008",
+      "en": "1008",
+      "zh": "1008",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1007,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1009|roomchallenge_windesc_3020_1009|roomchallenge_windesc_3008_1009",
+      "en": "1009",
+      "zh": "1009",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1008,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1010|roomchallenge_windesc_3020_1010|roomchallenge_windesc_3008_1010",
+      "en": "Complete stage within limited time to obtain additional rewards",
+      "zh": "限时通过获得额外奖励",
+      "wrapFont": false
+    }
+  ]
+}

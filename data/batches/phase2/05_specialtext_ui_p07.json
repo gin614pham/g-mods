@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p07",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 15171,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1320",
+      "en": "<color=#E0C480> A wooden mecha named Iron Wing fights alongside Nona. </color> After Iron Wing is knocked down, there is a 12s rescue time; if not successfully rescued, it requires 20s to reassemble. Iron Wing inherits the Skill DMG bonuses from Nona.",
+      "zh": "<color=#E0C480>名为铁翼的木质机甲会伴随小玖战斗。</color>铁翼倒地后有12秒救助时间，若未被成功救助，则需要花费20秒进行重新组装。铁翼的伤害会继承小玖技能伤害加成。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15172,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1321",
+      "en": "<color=#E0C480> Use the \"Interrupt Charging\" key (default is middle mouse button) to switch Iron Wing between Strike Mode and Fire Mode. </color>\\n<color=#E0C480> Strike Mode: </color>Melee attacks.\\n<color=#E0C480>Fire Mode: </color> Remain in place and fire Hardwood Missile for ranged attacks.",
+      "zh": "<color=#E0C480>可使用“打断蓄力”键（默认为鼠标中键）控制铁翼在冲击模式和火力模式间切换。</color>\\n<color=#E0C480>冲击模式：</color>近战攻击。\\n<color=#E0C480>火力模式：</color>驻守原地，发射硬木飞弹进行远程攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15173,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1322",
+      "en": "\"Weak Spots\" appear on the enemies. <color=#E0C480>Hitting the \"Weak Spots\" with weapon guarantees a Crit Hit and may cause unbalance. The unbalanced target will have its [lethal line] increased </color>",
+      "zh": "敌人的身上会生成“破绽”，<color=#E0C480>武器命中“破绽”后必定暴击，且有概率使其进入失衡状态，目标失衡可使【终结线】提高。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15174,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1323",
+      "en": "\"Weak Spots\" shattered after 6 hits, and consecutive hits on the same \"Weak Spot\" will increase the chance of unbalance",
+      "zh": "“破绽”在被命中6次后破裂，连续命中同一个“破绽”会使失衡概率提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15175,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1324",
+      "en": "-60% Total DMG taken. <color=#E0C480> Upon lethal DMG, save as 1 HP and reduce 2s of transformation duration</color>",
+      "zh": "受到的最终伤害降低60%。<color=#E0C480>受到致命伤害后生命值维持在1点并减少2秒变身持续时间</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15176,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1325",
+      "en": "Upon transformation, immediately restore all \"Ink Point\" and unlock its cap. <color=#E0C480>Using Ink Splash will reduce 0.8s per missing \"Ink Point\". </color> Consume all \"Ink Point\" after transformation ends",
+      "zh": "变身时立即回复所有“墨韵”并解除“墨韵”上限。<color=#E0C480>使用【墨锋四散】时，墨韵不足则每点对应减少0.8秒。</color>变身结束后将消耗所有“墨韵”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15177,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1326",
+      "en": "During combat with enemies, generate a ring-shaped area of 8 to 16m around self, <color=#E0C480>dealing 75 Ink-DMG every 0.5s to enemies in the area. </color> During Ink Form, [Ink Domain] will be changed to a 5m solid circle",
+      "zh": "与敌人进行战斗期间，以自身为中心生成1个8至16米的环状区域，<color=#E0C480>每0.5秒对区域内的敌人造成75点浊墨伤害。</color>灵墨化形期间【浊域】从环形变为半径5米的圆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15178,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1327",
+      "en": "<color=#E0C480>Up to 30 points. -2 \"Ink Point\" per second if Momo is without Ink Spirit status </color>",
+      "zh": "<color=#E0C480>上限30点。非墨灵状态下，每秒减少2点“墨韵”</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15179,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1328",
+      "en": "+25% RoF, -25% reload time. <color=#E0C480>If Momo is without Ink Spirit status, when \"Ink Point\" is over 15, gain Ink Shade status </color>",
+      "zh": "射击速度增加25%，换弹时间减少25%。<color=#E0C480>非墨灵状态下，当“墨韵”不少于15点时，获得墨影状态</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15180,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1329",
+      "en": "<color=#E0C480>While inside, </color> restore 10 shields and 2\"Ink Point\" per second, and \"Ink Point\" will not decrease over time, +30% movement speed",
+      "zh": "<color=#E0C480>自身处于其中时，</color>每秒回复10点护盾值和2点“墨韵”，且“墨韵”不会随时间减少，移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15181,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1330",
+      "en": "Currently Obtained [Astroaspects]",
+      "zh": "当前获得的【星象】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15182,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1331",
+      "en": "Fill [Astroaspects] to obtain corresponding [Astrohouse]",
+      "zh": "填满【星象】获得对应【阵图】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15183,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1332",
+      "en": "[Falling Star] obtain bonus of corresponding [Astrohouse]",
+      "zh": "【星落】获得对应【阵图】的加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15184,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1333",
+      "en": "Probability of obtaining different quality [Astrohouse]",
+      "zh": "获得不同品质【阵图】的概率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15185,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1334",
+      "en": "Import Links from existing Packs",
+      "zh": "选择现有组合包的套装进行导入",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15186,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1335",
+      "en": "Level Replacement",
+      "zh": "等级置换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15187,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1336",
+      "en": "Select the attribute to enhance",
+      "zh": "选择需要强化的属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15188,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1337",
+      "en": "Enhance attributes can be modified at any time on this page",
+      "zh": "可随时在此页面修改强化属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15189,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1338",
+      "en": "Core Mechanism",
+      "zh": "核心被动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15190,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1339",
+      "en": "· Special Bonus",
+      "zh": "· 特殊加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15191,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1340",
+      "en": "Redeployment",
+      "zh": "重新部署",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15192,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1341",
+      "en": "· Iron Wing",
+      "zh": "· 铁翼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15193,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1342",
+      "en": "· Weak Spots",
+      "zh": "· 破绽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15194,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1343",
+      "en": "· Ink Spirit",
+      "zh": "· 墨灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15195,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1344",
+      "en": "· Others",
+      "zh": "· 其他",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15196,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1345",
+      "en": "HP : 400",
+      "zh": "生命值：400",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15197,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1346",
+      "en": "Attack Power: 500",
+      "zh": "攻击力：500",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15198,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1347",
+      "en": "Movement Speed : 700",
+      "zh": "移动速度：700",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15199,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1348",
+      "en": "· Astroaspects",
+      "zh": "· 星象",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15200,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1349",
+      "en": "· [Astrohouse]",
+      "zh": "· 阵图",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15201,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1350",
+      "en": "Click here to select Pack Type",
+      "zh": "点击此处选择组合包类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15202,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1351",
+      "en": "Add Occult Scrolls",
+      "zh": "添加秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15203,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1352",
+      "en": "<color=#FFFFFF>Iron Wing - Fire Mode will </color><color=#E0C480> deploy in a defensive position at the target location.</color>",
+      "zh": "<color=#FFFFFF>铁翼-火力模式会在目标点位进行</color><color=#E0C480>阵地部署。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15204,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1353",
+      "en": "Single-Core Pack (1+2)",
+      "zh": "单核组合包（1+2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15205,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1354",
+      "en": "Add Links",
+      "zh": "添加套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15206,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1355",
+      "en": "Each Pack has unique effects",
+      "zh": "每种组合包都有独特的效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15207,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1356",
+      "en": "You can also check the special effects of Pack here",
+      "zh": "也可在此处查看组合包特殊效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15208,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1357",
+      "en": "Basic pack type, without special effect",
+      "zh": "基础组合包类型，无特殊效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15209,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1358",
+      "en": "Switch skill release mode\\n<color=green>Default Mode:</color> Release skill by charging\\n<color=yellow>Special Mode:</color> Quickly perform one skill action, but without skill damage. Exclusive to Spiritual Blessing 【Inner Force Burning】",
+      "zh": "切换技能释放模式\\n<color=green>默认模式：</color>通过蓄力释放技能\\n<color=yellow>特殊模式：</color>快速进行一次技能动作，但是没有技能伤害。灵佑【内力燃烧】专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15210,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1359",
+      "en": "Special Mode",
+      "zh": "特殊模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15211,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1360",
+      "en": "Default Mode",
+      "zh": "默认模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15212,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1361",
+      "en": "Mid-Season Update",
+      "zh": "季中更新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15213,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1362",
+      "en": "Weapon Adjustments",
+      "zh": "武器调整",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15214,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1363",
+      "en": "Hero Adjustments",
+      "zh": "英雄调整",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15215,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1364",
+      "en": "Adjustments",
+      "zh": "调整",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15216,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1365",
+      "en": "Season 5",
+      "zh": "第五赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15217,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1366",
+      "en": "Season 6",
+      "zh": "第六赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15218,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1367",
+      "en": "Season 7",
+      "zh": "第七赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15219,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1368",
+      "en": "New Stage of Act 3",
+      "zh": "三幕新关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15220,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1369",
+      "en": "New Stage of Act 1",
+      "zh": "一幕新关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15221,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1370",
+      "en": "Reincarnation LEVEL 10",
+      "zh": "轮回十",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15222,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1371",
+      "en": "",
+      "zh": "<sprite name=sck102>关闭",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 15223,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1372",
+      "en": "Talisman",
+      "zh": "令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15224,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1373",
+      "en": "Talisman Inlay",
+      "zh": "令牌装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15225,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1374",
+      "en": "Power Gem",
+      "zh": "增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15226,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1375",
+      "en": "Condition",
+      "zh": "条件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15227,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1376",
+      "en": "Type",
+      "zh": "类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15228,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1377",
+      "en": "Quick Inlay",
+      "zh": "快速装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15229,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1378",
+      "en": "Season 5 - [Arcane Talisman]. Each season has its unique gameplay, bidding players farewell after the season ends.",
+      "zh": "第五赛季——玄玉敕令。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15230,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1379",
+      "en": "Demonic mists rise, tainting the world. As wind and cloud surges, the spirits of all beings transform into mysterious Talismans and Power Gems, scattered across the land. Legend whispers that when these artifacts unite, they will unleash wonderful spiritual power. Adventurers embark on a new journey to obtain this power, but monsters corrupted by the mists are coveting this power as well...",
+      "zh": "妖雾涌起，侵染天地。风起云涌，众生灵气化作蕴含玄机的令牌与增幅玉，归散各地。传言二者相合之时，会涌现额外灵气之力。少侠们为获此力，踏上了新的征程。而那些被妖气进一步侵蚀的怪物也在觊觎着这份力量…",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15231,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1380",
+      "en": "You can collect various Talismans and Power Gems during the adventure. Try to combine them and experience their unique abilities. Meanwhile, enemies will be enhanced by Talismans, so get ready to challenge them.",
+      "zh": "冒险途中可获得各类不同的令牌和增幅玉，通过它们的装配组合获得特色且各异的能力。与此同时，玩家需要挑战被令牌强化过的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15232,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1381",
+      "en": "Different Talismans have distinct passive effects and various inlay slots.",
+      "zh": "不同令牌之间有着各异的被动效果以及不同数量的镶嵌槽位。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15233,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1382",
+      "en": "Power Gems must be inlaid into Talismans to play their role. The Power Gem will be triggered after all the Conditions on the Talisman are triggered, providing an additional boost to players.",
+      "zh": "增幅玉需要镶嵌在令牌中才能发挥作用。当令牌上的条件被满足后，便能激发增幅玉的力量，为玩家提供额外的战斗加成。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15234,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1383",
+      "en": "Fuse the same type of Talismans to obtain the upper-class Talisman",
+      "zh": "同种令牌会发生融合，升级为更高品质的存在。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15235,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1384",
+      "en": "Sometimes monsters will carry Talisman affixes, be careful!",
+      "zh": "偶尔会出现携带令牌词缀的强化怪物，务必小心应对。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15236,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1385",
+      "en": "New NPC: Talisman Peddler will assist you in battle during this season! Talisman Peddler will offer a variety of Talismans and Power Gems. Check out more details in-game!",
+      "zh": "全新NPC——令牌商人将在赛季期间助力战斗。它会提供各式各样的令牌与增幅玉，帮助玩家快速成长。具体效果请在局内探索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15237,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1386",
+      "en": "Arcane Talisman",
+      "zh": "玄玉敕令",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15238,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1387",
+      "en": "· Talismans and Power Gems",
+      "zh": "· 令牌和增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15239,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1388",
+      "en": "· Special Monster",
+      "zh": "· 特殊强化怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15240,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1389",
+      "en": "· Talisman Peddler",
+      "zh": "· 令牌商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15241,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1390",
+      "en": "Click here to browse the Talisman Index",
+      "zh": "点击此处查看令牌图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15242,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1391",
+      "en": "Switch tabs to view detailed info about Talisman, Condition, Power Gem, or access Custom function",
+      "zh": "切换分页可查看令牌、条件、增幅玉的具体信息，或是使用自定义功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15243,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1392",
+      "en": "Select Talisman and view details",
+      "zh": "点击选中令牌，查看令牌详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15244,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1393",
+      "en": "There are Normal, Rare, and Legendary Talisman. 3 Talismans of the same quality will be Automatically fused into a higher-quality Talisman",
+      "zh": "令牌有普通、稀有、传说3种品质，3个相同品质的令牌会自动合成更高品质的令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15245,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1394",
+      "en": "Each Talisman has its unique effect and cooldown",
+      "zh": "不同的令牌都有各自的效果以及冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15246,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1395",
+      "en": "You can inlay Conditions and Power Gems on the Talisman. Talisman and Power Gem effects will only be triggered when all Condition slots are filled and all Conditions are satisfied",
+      "zh": "令牌上可装配条件和增幅玉。配满条件槽位，并满足所有条件，才会触发令牌和增幅玉的特殊效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15247,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1396",
+      "en": "Talisman List",
+      "zh": "令牌图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15248,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1397",
+      "en": "Talisman Damage",
+      "zh": "令牌伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15249,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1398",
+      "en": "Condition :",
+      "zh": "条件：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15250,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1399",
+      "en": "Power Gem :",
+      "zh": "增幅玉：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15251,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1400",
+      "en": "Trigger the effects of Power Gems when satisfying all conditions",
+      "zh": "满足所有条件后，可触发增幅玉的效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15252,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1401",
+      "en": "Talisman list",
+      "zh": "令牌列表",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15253,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1402",
+      "en": "Add new template",
+      "zh": "新增模板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15254,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1403",
+      "en": "Unused",
+      "zh": "未使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15255,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1404",
+      "en": "Select your Talisman",
+      "zh": "选择预设令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15256,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1405",
+      "en": "Talisman and Power Gem effects will only be triggered when all slots are filled and conditions are satisfied. Unable to fill multiple same conditions",
+      "zh": "配满条件槽位，并满足所有条件，令牌和增幅玉的效果才能触发。相同条件只能装配1个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15257,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1406",
+      "en": "Skill Enhancement (Reincarnation LEVEL 10)",
+      "zh": "技能强化（轮回10）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15258,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1407",
+      "en": "Skill Enhancement (Reincarnation LEVEL 9)",
+      "zh": "技能强化（轮回9）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15259,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1408",
+      "en": "Elite Horsehead",
+      "zh": "精英马头锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15260,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1409",
+      "en": "Elite Beetle",
+      "zh": "精英独角金龟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15261,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1410",
+      "en": "Elite Lizard",
+      "zh": "精英沙蜥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15262,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1411",
+      "en": "Elite Hermit",
+      "zh": "精英马贼隐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15263,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1412",
+      "en": "Elite Henchman",
+      "zh": "精英流寇帮凶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15264,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1413",
+      "en": "Elite Arsonist",
+      "zh": "精英流寇纵毒者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15265,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1414",
+      "en": "Elite Spider Hunter",
+      "zh": "精英蜘蛛猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15266,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1415",
+      "en": "Elite Catfish Warrior",
+      "zh": "精英鲶人武士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15267,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1416",
+      "en": "Elite Kappa",
+      "zh": "精英河童",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15268,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1417",
+      "en": "Elite Corrupt Monk",
+      "zh": "精英虚妄僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15269,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1418",
+      "en": "Elite Yaksha",
+      "zh": "精英巡海夜叉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15270,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1419",
+      "en": "Elite Thunderous Stalker",
+      "zh": "精英雷鸣猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15271,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1420",
+      "en": "Elite Mandrill Cavalry",
+      "zh": "精英魈骑兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15272,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1421",
+      "en": "GLUTTONY",
+      "zh": "吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15273,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1422",
+      "en": "3 Talismans of the same quality will be Automatically fused into a higher-quality Talisman",
+      "zh": "3个相同品质的令牌会自动合成更高品质的令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15274,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1423",
+      "en": "Talisman Peddler",
+      "zh": "令牌商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15275,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1424",
+      "en": "General Talisman Pack",
+      "zh": "自选令牌包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15276,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1425",
+      "en": "Select a Talisman to purchase",
+      "zh": "选择购买的令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15277,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1426",
+      "en": "Season 5 Has Begun",
+      "zh": "第五赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15278,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1427",
+      "en": "DMG Dealt Stats :",
+      "zh": "伤害详情：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15279,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1428",
+      "en": "Try to customize your Talismans and see what's happening",
+      "zh": "可对令牌进行简单装配，并在游戏内生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15280,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1429",
+      "en": "(True Damage)",
+      "zh": "（真实伤害）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15281,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1430",
+      "en": "No damage data about your Talismans or Power Gems currently",
+      "zh": "暂无令牌、增幅玉的伤害数据",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15282,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1431",
+      "en": "When you clean a room, you can press \"<color=yellow>F</color>\" and spend <color=#21E5BF>Soul Essence</color> for revival",
+      "zh": "通过一个房间后可以按\"<color=yellow>F</color>\"消耗<color=#21E5BF>精魄</color>复活自己",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15283,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1432",
+      "en": "You teammates can also revive you at <color=yellow>Peddler</color> for spending <color=yellow>Copper</color>",
+      "zh": "队友可以在<color=yellow>行脚商</color>处消耗<color=yellow>金币</color>复活你",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15284,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1433",
+      "en": "Obtain shooting skill: Cause<color=yellow>slow</color> on enemies. Continuous hits will <color=yellow>imprison</color> targets",
+      "zh": "获得射击技能：对敌人造成<color=yellow>迟缓</color>效果，连续命中将<color=yellow>禁锢</color>敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15285,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1434",
+      "en": "Monsters will grow stronger as you progress through the journey, and the skills of Elite and Boss will be further enhanced",
+      "zh": "怪物会随着旅途的深入而愈发强大，精英、首领怪物的技能也获得了进一步强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15286,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1435",
+      "en": "New trap type: Lightning Barrel will occur in the stage",
+      "zh": "关卡里出现了新的陷阱类型-雷电爆桶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15287,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1436",
+      "en": "Your each knocked down will reduce more remaining rescue time",
+      "zh": "每次倒地都会减少更多的可被救助时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15288,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1437",
+      "en": "Increase the charge times of skill [Charge] to 3 times",
+      "zh": "技能【冲锋】冲撞次数变为3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15289,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1438",
+      "en": "Summon a group of bombers when using [Shield Recovery]",
+      "zh": "技能【护盾回复】释放时将召唤成群硝石勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15290,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1439",
+      "en": "After flying stones are summoned, some flying stones will be fused into giant flying stones.\\nWhen HP is below than a half, reduces the frequency of [Summon Pillar]",
+      "zh": "飞石被召唤后，部分飞石会合成大飞石；\\n生命值减半后，减少技能【召唤石柱】的使用频率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15291,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1440",
+      "en": "When HP is below than a half, reduces the frequency of [Summon Pillar]",
+      "zh": "生命值减半后，减少技能【召唤石柱】的使用频率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15292,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1441",
+      "en": "Add 2 breakable energy barriers to the shield's two sides",
+      "zh": "盾牌侧翼增加两面可被打碎的能量护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15293,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1442",
+      "en": "+2 Thrown fireballs, throw 2 different Elements at the same time",
+      "zh": "投掷火球数量+2，同时投掷两种元素",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15294,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1443",
+      "en": "New skill: [Smoke Bomb], block the enemy's vision",
+      "zh": "新增技能【烟雾弹】，遮挡敌人视线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15295,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1444",
+      "en": "Slightly reduce movement speed, [Poison Flame] is shorter but wider",
+      "zh": "移速略微降低，技能【毒焰攻击】长度变短，但范围变广",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15296,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1445",
+      "en": "Increase the Toxic Spiderling recalling speed, greatly increase the webs thrown",
+      "zh": "召回剧毒幼蛛速度增加，挥洒蛛网数大量增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15297,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1446",
+      "en": "Increase [Leap] frequency, [Leap] will create shockwaves now",
+      "zh": "增加技能【鱼跃】释放频率，【鱼跃】附带冲击波",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15298,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1447",
+      "en": "New skill: [Storm Charge], transform into a storm and process triple charges",
+      "zh": "新增技能【风暴冲锋】，化身风暴后进行三连冲锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15299,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1448",
+      "en": "All attacks will unleash sword energy",
+      "zh": "所有攻击都附带剑气攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15300,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1449",
+      "en": "New ability: launch laser with clones together",
+      "zh": "增加与分身连携激光的能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15301,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1450",
+      "en": "Summon fewer [Summon Orbs], but increase the size of each orb",
+      "zh": "技能【召唤法球】数量减少，法球大小增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15302,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1451",
+      "en": "Higher attack desire, and increase the Pufferfish number of [Summon Pufferfish]",
+      "zh": "攻击欲望增加，技能【召唤河豚】数量增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15303,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1452",
+      "en": "Increase the main gun fire rate, and the Elite Catfish Warrior will join the fight when all small guns are destroyed",
+      "zh": "主炮攻击频率增加，小炮全部摧毁时，精英鲶人武士将登场助战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15304,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1453",
+      "en": "Enter [Second Wind] state when clones are defeated, and keep attacking during the duration",
+      "zh": "分身被击杀时进入【延时退场】状态，期间将继续战斗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15305,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1454",
+      "en": "The Fire path generated by the skill [Charge] will explosive",
+      "zh": "释放技能【冲锋】后的火焰路径将产生爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15306,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1455",
+      "en": "Increase the Demon Energy Phases, obtain more abilities.\\nRelease the skill [Demon Energy Unleashing] during each phase transition",
+      "zh": "妖气阶段增加，获得更多能力；\\n每一阶段转换都会释放技能【妖气释放】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15307,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1456",
+      "en": "Release the skill [Demon Energy Unleashing] during each phase transition",
+      "zh": "每一阶段转换都会释放技能【妖气释放】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15308,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1457",
+      "en": "The skill [Sweep Attack] will greatly knock up players now",
+      "zh": "技能【横扫攻击】时会大幅度击飞玩家；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15309,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1458",
+      "en": "Greatly increase the number of summoned bombers while using [Shield Recovery]",
+      "zh": "技能【护盾回复】释放时召唤的硝石勇士数量大幅提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15310,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1459",
+      "en": "The main gun can Fire from behind the water curtain, and Elite Catfish Warrior will join in battle.\\nNew skill: [Salvo Fire]—the main gun and map cannon will fire together",
+      "zh": "主炮可以在水幕后开火，将有精英鲶人武士登场作战；\\n新增技能【火力全开】，主炮与地图炮共同开火进行轰炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15311,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1460",
+      "en": "New skill: [Salvo Fire]—the main gun and map cannon will fire together",
+      "zh": "新增技能【火力全开】，主炮与地图炮共同开火进行轰炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15312,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1461",
+      "en": "New skill: [Sweeping Laser], launch a laser to all players in a row",
+      "zh": "新增技能【扫射激光】，对路径上的玩家释放激光；",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15313,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1462",
+      "en": "The skill [Sweep Attack] will greatly knock up players now.\\nWhen using [Traction], Release [Tracking Laser] to players who have taken DMG",
+      "zh": "技能【横扫攻击】时会大幅度击飞玩家；\\n释放【吸引】技能时对受到伤害的玩家释放【索敌激光】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15314,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1463",
+      "en": "After <color=yellow>completing 1 sence</color>, press \"<sprite name=sck102>\" to spend Soul Essence to revive yourself",
+      "zh": "<color=yellow>完成1个房间</color>后可以按\"<sprite name=sck102>\"消耗精魄复活自己",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15315,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1464",
+      "en": "Auto-revive when defeating a Boss",
+      "zh": "击败首领后将自动复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15316,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1465",
+      "en": "Shoot enemies: cause slow to enemies, and continuous hits will <color=yellow>imprison</color> enemies",
+      "zh": "射击敌人：对敌人造成迟缓效果，连续命中会<color=yellow>禁锢</color>敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15317,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1466",
+      "en": "Click to quickly select a Talisman and activate in-game. After achieving Season Level 30, you can also select other Talismans",
+      "zh": "点击后可对初始令牌进行简单装配，并在游戏内生效。赛季等级30级后，还可更换其他令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15318,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1467",
+      "en": "This Season, we introduced a new gameplay—the Arcane Talisman. Upgrade your Talismans and inlay different Power Gems to unlock their hidden power, also we bring some Seasonal Rewards for our folks.",
+      "zh": "本赛季我们引入了全新的玩法——玄玉敕令。升级令牌，镶嵌各式各样的增幅玉，以激发其内蕴含的强大力量。同时我们还提供了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15319,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1468",
+      "en": "Only available in Nightmare and Reincarnation difficulties. The Talisman Peddler will occur during your adventure, selling various Talismans and Power Gems Also, some Monsters obtain Talisman-exclusive enhancements, making them even tougher",
+      "zh": "仅在噩梦和轮回难度开放。令牌商人将出现在冒险途中，出售各式各样令牌与增幅玉。同时有部分强化怪获得了令牌专属强化，变得更加强大。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15320,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1469",
+      "en": "When using [Traction], Release [Tracking Laser] to players who have taken DMG",
+      "zh": "释放【吸引】技能时对受到伤害的玩家释放【索敌激光】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15321,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1470",
+      "en": "After <color=yellow>completing 1 room</color> you can spend Soul Essence to revive yourself",
+      "zh": "<color=yellow>完成1个房间</color>后可消耗精魄复活自己",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15322,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1471",
+      "en": "New Function unlocked! Click to select a default Talisman in the next game",
+      "zh": "新功能解锁，点击后可选择初始带入战场内的令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15323,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1472",
+      "en": "Cancel Usage",
+      "zh": "取消使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15324,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1473",
+      "en": "Occult Scroll (Reset)",
+      "zh": "可重置秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15325,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1474",
+      "en": "Material",
+      "zh": "素材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15326,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1475",
+      "en": "Quick Fill",
+      "zh": "一键添加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15327,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1476",
+      "en": "Reforge affixes by consuming identical-named Talisman. Higher Talisman quality expands affix choices",
+      "zh": "消耗同名令牌可重铸令牌词条。消耗的令牌品质越高，可选择的词条越丰富",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15328,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1477",
+      "en": "Talisman Vault",
+      "zh": "令牌宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15329,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1478",
+      "en": "Please Select a Talisman to bring into the Talisman Vault",
+      "zh": "请选择令牌带入令牌宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15330,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1479",
+      "en": "Each Talisman can store up to 3 affix sets",
+      "zh": "每个令牌最多存放3组词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15331,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1480",
+      "en": "Affix Set",
+      "zh": "词条组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15332,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1481",
+      "en": "Disable Talisman Visual & Sound Effects",
+      "zh": "屏蔽令牌特效与音效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15333,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1482",
+      "en": "Occult Scroll that can be Reset",
+      "zh": "可以重置的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15334,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1483",
+      "en": "Affix features unlock at Legendary quality",
+      "zh": "达到传说品质后解锁词条功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15335,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1484",
+      "en": "Auto-fill compatible Talisman & Material",
+      "zh": "自动放入合适的令牌与素材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15336,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1485",
+      "en": "Current controller has not performed Calibrate Hotkey Mapping, Some buttons may malfunction.",
+      "zh": "当前手柄未进行映射校准，部分按键可能出现功能异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15337,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1486",
+      "en": "Click to lock affix, excluding it from reforging",
+      "zh": "点击后可锁定词条，不参与重铸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15338,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1487",
+      "en": "You can lock up to 2 affixes",
+      "zh": "最多只能锁定2个词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15339,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1488",
+      "en": "Original Affix",
+      "zh": "原词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15340,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1489",
+      "en": "Select Affix Set Save Slot",
+      "zh": "选择词条组存档位置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15341,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1490",
+      "en": "Do not bring in Affix Set",
+      "zh": "不带入词条组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15342,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1491",
+      "en": "Select Affix Set to bring in",
+      "zh": "选择带入词条组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15343,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1492",
+      "en": "No Affix Set data available, cannot Select",
+      "zh": "暂无词条组数据，不可选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15344,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1493",
+      "en": "No Hero Core",
+      "zh": "无英雄核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15345,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1494",
+      "en": "Select Affix Set to bring out",
+      "zh": "请选择带出词条组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15346,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1495",
+      "en": "New Function Unlock, click to select Talisman Affix to bring into the game",
+      "zh": "新功能解锁，点击后可选择令牌词条带入场内",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15347,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1496",
+      "en": "Available Affixes",
+      "zh": "适配词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15348,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1497",
+      "en": "Cheating",
+      "zh": "作弊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15349,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1498",
+      "en": "Talisman Damage:",
+      "zh": "令牌伤害：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15350,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1499",
+      "en": "The Affix feature is unlocked when a Talisman reaches Legendary quality; the corresponding Affix Set will be lost if the Talisman is discarded",
+      "zh": "达到传说品质后解锁词条功能，丢弃该令牌将失去该词条组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15351,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1500",
+      "en": "slot 1",
+      "zh": "槽位1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15352,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1501",
+      "en": "slot 2",
+      "zh": "槽位2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15353,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1502",
+      "en": "slot 3",
+      "zh": "槽位3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15354,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1503",
+      "en": "slot 4",
+      "zh": "槽位4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15355,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1504",
+      "en": "slot 5",
+      "zh": "槽位5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15356,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1505",
+      "en": "slot 6",
+      "zh": "槽位6",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15357,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1506",
+      "en": "Fortune Card",
+      "zh": "改运灵宝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15358,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1507",
+      "en": "Dice Select",
+      "zh": "骰子装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15359,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1508",
+      "en": "Dice List",
+      "zh": "骰子列表",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15360,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1509",
+      "en": "Equippable :",
+      "zh": "可装配数量：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15361,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1510",
+      "en": "Combo",
+      "zh": "连击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15362,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1511",
+      "en": "Absorb",
+      "zh": "抓取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15363,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1512",
+      "en": "Equip After Purchase",
+      "zh": "购买后装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15364,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1513",
+      "en": "Cang Jue",
+      "zh": "苍玦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15365,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1514",
+      "en": "Yoyo",
+      "zh": "呦呦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15366,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1515",
+      "en": "Viper Sight",
+      "zh": "王蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15367,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1516",
+      "en": "Armillary Sash",
+      "zh": "缚妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15368,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1517",
+      "en": "Drift Shard",
+      "zh": "碎珏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15369,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1518",
+      "en": "Jackpot",
+      "zh": "天机铳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15370,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1519",
+      "en": "Fortune's Roll",
+      "zh": "鸿运当骰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15371,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1520",
+      "en": "Season 6 Has Begun",
+      "zh": "第六赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15372,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1521",
+      "en": "In this Season, we introduce a brand new gameplay: Fortune's Roll. Acquire diverse Dice, roll for the best outcomes, and equip them to harness their immense power. Seasonal rewards await you to acquire as well.",
+      "zh": "本赛季我们引入了全新的玩法――鸿运当骰。获取骰子、投掷点数，装配各式各样的骰子，以获得其内蕴含的强大力量。同时我们还提供了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15373,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1522",
+      "en": "Available only in Nightmare and Reincarnation Difficulty. Fortune Merchant will appear during the adventure, selling a variety of Dice. Some Enhanced Monsters have also obtained Dice blessings, making them even stronger.",
+      "zh": "仅在噩梦和轮回难度开放。鸿运商人将出现在冒险途中，出售各式各样的骰子。同时有部分强化怪获得了骰子专属强化，变得更加强大。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15374,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1523",
+      "en": "Season 6: Fortune's Roll. Each Season features its own unique Gameplay, and will be temporarily unavailable to players once the Season ends.",
+      "zh": "第六赛季——鸿运当骰。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15375,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1524",
+      "en": "Fortune cycles, great luck descends. Within the unseen, Dice containing unique powers of the world are born and scattered throughout perilous realms. It is said that those who obtain the dice can use their luck to turn danger into safety, change fate, and even accomplish the impossible. Heroes set out in search of these opportunities. Meanwhile, Monsters blessed by dice luck have become even more difficult to handle...",
+      "zh": "骰运流转，鸿福天降。冥冥之中，蕴含有不同天地造化的骰子应运而生，散落于险境之内。传闻得骰者，可借其气运化险为夷、扭转乾坤，甚至做到超乎常理之事。少侠们为求此机缘，踏上了寻骰之路。而那些受骰运加持的怪物，也变得更加难以应对...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15376,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1525",
+      "en": "During your adventure, you can obtain various enhanced Dice. By combining them, you gain unique and diverse abilities. At the same time, players must challenge enemies enhanced by Dice.",
+      "zh": "冒险途中可获得各类不同的增益骰子，通过它们的组合搭配获得特色且各异的能力。与此同时，玩家需要挑战被骰子强化过的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15377,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1526",
+      "en": "· Dice",
+      "zh": "· 骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15378,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1527",
+      "en": "Different Dice provide various buffs. Equip to receive the buffs. When you obtain a Dice, its number is unknown and must be determined by rolling. The higher the roll, the stronger the buff. To get higher-value Dice, you can use various Fortune Card to influence the roll. You have three Dice slots at first. Each time you defeat a Boss, you can Unlock a new Dice slot.",
+      "zh": "不同的骰子有着各异的增益效果，在装配之后即可获得增益。骰子在获得时点数未知，需投掷以固定点数。所骰点数越高，对应增益效果越强。为了得到更高点数的骰子，可以使用各种改运灵宝来干预投掷。初始时拥有三个骰子装配槽位，每击败一个首领，可解锁一个新的骰子槽位。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15379,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1528",
+      "en": "Dice Gallery",
+      "zh": "骰子图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15380,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1529",
+      "en": "· Fortune Card",
+      "zh": "· 改运灵宝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15381,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1530",
+      "en": "When applied to Dice, Fortune Card affects roll outcomes and grants other mysterious effects",
+      "zh": "作用于骰子的改运灵宝，具有影响投掷点数的作用和其他神秘效果。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15382,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1531",
+      "en": "· Fortune Merchant",
+      "zh": "· 鸿运商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15383,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1532",
+      "en": "The new NPC Fortune Merchant will help out in Battle during the Season. It offer all kinds of Dice to assistance players in leveling up quickly. check the in-game Expedition for more details",
+      "zh": "全新NPC——鸿运商人将在赛季期间助力战斗。它会提供各式各样的骰子，帮助玩家快速成长，具体效果请在局内探索。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15384,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1533",
+      "en": "· Season Room Challenge",
+      "zh": "· 赛季房间挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15385,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1534",
+      "en": "Occasionally, when entering a new room, you may encounter a Season Room Challenge where all Monsters are empowered by Special Dice effects. Handle with care.",
+      "zh": "进入新房间时偶尔会遇到赛季房间挑战，其中的敌人均受到特殊骰子效果加持，务必小心应对。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15386,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1535",
+      "en": "Leaf Spirit",
+      "zh": "木灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15387,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1536",
+      "en": "Physical entity, Auto locks onto nearby enemies and fires projectiles that deal Corrosion DMG. Leaf Spirit inherits DMG Bonus from Yoyo's skill and disappears when HP reaches 0",
+      "zh": "具有实体，自动锁定周围敌人并发射可造成腐蚀伤害的弹道。木灵会继承呦呦的技能伤害加成，并在生命值降至0时消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15388,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1537",
+      "en": "Lose 10 HP per second while Leaf Spirit is present",
+      "zh": "植物在场时每秒减少10点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15389,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1538",
+      "en": "+60 Attack Power per Ascension Level",
+      "zh": "每提升1级觉醒等级，攻击力增加60点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15390,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1539",
+      "en": "Attack Range",
+      "zh": "攻击范围",
+      "wrapFont": true
+    }
+  ]
+}

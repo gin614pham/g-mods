@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p03",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 7443,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1018",
+      "en": "Complete the game 3 times with one type of mechanism",
+      "zh": "使用一种秘器通关3次游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7444,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1019",
+      "en": "Collect all-new occult scrolls",
+      "zh": "累计拾取全部新增秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7445,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1020",
+      "en": "Have 5 exclusive inscriptions on both weapons in backpack in a run",
+      "zh": "单局游戏中，主副武器共拥有5条专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7446,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1021",
+      "en": "Enhance weapons 60 times at the craftsman in a run",
+      "zh": "单局游戏内，在工匠处强化超过60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7447,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1022",
+      "en": "Refresh golden goblet 5 times",
+      "zh": "累计刷新金爵5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7448,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1023",
+      "en": "Acquire 100 enhanced occult scrolls",
+      "zh": "累计获得100个强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7449,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1024",
+      "en": "Destroy 20 occult scrolls",
+      "zh": "累计销毁20个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7450,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1025",
+      "en": "Earn 100000 copper in a single game",
+      "zh": "单局游戏中，累计获得100000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7451,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1026",
+      "en": "Carry at least 20 occult scrolls which cannot be discarded when completing a run",
+      "zh": "通关时，背包内有20个或以上不可丢弃的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7452,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1027",
+      "en": "Destroy Dimension Portal 50 times",
+      "zh": "累计摧毁50次通幽石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7453,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1028",
+      "en": "Slide 600 meters on ice ground in Hyperborean Jokul",
+      "zh": "终北雪山中，在冰面上滑行600米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7454,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1029",
+      "en": "Complete a run with less than 300 trap DMG in Reincarnation level",
+      "zh": "轮回难度下，受到的陷阱伤害不超过300的情况下通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7455,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1030",
+      "en": "Defeat 1000 enemies with weapons that have weapon skills",
+      "zh": "使用具有武器技能的武器累计击败1000名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7456,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1031",
+      "en": "Defeat 100 enemies with Lightning Blast, Revealer, Rainbow Arch, and Dragonchaser",
+      "zh": "使用电鸣丸、示缺、穹虹、玉追龙累计击败100名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7457,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1032",
+      "en": "Carry no less than 75 occult scrolls in a run",
+      "zh": "单局游戏内，携带不少于75个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7458,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1033",
+      "en": "Use all types of weapon to complete a run each",
+      "zh": "使用各类武器通关一次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7459,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1034",
+      "en": "Used five different heroes and completed a run with each of them.",
+      "zh": "使用5个不同英雄通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7460,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1035",
+      "en": "Dealt a total of 20,000,000,000 DMG",
+      "zh": "累计造成200亿伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7461,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1036",
+      "en": "Cause Burning, Decay and Shock 500 times each",
+      "zh": "分别造成燃烧、腐化、电击异常各500次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7462,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1037|seasontask_desc_4004_1028",
+      "en": "Carry 2 hero-exclusive spiritual blessings in a run",
+      "zh": "单局游戏内，携带2个英雄专属灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7463,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1038",
+      "en": "Carry at least 10 cursed scrolls in a run",
+      "zh": "单局游戏内，至少携带10个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7464,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1039",
+      "en": "Broke 50 jars",
+      "zh": "累计击碎50个罐子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7465,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1040|seasontask_3_desc_1008",
+      "en": "Spent 2,000 Soul Essence",
+      "zh": "累计消耗2000个精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7466,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1041",
+      "en": "Refresh items at the peddler 10 times",
+      "zh": "累计在行脚商处刷新10次商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7467,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1042|seasontask_3_desc_1034",
+      "en": "Reforge weapons at the craftsman 20 times",
+      "zh": "累计在工匠处重铸20次武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7468,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1043|seasontask_desc_4004_1018",
+      "en": "Defeated 60 Elites",
+      "zh": "累计击败60个精英怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7469,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1044",
+      "en": "Recycled 600 weapons",
+      "zh": "累计回收600把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7470,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1045|seasontask_desc_4004_1042",
+      "en": "Have a HP cap of no less than 500 when completing a run",
+      "zh": "游戏通关时，生命上限不少于500",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7471,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1046",
+      "en": "Complete a run with a \"Bird\" hero",
+      "zh": "使用【鸟】类英雄通关一局游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7472,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1047",
+      "en": "Open 200 reward crystals",
+      "zh": "累计打开200个奖励水晶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7473,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1048",
+      "en": "Break the treasure room rift 5 times",
+      "zh": "累计打破5次藏宝室裂隙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7474,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1049",
+      "en": "Defeat Dragon Qian 3 times",
+      "zh": "累计击败3次钱龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7475,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1050",
+      "en": "Defeat 2000 enemies within 10m",
+      "zh": "累计击败自身10米范围内的敌人2000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7486,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15084",
+      "en": "30% chance to obtain a non-cursed occult scroll upon completing a stage. 5% chance to obtain a cursed occult scroll upon picking up any occult scroll (including cursed ones)",
+      "zh": "关卡完成时,有30%几率获得1个非诅咒秘卷。拾取任意秘卷时（包括诅咒秘卷），有5%几率获得1个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7487,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15085",
+      "en": "+50% DMG to enemies within 10m",
+      "zh": "对自身周围10米范围内的敌人造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7488,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15086|seasonsuit_intro_15086|seasonsuit_desc_15086_1",
+      "en": "+15% weapon DMG, +0.3x CritX, +6% Lucky Shot chance for each extra ammo consumed",
+      "zh": "武器射击时每额外扣除1发子弹，当次武器伤害增加15%，暴击倍率+0.3x，幸运一击几率增加6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7489,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15087",
+      "en": "+1% weapon DMG for that magazine (up to 100%) for each 1% ammo reloaded",
+      "zh": "换弹时弹夹每装填1%的弹药，此弹夹的武器伤害增加1%，最多增加100%，换弹后重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7490,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15088",
+      "en": "When enemy or trap DMG breaks shield/armor, immune to DMG for 1s (CD: 5s)",
+      "zh": "敌人或陷阱伤害造成护盾/护甲破碎时，免疫伤害1秒（冷却时间5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7491,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15089",
+      "en": "+1% all DMG for every 5 shield/armor",
+      "zh": "每拥有5点护盾/护甲值，所有伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7783,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15096|seasonsuit_intro_15096|seasonsuit_desc_15096_1",
+      "en": "+60% Base Ink-DMG",
+      "zh": "浊墨的基础伤害+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7784,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15097|seasonsuit_intro_15097|seasonsuit_desc_15097_1",
+      "en": "+30% Lucky Shot chance, this bonus will be increased to 60% when dealing damage with weapon skills",
+      "zh": "幸运一击几率+30%，武器技能造成伤害时几率加成变为60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7785,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15098|seasonsuit_intro_15098|seasonsuit_desc_15098_1",
+      "en": "+45% Base DMG of Drawing Come True. Restore 5 shield points when casting Drawing Come True",
+      "zh": "挥墨成卷的基础伤害+45%。释放挥墨成卷时，护盾值回复5点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7786,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15099|seasonsuit_intro_15099|seasonsuit_desc_15099_1",
+      "en": "The stack cap of spiritual blessing [Rebirth from Brush] is increased to 36, \"Ink Point\" gained by cost stack is increased to 30",
+      "zh": "灵佑【染墨新生】层数上限提升至36，消耗层数获得的“墨韵”提升至30",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7787,
+      "section": "NormalText",
+      "rawKey": "suit_item_15099_2|seasonsuit_item_15099_2",
+      "en": "Continuous Design (Ⅲ)",
+      "zh": "珠连墨续（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7788,
+      "section": "NormalText",
+      "rawKey": "suit_item_15100_2|seasonsuit_item_15100_2",
+      "en": "Geometry Art (Ⅲ)",
+      "zh": "远绘近染（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7789,
+      "section": "NormalText",
+      "rawKey": "suit_name_15096|seasonsuit_name_15096",
+      "en": "Heavy Colors",
+      "zh": "浓墨重彩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7790,
+      "section": "NormalText",
+      "rawKey": "suit_name_15097|seasonsuit_name_15097",
+      "en": "Ink Blade",
+      "zh": "墨中藏锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7791,
+      "section": "NormalText",
+      "rawKey": "suit_name_15098|seasonsuit_name_15098",
+      "en": "Splash Ink",
+      "zh": "泼墨成趣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7792,
+      "section": "NormalText",
+      "rawKey": "suit_name_15099|seasonsuit_name_15099",
+      "en": "Marvelous Brushwork",
+      "zh": "染墨生辉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7793,
+      "section": "NormalText",
+      "rawKey": "suit_name_15100|seasonsuit_name_15100",
+      "en": "Master of Ink and Wash",
+      "zh": "匠心融墨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7824,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1001|seasontask_desc_4004_1001|seasontask_desc_4005_1001|seasontask_desc_4006_1001|seasontask_desc_4007_1001|seasontask_desc_4008_1001|seasontask_desc_4009_1001",
+      "en": "Defeat 20 enemies with Hero Skills in total",
+      "zh": "累计使用英雄技能击败20名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7825,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1002",
+      "en": "Pick up 5 buns",
+      "zh": "累计拾取5个包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7826,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1003",
+      "en": "Enhanced weapons 25 times",
+      "zh": "累计强化武器25次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7827,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1004|seasontask_desc_4004_1004|seasontask_desc_4005_1004|seasontask_desc_4006_1004|seasontask_desc_4007_1004|seasontask_desc_4008_1004|seasontask_desc_4009_1004",
+      "en": "Obtain 20 Occult Scrolls in total",
+      "zh": "累计获取20个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7828,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1005",
+      "en": "Defeated 2 bosses",
+      "zh": "累计击败2个首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7829,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1006",
+      "en": "Defeat 5 enemies within 3s 10 times",
+      "zh": "累计10次在3秒内击败5个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7830,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1007",
+      "en": "Buy 10 occult scrolls from Peddler",
+      "zh": "累计在行脚商处购买10个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7831,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1009",
+      "en": "Get 3 Level 3 Ascensions in a run",
+      "zh": "单局游戏中，获得3个3级觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7832,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1010",
+      "en": "Buy out all items from Peddler twice in a run",
+      "zh": "单局游戏中，累计2次买光行脚商的所有商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7833,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1011",
+      "en": "Have a demon spirit and fight together when finishing the game.",
+      "zh": "通关游戏时，有妖灵出战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7834,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1012",
+      "en": "Successfully subdue 15 demonized enemies",
+      "zh": "累计15次成功降伏妖化怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7835,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1013",
+      "en": "Activate the Vault 10 times",
+      "zh": "累计10次打破藏宝室裂隙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7836,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1014",
+      "en": "Execute 2 bosses in a run",
+      "zh": "单局游戏内，终结或直接击败2名首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7837,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1015",
+      "en": "DMG of the demon spirit dealt exceeds 80% total DMG when completing a run",
+      "zh": "通关游戏时，妖灵造成的伤害大于总伤害的80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7838,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1016",
+      "en": "DMG resistance exceeds 80% in a run",
+      "zh": "单局游戏内，伤害抗性超过80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7839,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1017",
+      "en": "Use 2 different types of demon spirits to fuse 6 times in a run (Manul Fusion)",
+      "zh": "单局游戏内，累计6次使用2个不同类型的妖灵进行聚灵（非一键聚灵）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7840,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1018",
+      "en": "Open 60 demonic crystals",
+      "zh": "累计打开60个掉落水晶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7841,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1019",
+      "en": "Complete a run in Reincarnation difficulty without spending more than 3000 copper",
+      "zh": "轮回难度下，消耗铜币不超过3000的情况下通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7842,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1020",
+      "en": "Recycled 300 weapons",
+      "zh": "累计回收300把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7843,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1021",
+      "en": "Slide 500m using ziplines.",
+      "zh": "累计使用滑索滑行500米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7844,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1022",
+      "en": "Refresh items at the peddler 20 times",
+      "zh": "累计在行脚商处刷新20次商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7845,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1023",
+      "en": "Complete a run with 20 legendary occult scrolls",
+      "zh": "游戏通关时，携带20个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7846,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1024",
+      "en": "Subdue the demonized enemy within 6s after it appears in a run",
+      "zh": "单局游戏内，妖化怪出现后6秒内将其降伏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7847,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1025",
+      "en": "Accumulate 30 targeted hatches of rare demon spirit eggs",
+      "zh": "累计通过稀有妖灵蛋定向孵化妖灵30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7848,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1026",
+      "en": "Defeat 100 enemies with a rifle",
+      "zh": "累计使用步枪击败100个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7849,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1027",
+      "en": "Defeat 15 enemies using hero skill once",
+      "zh": "单局游戏内，使用英雄技能一次性击败15个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7850,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1028",
+      "en": "Activate 12 affixes of the demon spirit",
+      "zh": "累计唤醒12条妖灵词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7851,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1029",
+      "en": "Acquire 40 enhanced occult scrolls",
+      "zh": "累计获得40个强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7852,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1030",
+      "en": "Complete a run in Reincarnation difficulty by selecting only [Mysterious Jokul] in Bizzare Dream",
+      "zh": "轮回难度下，怪奇梦境仅选择【诡谲雪山】并通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7853,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1031",
+      "en": "Sell 50 demon spirits to the demon spirit merchant",
+      "zh": "累计在妖灵商人处出售50次妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7854,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1032",
+      "en": "Complete a run in Reincarnation difficulty without upgrading weapons at the craftsman",
+      "zh": "轮回难度下，不在工匠处强化武器并通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7855,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1033",
+      "en": "Have at least 4 legendary affixes on the demon spirit when completing a run",
+      "zh": "通关游戏时，出战妖灵的传说词条不少于4条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7856,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1035",
+      "en": "Choose to keep the fused demon spirit 12 times in a run (Manul Fusion)",
+      "zh": "单局游戏内，保留聚灵后的新妖灵12次（非一键聚灵）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7857,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1036",
+      "en": "Enter Beiting Remnant 5 times",
+      "zh": "累计进入北庭遗迹5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7858,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1037",
+      "en": "Collect 100 weapons with exclusive inscription",
+      "zh": "累计回收100把拥有专属铭刻的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7859,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1038",
+      "en": "Reserve 10 demon spirits",
+      "zh": "累计将10个妖灵带出场外",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7860,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1039",
+      "en": "Accumulate 500 Lethal or direct defeats of enemies",
+      "zh": "累计终结或直接击败500名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7861,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1040",
+      "en": "Buy demon spirit 60 times from the demon spirit merchant",
+      "zh": "累计在妖灵商人处购买60次妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7862,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1041",
+      "en": "Fuse demon spirits 60 times (Manul Fusion)",
+      "zh": "累计聚灵60次（非一键聚灵）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7863,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1042|seasontask_desc_4004_1030",
+      "en": "Open 40 Peculiar chests with 3 options in the Vault",
+      "zh": "累计在藏宝室打开40次拥有3个选项的神秘宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7864,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1043",
+      "en": "Defeat 20 elites in the Vault",
+      "zh": "累计在藏宝室击败20次精英怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7865,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1044",
+      "en": "Defeat 1000 insect-type enemies",
+      "zh": "累计击败1000个昆虫类敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7866,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1046",
+      "en": "Kill 1,000 enemies at a distance of 10 meter or more.",
+      "zh": "累计击败1000个10米范围外的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7867,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1047",
+      "en": "Refresh golden goblet 20 times",
+      "zh": "累计刷新金爵20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7868,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1048",
+      "en": "Deal 10 billion DMG to bosses",
+      "zh": "累计对首领造成100亿伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7869,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1049",
+      "en": "Revived teammates 60 times",
+      "zh": "累计救助队友60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7870,
+      "section": "NormalText",
+      "rawKey": "seasontask_3_desc_1050|seasontask_desc_4004_1040",
+      "en": "Experience a run of past seasons",
+      "zh": "体验一局过往赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7917,
+      "section": "NormalText",
+      "rawKey": "suit_name_15085|seasonsuit_name_15163",
+      "en": "Melee Talent",
+      "zh": "短兵相接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7918,
+      "section": "NormalText",
+      "rawKey": "suit_name_15086|seasonsuit_name_15086",
+      "en": "Ultimate Ammo",
+      "zh": "全能弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7919,
+      "section": "NormalText",
+      "rawKey": "suit_name_15087",
+      "en": "Efficient Reload",
+      "zh": "高效装填",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7920,
+      "section": "NormalText",
+      "rawKey": "suit_name_15088",
+      "en": "Final Care",
+      "zh": "破碎保护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7921,
+      "section": "NormalText",
+      "rawKey": "suit_name_15089",
+      "en": "Energized Defence",
+      "zh": "盈能护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7970,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15078|seasonsuit_intro_15078|seasonsuit_desc_15078_1",
+      "en": "+1 extra targets of [Ultimate Execution]",
+      "zh": "【霜赐解脱】额外选中目标的上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7971,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15079|seasonsuit_intro_15079|seasonsuit_desc_15079_1",
+      "en": "The trigger rate, DMG, and explosion range reduction of [Cold Afterwind] decreased from 50% to 33%",
+      "zh": "【冰破残响】的触发概率、伤害和爆炸范围的递减幅度从50%降低至33%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7972,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15080|seasonsuit_intro_15080|seasonsuit_desc_15080_1",
+      "en": "+50% Weak Spot Chain DMG of [Full of Flaws]",
+      "zh": "【雪上加霜】的破绽连锁伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7973,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15081|seasonsuit_intro_15081|seasonsuit_desc_15081_1",
+      "en": "+1% initial value of [Lethal Line] each time an enemy is hit by Frost Burial DMG, up to 100%",
+      "zh": "敌人每次受到霜葬伤害时，【终结线】的初始位置提高1%，上限为100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7974,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15082|seasonsuit_intro_15082|seasonsuit_desc_15082_1",
+      "en": "+2m Explosion Range of Frozen Grenades",
+      "zh": "霜冻手雷的爆炸范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7975,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15083|seasonsuit_intro_15083|seasonsuit_desc_15083_1",
+      "en": "+4% lucky shot chance each hit on \"Weak Spots\" for 3s, up to 80%",
+      "zh": "每次命中“破绽”幸运一击几率增加4%，持续3秒，最多增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7976,
+      "section": "NormalText",
+      "rawKey": "suit_item_15078_3|seasonsuit_item_15078_3",
+      "en": "Winter is Coming",
+      "zh": "凛冬降至",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7977,
+      "section": "NormalText",
+      "rawKey": "suit_name_15078|seasonsuit_name_15078",
+      "en": "Frost Blessing",
+      "zh": "极寒霜赐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7978,
+      "section": "NormalText",
+      "rawKey": "suit_name_15079|seasonsuit_name_15079",
+      "en": "Frost Blast",
+      "zh": "极寒爆破",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7979,
+      "section": "NormalText",
+      "rawKey": "suit_name_15080|seasonsuit_name_15080",
+      "en": "Sweet Spot",
+      "zh": "刺骨射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7980,
+      "section": "NormalText",
+      "rawKey": "suit_name_15081|seasonsuit_name_15081",
+      "en": "Extreme Chill",
+      "zh": "寒气超度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7981,
+      "section": "NormalText",
+      "rawKey": "suit_name_15082|seasonsuit_name_15082",
+      "en": "Giant Frozen",
+      "zh": "巨型霜冻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7982,
+      "section": "NormalText",
+      "rawKey": "suit_name_15083|state_name_32980|seasonsuit_name_15083",
+      "en": "Lucky Practice",
+      "zh": "得心应手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8034,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1003",
+      "en": "Encounter demonized enemies during your adventure. Defeat and subdue them to obtain spirit eggs. Hatch to get demon spirits that follow the player",
+      "zh": "冒险途中会遇到特殊的妖化敌人。击败并降伏后可掉落妖灵蛋，孵化可获得追随玩家的妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8035,
+      "section": "NormalText",
+      "rawKey": "suit_item_15078_2|seasonsuit_item_15078_2",
+      "en": "Sudden Frost (Ⅲ)",
+      "zh": "骤降霜威（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8036,
+      "section": "NormalText",
+      "rawKey": "suit_item_15079_2|seasonsuit_item_15079_2",
+      "en": "Glacial Sky (Ⅲ)",
+      "zh": "霜华满天（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8037,
+      "section": "NormalText",
+      "rawKey": "suit_item_15080_2|seasonsuit_item_15080_2",
+      "en": "Frosty Gaze (Ⅲ)",
+      "zh": "寒眸洞烛（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8040,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1001",
+      "en": "+200 copper coins after subjugating a demonized monster",
+      "zh": "降伏妖化怪后，获得200铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8041,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1002",
+      "en": "Defeat the boss to drop 1 demon spirit egg",
+      "zh": "击败首领后，掉落1个妖灵蛋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8042,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1003",
+      "en": "Activate the Spirit Gathering feature",
+      "zh": "开启聚灵功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8043,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1004",
+      "en": "Activate the spirit storage and spirit awakening",
+      "zh": "开启妖灵仓库与妖力唤醒功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8044,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1005",
+      "en": "Goods from spirit merchants can be refreshed once",
+      "zh": "妖灵商人的商品可刷新1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8045,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1007",
+      "en": "All Spirit Fusion results can be refreshed once",
+      "zh": "可刷新1次所有的聚灵结果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8046,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1008",
+      "en": "+2 refresh count for spirit merchants' goods",
+      "zh": "妖灵商人的商品刷新次数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8047,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1009",
+      "en": "At the start of the adventure, receive 1 common spirit egg and 1 rare spirit egg",
+      "zh": "冒险启程时，获得1个普通妖灵蛋和1个稀有妖灵蛋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8048,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1010",
+      "en": "Spiritual Remnant may have Seasonal Spiritual Blessings on sale",
+      "zh": "解锁第三赛季专属灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8216,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50521",
+      "en": "When demon spirit's HP drops to 1 or below, HP remains at 1 for 8s, +200% total DMG, +50% movement speed, -50% attack interval. Duration resets with each enemy defeated",
+      "zh": "妖灵生命值降至1及以下时，8秒内生命值维持在1点，最终伤害+200%，移动速度+50%，攻击间隔-50%，计时结束后倒地。期间每参与击败1个敌人，持续时间重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8217,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50531",
+      "en": "After player uses main skill, Demon Spirit immediately casts one of its spells, with +50% final damage for that spell (1 second cooldown)",
+      "zh": "玩家使用主要技能后，妖灵立即释放一个自身拥有的法术，且该次法术的最终伤害提高50%（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8218,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50532",
+      "en": "For each spell cast by Demon Spirit, player's next main skill's final damage +50%, up to 10 stacks, resets after using main skill",
+      "zh": "妖灵每释放1次法术，玩家下一次主要技能造成的最终伤害提高50%，最多10层，使用主要技能后层数清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8219,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50533",
+      "en": "-50% Max HP of demon spirit . Hero will gain one temporary main skill use (non-stackable) for every 15 spells cast by demon spirit",
+      "zh": "妖灵生命上限-50%。妖灵每使用15次法术，玩家获得一次临时的主要技能使用次数（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8220,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50534",
+      "en": "Spell: Instantly restores 20% main skill cooldown",
+      "zh": "法术：立即返还20%主要技能冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8221,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50535",
+      "en": "Spell: Demon Spirit and player recover 50% HP simultaneously. +75% player skill damage for 5 seconds",
+      "zh": "法术：妖灵与玩家同时回复50%生命值。玩家技能伤害+75%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8222,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50536",
+      "en": "Spell: Randomly cast one of spells it owns (excluding itself)",
+      "zh": "法术：随机释放1个自身拥有的法术（不会释放自身）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8223,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50537",
+      "en": "Spell: Release a piercing blade, deal 150% attack power DMG to enemies in its path",
+      "zh": "法术：释放1道穿透的剑刃，对路径上的敌人造成150%攻击力的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8224,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50538",
+      "en": "Spell: Release a random elemental orb, deal 200% attack power elemental DMG",
+      "zh": "法术：释放1颗随机元素球，造成200%攻击力元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8225,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50541",
+      "en": "Each time player's secondary skill deals DMG,+15% Hero DMG, +15% demon spirit total DMG , last for 6s, up to 180%",
+      "zh": "玩家的次要技能每造成一次伤害，玩家伤害增加15%，妖灵最终伤害提高15%，持续6秒，最多至180%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8226,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50542",
+      "en": "Cast secondary skill to the first enemy hit when Demon Spirit attacking (CD:1s)",
+      "zh": "妖灵每次攻击时，对命中的第1个敌人造成1次次要技能效果（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8227,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50543",
+      "en": "For each attack by Demon Spirit , +10% skill DMG of players for 10s",
+      "zh": "妖灵每攻击1次，玩家技能伤害+10%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8228,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50544",
+      "en": "-3% Demon Spirit's attack interval for each secondary skill capacity, up to -45%",
+      "zh": "玩家每有1次次要技能储存上限，妖灵的攻击间隔-3%，最多-45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8229,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50545",
+      "en": "Demon spirit gain 1 stack for each enemy defeated. For each stack, +15% Demon Spirit DMG, -4% attack interval for 10s, up to 10 stacks",
+      "zh": "妖灵每次参与击败敌人获得1层状态。每层状态使妖灵伤害+15%，攻击间隔-4%，持续10秒，最多10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8230,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50546",
+      "en": "Spell: Restore 5 secondary skill uses. For each excess use, +20% Hero skill DMG , up to +100%, last for 5s",
+      "zh": "法术：回复5次次要技能使用次数。每溢出1次使用次数，玩家技能伤害+20%，最多+100%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8231,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50547",
+      "en": "+2 secondary skill capacity for each affix",
+      "zh": "妖灵每拥有1条词条，玩家的次要技能储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8232,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50548",
+      "en": "Demon spirit's attacks can instantly defeat enemies with less than 10% total HP",
+      "zh": "妖灵的攻击可直接击败生命总值低于10%的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8233,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50551",
+      "en": "DMG type of main weapon converts to fire DMG, +50% elemental DMG",
+      "zh": "主武器的伤害类型转化为火焰伤害，且玩家的元素伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8234,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50552",
+      "en": "DMG type of main weapon converts to corrosion DMG, +50% elemental DMG",
+      "zh": "主武器的伤害类型转化为腐蚀伤害，且玩家的元素伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8235,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50553",
+      "en": "DMG type of main weapon converts to lightning DMG, +50% elemental DMG",
+      "zh": "主武器的伤害类型转化为雷电伤害，且玩家的元素伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8236,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50555",
+      "en": "+150% Max HP of Demon Spirit",
+      "zh": "妖灵生命上限+150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8237,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50559",
+      "en": "+25% Demon Spirit DMG, -20% spell interval for each spell",
+      "zh": "每拥有一个法术，妖灵最终伤害+25%，法术间隔-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8238,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50561",
+      "en": "-30% attack interval of Demon Spirit",
+      "zh": "妖灵攻击间隔-30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8239,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50564",
+      "en": "+1% total DMG for Demon Spirit per 20 max HP it has",
+      "zh": "妖灵每拥有20点生命上限，妖灵的最终伤害提高1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8240,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50565",
+      "en": "+1% total DMG of Demon Spirit per 100 copper",
+      "zh": "每拥有100铜币，妖灵的最终伤害提高1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8241,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50566",
+      "en": "Demon Spirit cast a spell it possesses upon defeating an enemy (CD: 1s)",
+      "zh": "妖灵参与击败敌人后，立即释放一个自身拥有的法术（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8242,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50568",
+      "en": "+5% base attack power of Demon Spirit per weapon level, up to 100%",
+      "zh": "主武器每有1级，妖灵的基础攻击力增加5%，最多100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8243,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50571",
+      "en": "Spell (Dark-faced Bandit): Charge, dealing 300% attack power DMG to enemies in path",
+      "zh": "法术（黑面流寇）：冲撞，对路径上的敌人造成300%攻击力的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8244,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50572",
+      "en": "Spell (Rogue Arsonist): Continuously spray flames forward, deal 750% attack DMG in 3s",
+      "zh": "法术（流寇纵火者）：持续朝前方大范围喷射火焰，3秒内造成750%攻击力的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8245,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50573",
+      "en": "Spell (Spider Hunter): Charge, dealing 300% attack power DMG to enemies in its path",
+      "zh": "法术（蜘蛛猎手）：冲撞，对路径上的敌人造成300%攻击力的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8246,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50574",
+      "en": "Spell (White Shark): Throw a hook, pull enemies in and deal 300% attack power DMG",
+      "zh": "法术（白鲛）：甩出钩子，将敌人钩至身边并造成300%攻击力的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8247,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50575",
+      "en": "Spell (Kappa): Float mid-air, quickly release 4 random elemental orbs, each dealing 200% attack power elemental DMG",
+      "zh": "法术（河童）：悬浮至半空，快速释放4颗随机元素球，每颗元素球造成200%攻击力的元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8248,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50576",
+      "en": "Spell (Nihilation Monk): Teleport near enemies, deal 200% attack power DMG per second to nearby enemies and restore HP for 5s",
+      "zh": "法术（虚无僧）：瞬移至敌人附近，对周围敌人每秒造成200%攻击力的伤害并回复自身生命值，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8249,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50608",
+      "en": "Each shot by the player consumes 2% of Demon Spirit's HP, +5% weapon damage for 5 seconds",
+      "zh": "玩家每次射击会扣除妖灵2%的生命值，武器伤害+5%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8250,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50609",
+      "en": "For each 1% HP lost by Demon Spirit, player's critical hit chance +1%",
+      "zh": "妖灵生命值每降低1%，玩家的幸运一击几率+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8251,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50610",
+      "en": "For each hit taken by Demon Spirit, player's weapon damage +2.5%, up to +150%, resets when Demon Spirit is downed",
+      "zh": "妖灵每受到一次伤害，玩家的武器伤害+2.5%，最多+150%，妖灵倒地时清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8252,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50611",
+      "en": "Spell: Consume 50% current HP, teleport near target, +100% damage on next attack",
+      "zh": "法术：消耗50%当前生命值，瞬移至目标附近，下次攻击的伤害+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8253,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50612",
+      "en": "Spell: +50% self damage, +30% movement speed, but consumes 5% HP per 0.5 second, lasts 10 seconds",
+      "zh": "法术：自身伤害+50%，移动速度+30%，但每0.5秒消耗5%生命值，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8254,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50613",
+      "en": "For every 125 HP lost by Demon Spirit, player's weapon level +1, lasts 4 seconds",
+      "zh": "妖灵每损失125点生命值，玩家的武器等级+1，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8255,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50614",
+      "en": "After Demon Spirit revives, +100% damage for both Demon Spirit and player, +30% movement speed, lasts 5 seconds",
+      "zh": "妖灵被召唤或复活时，妖灵和玩家伤害+100%，移动速度+30%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8256,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50615",
+      "en": "-10% next revival time for Demon Spirit per 5 ammo consumed, up to -90%",
+      "zh": "每消耗5发弹药，妖灵下一次复活时间-10%，最多-90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8257,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50616",
+      "en": "Demon Spirit won't be aggro and cannot be hit by enemies",
+      "zh": "妖灵不会受到敌人攻击，也不会被敌人的攻击命中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8258,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50617",
+      "en": "+150% DMG when Player and demon spirit attack enemies within 8m",
+      "zh": "玩家和妖灵攻击自身8米范围内的敌人时，伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8259,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50618",
+      "en": "Enemies damaged by the player or Demon Spirit receive a mark for 3s, +50% DMG taken during the period",
+      "zh": "被玩家或妖灵伤害的敌人会获得持续3秒的标记，标记期间受到的伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8260,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50620",
+      "en": "After Dash,+20% player's next damage dealt",
+      "zh": "玩家使用冲刺技能后，玩家下一次射击或英雄技能造成的最终伤害+20%（最多叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8261,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50621",
+      "en": "Spell: Teleport near the target enemy, deal 100% attack power DMG to nearby enemies",
+      "zh": "法术：瞬移至目标敌人附近，对周围造成100%攻击力的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8262,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50622",
+      "en": "Spell: Strike a random enemy with lightning, deal 75% attack power DMG and apply a 3s immobilization effect",
+      "zh": "法术：对随机1个敌人降下落雷，被落雷命中的敌人会受到75%攻击力的伤害，以及3秒的禁锢效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8263,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50623",
+      "en": "+100% total DMG dealt to immobilized enemies by Demon Spirit and player",
+      "zh": "妖灵和玩家对禁锢中的敌人造成的最终伤害+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8264,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50624",
+      "en": "+1 player's dash cap for each Demon Spirit affix",
+      "zh": "妖灵每有1条词条，玩家的冲刺技能储存上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8265,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50625",
+      "en": "Upon taking DMG, causes an explosion within 10m at the DMG source, dealing 100% HP of Demon Spirit DMG to all enemies in range (CD: 0.5s)",
+      "zh": "受到伤害时，在伤害来源位置造成10米范围的爆炸，并对范围内的所有敌人造成妖灵100%生命值的伤害（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8266,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50626",
+      "en": "When Demon Spirit's HP is not below 95%, player's weapon DMG will have 35% chance to trigger critical hit and +100% critical DMG",
+      "zh": "妖灵生命值不低于95%时，玩家的武器伤害有35%的几率触发暴击，且暴击伤害+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8267,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50627",
+      "en": "Spell: Taunt enemies within 10m, gaining 25% temporary max HP per taunted enemy for 10s",
+      "zh": "法术：嘲讽周围10米范围内的敌人，每嘲讽1个敌人，获得25%临时生命上限，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8268,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50628",
+      "en": "When player hits an enemy, Demon Spirit recovers 1% HP. If HP is full, excess HP converts to Demon Spirit's temporary max HP for 8s, up to 150% of original max HP",
+      "zh": "玩家射击命中敌人后，妖灵回复1%的生命值。若生命值已满，溢出的生命值将转化为妖灵的临时生命上限，持续8秒，最多不超过原生命上限的150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8269,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50629",
+      "en": "When player is downed, Demon Spirit will assist the player",
+      "zh": "玩家倒地时，妖灵会救助玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8270,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50630",
+      "en": "For every 30 max HP Demon Spirit has, player gains 1 max HP and armor/shield",
+      "zh": "妖灵每拥有30点生命上限，玩家获得1点生命上限和护甲/护盾上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8271,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50631",
+      "en": "For every 2000 max HP Demon Spirit has, +0.5x critx of player's main weapon",
+      "zh": "妖灵每拥有2000点生命上限，玩家主手武器的暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8272,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50632",
+      "en": "+75% Demon Spirit max HP. For every 10% ammo consumed, Demon Spirit recovers 5% HP",
+      "zh": "妖灵生命上限+75%。玩家每消耗10%弹夹内子弹，妖灵回复5%生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8304,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50633",
+      "en": "The non-attribute primary skill will obtain an attribute as same as the main weapon. When the player and Demon Spirit deal Elemental DMG, it will be considered Elemental Advantages",
+      "zh": "使无属性的主要技能获得和主武器相同的元素属性。玩家和妖灵造成的元素伤害均视为元素克制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8305,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50634",
+      "en": "When the Demon Spirit hits a target, the DMG of player and Demon Spirit will be increased by the total Elemental Effect number of all enemies within the target's 10m. +10% player Elemental DMG and +10% Demon Spirit total DMG for each Elemental Effect, last for 8s (up to 20 stacks)",
+      "zh": "妖灵攻击命中敌人后，获取目标周围10米范围内所有敌人的元素异常数量。每有1个元素异常，玩家元素伤害+10%，妖灵最终伤害+10%，持续8秒（最多20层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8306,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50635",
+      "en": "Demon Spirit will deal a random Elemental DMG by 100% attack to 1 enemy within Demon Spirit's 25m for every 5 Elemental Effects caused by the player. (CD: 0.3s)",
+      "zh": "玩家每造成5次元素异常，妖灵会对自身25米范围内的1名敌人造成100%攻击力的随机元素伤害（冷却时间0.3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8307,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50636",
+      "en": "+40% Elemental Effect Chance, +40% Combustion Effect DMG, +40% Manipulation Effect DMG, +40% trigger rate of Miasma Effect (Cannot be stacked)",
+      "zh": "玩家的元素异常几率+40%，爆炸异常的伤害+40%，傀儡异常会使目标受到的伤害+40%，瘴气异常触发频率+40%（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8308,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50637",
+      "en": "Doubles the Demon Spirit's Elemental Effect Chance. Demon Spirit will deal an additional 1.5x DMG when it cause Elemental Effect",
+      "zh": "妖灵的元素异常几率翻倍。妖灵造成元素异常时，会额外造成1次1.5倍的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8309,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50638",
+      "en": "When the Demon Spirit hits enemies, it will release a random Elemental Pulse within an 8m radius, dealing 30% DMG and triggering Elemental Effect",
+      "zh": "妖灵攻击命中敌人后，会对目标触发1个半径8米的随机元素之环，造成30%攻击力的伤害，必定触发元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8310,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50639",
+      "en": "+50% Demon Spirit Total DMG for each Elemental Effect caused by player and Demon Spirit within the last 10s",
+      "zh": "最近的10秒内，玩家和妖灵每造成1种元素异常，妖灵最终伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8311,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50640",
+      "en": "+60% Lucky Shot Chance when player shoots enemies affected by any Elemental Effect",
+      "zh": "玩家射击处于元素异常的敌人时，幸运一击几率+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8312,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50641",
+      "en": "For every 20% HP recovery by Demon Spirit (summon and revive are regarded as 100%), +5% player and Demon Spirit DMG for 20s (up to 50 stacks)",
+      "zh": "妖灵每回复20%生命值（召唤和复活视为回复100%），玩家和妖灵的伤害+5%，持续20秒（最多50层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8313,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50642",
+      "en": "+20% Movement speed for each Demon Spirit on the battlefield. For each 1% movement speed bonus, +1% player and Demon Spirit DMG",
+      "zh": "战场内玩家每有1个妖灵，移动速度+20%。玩家每有1%的移速加成，玩家和妖灵的伤害+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8314,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50643",
+      "en": "(Minikins) +1 Max Number of Demon Spirits on battlefield",
+      "zh": "（迷你怪）战场内妖灵数量上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8315,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50644",
+      "en": "(Minikins) When using the Primary Skill, if the player has no less than 3 Demon Spirits, all of them will be sacrificed. +50% Total DMG for each sacrificed Demon Spirit",
+      "zh": "（迷你怪）玩家使用主要技能时，若妖灵不少于3只，则牺牲所有妖灵，每牺牲1只妖灵，当次主要技能最终伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8316,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50645",
+      "en": "33% chance to increase the current attack DMG Demon Spirit by 200% for Demon Spirit attacking, but it will take 0.5% of the DMG dealt as its own in return; or recovers 33% HP",
+      "zh": "妖灵攻击时有33%的几率使本次攻击伤害+200%，但自身会受到本次攻击0.5%的伤害；否则回复33%生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8317,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50646",
+      "en": "-50% Demon Spirit revival time. Demon Spirit will immediately release 2 of its spells when it is summoned or revived",
+      "zh": "妖灵复活时间减半，且在召唤或复活时，立即释放2个自身拥有的法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8318,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50647",
+      "en": "Spell: +25% Allies DMG within 10m of Demon Spirit and +15% Movement speed, last for 5s",
+      "zh": "法术：妖灵自身及周围10米范围内的友方伤害+25%，移动速度+15%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8319,
+      "section": "NormalText",
+      "rawKey": "petability_desc_50648",
+      "en": "(Minikins) Sacrifices 3 Demon Spirits to be immune to lethal DMG",
+      "zh": "（迷你怪）玩家受到致命伤害时，牺牲3只妖灵以免疫本次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8352,
+      "section": "NormalText",
+      "rawKey": "newseason_name_1000",
+      "en": "Classic Mode",
+      "zh": "经典模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8353,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1000",
+      "en": "Normal adventure without Season gameplay",
+      "zh": "关闭赛季的原版冒险",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8362,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15102|wandcomp_name_2118",
+      "en": "Fire Arcana",
+      "zh": "火焰秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8363,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15103|seasonsuit_name_15186|state_name_33475",
+      "en": "Emergency Protection",
+      "zh": "应急防护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8364,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15104|state_name_33516|state_name_39879|s8gemitem_name_2078|state_name_39880|s8ability_name_51778",
+      "en": "Charged Shot",
+      "zh": "充能射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8365,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15106",
+      "en": "Thunderstorm",
+      "zh": "电闪雷鸣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8366,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15107",
+      "en": "Corrosive Thorns",
+      "zh": "腐蚀棘刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8367,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15108|seasonsuit_name_15159",
+      "en": "Golden Chest",
+      "zh": "黄金宝匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8377,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15111",
+      "en": "Echoing Sigil",
+      "zh": "画地为牢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8378,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15115|seasonsuit_name_15160|state_name_33390|state_name_33391",
+      "en": "Teleport Rescue",
+      "zh": "超距救援",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8380,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15117|state_name_33387",
+      "en": "Glaze Body",
+      "zh": "琉璃之躯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8505,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15124",
+      "en": "Streaking Meteor",
+      "zh": "迅影流星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8506,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15123",
+      "en": "Mysterious Link",
+      "zh": "神秘连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8507,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15127|seasonsuit_name_15156",
+      "en": "Meticulous Crafting",
+      "zh": "精雕细琢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8509,
+      "section": "NormalText",
+      "rawKey": "seasonsuit_name_15130|state_name_33438|state_name_33446|state_name_33447|state_name_33450|state_name_33452|state_name_33453|state_name_33454|state_name_33455",
+      "en": "Meteor Arcana",
+      "zh": "陨石秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8542,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1011",
+      "en": "+2 Blank Scrolls obtained at [Longling Tomb-Entrance]",
+      "zh": "【龙陵墓穴-入口】获得的空白秘卷数量+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8543,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1012",
+      "en": "Unlock Season Spiritual Blessing [Prepare Ahead] [More is Better]",
+      "zh": "解锁2个赛季专属灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8544,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1013",
+      "en": "Star Envoy appears at [Longling Tomb-Level 3]",
+      "zh": "星光使将在【龙陵墓穴-第3关】提供星光激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8545,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1015",
+      "en": "Starlight dim probability decreases",
+      "zh": "星光接引时再来一次的概率提升",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p03",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 2135,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2316_3",
+      "en": "+4 bounce and +6 max capacity for [Chain Lightning]. If [Chain Lightning] causes shock effect, players get 1 more usage immediately",
+      "zh": "连环闪电的弹射次数+4，储存上限+6。连环闪电造成电击异常时，回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2136,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2317_1",
+      "en": "Gain +20 max Shield for 5s after [Chain Lightning] deals damage, and recharge 6 Shield for each [Chain Lightning] hit.",
+      "zh": "连环闪电造成伤害后，护盾上限+20，持续5秒，且连环闪电每次造成伤害，护盾值都会回复6点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2137,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2318_1",
+      "en": "When you hit an enemy with a sniper, each follow-up shot to the same target deals +15% DMG. (Up to +60%)",
+      "zh": "使用狙击枪命中敌人后，后续使用狙击枪对其造成的武器伤害增加15%（最高60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2138,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2318_2",
+      "en": "When you hit an enemy with a sniper, each follow-up shot to the same target deals +25% DMG. (Up to +100%)",
+      "zh": "使用狙击枪命中敌人后，后续使用狙击枪对其造成的武器伤害增加25%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2139,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2318_3",
+      "en": "When you hit an enemy with a sniper, each follow-up shot to the same target deals +50% DMG. (Up to +150%)",
+      "zh": "使用狙击枪命中敌人后，后续使用狙击枪对其造成的武器伤害增加50%（最高150%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2140,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6641",
+      "en": "Sniper",
+      "zh": "雷落-利器善事",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2141,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6642",
+      "en": "Gifted Man",
+      "zh": "雷落-天赋异禀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2142,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6643",
+      "en": "Thunderborn",
+      "zh": "雷落-生就雷纹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2143,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6644",
+      "en": "Re-Energized",
+      "zh": "雷落-电能回流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2144,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6645",
+      "en": "Surging Crit",
+      "zh": "雷落-雷牵电引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2145,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6641_1|sublime_desc_6641",
+      "en": "Elite monsters/bosses will drop an extra sniper rifle",
+      "zh": "精英/首领会额外掉落一把狙击枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2146,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6642_1|sublime_desc_6642",
+      "en": "You can choose a random extra talent after starting the adventure",
+      "zh": "开始冒险后可以选择一个随机的额外天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2147,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6643_1|sublime_desc_6643",
+      "en": "[Fatal Current] lasts for 1 more second, and -2 seconds cooldown time",
+      "zh": "惊雷引的冷却时间-2秒，持续时间+1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2148,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6644_1|sublime_desc_6644",
+      "en": "When your shield is broken, restore 50% of your [Chain Lightning] uses",
+      "zh": "护盾破碎时，回复50%的次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2149,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6645_1|sublime_desc_6645",
+      "en": "When using a sniper rifle but not causing a crit hit, there is a 50% chance of triggering a Crit Hit with 70% weapon CritX.",
+      "zh": "使用狙击枪未触发暴击时，有50%的几率造成暴击伤害，暴击倍率为所持武器的70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2150,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2317_2",
+      "en": "Gain +30 max Shield for 6s after [Chain Lightning] deals damage, and recharge 8 Shield for each [Chain Lightning] hit.",
+      "zh": "连环闪电造成伤害后，护盾上限+30，持续6秒，且连环闪电每次造成伤害，护盾值都会回复8点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2151,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2317_3",
+      "en": "Gain +40 max Shield for 8s after [Chain Lightning] deals damage, and recharge 10 Shield for each [Chain Lightning] hit.",
+      "zh": "连环闪电造成伤害后，护盾上限+40，持续8秒，且连环闪电每次造成伤害，护盾值都会回复10点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2157,
+      "section": "NormalText",
+      "rawKey": "relic_name_5810|suit_item_15030_5|suit_item_15037_3|seasonsuit_item_15030_5|seasonsuit_item_15037_3|monsterrelic_name_25810|suit_item_15318_3|seasonsuit_item_15234_3",
+      "en": "Extra Surprise",
+      "zh": "额外惊喜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2158,
+      "section": "NormalText",
+      "rawKey": "relic_name_5812|suit_item_15011_4|suit_item_15021_2|seasonsuit_item_15021_2|monsterrelic_name_25812",
+      "en": "Energy Storage",
+      "zh": "储能核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2159,
+      "section": "NormalText",
+      "rawKey": "relic_name_5813|state_name_1234|state_name_1411|suit_item_15031_2|suit_item_15037_4|seasonsuit_item_15031_2|seasonsuit_item_15037_4|monsterrelic_name_25813|suit_item_15302_5|seasonsuit_item_15226_5",
+      "en": "Energy Sandals",
+      "zh": "蓄能草鞋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2160,
+      "section": "NormalText",
+      "rawKey": "relic_name_5814|state_name_1235|state_name_1412|suit_item_15031_3|suit_item_15037_5|seasonsuit_item_15031_3|seasonsuit_item_15037_5|monsterrelic_name_25814",
+      "en": "Skill Booster",
+      "zh": "积水成渊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2161,
+      "section": "NormalText",
+      "rawKey": "relic_name_5811|state_name_1410|suit_item_15037_2|suit_item_15082_2|seasonsuit_item_15037_2|seasonsuit_item_15082_2|monsterrelic_name_25811|suit_item_15307_3|seasonsuit_item_15221_3|suit_item_15320_3|seasonsuit_item_15236_3",
+      "en": "Capacity Overdraft",
+      "zh": "能力透支",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2177,
+      "section": "NormalText",
+      "rawKey": "relic_name_5815|state_name_1238|state_name_1484|suit_item_15039_3|seasonsuit_item_15039_3|monsterrelic_name_25815",
+      "en": "Lone Ranger",
+      "zh": "孤狼只影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2178,
+      "section": "NormalText",
+      "rawKey": "relic_name_5816|suit_item_15010_3|suit_item_15039_4|seasonsuit_item_15039_4|monsterrelic_name_25816",
+      "en": "Dormant Bullet",
+      "zh": "余弹之辉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2201,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31421|monster_name_3008_31421|monstergallerycls_name_4013|monstergallery_name_3142|monster_name_3001_31422|monster_name_3020_31421|monster_name_3020_31422",
+      "en": "Elite Hermit",
+      "zh": "精英马贼隐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2220,
+      "section": "NormalText",
+      "rawKey": "relic_name_5817|suit_item_15009_5|suit_item_15086_4|seasonsuit_item_15086_4|monsterrelic_name_25817|suit_item_15315_5|seasonsuit_item_15231_5",
+      "en": "Bullet Light",
+      "zh": "备弹之光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2221,
+      "section": "NormalText",
+      "rawKey": "relic_name_5818|suit_item_15016_3|relictalent_name_50007|state_name_33018|monsterrelic_name_25818|suit_item_15311_4|suit_item_15320_5|seasonsuit_item_15236_5",
+      "en": "Thunder Step",
+      "zh": "步步惊雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2222,
+      "section": "NormalText",
+      "rawKey": "relic_name_5819|state_name_1268|state_name_1413|suit_item_15015_4|suit_item_15042_4|seasonsuit_item_15042_4|seasonsuit_item_15207_4|monsterrelic_name_25819",
+      "en": "Tactical Reload",
+      "zh": "战术周旋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2223,
+      "section": "NormalText",
+      "rawKey": "relic_name_5820|suit_item_15050_1|monsterrelic_name_25820|suit_item_15315_4|suit_item_15319_5|seasonsuit_item_15231_4|seasonsuit_item_15235_5",
+      "en": "Explosive Bullets",
+      "zh": "爆破子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2224,
+      "section": "NormalText",
+      "rawKey": "relic_name_5821|state_name_1267|state_name_1414|suit_item_15049_2|monsterrelic_name_25821",
+      "en": "Resilient Life",
+      "zh": "坚忍之躯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2225,
+      "section": "NormalText",
+      "rawKey": "state_name_1060|state_name_1202",
+      "en": "DMG immunity",
+      "zh": "伤害免疫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2226,
+      "section": "NormalText",
+      "rawKey": "state_name_1082|state_name_1083|state_name_1085|state_name_1095|state_name_1162|state_name_1281|state_name_1283|clientstate_name_1005|state_name_33082",
+      "en": "Inscriptions",
+      "zh": "铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2227,
+      "section": "NormalText",
+      "rawKey": "state_name_1084|clientstate_name_1004",
+      "en": "Inscriptions (Counting)",
+      "zh": "铭刻（计数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2228,
+      "section": "NormalText",
+      "rawKey": "state_name_1093|state_name_1366",
+      "en": "Mystic Mirror: Yin",
+      "zh": "阴阳魔镜：阴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2229,
+      "section": "NormalText",
+      "rawKey": "state_name_1094|state_name_1367",
+      "en": "Mystic Mirror: Yang",
+      "zh": "阴阳魔镜：阳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2230,
+      "section": "NormalText",
+      "rawKey": "state_name_1096",
+      "en": "Elemental Cube: Fire",
+      "zh": "元素魔方：火焰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2231,
+      "section": "NormalText",
+      "rawKey": "state_name_1097",
+      "en": "Elemental Cube: Lightning",
+      "zh": "元素魔方：雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2232,
+      "section": "NormalText",
+      "rawKey": "state_name_1098",
+      "en": "Elemental Cube: Corrosion",
+      "zh": "元素魔方：腐蚀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2233,
+      "section": "NormalText",
+      "rawKey": "state_name_1121|state_name_1382",
+      "en": "Arms Dealer (Counting)",
+      "zh": "军火商人（计数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2234,
+      "section": "NormalText",
+      "rawKey": "state_name_1125",
+      "en": "Dual Battle Soul",
+      "zh": "双持战魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2235,
+      "section": "NormalText",
+      "rawKey": "state_name_1126|state_name_1580",
+      "en": "Advanced Dual-Wielding",
+      "zh": "高级双持",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2236,
+      "section": "NormalText",
+      "rawKey": "state_name_1191|state_name_1351",
+      "en": "Windrider (Counting)",
+      "zh": "神行太保（计数）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2237,
+      "section": "NormalText",
+      "rawKey": "state_name_1205|state_name_1211",
+      "en": "Deceleration state",
+      "zh": "减速状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2238,
+      "section": "NormalText",
+      "rawKey": "state_name_1241|state_name_1260|playtheme_name_2200_1005",
+      "en": "Vlad's Dream",
+      "zh": "弗拉德之梦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2239,
+      "section": "NormalText",
+      "rawKey": "state_name_1245|playtheme_name_2200_1002|state_name_1542|state_name_1587|state_name_1588",
+      "en": "Resurgency",
+      "zh": "复活节",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2240,
+      "section": "NormalText",
+      "rawKey": "state_name_1251|state_name_1257|playtheme_name_2200_1006",
+      "en": "Unpredictable Fortune",
+      "zh": "祸福难料",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2241,
+      "section": "NormalText",
+      "rawKey": "state_name_1262|state_name_1249|playtheme_name_2200_1003|state_name_1433",
+      "en": "Unavoidable Confrontation",
+      "zh": "狭路相逢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2242,
+      "section": "NormalText",
+      "rawKey": "state_name_7916|state_name_7920",
+      "en": "Immobile state",
+      "zh": "定身状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2243,
+      "section": "NormalText",
+      "rawKey": "state_name_20026",
+      "en": "Burning Effect",
+      "zh": "燃烧异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2244,
+      "section": "NormalText",
+      "rawKey": "state_name_20027",
+      "en": "Decay Effect",
+      "zh": "腐化异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2245,
+      "section": "NormalText",
+      "rawKey": "state_name_20028",
+      "en": "Shock Effect",
+      "zh": "电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2246,
+      "section": "NormalText",
+      "rawKey": "state_name_32203|state_name_32228|talent_name_2223|state_name_32834|state_name_32835",
+      "en": "Fully Equipped",
+      "zh": "执锐披坚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2247,
+      "section": "NormalText",
+      "rawKey": "state_name_32210|state_name_32219|state_name_32220|suit_item_15026_1|talent_name_2228|state_name_32844|seasonsuit_item_15026_1",
+      "en": "Nova Shockwave",
+      "zh": "破盾新星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2248,
+      "section": "NormalText",
+      "rawKey": "state_name_32225|state_name_32226|suit_item_15055_4|talent_name_2221|state_name_32831|state_name_32832|seasonsuit_item_15055_4",
+      "en": "Iron Scud",
+      "zh": "被甲逐锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2249,
+      "section": "NormalText",
+      "rawKey": "state_name_32230|state_name_32218|suit_item_15056_5|talent_name_2224|talent_name_5425|state_name_32240|seasonsuit_item_15056_5",
+      "en": "Last Stand",
+      "zh": "背水一战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2250,
+      "section": "NormalText",
+      "rawKey": "state_name_32231|state_name_32232|suit_item_15056_3|talent_name_2225|state_name_32846|state_name_32847|state_name_32848|seasonsuit_item_15056_3",
+      "en": "Victory Rush",
+      "zh": "乘势追击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2251,
+      "section": "NormalText",
+      "rawKey": "state_name_32234|talent_name_2226|state_name_32837",
+      "en": "Death Mark",
+      "zh": "燕过留痕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2252,
+      "section": "NormalText",
+      "rawKey": "state_desc_1060_1",
+      "en": "Immune to normal DMG",
+      "zh": "免疫普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2253,
+      "section": "NormalText",
+      "rawKey": "state_desc_1076_1",
+      "en": "+(lvl*80)% weapon DMG on the 6th shot",
+      "zh": "第6次射击时，武器伤害+(lvl*80)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2254,
+      "section": "NormalText",
+      "rawKey": "state_desc_1078_1|state_desc_1283_1|state_desc_1330_1|state_desc_1331_1|state_desc_1529_1|state_desc_1554_1|task_buff_1208_1",
+      "en": "+50% weapon DMG",
+      "zh": "武器伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2255,
+      "section": "NormalText",
+      "rawKey": "state_desc_1079_1",
+      "en": "HP is fixed at 1, and recover 50% HP and Shield/Armor after defeating enemies",
+      "zh": "生命值维持在1点，击败敌人后，生命值和护盾值/护甲值回复50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2256,
+      "section": "NormalText",
+      "rawKey": "state_desc_1080_1|state_desc_1082_1|state_desc_1095_1",
+      "en": "+(n*10%) weapon DMG",
+      "zh": "武器伤害+(n*10%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2257,
+      "section": "NormalText",
+      "rawKey": "state_desc_1083_1",
+      "en": "+(n*50%) Elemental Effect Chance",
+      "zh": "元素异常几率+(n*50%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2258,
+      "section": "NormalText",
+      "rawKey": "state_desc_1084_1",
+      "en": "Trigger the effect after all three bursts hit weakspots",
+      "zh": "3连发全部暴击后触发效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2259,
+      "section": "NormalText",
+      "rawKey": "state_desc_1085_1",
+      "en": "+50% CritX, and all hits must become Crit Hit",
+      "zh": "暴击倍率+50%，必定触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2260,
+      "section": "NormalText",
+      "rawKey": "state_desc_1093_1|state_desc_1366_1|talent_briefdesc_2704_2",
+      "en": "+20% DMG Resistance.",
+      "zh": "伤害抗性+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2261,
+      "section": "NormalText",
+      "rawKey": "state_desc_1094_1|state_desc_1126_1|state_desc_1128_1|state_desc_1367_1|state_desc_1695_1|state_desc_1893_1",
+      "en": "+50% DMG",
+      "zh": "造成的伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2262,
+      "section": "NormalText",
+      "rawKey": "state_desc_1096_1",
+      "en": "+50% Fire DMG",
+      "zh": "火焰伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2263,
+      "section": "NormalText",
+      "rawKey": "state_desc_1097_1",
+      "en": "+50% Lightning DMG",
+      "zh": "雷电伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2264,
+      "section": "NormalText",
+      "rawKey": "state_desc_1098_1",
+      "en": "+50% Corrosion DMG",
+      "zh": "腐蚀伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2265,
+      "section": "NormalText",
+      "rawKey": "state_desc_1099_1|state_desc_1161_1",
+      "en": "+(n*1%) DMG, and -(n*0.2%) DMG Resistance.",
+      "zh": "造成的伤害+(n*1%)，伤害抗性-(n*0.2%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2266,
+      "section": "NormalText",
+      "rawKey": "state_desc_1100_1",
+      "en": "Shots always trigger elemental effect",
+      "zh": "必定触发元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2267,
+      "section": "NormalText",
+      "rawKey": "state_desc_1101_1|state_desc_1365_1",
+      "en": "+(n*15%) Elemental DMG",
+      "zh": "元素伤害+(n*15%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2268,
+      "section": "NormalText",
+      "rawKey": "state_desc_1103_1",
+      "en": "Shots always trigger crits",
+      "zh": "必定触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2269,
+      "section": "NormalText",
+      "rawKey": "state_desc_1107_1|state_desc_8067_1",
+      "en": "Movement speed +25%",
+      "zh": "移动速度+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2270,
+      "section": "NormalText",
+      "rawKey": "state_desc_1108_1|state_desc_1369_1|state_desc_1370_1",
+      "en": "+50% Movement speed, +50% DMG Dealt",
+      "zh": "移动速度+50%，造成的伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2271,
+      "section": "NormalText",
+      "rawKey": "state_desc_1109_1",
+      "en": "+(n*5%) Elemental DMG",
+      "zh": "元素伤害+(n*5%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2272,
+      "section": "NormalText",
+      "rawKey": "state_desc_1121_1",
+      "en": "Effect is triggered after consuming 100 ammo",
+      "zh": "消耗100发弹药后触发效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2273,
+      "section": "NormalText",
+      "rawKey": "state_desc_1122_1",
+      "en": "+30% Weapon and skill DMG, and +10% DMG Resistance.",
+      "zh": "武器伤害和技能伤害+30%，伤害抗性+10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2274,
+      "section": "NormalText",
+      "rawKey": "state_desc_1123_1|state_desc_1140_1|state_desc_1192_1|state_desc_32296_1|state_desc_32342_1|state_desc_1202_1|state_desc_1333_1|state_desc_32480_1|state_desc_32691_1|state_desc_1588_1|state_desc_1722_1|state_desc_32695_1",
+      "en": "Immune to All Damage",
+      "zh": "免疫所有伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2275,
+      "section": "NormalText",
+      "rawKey": "state_desc_1124_1",
+      "en": "Recharge 30% shield/armor when receiving damage",
+      "zh": "受到伤害后，护盾值/护甲值回复30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2276,
+      "section": "NormalText",
+      "rawKey": "state_desc_1125_1",
+      "en": "+1% HP/s.",
+      "zh": "每秒生命值回复2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2277,
+      "section": "NormalText",
+      "rawKey": "state_desc_1127_1",
+      "en": "Decrease damage taken",
+      "zh": "减轻受到的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2278,
+      "section": "NormalText",
+      "rawKey": "state_desc_1129_1|clientstate_desc_1005|state_desc_1408_1|state_desc_1434_1|clientstate_desc_1003",
+      "en": "Shooting won't consume ammo",
+      "zh": "射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2279,
+      "section": "NormalText",
+      "rawKey": "state_desc_1138_1",
+      "en": "+(n*10%) DMG",
+      "zh": "造成的伤害+(n*10%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2280,
+      "section": "NormalText",
+      "rawKey": "state_desc_1139_1|state_desc_1241_1|state_desc_1379_1|state_desc_1430_1",
+      "en": "Max HP +(n*1)",
+      "zh": "生命上限+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2281,
+      "section": "NormalText",
+      "rawKey": "state_desc_1141_1|state_desc_1484_2",
+      "en": "Lucky Shot Chance +50%",
+      "zh": "幸运一击几率+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2282,
+      "section": "NormalText",
+      "rawKey": "state_desc_1142_1|state_desc_1322_1|state_desc_1481_1|state_desc_1696_1",
+      "en": "Movement speed +40%",
+      "zh": "移动速度+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2283,
+      "section": "NormalText",
+      "rawKey": "state_desc_1162_1",
+      "en": "RoF +50%, shooting won't consume ammo",
+      "zh": "射击速度+50%，射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2284,
+      "section": "NormalText",
+      "rawKey": "state_desc_1168_1|state_desc_1811_1",
+      "en": "+75% weapon damage",
+      "zh": "武器的最终伤害+75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2285,
+      "section": "NormalText",
+      "rawKey": "state_desc_1189_1",
+      "en": "Refill 15% ammo of the magazine per second.",
+      "zh": "每秒弹夹内的弹药回复15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2286,
+      "section": "NormalText",
+      "rawKey": "state_desc_1190_1|state_desc_1223_1|state_desc_1236_1",
+      "en": "+(n*15%) weapon DMG",
+      "zh": "武器伤害+(n*15%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2287,
+      "section": "NormalText",
+      "rawKey": "state_desc_1191_1",
+      "en": "Effect is triggered after using dash for 3 times",
+      "zh": "使用3次冲刺技能后触发效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2288,
+      "section": "NormalText",
+      "rawKey": "state_desc_1198_1|state_desc_32297_1|state_desc_32481_1|state_desc_1373_1|state_desc_1169_1|state_desc_1498_1|state_desc_32701_1|state_desc_32625_1|state_desc_32877_1|state_desc_32885_1|state_desc_32811_1|state_desc_32899_1|state_desc_32857_1|state_desc_32987_1|state_desc_32991_1|state_desc_33138_1|state_desc_33419_1|state_desc_33627_1|state_desc_33796_1",
+      "en": "Cooling down",
+      "zh": "冷却中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2289,
+      "section": "NormalText",
+      "rawKey": "state_desc_1203_1|task_buff_1109_1",
+      "en": "Movement speed +20%",
+      "zh": "移动速度+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2290,
+      "section": "NormalText",
+      "rawKey": "state_desc_1205_1|state_desc_1211_1",
+      "en": "Decrease movement speed",
+      "zh": "降低移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2291,
+      "section": "NormalText",
+      "rawKey": "state_desc_1222_1",
+      "en": "Next shot will trigger Crit",
+      "zh": "下一次射击时，必定触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2292,
+      "section": "NormalText",
+      "rawKey": "state_desc_1224_1",
+      "en": "+(n*15%) weapon damage, +(n*5%) DMG Resistance.",
+      "zh": "武器伤害+(n*15%)，伤害抗性+(n*5%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2293,
+      "section": "NormalText",
+      "rawKey": "state_desc_1227_1|state_desc_1245_1|state_desc_1262_1|state_desc_1433_1",
+      "en": "Extra revival chance",
+      "zh": "额外复活机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2294,
+      "section": "NormalText",
+      "rawKey": "state_desc_1234_1|state_desc_1235_1|state_desc_1411_1|state_desc_1531_1|state_desc_1556_1|state_desc_1851_1|state_desc_1852_1|state_desc_1853_1|state_desc_1412_1",
+      "en": "+(n*1)% Skill DMG",
+      "zh": "技能伤害+(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2295,
+      "section": "NormalText",
+      "rawKey": "state_desc_1238_1|state_desc_1396_1|state_desc_1484_1",
+      "en": "Lucky Shot Chance +(n*1%)",
+      "zh": "幸运一击几率+(n*1%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2296,
+      "section": "NormalText",
+      "rawKey": "state_desc_1238_2",
+      "en": "Lucky Shot Chance +25%",
+      "zh": "幸运一击几率+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2297,
+      "section": "NormalText",
+      "rawKey": "state_desc_1251_1",
+      "en": "+(n*50%) DMG",
+      "zh": "造成的伤害+(n*50%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2298,
+      "section": "NormalText",
+      "rawKey": "state_desc_1257_1|state_desc_33410_1",
+      "en": "Lucky Shot Chance +(n*40)%",
+      "zh": "幸运一击几率+(n*40)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2299,
+      "section": "NormalText",
+      "rawKey": "state_desc_1260_1",
+      "en": "+200% DMG",
+      "zh": "造成的伤害+200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2300,
+      "section": "NormalText",
+      "rawKey": "state_desc_7916_1|state_desc_7920_1",
+      "en": "Unable to move",
+      "zh": "无法移动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2301,
+      "section": "NormalText",
+      "rawKey": "state_desc_20026_1|state_desc_8051_1|state_desc_1587_1",
+      "en": "Receive consistent damage",
+      "zh": "持续受到伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2302,
+      "section": "NormalText",
+      "rawKey": "state_desc_20027_1",
+      "en": "Movement speed -50%",
+      "zh": "移动速度-50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2303,
+      "section": "NormalText",
+      "rawKey": "state_desc_20028_1",
+      "en": "+10% DMG taken",
+      "zh": "受到的伤害+10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2304,
+      "section": "NormalText",
+      "rawKey": "state_desc_32032_1|state_desc_32047_1",
+      "en": "+(lvl*25%+25%) weapon damage and explosion damage",
+      "zh": "武器伤害和爆炸伤害+(lvl*25%+25%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2305,
+      "section": "NormalText",
+      "rawKey": "state_desc_32033_1",
+      "en": "DMG Resistance -(lvl*5+5)%. +(lvl*0.5+0.5)% HP/s.",
+      "zh": "伤害抗性+(lvl*5+5)%，每秒生命值回复(lvl*0.5+0.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2306,
+      "section": "NormalText",
+      "rawKey": "state_desc_32039_1|state_desc_32048_1",
+      "en": "+(lvl*30)% weapon DMG",
+      "zh": "武器伤害+(lvl*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2307,
+      "section": "NormalText",
+      "rawKey": "state_desc_32041_1",
+      "en": "Weapon DMG +(n*3)%, Lucky Shot Chance +(n*1)%",
+      "zh": "武器伤害+(n*3)%，幸运一击几率+(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2308,
+      "section": "NormalText",
+      "rawKey": "state_desc_32045_1",
+      "en": "Max HP +(lvl*40)",
+      "zh": "生命上限+(lvl*40)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2309,
+      "section": "NormalText",
+      "rawKey": "state_desc_32045_2",
+      "en": "Max HP +120; have 50% chance to recover HP that equals to DMG taken upon being hit.",
+      "zh": "生命上限+120。受到伤害后，有50%的几率回复等量的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2310,
+      "section": "NormalText",
+      "rawKey": "state_desc_32103_1",
+      "en": "RoF +(lvl*10%+30%)",
+      "zh": "射击速度+(lvl*10%+30%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2311,
+      "section": "NormalText",
+      "rawKey": "state_desc_32113_1",
+      "en": "+(lvl*100%+200%) weapon DMG on next hit and deal (lvl*25%+25%) DMG to enemies adjacent to target",
+      "zh": "<nobr>下一次射击命中敌人时，武器伤害+(lvl*100%+200%)，同时对目标周围的敌人造成(lvl*25%+25%)的伤害</nobr>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2312,
+      "section": "NormalText",
+      "rawKey": "state_desc_32117_1|state_desc_32636_1",
+      "en": "Max shield +(lvl*30)",
+      "zh": "护盾上限+(lvl*30)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2313,
+      "section": "NormalText",
+      "rawKey": "state_desc_32118_1",
+      "en": "+90 Max Shield. Immune to Elemental Effects",
+      "zh": "护盾上限+90，免疫元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2314,
+      "section": "NormalText",
+      "rawKey": "state_desc_32119_1",
+      "en": "Shield recharge speed +(lvl*30%)",
+      "zh": "护盾回复速度+(lvl*30%)，护盾回复间隔-(lvl*30%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2315,
+      "section": "NormalText",
+      "rawKey": "state_desc_32120_1",
+      "en": "Shield recharge speed +90% and recharge won't be interrupted",
+      "zh": "护盾回复速度+60%，护盾回复间隔-60%，护盾在回复时不会被打断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2316,
+      "section": "NormalText",
+      "rawKey": "state_desc_32201_1",
+      "en": "-(lvl*50%) DMG taken",
+      "zh": "受到的伤害-(lvl*50%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2317,
+      "section": "NormalText",
+      "rawKey": "state_desc_32203_1",
+      "en": "+(lvl*25+50)% Weapon DMG and Skill DMG. Restore (lvl*1) point of Armor when your shot hits an enemy(up to (lvl*6+6) HP/s) .",
+      "zh": "武器伤害和技能伤害+(lvl*25%+50%)；每击杀一个敌人，护甲回复(lvl*10%+10%)，跃击的冷却时间-(lvl*0.5+0.5)秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2318,
+      "section": "NormalText",
+      "rawKey": "state_desc_32204_1",
+      "en": "+(lvl*50%) weapon damage on next shot",
+      "zh": "下一次射击时，武器伤害+(lvl*50%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2319,
+      "section": "NormalText",
+      "rawKey": "state_desc_32210_1",
+      "en": "Max armor +(n*15)",
+      "zh": "护甲上限+(n*15)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2320,
+      "section": "NormalText",
+      "rawKey": "state_desc_32213_1",
+      "en": "Weapon DMG +(lvl*30%), Lucky Shot Chance +(lvl*10%+10%)",
+      "zh": "武器伤害+(lvl*30%)，幸运一击几率+(lvl*10%+10%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2321,
+      "section": "NormalText",
+      "rawKey": "state_desc_32214_1",
+      "en": "Weapon DMG +100%, Lucky Shot Chance +40%",
+      "zh": "武器伤害+100%，幸运一击几率+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2322,
+      "section": "NormalText",
+      "rawKey": "state_desc_32217_1|state_desc_32730_1",
+      "en": "Cleave damage +(n*1)",
+      "zh": "挥砍的基础伤害+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2323,
+      "section": "NormalText",
+      "rawKey": "state_desc_32219_1",
+      "en": "Max armor +(n*5)",
+      "zh": "护甲上限+(n*5)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2324,
+      "section": "NormalText",
+      "rawKey": "state_desc_32220_1",
+      "en": "Max armor +(n*10)",
+      "zh": "护甲上限+(n*10)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2325,
+      "section": "NormalText",
+      "rawKey": "state_desc_32225_1",
+      "en": "Max armor +(lvl*30), movement speed +(lvl*10%)",
+      "zh": "护甲上限+(lvl*30)，移动速度+(lvl*10%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2326,
+      "section": "NormalText",
+      "rawKey": "state_desc_32226_1",
+      "en": "Max armor +100, movement speed +30%; Has 25% chance of be invincible for 0.5s when attacked",
+      "zh": "护甲上限+100，移动速度+30%；受到伤害时，有25%的几率无敌0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2327,
+      "section": "NormalText",
+      "rawKey": "state_desc_32227_1",
+      "en": "Convert damage taken into shield",
+      "zh": "受到的伤害转化为护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2328,
+      "section": "NormalText",
+      "rawKey": "state_desc_32228_1",
+      "en": "+(lvl*25+50)% Weapon DMG and Skill DMG. Restore (lvl*1) point of Armor when your shot hits an enemy(up to (lvl*6+6) HP/s) .",
+      "zh": "武器伤害和技能伤害+150%；每击杀一个敌人，护甲回复50%，跃击的冷却时间-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2329,
+      "section": "NormalText",
+      "rawKey": "state_desc_32230_1|state_desc_32240_1",
+      "en": "+(lvl*30)% weapon damage and skill damage, +(lvl*15+5)% RoF, +(lvl*5+5)% DMG Resistance.",
+      "zh": "武器伤害和技能伤害+(lvl*30)%，射击速度+(lvl*15+5)%，伤害抗性+(lvl*5+5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2330,
+      "section": "NormalText",
+      "rawKey": "state_desc_32231_1",
+      "en": "+(lvl*50%) weapon DMG",
+      "zh": "武器伤害+(lvl*50%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2331,
+      "section": "NormalText",
+      "rawKey": "state_desc_32232_1",
+      "en": "+150% weapon DMG",
+      "zh": "武器伤害+150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2332,
+      "section": "NormalText",
+      "rawKey": "state_desc_32234_1",
+      "en": "Movement speed +(lvl*5%+15%)",
+      "zh": "移动速度+(lvl*5%+15%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2333,
+      "section": "NormalText",
+      "rawKey": "state_name_1285|state_name_1272|playtheme_name_2200_1009",
+      "en": "Explosive Carnival",
+      "zh": "爆炸狂欢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2334,
+      "section": "NormalText",
+      "rawKey": "state_name_1287|state_name_1288|state_name_1289|state_name_1290|state_name_1291|state_name_1292|state_name_1293|state_name_1294|state_name_1295|playtheme_name_2200_1007|state_name_1343|state_name_1344|state_name_1345",
+      "en": "Elemental World",
+      "zh": "元素世界",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2335,
+      "section": "NormalText",
+      "rawKey": "state_name_1296|state_name_1297|playtheme_name_2200_1004",
+      "en": "Economic pressure",
+      "zh": "经济压力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2340,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_32811|monstergallery_name_3281|monstergallerycls_name_4014|monster_name_3008_32811|monster_name_3001_32812|monster_name_3020_32811|monster_name_3020_32812",
+      "en": "Elite Kappa",
+      "zh": "精英河童",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2343,
+      "section": "NormalText",
+      "rawKey": "state_desc_1267_1",
+      "en": "+3% HP/s",
+      "zh": "每秒生命值回复3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2344,
+      "section": "NormalText",
+      "rawKey": "state_desc_1268_1",
+      "en": "+20% DMG Resistance, and +30% movement speed.",
+      "zh": "伤害抗性+20%，移动速度+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2345,
+      "section": "NormalText",
+      "rawKey": "state_desc_1285_1",
+      "en": "After killing enemies with explosion damage for 5 times, your next explosion hit would apply additional accumulated overkill damage",
+      "zh": "累计5次溢出伤害后，下一次爆炸命中敌人时会释放累计的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2346,
+      "section": "NormalText",
+      "rawKey": "state_desc_1287_1",
+      "en": "+(n*0.1)% Fire DMG",
+      "zh": "火焰伤害+(n*0.1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2347,
+      "section": "NormalText",
+      "rawKey": "state_desc_1288_1",
+      "en": "+(n*0.1)% Corrosion DMG",
+      "zh": "腐蚀伤害+(n*0.1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2348,
+      "section": "NormalText",
+      "rawKey": "state_desc_1289_1",
+      "en": "+(n*0.1)% Lightning DMG",
+      "zh": "雷电伤害+(n*0.1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2349,
+      "section": "NormalText",
+      "rawKey": "state_desc_1290_1",
+      "en": "Unable to cause fire damage",
+      "zh": "无法造成火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2350,
+      "section": "NormalText",
+      "rawKey": "state_desc_1291_1",
+      "en": "Unable to cause corrosion damage",
+      "zh": "无法造成腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2351,
+      "section": "NormalText",
+      "rawKey": "state_desc_1292_1",
+      "en": "Unable to cause lightning damage",
+      "zh": "无法造成雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2352,
+      "section": "NormalText",
+      "rawKey": "state_desc_1293_1|state_desc_1343_1",
+      "en": "+50% Fire DMG taken",
+      "zh": "受到的火焰伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2353,
+      "section": "NormalText",
+      "rawKey": "state_desc_1294_1|state_desc_1344_1",
+      "en": "+50% Corrosion DMG taken",
+      "zh": "受到的腐蚀伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2354,
+      "section": "NormalText",
+      "rawKey": "state_desc_1295_1|state_desc_1345_1|state_desc_1348_1",
+      "en": "+50% Lightning DMG taken",
+      "zh": "受到的雷电伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2355,
+      "section": "NormalText",
+      "rawKey": "state_desc_1296_1",
+      "en": "Max HP -(n), and max shield/armor will be deducted when the max HP is 1",
+      "zh": "生命上限-(n)，生命上限为1后开始扣除护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2356,
+      "section": "NormalText",
+      "rawKey": "state_desc_1297_1",
+      "en": "+(n)% DMG taken",
+      "zh": "受到的伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2375,
+      "section": "NormalText",
+      "rawKey": "state_name_1313|playtheme_name_2200_1010|state_name_1358|state_name_8037|state_name_8033|state_name_8034|state_name_8035|state_name_8036",
+      "en": "Elite Sniper",
+      "zh": "狙击精英",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2376,
+      "section": "NormalText",
+      "rawKey": "state_name_32292|state_name_32293|state_name_32296|state_name_32297|state_name_32298",
+      "en": "Gifted Man",
+      "zh": "天赋异禀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2377,
+      "section": "NormalText",
+      "rawKey": "state_desc_1281_1|state_desc_1387_1|task_buff_1209_1",
+      "en": "Movement speed +30%",
+      "zh": "移动速度+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2378,
+      "section": "NormalText",
+      "rawKey": "state_desc_32252_1",
+      "en": "Max shield +(n*5), DMG Resistance +(n*10)%",
+      "zh": "护盾上限+(n*5)，伤害抗性+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2379,
+      "section": "NormalText",
+      "rawKey": "state_desc_32253_1",
+      "en": "Max shield +(n*10), DMG Resistance +(n*15)%",
+      "zh": "护盾上限+(n*10)，伤害抗性+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2380,
+      "section": "NormalText",
+      "rawKey": "state_desc_32254_1",
+      "en": "Max shield +(n*20), DMG Resistance +(n*20)%",
+      "zh": "护盾上限+(n*20)，伤害抗性+(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2381,
+      "section": "NormalText",
+      "rawKey": "state_desc_32273_1",
+      "en": "Weapon DMG and skill DMG +(lvl*n*5)%",
+      "zh": "武器伤害和技能伤害+(lvl*n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2382,
+      "section": "NormalText",
+      "rawKey": "state_desc_32273_2",
+      "en": "Weapon DMG and skill DMG +(lvl*n*5)%, crit DMG +(n*5)%",
+      "zh": "武器伤害和技能伤害+(lvl*n*5)%，暴击伤害+(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2383,
+      "section": "NormalText",
+      "rawKey": "state_desc_32281_1|state_desc_32353_1|state_desc_32356_1",
+      "en": "Weapon DMG and skill DMG +(lvl*30)%",
+      "zh": "武器伤害和技能伤害+(lvl*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2384,
+      "section": "NormalText",
+      "rawKey": "state_desc_32283_1|state_desc_32354_1|state_desc_32358_1",
+      "en": "Weapon DMG and skill DMG +100%",
+      "zh": "武器伤害和技能伤害+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2385,
+      "section": "NormalText",
+      "rawKey": "state_desc_32292_1",
+      "en": "Max shield +(n*5)",
+      "zh": "护盾上限+(n*5)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2386,
+      "section": "NormalText",
+      "rawKey": "state_desc_32293_1|state_desc_32347_1",
+      "en": "+(n*0.3)% weapon DMG",
+      "zh": "武器伤害+(n*0.3)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2387,
+      "section": "NormalText",
+      "rawKey": "state_desc_32294_1",
+      "en": "+(n*(10+lvl*10))% DMG for next shot or skill",
+      "zh": "下一次射击或技能的伤害+(n*(10+lvl*10))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2388,
+      "section": "NormalText",
+      "rawKey": "state_desc_32295_1",
+      "en": "+(n*40)% DMG for next shot or skill.",
+      "zh": "下一次射击或技能的伤害+(n*40)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2389,
+      "section": "NormalText",
+      "rawKey": "state_desc_32298_1",
+      "en": "Gain immunity to elemental effect and decrease DMG taken by 90%",
+      "zh": "免疫元素异常，受到的伤害-90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2401,
+      "section": "NormalText",
+      "rawKey": "talent_name_2401|benediction_name_13525|state_name_1524",
+      "en": "Gradual Improvement",
+      "zh": "渐入佳境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2402,
+      "section": "NormalText",
+      "rawKey": "talent_name_2403|suit_item_15065_1|seasonsuit_item_15065_1",
+      "en": "Weapon Mastery",
+      "zh": "武器大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2403,
+      "section": "NormalText",
+      "rawKey": "state_desc_1249_1|state_desc_32508_1|state_desc_33451_1",
+      "en": "Movement speed +(n*10)%",
+      "zh": "移动速度+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2404,
+      "section": "NormalText",
+      "rawKey": "state_desc_1313_1",
+      "en": "Increase DMG on the next hit",
+      "zh": "下一次射击命中敌人时提升伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2417,
+      "section": "NormalText",
+      "rawKey": "state_name_32342|sublime_name_6548|state_name_1333|module_name_16032|state_name_32359",
+      "en": "Benevolence",
+      "zh": "仁者无敌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2420,
+      "section": "NormalText",
+      "rawKey": "state_name_1322|state_name_1323|playtheme_name_2200_1008",
+      "en": "Crystal Seeker",
+      "zh": "妖晶遗华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2422,
+      "section": "NormalText",
+      "rawKey": "state_desc_32268_1",
+      "en": "Max shield +(lvl*10+10)",
+      "zh": "护盾上限+(lvl*10+10)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2426,
+      "section": "NormalText",
+      "rawKey": "state_desc_1272_1",
+      "en": "Shooting won't consume ammo and RoF +80%",
+      "zh": "射击不消耗弹药且射击速度+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2428,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39201|monster_name_3001_39211|summon_name_3001_1053|monstergallerycls_name_5006|monstergallery_name_3918|monster_name_3008_39201|monster_name_3008_39211|summon_name_3008_1053|frame_name_2012",
+      "en": "ABYSSAL SERPENT",
+      "zh": "虬蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2429,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1101",
+      "en": "Scrapped weapon",
+      "zh": "破旧瞄具",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2430,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1102",
+      "en": "Therapeutic Bullet",
+      "zh": "意外治疗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2431,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1103",
+      "en": "Adrenaline Bullet",
+      "zh": "动能装甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2432,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1111",
+      "en": "Precise Aiming",
+      "zh": "精确瞄准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2433,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1112",
+      "en": "Judgment of Destiny",
+      "zh": "命运处决",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2434,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1113",
+      "en": "Lucky Man",
+      "zh": "幸运累积",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2435,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1114",
+      "en": "Elemental Crit",
+      "zh": "元素暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2436,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1202",
+      "en": "Exorbitant Revival",
+      "zh": "高额诊费",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2437,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1203",
+      "en": "Prolonged Disease",
+      "zh": "轮回遗病",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2438,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1211",
+      "en": "Time Stands Still",
+      "zh": "关键时停",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2439,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1212",
+      "en": "Unexpected Surprise",
+      "zh": "额外遗产",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2440,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1213",
+      "en": "Resurrected Battleman",
+      "zh": "强效转生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2441,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1301",
+      "en": "Friendly Explosion",
+      "zh": "禁止误伤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2442,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1302",
+      "en": "Indomitable Vitality",
+      "zh": "生命顽强",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2443,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1303",
+      "en": "Immortal Shield",
+      "zh": "天赋屏障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2444,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1311",
+      "en": "Endless Bullets",
+      "zh": "火力倾泻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2445,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1312",
+      "en": "Swift Scud",
+      "zh": "极速追击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2446,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1313",
+      "en": "Phoenix Nirvana",
+      "zh": "凤凰浴火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2447,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1401",
+      "en": "Unscrupulous Peddler",
+      "zh": "无商不奸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2448,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1402|roomchallenge_name_3001_1050|roomchallenge_name_3001_1080|roomchallenge_name_3020_1050|roomchallenge_name_3020_1080|roomchallenge_name_3008_1050|benediction_name_13551|suit_item_15080_1|seasonsuit_item_15080_1|seasonsuit_name_15209",
+      "en": "Crippling Torment",
+      "zh": "雪上加霜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2449,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1411",
+      "en": "Conscientious Peddler",
+      "zh": "良心商家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2450,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1413",
+      "en": "Elemental Currency",
+      "zh": "元素货币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2451,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1502",
+      "en": "Cursed Magazine",
+      "zh": "诅咒弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2452,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1503",
+      "en": "Haunting Encounter",
+      "zh": "伤口撕裂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2453,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1511",
+      "en": "Greedy Vampire",
+      "zh": "超额汲取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2454,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1512",
+      "en": "Extra Blood",
+      "zh": "额外血源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2455,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1513",
+      "en": "Grow in Battle",
+      "zh": "猩红满溢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2456,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1514",
+      "en": "Icing On The Cake",
+      "zh": "状态良好",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2457,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1515",
+      "en": "Delayed Bleeding",
+      "zh": "伤情延迟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2458,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1601",
+      "en": "Tiny Backpack",
+      "zh": "有限行囊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2459,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1602",
+      "en": "Big Gamble",
+      "zh": "各安天命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2460,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1611",
+      "en": "Son of Misfortune",
+      "zh": "厄运之子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2461,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1612",
+      "en": "Largess from Legend",
+      "zh": "传奇赠品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2462,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1613",
+      "en": "Lucky Scroll",
+      "zh": "幸运卷轴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2463,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1701",
+      "en": "Elemental Desert",
+      "zh": "元素荒漠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2464,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1702",
+      "en": "Elemental Stigma",
+      "zh": "元素烙印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2465,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1703",
+      "en": "Elemental Allergy",
+      "zh": "元素过敏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2466,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1711",
+      "en": "Elemental Thirst",
+      "zh": "元素勃发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2467,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1712",
+      "en": "Elemental Remnant",
+      "zh": "元素遗宝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2468,
+      "section": "NormalText",
+      "rawKey": "playitem_name_2200_1713",
+      "en": "Elemental growth",
+      "zh": "元素成长",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p01",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 86,
+      "section": "NormalText",
+      "rawKey": "talent_name_2025",
+      "en": "Twin Gunner",
+      "zh": "双持大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 87,
+      "section": "NormalText",
+      "rawKey": "talent_name_2026",
+      "en": "Ember Eruption",
+      "zh": "终末余辉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 88,
+      "section": "NormalText",
+      "rawKey": "talent_name_2028|state_name_32032|suit_item_15021_1|suit_item_15052_5|state_name_32047|seasonsuit_item_15021_1|seasonsuit_item_15052_5",
+      "en": "Sustained Fire",
+      "zh": "持续火力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 89,
+      "section": "NormalText",
+      "rawKey": "talent_name_2029|state_name_32033|throw_name_1415|suit_item_15051_3|seasonsuit_item_15051_3",
+      "en": "Adrenal Rush",
+      "zh": "肾上腺素",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 90,
+      "section": "NormalText",
+      "rawKey": "talent_name_2030|state_name_32045|suit_item_15020_1|seasonsuit_item_15020_1",
+      "en": "Survival Instinct",
+      "zh": "生存本能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 91,
+      "section": "NormalText",
+      "rawKey": "talent_name_2031|suit_item_15051_4|seasonsuit_item_15051_4",
+      "en": "Close Call",
+      "zh": "千钧一发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 92,
+      "section": "NormalText",
+      "rawKey": "talent_name_2032|state_name_32035|relic_name_15905|state_name_1928",
+      "en": "Golden Comeback",
+      "zh": "绝处逢生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 93,
+      "section": "NormalText",
+      "rawKey": "talent_name_2033|roomchallenge_name_3001_1021|roomchallenge_name_3001_1022|suit_item_15051_5|roomchallenge_name_3020_1021|roomchallenge_name_3020_1022|roomchallenge_name_3008_1021|roomchallenge_name_3008_1022|seasonsuit_item_15051_5",
+      "en": "Battle-Tested",
+      "zh": "越战越勇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 94,
+      "section": "NormalText",
+      "rawKey": "talent_name_2034|state_name_32052",
+      "en": "Sharpshooter",
+      "zh": "熟练枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 95,
+      "section": "NormalText",
+      "rawKey": "talent_name_2035|state_name_32050",
+      "en": "Lucky Ammo",
+      "zh": "幸运弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 96,
+      "section": "NormalText",
+      "rawKey": "talent_name_2036",
+      "en": "Ammo Expert",
+      "zh": "弹药专家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 97,
+      "section": "NormalText",
+      "rawKey": "talent_name_2037",
+      "en": "Explosion Enhancement",
+      "zh": "强化爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 98,
+      "section": "NormalText",
+      "rawKey": "talent_name_2038|suit_item_15019_1|seasonsuit_item_15019_1",
+      "en": "Grenade Master",
+      "zh": "手雷大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 99,
+      "section": "NormalText",
+      "rawKey": "talent_name_2039|suit_item_15052_4|seasonsuit_item_15052_4",
+      "en": "Mad Bomber",
+      "zh": "爆炸狂魔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 100,
+      "section": "NormalText",
+      "rawKey": "talent_name_2041|state_name_32041",
+      "en": "Unleashed Potential",
+      "zh": "潜能爆发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 101,
+      "section": "NormalText",
+      "rawKey": "talent_name_2042|state_name_32039|state_name_32048",
+      "en": "Overloading",
+      "zh": "超频弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 102,
+      "section": "NormalText",
+      "rawKey": "talent_name_2043|suit_item_15052_3|talent_name_2045|seasonsuit_item_15052_3",
+      "en": "Precise Explosion",
+      "zh": "定点爆破",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 103,
+      "section": "NormalText",
+      "rawKey": "talent_name_2044",
+      "en": "Double Explosions",
+      "zh": "双重爆破",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 104,
+      "section": "NormalText",
+      "rawKey": "talent_name_2102|suit_item_15023_2|seasonsuit_item_15023_2",
+      "en": "Chained Duration",
+      "zh": "强力震颤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 105,
+      "section": "NormalText",
+      "rawKey": "talent_name_2103",
+      "en": "Blinding Sphere",
+      "zh": "超巨光球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 106,
+      "section": "NormalText",
+      "rawKey": "talent_name_2104",
+      "en": "Power Source",
+      "zh": "源力之泉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 107,
+      "section": "NormalText",
+      "rawKey": "talent_name_2105",
+      "en": "Energy Bolt",
+      "zh": "聚能光球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 108,
+      "section": "NormalText",
+      "rawKey": "talent_name_2106|state_name_32113",
+      "en": "Energy Blade",
+      "zh": "聚光神剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 109,
+      "section": "NormalText",
+      "rawKey": "talent_name_2109|state_name_32103",
+      "en": "Wildfire",
+      "zh": "火上浇油",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 110,
+      "section": "NormalText",
+      "rawKey": "talent_name_2111|suit_item_15022_1|seasonsuit_item_15022_1",
+      "en": "Elemental Rage",
+      "zh": "元素之怒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 111,
+      "section": "NormalText",
+      "rawKey": "talent_name_2113|suit_item_15054_4|seasonsuit_item_15054_4",
+      "en": "Backpack Expansion",
+      "zh": "扩充背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 112,
+      "section": "NormalText",
+      "rawKey": "talent_name_2116|suit_item_15054_3|seasonsuit_item_15054_3",
+      "en": "Hex Smoke",
+      "zh": "诅咒烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 113,
+      "section": "NormalText",
+      "rawKey": "talent_name_2119|state_name_32119|state_name_32120|suit_item_15024_1|seasonsuit_item_15024_1",
+      "en": "Advanced Shield",
+      "zh": "高阶护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 114,
+      "section": "NormalText",
+      "rawKey": "talent_name_2120|state_name_32117|state_name_32118|suit_item_15024_2|seasonsuit_item_15024_2",
+      "en": "Elemental Shield",
+      "zh": "元素神盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 115,
+      "section": "NormalText",
+      "rawKey": "talent_name_2123",
+      "en": "Elemental Echo",
+      "zh": "元素余韵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 116,
+      "section": "NormalText",
+      "rawKey": "talent_name_2124|suit_item_15023_1|seasonsuit_item_15023_1",
+      "en": "Toxic Smoke",
+      "zh": "剧毒烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 117,
+      "section": "NormalText",
+      "rawKey": "talent_name_2125|suit_item_15053_5|seasonsuit_item_15053_5",
+      "en": "Pyrodominance",
+      "zh": "火焰支配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 118,
+      "section": "NormalText",
+      "rawKey": "talent_name_2126|suit_item_15053_3|seasonsuit_item_15053_3",
+      "en": "Electrodominance",
+      "zh": "雷电支配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 119,
+      "section": "NormalText",
+      "rawKey": "talent_name_2127|suit_item_15053_4|seasonsuit_item_15053_4",
+      "en": "Acidominance",
+      "zh": "腐蚀支配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 120,
+      "section": "NormalText",
+      "rawKey": "talent_name_2129|suit_item_15054_5|seasonsuit_item_15054_5",
+      "en": "Acidic Explosion",
+      "zh": "腐蚀爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 121,
+      "section": "NormalText",
+      "rawKey": "talent_name_2202|suit_item_15025_1|seasonsuit_item_15025_1",
+      "en": "Last Breath",
+      "zh": "陷阵之志",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 122,
+      "section": "NormalText",
+      "rawKey": "talent_name_2203|state_name_32201|state_name_32227|suit_item_15055_5|seasonsuit_item_15055_5",
+      "en": "Steel Armor",
+      "zh": "钢铁护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 123,
+      "section": "NormalText",
+      "rawKey": "talent_name_2205|suit_item_15055_3|seasonsuit_item_15055_3",
+      "en": "Regen Hit",
+      "zh": "充能一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 124,
+      "section": "NormalText",
+      "rawKey": "talent_name_2207",
+      "en": "Absolute Advantage",
+      "zh": "绝对优势",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 125,
+      "section": "NormalText",
+      "rawKey": "talent_name_2208|state_name_32204|suit_item_15027_1|seasonsuit_item_15027_1",
+      "en": "Fierce Wings",
+      "zh": "羽下藏锋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 126,
+      "section": "NormalText",
+      "rawKey": "talent_name_2210|state_name_32217|talent_name_2219",
+      "en": "Easy Kill",
+      "zh": "残羹盛宴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 127,
+      "section": "NormalText",
+      "rawKey": "talent_name_2212",
+      "en": "Cleave Carnival",
+      "zh": "飞羽狂欢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 128,
+      "section": "NormalText",
+      "rawKey": "talent_name_2214|suit_item_15056_4|seasonsuit_item_15056_4",
+      "en": "Close Combat",
+      "zh": "巨神领域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 129,
+      "section": "NormalText",
+      "rawKey": "talent_name_2216|state_name_32213|state_name_32214|clientstate_name_1003",
+      "en": "Hail of Bullets",
+      "zh": "子弹风暴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 130,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2025_1",
+      "en": "While Dual-Wielding, +100% Weapon DMG, but +100% ammo consumption.",
+      "zh": "双持期间，武器伤害增加100%，弹药消耗翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 131,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2025_2",
+      "en": "While Dual-Wielding, +125% Weapon DMG, and there is a 50% chance to +100% ammo consumption.",
+      "zh": "双持期间，武器伤害增加125%，有50%的几率弹药消耗翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 132,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2025_3",
+      "en": "While Dual-Wielding, +150% Weapon DMG without additional ammo consumption.",
+      "zh": "双持期间，武器伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 133,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2026_1",
+      "en": "When the remaining ammo in the magazine is 30% or less (or equal to 1), +40% weapon DMG.",
+      "zh": "弹夹弹药不高于30%（或1发）时，武器伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 134,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2026_2",
+      "en": "When the remaining ammo in the magazine is 40% or less (or equal to 1), +80% weapon DMG.",
+      "zh": "弹夹弹药不高于40%（或1发）时，武器伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 135,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2026_3",
+      "en": "When the remaining ammo in the magazine is 50% or less (or equal to 1), +120% weapon DMG.",
+      "zh": "弹夹弹药不高于50%（或1发）时，武器伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 136,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2028_1",
+      "en": "After killing an enemy or destroying an item, Weapon DMG and Explosion DMG +50% for 6s",
+      "zh": "击败敌人或破坏物品后，武器伤害和爆炸伤害增加50%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 137,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2028_2",
+      "en": "After killing an enemy or destroying an item, Weapon DMG and Explosion DMG +75% for 6s",
+      "zh": "击败敌人或破坏物品后，武器伤害和爆炸伤害增加75%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 138,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2028_3",
+      "en": "After killing an enemy or destroying an item, Weapon DMG and Explosion DMG +100% for 20s",
+      "zh": "击败敌人或破坏物品后，武器伤害和爆炸伤害增加100%，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 139,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2029_1",
+      "en": "+10% DMG Resistance and recover 1% HP/s for 6s after killing an enemy or destroying an item.",
+      "zh": "击败敌人或破坏物品后，伤害抗性+10%，每秒回复1%的生命值，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 140,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2029_2",
+      "en": "+15% DMG Resistance and recover 1.5% HP/s for 6s after killing an enemy or destroying an item.",
+      "zh": "击败敌人或破坏物品后，伤害抗性+15%，每秒回复1.5%的生命值，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 141,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2029_3",
+      "en": "+20% DMG Resistance and recover 2% HP/s for 20s after killing an enemy or destroying an item.",
+      "zh": "击败敌人或破坏物品后，伤害抗性+20%，每秒回复2%的生命值，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 142,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2030_1",
+      "en": "+20 Max HP. During dual-wielding, Max HP bonus is doubled",
+      "zh": "生命上限+20。双持期间效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 143,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2030_2",
+      "en": "+40 Max HP. During dual-wielding, Max HP bonus is doubled",
+      "zh": "生命上限+40。双持期间效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 144,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2030_3",
+      "en": "+60 Max HP. During dual-wielding, Max HP bonus is doubled, and there's a 50% chance of recovering HP equivalent to DMG taken when injured.",
+      "zh": "生命上限+60。双持期间效果翻倍，且受到伤害后，有50%的几率回复等量的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 145,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2031_1|talent_briefdesc_2031_1",
+      "en": "When max HP decreased by 25%, immune to normal damage for 2s.",
+      "zh": "累计受到生命上限25%的伤害后，免疫普通伤害，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 146,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2031_2|talent_briefdesc_2031_2",
+      "en": "When max HP decreased by 25%, immune to normal damage for 3s.",
+      "zh": "累计受到生命上限25%的伤害后，免疫普通伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 147,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2031_3|talent_briefdesc_2031_3",
+      "en": "When max HP decreased by 10%, immune to normal damage for 4s.",
+      "zh": "累计受到生命上限10%的伤害后，免疫普通伤害，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 148,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2032_1",
+      "en": "During the Dual-Wield, recover to 30% of Max HP when taking first 2 lethal damage, and immune to damage for 1s",
+      "zh": "开启双持后，前2次受到致命伤害时，回复至30%最大生命值，并免疫伤害1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 149,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2032_2",
+      "en": "During the Dual-Wield, recover to 40% of Max HP when taking first 3 lethal damage, and immune to damage for 1s",
+      "zh": "开启双持后，前3次受到致命伤害时，回复至40%最大生命值，并免疫伤害1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 150,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2032_3",
+      "en": "During the Dual-Wield, recover to 50% of Max HP when taking first 4 lethal damage, and immune to damage for 1s. When all charges are used, recover to 1 charge after 4s",
+      "zh": "开启双持后，前4次受到致命伤害时，回复至50%最大生命值，并免疫伤害1秒；每当次数用完，4秒后回复至1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 151,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2033_1",
+      "en": "+50% duration to dual-wielding",
+      "zh": "精英双持的持续时间增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 152,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2033_2",
+      "en": "+75% duration to dual-wielding",
+      "zh": "精英双持的持续时间增加75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 153,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2033_3",
+      "en": "Doubled the duration of Dual-wielding. While dual-wielding, every 20 ammo consumed +2s to the duration.",
+      "zh": "精英双持的持续时间增加100%。双持期间，每消耗20发弹药，双持的持续时间回复2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 154,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2034_1|talent_briefdesc_2034_1|talent_intro_2034",
+      "en": "+30% RoF and Accuracy while dual-wielding. When dual-wield ends, -1s next dual-wield cooldown for every 1s of remaining duration.",
+      "zh": "双持期间，射击速度和精准度增加30%。双持结束时，每剩余1秒的持续时间，下次精英双持的冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 155,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2035_1",
+      "en": "+20% to Lucky Shot Chance while dual-wielding",
+      "zh": "双持期间，幸运一击几率+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 156,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2035_2",
+      "en": "+30% to Lucky Shot Chance while dual-wielding",
+      "zh": "双持期间，幸运一击几率+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 157,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2035_3",
+      "en": "+40% Lucky Shot Chance while dual-wielding. When triggering a crit hit and a lucky shot simultaneously, gain an additional +20% Lucky Shot Chance for 1s.",
+      "zh": "双持期间，幸运一击几率+40%，若同时触发暴击和幸运一击，幸运一击几率额外+20%，持续1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 158,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2036_1",
+      "en": "Recovers 5 reserve ammo per second. While dual-wielding, doubles the amount of ammo recovery, and grants you a 20% chance not to consume ammo upon shooting.",
+      "zh": "每秒回复5发备弹。双持期间，回复量翻倍，且射击时有20%几率不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 159,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2036_2",
+      "en": "Recovers 10 reserve ammo per second. While dual-wielding, doubles the amount of ammo recovery, and grants you a 35% chance not to consume ammo upon shooting.",
+      "zh": "每秒回复10发备弹。双持期间，回复量翻倍，且射击时有35%几率不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 160,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2036_3",
+      "en": "Recovers 15 reserve ammo per second. While dual-wielding, doubles the amount of ammo recovery, and grants you a 50% chance not to consume ammo upon shooting.",
+      "zh": "每秒回复15发备弹。双持期间，回复量翻倍，且射击时有50%几率不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 161,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2037_1",
+      "en": "Explosion AoE for grenades and explosives weapon +2m, and explosion DMG +30%.",
+      "zh": "触爆手雷和爆炸类武器的爆炸范围+2米，爆炸伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 162,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2037_2",
+      "en": "Explosion AoE for grenades and explosives weapon +4m, and explosion DMG +45%.",
+      "zh": "触爆手雷和爆炸类武器的爆炸范围+4米，爆炸伤害增加45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 163,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2037_3",
+      "en": "Explosion AoE for grenades and explosives weapon +6m, and explosion DMG +100%.",
+      "zh": "触爆手雷和爆炸类武器的爆炸范围+6米，爆炸伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 164,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2038_1",
+      "en": "Explosive Grenade Base DMG +100%; there is a 30% chance of not consuming a grenade",
+      "zh": "触爆手雷的基础伤害增加100%，投掷时有30%的几率不消耗手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 165,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2038_2",
+      "en": "Explosive Grenade Base DMG +150%; there is a 45% chance of not consuming a grenade",
+      "zh": "触爆手雷的基础伤害增加150%，投掷时有45%的几率不消耗手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 166,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2038_3",
+      "en": "Explosive Grenade Base DMG +200%; there is a 60% chance of not consuming a grenade, and gain one grenade every 10s",
+      "zh": "触爆手雷的基础伤害增加200%，投掷时有60%的几率不消耗手雷，且每10秒获得一颗手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 167,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2039_1",
+      "en": "+20% explosion DMG; +5% DMG dealt for each enemy within the explosion range",
+      "zh": "爆炸伤害增加20%。爆炸范围内每存在一个敌人，本次爆炸伤害额外增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 168,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2039_2",
+      "en": "+40% explosion DMG; +7% DMG dealt for each enemy within the explosion range",
+      "zh": "爆炸伤害增加40%。爆炸范围内每存在一个敌人，本次爆炸伤害额外增加7%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 169,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2039_3",
+      "en": "+60% explosion DMG; +9% DMG dealt and +9% chance to deal double DMG for each enemy within the explosion range",
+      "zh": "爆炸伤害增加60%。爆炸范围内每存在一个敌人，本次爆炸伤害额外增加9%，造成双倍伤害的几率增加9%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 170,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2041_1|talent_briefdesc_2041_1|talent_intro_2041",
+      "en": "During Dual-Wielding, gain +3% Weapon DMG and +1% lucky shot chance every 0.5s with continuous firing (up to 20 stacks). \\nLose 5 stacks every 0.5s when not firing.",
+      "zh": "双持期间，每持续射击0.5秒，武器伤害增加3%，幸运一击几率+1%（最高20层，停止射击时每0.5秒失去5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 171,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2042_1",
+      "en": "-20% Reload Time, +30% Weapon DMG within 4s after reloading",
+      "zh": "换弹时间减少20%，且换弹后的4秒内，武器伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 172,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2042_2",
+      "en": "-35% Reload Time, +60% Weapon DMG within 5s after reloading",
+      "zh": "换弹时间减少35%，且换弹后的5秒内，武器伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 173,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2042_3",
+      "en": "-50% Reload Time, +100% Weapon DMG within 6s after reloading",
+      "zh": "换弹时间减少50%，且换弹后的6秒内，武器伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 174,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2043_1",
+      "en": "Increase 30% Total DMG if grenades or explosive weapons deal DMG to only one enemy",
+      "zh": "触爆手雷和爆炸类武器仅命中一个敌人时，所造成的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 175,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2043_2",
+      "en": "Increase 45% Total DMG if grenades or explosive weapons deal DMG to only one enemy",
+      "zh": "触爆手雷和爆炸类武器仅命中一个敌人时，所造成的最终伤害提高45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 176,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2043_3",
+      "en": "Increase 60% Total DMG if grenades or explosive weapons deal DMG to 3 enemies or fewer",
+      "zh": "触爆手雷和爆炸类武器命中3个或以下的敌人时，所造成的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 177,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2044_1|talent_briefdesc_2044_1|talent_intro_2044",
+      "en": "Toss 2 grenades instead of 1 with no additional consumption.",
+      "zh": "主动投掷手雷时，会同时投出两颗手雷，但手雷的消耗不变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 178,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2102_1",
+      "en": "Energy Orb freezes enemies for 2 more seconds.",
+      "zh": "源力法球锁定效果的持续时间+2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 179,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2102_2",
+      "en": "Energy Orb freezes enemies for 4 more seconds.",
+      "zh": "源力法球锁定效果的持续时间+4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 180,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2102_3",
+      "en": "Energy Orb freezes enemies for 6 more seconds with -30% CD.",
+      "zh": "源力法球锁定效果的持续时间+6秒，冷却时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 181,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2103_1",
+      "en": "Explosion radius for Energy Orb is increased by 2m, freeze effect and DMG will bypass barriers.",
+      "zh": "源力法球的爆炸范围+2米，且伤害和锁定效果可以无视地形的阻挡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 182,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2103_2",
+      "en": "Explosion radius for Energy Orb is increased by 4m, freeze effect and DMG will bypass barriers.",
+      "zh": "源力法球的爆炸范围+4米，且伤害和锁定效果可以无视地形的阻挡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 183,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2103_3",
+      "en": "Explosion radius for Energy Orb is increased by 6m, freeze effect and DMG will bypass barriers and DMG is increased by 50% for each target hit.",
+      "zh": "源力法球的爆炸范围+6米，且伤害和锁定效果可以无视地形的阻挡，源力法球每命中一个敌人，技能伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 184,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2104_1",
+      "en": "Energy Orb gains 1 more charge.",
+      "zh": "源力法球的储存上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 185,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2104_2",
+      "en": "Energy Orb gains 2 more charges.",
+      "zh": "源力法球的储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 186,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2104_3",
+      "en": "Energy Orb gains 5 more charges.",
+      "zh": "源力法球的储存上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 187,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2105_1",
+      "en": "Energy Orb deals +200% damage and has a 50% chance to explode twice.",
+      "zh": "源力法球的基础伤害增加200%，并有50%几率爆炸2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 188,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2205_2",
+      "en": "Recover 100% of your Armor after hitting an enemy with Leap or 25% if you do not hit any targets",
+      "zh": "跃击每命中一个敌人，护甲值回复100%。未命中时，护甲值回复25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 189,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2106_1",
+      "en": "After casting Energy Orb, +300% weapon DMG on the next hit and deal 50% DMG to enemies adjacent to initial target.",
+      "zh": "使用源力法球后，下次射击命中敌人时，武器伤害增加300%，并对目标周围的敌人造成50%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 190,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2106_2",
+      "en": "After casting Energy Orb, +400% weapon DMG on the next hit and deal 75% DMG to enemies adjacent to initial target.",
+      "zh": "使用源力法球后，下次射击命中敌人时，武器伤害增加400%，并对目标周围的敌人造成75%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 191,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2106_3",
+      "en": "After casting Energy Orb, +500% weapon DMG on the next hit and deal 100% DMG to enemies adjacent to initial target.",
+      "zh": "使用源力法球后，下次射击命中敌人时，武器伤害增加500%，并对目标周围的敌人造成100%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 192,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2109_1",
+      "en": "After killing an enemy affected by any Elemental Effect, +40% RoF for 6s.",
+      "zh": "击败处于元素异常的敌人后，射击速度增加40%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 193,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2109_2",
+      "en": "After killing an enemy affected by any Elemental Effect, +50% RoF for 6s.",
+      "zh": "击败处于元素异常的敌人后，射击速度增加50%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 194,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2109_3",
+      "en": "After hitting an enemy affected by any Elemental Effect, +60% RoF for 6s.",
+      "zh": "射击命中处于元素异常的敌人后，射击速度增加60%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 195,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2111_1",
+      "en": "+30% DMG to enemies affected by any Elemental Effect.",
+      "zh": "对处于元素异常的敌人所造成的伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 196,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2111_2",
+      "en": "+60% DMG to enemies affected by any Elemental Effect.",
+      "zh": "对处于元素异常的敌人所造成的伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 197,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2111_3",
+      "en": "+120% DMG to enemies affected by any Elemental Effect.",
+      "zh": "对处于元素异常的敌人所造成的伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 198,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2113_1",
+      "en": "Smoke Grenade capacity +4.",
+      "zh": "烟雾手雷的储存上限+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 199,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2113_2",
+      "en": "Smoke Grenade capacity +8 .",
+      "zh": "烟雾手雷的储存上限+8",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 200,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2113_3",
+      "en": "Smoke Grenade capacity +12, recover 1 grenade for every 2 grenades used",
+      "zh": "烟雾手雷的储存上限+12，每投掷2颗手雷，回复1颗手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 201,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2116_1",
+      "en": "Enemies affected by your grenades will deal -40% DMG and take +20% DMG for 6s",
+      "zh": "烟雾手雷会使敌人造成的伤害减少40%，受到的伤害额外增加20%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 202,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2116_2",
+      "en": "Enemies affected by your grenades will deal -50% DMG and take +40% DMG for 6s",
+      "zh": "烟雾手雷会使敌人造成的伤害减少50%，受到的伤害额外增加40%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 203,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2116_3",
+      "en": "Enemies affected by your grenades will deal -60% DMG and take +60% DMG for 20s",
+      "zh": "烟雾手雷会使敌人造成的伤害减少60%，受到的伤害额外增加60%，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 204,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2119_1|talent_briefdesc_2119_1|talent_intro_2119",
+      "en": "After casting Energy Orb, +60% Shield recharge speed, -60% Shield recharge delay and the recharge cannot be interrupted for 6s.",
+      "zh": "使用源力法球后，护盾回复速度增加60%，护盾回复间隔减少60%，且护盾在回复时不会被打断，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 205,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2120_1",
+      "en": "After throwing a Smoke Grenade, +30 max Shield for 6s.",
+      "zh": "使用烟雾手雷后，护盾上限+30，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 206,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2120_2",
+      "en": "After throwing a Smoke Grenade, +60 max Shield for 6s.",
+      "zh": "使用烟雾手雷后，护盾上限+60，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 207,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2120_3",
+      "en": "After using the Smoke Grenade, +90 max shield, and gain immunity to Elemental Effects for 20s.",
+      "zh": "使用烟雾手雷后，护盾上限+90，持续20秒，同时免疫元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 208,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2123_1|talent_briefdesc_2123_1|talent_intro_2123",
+      "en": "Energy Orb gains the same elemental category as the currently held weapon, with a 100% chance of Elemental Effect",
+      "zh": "源力法球获得和当前所持武器相同的元素属性，其元素异常几率为100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 209,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2124_1",
+      "en": "Smoke Grenades base DMG +300%",
+      "zh": "烟雾手雷的基础伤害增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 210,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2124_2",
+      "en": "Smoke Grenades base DMG +400%",
+      "zh": "烟雾手雷的基础伤害增加400%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 211,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2124_3",
+      "en": "Smoke Grenades base DMG +500%, and gain +100% base DMG per second after explosion.",
+      "zh": "烟雾手雷的基础伤害增加500%，且在爆炸后每秒额外增加100%的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 212,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2125_1|talent_briefdesc_2125_1|talent_desc_3108_1|talent_briefdesc_3108_1|seasonpassive_desc_4007_51607_1",
+      "en": "Fire DMG +40%",
+      "zh": "火焰伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 213,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2125_2|talent_briefdesc_2125_2|talent_desc_3108_2|talent_briefdesc_3108_2|s6diceability_desc_51313_3|seasonpassive_desc_4007_51607_2",
+      "en": "Fire DMG +80%",
+      "zh": "火焰伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 214,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2125_3|talent_briefdesc_2125_3",
+      "en": "+120% Fire DMG, and double the DMG caused by Burning Effect and Combustion Effect",
+      "zh": "火焰伤害增加120%，燃烧异常与爆炸异常所造成的伤害翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 215,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2126_1|talent_briefdesc_2126_1|seasonpassive_desc_4007_51608_1",
+      "en": "+40% Lightning DMG",
+      "zh": "雷电伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 216,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2126_2|talent_briefdesc_2126_2|s6diceability_desc_51314_3|seasonpassive_desc_4007_51608_2|state_desc_39721_2",
+      "en": "+80% Lightning DMG",
+      "zh": "雷电伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 217,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2126_3",
+      "en": "+120% Lightning DMG and +120% Weapon DMG against enemies affected by Shock effect",
+      "zh": "雷电伤害增加120%，射击处于电击异常的敌人时，武器伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 218,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2127_1|talent_briefdesc_2127_1|talent_desc_3813_1|talent_briefdesc_3813_1|seasonpassive_desc_4007_51609_1",
+      "en": "+40% Corrosion DMG",
+      "zh": "腐蚀伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 219,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2127_2|talent_briefdesc_2127_2|talent_desc_3813_2|talent_briefdesc_3813_2|s6diceability_desc_51315_3|seasonpassive_desc_4007_51609_2|state_desc_39722_2",
+      "en": "+80% Corrosion DMG",
+      "zh": "腐蚀伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 220,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2127_3|talent_briefdesc_2127_3",
+      "en": "+120% Corrosion DMG, and a critical hit against an enemy will create a smoke zone equivalent to a detonated smoke grenade (Each enemy triggers at most once every 3 seconds).",
+      "zh": "腐蚀伤害增加120%。暴击时，在敌人脚下产生一团烟雾，其效果等同于爆炸一颗烟雾手雷（每个敌人每3秒最多触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 221,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2129_1|talent_briefdesc_2129_1|talent_intro_2129",
+      "en": "Enemies affected by [Gas Grenade] explode when defeated.",
+      "zh": "被烟雾手雷影响的敌人，在被击败后会发生爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 222,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2202_1",
+      "en": "+200% Leap base DMG. The cooldown is reduced by 1s for every enemy defeated by it.",
+      "zh": "跃击的基础伤害增加200%。跃击每击败一个敌人，其剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 223,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2202_2",
+      "en": "+400% Leap base DMG. The cooldown is reduced by 2s for every enemy defeated by it.",
+      "zh": "跃击的基础伤害增加400%。跃击每击败一个敌人，其剩余冷却时间-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 224,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2202_3",
+      "en": "+600% Leap base DMG. The cooldown is reset if Leap kills an enemy.",
+      "zh": "跃击的基础伤害增加600%。跃击击败敌人时，重置跃击的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 225,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2203_1",
+      "en": "-50% DMG taken for 2s after hitting an enemy or breaking an object with Leap.",
+      "zh": "跃击命中后，受到的伤害额外降低50%，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 226,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2203_2",
+      "en": "-100% DMG taken for 2s after hitting an enemy or breaking an object with Leap.",
+      "zh": "跃击命中后，受到的伤害额外降低100%，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 227,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2203_3",
+      "en": "DMG taken recovers armor for 3s after hitting an enemy or breaking an object with Leap.",
+      "zh": "跃击命中后，受到的伤害会转化为护甲值回复，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 228,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2205_1",
+      "en": "Recover 40% of your Armor after hitting an enemy with Leap or 20% if you do not hit any targets",
+      "zh": "跃击每命中一个敌人，护甲值回复40%。未命中时，护甲值回复20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 229,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2207_1",
+      "en": "Cleave AoE +2m, +20% DMG for every enemy within skill range.",
+      "zh": "挥砍的伤害范围+2米，伤害范围内每存在一个敌人，挥砍的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 230,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2207_2",
+      "en": "Cleave AoE +3m, +30% DMG for every enemy within skill range.",
+      "zh": "挥砍的伤害范围+3米，伤害范围内每存在一个敌人，挥砍的伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 231,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2207_3",
+      "en": "Cleave AoE +5m, +40% DMG for every enemy within skill range.",
+      "zh": "挥砍的伤害范围+5米，伤害范围内每存在一个敌人，挥砍的伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 232,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2208_1",
+      "en": "+100% Cleave base DMG. +50% weapon DMG on your next shot/slash after a Cleave.",
+      "zh": "挥砍的基础伤害增加100%。使用挥砍后，下次射击时，武器伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 233,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2208_2",
+      "en": "+200% Cleave base DMG. +100% weapon DMG on your next shot/slash after a Cleave.",
+      "zh": "挥砍的基础伤害增加200%。使用挥砍后，下次射击时，武器伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 234,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2208_3",
+      "en": "+300% Cleave base DMG. +150% weapon DMG on your next shot/slash after a Cleave.",
+      "zh": "挥砍的基础伤害增加300%。使用挥砍后，下次射击时，武器伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 235,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2210_1|talent_briefdesc_2210_1|talent_intro_2210",
+      "en": "Deal increased Cleave DMG to enemies with lower HP, and Cleave's base damage is permanently increased by +5 for each enemy slain by Cleave. (Include the enemies slain previously)",
+      "zh": "敌人的生命值越低，挥砍造成的伤害越高。挥砍每击败一个敌人，挥砍的基础伤害+5（包括获得该觉醒前的击败）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 236,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2212_1",
+      "en": "+3 Cleave capacity. Restore 1 use upon killing an enemy with Cleave.",
+      "zh": "挥砍的储存上限+3，挥砍击败敌人后会回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 237,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2212_2",
+      "en": "+6 Cleave capacity. Restore 2 uses upon killing an enemy with Cleave.",
+      "zh": "挥砍的储存上限+6，挥砍击败敌人后会回复2次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 238,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2212_3",
+      "en": "+10 Cleave capacity. Restore 3 uses upon killing an enemy with Cleave.",
+      "zh": "挥砍的储存上限+10，挥砍击败敌人后会回复3次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 239,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2214_1",
+      "en": "+40% DMG to enemies within 7m.",
+      "zh": "对7米范围内的敌人造成的伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 240,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2214_2",
+      "en": "+80% DMG to enemies within 7m.",
+      "zh": "对7米范围内的敌人造成的伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 241,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2214_3",
+      "en": "+150% DMG to enemies within 12m.",
+      "zh": "对12米范围内的敌人造成的伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 242,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2216_1",
+      "en": "+30% weapon DMG and +20% Lucky Shot chance when the magazine is full . The first 3 shots after reloading consume no ammo.",
+      "zh": "弹夹为满时，武器伤害增加30%，幸运一击几率+20%；换弹后的前3次射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 243,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2216_2",
+      "en": "+60% weapon DMG and +30% Lucky Shot chance when the magazine is full . The first 4 shots after reloading consume no ammo.",
+      "zh": "弹夹为满时，武器伤害增加60%，幸运一击几率+30%；换弹后的前4次射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 244,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2216_3",
+      "en": "+100% weapon DMG and +40% Lucky Shot chance when the magazine is full . The first 5 shots after reloading consume no ammo.",
+      "zh": "弹夹为满时，武器伤害增加100%，幸运一击几率+40%；换弹后的前5次射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 245,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2130_1",
+      "en": "Smoke grenades last for 1 more second and the damage interval is decreased by 20%.",
+      "zh": "烟雾手雷的持续时间+1秒，伤害触发间隔减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 253,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2130_2",
+      "en": "Smoke grenades last for 2 more seconds and the damage interval is decreased by 30%.",
+      "zh": "烟雾手雷的持续时间+2秒，伤害触发间隔减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 256,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2130_3",
+      "en": "Smoke grenades last for 3 more seconds and the damage interval is decreased by 50%.",
+      "zh": "烟雾手雷的持续时间+3秒，伤害触发间隔减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 261,
+      "section": "NormalText",
+      "rawKey": "talent_name_2130",
+      "en": "Smoke Genius",
+      "zh": "烟雾大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 319,
+      "section": "NormalText",
+      "rawKey": "relic_name_5701|suit_item_15009_4|suit_item_15027_3|seasonsuit_item_15027_3|monsterrelic_name_25701|suit_item_15301_5|suit_item_15306_3|seasonsuit_item_15220_3|seasonsuit_item_15225_5|suit_item_15320_2|seasonsuit_item_15236_2|suit_item_15325_2",
+      "en": "Brutal Gloves",
+      "zh": "野蛮拳套",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 320,
+      "section": "NormalText",
+      "rawKey": "relic_name_5702|suit_item_15043_4|seasonsuit_item_15043_4|monsterrelic_name_25702",
+      "en": "Deflection Shield",
+      "zh": "偏折护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 321,
+      "section": "NormalText",
+      "rawKey": "relic_name_5703|suit_item_15024_4|suit_item_15026_5|suit_item_15089_1|seasonsuit_item_15024_4|seasonsuit_item_15026_5|monsterrelic_name_25703",
+      "en": "Paranormality",
+      "zh": "异能之躯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 322,
+      "section": "NormalText",
+      "rawKey": "relic_name_5704|suit_item_15020_3|suit_item_15049_3|seasonsuit_item_15020_3|monsterrelic_name_25704",
+      "en": "Flesh and Bones",
+      "zh": "血肉之躯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 323,
+      "section": "NormalText",
+      "rawKey": "relic_name_5705|state_name_1079|state_name_1081|state_name_1498|suit_item_15048_1|monsterrelic_name_25705",
+      "en": "Lifesaver",
+      "zh": "救命稻草",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 324,
+      "section": "NormalText",
+      "rawKey": "relic_name_5706|suit_item_15045_1|relic_name_15704|monsterrelic_name_25706",
+      "en": "On the House",
+      "zh": "铁毛公鸡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 325,
+      "section": "NormalText",
+      "rawKey": "relic_name_5707|state_name_1460|suit_item_15010_2|suit_item_15087_1|monsterrelic_name_25707",
+      "en": "Bloody Ammo",
+      "zh": "浸血弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 326,
+      "section": "NormalText",
+      "rawKey": "relic_name_5708|state_name_1076|suit_item_15009_2|monsterrelic_name_25708|suit_item_15319_2|seasonsuit_item_15235_2",
+      "en": "Perfect Sixth",
+      "zh": "六发夺命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 327,
+      "section": "NormalText",
+      "rawKey": "relic_name_5709|state_name_1107|state_name_1462|suit_item_15036_5|seasonsuit_item_15036_5|monsterrelic_name_25709",
+      "en": "Improved Clip",
+      "zh": "改良弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 328,
+      "section": "NormalText",
+      "rawKey": "relic_name_5710|state_name_1078|state_name_1088|suit_item_15040_3|suit_item_15050_3|seasonsuit_item_15040_3|monsterrelic_name_25710|suit_item_15308_4|seasonsuit_item_15222_4|suit_item_15315_2|seasonsuit_item_15231_2",
+      "en": "Preemptive Strike",
+      "zh": "先声夺人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 329,
+      "section": "NormalText",
+      "rawKey": "relic_name_5711|suit_item_15010_4|suit_item_15038_3|suit_item_15098_4|seasonsuit_item_15038_3|seasonsuit_item_15098_4|monsterrelic_name_25711|suit_item_15303_4|seasonsuit_item_15227_4",
+      "en": "Bluff",
+      "zh": "虚张声势",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 330,
+      "section": "NormalText",
+      "rawKey": "relic_name_5712|state_name_1108|state_name_1369|state_name_1370|suit_item_15025_3|suit_item_15049_1|state_name_1835|state_name_1836|seasonsuit_item_15025_3|monsterrelic_name_25712|suit_item_15301_2|seasonsuit_item_15225_2",
+      "en": "Resolute",
+      "zh": "破釜沉舟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 331,
+      "section": "NormalText",
+      "rawKey": "relic_name_5713|state_name_1109|state_name_1372|suit_item_15013_5|suit_item_15022_5|relic_name_15702|seasonsuit_item_15022_5|monsterrelic_name_25713|suit_item_15321_5|seasonsuit_item_15237_5",
+      "en": "Elemental Relic",
+      "zh": "元素圣物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 332,
+      "section": "NormalText",
+      "rawKey": "relic_name_5714|suit_item_15013_4|monsterrelic_name_25714",
+      "en": "Elemental Bestowment",
+      "zh": "元素馈赠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 333,
+      "section": "NormalText",
+      "rawKey": "relic_name_5715|suit_item_15014_5|monsterrelic_name_25715",
+      "en": "Elemental Power",
+      "zh": "元素奥能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 334,
+      "section": "NormalText",
+      "rawKey": "relic_name_5716|state_name_1227|suit_item_15048_2|monsterrelic_name_25716",
+      "en": "Triple Comeback",
+      "zh": "三重轮回",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 335,
+      "section": "NormalText",
+      "rawKey": "relic_name_5717|suit_item_15020_2|suit_item_15043_3|seasonsuit_item_15020_2|seasonsuit_item_15043_3|monsterrelic_name_25717",
+      "en": "Sanguine Relic",
+      "zh": "鲜血圣物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 336,
+      "section": "NormalText",
+      "rawKey": "relic_name_5718|suit_item_15023_5|suit_item_15030_3|suit_item_15068_2|seasonsuit_item_15023_5|seasonsuit_item_15030_3|seasonsuit_item_15068_2|monsterrelic_name_25718",
+      "en": "Double Exhilaration",
+      "zh": "双倍惊喜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 337,
+      "section": "NormalText",
+      "rawKey": "relic_name_5719|state_name_1373|suit_item_15049_4|monsterrelic_name_25719|suit_item_15306_5|seasonsuit_item_15220_5",
+      "en": "Terminal Lucidity",
+      "zh": "回光返照",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 338,
+      "section": "NormalText",
+      "rawKey": "relic_name_5720|suit_item_15004_5|suit_item_15028_3|seasonsuit_item_15028_3|monsterrelic_name_25720",
+      "en": "Hawkeye Sight",
+      "zh": "鹰眼瞄具",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 339,
+      "section": "NormalText",
+      "rawKey": "relic_name_5723|suit_item_15008_2|monsterrelic_name_25723",
+      "en": "Giant slayer",
+      "zh": "巨人杀手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 340,
+      "section": "NormalText",
+      "rawKey": "relic_name_5724|suit_item_15021_4|suit_item_15042_5|seasonsuit_item_15021_4|seasonsuit_item_15042_5|monsterrelic_name_25724",
+      "en": "Mystic Mirror",
+      "zh": "阴阳魔镜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 341,
+      "section": "NormalText",
+      "rawKey": "relic_name_5725|suit_item_15014_4|suit_item_15038_5|seasonsuit_item_15038_5|monsterrelic_name_25725",
+      "en": "Elemental Cube",
+      "zh": "元素魔方",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 342,
+      "section": "NormalText",
+      "rawKey": "relic_name_5726|state_name_1099|state_name_1161|suit_item_15031_4|suit_item_15043_1|relic_name_15706|seasonsuit_item_15031_4|seasonsuit_item_15043_1|monsterrelic_name_25726",
+      "en": "Dual-edge",
+      "zh": "双刃之剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 343,
+      "section": "NormalText",
+      "rawKey": "relic_name_5727|suit_item_15043_5|relic_name_15708|seasonsuit_item_15043_5|monsterrelic_name_25727|suit_item_15312_4",
+      "en": "Devil's Covenant",
+      "zh": "魔鬼契约",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 344,
+      "section": "NormalText",
+      "rawKey": "relic_name_5728|suit_item_15005_2|monsterrelic_name_25728",
+      "en": "Ammo Belt",
+      "zh": "弹药腰带",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 345,
+      "section": "NormalText",
+      "rawKey": "relic_name_5729|suit_item_15036_4|seasonsuit_item_15036_4|monsterrelic_name_25729",
+      "en": "Snow Boots",
+      "zh": "雪地战靴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 346,
+      "section": "NormalText",
+      "rawKey": "relic_name_5730|state_name_1102|state_name_1354|suit_item_15027_2|seasonsuit_item_15027_2|monsterrelic_name_25730",
+      "en": "Ninja's Discipline",
+      "zh": "忍者无敌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 347,
+      "section": "NormalText",
+      "rawKey": "relic_name_5731|state_name_1103|suit_item_15004_4|monsterrelic_name_25731",
+      "en": "Deadly Counter",
+      "zh": "绝地反击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 348,
+      "section": "NormalText",
+      "rawKey": "relic_name_5732|state_name_1364|suit_item_15089_3|monsterrelic_name_25732",
+      "en": "Silver Medal",
+      "zh": "银质徽章",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 349,
+      "section": "NormalText",
+      "rawKey": "relic_name_5733|suit_item_15024_5|suit_item_15089_4|seasonsuit_item_15024_5|monsterrelic_name_25733",
+      "en": "Gold Medal",
+      "zh": "金质徽章",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 350,
+      "section": "NormalText",
+      "rawKey": "relic_name_5734|suit_item_15085_4|monsterrelic_name_25734",
+      "en": "Spirit Feline",
+      "zh": "灵猫九命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 351,
+      "section": "NormalText",
+      "rawKey": "relic_name_5735|state_name_1397|suit_item_15005_3|monsterrelic_name_25735",
+      "en": "Magic Magazine",
+      "zh": "魔术弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 352,
+      "section": "NormalText",
+      "rawKey": "relic_name_5736|suit_item_15006_2|suit_item_15097_2|seasonsuit_item_15097_2|monsterrelic_name_25736",
+      "en": "Genesis",
+      "zh": "无中生有",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 353,
+      "section": "NormalText",
+      "rawKey": "relic_name_5738|suit_item_15043_2|suit_item_15047_5|seasonsuit_item_15043_2|monsterrelic_name_25738",
+      "en": "Deadly Curse",
+      "zh": "厄运诅咒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 354,
+      "section": "NormalText",
+      "rawKey": "relic_name_5739|suit_item_15004_3|suit_item_15028_5|seasonsuit_item_15028_5|monsterrelic_name_25739",
+      "en": "Penetration Bullet",
+      "zh": "穿甲子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 355,
+      "section": "NormalText",
+      "rawKey": "relic_name_5740|state_name_1101|state_name_1365|suit_item_15022_4|suit_item_15085_1|seasonsuit_item_15022_4|monsterrelic_name_25740",
+      "en": "Elemental Convergence",
+      "zh": "元素汇流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 356,
+      "section": "NormalText",
+      "rawKey": "relic_name_5741|state_name_1100|suit_item_15001_5|suit_item_15002_5|suit_item_15003_5|monsterrelic_name_25741|suit_item_15308_3|seasonsuit_item_15222_3",
+      "en": "Elemental Weave",
+      "zh": "元素编织",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 357,
+      "section": "NormalText",
+      "rawKey": "relic_name_5742|state_name_1379|state_name_1430|suit_item_15018_2|suit_item_15070_3|seasonsuit_item_15070_3|monsterrelic_name_25742",
+      "en": "Fountain of Life",
+      "zh": "生命之源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 358,
+      "section": "NormalText",
+      "rawKey": "relic_name_5743|state_name_1127|state_name_1381|suit_item_15029_3|suit_item_15042_3|suit_item_15096_3|seasonsuit_item_15029_3|seasonsuit_item_15042_3|seasonsuit_item_15096_3|monsterrelic_name_25743",
+      "en": "Flowing Wind",
+      "zh": "随风而动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 359,
+      "section": "NormalText",
+      "rawKey": "relic_name_5744|suit_item_15044_4|suit_item_15045_4|state_name_1881|seasonsuit_item_15044_4|monsterrelic_name_25744",
+      "en": "Unfettered Will",
+      "zh": "为所欲为",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 360,
+      "section": "NormalText",
+      "rawKey": "relic_name_5745|state_name_1128|state_name_1398|state_name_1463|suit_item_15048_4|monsterrelic_name_25745",
+      "en": "Rock-Hard Determination",
+      "zh": "坚如磐石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 361,
+      "section": "NormalText",
+      "rawKey": "relic_name_5746|suit_item_15029_2|suit_item_15042_2|seasonsuit_item_15029_2|seasonsuit_item_15042_2|monsterrelic_name_25746",
+      "en": "Persistent",
+      "zh": "愈挫愈坚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 362,
+      "section": "NormalText",
+      "rawKey": "relic_name_5747|state_name_1129|suit_item_15033_5|seasonsuit_item_15033_5|monsterrelic_name_25747",
+      "en": "Deft Hands",
+      "zh": "妙手空空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 363,
+      "section": "NormalText",
+      "rawKey": "relic_name_5748|state_name_1122|suit_item_15021_5|seasonsuit_item_15021_5|monsterrelic_name_25748",
+      "en": "Arms Dealer",
+      "zh": "军火商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 364,
+      "section": "NormalText",
+      "rawKey": "relic_name_5749|state_name_1123|state_name_1385|suit_item_15018_3|monsterrelic_name_25749|suit_item_15325_5",
+      "en": "Lightless Shield",
+      "zh": "无光之盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 365,
+      "section": "NormalText",
+      "rawKey": "relic_name_5750|state_name_1124|state_name_1386|state_name_1387|suit_item_15089_2|monsterrelic_name_25750",
+      "en": "Phantom Skin",
+      "zh": "幽魂皮肤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 366,
+      "section": "NormalText",
+      "rawKey": "relic_name_5751|suit_item_15021_3|suit_item_15032_5|seasonsuit_item_15021_3|seasonsuit_item_15032_5|monsterrelic_name_25751",
+      "en": "Magic Watch",
+      "zh": "魔术怀表",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 367,
+      "section": "NormalText",
+      "rawKey": "relic_name_5752|suit_item_15003_4|suit_item_15014_3|monsterrelic_name_25752",
+      "en": "Magnetic Coil",
+      "zh": "电磁线圈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 368,
+      "section": "NormalText",
+      "rawKey": "relic_name_5753|suit_item_15007_5|monsterrelic_name_25753",
+      "en": "Final Judgement",
+      "zh": "终焉审判",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 369,
+      "section": "NormalText",
+      "rawKey": "relic_name_5754|suit_item_15015_3|seasonsuit_item_15207_3|monsterrelic_name_25754",
+      "en": "Abnormal Speed",
+      "zh": "异能神速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 370,
+      "section": "NormalText",
+      "rawKey": "relic_name_5755|suit_item_15016_2|relictalent_name_50021|monsterrelic_name_25755",
+      "en": "Thorny Carapace",
+      "zh": "荆棘外壳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 371,
+      "section": "NormalText",
+      "rawKey": "relic_name_5756|suit_item_15019_3|suit_item_15050_4|seasonsuit_item_15019_3|monsterrelic_name_25756",
+      "en": "Coin Shot",
+      "zh": "投币攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 372,
+      "section": "NormalText",
+      "rawKey": "relic_name_5757|suit_item_15011_2|suit_item_15032_4|seasonsuit_item_15032_4|monsterrelic_name_25757",
+      "en": "Flowing Time",
+      "zh": "时光如水",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 373,
+      "section": "NormalText",
+      "rawKey": "relic_name_5758|suit_item_15033_4|suit_item_15086_5|seasonsuit_item_15033_4|seasonsuit_item_15086_5|monsterrelic_name_25758",
+      "en": "Advanced Depot",
+      "zh": "高级弹库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 374,
+      "section": "NormalText",
+      "rawKey": "relic_name_5759|suit_item_15007_2|suit_item_15036_3|seasonsuit_item_15036_3|monsterrelic_name_25759|suit_item_15307_4|seasonsuit_item_15221_4|suit_item_15317_5|suit_item_15319_4|seasonsuit_item_15233_5|seasonsuit_item_15235_4",
+      "en": "Mid-Air Strike",
+      "zh": "凌空打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 375,
+      "section": "NormalText",
+      "rawKey": "relic_name_5760|suit_item_15061_2|seasonsuit_item_15061_2|monsterrelic_name_25760|suit_item_15311_3",
+      "en": "Advanced Joggers",
+      "zh": "高级跑鞋",
+      "wrapFont": true
+    }
+  ]
+}

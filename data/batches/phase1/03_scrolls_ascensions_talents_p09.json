@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p09",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 4312,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2039_1",
+      "en": "+20% explosion DMG and +5% DMG dealt within the explosion range.",
+      "zh": "爆炸伤害增加20%。爆炸伤害额外增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4313,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2039_2",
+      "en": "+40% explosion DMG and +7% DMG dealt within the explosion range.",
+      "zh": "爆炸伤害增加40%。爆炸伤害额外增加7%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4314,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2039_3",
+      "en": "+60% explosion DMG; +9% DMG dealt and +9% chance to deal double DMG within the explosion range.",
+      "zh": "爆炸伤害增加60%。爆炸伤害额外增加9%，且造成双倍伤害的几率增加9%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4315,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2042_1",
+      "en": "-20% Reload Time, and +30% Weapon DMG for 4s.",
+      "zh": "换弹时间减少20%。武器伤害增加30%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4316,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2042_2",
+      "en": "-35% Reload Time, and +60% Weapon DMG for 5s.",
+      "zh": "换弹时间减少35%。武器伤害增加60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4317,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2042_3",
+      "en": "-50% Reload Time, and +100% Weapon DMG for 6s.",
+      "zh": "换弹时间减少50%。武器伤害增加100%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4318,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2043_1",
+      "en": "Deal +30% total DMG.",
+      "zh": "所造成的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4319,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2043_2",
+      "en": "Deal +45% total DMG.",
+      "zh": "所造成的最终伤害提高45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4320,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2043_3",
+      "en": "Take effects even if only hits 3 or less enemies, and deal +60% total DMG.",
+      "zh": "命中3个或以下的敌人时也能生效，所造成的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4321,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2102_1",
+      "en": "+2s Duration.",
+      "zh": "持续时间+2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4322,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2102_2",
+      "en": "+4s Duration.",
+      "zh": "持续时间+4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4323,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2102_3",
+      "en": "+6s Duration. -30% Energy Orb CD",
+      "zh": "持续时间+6秒，且源力法球的冷却时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4324,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2103_1",
+      "en": "+2m Explosion radius.",
+      "zh": "爆炸范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4325,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2103_2",
+      "en": "+4m Explosion radius.",
+      "zh": "爆炸范围+4米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4326,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2103_3",
+      "en": "+6m Explosion radius. +50% Skill DMG to current Energy Orb for each enemy it hits.",
+      "zh": "爆炸范围+6米，源力法球每命中一个敌人，技能伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4327,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2104_1",
+      "en": "+1 Storage Capacity",
+      "zh": "储存上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4328,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2104_2",
+      "en": "+2 Storage Capacity",
+      "zh": "储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4329,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2104_3",
+      "en": "+5 Storage Capacity",
+      "zh": "储存上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4330,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2105_1",
+      "en": "+200% Base DMG with a 50% chance of exploding 2 times.",
+      "zh": "基础伤害增加200%，并有50%几率爆炸2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4331,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2205_2",
+      "en": "Recover 100% of your Armor every time after hitting an enemy or 25% if you do not hit any targets.",
+      "zh": "每命中一个敌人，护甲值回复100%。未命中时，护甲值回复25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4332,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2106_1",
+      "en": "+300% Weapon DMG, and deals 50% weapon base DMG to enemies around the target",
+      "zh": "武器伤害增加300%，并对目标周围的敌人造成50%的武器基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4333,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2106_2",
+      "en": "+400% Weapon DMG, and deals 75% weapon base DMG to enemies around the target",
+      "zh": "武器伤害增加400%，并对目标周围的敌人造成75%的武器基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4334,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2106_3",
+      "en": "+500% Weapon DMG, and deals 100% weapon base DMG to enemies around the target",
+      "zh": "武器伤害增加500%，并对目标周围的敌人造成100%的武器基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4335,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2109_1",
+      "en": "+40% RoF",
+      "zh": "射击速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4336,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2109_2",
+      "en": "+50% RoF",
+      "zh": "射击速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4337,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2109_3",
+      "en": "+60% RoF after hitting or killing an enemy that is under any elemental effect",
+      "zh": "射击命中时也能生效，射击速度增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4338,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2111_1",
+      "en": "+30% DMG dealt.",
+      "zh": "造成的伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4339,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2111_2",
+      "en": "+60% DMG dealt.",
+      "zh": "造成的伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4340,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2111_3",
+      "en": "+120% DMG dealt.",
+      "zh": "造成的伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4341,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2113_1",
+      "en": "+4 Storage Capacity",
+      "zh": "储存上限+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4342,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2113_2",
+      "en": "+8 Storage Capacity",
+      "zh": "储存上限+8",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4343,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2113_3",
+      "en": "+12 Max capacity. Recover 1 grenade for every 2 grenades you toss.",
+      "zh": "储存上限+12，每投掷2颗手雷，回复1颗手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4344,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2116_1",
+      "en": "Enemies deal -40% DMG and take +20% DMG for 6s.",
+      "zh": "敌人造成的伤害减少40%，受到的伤害额外增加20%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4345,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2116_2",
+      "en": "Enemies deal 50% less damage and take 50% more damage for 6s",
+      "zh": "敌人造成的伤害减少50%，受到的伤害额外增加40%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4346,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2116_3",
+      "en": "Enemies deal -60% DMG and take +60% DMG for 20s.",
+      "zh": "敌人造成的伤害减少60%，受到的伤害额外增加60%，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4347,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2120_1",
+      "en": "+30 Max Shield for 6s.",
+      "zh": "护盾上限+30，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4348,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2120_2",
+      "en": "+60 Max Shield for 6s.",
+      "zh": "护盾上限+60，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4349,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2120_3",
+      "en": "+90 Max Shield and gain immunity to all elemental effects for 20s.",
+      "zh": "护盾上限+90，持续20秒，同时免疫元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4350,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2124_1|talent_briefdesc_2702_3|talent_briefdesc_3007_2|talent_briefdesc_3913_2",
+      "en": "+300% Base DMG",
+      "zh": "基础伤害增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4351,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2124_2|talent_briefdesc_3513_2|talent_briefdesc_3607_2|talent_briefdesc_3505_2|talent_briefdesc_3308_2|talent_briefdesc_2613_2|talent_briefdesc_2601_2",
+      "en": "+400% Base DMG",
+      "zh": "基础伤害增加400%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4352,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2124_3",
+      "en": "+500% Base DMG. +100% Base DMG per second after detonation",
+      "zh": "基础伤害增加500%，且在爆炸后每秒额外增加100%的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4353,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2126_3",
+      "en": "+120% Lightning DMG and +120% Weapon DMG against enemies affected by Shock effect",
+      "zh": "雷电伤害增加120%；射击处于电击异常的敌人时，武器伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4354,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2130_1",
+      "en": "+1s duration and decrease DMG interval by 20%.",
+      "zh": "持续时间+1秒，伤害触发间隔减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4355,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2130_2",
+      "en": "+2s duration and decrease DMG interval by 30%.",
+      "zh": "持续时间+2秒，伤害触发间隔减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4356,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2130_3",
+      "en": "+3s duration and decrease DMG interval by 50%.",
+      "zh": "持续时间+3秒，伤害触发间隔减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4357,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2202_1",
+      "en": "+200% Base DMG. -1s remaining Cooldown.",
+      "zh": "基础伤害增加200%。剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4358,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2202_2",
+      "en": "+400% Base DMG. -2s remaining Cooldown.",
+      "zh": "基础伤害增加400%。剩余冷却时间-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4359,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2202_3",
+      "en": "+600% Base DMG. Reset Leap cooldown if any enemy is killed by Leap.",
+      "zh": "基础伤害增加600%。跃击击败敌人时，重置跃击的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4360,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2203_1",
+      "en": "-50% DMG taken for 2s.",
+      "zh": "受到的伤害额外降低50%，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4361,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2203_2",
+      "en": "-100% DMG taken for 2s.",
+      "zh": "受到的伤害额外降低100%，持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4362,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2203_3",
+      "en": "The DMG taken is converted to Armor recovery for 3s.",
+      "zh": "受到的伤害会转化为护甲值回复，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4363,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2205_1",
+      "en": "Recover 40% of your Armor every time after hitting an enemy or 20% if you do not hit any targets.",
+      "zh": "每命中一个敌人，护甲值回复40%。未命中时，护甲值回复20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4364,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2205_3",
+      "en": "Recover 100% Armor.",
+      "zh": "护甲值回复100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4365,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2207_1",
+      "en": "AoE +2m, +20% Cleave DMG.",
+      "zh": "伤害范围+2米。挥砍的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4366,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2207_2",
+      "en": "AoE +3m, +30% Cleave DMG.",
+      "zh": "伤害范围+3米。挥砍的伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4367,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2207_3",
+      "en": "AoE +5m, +40% Cleave DMG.",
+      "zh": "伤害范围+5米。挥砍的伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4368,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2208_1",
+      "en": "+100% Base DMG. +50% Weapon DMG.",
+      "zh": "基础伤害增加100%。武器伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4369,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2208_2",
+      "en": "+200% Base DMG. +100% Weapon DMG.",
+      "zh": "基础伤害增加200%。武器伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4370,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2208_3",
+      "en": "+300% Base DMG. +150% Weapon DMG.",
+      "zh": "基础伤害增加300%。武器伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4371,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2212_1",
+      "en": "+3 Capacity and restore 1 use.",
+      "zh": "储存上限+3，回复1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4372,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2212_2",
+      "en": "+6 Capacity and restore 2 uses.",
+      "zh": "储存上限+6，回复2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4373,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2212_3",
+      "en": "+10 Capacity and restore 3 uses.",
+      "zh": "储存上限+10，回复3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4374,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2214_1",
+      "en": "Deals +40% DMG within 7m.",
+      "zh": "7米范围内，造成的伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4375,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2214_2",
+      "en": "Deals +80% DMG within 7m.",
+      "zh": "7米范围内，造成的伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4376,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2214_3",
+      "en": "Deals +150% DMG within 12m.",
+      "zh": "12米范围内，造成的伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4377,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2216_1",
+      "en": "+30% Weapon DMG and +20% Lucky Shot Chance. The first 3 shots consume no ammo.",
+      "zh": "武器伤害增加30%，幸运一击几率+20%。换弹后的前3次射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4378,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2216_2",
+      "en": "+60% Weapon DMG and +30% Lucky Shot Chance. The first 4 shots consume no ammo.",
+      "zh": "武器伤害增加60%，幸运一击几率+30%。换弹后的前4次射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4379,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2216_3",
+      "en": "+100% Weapon DMG and +40% Lucky Shot Chance. The first 5 shots consume no ammo.",
+      "zh": "武器伤害增加100%，幸运一击几率+40%。换弹后的前5次射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4380,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2301_1",
+      "en": "+200% DMG of thunderbolts and lower movement speed of enemies hit for 0.4s.",
+      "zh": "【惊雷】伤害增加200%。减速效果持续0.4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4381,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2301_2",
+      "en": "+300% DMG of thunderbolts and lower movement speed of enemies hit for 0.6s.",
+      "zh": "【惊雷】伤害增加300%。减速效果持续0.6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4382,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2301_3",
+      "en": "+400% DMG of thunderbolts, inflict +50% total DMG on enemy affected by shock effect and lower movement speed of enemies hit for 1s.",
+      "zh": "【惊雷】伤害增加400%，对处于电击异常的敌人，最终伤害会额外提高50%。减速效果持续1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4383,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2302_1",
+      "en": "Strikes on 3 random enemies within 20m.",
+      "zh": "20米范围内的随机3个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4384,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2302_2",
+      "en": "Strikes on 5 random enemies within 25m.",
+      "zh": "25米范围内的随机5个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4385,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2302_3",
+      "en": "Strikes on 7 random enemies within 25m. Summon a thunderbolt to strike on a random enemy within the area every 1.5s.",
+      "zh": "25米范围内的随机7个敌人。同时，每隔1.5秒，也会对该范围内的随机一个敌人召唤一次【惊雷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4386,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2303_1",
+      "en": "Every 4s (every 1s while using [Fatal Current]), gain +5 max Shield and +10% DMG Resistance.",
+      "zh": "每隔4秒（惊雷引期间每隔1秒），护盾上限+5，伤害抗性+10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4387,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2303_2",
+      "en": "Every 4s (every 1s while using [Fatal Current]), gain +10 max Shield and +15% DMG Resistance.",
+      "zh": "每隔4秒（惊雷引期间每隔1秒），护盾上限+10，伤害抗性+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4388,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2303_3",
+      "en": "Every 4s (every 0.6s while using [Fatal Current]), gain +20 max Shield and +20% DMG Resistance. Up to 2 stacks.",
+      "zh": "每隔4秒（惊雷引期间每隔0.6秒），护盾上限+20，伤害抗性+20%，最高层数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4389,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2305_1",
+      "en": "-0.5s cooldown.",
+      "zh": "剩余冷却时间-0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4390,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2305_2",
+      "en": "-1s cooldown.",
+      "zh": "剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4391,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2305_3",
+      "en": "-1.5s [Fatal Current]'s remaining cooldown. Also applied in the duration of [Fatal Current]",
+      "zh": "剩余冷却时间-1.5秒；技能持续期间仍然生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4392,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2306_1",
+      "en": "Inflict [Chain Lightning] with -2 bounces every 1s.",
+      "zh": "每隔1秒，触发一次弹射次数-2的连环闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4393,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2306_2",
+      "en": "Inflict [Chain Lightning] with -1 bounces every 0.85s.",
+      "zh": "每隔0.85秒，触发一次弹射次数-1的连环闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4394,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2306_3",
+      "en": "Inflict [Chain Lightning] every 0.7s. If kills an enemy, add 1s to the active [Fatal Current] duration.",
+      "zh": "每隔0.7秒，触发一次连环闪电。惊雷引期间每击败一个敌人，惊雷引的持续时间回复1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4395,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2307_1",
+      "en": "Each stack +5% Weapon and Skill DMG.",
+      "zh": "武器和技能伤害增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4396,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2307_2",
+      "en": "Each stack +10% Weapon and Skill DMG.",
+      "zh": "武器和技能伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4397,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2307_3",
+      "en": "Each stack +15% Weapon and Skill DMG. Gain +5% total DMG with Crit Hit, and only lose half of the stacks on shield break.",
+      "zh": "武器和技能伤害增加15%，且暴击伤害提高5%。护盾破碎后仅失去50%的层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4398,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2308_1",
+      "en": "+150% DMG bonuses.",
+      "zh": "伤害加成增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4399,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2308_2",
+      "en": "+225% DMG bonuses.",
+      "zh": "伤害加成增加225%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4400,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2308_3",
+      "en": "+300% DMG bonuses.",
+      "zh": "伤害加成增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4401,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2310_1",
+      "en": "+30% Weapon DMG and Skill DMG within 10m.",
+      "zh": "10米范围。武器和技能伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4402,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2310_2",
+      "en": "+60% Weapon DMG and Skill DMG within 10m.",
+      "zh": "10米范围。武器和技能伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4403,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2310_3|talent_briefdesc_2319_3",
+      "en": "+100% Weapon DMG and Skill DMG within 5m.",
+      "zh": "5米范围。武器和技能伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4404,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2311_1",
+      "en": "Enemies take +10% total Crit Hit DMG (If weapon's CritX is no less than 4x, +20% Crit DMG instead) for 3s.",
+      "zh": "敌人受到的暴击伤害提高10%（武器暴击倍率4x或以上时，提高20%），持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4405,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2311_2",
+      "en": "Enemy takes 15% extra damage from Critical Hits (30% if CritX is more than 4x) for 4s",
+      "zh": "敌人受到的暴击伤害提高15%（武器暴击倍率4x或以上时，提高30%），持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4406,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2311_3",
+      "en": "Enemies take +40% total Crit Hit DMG for 5s.",
+      "zh": "敌人受到的暴击伤害提高40%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4407,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2313_1|talent_briefdesc_2702_1|talent_briefdesc_2707_1|talent_briefdesc_2907_1|talent_briefdesc_3101_1",
+      "en": "+100% Base DMG.",
+      "zh": "基础伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4408,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2313_2|talent_briefdesc_2702_2|talent_briefdesc_2707_2|talent_briefdesc_2907_2|talent_briefdesc_3101_2|talent_briefdesc_3505_1|talent_briefdesc_3513_1|talent_briefdesc_3601_1|talent_briefdesc_3607_1|talent_briefdesc_3308_1|talent_briefdesc_2613_1|talent_briefdesc_2601_1|talent_briefdesc_3907_1",
+      "en": "+200% Base DMG",
+      "zh": "基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4409,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2313_3",
+      "en": "+300% Base DMG. After the bounce(s) ends, it would bounce back to the initial target and deal extra DMG based on total number of bounce(s).",
+      "zh": "基础伤害增加300%，连环闪电弹射结束后，会再次弹回第一个敌人，并造成基于弹射次数的额外伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4410,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2314_1",
+      "en": "Transmits 40% DMG.",
+      "zh": "传导40%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4411,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2314_2",
+      "en": "Transmits 70% DMG.",
+      "zh": "传导70%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4412,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2314_3",
+      "en": "Transmits 100% DMG (Using [Chain Lightning] won't void previous connects).",
+      "zh": "传导100%的伤害（使用连环闪电后，之前的连结不会失效）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4413,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2315_1",
+      "en": "+20% DMG for next shot or skill for every damage dealt (Up to 60%)",
+      "zh": "造成伤害后，下一次射击或技能的伤害增加20%（最多增加60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4414,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2315_2",
+      "en": "+30% DMG for next shot or skill for every damage dealt (Up to 90%)",
+      "zh": "造成伤害后，下一次射击或技能的伤害增加30%（最多增加90%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4415,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2315_3",
+      "en": "+40% DMG for next shot or skill for every damage dealt (Up to 200%)",
+      "zh": "造成伤害后，下一次射击或技能的伤害增加40%（最多增加200%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4416,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2316_1",
+      "en": "+2 bounces and +2 max capacity.",
+      "zh": "弹射次数+2，储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4417,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2316_2",
+      "en": "+3 bounces and +4 max capacity.",
+      "zh": "弹射次数+3，储存上限+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4418,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2316_3",
+      "en": "+4 bounces and +6 max capacity. If [Chain Lightning] causes shock effect, regain 1 use immediately.",
+      "zh": "弹射次数+4，储存上限+6。连环闪电造成电击异常时，回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4419,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2317_1",
+      "en": "Gain +20 max Shield for 5s, and recharge 6 Shield for each hit.",
+      "zh": "护盾上限+20，持续5秒。每次回复6护盾值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4420,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2317_2",
+      "en": "Gain +30 max Shield for 6s, and recharge 8 Shield for each hit.",
+      "zh": "护盾上限+30，持续6秒。每次回复8护盾值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4421,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2317_3",
+      "en": "Gain +40 max Shield for 8s, and recharge 10 Shield for each hit.",
+      "zh": "护盾上限+40，持续8秒。每次回复10护盾值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4422,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2318_1",
+      "en": "+15% Weapon DMG (up to 60%).",
+      "zh": "武器伤害增加15%（最高60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4423,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2318_2",
+      "en": "+25% Weapon DMG (up to 100%).",
+      "zh": "武器伤害增加25%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4424,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2318_3",
+      "en": "+30% Weapon DMG (up to 150%).",
+      "zh": "武器伤害增加50%（最高150%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4425,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2701_1",
+      "en": "Summons 1 additional flying sword.",
+      "zh": "额外发射1把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4426,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2701_2",
+      "en": "Summons 2 additional flying sword.",
+      "zh": "额外发射2把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4427,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2701_3",
+      "en": "Summons 3 additional flying sword.",
+      "zh": "额外发射3把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4428,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2703_1",
+      "en": "The enemy takes +4% DMG from flying swords within 1s.",
+      "zh": "1秒内敌人受到的飞剑伤害额外增加4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4429,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2703_2",
+      "en": "The enemy takes +7% DMG from flying swords within 1s.",
+      "zh": "1秒内使敌人受到的飞剑伤害额外增加7%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4430,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2703_3",
+      "en": "The enemy takes +10% DMG from flying swords within 1.5s.",
+      "zh": "1.5秒内使敌人受到的飞剑伤害额外增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4431,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2704_1|suit_desc_15042|seasonsuit_intro_15042|seasonsuit_desc_15042_1",
+      "en": "+15% DMG Resistance.",
+      "zh": "伤害抗性+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4432,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2704_3",
+      "en": "+25% DMG Resistance. HP is fixed at 1 upon taking lethal DMG.",
+      "zh": "伤害抗性+25%且受到致命伤害后生命值会维持在1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4433,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2706_1",
+      "en": "[Blade Heart] base stack +1, max stack +1.",
+      "zh": "初始层数和层数上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4434,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2706_2",
+      "en": "[Blade Heart] base stack +2, max stack +2.",
+      "zh": "初始层数和层数上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4435,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2706_3",
+      "en": "[Blade Heart] base stack +3, max stack +3. Ammo consumption required to gain a stack -5.",
+      "zh": "初始层数和层数上限+3。获取“剑心”所需的弹药消耗-5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4436,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2707_3",
+      "en": "+300% Base DMG. -2 hits required to trigger [Fatal Bloom] additional DMG.",
+      "zh": "基础伤害增加300%。触发飞花额外伤害所需的伤害次数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4437,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2708_1",
+      "en": "Reduces enemy's movement speed by 30% and DMG dealt by 30%.",
+      "zh": "移动速度降低30%，造成的伤害减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4438,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2708_2",
+      "en": "Reduces enemy's movement speed by 50% and DMG dealt by 45%.",
+      "zh": "移动速度降低50%，造成的伤害减少45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4439,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2708_3",
+      "en": "Reduces enemy's movement speed by 70% and DMG dealt by 60%.",
+      "zh": "移动速度降低70%，造成的伤害减少60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4440,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2709_1",
+      "en": "up to 2 enemies within 15m.",
+      "zh": "目标15米内最近的2个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4441,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2709_2",
+      "en": "up to 3 enemies within 15m. 30% chance to deal DMG twice.",
+      "zh": "目标15米内最近的3个敌人，且此次伤害有30%的几率触发2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4442,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2709_3",
+      "en": "up to 4 enemies within 15m. 100% chance to deal DMG twice.",
+      "zh": "目标15米内最近的4个敌人，且此次伤害会触发2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4443,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2711_1",
+      "en": "+10% Weapon DMG and Skill DMG for 8s (up to 40%).",
+      "zh": "武器和技能伤害增加10%，最多增加40%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4444,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2711_2",
+      "en": "+20% Weapon DMG and Skill DMG for 8s (up to 80%).",
+      "zh": "武器和技能伤害增加20%，最多增加80%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4445,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2711_3",
+      "en": "+30% Weapon DMG and Skill DMG for 10s (up to 150%).",
+      "zh": "武器和技能伤害增加30%，最多增加150%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4446,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2712_1",
+      "en": "Summons flying swords that are equal to 100% of current [Blade Heart] stacks.",
+      "zh": "召唤数量等同于“剑心”当前层数x1的飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4447,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2712_2",
+      "en": "Summons flying swords that are equal to 200% of current [Blade Heart] stacks.",
+      "zh": "召唤数量等同于“剑心”当前层数x2的飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4448,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2712_3",
+      "en": "Summons flying swords that are equal to 250% of max [Blade Heart] stacks.",
+      "zh": "召唤数量等同于“剑心”层数上限x2.5的飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4449,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2713_1",
+      "en": "No change in the summoned flying sword DMG.",
+      "zh": "该飞剑的伤害不变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4450,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2713_2",
+      "en": "+50% DMG of the summoned flying sword.",
+      "zh": "该飞剑的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4451,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2713_3",
+      "en": "+100% DMG of the summoned flying sword. Any DMG dealt has a chance to summon flying swords.",
+      "zh": "该飞剑的伤害增加100%，且造成任何伤害时都有几率召唤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4452,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2714_1",
+      "en": "+1.5% Weapon DMG and Skill DMG for 8s.",
+      "zh": "武器和技能伤害增加1.5%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4453,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2714_2",
+      "en": "+2.5% Weapon DMG and Skill DMG for 8s.",
+      "zh": "武器和技能伤害增加2.5%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4454,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2714_3",
+      "en": "+4% Weapon DMG and Skill DMG , and +2% Lucky Shot Chance for 10s.",
+      "zh": "武器和技能伤害增加4%，且幸运一击几率+2%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4455,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2715_1",
+      "en": "+10% RoF and Accuracy, and there's a 5% chance to recover ammo consumed when firing (up to 3 stacks).",
+      "zh": "射击速度增加10%，精准度+10%，射击时有5%的几率返还消耗的弹药（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4456,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2715_2",
+      "en": "+15% RoF and Accuracy, and there's a 10% chance to recover ammo consumed when firing (up to 3 stacks).",
+      "zh": "射击速度增加15%，精准度+15%，射击时有10%的几率返还消耗的弹药（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4457,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2715_3",
+      "en": "+20% RoF and Accuracy, and there's a 15% chance to recover ammo consumed when firing (up to 5 stacks).",
+      "zh": "射击速度增加20%，精准度+20%，射击时有15%的几率返还消耗的弹药（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4458,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2717_1",
+      "en": "+2 max Shield for 6s, and recover 2 Shield.",
+      "zh": "护盾值回复2点，6秒内护盾上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4459,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2717_2",
+      "en": "+3 max Shield for 7s, and recover 3 Shield.",
+      "zh": "护盾值回复3点，7秒内护盾上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4460,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2717_3",
+      "en": "+4 max Shield for 8s, and recover 4 Shield. When the max Shield bonus exceeds 20 stacks, increase Shield recharging speed by 50%.",
+      "zh": "护盾值回复4点，8秒内护盾上限+4。层数超过20时，护盾回复速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4461,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2718_1",
+      "en": "Restore 50% of ammo in magazine, +40% Weapon DMG",
+      "zh": "回复50%的弹夹弹药，武器伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4462,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2718_2",
+      "en": "Restores 75% of ammo in magazine. Increases Weapon DMG by 50%.",
+      "zh": "回复75%的弹夹弹药，武器伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4463,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2718_3",
+      "en": "Restore 100% of ammo in magazine, +100% Weapon DMG",
+      "zh": "回复100%的弹夹弹药，武器伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4464,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2901_1",
+      "en": "+2s Duration, each use of [Fierce Charge] recovers 0.5s duration (up to 3s). For every 1s of Tide Aspis's max duration, +10% DMG of [Fierce Charge] and [Shockwave]",
+      "zh": "持续时间+2秒，每使用1次【猛撞】，持续时间回复0.5秒（最多回复3秒）。潮汐之盾的持续时间上限每有1秒，则【猛撞】和【震荡】的伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4465,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2901_2",
+      "en": "+4s Duration, each use of [Fierce Charge] recovers 1s duration (up to 6s). For every 1s of Tide Aspis's max duration, +15% DMG of [Fierce Charge] and [Shockwave].",
+      "zh": "持续时间+4秒，每使用1次【猛撞】，持续时间回复1秒（最多回复6秒）。潮汐之盾的持续时间上限每有1秒，则【猛撞】和【震荡】的伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4466,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2901_3",
+      "en": "+6s Duration, each use of [Fierce Charge] or blocking recovers 1s. For every 1s of Tide Aspis's max duration, +20% DMG of [Fierce Charge] and [Shockwave]",
+      "zh": "持续时间+6秒，每使用1次【猛撞】或格挡1次，持续时间回复1秒。潮汐之盾的持续时间上限每有1秒，则【猛撞】和【震荡】的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4467,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2902_1",
+      "en": "Emit [Shockwave] every 1.2s, 50% chance to release an additional [Shockwave] on each block",
+      "zh": "每1.2秒施放1次【震荡】，每次格挡有50%的几率额外释放一次【震荡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4468,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2902_2",
+      "en": "Emit [Shockwave] every 1s, 75% chance to release an additional [Shockwave] on each block",
+      "zh": "每1秒施放1次【震荡】，每次格挡有75%的几率额外释放一次【震荡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4469,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2902_3",
+      "en": "Emit [Shockwave] every 0.8s, each block releases an additional [Shockwave]. +1% DMG of [Fierce Charge] [Shockwave] for every 1 point of max shield.",
+      "zh": "每0.8秒施放1次【震荡】，每次格挡会额外释放一次【震荡】。每拥有1点护盾上限，【猛撞】【震荡】伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4470,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2903_1",
+      "en": "+150% base DMG. For every 1m displaced by [Fierce Charge], + 20% base DMG for that instance (Displacement distance calculated at least by 30% of the dash distance cap).",
+      "zh": "基础伤害+150%。【猛撞】每位移1米，则当次的基础伤害增加20%（位移距离至少按冲刺距离上限的30%进行计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4471,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2903_2",
+      "en": "+300% Base DMG. For every 1m displaced by [Fierce Charge], + 20% base DMG for that instance (Displacement distance calculated at least by 50% of the dash distance cap).",
+      "zh": "基础伤害+300%。【猛撞】每位移1米，则当次的基础伤害增加20%（位移距离至少按冲刺距离上限的50%进行计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4472,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2903_3",
+      "en": "+450% Base DMG. For every 1m displaced by [Fierce Charge], + 20% base DMG for that instance (Displacement distance calculated at least by 70% of the dash distance cap).",
+      "zh": "基础伤害+450%。【猛撞】每位移1米，则当次的基础伤害增加20%（位移距离至少按冲刺距离上限的70%进行计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4473,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2904_1",
+      "en": "-20% DMG dealing, +25% taken DMG ([Fierce Charge] and [Shockwave] then increased by +50%).",
+      "zh": "造成的伤害额外减少20%，受到的伤害额外增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4474,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2904_2",
+      "en": "-40% DMG dealing, +50% taken DMG ([Fierce Charge] and [Shockwave] then increased by +100%).",
+      "zh": "造成的伤害额外减少40%，受到的伤害额外增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4475,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2904_3",
+      "en": "-60% DMG dealing, +75% taken DMG ([Fierce Charge] and [Shockwave] then increased by +150%).",
+      "zh": "造成的伤害额外减少60%，受到的伤害额外增加75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4476,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2906_1|talent_briefdesc_5419_1",
+      "en": "+2%/4%/6% DMG Resistance.",
+      "zh": "伤害抗性+2%/4%/6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4477,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2906_2|talent_briefdesc_5419_2",
+      "en": "+3%/6%/9% DMG Resistance.",
+      "zh": "伤害抗性+3%/6%/9%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4478,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2906_3",
+      "en": "+4%/8%/12% DMG Resistance, and reset Tidal Aspis's cooldown immediately upon Shield break.",
+      "zh": "伤害抗性+4%/8%/12%。护盾破碎时，重置潮汐之盾的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4479,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2907_3",
+      "en": "+300% Base DMG, and deal 50% extra DMG to enemies whose remaining total HP is higher than 75%.",
+      "zh": "基础伤害增加300%，对生命总值（生命值+护盾/护甲值）高于75%的敌人额外造成50%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4480,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2909_1",
+      "en": "+4 Capacity, and there is a 30% chance to recover 1 use each time you use it.",
+      "zh": "储存上限+4，有30%的几率返还1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4481,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2909_2",
+      "en": "+8 Capacity, and there is a 50% chance to recover half of the uses (at least 1) each time you use it.",
+      "zh": "储存上限+8，有50%的几率返还1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4482,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2909_3",
+      "en": "+12 Capacity, and there is a 70% chance to recover all the uses each time you use it.",
+      "zh": "储存上限+12，有70%的几率返还1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4483,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2910_1",
+      "en": "Damage bonus increased to 10%.",
+      "zh": "伤害加成提升至10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4484,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2910_2",
+      "en": "Damage bonus increased to 15%.",
+      "zh": "伤害加成提升至15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4485,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2910_3",
+      "en": "Damage bonus increased to 25%.",
+      "zh": "伤害加成提升至25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4486,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2912_1",
+      "en": "The stacks of [Fist Sensation] won't drop below 5.",
+      "zh": "不会低于5层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4487,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2912_2",
+      "en": "The stacks of [Fist Sensation] won't drop below 10.",
+      "zh": "不会低于10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4488,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2912_3",
+      "en": "Fist Sensation stacks will not fall below 25.",
+      "zh": "不会低于25层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4489,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2913_1",
+      "en": "+20% weapon and Skill DMG, +6% Movement Speed for 6s (up to 5 stacks).",
+      "zh": "武器和技能伤害增加20%，移动速度增加6%，持续6秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4490,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2913_2",
+      "en": "+30% weapon and Skill DMG, +9% Movement Speed for 8s (up to 5 stacks).",
+      "zh": "武器和技能伤害增加30%，移动速度增加9%，持续8秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4491,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2913_3",
+      "en": "+40% weapon and Skill DMG, +12% Movement Speed for 10s (up to 5 stacks).",
+      "zh": "武器和技能伤害增加40%，移动速度增加12%，持续10秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4492,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2914_1",
+      "en": "10% chance to crit; +4% additional critical hit chance.",
+      "zh": "有10%的几率造成暴击；额外增加4%的暴击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4493,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2914_2",
+      "en": "20% chance to crit; +6% additional critical hit chance. critical hit chance.",
+      "zh": "有20%的几率造成暴击；额外增加6%的暴击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4494,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2914_3",
+      "en": "30% chance to crit; +8% additional critical hit chance. critical hit chance and 0.5x critical hit multiplier.",
+      "zh": "有30%的几率造成暴击；额外增加8%的暴击几率和0.5x的暴击倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4504,
+      "section": "NormalText",
+      "rawKey": "state_desc_1499_1",
+      "en": "Weapon DMG and skill DMG +(n*25)%",
+      "zh": "武器与技能伤害+(n*25)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4505,
+      "section": "NormalText",
+      "rawKey": "state_desc_1500_1",
+      "en": "Weapon DMG and skill DMG +(n*40)%. Lucky Shot Chance +(n*20)%",
+      "zh": "武器与技能伤害+(n*40)%，幸运一击几率+(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4514,
+      "section": "NormalText",
+      "rawKey": "state_name_1506",
+      "en": "Fake Death Cooling",
+      "zh": "起死回生冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4515,
+      "section": "NormalText",
+      "rawKey": "state_desc_1505_1",
+      "en": "Immune to Death",
+      "zh": "免疫死亡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4516,
+      "section": "NormalText",
+      "rawKey": "state_desc_1506_1",
+      "en": "Fake Death Cooling",
+      "zh": "起死回生冷却中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4520,
+      "section": "NormalText",
+      "rawKey": "state_desc_32612_1",
+      "en": "+(n*40)% [Fatal Bloom] DMG",
+      "zh": "飞花的基础伤害+(n*40)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4521,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2105_2",
+      "en": "Energy Orb deals +400% damage, has a 50% chance to explode twice and a 20% chance to explode 3 times.",
+      "zh": "源力法球的基础伤害增加400%，并有50%几率爆炸2次，20%几率爆炸3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4522,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2105_3",
+      "en": "Energy Orb deals +600% damage, has a 50% chance to explode twice, a 35% chance to explode 3 times and a 15% chance to explode 4 times.",
+      "zh": "源力法球的基础伤害增加600%，并有50%几率爆炸2次，35%几率爆炸3次，15%几率爆炸4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4523,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2105_2",
+      "en": "+400% Base DMG with a 50% chance of exploding twice or 20% of exploding thrice.",
+      "zh": "基础伤害增加400%，并有50%几率爆炸2次，20%几率爆炸3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4524,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2105_3",
+      "en": "+600% Base DMG with a 50% chance of exploding 2 times. 35% of exploding thrice, or 15% of exploding 4 times.",
+      "zh": "基础伤害增加600%，并有50%几率爆炸2次，35%几率爆炸3次，15%几率爆炸4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4526,
+      "section": "NormalText",
+      "rawKey": "state_name_8051",
+      "en": "Bleed",
+      "zh": "流血",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4527,
+      "section": "NormalText",
+      "rawKey": "state_name_32613",
+      "en": "Copycat-Bleed",
+      "zh": "狩猎季节-流血",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4528,
+      "section": "NormalText",
+      "rawKey": "state_name_32614",
+      "en": "Copycat-Armored",
+      "zh": "狩猎季节-披甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4534,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6711",
+      "en": "Heaven Armory",
+      "zh": "行者-仙宫宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4535,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6712",
+      "en": "Indestructible Spell",
+      "zh": "行者-长生之术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4536,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6713",
+      "en": "Enhanced Artifact",
+      "zh": "行者-强效法器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4537,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6714",
+      "en": "Proficient Trick",
+      "zh": "行者-技艺精熟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4538,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6715",
+      "en": "Steady Stance",
+      "zh": "行者-方寸不乱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4539,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6711_1|sublime_desc_6711",
+      "en": "For every 50 enemies killed, a Special Ammo weapon will drop.",
+      "zh": "每击败50个敌人，掉落一把特种弹武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4540,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6712_1|sublime_desc_6712",
+      "en": "+15 Max HP and Max Shield. For every 10% Shield lost, +10% Shield Recovery Speed.",
+      "zh": "生命上限和护盾上限+15。每失去10%的护盾值，护盾回复速度增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4541,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6714_1",
+      "en": "When Essence Chain hits the same enemy, obtain 1 extra [Qi] stack, up to 2 stacks",
+      "zh": "【镇妖】命中同一个敌人时，获得的【真气】会额外增加1层，最多2层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4542,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6715_1|sublime_desc_6715",
+      "en": "Upon taking lethal DMG from an enemy, HP is fixed at 1, become immune to DMG for 1s, and perform a [Cudgel] hit, dealing 200% DMG to that enemy. If the enemy is killed by [Cudgel], recover 100% Shield.",
+      "zh": "受到来自敌人的致命伤害时，生命值将维持在1点，免疫伤害1秒。立刻对该敌人触发一次2倍伤害的【猛击】，若此次【猛击】击败敌人，则回复100%的护盾值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4549,
+      "section": "NormalText",
+      "rawKey": "talent_name_3001",
+      "en": "Raging Waves",
+      "zh": "狂澜棒法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4550,
+      "section": "NormalText",
+      "rawKey": "talent_name_3002|suit_item_15066_3|seasonsuit_item_15066_3",
+      "en": "Turn into Reality",
+      "zh": "化虚为实",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4551,
+      "section": "NormalText",
+      "rawKey": "talent_name_3003|suit_item_15066_5|seasonsuit_item_15066_5",
+      "en": "Unstoppable Phantom",
+      "zh": "幻光叠影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4552,
+      "section": "NormalText",
+      "rawKey": "talent_name_3004|suit_item_15066_4|seasonsuit_item_15066_4",
+      "en": "Critical Cudgel",
+      "zh": "会心一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4553,
+      "section": "NormalText",
+      "rawKey": "talent_name_3005",
+      "en": "Reversed",
+      "zh": "经脉逆行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4554,
+      "section": "NormalText",
+      "rawKey": "talent_name_3006|state_name_32721",
+      "en": "Smash into Dust",
+      "zh": "灰飞烟灭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4555,
+      "section": "NormalText",
+      "rawKey": "talent_name_3007|suit_item_15041_1|seasonsuit_item_15041_1",
+      "en": "Shattered Soul",
+      "zh": "魂飞魄散",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4556,
+      "section": "NormalText",
+      "rawKey": "talent_name_3008",
+      "en": "Rotation Technique",
+      "zh": "心手相应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4557,
+      "section": "NormalText",
+      "rawKey": "talent_name_3009|state_name_32716|seasonsuit_name_15189|state_name_33486|state_name_33920|s6diceability_name_51401",
+      "en": "Strength Taker",
+      "zh": "此消彼长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4558,
+      "section": "NormalText",
+      "rawKey": "talent_name_3010|state_name_32638",
+      "en": "Constant Threat",
+      "zh": "咄咄之威",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4559,
+      "section": "NormalText",
+      "rawKey": "talent_name_3011",
+      "en": "Extra Shackle",
+      "zh": "篆纹宝具",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4560,
+      "section": "NormalText",
+      "rawKey": "talent_name_3012",
+      "en": "Wombo Combo",
+      "zh": "触类旁通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4561,
+      "section": "NormalText",
+      "rawKey": "talent_name_3013|state_name_32718|suit_item_15065_5|seasonsuit_item_15065_5",
+      "en": "Converged Flows",
+      "zh": "真气汇流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4562,
+      "section": "NormalText",
+      "rawKey": "talent_name_3014",
+      "en": "Ancient Etching",
+      "zh": "上古蚀刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4563,
+      "section": "NormalText",
+      "rawKey": "talent_name_3015|suit_item_15040_1|seasonsuit_item_15040_1",
+      "en": "Concentrated Essence",
+      "zh": "聚气凝华",
+      "wrapFont": true
+    }
+  ]
+}

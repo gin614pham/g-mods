@@ -1,0 +1,1528 @@
+{
+  "batchId": "01_heroes_skills_p01",
+  "phase": "phase1",
+  "category": "01_heroes_skills",
+  "count": 190,
+  "items": [
+    {
+      "rowIndex": 774,
+      "section": "NormalText",
+      "rawKey": "hero_name_201|frame_name_2002|frame_name_2037|emoticon_name_1079",
+      "en": "Ao Bai",
+      "zh": "獒乌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 775,
+      "section": "NormalText",
+      "rawKey": "hero_name_205|frame_name_2001|frame_name_2036|emoticon_name_1077",
+      "en": "Crown Prince",
+      "zh": "太子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 776,
+      "section": "NormalText",
+      "rawKey": "hero_name_206|frame_name_2003|frame_name_2038|emoticon_name_1081",
+      "en": "Qing Yan",
+      "zh": "青燕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 777,
+      "section": "NormalText",
+      "rawKey": "hero_desc_201",
+      "en": "A master of explosions and firearms. Ao Bai's expertise with firearms allows him to control two weapons at the same time. Also, due to his passion for explosions, he has always been able to make powerful explosives.",
+      "zh": "善用爆破，精熟枪械\\n獒乌熟练的枪械技艺，使他可以在需要时同步操控两把武器。同时深爱爆炸美学的他，又总能将爆炸类武器使出远超常人的威力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 778,
+      "section": "NormalText",
+      "rawKey": "hero_desc_205",
+      "en": "A mysterious visitor from the Spirit Realm who is proficient in alchemy and the elemental arts. With his expertise in alchemy, the Crown Prince is able to trap and freeze the movement of his enemies with his Energy Orb. His hidden talents and background make him even more closely in tune with the elements, allowing him to combine them skillfully to create extraordinary effects.",
+      "zh": "谙于方术，精于元素\\n神秘的灵界来客。深谙方术的太子，可以使用源力法球困锁并静止敌人的动作。深埋的身世，让太子更善于使用各种元素，并巧妙地结合出非凡的威力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 779,
+      "section": "NormalText",
+      "rawKey": "hero_desc_206",
+      "en": "Qing Yan is a skilled martial artist who moves like the wind and is as elusive as the shadows. Unlike others, he dislikes alchemy and shields and instead indulges in close quarters combat and armor. With his martial art prowess, Qing Yan leaps into the fray to cleave enemies. With that being said, he also enjoys the smoke and sounds of a shotgun.",
+      "zh": "工于武艺，突进击敌\\n侠影无痕，不同于其他人，青燕并不钟爱方术与护盾，反而沉迷武艺与护甲。惯用武艺的青燕总是喜欢使用跃击突进敌群，挥砍打击敌人。当然，偶尔他也喜欢霰弹枪的烟雾与轰鸣。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 981,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_201_1|hero_talentname_208_1|hero_talentname_209_1|hero_talentname_211_1",
+      "en": "<color=#e14e0d>Gunfire</color=#e14e0d>",
+      "zh": "<color=#e14e0d>枪火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 982,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_201_2|hero_talentname_208_2|hero_talentname_209_2|hero_talentname_211_2",
+      "en": "<color=#11ad16>Veteran</color=#11ad16>",
+      "zh": "<color=#11ad16>老兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 983,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_201_3|hero_talentname_208_3|hero_talentname_209_3|hero_talentname_211_3",
+      "en": "<color=#e78b00>Demolition</color=#e78b00>",
+      "zh": "<color=#e78b00>爆破",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 984,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_205_1",
+      "en": "<color=#e14e0d>Element</color=#e14e0d>",
+      "zh": "<color=#e14e0d>元素",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 985,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_205_2",
+      "en": "<color=#7bc3d6>Smoke</color=#7bc3d6>",
+      "zh": "<color=#7bc3d6>烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 986,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_205_3",
+      "en": "<color=#9240b4>Orb</color=#9240b4>",
+      "zh": "<color=#9240b4>源力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 987,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_206_1",
+      "en": "<color=#8EBFFF>Fleeting Scud</color=#8EBFFF>",
+      "zh": "<color=#8EBFFF>飞翎</color=#8EBFFF>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 988,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_206_2",
+      "en": "<color=#FF0000>Combat Expertise</color=#FF0000>",
+      "zh": "<color=#FF0000>武备</color=#FF0000>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 989,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_206_3",
+      "en": "<color=#EE7C00>Fatal Wings</color=#EE7C00>",
+      "zh": "<color=#EE7C00>刃击</color=#EE7C00>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 990,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_201_1|hero_talentchoosedesc_201_1|hero_talentdesc_208_1|hero_talentchoosedesc_208_1|hero_talentdesc_209_1|hero_talentchoosedesc_209_1|hero_talentdesc_211_1|hero_talentchoosedesc_211_1",
+      "en": "<color=#e14e0d>Enhance Weapon DMG</color=#e14e0d>",
+      "zh": "<color=#e14e0d>强化武器伤害</color=#e14e0d>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 991,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_201_2|hero_talentchoosedesc_201_2|hero_talentdesc_208_2|hero_talentchoosedesc_208_2|hero_talentdesc_209_2|hero_talentchoosedesc_209_2|hero_talentdesc_211_2|hero_talentchoosedesc_211_2",
+      "en": "<color=#11ad16>Enhance Defensive Traits</color=#11ad16>",
+      "zh": "<color=#11ad16>强化防御属性</color=#11ad16>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 992,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_201_3|hero_talentchoosedesc_201_3|hero_talentdesc_208_3|hero_talentchoosedesc_208_3|hero_talentdesc_209_3|hero_talentchoosedesc_209_3|hero_talentdesc_211_3|hero_talentchoosedesc_211_3",
+      "en": "<color=#e78b00>Enhance Destructive Power</color=#e78b00>",
+      "zh": "<color=#e78b00>强化爆炸伤害</color=#e78b00>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 993,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_205_1|hero_talentchoosedesc_205_1",
+      "en": "<color=#e14e0d>Enhance Elemental DMG</color=#e14e0d>",
+      "zh": "<color=#e14e0d>强化元素伤害</color=#e14e0d>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 994,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_205_2|hero_talentchoosedesc_205_2",
+      "en": "<color=#7bc3d6>Enhance Smoke Grenade</color=#7bc3d6>",
+      "zh": "<color=#7bc3d6>强化烟雾手雷</color=#7bc3d6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 995,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_205_3|hero_talentchoosedesc_205_3",
+      "en": "<color=#9240b4>Enhance Energy Orb</color=#9240b4>",
+      "zh": "<color=#9240b4>强化源力法球</color=#9240b4>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 996,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_206_1|hero_talentchoosedesc_206_1",
+      "en": "<color=#12CEEB>Enhance Jump Attack</color=#12CEEB>",
+      "zh": "<color=#8EBFFF>强化跃击输出</color=#8EBFFF>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 997,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_206_2|hero_talentchoosedesc_206_2",
+      "en": "<color=#FF0000>Enhance Martial Arts</color=#FF0000>",
+      "zh": "<color=#FF0000>强化体术格斗</color=#FF0000>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 998,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_206_3|hero_talentchoosedesc_206_3",
+      "en": "<color=#EE7C00>Enhance Hack Attack</color=#EE7C00>",
+      "zh": "<color=#EE7C00>强化挥砍输出</color=#EE7C00>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2068,
+      "section": "NormalText",
+      "rawKey": "hero_name_207|frame_name_2004|frame_name_2039|emoticon_name_1083",
+      "en": "Lei Luo",
+      "zh": "雷落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2069,
+      "section": "NormalText",
+      "rawKey": "hero_desc_207",
+      "en": "Lei Luo, who was born with thunderbolt tattoos, can easily manipulate lightning to hit enemies. Through continuous training, he can integrate his talents with firearm skills to make an amazing shot.",
+      "zh": "御雷役电，破天一击\\n天生雷纹的雷落可以轻松地操御雷霆打击敌人。在不断的磨练中，雷落还将天赋融入到了自身的枪械技艺中，尤擅狙击的他总能打出令人瞠目的雷霆一击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2070,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_207_1",
+      "en": "<color=#71eeff>Weapon Boost",
+      "zh": "<color=#71eeff>飞虹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2071,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_207_2",
+      "en": "<color=#5daaff>Thunder Roar",
+      "zh": "<color=#5daaff>御雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2072,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_207_3",
+      "en": "<color=#9a4dff>Lightning Strike",
+      "zh": "<color=#9a4dff>役电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2073,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_207_1|hero_talentchoosedesc_207_1",
+      "en": "<color=#71eeff>Enhance Shooting Skill",
+      "zh": "<color=#71eeff>强化射击技巧</color=#71eeff>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2074,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_207_2|hero_talentchoosedesc_207_2",
+      "en": "<color=#5daaff>Enhance Fatal Current",
+      "zh": "<color=#5daaff>强化引雷妙术</color=#5daaff>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2075,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_207_3|hero_talentchoosedesc_207_3",
+      "en": "<color=#9a4dff>Enhance Lightning Combo",
+      "zh": "<color=#9a4dff>强化闪电连击</color=#9a4dff>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2684,
+      "section": "NormalText",
+      "rawKey": "hero_name_212|frame_name_2005|frame_name_2040|emoticon_name_1085",
+      "en": "Tao",
+      "zh": "桃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2685,
+      "section": "NormalText",
+      "rawKey": "hero_desc_212",
+      "en": "Tao, who is a master in the art of sword control, is keen to manipulate her royal flying sword to strike all foes. Meanwhile, she can condense her energy into petals, dealing hidden injuries against enemies with her [Fatal Bloom]",
+      "zh": "桃之夭夭，灼灼其华\\n精擅御剑之术的桃操御心命所依的飞剑打击敌人。同时可以凝元成象，以飞花对敌人造成暗伤。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2686,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_212_1",
+      "en": "<color=#ff7fb0>Raging Bloom",
+      "zh": "<color=#ff7fb0>夭华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2687,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_212_2",
+      "en": "<color=#ff9842>Mainstay Weapon",
+      "zh": "<color=#ff9842>砥兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2688,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_212_3",
+      "en": "<color=#dc11f7>Blade Rain",
+      "zh": "<color=#dc11f7>剑雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2689,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_212_1|hero_talentchoosedesc_212_1",
+      "en": "<color=#ff7fb0>Enhance Fatal Bloom</color=#ff7fb0>",
+      "zh": "<color=#ff7fb0>强化飞花妙法</color=#ff7fb0>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2690,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_212_2|hero_talentchoosedesc_212_2",
+      "en": "<color=#ff9842>Enhance Combat Prowess</color=#ff9842>",
+      "zh": "<color=#ff9842>强化剑法射艺</color=#ff9842>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2691,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_212_3|hero_talentchoosedesc_212_3",
+      "en": "<color=#dc11f7>Enhance Blade Manipulation</color=#dc11f7>",
+      "zh": "<color=#dc11f7>强化御剑之术</color=#dc11f7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3338,
+      "section": "NormalText",
+      "rawKey": "hero_name_213|frame_name_2006|frame_name_2041|emoticon_name_1087",
+      "en": "Qian Sui",
+      "zh": "千岁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3339,
+      "section": "NormalText",
+      "rawKey": "hero_desc_213",
+      "en": "The valiant Qian Sui specializes in the art of close combat, traversing the battlefield while showing off his immense strength. Being associated with water, Qian Sui is capable of summoning a Tidal Aspis to block his enemies' fierce attacks while smashing any enemy daring to stand in his way.",
+      "zh": "铜墙铁臂，攻守兼济\\n骁勇善战的千岁擅长使用近身搏击之术，游走于战场之中。同时与水结缘的千岁能够召唤水盾抵挡敌人的强攻猛击，并用他那潮汐般的重拳粉碎一切阻碍他前进步伐的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3340,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_213_1",
+      "en": "<color=#d64522>Wave Breaker",
+      "zh": "<color=#d64522>破浪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3341,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_213_2",
+      "en": "<color=#7097ff>Violent Tempest",
+      "zh": "<color=#7097ff>惊澜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3342,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_213_3",
+      "en": "<color=#44d0e9>Tidal Fort",
+      "zh": "<color=#44d0e9>镇海",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3343,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_213_1|hero_talentchoosedesc_213_1",
+      "en": "<color=#d64522>Enhance Striking Punch</color=#d64522>",
+      "zh": "<color=#d64522>强化冲拳输出</color=#d64522>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3344,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_213_2|hero_talentchoosedesc_213_2",
+      "en": "<color=#7097ff>Enhance Gunfight Efficiency</color=#7097ff>",
+      "zh": "<color=#7097ff>强化武器输出</color=#7097ff>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3345,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_213_3|hero_talentchoosedesc_213_3",
+      "en": "<color=#44d0e9>Enhance Tidal Aspis</color=#44d0e9>",
+      "zh": "<color=#44d0e9>强化盾牌能力</color=#44d0e9>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4533,
+      "section": "NormalText",
+      "rawKey": "hero_name_214|frame_name_2015|frame_name_2042",
+      "en": "Xing Zhe",
+      "zh": "行者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4543,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_214_1",
+      "en": "<color=#FEBF4A>Phantom Mastery",
+      "zh": "<color=#FEBF4A>御影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4544,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_214_2",
+      "en": "<color=#4FE8E3>Essence Hunt",
+      "zh": "<color=#4FE8E3>索魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4545,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_214_3",
+      "en": "<color=#CE450A>Heavenly Arm",
+      "zh": "<color=#CE450A>神兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4546,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_214_1|hero_talentchoosedesc_214_1",
+      "en": "<color=#FEBF4A>Enhance Soul Strike</color=#FEBF4A>",
+      "zh": "<color=#FEBF4A>强化分身之术</color=#FEBF4A>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4547,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_214_2|hero_talentchoosedesc_214_2",
+      "en": "<color=#4FE8E3>Enhance Essence Chain</color=#4FE8E3>",
+      "zh": "<color=#4FE8E3>强化镇妖之法</color=#4FE8E3>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4548,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_214_3|hero_talentchoosedesc_214_3",
+      "en": "<color=#CE450A>Enhance Firearm</color=#CE450A>",
+      "zh": "<color=#CE450A>强化武器之力</color=#CE450A>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4754,
+      "section": "NormalText",
+      "rawKey": "hero_name_215|frame_name_2016|frame_name_2043",
+      "en": "Li",
+      "zh": "璃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4755,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_215_1",
+      "en": "<color=#F4A142>Inferno",
+      "zh": "<color=#F4A142>淬火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4756,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_215_2",
+      "en": "<color=#DE784D>Ashes",
+      "zh": "<color=#DE784D>余烬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4757,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_215_3",
+      "en": "<color=#CE4444>Spiritual",
+      "zh": "<color=#CE4444>赤狐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4758,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_215_1|hero_talentchoosedesc_215_1",
+      "en": "<color=#F4A142>Enhance Weapon Damage</color=#F4A142>",
+      "zh": "<color=#F4A142>强化武器伤害</color=#F4A142>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4759,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_215_2|hero_talentchoosedesc_215_2",
+      "en": "<color=#DE784D>Enhance Blazing Meteor</color=#DE784D>",
+      "zh": "<color=#DE784D>强化火陨输出</color=#DE784D>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4760,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_215_3|hero_talentchoosedesc_215_3",
+      "en": "<color=#CE4444>Enhance Spiritual Flame</color=#CE4444>",
+      "zh": "<color=#CE4444>强化炽炎有灵</color=#CE4444>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4831,
+      "section": "NormalText",
+      "rawKey": "hero_name_216|frame_name_2019|frame_name_2045",
+      "en": "Zi Xiao",
+      "zh": "紫鸮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4832,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_216_1",
+      "en": "<color=#986bff>Strategy Thought",
+      "zh": "<color=#986bff>运筹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4833,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_216_2",
+      "en": "<color=#f9bc35>Star Sparkle",
+      "zh": "<color=#f9bc35>坠星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4834,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_216_3",
+      "en": "<color=#58a7f7>Arcane Arts",
+      "zh": "<color=#58a7f7>秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4835,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_216_1|hero_talentchoosedesc_216_1",
+      "en": "<color=#986bff>Enhance Star Card Rotation</color=#986bff>",
+      "zh": "<color=#986bff>强化星牌轮转</color=#986bff>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4836,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_216_2|hero_talentchoosedesc_216_2",
+      "en": "<color=#f9bc35>Enhance Star Power</color=#f9bc35>",
+      "zh": "<color=#f9bc35>强化星辰之力</color=#f9bc35>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4837,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_216_3|hero_talentchoosedesc_216_3",
+      "en": "<color=#58a7f7>Enhance Weapon Potential</color=#58a7f7>",
+      "zh": "<color=#58a7f7>强化武器潜能</color=#58a7f7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5256,
+      "section": "NormalText",
+      "rawKey": "hero_desc_214",
+      "en": "Capable of Shapeshifting and persistent in hunting demons, Xing Zhe's origin remains unknown. He is capable of summoning clones that cudgels his enemies in various ways. Xing Zhe also uses his Essence Chain to extract the power of his enemies and turn it into his own strength.",
+      "zh": "千机万变，镇妖破魂\\n行者的来历扑朔迷离，无人知晓。精于元神的他可以幻化出分身，因主武器种类的不同施展出千变万化的会心猛击。此外，行者还可以用手中的仙索吸取敌人真气并强化自身武器。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5257,
+      "section": "NormalText",
+      "rawKey": "hero_desc_215",
+      "en": "Master the spirit and blaze the sky with crimson flame. As a descendant of the Qingqiu Gens, Li is capable of consuming her enemies with scorching flame and summoning the fiery spirit to finish things off. Li also figured to combine her flame techniques with powerful firearms, which allows her to take down enemies efficiently, yet elegantly.",
+      "zh": "炙灵栩栩，赤焰焚天\\n身为青丘一族的后裔，璃擅用璀璨的焰火使敌人消陨，也能在必要之时结合秘术召唤炎灵，扫荡面前的一切障碍。另外，璃还巧妙地将火焰的艺术融入枪械之中，能轰出爆烈而优雅的焰光。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5754,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6025",
+      "en": "For every 50 enemies defeated, there is an extra Sniper drop.",
+      "zh": "每击败50个敌人会掉落一把狙击枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5785,
+      "section": "NormalText",
+      "rawKey": "hero_name_217|frame_name_2017|frame_name_2044",
+      "en": "Nona",
+      "zh": "小玖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5786,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_217_1",
+      "en": "<color=#F2B30D>Divine Craft",
+      "zh": "<color=#F2B30D>天工",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5787,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_217_2",
+      "en": "<color=#D67F26>Talent Craft",
+      "zh": "<color=#D67F26>机巧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5788,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_217_3",
+      "en": "<color=#5B9EF6>Precision",
+      "zh": "<color=#5B9EF6>精密",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5789,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_217_1|hero_talentchoosedesc_217_1",
+      "en": "<color=#F2B30D>Enhance Strike Power</color=#F2B30D>",
+      "zh": "<color=#F2B30D>强化冲击之能</color=#F2B30D>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5790,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_217_2|hero_talentchoosedesc_217_2",
+      "en": "<color=#D67F26>Enhance Missile Power</color=#D67F26>",
+      "zh": "<color=#D67F26>强化飞弹火力</color=#D67F26>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5791,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_217_3|hero_talentchoosedesc_217_3",
+      "en": "<color=#5B9EF6>Enhance Weapon Craft</color=#5B9EF6>",
+      "zh": "<color=#5B9EF6>强化武器技艺</color=#5B9EF6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6381,
+      "section": "NormalText",
+      "rawKey": "hero_desc_216",
+      "en": "Fate in hand, stars above head. Zi Xiao's mastery of occult scrolls surpasses all others. With each flick of his fingers, the star cards come alive like sharp blades, gathering cosmic power with each motion. When the moment is right, stars will heed his command, descending from the sky with a dazzling cosmic radiance.",
+      "zh": "卦演天意，万星来朝\\n与星域相系的紫鸮对秘卷之力的运用比任何人更洞彻本源。其指尖跃动的星牌锐利如刃，亦能积攒星力。当气运圆满时，来自外域的星辰会听从他的号令，从至高天穹垂落绚烂的宙光。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6399,
+      "section": "NormalText",
+      "rawKey": "hero_desc_217",
+      "en": "Adorable, Agile and Talented Nona, who still retain a touch of innocence, had already constructed the outstanding mecha called 'Iron Wing'. Basing on its different core operation systems, Iron Wing can rush into the battlefield for close-quarters combat with enemies, or hold its position and transform into a turret for shooting at enemies. Besides her expertise in mechanical skill, she is also pro in forging meticulously crafted pistols.",
+      "zh": "千伶百俐，巧夺天工\\n小玖稚气未脱便已造出了名震八方的机关造物——“铁翼”。根据核心运转模式的不同，“铁翼”或势如雷霆，横推一切，或岿然不动，倾泻飞弹。除却机关术的造诣，细致入微的她亦精通于构造精密的手枪武器。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6664,
+      "section": "NormalText",
+      "rawKey": "hero_desc_218",
+      "en": "Gorgeous dominator of Snow Realm. Lyn is blessed by the ice and snow. The enemy's flaws are fully revealed. She strikes the flaw to freeze the enemy and grants them a freezing burial.",
+      "zh": "风华绝代，雪域主宰\\n凛，自雪域而来的强者，司职冰雪权柄。她御霜雪之力迟缓敌人步伐、以明眸昭示敌人破绽、注极寒之力于枪械之中来击碎冰创，使敌人寒气入体，失温失衡。当敌人因被寒气侵袭而彰显疲态时，凛将为他们执行一场极致的霜葬。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6665,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_218_1",
+      "en": "<color=#df761e>Shattered Jade",
+      "zh": "<color=#df761e>碎琼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6666,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_218_2",
+      "en": "<color=#06bcdc>Deeper Freeze",
+      "zh": "<color=#06bcdc>凝霜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6667,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_218_3",
+      "en": "<color=#0049b6>Cold Silence",
+      "zh": "<color=#0049b6>寒寂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6761,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6021",
+      "en": "When the Shield is broken, immediately fully restores the Shield and becomes Invincible for 2 seconds. (CD: 120s)",
+      "zh": "护盾破碎时，护盾值回复100%，无敌2秒（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6762,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6022",
+      "en": "After casting [Fatal Current], remove self elemental effect immediately.In the next 2s, gain immunity to elemental effect and reduce DMG taken by 90%",
+      "zh": "使用惊雷引时会立刻解除自身的元素异常，且2秒内免疫元素异常，受到的伤害降低90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6763,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6023",
+      "en": "Increases Shield recovery speed by 30%. Delivering a critical hit makes the Shield regenerate immediately.",
+      "zh": "护盾回复速度增加30%，造成暴击后护盾将立即开始回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6764,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6024",
+      "en": "For every Elite monster/Boss killed or assisted to kill, +5 Max Shield permanently.",
+      "zh": "每击败或协助击败一个精英/首领，护盾上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6765,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6031",
+      "en": "Get a \"patrimonial\" sniper rifle",
+      "zh": "获得一把“祖传”狙击枪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6766,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6032",
+      "en": "Deals an additional 30% damage to monsters that have more than 80% remaining total HP.",
+      "zh": "对生命总值（生命值+护盾/护甲值）高于80%的敌人，额外造成30%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6767,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6033",
+      "en": "When attacking enhanced monsters, Lucky Shot Chance +50%",
+      "zh": "攻击强化怪时，幸运一击几率+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6768,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6034",
+      "en": "After killing an enemy over 15m away with a crit hit, weapon damage will be increased by +0.3% permanently.",
+      "zh": "通过暴击每击败一个15米范围外的敌人，武器伤害增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6769,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6035",
+      "en": "After killing an enemy over 15m away with a crit hit, weapon damage will be increased by +0.3% permanently (up to 200 stacks).",
+      "zh": "通过暴击每击败一个15米范围外的敌人，武器伤害增加0.3%（最多200层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6770,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6041",
+      "en": "The elemental effect chance of [Chain Lightning] increases to 50%",
+      "zh": "连环闪电的元素异常几率提升至50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6771,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6042",
+      "en": "During the Fatal Current, Chain Lightning does not cost Secondary Skill uses.",
+      "zh": "惊雷引期间，使用连环闪电时不消耗使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6772,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6043",
+      "en": "+30% Chain Lightning DMG for every enemy hit.",
+      "zh": "连环闪电每命中一个敌人，其伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6773,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6044",
+      "en": "Summon a thunderbolt to strike on the target when [Chain Lightning] only hits one enemy",
+      "zh": "连环闪电仅命中一个敌人时，对其召唤一次【惊雷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6931,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6096",
+      "en": "Drop 1 Weapon dealing Fire DMG for defeating every 50 enemies.",
+      "zh": "每击败50个敌人会掉落一把可以造成火焰伤害的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6932,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6097",
+      "en": "After upgrading, optimize the initial chance of drawing [Astroaspects].",
+      "zh": "每次升级后，会优化抽取【星象】的初始概率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7000,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_219_1",
+      "en": "<color=#428dff>Incarnate Ink",
+      "zh": "<color=#428dff>化灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7001,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_219_2",
+      "en": "<color=#9b684d>Ink Painting",
+      "zh": "<color=#9b684d>绘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7002,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_219_3",
+      "en": "<color=#a97b1a>Dyeing Weapon",
+      "zh": "<color=#a97b1a>墨染",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7526,
+      "section": "NormalText",
+      "rawKey": "hero_name_219|frame_name_2025|frame_name_2047",
+      "en": "Momo",
+      "zh": "墨咻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7670,
+      "section": "NormalText",
+      "rawKey": "hero_name_218|frame_name_2024|frame_name_2046",
+      "en": "Lyn",
+      "zh": "凛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7772,
+      "section": "NormalText",
+      "rawKey": "hero_desc_219",
+      "en": "Innocent and pure drawing, with the dream come true. Momo is an endlessly inspired youth. His fantasy power manifests as an ink domain around him, allowing him to paint at will. Facing a surge of attacks, he can wield his brush to neutralize threats or transform into an Ink Spirit, using himself as the brush. Additionally, the weapons with special skills in his agile hands will unleash greater power.",
+      "zh": "赤心作墨，落笔成真\\n墨咻是一位灵感无限的少年。幻想之力具象为他周身的墨域，任其着墨以绘。面对汹涌的攻势，他可挥墨成卷将眼前的威胁悉数化解；或化身墨灵，以自身为笔，挥斥方遒。此外，具有特殊技能的枪械，在思维敏捷的他手中能释放出更强大的威力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7922,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_218_1|hero_talentchoosedesc_218_1",
+      "en": "<color=#df761e>Enhance Weak Spot Shooting</color=#df761e>",
+      "zh": "<color=#df761e>强化破绽射击</color=#df761e>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7923,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_218_2|hero_talentchoosedesc_218_2",
+      "en": "<color=#06bcdc>Enhance Freeze Grenade</color=#06bcdc>",
+      "zh": "<color=#06bcdc>强化霜冻手雷</color=#06bcdc>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7924,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_218_3|hero_talentchoosedesc_218_3",
+      "en": "<color=#0049b6>Enhance Frost Burial</color=#0049b6>",
+      "zh": "<color=#0049b6>强化霜葬之力</color=#0049b6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8003,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_219_1|hero_talentchoosedesc_219_1",
+      "en": "<color=#428dff>Enhance Transformation Ability</color=#428dff>",
+      "zh": "<color=#428dff>强化灵墨之力</color=#428dff>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8147,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6910|sublime_lvdesc_6755_1|sublime_desc_6755",
+      "en": "After executing targets, increase AoE DMG based on overflowed proportion of execute DMG, and refund 40% CD of Frost Burial",
+      "zh": "【终结】目标后，根据终结伤害的溢出比例提高当次的范围伤害，并返还霜葬40%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8148,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6912|sublime_lvdesc_6762_1|sublime_desc_6762",
+      "en": "+150 Base DMG of [Ink Splash], restore 3s of transformation duration for each collected Ink Orb during Ink Spirit",
+      "zh": "【墨锋四散】的基础伤害+150，墨灵化身期间每拾取1颗墨珠，变身持续时间回复3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8149,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6913|sublime_lvdesc_6763_1|sublime_desc_6763",
+      "en": "+20 Shield cap. +30% DMG resistance when the shield is full",
+      "zh": "护盾上限+20。护盾值为100%时，伤害抗性增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8150,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6914|sublime_lvdesc_6764_1|sublime_desc_6764",
+      "en": "+60% Chance to occur exclusive inscription when obtaining a weapon with skills",
+      "zh": "获得拥有武器技能的武器时，专属铭刻出现的概率提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8151,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6915|sublime_lvdesc_6765_1|sublime_desc_6765",
+      "en": "Able to increase 1 level of an activated ascension when the total ascension level is not below 6",
+      "zh": "当觉醒的总等级不低于6级时，可在英雄界面选择1个已激活的觉醒提升1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8195,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2083|pet_desc_2084|pet_desc_2085",
+      "en": "Valiant Spearman",
+      "zh": "骁勇善战的长矛兵俑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8196,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2086|pet_desc_2424",
+      "en": "Torch-wielding Rogue",
+      "zh": "手握火把的流寇杂兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8197,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2089|pet_desc_2425",
+      "en": "Agile Monkey",
+      "zh": "灵活机敏的六耳猕猴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8198,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2122|pet_desc_2428|pet_desc_2433",
+      "en": "Strong Lizard Warrior",
+      "zh": "身强力壮的蜥蜴战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8199,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2123",
+      "en": "Shield-bearing Horse Warrior",
+      "zh": "手持巨盾的马头战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8200,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2125",
+      "en": "Shield-bearing Lizard Warrior",
+      "zh": "手持巨盾的蜥蜴战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8201,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2131",
+      "en": "Shield-bearing Ant Warrior",
+      "zh": "手持巨盾的蚂蚁战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8202,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2142|pet_desc_2426",
+      "en": "Stealthy Fox Gunner",
+      "zh": "善匿踪迹的沙狐枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8203,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2143|pet_desc_2427",
+      "en": "Sharpshooting Murloc Archer",
+      "zh": "百步穿杨的鱼人箭手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8204,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2161",
+      "en": "Proficient Ballista Shooter",
+      "zh": "得心应手的巨弩射手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8205,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2162",
+      "en": "Strategic Bandit Tactician",
+      "zh": "运筹帷幄的马贼军师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8206,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2164",
+      "en": "Flashing Elusive Stalker",
+      "zh": "穿行九幽的幽冥猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8207,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2181|pet_desc_2429",
+      "en": "Dominating Shark Butcher",
+      "zh": "威震四海的鲨鱼屠夫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8208,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2182",
+      "en": "Immovable Zerg Warrior",
+      "zh": "不动如山的虫族战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8209,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2201",
+      "en": "Flame-Throwing Arsonist",
+      "zh": "喷射烈焰的纵火战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8210,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2202",
+      "en": "Gun-Wielding Aquatic Shooter",
+      "zh": "操控机枪的水族射手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8211,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2203",
+      "en": "Hard-Shelled Warrior from Ao Clan",
+      "zh": "坚硬甲壳的敖族战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8212,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2221|pet_desc_2423",
+      "en": "Fearless Bomber",
+      "zh": "一往无前的硝石勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8213,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2281",
+      "en": "Elemental Master Kappa",
+      "zh": "精通元素的河童法师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8214,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2283",
+      "en": "Mysterious Nihilation Monk",
+      "zh": "诡谲怪异的虚无法僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8215,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2422",
+      "en": "Versatile Spider Warrior",
+      "zh": "能力全面的蜘蛛战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8286,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_219_2|hero_talentchoosedesc_219_2",
+      "en": "<color=#9b684d>Enhance Ink Ability</color=#9b684d>",
+      "zh": "<color=#9b684d>强化墨绘之迹</color=#9b684d>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8287,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_219_3|hero_talentchoosedesc_219_3",
+      "en": "<color=#a97b1a>Enhance Weapon Ability</color=#a97b1a>",
+      "zh": "<color=#a97b1a>强化墨武之威</color=#a97b1a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8371,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2001",
+      "en": "Clustered Winged Beetles",
+      "zh": "成群结队的鞘翅金龟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8372,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2002",
+      "en": "Clustered Desert Boars",
+      "zh": "成群结队的大漠幼豚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8373,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2065",
+      "en": "Fishing expert mastering the power of fire",
+      "zh": "掌握火焰之力的捕鱼专家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8374,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2244",
+      "en": "Lizard warlock mastering the power of corrosion",
+      "zh": "精通腐蚀能力的沙蜥术士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8375,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2321",
+      "en": "Fiddler crab adept at lightning projection",
+      "zh": "擅长雷电投射的招潮蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8376,
+      "section": "NormalText",
+      "rawKey": "pet_desc_2421",
+      "en": "Clustered Toxic Spiderlings",
+      "zh": "成群结队的剧毒幼蛛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8787,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6911|sublime_lvdesc_6761_1|sublime_desc_6761",
+      "en": "+20% Movement Speed, +2% Movement Speed for 12s additionally \\n for each 5 \"Ink Point\" changes, up to 15 stacks. In Ink Spirit state, the movement speed bonus doubles",
+      "zh": "移动速度增加20%，“墨韵”每变化5点，移动速度额外增加2%，持续12秒，最高15层。墨灵状态下，该天赋的移速加成翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9443,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6921",
+      "en": "Drop a Staff every 50 enemies defeated",
+      "zh": "每击败50个敌人，掉落一把法杖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9711,
+      "section": "NormalText",
+      "rawKey": "hero_name_220|frame_name_2032|frame_name_2048",
+      "en": "Cang Jue",
+      "zh": "苍玦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9712,
+      "section": "NormalText",
+      "rawKey": "hero_name_221|frame_name_2033|frame_name_2049",
+      "en": "Yoyo",
+      "zh": "呦呦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9815,
+      "section": "NormalText",
+      "rawKey": "hero_desc_220",
+      "en": "Breaks through the gates of heaven, seeking the peak of Dao\\nCang Jue builds his foundation through martial arts, tempers his spirit with dual souls, and ascends from mortal to immortal. When facing enemies, he channels Vigour into his palm, casts spells to bind enemies, and chains attacks with firearms. In crisis, he unleashes his true self, overwhelming all foes with sheer martial power",
+      "zh": "拳破天门，问道绝巅\\n苍玦以武道筑基，藉一体双魂之便，淬炼武魄，蜕凡登仙。面对来犯，他凝气元于掌中，化术诀锢缚群敌，配枪械连锁击溃之。危劫临身之际，他亦能尽释真我，以武道沛然气血，一力降十会。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9923,
+      "section": "NormalText",
+      "rawKey": "hero_desc_221",
+      "en": "Spirit sprout heralds the passing year, bearer of the forest's mandate. Yoyo, bearing the essence of nature within, is the forest-appointed envoy. She unleashes orbs infused with forest incantations, absorbing her enemies' life force and scattering spirit seeds. Through her bond with all living things, she can open a domain brimming with natural Element, transform her spirit seeds, or call forth the ever-renewing Leaf Spirit. Having grown up alongside the Forest Staff, she is attuned to every Staff in the world, sensing their subtle resonance",
+      "zh": "灵芽叩岁，代行森谕\\n呦呦身负自然精魄，是森林钦定的代行者。她可释放蕴含森林源力的法球，蚕食敌之生机。通过与木灵的羁绊，她亦可展开自然领域，召遣木灵。自幼伴森之权杖成长的她，对世间法杖，亦灵犀相通，隐有共鸣之意。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10184,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_220_1",
+      "en": "<color=#a28d45>Mind Fist",
+      "zh": "<color=#a28d45>化极",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10185,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_220_2",
+      "en": "<color=#b3812c>Arcane Seal",
+      "zh": "<color=#b3812c>封玄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10186,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_220_3",
+      "en": "<color=#718ec5>Shadow Slayer",
+      "zh": "<color=#718ec5>绝影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10187,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_220_1|hero_talentchoosedesc_220_1",
+      "en": "<color=#a28d45>Enhance Fist Arts</color=#a28d45>",
+      "zh": "<color=#a28d45>强化拳法之威</color=#a28d45>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10188,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_220_2|hero_talentchoosedesc_220_2",
+      "en": "<color=#b3812c>Enhance Spellcraft</color=#b3812c>",
+      "zh": "<color=#b3812c>强化法诀之能</color=#b3812c>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10189,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_220_3|hero_talentchoosedesc_220_3",
+      "en": "<color=#718ec5>Enhance Gun Skill</color=#718ec5>",
+      "zh": "<color=#718ec5>强化枪法技艺</color=#718ec5>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10312,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6917|sublime_lvdesc_6772_1",
+      "en": "Max HP +20; take 50% less DMG when HP <60% during [Rage Morph]",
+      "zh": "苍玦生命上限+20。处于拳法姿态时，若当前生命值低于上限的60%，则受到伤害降低50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10313,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6918|sublime_lvdesc_6773_1",
+      "en": "[Enhanced Cloudbind Seal] does not Cost Secondary Skill Uses. [Shadowbind] applied by [Enhanced Cloudbind Seal] transfers to the enemy nearest to Cang Jue when the target is defeated, with remaining duration +0.5s. If Secondary Skill Uses ≥3, casting [Guard Stance] doesn't Cost Vigour but instead consumes 2 extra Secondary Skill Use ; if Uses <3, casting [Guard Stance] doesn't Cost Secondary Skill Use charge",
+      "zh": "释放强化锁云诀不消耗次要技能使用次数，受其【缚影印】影响的敌人被击败后，该【缚影印】会转移给离苍玦最近的敌人，持续时间继承。次要技能使用次数不低于3时，释放御势不消耗气元而是额外消耗2次次要技能使用次数；使用次数低于3时，释放御势不消耗次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10347,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_221_1",
+      "en": "<color=#12d471>Hex Bloodline",
+      "zh": "<color=#12d471>蛊脉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10348,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_221_2",
+      "en": "<color=#e0da96>Forest Decree",
+      "zh": "<color=#e0da96>森谕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10349,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_221_3",
+      "en": "<color=#2dd7ce>Soul Core",
+      "zh": "<color=#2dd7ce>灵枢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10350,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_221_1|hero_talentchoosedesc_221_1",
+      "en": "<color=#12d471>Enhance Verdant Hex</color=#12d471>",
+      "zh": "<color=#12d471>强化森源腐术</color=#12d471>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10351,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_221_2|hero_talentchoosedesc_221_2",
+      "en": "<color=#e0da96>Enhance Spirit Power</color=#e0da96>",
+      "zh": "<color=#e0da96>强化木灵威能</color=#e0da96>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10352,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_221_3|hero_talentchoosedesc_221_3",
+      "en": "<color=#2dd7ce>Enhance Staff Power</color=#2dd7ce>",
+      "zh": "<color=#2dd7ce>强化法杖威能</color=#2dd7ce>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11822,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6931",
+      "en": "During Flight, [Moonshadow] can pick up nearby drops, and its pick-up range increases by 50%. When Flight ends, enemies within 5 meters of [Moonshadow] will be knocked back",
+      "zh": "飞行期间，【月影】可拾取附近的掉落物，且拾取范围增加50%。飞行结束时，会击退【月影】五米范围内的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11823,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6933|sublime_desc_6793",
+      "en": "Shield limit +20. During [Flight], Loong can instantly revive downed teammates regardless of distance, CD 120s, -1s CD per 20 [Moon Radiance] consumed",
+      "zh": "护盾上限+20。飞行期间，胧可以无视距离立刻救起倒地的队友，冷却时间120秒，每消耗20点【月华】，冷却时间减少1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11824,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6935",
+      "en": "Primary weapon Explosion Range +2m. If the primary weapon has no Explosion attribute, +60% Weapon DMG",
+      "zh": "主武器的爆炸范围+2米。若主武器无爆炸属性，则武器伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11848,
+      "section": "NormalText",
+      "rawKey": "hero_desc_222",
+      "en": "Riding the sea of clouds, embracing stars and moon\\nLoong often appears amid the sea of clouds and the moon, treading the void, drifting through the air. A lifted hand and a soft call summon falling stars to shine as one; at her will, crescent moons attend her, hanging shards of moonlight from the clouds. Every weapon she wields is graced by the moon, the roaring guns most of all. Wherever her moonlit shadow falls, the sky clears and demon haze is purged.",
+      "zh": "云海御空，揽星栖月\\n胧常现于云海月间，凌虚踏月，翩然浮空。她抬手轻唤，便能召得流星共鸣成辉；若心意所至，则能唤出弯月环侍，自云间垂下月华碎芒。凡她执掌的武器亦蒙月泽，轰鸣之械得眷尤深。月影所至之处，长空洗净、妖氛俱涤。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12432,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6941",
+      "en": "<color=red>[Rhythm] no longer converts into [Note Bubble]</color>, but converts into [Chord] instead. Charged weapon shots that consumed [Chord] can also inflict [Vulnerable]",
+      "zh": "<color=red>【律动】不再转化为【音符泡】</color>，而是转化为【弦】。消耗了【弦】的蓄力武器射击命中时，也能施加【易损】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12527,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_223_3",
+      "en": "<color=#29d2d6>Tuplet",
+      "zh": "<color=#29d2d6>叠音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12885,
+      "section": "NormalText",
+      "rawKey": "hero_name_222|frame_name_2056|frame_name_2057",
+      "en": "Loong",
+      "zh": "胧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13308,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6939",
+      "en": "Select 1 of 3 Enhancements in the Act 2 Ready Room: [<sprite name=img_weapon>Bass], [<sprite name=img_minorskill>Mid Tone], [<sprite name=img_mainskill>Treble] (triggers only once)",
+      "zh": "可在二幕准备室从【<sprite name=img_weapon>低音】【<sprite name=img_minorskill>中音】【<sprite name=img_mainskill>高音】这3个强化中选择1个（仅触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13568,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6942",
+      "en": "Notes fired by [Chord Strike] can pierce 1 additional enemy. For every 2 notes fired, [Ensemble] CD -0.2s",
+      "zh": "【拨弦】射出的音符可额外穿透1名敌人。每射出2枚音符，【共奏】的冷却时间减少0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13569,
+      "section": "NormalText",
+      "rawKey": "herogradepf_desc_6943|state_desc_34067_1",
+      "en": "When a [Note Bubble] deals DMG to other [Note Bubble]s, it deals only 2 DMG per hit",
+      "zh": "【音符泡】对其他【音符泡】造成伤害时，单次仅造成2点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13573,
+      "section": "NormalText",
+      "rawKey": "hero_name_223|frame_name_2059|frame_name_2060",
+      "en": "Lang Yao",
+      "zh": "浪谣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13574,
+      "section": "NormalText",
+      "rawKey": "hero_desc_223",
+      "en": "A snap splits the sky; ten thousand notes chase the waves.\\nLang Yao lives by the sea; when the mood takes him, he plucks his strings and roams at will. In battle, a snap of his fingers fires a sharp note that pierces the enemy; his music-tempered fingers also master weapons, keeping time with his heart. Played into the wind, his music becomes bubbles that chase the enemy; wherever they reach, the horde falls silent.",
+      "zh": "弹指裂空，万音逐浪\\n浪谣结庐于海涯水畔，兴至抚弦，浪迹随心。战场中，他弹指便可射出锐利音符，穿敌而不滞；久经音律淬炼的指尖亦擅控械，诸般武器使来皆是节拍由心。若临风奏鸣，音律更会凝作浮泡逐敌，所至之处群敌俱寂。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13687,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_223_1|hero_talentchoosedesc_223_1",
+      "en": "<color=#3fc479>Enhance String Power</color=#3fc479>",
+      "zh": "<color=#3fc479>强化弦力威能</color=#3fc479>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13688,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_223_3|hero_talentchoosedesc_223_3",
+      "en": "<color=#29d2d6>Enhance Chord Strike Skill</color=#29d2d6>",
+      "zh": "<color=#29d2d6>强化拨弦技艺</color=#29d2d6>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13696,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_223_1",
+      "en": "<color=#3fc479>String Shade",
+      "zh": "<color=#3fc479>弦影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13697,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_223_2",
+      "en": "<color=#df992e>Harmony",
+      "zh": "<color=#df992e>谐律",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13698,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_223_2|hero_talentchoosedesc_223_2",
+      "en": "<color=#df992e>Enhance Note Rhythm</color=#df992e>",
+      "zh": "<color=#df992e>强化音符之律</color=#df992e>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13727,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_222_1",
+      "en": "<color=#b860f5>Star River",
+      "zh": "<color=#b860f5>星河",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13728,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_222_2",
+      "en": "<color=#23b1e8>Sky Radiance",
+      "zh": "<color=#23b1e8>天华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13729,
+      "section": "NormalText",
+      "rawKey": "hero_talentname_222_3",
+      "en": "<color=#debe26>Moon Essence",
+      "zh": "<color=#debe26>月魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13730,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_222_1|hero_talentchoosedesc_222_1",
+      "en": "<color=#b860f5>Enhance Starlight Radiance</color=#b860f5>",
+      "zh": "<color=#b860f5>强化星辰光辉</color=#b860f5>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13731,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_222_2|hero_talentchoosedesc_222_2",
+      "en": "<color=#23b1e8>Enhance Might of the Moon Blade</color=#23b1e8>",
+      "zh": "<color=#23b1e8>强化月武之威</color=#23b1e8>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13732,
+      "section": "NormalText",
+      "rawKey": "hero_talentdesc_222_3|hero_talentchoosedesc_222_3",
+      "en": "<color=#debe26>Enhance Power of Cloud Moon</color=#debe26>",
+      "zh": "<color=#debe26>强化云月之力</color=#debe26>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13833,
+      "section": "NormalText",
+      "rawKey": "herogradepf_name_6941",
+      "en": "<sprite name=img_weapon>Low Note",
+      "zh": "<sprite name=img_weapon>低音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13834,
+      "section": "NormalText",
+      "rawKey": "herogradepf_name_6942",
+      "en": "<sprite name=img_minorskill>Mid Note",
+      "zh": "<sprite name=img_minorskill>中音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13835,
+      "section": "NormalText",
+      "rawKey": "herogradepf_name_6943",
+      "en": "<sprite name=img_mainskill>High Note",
+      "zh": "<sprite name=img_mainskill>高音",
+      "wrapFont": true
+    }
+  ]
+}

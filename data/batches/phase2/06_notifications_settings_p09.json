@@ -1,0 +1,400 @@
+{
+  "batchId": "06_notifications_settings_p09",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 49,
+  "items": [
+    {
+      "rowIndex": 12791,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2619",
+      "en": "Drops [Curiosity Box]",
+      "zh": "掉落【秘密魔匣】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12792,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2620",
+      "en": "Drops [Enhanced Curiosity Box]",
+      "zh": "掉落【强化·秘密魔匣】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12793,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2621",
+      "en": "①Unleash a Shockwave Ring, dealing 50% Soul Pendant skill DMG 3 times\\n②+100% Max HP for 5s\\n③Unleash 1 piercing blade, dealing 150% Soul Pendant skill DMG to enemies in its path\\n",
+      "zh": "①释放冲击之环，冲击之环造成3次50%的魂坠技能伤害\\n②生命值上限+100%，持续5秒\\n③释放1道穿透剑刃，对路径上的敌人造成150%魂坠技能的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12844,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2622",
+      "en": "Sigil Art effect takes effect 1 extra time",
+      "zh": "额外生效1次符术效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12886,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2623",
+      "en": "This Sigil Art has been Selected and cannot be Discarded",
+      "zh": "该符术已被装配，无法丢弃",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12887,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2624|commontag_desc_1005",
+      "en": "When having [Haste], Sigil Art CD speed +100%",
+      "zh": "拥有【加速】时，符术的冷却速度增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12888,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2625|commontag_desc_1010",
+      "en": "When [Refund] is obtained, the Sigil Art's CD is reduced accordingly",
+      "zh": "获得【返还】时，符术减少对应的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12889,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2626",
+      "en": "Enter [Fury] when [Rage] reaches 100. While [Fury] lasts, [Rage] cannot be restored and decreases by 10 per second (for every 10s of duration, an additional -5 per second), and gain the following bonuses:\\n①All Sigil Arts' CD -10%; ②+10% Final DMG dealt; ③+8% Movement Speed",
+      "zh": "【怒气】达到100时进入【愤怒】。【愤怒】持续期间，【怒气】不会恢复且每秒减少10（每持续10秒，每秒额外减少5），同时获得以下加成：\\n①所有符术的冷却时间减少10%；②造成的最终伤害提高10%；③移动速度增加8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12890,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2627",
+      "en": "Some Sigil Arts have the [Yin-Yang] state and corresponding Special effects.\\nSigil Arts in [Yin] state will not automatically switch to [Yang]; Sigil Arts in [Yang] state will switch to [Yin] after taking effect",
+      "zh": "部分符术拥有【阴阳】状态及对应特殊效果。\\n【阴】状态下的符术不会自动切换至【阳】；【阳】状态下的符术生效后会切换至【阴】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12891,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2628",
+      "en": "While in [Freeze], a Sigil Art's CD will not decrease naturally, but can be triggered via [Refund]",
+      "zh": "处于【冻结】时，符术的冷却时间不会自然减少，但可以通过【返还】触发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12892,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2629",
+      "en": "-0.5% Primary Skill CD, +1% Primary Skill DMG, +0.5% Movement Speed",
+      "zh": "主要技能冷却时间减少0.5%、主要技能伤害提高1%、移动速度增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12893,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2630",
+      "en": "+0.1% Final DMG per 200 Copper owned",
+      "zh": "每拥有200铜币，造成的最终伤害提高0.1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12894,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2631",
+      "en": "+0.5/1/2% all DMG per 1 Normal/Rare/Legendary Occult Scroll owned",
+      "zh": "每拥有1个普通/稀有/传说秘卷,造成的所有伤害增加0.5/1/2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12895,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2632",
+      "en": "+0.3% all DMG per 1 HP owned",
+      "zh": "每拥有1点生命值,造成的所有伤害增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12896,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2634",
+      "en": "Initial Sigil Art adjustment completed",
+      "zh": "已完成初始符术调整",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 12897,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2635|s9talisman_intro_52217_3",
+      "en": "Randomly activates 1 equipped non-[Special] Sigil Art",
+      "zh": "随机生效1个已装配的非【特殊】符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13505,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2637",
+      "en": "[Midas Sigil] triggered, Sigil Art [$name] upgraded to <color=#E4A747>Legendary</color>",
+      "zh": "触发【点符成金】，符术【$name】升为<color=#E4A747>传说</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13609,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2638",
+      "en": "Few players chose to enter this room. Consider <color=#FF1B14>changing your choice</color> to adventure with your companions",
+      "zh": "选择进入该房间的玩家较少，可考虑<color=#FF1B14>更改选择</color>和伙伴们一起冒险",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13633,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2639",
+      "en": "<sprite name=icon_4521>Starlight Full",
+      "zh": "<sprite name=icon_4521>星芒已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13634,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2640",
+      "en": "<sprite name=icon_4521>Insufficient Starlight",
+      "zh": "<sprite name=icon_4521>星芒不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13635,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2641",
+      "en": "<sprite name=icon_4522>Notes Full",
+      "zh": "<sprite name=icon_4522>音符已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13636,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2642",
+      "en": "<sprite name=icon_4522>Insufficient Notes",
+      "zh": "<sprite name=icon_4522>音符不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13637,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9792",
+      "en": "Affected by [$relic], temporarily unable to trade with $playername",
+      "zh": "受【$relic】影响，暂时无法与$playername交易",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13707,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2644",
+      "en": "Initial Sigil Arts cannot be Discarded",
+      "zh": "初始符术不可丢弃",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13708,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9794",
+      "en": "Lucky Shot Chance +{0}%",
+      "zh": "幸运一击率+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13709,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9796",
+      "en": "RoF +{0}%",
+      "zh": "射击速度+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13710,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9797",
+      "en": "Reload Speed +{0}%",
+      "zh": "换弹速度+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13711,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9798",
+      "en": "Obtain {0}% Weapon Resources per second",
+      "zh": "每秒获得{0}%武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13712,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9799",
+      "en": "Temporary Level +{0}",
+      "zh": "临时等级+{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13713,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9800",
+      "en": "Weapon Charge Speed +{0}%",
+      "zh": "武器蓄力速度+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13714,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9801",
+      "en": "Critical Chance +{0}% (not stackable)",
+      "zh": "暴击几率+{0}%(不可叠加)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13717,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2645",
+      "en": "When [Star Toss] hits this area, [Star Pivot] is triggered and consumed, dealing 800 normal DMG to enemies within 8m",
+      "zh": "【掷星】命中该范围时，【星枢】会被激发消耗，对8米范围内的敌人造成800点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13718,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2646",
+      "en": "When firing, can consume 1 stack of [Scattered Radiance] to make that shot deal 80% Final DMG and fire 2 extra projectiles, and consumes 2% of primary Weapon reserve ammo (if insufficient, randomly consumes reserve ammo of other Ammo types)",
+      "zh": "射击时可消耗1层【散华】，使当次射击造成80%最终伤害、额外发射2个弹道，并消耗2%的主武器备弹（不足时则随机消耗其他类型的弹药备弹）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13719,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2647",
+      "en": "[Phantom Moon] attacks once every 2s, each firing 3 moonlight Projectiles, dealing 100 normal DMG",
+      "zh": "【幻月】每2秒攻击1次，各发射3个月光弹道，造成100点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13723,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9793",
+      "en": "Weapon DMG +{0}%",
+      "zh": "武器伤害+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13724,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9795",
+      "en": "CritX +{0}x",
+      "zh": "暴击倍率+{0}x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13764,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2648",
+      "en": "No Season",
+      "zh": "无赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13765,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2649",
+      "en": "Season 1",
+      "zh": "第一赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13766,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2650",
+      "en": "Season 2",
+      "zh": "第二赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13767,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2652",
+      "en": "Season 4",
+      "zh": "第四赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13768,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2653",
+      "en": "Season 5",
+      "zh": "第五赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13769,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2654",
+      "en": "Season 6",
+      "zh": "第六赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13770,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2655",
+      "en": "Season 7",
+      "zh": "第七赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13771,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2656",
+      "en": "Season 8",
+      "zh": "第八赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13772,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2657",
+      "en": "Season 9",
+      "zh": "第九赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13832,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_557",
+      "en": "Rise",
+      "zh": "上升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13842,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_294|remapkey_name_558",
+      "en": "Fall",
+      "zh": "下降",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13844,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2658",
+      "en": "Cloud Scripts already obtained have reached the limit; Cloud Scripts cannot drop",
+      "zh": "已获得云箓已达上限，无法掉落云箓",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 13846,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2660",
+      "en": "Sort by Quality",
+      "zh": "按品质排序",
+      "wrapFont": true
+    }
+  ]
+}

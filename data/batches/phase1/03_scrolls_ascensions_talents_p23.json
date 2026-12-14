@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p23",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 11911,
+      "section": "NormalText",
+      "rawKey": "state_desc_39878_1",
+      "en": "+(n)% All DMG Dealt",
+      "zh": "造成的所有伤害增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11912,
+      "section": "NormalText",
+      "rawKey": "state_desc_39879_1",
+      "en": "Weapon DMG of this shot +(dam*n)%",
+      "zh": "本次射击的武器伤害增加(dam*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11913,
+      "section": "NormalText",
+      "rawKey": "state_desc_39880_1",
+      "en": "This shot's final DMG +(dam)%",
+      "zh": "本次射击的最终伤害提高(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11914,
+      "section": "NormalText",
+      "rawKey": "state_desc_39883_1",
+      "en": "Tornado damage interval -(dam)%",
+      "zh": "龙卷的伤害间隔减少(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11915,
+      "section": "NormalText",
+      "rawKey": "state_desc_39884_1",
+      "en": "Skill Final DMG +(n/100)%",
+      "zh": "技能最终伤害提高(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11916,
+      "section": "NormalText",
+      "rawKey": "state_desc_39891_1",
+      "en": "(5+n*lvl/100)% chance to gain +(dam/100)% Final DMG",
+      "zh": "有(5+n*lvl/100)%的几率最终伤害提高(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11917,
+      "section": "NormalText",
+      "rawKey": "state_desc_39892_1",
+      "en": "Next Primary Skill DMG +(n*dam/100)%",
+      "zh": "下1次主要技能伤害提高(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11918,
+      "section": "NormalText",
+      "rawKey": "state_desc_39894_1",
+      "en": "Chain to (cdrate) additional enemies on hit, dealing (dam)% DMG",
+      "zh": "射击时额外连锁(cdrate)名敌人传导(dam)%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11919,
+      "section": "NormalText",
+      "rawKey": "state_desc_39895_1",
+      "en": "Primary Skill Cooldown Reduction +(n)%",
+      "zh": "主要技能冷却减少(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11920,
+      "section": "NormalText",
+      "rawKey": "state_desc_45222_1",
+      "en": "+30% all DMG dealt for 3s after a Critical hit",
+      "zh": "暴击后3秒内造成的所有伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11921,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13737",
+      "en": "Jade Slot Expansion",
+      "zh": "魂玉拓位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11922,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13738",
+      "en": "Jade Inlay Master",
+      "zh": "镶玉大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11923,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13569",
+      "en": "[<link=\"18\"><u>Star Pivot</u></link>] quantity limit +1. After triggering [Star Pivot] 200 times cumulatively, the quantity limit increases by 1 more. Once triggered, [Star Pivot] leaves a zone that can still be continuously triggered for 3s. Each time [Star Pivot] is triggered, [Star Toss] and [Star Pivot] deal +20% Final DMG (up to 200%), lasting 8s",
+      "zh": "【<link=\"18\"><u>星枢</u></link>】的数量上限+1。累计激发200次【星枢】后，数量上限再+1。【星枢】被激发后会留下仍可被持续激发的区域，持续3秒。每激发1次【星枢】，【掷星】和【星枢】的最终伤害提高20%（最高200%），持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11924,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13737",
+      "en": "Obtain 1 Soul Jade slot immediately upon first obtaining this Spiritual Blessing. +3 max Soul Jade slots, double the chance to unlock a new slot when inlaying a Soul Jade",
+      "zh": "首次获得该灵佑时，立即获得1个魂玉槽位。魂玉槽位上限+3，镶嵌魂玉时解锁新槽位的几率翻倍。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11925,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13738",
+      "en": "+1 lockable Soul Jade, +1 selectable slot when Inlaying. Gain 10 Soul Jade Selection Pack Charge per Soul Jade Inlaid (includes Inlays before obtaining Spiritual Blessing)",
+      "zh": "可锁定的魂玉数量+1，镶嵌魂玉时的可选槽位+1。每镶嵌1个魂玉获得10点魂玉自选包充能（包括获取灵佑前的镶嵌）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11961,
+      "section": "NormalText",
+      "rawKey": "state_desc_33041_1",
+      "en": "Movement Speed + Ascension Level * 10%, Gain Ascension Level * 150 temporary Shield/Armor",
+      "zh": "移动速度+(lvl*10)% ，获得(lvl*50)点临时护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11962,
+      "section": "NormalText",
+      "rawKey": "state_desc_33995_1",
+      "en": "Lucky Shot Chance +(n*25)%",
+      "zh": "幸运一击几率增加(n*25)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11963,
+      "section": "NormalText",
+      "rawKey": "state_desc_33996_1",
+      "en": "+(n*dam)% Skill DMG",
+      "zh": "技能伤害+(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11964,
+      "section": "NormalText",
+      "rawKey": "state_desc_34000_1",
+      "en": "Weapon and Skill DMG increased by (n)%",
+      "zh": "武器和技能伤害增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11968,
+      "section": "NormalText",
+      "rawKey": "relic_name_5893|suit_item_15325_4",
+      "en": "Sandplate",
+      "zh": "黄沙铠甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11969,
+      "section": "NormalText",
+      "rawKey": "relic_name_5894|state_name_1913|suit_item_15327_2",
+      "en": "Fortune's Favor",
+      "zh": "时来运转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11970,
+      "section": "NormalText",
+      "rawKey": "relic_name_5895|suit_item_15313_1",
+      "en": "Spark Touch",
+      "zh": "奇箱点化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11971,
+      "section": "NormalText",
+      "rawKey": "relic_name_5896|state_name_1918|suit_item_15311_1",
+      "en": "Quickstep",
+      "zh": "灵巧作战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11972,
+      "section": "NormalText",
+      "rawKey": "relic_name_5897",
+      "en": "Shadow Step",
+      "zh": "如影随形",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11973,
+      "section": "NormalText",
+      "rawKey": "relic_name_5899|suit_item_15324_2",
+      "en": "Mystic Token",
+      "zh": "神秘信物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11974,
+      "section": "NormalText",
+      "rawKey": "relic_name_15901|state_name_1921",
+      "en": "Rally Aura",
+      "zh": "振奋光环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11975,
+      "section": "NormalText",
+      "rawKey": "relic_name_15902|state_name_1922|suit_item_15311_2",
+      "en": "Reversal",
+      "zh": "以退为进",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11976,
+      "section": "NormalText",
+      "rawKey": "relic_name_15903|state_name_1927|suit_item_15326_3|suit_item_15327_1",
+      "en": "Reforge",
+      "zh": "回炉重造",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11977,
+      "section": "NormalText",
+      "rawKey": "relic_name_15906|suit_item_15312_1|suit_item_15321_2|seasonsuit_item_15237_2|suit_item_15326_4|suit_item_15327_3",
+      "en": "Lucky Find",
+      "zh": "有求必应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11978,
+      "section": "NormalText",
+      "rawKey": "state_name_1924",
+      "en": "Fire Expert",
+      "zh": "火焰专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11979,
+      "section": "NormalText",
+      "rawKey": "state_name_1925",
+      "en": "Lightning Expert",
+      "zh": "雷电专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11980,
+      "section": "NormalText",
+      "rawKey": "state_name_1926",
+      "en": "Corrosive Expert",
+      "zh": "腐蚀专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11981,
+      "section": "NormalText",
+      "rawKey": "state_name_39800|state_name_39830|state_name_39883|state_name_39884|state_name_39908|state_name_39909|s8ability_name_51749|s8ability_name_51854|s8ability_name_51867|s8ability_name_51868|s8ability_name_51869|s8ability_name_51870|s8ability_name_51877|s8ability_name_51878",
+      "en": "WIND GOD Tornado Affix",
+      "zh": "风神龙卷词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11982,
+      "section": "NormalText",
+      "rawKey": "state_name_39825|s8gemitem_name_2057|s8ability_name_51757",
+      "en": "Soul Flow",
+      "zh": "魂灵流转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11983,
+      "section": "NormalText",
+      "rawKey": "state_name_39828|emoticon_name_1151|s8thirditem_name_1007|s8thirditem_name_1052|hallgoods_name_1109",
+      "en": "POLE MONARCH Orb",
+      "zh": "妖王法球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11984,
+      "section": "NormalText",
+      "rawKey": "state_name_39832|s8gemitem_name_2056|s8ability_name_51756",
+      "en": "Spirit Cascade",
+      "zh": "灵力激涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11985,
+      "section": "NormalText",
+      "rawKey": "state_name_39851|s8gemitem_name_2096|s8ability_name_51796",
+      "en": "Spirit Charge",
+      "zh": "灵力充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11986,
+      "section": "NormalText",
+      "rawKey": "state_name_39852|s8gemitem_name_2101|s8ability_name_51801",
+      "en": "Drain Shot",
+      "zh": "汲能射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11987,
+      "section": "NormalText",
+      "rawKey": "state_name_39853|s8gemitem_name_2067|s8ability_name_51767",
+      "en": "Charge Critical",
+      "zh": "蓄能暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11988,
+      "section": "NormalText",
+      "rawKey": "state_name_39856|s8ability_name_51770",
+      "en": "Power Shot",
+      "zh": "强力射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11989,
+      "section": "NormalText",
+      "rawKey": "state_name_39859|s8gemitem_name_2094|s8ability_name_51794",
+      "en": "Focus Regeneration",
+      "zh": "聚能再生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11990,
+      "section": "NormalText",
+      "rawKey": "state_name_39864|s8gemitem_name_2072|s8ability_name_51772",
+      "en": "Blood Pact",
+      "zh": "燃血契约",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11991,
+      "section": "NormalText",
+      "rawKey": "state_name_39875|s8gemitem_name_2075|s8ability_name_51775",
+      "en": "Soul Echo",
+      "zh": "魂灵回响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11992,
+      "section": "NormalText",
+      "rawKey": "state_name_39878|s8gemitem_name_2076|s8ability_name_51776",
+      "en": "Damage Boost",
+      "zh": "伤害增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11993,
+      "section": "NormalText",
+      "rawKey": "state_name_39886|state_name_39888|state_name_39896|state_name_39901|s8ability_name_51733|s8ability_name_51739|s8ability_name_51750|s8ability_name_51851|s8ability_name_51852|s8ability_name_51871|s8ability_name_51872|s8ability_name_51873|s8ability_name_51874|s8ability_name_51875|s8ability_name_51876|s8gemitem_name_2039",
+      "en": "LU WU Shield Affix",
+      "zh": "陆吾护盾词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11994,
+      "section": "NormalText",
+      "rawKey": "state_name_39891|s8gemitem_name_2082|s8ability_name_51782",
+      "en": "Mana Focus",
+      "zh": "魔法集中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11995,
+      "section": "NormalText",
+      "rawKey": "state_name_39892|s8gemitem_name_2083|s8ability_name_51783",
+      "en": "Mana Infusion",
+      "zh": "魔法注能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11996,
+      "section": "NormalText",
+      "rawKey": "state_name_39894|s8gemitem_name_2081|s8ability_name_51781",
+      "en": "Ricochet Shot",
+      "zh": "折射子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11997,
+      "section": "NormalText",
+      "rawKey": "state_name_39895|s8gemitem_name_2084|s8ability_name_51784|s9talisman_name_52221",
+      "en": "Mana Haste",
+      "zh": "魔法加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11998,
+      "section": "NormalText",
+      "rawKey": "state_desc_1921_1",
+      "en": "+(dam)% Movement Speed, +(lvl)% DMG Resistance",
+      "zh": "移速+(dam)%，伤害抗性+(lvl)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11999,
+      "section": "NormalText",
+      "rawKey": "state_desc_39800_1",
+      "en": "Tordam+n*cdrate)%",
+      "zh": "龙卷的范围提高(dam+n*cdrate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12000,
+      "section": "NormalText",
+      "rawKey": "state_desc_39810_1",
+      "en": "+(n*dam/100)% Weapon DMG dealt",
+      "zh": "造成的武器伤害+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12001,
+      "section": "NormalText",
+      "rawKey": "state_desc_39836_1",
+      "en": "Weapon DMG has (dam)% chance to Critical",
+      "zh": "武器伤害有(dam)%的几率暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12266,
+      "section": "NormalText",
+      "rawKey": "state_name_39876|state_name_39877|s8ability_name_51710|s8ability_name_51737|s8ability_name_51751|s8ability_name_51753|s8ability_name_51857|s8ability_name_51858|s8ability_name_51859|s8ability_name_51862|s8ability_name_51863|s8ability_name_51864|s8gemitem_name_2037",
+      "en": "GLUTTONY'S Devour Affix",
+      "zh": "吞天之噬词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12267,
+      "section": "NormalText",
+      "rawKey": "state_desc_39901_1",
+      "en": "Consume 1 stack every 0.3s to summon 1 Bomber",
+      "zh": "每0.3秒消耗1层召唤1个硝石勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12293,
+      "section": "NormalText",
+      "rawKey": "state_desc_39749_1",
+      "en": "Primary Skill DMG +(dam)%",
+      "zh": "主要技能伤害增加(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12325,
+      "section": "NormalText",
+      "rawKey": "state_name_39770|s8gemitem_name_2025|s8ability_name_51725|s9talisman_name_52226|s9talisman_name_52279|state_name_40109",
+      "en": "Inner Force Recovery",
+      "zh": "内力回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12336,
+      "section": "NormalText",
+      "rawKey": "relic_desc_15907_1",
+      "en": "Automatically discard this Occult Scroll, and choose 1 to Obtain from 4 Random Scrolls",
+      "zh": "丢弃该秘卷后自动销毁，并可以从4个随机秘卷中挑选1个获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12337,
+      "section": "NormalText",
+      "rawKey": "relic_desc_15907_2",
+      "en": "Automatically discard this Occult Scroll, and choose 1 to Obtain from 8 Random Scrolls",
+      "zh": "丢弃该秘卷后自动销毁，并可以从8个随机秘卷中挑选1个获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12339,
+      "section": "NormalText",
+      "rawKey": "state_desc_33967_1",
+      "en": "[Note Bubble] Final DMG dealt +(n*dam/100)%",
+      "zh": "【音符泡】的最终伤害提高(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12340,
+      "section": "NormalText",
+      "rawKey": "state_desc_34002_1",
+      "en": "[Moonburst] Explosion Range increased by (RadiusAdd/100)%",
+      "zh": "【月华炮】的爆炸范围增加(RadiusAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12341,
+      "section": "NormalText",
+      "rawKey": "state_desc_34007_1",
+      "en": "Weapon and Skill DMG dealt +(ResDamAddFac*n/100)%",
+      "zh": "武器和技能伤害增加(ResDamAddFac*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12342,
+      "section": "NormalText",
+      "rawKey": "state_desc_39903_1",
+      "en": "+(ST39903_DamRatio/100)% Skill DMG",
+      "zh": "技能伤害增加(ST39903_DamRatio/100+ST39903_DamRatio*ExtRatio/1000000)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12343,
+      "section": "NormalText",
+      "rawKey": "state_desc_39904_1",
+      "en": "+(ST39904_DamRatio/100)% Weapon DMG",
+      "zh": "武器伤害增加(ST39904_DamRatio/100+ST39904_DamRatio*ExtRatio/1000000)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12344,
+      "section": "NormalText",
+      "rawKey": "state_desc_39905_1",
+      "en": "+(dam/100)% Explosion abnormal DMG. Manipulation abnormal increases DMG taken by target by (dam/100)%. Miasma abnormal trigger frequency +(dam/100)%",
+      "zh": "爆炸异常的伤害增加(dam/100)%，傀儡异常使目标受到的伤害增加(dam/100)%，瘴气异常触发频率增加(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12345,
+      "section": "NormalText",
+      "rawKey": "state_desc_39914_1",
+      "en": "+(ResAddDamRate/100)% Primary Skill DMG",
+      "zh": "主要技能伤害提高(ResAddDamRate/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12346,
+      "section": "NormalText",
+      "rawKey": "state_desc_39915_1",
+      "en": "Primary DMG +(dam)%",
+      "zh": "主要伤害提高(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12347,
+      "section": "NormalText",
+      "rawKey": "state_desc_39916_1",
+      "en": "Cost (Cnt) Soul Pendant Energy when using or triggering a Secondary Skill, increasing this Secondary Skill DMG by (ResAddDamVal/100)%",
+      "zh": "造成次要技能效果时会扣除(Cnt)点能量，并使本次伤害提高(ResAddDamVal/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12348,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13572",
+      "en": "For each stack of [Chain Blast] gained, [Note Bubble]'s Final DMG is increased by 5% (up to 300%) for 5s. For every 16 stacks of [Chain Blast] gained, gain 1 stack of [Chord]. When a [Note Bubble] disappears, there is a 15% chance to reappear; for every 100 explosions caused by [Note Bubble], this chance increases by 1% (up to +20%)",
+      "zh": "每获得1层【连爆】，【音符泡】的最终伤害提高5%（最高300%），持续5秒。每获得16层【连爆】，获得1层【弦】。【音符泡】消失时有15%几率重新出现，【音符泡】每造成100次爆炸该几率增加1%（最多增加20%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12349,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13573",
+      "en": "Each note fired increases note DMG by 8% (up to 1000%), lasting 5s. Gain 1 stack of count (up to 20) per note fired or per [Chord] stack consumed; when count is 4 or more, casting [Ensemble] enters [Rhapsody]\\nRhapsody: Cannot shoot; automatically fires notes at the nearest enemy, (count/4) notes per second (firing amount +100% per 50% charge speed bonus, or per [Piercing Note] level). Gain 1 [Chord] stack per 15 notes fired, lasting until [Ensemble] ends",
+      "zh": "每发射1个音符，音符造成的伤害提高8%（最高1000%），持续5秒。每发射1个音符或消耗1层【弦】时获得1层计数（最多20），计数不小于4时，施放【共奏】会进入【扫弦】\\n扫弦：无法射击，自动向最近的敌人发射音符，每秒发射（计数/4）个音符（蓄力速度加成每有50%，或【透体清音】每有1级，发射数量增加100%）。每发射15个音符获得1层【弦】，持续至【共奏】结束",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12350,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13574",
+      "en": "During [Ensemble], weapon charge time is reduced by 40%, and the max charge Level is increased by 1 (for each charge Level completed, the weapon fires 1 extra shot when firing). Each charged shot reduces the duration of [Ensemble] by 15%. +2% Lucky Shot Chance per 1% charge speed bonus",
+      "zh": "【共奏】持续期间，武器蓄力时间减少40%，蓄力等级上限提高1级（武器每完成1级蓄力，开火时额外射击1次）。每次蓄力射击后【共奏】的持续时间减少15%。每有1%的蓄力速度加成，幸运一击几率增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12425,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3902_1",
+      "en": "Shot Counts required to obtain [<link=\"19\"><u>Scattered Radiance</u></link>] -1. When consuming [Scattered Radiance], that shot deals +100% DMG",
+      "zh": "获取【<link=\"19\"><u>散华</u></link>】需要的射击次数-1。消耗【散华】时，当次射击造成的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12426,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3902_1",
+      "en": "+100% DMG",
+      "zh": "造成的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12429,
+      "section": "NormalText",
+      "rawKey": "relic_name_15907|suit_item_15313_5|suit_item_15326_2",
+      "en": "Linglong Treasure Box",
+      "zh": "玲珑宝匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12433,
+      "section": "NormalText",
+      "rawKey": "state_desc_34066_1",
+      "en": "Notes gain +1 pierce. For every 2 notes released, [Ensemble] CD is reduced by 0.2s",
+      "zh": "音符的穿透数+1，每释放2个音符减少0.2秒的【共奏】冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12434,
+      "section": "NormalText",
+      "rawKey": "state_desc_33972_1",
+      "en": "[Note Bubble]'s chance to reappear after disappearing additionally increases by (n)%",
+      "zh": "【音符泡】消失时重新出现的几率额外增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12435,
+      "section": "NormalText",
+      "rawKey": "state_desc_34008_1",
+      "en": "Weapon and Skill DMG dealt +(dam*n)%",
+      "zh": "造成的武器和技能伤害增加(dam*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12436,
+      "section": "NormalText",
+      "rawKey": "state_desc_34009_1",
+      "en": "[Chord Strike] DMG +(8*n)%",
+      "zh": "【拨弦】的伤害+(8*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12437,
+      "section": "NormalText",
+      "rawKey": "state_desc_34012_1",
+      "en": "A total of (n) [Moon Radiance] consumed during this Flight. When Flight ends, Refund (ReduceCDProb)% of Primary Skill CD",
+      "zh": "本次飞行累计消耗(n)点【月华】，飞行结束时返还(ReduceCDProb)%的主要技能冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12438,
+      "section": "NormalText",
+      "rawKey": "state_desc_34015_1",
+      "en": "+(ResDamAdd/100)% DMG dealt, +(ResSpdAdd/100)% Movement Speed",
+      "zh": "造成伤害+(ResDamAdd/100)%，移动速度+(ResSpdAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12439,
+      "section": "NormalText",
+      "rawKey": "state_desc_39920_1",
+      "en": "Every 4 stacks accumulated, Obtain 1 Secondary Skill use",
+      "zh": "每积累4层获得1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12440,
+      "section": "NormalText",
+      "rawKey": "state_desc_39921_1",
+      "en": "Secondary Skill final DMG +(ResDamRatio/100)%, range and target count +(ResRadiusRatio/100)%",
+      "zh": "次要技能最终伤害提高(ResDamRatio/100)%，范围和目标数量增加(ResRadiusRatio/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12441,
+      "section": "NormalText",
+      "rawKey": "state_desc_39923_1",
+      "en": "Secondary Skill DMG +(FinalValue*n/100)%",
+      "zh": "次要技能伤害提高(FinalValue*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12442,
+      "section": "NormalText",
+      "rawKey": "state_desc_39925_1",
+      "en": "Remaining Enhanced shots: (n)",
+      "zh": "剩余强化射击(n)次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12443,
+      "section": "NormalText",
+      "rawKey": "state_desc_39936_1",
+      "en": "Weapon Accuracy and Stability +(ResPrecisionAndStabilityAdd/100)%, Weapon DMG +(ResDamAdd/100)%",
+      "zh": "武器精准度与稳定性+(ResPrecisionAndStabilityAdd/100)%，武器伤害增加(ResDamAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12444,
+      "section": "NormalText",
+      "rawKey": "state_desc_39938_1",
+      "en": "Next 1 [Spell] Sigil Art attack range +(ResRangeAdd/100)m",
+      "zh": "下1次【法术】符术攻击范围+(ResRangeAdd/100)米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12445,
+      "section": "NormalText",
+      "rawKey": "state_desc_39940_1",
+      "en": "+(DamAdd/100)% next Weapon Skill DMG",
+      "zh": "下次武器技能伤害增加(DamAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12446,
+      "section": "NormalText",
+      "rawKey": "state_desc_39942_1",
+      "en": "Rage: (n)",
+      "zh": "怒气：(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12481,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6801",
+      "en": "Lang Yao-Swift Strings",
+      "zh": "浪谣-急弦如风",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12482,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6802|state_name_33975",
+      "en": "Lang Yao-Rhythm Armor",
+      "zh": "浪谣-清律成胄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12483,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6803",
+      "en": "Lang Yao-Echoing Decay",
+      "zh": "浪谣-叠音蚀骨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12484,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6804|state_name_34065|state_name_34066|state_name_34067",
+      "en": "Lang Yao-Chosen Note",
+      "zh": "浪谣-择音定命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12485,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6805",
+      "en": "Lang Yao - Endless Echo",
+      "zh": "浪谣-连绵叠音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12486,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39311|monstergallerycls_name_5009|monstergallery_name_3931|frame_name_2058",
+      "en": "Zhulong",
+      "zh": "烛龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12512,
+      "section": "NormalText",
+      "rawKey": "state_name_39925|s8ability_name_51886|s8ability_name_51887|s8ability_name_51888|s8ability_name_51889|s8ability_name_51890|s8ability_name_51891|s8ability_name_51892",
+      "en": "GOLEM Laser Affix",
+      "zh": "连城激光词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12513,
+      "section": "NormalText",
+      "rawKey": "state_desc_1935_1",
+      "en": "Weapon RoF +(n*1)%",
+      "zh": "武器射击速度增加(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12514,
+      "section": "NormalText",
+      "rawKey": "state_desc_34018_1",
+      "en": "Lucky Shot Chance +(ResLuckyHitRatio/100)%",
+      "zh": "幸运一击几率增加(ResLuckyHitRatio/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12515,
+      "section": "NormalText",
+      "rawKey": "state_desc_34019_1",
+      "en": "Weapon Stability +(n)%",
+      "zh": "武器稳定性提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12516,
+      "section": "NormalText",
+      "rawKey": "state_desc_39945_1",
+      "en": "Weapon Reload Time -(n)%",
+      "zh": "武器换弹时间减少(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12517,
+      "section": "NormalText",
+      "rawKey": "state_desc_39949_1",
+      "en": "[Spell] Sigil Art base DMG +(n)% in total",
+      "zh": "【法术】符术的基础伤害总共提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12518,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13739",
+      "en": "[Spell] Sigil Art base DMG +100%. Each [Cloud Script] obtained (including those obtained before obtaining a Spiritual Blessing) additionally +30% Sigil Art base DMG (up to +300% extra). When the bonus reaches its cap, Projectiles +100%.",
+      "zh": "【法术】符术基础伤害增加100%。每获得一个【云箓】（包括获得灵佑前的获得），符术基础伤害额外增加30%（最高额外增加300%）。加成达到上限后，弹道数量增加100%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12532,
+      "section": "NormalText",
+      "rawKey": "state_desc_39950_1",
+      "en": "Elemental counter effect +(ElementRestraint/100)%",
+      "zh": "元素克制效果增加(ElementRestraint/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12533,
+      "section": "NormalText",
+      "rawKey": "state_desc_39951_1",
+      "en": "[Survival] Sigil Art base value +n",
+      "zh": "【生存】符术的基础数值增加n",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12537,
+      "section": "NormalText",
+      "rawKey": "state_desc_39953_1",
+      "en": "Leftmost [Spell] Sigil Art base DMG +(DamAdd/100)",
+      "zh": "最左侧【法术】符术的基础伤害增加(DamAdd/100)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12538,
+      "section": "NormalText",
+      "rawKey": "state_desc_39955_1",
+      "en": "Sigil Art base DMG +(AddAtt/100)%, Projectiles +(AddTrajectory/100)%",
+      "zh": "符术基础伤害增加(AddAtt/100)%, 弹道数增加(AddTrajectory/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12543,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3908_1",
+      "en": "[Star Toss] capacity +3. Each time 2 [<link=\"18\"><u>Star Pivot</u></link>]s dissipate, recover 1 use of [Star Toss] and 5 [Moon Radiance]",
+      "zh": "【掷星】的储存上限+3。每有2个【<link=\"18\"><u>星枢</u></link>】消散，恢复1次【掷星】的使用次数和5点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12544,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3908_2",
+      "en": "[Star Toss] capacity +6. For every 1 [ <link=\"18\"><u>Star Pivot</u></link> ] that dissipates, restore 1 use of [Star Toss] and 5 [Moon Radiance]",
+      "zh": "【掷星】的储存上限+6。每有1个【<link=\"18\"><u>星枢</u></link>】消散，恢复1次【掷星】的使用次数和5点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12545,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3908_3",
+      "en": "+9 [Star Toss] capacity. Each time a [<link=\"18\"><u>Star Pivot</u></link>] dissipates, restore 2 [Star Toss] Uses and 10 [Moon Radiance]",
+      "zh": "【掷星】的储存上限+9。每有1个【<link=\"18\"><u>星枢</u></link>】消散，恢复2次【掷星】的使用次数和10点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12546,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3908_1",
+      "en": "Capacity +3. Per 2 [Star Pivot]s dissipated, restore 1 use of [Star Toss] and 5 points of [Moon Radiance]",
+      "zh": "储存上限+3，每有2个【星枢】消散，恢复1次【掷星】的使用次数和5点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12547,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3908_2",
+      "en": "Capacity +6. Per 1 [Star Pivot] dissipated, restore 1 use of [Star Toss] and 5 [Moon Radiance]",
+      "zh": "储存上限+6，每有1个【星枢】消散，恢复1次【掷星】的使用次数和5点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12548,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3908_3",
+      "en": "Capacity +9. For each [Star Pivot] that dissipates, restore 2 Uses of [Star Toss] and 10 [Moon Radiance]",
+      "zh": "储存上限+9，每有1个【星枢】消散，恢复2次【掷星】的使用次数和10点【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12549,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3908",
+      "en": "[Star Toss] capacity limit increased. Each time a certain number of [Star Pivots] dissipate, restore a certain number of [Star Toss] Uses and a certain amount of [Moon Radiance]",
+      "zh": "【掷星】的储存上限增加。每有一定的【星枢】消散，恢复一定的【掷星】使用次数和一定的【月华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12550,
+      "section": "NormalText",
+      "rawKey": "state_desc_34022_1",
+      "en": "+(n)% Skill DMG",
+      "zh": "技能伤害增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12551,
+      "section": "NormalText",
+      "rawKey": "state_desc_34026_1",
+      "en": "+(DamMul/100)% DMG dealt by [Note Bubbles]",
+      "zh": "【音符泡】造成的伤害提高(DamMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12552,
+      "section": "NormalText",
+      "rawKey": "state_desc_39958_1",
+      "en": "Elemental Effect Chance +(n)%",
+      "zh": "元素异常几率提升(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12553,
+      "section": "NormalText",
+      "rawKey": "state_desc_39960_1",
+      "en": "+(DamValue/100)% Weapon DMG, +(CritValue/10000)x CritX, +(LuckyValue)% Lucky Shot Chance",
+      "zh": "武器伤害+(DamValue/100)%，暴击倍率+(CritValue/10000)x，幸运一击几率+(LuckyValue)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12567,
+      "section": "NormalText",
+      "rawKey": "state_name_34015|suit_name_15311",
+      "en": "Tide Steps",
+      "zh": "浪潮步伐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12568,
+      "section": "NormalText",
+      "rawKey": "state_name_34022|suit_name_15324",
+      "en": "Spirit Conflux",
+      "zh": "灵韵汇流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12569,
+      "section": "NormalText",
+      "rawKey": "state_name_39970|state_name_39983|s8ability_name_51845|s8ability_name_51846",
+      "en": "ICHTHYOSAURUS Corrosion Orb Affix",
+      "zh": "鱼龙毒球词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12570,
+      "section": "NormalText",
+      "rawKey": "state_name_39987|s8gemitem_name_2108|s8ability_name_51808",
+      "en": "Health Fodder",
+      "zh": "生命垫材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12571,
+      "section": "NormalText",
+      "rawKey": "state_name_39988|s8gemitem_name_2109|s8ability_name_51809",
+      "en": "Movement Speed Fodder",
+      "zh": "移速垫材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12572,
+      "section": "NormalText",
+      "rawKey": "state_desc_34029_1",
+      "en": "[Note Bubble] DMG increased by (MuscDamAdd/100)%",
+      "zh": "【音符泡】的伤害增加(MuscDamAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12573,
+      "section": "NormalText",
+      "rawKey": "state_desc_34031_1",
+      "en": "[Note Bubble] DMG +(lvl/10000)%, Range +(dam/10000)%",
+      "zh": "【音符泡】的基础伤害增加(lvl/10000)%、范围增加(dam/10000)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12574,
+      "section": "NormalText",
+      "rawKey": "state_desc_34036_1",
+      "en": "Have accumulated (n) stacks of [Chord], reducing the duration needed for CD [Refund] by (dam)s",
+      "zh": "已累计获得(n)层【弦】，减少(dam)秒返还冷却所需的持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12575,
+      "section": "NormalText",
+      "rawKey": "state_desc_39962_1",
+      "en": "Next Weapon Skill DMG fires (n) extra projectiles",
+      "zh": "下次造成武器技能伤害时额外发射(n)发弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12576,
+      "section": "NormalText",
+      "rawKey": "state_desc_39966_1",
+      "en": "+(n*dam/100)% Secondary Skill DMG",
+      "zh": "次要技能伤害提高+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12577,
+      "section": "NormalText",
+      "rawKey": "state_desc_39970_1",
+      "en": "+(dam/100)% Movement Speed, +(lvl/100)% DMG Resistance",
+      "zh": "移速增加(dam/100)%，伤害抗性增加(lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12578,
+      "section": "NormalText",
+      "rawKey": "state_desc_39973_1",
+      "en": "Weapon Skill resources consumed: (n)",
+      "zh": "已消耗(n)点武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12579,
+      "section": "NormalText",
+      "rawKey": "state_desc_39979_1",
+      "en": "+(FinalValue*n/100)% Primary Skill DMG",
+      "zh": "主要技能伤害提高(FinalValue*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12580,
+      "section": "NormalText",
+      "rawKey": "state_desc_39982_1",
+      "en": "+(n)% Explosion Range",
+      "zh": "爆炸范围增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12581,
+      "section": "NormalText",
+      "rawKey": "state_desc_39983_1",
+      "en": "+ (DebuffProbMul/100)% Elemental Effect Chance of Secondary Skill, + (DamMul/100)% Secondary Skill DMG",
+      "zh": "次要技能元素异常提高(DebuffProbMul/100)%，次要技能伤害提高(DamMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12582,
+      "section": "NormalText",
+      "rawKey": "state_desc_39985_1",
+      "en": "Next use of Primary Skill deals (dam) extra hits of (lvl/100)% DMG",
+      "zh": "下1次使用主要技能时额外造成(dam)次(lvl/100)%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12583,
+      "section": "NormalText",
+      "rawKey": "state_desc_39986_1",
+      "en": "Summons Max HP, size, Attack Range, and Final DMG +(n*addrate/100)%",
+      "zh": "召唤物生命上限、体积、攻击范围、最终伤害+(n*addrate/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12584,
+      "section": "NormalText",
+      "rawKey": "state_desc_39987_1",
+      "en": "Max HP +(ST39987_AddRatio/100)",
+      "zh": "生命上限+(ST39987_AddRatio/100+ST39987_AddRatio*ExtRatio/1000000)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12585,
+      "section": "NormalText",
+      "rawKey": "state_desc_39988_1",
+      "en": "Movement Speed +(ST39988_AddRatio/100)%",
+      "zh": "移动速度+(ST39988_AddRatio/100+ST39988_AddRatio*ExtRatio/1000000)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12586,
+      "section": "NormalText",
+      "rawKey": "state_desc_39991_1",
+      "en": "Dealing DMG to Normal enemies/Elites with max HP below (n)% executes them. +(DamMul/100)% final DMG to Bosses",
+      "zh": "对生命上限低于(n)%的普通敌人/精英怪造成伤害时，将其终结。对首领造成的最终伤害提高(DamMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12587,
+      "section": "NormalText",
+      "rawKey": "state_desc_39992_1",
+      "en": "+(dam/100)% DMG dealt",
+      "zh": "造成的伤害增加(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12588,
+      "section": "NormalText",
+      "rawKey": "state_desc_40008_1",
+      "en": "+(FinalValue/100)% Fire DMG",
+      "zh": "火焰伤害增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12589,
+      "section": "NormalText",
+      "rawKey": "state_desc_40009_1",
+      "en": "+(FinalValue/100)% Lightning DMG",
+      "zh": "雷电伤害增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12590,
+      "section": "NormalText",
+      "rawKey": "state_desc_40010_1",
+      "en": "+(FinalValue/100)% Corrosion DMG",
+      "zh": "腐蚀伤害增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12591,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13575",
+      "en": "The charge speed bonus provided by [Chord] is increased by 30%, [Ensemble]'s duration and CD are increased by 100%. Per [Chord] stack consumed, [Ensemble]'s CD is reduced by 0.5s",
+      "zh": "【弦】提供的蓄力速度加成增加30%，【共奏】的持续时间和冷却时间增加100%。每消耗1层【弦】，【共奏】的冷却时间减少0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12655,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2616_1",
+      "en": "Each [Chord] stack gained grants +10% Skill DMG (up to 120%) for 6s",
+      "zh": "每获得1层【弦】，技能伤害增加10%（最高120%），持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12656,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3913_1",
+      "en": "[<link=\"20\"><u>Phantom Moon</u></link>] and [Moonburst] deal +150% Base DMG",
+      "zh": "【<link=\"20\"><u>幻月</u></link>】和【月华炮】的基础伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12657,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2616_1",
+      "en": "+10% skill DMG (up to 120%)",
+      "zh": "技能伤害增加10%（最高120%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12658,
+      "section": "NormalText",
+      "rawKey": "state_desc_34037_1",
+      "en": "[Ensemble]'s CD is reduced by (n/100)s",
+      "zh": "【共奏】的冷却时间减少(n/100)秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12672,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13571",
+      "en": "During Flight, when [Moon Radiance] is above 50, cast the Primary Skill to enter [Moonfall]\\nMoonfall: consumes 15 [Moon Radiance] per second, giving [<link=\"20\"><u>Phantom Moon</u></link>] +1 projectile and +100% attack speed; [Phantom Moon] base DMG +100, and its projectiles also damage enemies within 3m. Every 4s this state lasts grants 1 stack (max 4 stacks); each stack increases the per-second [Moon Radiance] cost by 10, the Final DMG dealt by [Phantom Moon] by 100%, and projectiles fired by +1. Resets when exiting [Moonfall]. Casting again exits [Moonfall]",
+      "zh": "飞行期间，【月华】大于50点时，可施放主要技能进入【月华倾泻】\\n月华倾泻：每秒消耗15点【月华】使【<link=\"20\"><u>幻月</u></link>】的弹道数+1，攻击速度提升100%，同时【幻月】的基础伤害增加100，且弹道会对3米范围内的敌人造成伤害；本状态每持续4秒获得1层效果（最多4层），每层使每秒【月华】消耗增加10点、【幻月】造成的最终伤害提高100%，发射的弹道数+1，退出【月华倾泻】时重置。再次施放时退出【月华倾泻】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12692,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3915_1",
+      "en": "During Flight, after obtaining 100 [Moon Radiance] in total, Level Up by 1. Upgrades are reset when Flight ends\\nLevel 1 upgrade: [<link=\"20\"><u>Phantom Moon</u></link>] attack speed +25%, and [Moonburst] additionally causes 1 Explosion dealing 50% Final DMG",
+      "zh": "飞行持续期间，累计获得100点【月华】后进行1级升级，结束飞行时重置\\n1级升级：【<link=\"20\"><u>幻月</u></link>】的攻击速度提高25%、【月华炮】将额外造成1次50%最终伤害的爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12693,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3915_3",
+      "en": "Upon entering Flight, immediately gain 50 [Moon Radiance] and perform Level 1 Level Up. During Flight, after accumulating 150/200 [Moon Radiance], perform Level 2/3 Level Up; resets when Flight ends\\nLevel 3 Level Up: Level 1 and Level 2 Level Up effects are doubled",
+      "zh": "进入飞行时立即获得50点【月华】并进行1级升级。飞行持续期间，累计获得150/200点【月华】后进行2级/3级升级，结束飞行时重置\\n3级升级：1级、2级升级效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12698,
+      "section": "NormalText",
+      "rawKey": "state_name_40042|s8specialpassive_name_52702",
+      "en": "Tempered Soul Seal",
+      "zh": "锻体魂印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12699,
+      "section": "NormalText",
+      "rawKey": "state_name_40058|s8gemitem_name_2112|s8ability_name_51812",
+      "en": "Shield Padding",
+      "zh": "盾甲垫材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12700,
+      "section": "NormalText",
+      "rawKey": "state_name_40062|s8gemitem_name_2113|s8ability_name_51813",
+      "en": "Element Padding",
+      "zh": "元素垫材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12701,
+      "section": "NormalText",
+      "rawKey": "state_name_40065|s8gemitem_name_2114|s8ability_name_51814",
+      "en": "Arcane Echo",
+      "zh": "秘能回响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12702,
+      "section": "NormalText",
+      "rawKey": "state_desc_34040_1",
+      "en": "Secondary Skill final DMG +(TotalAddDam)%",
+      "zh": "次要技能最终伤害提高(TotalAddDam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12703,
+      "section": "NormalText",
+      "rawKey": "state_desc_34042_1",
+      "en": "Obtain 1 stack of [Chord] every 3s",
+      "zh": "每3秒获得1层【弦】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12704,
+      "section": "NormalText",
+      "rawKey": "state_desc_34043_1",
+      "en": "Secondary Skill final DMG +(AddAtt/100)%",
+      "zh": "次要技能最终伤害提高(AddAtt/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12705,
+      "section": "NormalText",
+      "rawKey": "state_desc_34046_1",
+      "en": "Charged Shell DMG and range +(n*dam)%",
+      "zh": "蓄力炮弹伤害和范围提高(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12706,
+      "section": "NormalText",
+      "rawKey": "state_desc_34048_1",
+      "en": "[Chord Strike]'s Final DMG +(n*5)%",
+      "zh": "【拨弦】的最终伤害+(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12707,
+      "section": "NormalText",
+      "rawKey": "state_desc_34051_1",
+      "en": "Next shot's final DMG +(n*10)%, Explosion Range +(n*5)%",
+      "zh": "下次射击造成的最终伤害提高(n*10)%，爆炸范围提高(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12708,
+      "section": "NormalText",
+      "rawKey": "state_desc_34055_1",
+      "en": "+(n)% DMG dealt",
+      "zh": "造成的伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12709,
+      "section": "NormalText",
+      "rawKey": "state_desc_34057_1",
+      "en": "Currently consumed energy: (n)",
+      "zh": "当前已消耗能量值为(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12710,
+      "section": "NormalText",
+      "rawKey": "state_desc_34059_1",
+      "en": "[Star Pivot]s have been triggered (n) times in total",
+      "zh": "已累计激发【星枢】(n)次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12711,
+      "section": "NormalText",
+      "rawKey": "state_desc_39917_1",
+      "en": "Skill DMG +(FinalValue/100)%",
+      "zh": "技能伤害增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12712,
+      "section": "NormalText",
+      "rawKey": "state_desc_40019_1",
+      "en": "-(n)% Weapon Resources cap",
+      "zh": "武器资源上限减少(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12713,
+      "section": "NormalText",
+      "rawKey": "state_desc_40020_1",
+      "en": "-(n)% Primary Skill CD",
+      "zh": "主要技能冷却时间减少(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12714,
+      "section": "NormalText",
+      "rawKey": "state_desc_40021_1",
+      "en": "+(FinalValue/100)% Secondary Skill range and target count",
+      "zh": "次要技能范围和目标数量增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12715,
+      "section": "NormalText",
+      "rawKey": "state_desc_40023_1|state_desc_39952_1",
+      "en": "Primary Skill DMG +(n)%",
+      "zh": "主要技能伤害提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12716,
+      "section": "NormalText",
+      "rawKey": "state_desc_40025_1",
+      "en": "+(n/100)% Secondary Skill range and target count",
+      "zh": "次要技能范围和目标数量增加(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12717,
+      "section": "NormalText",
+      "rawKey": "state_desc_40026_1",
+      "en": "Stacks triggered: (n)",
+      "zh": "触发层数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12718,
+      "section": "NormalText",
+      "rawKey": "state_desc_40027_1",
+      "en": "Triggered (n) times, discards itself after (TriggerCnt) total triggers, Obtain Cloud Script [Copper Firepower]",
+      "zh": "已触发(n)次，累计触发(TriggerCnt)次后销毁自身，获得云箓【铜币火力】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12719,
+      "section": "NormalText",
+      "rawKey": "state_desc_40028_1|state_desc_40120_1",
+      "en": "+(FinalValue/100)% final DMG dealt",
+      "zh": "造成的最终伤害提高(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12720,
+      "section": "NormalText",
+      "rawKey": "state_desc_40029_1",
+      "en": "+(FinalValue) temporary Weapon Level",
+      "zh": "武器临时等级增加(FinalValue)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12721,
+      "section": "NormalText",
+      "rawKey": "state_desc_40030_1",
+      "en": "+(FinalValue/100)% RoF",
+      "zh": "射击速度增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12722,
+      "section": "NormalText",
+      "rawKey": "state_desc_40031_1",
+      "en": "Restores (FinalValue/100)% of Magazine Ammo per second",
+      "zh": "每秒回复(FinalValue/100)%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12723,
+      "section": "NormalText",
+      "rawKey": "state_desc_40032_1",
+      "en": "Restores (FinalValue/100)% of Weapon Resources per second",
+      "zh": "每秒回复(FinalValue/100)%的武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12724,
+      "section": "NormalText",
+      "rawKey": "state_desc_40033_1",
+      "en": "Restores 1 Secondary Skill use every (FinalInterval/100) seconds",
+      "zh": "每(FinalInterval/100)秒回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12725,
+      "section": "NormalText",
+      "rawKey": "state_desc_40034_1",
+      "en": "Max HP +(AddHPMax/100), DMG +(DamRatio/100)%",
+      "zh": "血量上限增加(AddHPMax/100)，伤害增加(DamRatio/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12726,
+      "section": "NormalText",
+      "rawKey": "state_desc_40035_1",
+      "en": "(FinalValue)% chance to trigger a Critical hit when firing",
+      "zh": "射击时有(FinalValue)%几率触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12727,
+      "section": "NormalText",
+      "rawKey": "state_desc_40036_1",
+      "en": "+(FinalValue/100)% final DMG dealt to enemies within (Scope) m",
+      "zh": "对周围(Scope)米范围内敌人造成的最终伤害+(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12728,
+      "section": "NormalText",
+      "rawKey": "state_desc_40037_1",
+      "en": "-(CDReduce/100)% Primary Skill CD, +(DamMul/100)% Primary Skill DMG, +(SpeedMul/100)% Movement Speed",
+      "zh": "主要技能冷却时间减少(CDReduce/100)%，主要技能伤害提高(DamMul/100)%，移动速度增加(SpeedMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12729,
+      "section": "NormalText",
+      "rawKey": "state_desc_40039_1",
+      "en": "(ResExtDamRate/100)% chance to deal 1 extra hit of DMG when Skills and Sigil Arts deal DMG",
+      "zh": "技能和符术造成伤害时有(ResExtDamRate/100)%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12730,
+      "section": "NormalText",
+      "rawKey": "state_desc_40042_1",
+      "en": "Padding Soul Jades have been switched (n) times, +(TotalAddProb/100)% to the values provided by padding Soul Jades",
+      "zh": "垫材魂玉已被替换(n)次，垫材魂玉提供的数值+(TotalAddProb/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12731,
+      "section": "NormalText",
+      "rawKey": "state_desc_40046_1",
+      "en": "Restores (FinalValue/100) HP per second",
+      "zh": "每秒回复(FinalValue/100)点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12732,
+      "section": "NormalText",
+      "rawKey": "state_desc_40047_1",
+      "en": "Restores (FinalValue/100) Shield/Armor per second",
+      "zh": "每秒回复(FinalValue/100)点护盾/护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12733,
+      "section": "NormalText",
+      "rawKey": "state_desc_40052_1",
+      "en": "About to exit Flight",
+      "zh": "即将退出飞行状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12734,
+      "section": "NormalText",
+      "rawKey": "state_desc_40055_1",
+      "en": "Triggered (n) times. After (TriggerCnt) total triggers, discards itself and Obtain 2 [Curiosity Box], also Obtain Cloud Script [Occult Firepower]",
+      "zh": "已触发(n)次，累计触发(TriggerCnt)次后销毁自身并获得2个【秘密魔匣】，同时获得云箓【秘卷火力】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12735,
+      "section": "NormalText",
+      "rawKey": "state_desc_40056_1",
+      "en": "Triggered (n) times. After (TriggerCnt) total triggers, discards itself and Obtain Cloud Script [Life Firepower]",
+      "zh": "已触发(n)次，累计触发(TriggerCnt)次后销毁自身，获得云箓【生命火力】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12736,
+      "section": "NormalText",
+      "rawKey": "state_desc_40057_1",
+      "en": "+(n)% base value of [Boon] Sigil Arts",
+      "zh": "【增益】符术的基础数值增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12737,
+      "section": "NormalText",
+      "rawKey": "state_desc_40058_1",
+      "en": "+(ST40058_DefendAdd/100+ST40058_DefendAdd*ExtRatio/1000000) Shield/Armor cap",
+      "zh": "护盾/护甲上限+(ST40058_DefendAdd/100+ST40058_DefendAdd*ExtRatio/1000000)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12738,
+      "section": "NormalText",
+      "rawKey": "state_desc_40062_1",
+      "en": "+(ST40062_DamRatio/100+ST40062_DamRatio*ExtRatio/1000000)% Elemental Damage",
+      "zh": "元素伤害增加(ST40062_DamRatio/100+ST40062_DamRatio*ExtRatio/1000000)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12739,
+      "section": "NormalText",
+      "rawKey": "state_desc_40063_1",
+      "en": "+(n*PerDamRatio)% DMG dealt",
+      "zh": "所造成的伤害增加(n*PerDamRatio)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12740,
+      "section": "NormalText",
+      "rawKey": "state_desc_40065_1",
+      "en": "Equipped (CurLevel1RelicNum) Normal Occult Scrolls and (CurLevel2RelicNum) Enhanced Occult Scrolls, +(ResDamAdd/100)% DMG",
+      "zh": "拥有(CurLevel1RelicNum)个普通秘卷，(CurLevel2RelicNum)个强化秘卷，造成的伤害增加(ResDamAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12741,
+      "section": "NormalText",
+      "rawKey": "state_desc_40067_1",
+      "en": "+(CritValue/10000)x CritX, (CritRate/100)% chance to land a Critical hit when firing",
+      "zh": "暴击倍率+(CritValue/10000)x，射击时有(CritRate/100)%的几率暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12742,
+      "section": "NormalText",
+      "rawKey": "state_desc_40068_1",
+      "en": "The number of projectiles fired by the next [Bullet Rain Sigil] +(TrajectoryMul/100)%",
+      "zh": "下次【弹雨符】发射的弹道数量+(TrajectoryMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12743,
+      "section": "NormalText",
+      "rawKey": "state_desc_40069_1",
+      "en": "Next [Spirit Sigil] launches +(TrajectoryMul/100)% Projectiles",
+      "zh": "下次【灵璇符】发射的弹道数量+(TrajectoryMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12744,
+      "section": "NormalText",
+      "rawKey": "state_desc_40070_1",
+      "en": "Restores (FinalValue/100) [Rage] per second, [Rage] limit +(FinalExtraValue)",
+      "zh": "每秒恢复(FinalValue/100)点【怒气】，【怒气】上限+(FinalExtraValue)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12745,
+      "section": "NormalText",
+      "rawKey": "state_desc_40071_1",
+      "en": "All enemies within the affected area, except Mystic Steles, have their minimum HP set to 1",
+      "zh": "影响范围内除玄碑外的所有敌人最低生命值为1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12746,
+      "section": "NormalText",
+      "rawKey": "state_desc_40073_1",
+      "en": "The next [Meteor Sigil] additionally summons (n) Small Meteors",
+      "zh": "下次【流星符】额外召唤(n)颗小流星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12747,
+      "section": "NormalText",
+      "rawKey": "state_desc_40079_1",
+      "en": "Copper Bomb Explosion Range +(ResRadiusMul/100)%; Final DMG +(ResDamMul/100)%",
+      "zh": "铜币炸弹爆炸范围增加(ResRadiusMul/100)%；玩家最终伤害增加(ResDamMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12748,
+      "section": "NormalText",
+      "rawKey": "state_desc_40084_1",
+      "en": "+(FinalValue/100)% Primary Skill duration",
+      "zh": "主要技能持续时间增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12749,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13740",
+      "en": "Upon first obtaining this Spiritual Blessing, immediately Obtain 1 [<link=\"15\"><u>Copy Sigil</u></link>] of Legendary quality. Gain 1 extra Sigil Art slot",
+      "zh": "首次获得本灵佑时立即获得1个传说品质【<link=\"15\"><u>复制符</u></link>】。获得1个额外的符术槽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12764,
+      "section": "NormalText",
+      "rawKey": "module_desc_16108",
+      "en": "Gain 1 [Chord] stack every 3s. Every 6 [Chord] stacks gained restores 20% Shield",
+      "zh": "每3秒获得1层【弦】。每获得6层【弦】，恢复20%的护盾值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12765,
+      "section": "NormalText",
+      "rawKey": "module_desc_16109",
+      "en": "-3s [Ensemble] CD, with an additional -0.1s per Level Up",
+      "zh": "【共奏】的冷却时间减少3秒，后续每提升1级，额外减少0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12766,
+      "section": "NormalText",
+      "rawKey": "module_desc_16110",
+      "en": "Per 5 enemies defeated: if in Flight, Flight duration is extended by 1s; if not in Flight, the next Flight's duration is extended by 1s",
+      "zh": "每击败5名敌人，若处于飞行期间，则飞行的持续时间增加1秒；若不处于飞行期间，则下次飞行的持续时间增加1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12767,
+      "section": "NormalText",
+      "rawKey": "module_desc_16111",
+      "en": "During Flight, additionally recover 2 [Moon Radiance] per second, +30% DMG Resistance",
+      "zh": "飞行期间，每秒额外回复2点【月华】、伤害抗性+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12768,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_24251|monstergallerycls_name_3030|monstergallery_name_2430",
+      "en": "Lava Spiderling",
+      "zh": "熔岩幼蛛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12769,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39321",
+      "en": "Time-Lost Phantom - LU WU",
+      "zh": "滞时虚影-陆吾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12770,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39331",
+      "en": "Time-Lost Phantom - WIND GOD",
+      "zh": "滞时虚影-风神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12771,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39341",
+      "en": "Time-Lost Phantom - POLE MONARCH",
+      "zh": "滞时虚影-极地妖王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12784,
+      "section": "NormalText",
+      "rawKey": "state_desc_40050_1",
+      "en": "Spell cooldown speed +(ReduceRate)%",
+      "zh": "法术冷却减少(ReduceRate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12787,
+      "section": "NormalText",
+      "rawKey": "state_desc_40086_1",
+      "en": "Actively using Secondary Skill consumes all stacks, with each stack consumed granting +(AddAttr/100)% Secondary Skill DMG",
+      "zh": "主动使用次要技能时，消耗所有状态，每消耗1层使次要技能伤害提高(AddAttr/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12788,
+      "section": "NormalText",
+      "rawKey": "state_desc_40087_1",
+      "en": "During [Fury], Final DMG additionally +(ResDamAdd/100)%, Movement Speed additionally +(ResSpeedAdd/100)%",
+      "zh": "【愤怒】持续期间最终伤害额外提高(ResDamAdd/100)%，移动速度额外提高(ResSpeedAdd/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12789,
+      "section": "NormalText",
+      "rawKey": "state_desc_40090_1",
+      "en": "+(ResAttMul/100)% Sigil Art base DMG",
+      "zh": "符术基础伤害提高(ResAttMul/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12794,
+      "section": "NormalText",
+      "rawKey": "state_name_40034|state_name_40050|state_name_40079",
+      "en": "Lucky Dragon Qian Entry",
+      "zh": "好运钱龙词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12795,
+      "section": "NormalText",
+      "rawKey": "state_desc_40091_1",
+      "en": "After using Primary Skill, (RandomRatio)% chance to reset Primary Skill CD",
+      "zh": "使用主要技能后有(RandomRatio)%几率刷新主要技能冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12806,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13741",
+      "en": "Upon first obtaining this Spiritual Blessing, immediately obtain 1 random Mythic-quality [Sigil Art] and 1 Mythic-quality [Cloud Script]. Mythic-quality [Cloud Script] can be reset at the Sigil Merchant",
+      "zh": "首次获得本灵佑时立即获得1个随机的神话品质【符术】与神话品质【云箓】。可在符术商人处重置神话品质【云箓】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12812,
+      "section": "NormalText",
+      "rawKey": "state_desc_40089_1",
+      "en": "+(FinalValue/100)% Secondary Skill base DMG",
+      "zh": "次要技能基础伤害增加(FinalValue/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12816,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3904_1",
+      "en": "Gain 1 count stack upon obtaining 2 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>]. Weapons can consume count stacks to keep firing when the Magazine is empty. Per count stack consumed, Flight duration is extended by 1s (up to 5s)",
+      "zh": "获得2层【<link=\"19\"><u>散华</u></link>】时获得1层计数。武器可在弹夹为空时消耗计数继续开火。每消耗1层计数，飞行时间延长1秒（最多5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12817,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3904_2",
+      "en": "When obtaining 2 stacks of [ <link=\"19\"><u>Scattered Radiance</u></link> ], gain 2 counts. The Weapon can consume counts to keep firing when the Magazine is empty. Each count consumed extends Flight time by 1s (up to 10s)",
+      "zh": "获得2层【<link=\"19\"><u>散华</u></link>】时获得2层计数。武器可在弹夹为空时消耗计数继续开火。每消耗1层计数，飞行时间延长1秒（最多10秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12818,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3904_3",
+      "en": "Gain 3 stacks of count when obtaining 2 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>]. Weapon can consume count to continue firing when Magazine is empty. Per 1 count consumed, Flight time is extended by 1s (up to 15s)",
+      "zh": "获得2层【<link=\"19\"><u>散华</u></link>】时获得3层计数。武器可在弹夹为空时消耗计数继续开火。每消耗1层计数，飞行时间延长1秒（最多15秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12819,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3904_1",
+      "en": "Gain 1 stack of count per 2 [Scattered Radiance] stacks obtained. Flight time extended by up to 5s",
+      "zh": "每获得2层【散华】获得1层计数。飞行时间最多延长5秒",
+      "wrapFont": true
+    }
+  ]
+}

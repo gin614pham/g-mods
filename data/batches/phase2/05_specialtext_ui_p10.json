@@ -1,0 +1,544 @@
+{
+  "batchId": "05_specialtext_ui_p10",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 67,
+  "items": [
+    {
+      "rowIndex": 15831,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1980",
+      "en": "Consume Sigil Arts to Reset Cloud Script",
+      "zh": "消耗符术以重置云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15832,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1981",
+      "en": "Select and Obtain 1 Sigil Art",
+      "zh": "选择并获得1个符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15833,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1982",
+      "en": "Cloud Script Shop",
+      "zh": "云箓商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15834,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1983",
+      "en": "Unlocked when obtaining the Cloud Script [Slot Expansion]",
+      "zh": "获得云箓【槽位拓展】时解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15835,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1984",
+      "en": "<color=#e3ce9a>Mystic Stele Enhance:</color>",
+      "zh": "<color=#e3ce9a>玄碑强化：</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15836,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1985",
+      "en": "The Primary Weapon's DMG Type is converted to Fire DMG",
+      "zh": "主武器的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15837,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1986",
+      "en": "Core Crystal Pillar",
+      "zh": "核心晶柱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15838,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1987",
+      "en": "Consume Soul Essence to Revival",
+      "zh": "消耗精魄复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15839,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1988",
+      "en": "[Rhythm] no longer converts into [Note Bubbles], but into [Chord]. Hits from charge weapon shots that consumed [Chord] can also apply [Vulnerable]",
+      "zh": "【律动】不再转化为【音符泡】，而是转化为【弦】。消耗了【弦】的蓄力武器射击命中时，也能施加【易损】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15840,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1989",
+      "en": "During Flight, unlock <color=#BF9DFD>[Phantom Moon] [Moonshadow] [Star Pivot] [Moon Radiance] [Scattered Radiance]</color>",
+      "zh": "飞行期间，解锁<color=#BF9DFD>【幻月】【月影】【星枢】【月华】【散华】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15841,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1990",
+      "en": "Causes 1 Explosion, dealing 500 normal DMG to enemies within 4m",
+      "zh": "造成1次爆炸，对4米范围内的敌人造成500点普通伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15842,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1991",
+      "en": "Instantly restore 75 <color=#BF9DFD>[Moon Radiance]</color> upon entering Flight. During Flight, when taking lethal DMG, HP will be kept at 1, and Flight time is reduced by 2s",
+      "zh": "进入飞行时立刻恢复75点<color=#BF9DFD>【月华】</color>。飞行期间，受到致命伤害时生命值将维持在1点，并减少2秒飞行时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15843,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1992",
+      "en": "Destroy the crystal pillars quickly—delay breeds trouble!",
+      "zh": "快破坏晶柱，迟则生变！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15844,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1993",
+      "en": "• Traps all over the battlefield",
+      "zh": "•陷阱遍布战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15845,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1994",
+      "en": "Gift Recipient",
+      "zh": "赠予对象",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15846,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1995",
+      "en": "Wishes to Obtain",
+      "zh": "希望获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15847,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1996",
+      "en": "Loong",
+      "zh": "胧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15848,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1997",
+      "en": "Lang Yao",
+      "zh": "浪谣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15849,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1998",
+      "en": "Red Prime",
+      "zh": "赤擎",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15850,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1999",
+      "en": "Wolfbrush",
+      "zh": "苍毫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15851,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2000",
+      "en": "Firefly",
+      "zh": "烛萤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15852,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2001",
+      "en": "Meltpaint",
+      "zh": "溶彩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15853,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2002",
+      "en": "Final Act",
+      "zh": "最终幕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15854,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2003",
+      "en": "Give",
+      "zh": "赠予",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15855,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2004",
+      "en": "Click to switch the current Season",
+      "zh": "点击可切换当前赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15856,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2005",
+      "en": "Click to select your starting Sigil Art",
+      "zh": "点击后可选择初始符术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15857,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2006",
+      "en": "Click to view the compendium; every Sigil Art and Cloud Script has a unique effect",
+      "zh": "点击后可查看图鉴，每个符术、云箓均有独特的效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15858,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2007",
+      "en": "After Flight, <color=#E0C480>immediately restores 75 [Moon Radiance]</color>. After taking fatal damage, HP is kept at 1 and Flight duration is reduced by 2s",
+      "zh": "飞行后<color=#E0C480>立刻恢复75点【月华】</color>。受到致命伤害后生命值维持在1点并减少2秒飞行持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15859,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2008",
+      "en": "During Flight, a pair of <color=#E0C480>[Phantom Moon] hovers in front. Each [Phantom Moon] attacks once every 2s, firing 2 moonlight projectiles each, dealing 200 normal DMG</color>",
+      "zh": "飞行期间，身前悬浮1对<color=#E0C480>【幻月】。【幻月】每2秒攻击1次，各发射2个月光弹道，造成200点普通伤害</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15860,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2009",
+      "en": "Gain 1 stack of [Rhythm] every 3s, up to 3 stacks. <color=#E0C480>When casting [Chord Strike] and [Ensemble], [Rhythm] is converted into [Note Bubble]</color>",
+      "zh": "每3秒获得1层【律动】，最多3层。<color=#E0C480>施放【拨弦】和【共奏】时，可将【律动】转化为【音符泡】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15861,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2010",
+      "en": "Lunar Melody",
+      "zh": "月海弦音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15862,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2011",
+      "en": "[Lunar Melody]",
+      "zh": "【月海弦音】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15863,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2012",
+      "en": "Unlock Condition",
+      "zh": "解锁条件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15864,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2013",
+      "en": "Select Nightmare difficulty or above",
+      "zh": "选择噩梦及以上难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15865,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2014",
+      "en": "Initial Sigil Art Unlock",
+      "zh": "初始符术解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15866,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2015",
+      "en": "Low Note",
+      "zh": "低音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15867,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2016",
+      "en": "Mid Note",
+      "zh": "中音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15868,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2017",
+      "en": "High Note",
+      "zh": "高音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15869,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2018",
+      "en": "Cloud Script quality is unchanged; you must carry the Spiritual Blessing [Mythic Codex] to Reset Mythic-quality Cloud Scripts",
+      "zh": "云箓品质不变；携带灵佑【神话道册】才能重置神话品质云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15870,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2019",
+      "en": "Reset Cloud Script",
+      "zh": "重置云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15871,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2020",
+      "en": "Season Details",
+      "zh": "赛季详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15872,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2021",
+      "en": "Return to the Inn",
+      "zh": "返回客栈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15873,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2022",
+      "en": "They say you found the ancient land and even defeated Zhulong? What a grand adventure.",
+      "zh": "据传你找到远古之地，还击败了烛龙？真是一场伟大的冒险。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15874,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2023",
+      "en": "As long as I can seal off the source of the demonic aura, no hardship will deter me.",
+      "zh": "只要能封锁妖气之源，任何艰险都在所不辞。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15875,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2024",
+      "en": "Bold words. But to eradicate the demonic aura completely, you'll likely have to hunt Zhulong again and again—a campaign that will drag on for a very long time.",
+      "zh": "真有气魄。但想要彻底消灭妖气，恐怕得反复征讨烛龙，这会是旷日持久的征程。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15876,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2025",
+      "en": "That is precisely my goal from now on.",
+      "zh": "这正是我今后的目标。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15877,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2026",
+      "en": "Close Details",
+      "zh": "关闭详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15878,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2027",
+      "en": "Unlocks:",
+      "zh": "解锁：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15879,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2028",
+      "en": "Do not trade with them for now (hold)",
+      "zh": "暂不与其交易（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15880,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2029",
+      "en": "Yin",
+      "zh": "阴",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 15881,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2030",
+      "en": "Yang",
+      "zh": "阳",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 15882,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2031",
+      "en": "Trade Request List",
+      "zh": "交易申请列表",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15883,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2032",
+      "en": "Awaiting Response",
+      "zh": "待回应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15884,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2033",
+      "en": "Failed",
+      "zh": "失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15885,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2034",
+      "en": "Ancient Emberreach",
+      "zh": "古燧烛洲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15886,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2035",
+      "en": "Lava Spiderling",
+      "zh": "熔岩幼蛛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15887,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2036",
+      "en": "Lava Bat",
+      "zh": "熔岩飞蝠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15888,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2037",
+      "en": "Lava Lizard",
+      "zh": "熔岩蜥蜴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15889,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2038",
+      "en": "Lava Flyer",
+      "zh": "熔岩飞虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15890,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2039",
+      "en": "Lava Arsonist",
+      "zh": "熔岩纵火者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15891,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2040",
+      "en": "Scorched Octopus",
+      "zh": "火炙八腕目",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15892,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2041",
+      "en": "Lying Monk",
+      "zh": "虚言僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15893,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2042",
+      "en": "Lava Spider Hunter",
+      "zh": "熔岩蜘蛛猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15894,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2043",
+      "en": "Flame Hound",
+      "zh": "焱犼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15895,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2044",
+      "en": "Roll attacks now include a fireball attack",
+      "zh": "翻滚攻击中会附带火球攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15896,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2045",
+      "en": "Greatly increases Fireball DMG and Explosion Range",
+      "zh": "大幅提升火球伤害与爆炸范围",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15897,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2046",
+      "en": "Playable on Reincarnation 9 and above.",
+      "zh": "轮回第9层及以上难度可游玩",
+      "wrapFont": true
+    }
+  ]
+}

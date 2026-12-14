@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p21",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 10579,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21341|monstergallerycls_name_1012|monstergallery_name_2134|frame_name_2055|hallgoods_name_1091",
+      "en": "Shadowfire Swordguard",
+      "zh": "魔化 幽焰剑卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10580,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5037_1|talent_briefdesc_5037_1|talent_intro_5037",
+      "en": "[Leaf Spirit] evolves into [Forest Spirit] after 3 attacks; each attack by [Forest Spirit] increases damage by 30% and attack speed by 12% (max 10 stacks). [Forest Spirit] has 250% of [Leaf Spirit]'s Attack Power and max HP, gains all [Leaf Spirit] effects, Normal attacks deal AoE damage, and gains a new melee skill that deals Attack Power*200% damage",
+      "zh": "【木灵】攻击3次后成长为【森灵】，【森灵】每攻击一次，伤害增加30%，攻速增加12%（上限10层）。【森灵】拥有【木灵】250%的攻击力和生命上限，并能享受【木灵】所有效果加成，普通攻击可造成范围伤害，并获得新的近战攻击技能，可造成攻击力*200%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10585,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2908_1|talent_briefdesc_2908_1|talent_intro_2908",
+      "en": "When using Striking Punch, every 8 stacks of \"Fist Sensation\" will deal an extra 50% DMG Striking Punch (up to 5 extra Punch)",
+      "zh": "主动使用冲拳时，每8层“拳意”会额外打出一次50%伤害的冲拳（最多额外打出5拳）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10586,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3511_1|talent_briefdesc_3511_1|talent_intro_3511",
+      "en": "After throwing Frozen Grenades, enter a 7.5s enhanced state: +50% RoF. Rifle bullets auto-target 'Weak Spots', 30s CD. -1s CD when breaking \"Weak Spots\"",
+      "zh": "主动投掷霜冻手雷后进入持续7.5秒的强化状态：射击速度增加50%，步枪子弹会自动追踪“破绽”，冷却时间30秒。击碎“破绽”可减少1秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10587,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3813_3|talent_briefdesc_3813_3",
+      "en": "+120% Corrosion DMG; Decay Effect slow effect +30%",
+      "zh": "腐蚀伤害增加120%。腐化异常造成的减速效果增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10588,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3317_1|talent_briefdesc_3317_1",
+      "en": "Each Pistol Critical grants 1 stack (max 10). Next non-weakspot hit becomes Critical. +20% Critical DMG when stacks reach 5",
+      "zh": "每使用手枪造成1次暴击，下次未命中弱点的武器伤害必定暴击，最多可累计10次。层数不小于5时，暴击伤害提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10589,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5039_1|talent_briefdesc_5039_1|talent_intro_5039",
+      "en": "Per 10 enemies defeated: Nature Domain of [Spirit Summon] range +0.1m, Weapon DMG +10% (up to 100 stacks). Enemies inside the domain take (500+500*AscensionLevel) Corrosion DMG every 0.5s. Primary Skill becomes Special Mode: Creates natural zone at feet and summons Leaf Spirit (toggle in Hero menu)",
+      "zh": "每击败10个敌人，【木灵召唤】的自然领域范围+0.1米，武器伤害增加10%（最多100层）。敌人在自然领域内每0.5秒受到（500+500*觉醒等级）点腐蚀伤害。开启主要技能特殊模式：以自身脚下为中心生成领域并召唤木灵（可在背包中的英雄界面进行切换）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10590,
+      "section": "NormalText",
+      "rawKey": "state_name_33905|s6diceability_name_51394",
+      "en": "Death Whisper",
+      "zh": "亡语",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10591,
+      "section": "NormalText",
+      "rawKey": "state_name_33910|s6diceability_name_51399",
+      "en": "Spirit Flow",
+      "zh": "灵气流转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10592,
+      "section": "NormalText",
+      "rawKey": "state_name_33913|s6diceability_name_51398|state_name_33965|state_name_39858|s8ability_name_51760",
+      "en": "Level Boost",
+      "zh": "等级增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10593,
+      "section": "NormalText",
+      "rawKey": "state_name_33921|s6diceability_name_51404",
+      "en": "Weapon Mastery",
+      "zh": "武器专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10594,
+      "section": "NormalText",
+      "rawKey": "state_desc_32769_1",
+      "en": "Lucky Shot Chance +60%",
+      "zh": "幸运一击几率+60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10595,
+      "section": "NormalText",
+      "rawKey": "state_desc_33888_1",
+      "en": "Obtain (dam/100)% extra HP",
+      "zh": "获得(dam/100)%额外生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10596,
+      "section": "NormalText",
+      "rawKey": "state_desc_33891_1",
+      "en": "Can cause Critical Hits even when missing weak points.",
+      "zh": "未命中弱点时可造成暴击次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10597,
+      "section": "NormalText",
+      "rawKey": "state_desc_33893_1",
+      "en": "Stores Weapon DMG as (dam)",
+      "zh": "存储武器伤害为(dam)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10598,
+      "section": "NormalText",
+      "rawKey": "state_desc_33905_1",
+      "en": "+ (dam/100)% final DMG dealt by summons, + (lvl/100)% Movement Speed",
+      "zh": "召唤物造成的最终伤害+(dam/100)%，移动速度+(lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10599,
+      "section": "NormalText",
+      "rawKey": "state_desc_33910_1",
+      "en": "+ (dam/100)% Primary Skill DMG",
+      "zh": "主要技能伤害+(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10600,
+      "section": "NormalText",
+      "rawKey": "state_desc_33910_2",
+      "en": "- (lvl/100)% Primary Skill CD",
+      "zh": "主要技能冷却时间-(lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10601,
+      "section": "NormalText",
+      "rawKey": "state_desc_33913_1|state_desc_33965_1",
+      "en": "Temp Weapon Level +(dam*n)",
+      "zh": "临时武器等级+(dam*n)级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10602,
+      "section": "NormalText",
+      "rawKey": "state_desc_33920_1",
+      "en": "+ (n*dam/100)% basic Weapon Final DMG, + (n*lvl/100)% Total Max HP, + (n*lvl/5/100)% DMG Resistance",
+      "zh": "武器最终伤害+(n*dam/100)%，生命总上限+(n*lvl/100)%，伤害抗性+(n*lvl/5/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10603,
+      "section": "NormalText",
+      "rawKey": "state_desc_33921_1",
+      "en": "+(dam*n/100)% weapon DMG",
+      "zh": "武器伤害+(dam*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10604,
+      "section": "NormalText",
+      "rawKey": "state_desc_33922_1",
+      "en": "Missile Final DMG +(n*4)%",
+      "zh": "飞弹最终伤害增加(n*4)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10605,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13541",
+      "en": "Each missile hit by Nona or Iron Wing increases missile DMG by 4% for 5s (max 40 stacks). Using Primary Skill grants 4 stacks. Every 15 missile hits calls a 300% DMG missile with doubled AoE",
+      "zh": "小玖和铁翼的飞弹每造成1次伤害，都会使飞弹的最终伤害提高4%，持续5秒，最多40层，使用主要技能后立即增加4层。小玖或铁翼每发射15枚飞弹，会从空中落下1枚强力飞弹，范围翻倍并造成300%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10606,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13542",
+      "en": "30% of the DMG taken by Nona is shared to Iron Wing. Iron Wing marks enemies on hit. Nona: +3x CritX, +250% Weapon DMG, +50% Lucky Shot Chance when hit marked enemies by weapon. Iron Wing heals 10%/5% HP when attacking same enemy as Nona in Strike Mode/ Fire Mode",
+      "zh": "小玖受到伤害的30%由铁翼分担。铁翼对敌人造成伤害后会标记敌人并暴露其弱点。小玖使用武器命中标记敌人时，武器暴击倍率+3x，武器伤害+250%，幸运一击几率+50%。小玖对敌人造成伤害后，铁翼冲击模式/火力模式下攻击相同敌人时，会回复10%/5%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10735,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6633",
+      "en": "Restore 1 point of Armor whenever your shot hits an enemy (up to 12 Armor/s)",
+      "zh": "射击每有一发弹道命中敌人，回复1点护甲值（每秒最多12点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10736,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6704",
+      "en": "When not shielding, for every 1 use of striking punch, the Tidal Aspis's remaining cooldown reduces by 1s. If the punch hits, +50% DMG for the next [Fierce Charge], up to 3 stacks",
+      "zh": "未举盾期间，主动使用冲拳消耗的使用次数每有1次，潮汐之盾的剩余冷却时间减少1秒。若冲拳命中敌人，则下一次【猛撞】伤害增加50%，最多3层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10737,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6705",
+      "en": "+ 200 base DMG of [Fierce Charge]. Using striking punch while shielding reduces Dash cooldown by 0.5s",
+      "zh": "【猛撞】的基础伤害增加200。举盾期间主动使用冲拳会使冲刺冷却时间减少0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10738,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22251|monstergallerycls_name_1014|monstergallery_name_2225|frame_name_2054|hallgoods_name_1090",
+      "en": "Saltpeter Bat",
+      "zh": "魔化 硝石飞蝠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10739,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31341|monster_name_3001_31342",
+      "en": "Elite Shadowfire Swordguard",
+      "zh": "精英幽焰剑卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10740,
+      "section": "NormalText",
+      "rawKey": "state_desc_33925_1",
+      "en": "+ (n/100)% cooldown rate",
+      "zh": "冷却速率+(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10746,
+      "section": "NormalText",
+      "rawKey": "state_name_33918|state_name_33938",
+      "en": "New Dawn stack count",
+      "zh": "柳暗花明累计层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10747,
+      "section": "NormalText",
+      "rawKey": "state_name_33919|state_name_33939",
+      "en": "New Dawn bonus",
+      "zh": "柳暗花明加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10748,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3814_1",
+      "en": "Gain 1 stack per Weapon Skill cast or per 16% Weapon Skill resource cost. At 60 stacks, fully restore Weapon Skill resource and refund 100% resource cost for 1.6s. Stacks can be gained again 6s after effect ends",
+      "zh": "每施放1次武器技能或消耗16%的武器技能资源获得1层计数。累计60层后，获得100%的武器技能资源，并在1.6秒内返还100%的资源消耗。效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10749,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3814_2",
+      "en": "Gain 1 stack per Weapon Skill cast or per 12% Weapon Skill resource cost. At 60 stacks, fully restore Weapon Skill resource and refund 100% resource cost for 2.4s. Stacks can be gained again 6s after effect ends",
+      "zh": "每施放1次武器技能或消耗12%的武器技能资源获得1层计数。累计60层后，获得100%的武器技能资源，并在2.4秒内返还100%的资源消耗。效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10750,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3814_3",
+      "en": "Gain 1 stack per Weapon Skill cast or per 10% Weapon Skill resource cost. At 60 stacks, fully restore Weapon Skill resource and refund 100% resource cost for 2.8s; duration is extended by 0.4s per Weapon Skill cast, up to 1.2s. Stacks can be gained again 6s after effect ends",
+      "zh": "每施放1次武器技能或消耗10%的武器技能资源获得1层计数。累计60层后，获得100%的武器技能资源，并在2.8秒内返还100%的资源消耗，期间每次施放武器技能将延长0.4秒，最多延长1.2秒。效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10751,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3814_1",
+      "en": "Gain 1 stack per Weapon Skill cast or per 16% Weapon Skill resource cost. At 60 stacks, refund resource cost for 1.6s. Stacks can be gained again 6s after effect ends",
+      "zh": "每施放1次武器技能或消耗16%的武器技能资源获得1层计数。累计60层后，在1.6秒内返还资源消耗；效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10752,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3814_2",
+      "en": "Gain 1 stack per Weapon Skill cast or per 12% Weapon Skill resource cost. At 60 stacks, refund resource cost for 2.4s. Stacks can be gained again 6s after effect ends",
+      "zh": "每施放1次武器技能或消耗12%的武器技能资源获得1层计数。累计60层后，在2.4秒内返还资源消耗；效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10753,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3814_3",
+      "en": "Gain 1 stack per Weapon Skill cast or per 10% Weapon Skill resource cost. At 60 stacks, refund resource cost for 2.8s; duration is extended by 0.4s per Weapon Skill cast, up to 1.2s. Stacks can be gained again 6s after effect ends",
+      "zh": "每施放1次武器技能或消耗10%的武器技能资源获得1层计数。累计60层后，在2.8秒内返还资源消耗，期间每次施放武器技能将延长0.4秒，最多延长1.2秒；效果结束6秒后可重新获得计数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10754,
+      "section": "NormalText",
+      "rawKey": "state_desc_33919_1|state_desc_33939_1",
+      "en": "Refund 100% Weapon Skill resources when casting Weapon Skill",
+      "zh": "施放武器技能时返还100%的武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10755,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3309_1",
+      "en": "+40% Attack Speed for Iron Wing - Fire Mode. After Nona or Iron Wing launches a missile, +120% DMG of the next missile fired by the other one. (Up to 3 stacks)",
+      "zh": "铁翼火力模式下的攻击速度增加40%。小玖或铁翼发射飞弹后，另一方下一发飞弹的伤害增加120%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10756,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3309_2",
+      "en": "+80% Attack Speed for Iron Wing - Fire Mode. After Nona or Iron Wing launch a missile, +240% DMG of the next missile fired by the other one. (Up to 3 stacks)",
+      "zh": "铁翼火力模式下的攻击速度增加80%。小玖或铁翼发射飞弹后，另一方下一发飞弹的伤害增加240%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10757,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3309_3",
+      "en": "+120% Attack Speed for Iron Wing - Fire Mode. After Nona or Iron Wing launch a missile, +360% DMG of next missile fired by the other one. (Up to 5 stacks)",
+      "zh": "铁翼火力模式下的攻击速度增加120%。小玖或铁翼发射飞弹后，另一方下一发飞弹的伤害增加360%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10758,
+      "section": "NormalText",
+      "rawKey": "state_desc_33927_1",
+      "en": "RoF +(n*8)%",
+      "zh": "射击速度+(n*8)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10759,
+      "section": "NormalText",
+      "rawKey": "state_desc_33930_1",
+      "en": "+(n*lvl*120)% DMG of next [Hardwood Missile].",
+      "zh": "下一发硬木飞弹伤害+(n*lvl*120)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10760,
+      "section": "NormalText",
+      "rawKey": "state_name_33931|state_name_33940",
+      "en": "New Dawn CD",
+      "zh": "柳暗花明冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10768,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13731",
+      "en": "+100% Final DMG from Rune Stone effects. Obtain 1 stack per active point on Rune Stones, and 4 stacks per Rune Stone at max activation. Each stack increases Final DMG from Rune Stone effects by 8% (up to 50 stacks).",
+      "zh": "符石效果直接造成的最终伤害提高100%。符石每激活1点有效点数获得1层状态，每有1个符石达到激活上限获得4层状态。每1层状态使符石效果直接造成的最终伤害提高8%（最多50层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10769,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13734",
+      "en": "When first Obtaining this Spiritual Blessing, immediately Obtain 3 General Runic Energy. When a Rune Stone's energy points exceed activation limit, each overflow point increases player's final DMG dealt. The 1st point: +20% final DMG, each subsequent point: +5% less, min +5% (calculated independently per Rune Stone)",
+      "zh": "首次获得该灵佑时，立即获得3个通用符能。符石的能量点数大于激活上限时，溢出的每点能量都会使玩家造成的最终伤害提高。第1点提高20%最终伤害，后续每1点递减5%，最低为5%（各符石独立计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10772,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3312",
+      "en": "Iron Wing gains DMG increase or DMG reduction based on its HP",
+      "zh": "铁翼根据自身生命值，增加造成的伤害或降低受到的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10773,
+      "section": "NormalText",
+      "rawKey": "state_name_33961|s7module_name_2015|state_name_39728",
+      "en": "Weapon - Low-Frequency Critical",
+      "zh": "武器-低频暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10774,
+      "section": "NormalText",
+      "rawKey": "state_desc_33946_1",
+      "en": "Iron Wing Assembly Time (n/100)s",
+      "zh": "铁翼组装时间(n/100)秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10775,
+      "section": "NormalText",
+      "rawKey": "state_desc_33952_1",
+      "en": "Movement Speed +(n/100)%",
+      "zh": "移动速度提升(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10776,
+      "section": "NormalText",
+      "rawKey": "state_desc_33954_1",
+      "en": "Current bonus stacks: (n), +(n*dam/100)% Final DMG",
+      "zh": "当前加成层数:(n),最终伤害提高:(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10777,
+      "section": "NormalText",
+      "rawKey": "state_desc_33962_1",
+      "en": "Stack number (n), +((lvl+dam*n)/100)% Weapon Skill DMG",
+      "zh": "层数(n)，武器技能伤害+((lvl+dam*n)/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10778,
+      "section": "NormalText",
+      "rawKey": "state_desc_39666_1|state_desc_39696_1|state_desc_39702_1",
+      "en": "+(dam)% Skill DMG",
+      "zh": "技能伤害增加(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10805,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6721_1|sublime_desc_6721",
+      "en": "When Spiritual Flame hits an enemy, energy consumed will be accumulated. For every 1200 energy accumulated, +30% charging speed of Spiritual Flame, up to 3 stacks.",
+      "zh": "炽炎有灵命中敌人后累计其消耗的能量，每有1200点，炽炎有灵的蓄力速度就会增加33%，最多3层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10822,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3319",
+      "en": "Hold Secondary Skill for rapid fire. +5 Heat per shot, -4 Heat per 0.2s stop. Max Heat: 100. No cost when Heat <100. +50% fire rate at max Heat",
+      "zh": "次要技能可长按进行快速发射，每发射1发飞弹温度增加5，每停火0.2秒温度降低4，温度最高100。当温度处于0<温度<100时，不消耗次要技能次数；当温度100时，射速增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10823,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3308_1",
+      "en": "+200% Base DMG for [Hardwood Missile].",
+      "zh": "硬木飞弹的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10824,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3308_2",
+      "en": "+400% Base DMG for [Hardwood Missile].",
+      "zh": "硬木飞弹的基础伤害增加400%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10825,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3308_3",
+      "en": "+600% Base DMG for [Hardwood Missile], +2m Explosion AoE.",
+      "zh": "硬木飞弹的基础伤害增加600%，爆炸范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10826,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3311_1",
+      "en": "+4 [Hardwood Missile] capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 5 missiles.",
+      "zh": "硬木飞弹的储存上限+4。铁翼每发射5发飞弹回复1次硬木飞弹使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10827,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3311_2",
+      "en": "+8 [Hardwood Missile] capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 4 missiles.",
+      "zh": "硬木飞弹的储存上限+8。铁翼每发射4发飞弹回复1次硬木飞弹使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10828,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3311_3",
+      "en": "+12 [Hardwood Missile] capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 3 missiles. When the number of uses is full, the next missile by Iron Wing will consume 1 use and increase total DMG by 60%.",
+      "zh": "硬木飞弹的储存上限+12。铁翼每发射3发飞弹回复1次硬木飞弹使用次数。使用次数为满时，铁翼下一发飞弹会消耗1次使用次数使最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10829,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3316_1",
+      "en": "+1% Weapon DMG for every 1% increase in Movement Speed. +20% Movement Speed when use a pistol.",
+      "zh": "每增加1%的移动速度，武器伤害增加1%。使用手枪时移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10830,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3316_2",
+      "en": "+2% Weapon DMG for every 1% increase in Movement Speed. +20% Movement Speed when use a pistol.",
+      "zh": "每增加1%的移动速度，武器伤害增加2%。使用手枪时移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10831,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3316_3",
+      "en": "+3% Weapon DMG for every 1% increase in Movement Speed. +40% Movement Speed when use a pistol.",
+      "zh": "每增加1%的移动速度，武器伤害增加3%。使用手枪时移动速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10832,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3308_3",
+      "en": "DMG +600%, Explosion Range +2m",
+      "zh": "基础伤害增加600%，爆炸范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10833,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3311_1",
+      "en": "+4 Capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 5 missiles.",
+      "zh": "储存上限+4。铁翼每发射5发飞弹回复1次硬木飞弹使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10834,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3311_2",
+      "en": "+8 Capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 4 missiles.",
+      "zh": "储存上限+8。铁翼每发射4发飞弹回复1次硬木飞弹使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10835,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3311_3",
+      "en": "+12 Capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 3 missiles. When the number of uses is full, the next missile by Iron Wing will consume 1 use and increase total DMG by 60%.",
+      "zh": "储存上限+12。铁翼每发射3发飞弹回复1次硬木飞弹使用次数。使用次数为满时，铁翼下一发飞弹会消耗1次使用次数使最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10836,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3316_1",
+      "en": "+1% Weapon DMG, +20% Movement Speed.",
+      "zh": "武器伤害增加1%。移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10837,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3316_2",
+      "en": "+2% Weapon DMG, +20% Movement Speed.",
+      "zh": "武器伤害增加2%。移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10838,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3316_3",
+      "en": "+3% Weapon DMG, +40% Movement Speed.",
+      "zh": "武器伤害增加3%。移动速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10839,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3314",
+      "en": "Auto release [Mecha Drop] on Critical every interval. Pistol hits reduce interval. Store a portion of weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
+      "zh": "每隔一段时间，武器暴击时会自动释放【天降神兵】，手枪命中敌人可减少间隔时间。一定比例的武器伤害会被储存，释放【天降神兵】时消耗全部储存伤害并对命中的敌人造成等量的真实伤害。若此次命中少于3个敌人，则返还30%储存伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10840,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3318",
+      "en": "Increased Shield capacity. Shield begins regenerating immediately after breaking and cannot be interrupted. Regeneration effect has a cooldown",
+      "zh": "护盾上限增加。护盾破碎后会立即开始回复且不会被打断，回复效果有冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10842,
+      "section": "NormalText",
+      "rawKey": "talent_name_3307|talent_name_3319",
+      "en": "Heavy Modification",
+      "zh": "极致改装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10843,
+      "section": "NormalText",
+      "rawKey": "talent_name_3310",
+      "en": "Shoulder Cannon Upgrade",
+      "zh": "肩炮升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10844,
+      "section": "NormalText",
+      "rawKey": "talent_name_3311",
+      "en": "Force Recovery",
+      "zh": "火力回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10845,
+      "section": "NormalText",
+      "rawKey": "talent_name_3312",
+      "en": "Adaptive Armor",
+      "zh": "适应装甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10846,
+      "section": "NormalText",
+      "rawKey": "talent_name_3314|state_name_33893",
+      "en": "Charged Magazine",
+      "zh": "蓄能弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10847,
+      "section": "NormalText",
+      "rawKey": "talent_name_5026",
+      "en": "High-Explosive Powder",
+      "zh": "高爆火药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10848,
+      "section": "NormalText",
+      "rawKey": "talent_name_5027|state_name_33956",
+      "en": "Combined Arms",
+      "zh": "步坦协同",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10849,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3307_1|talent_briefdesc_3307_1|talent_intro_3307",
+      "en": "Hold the Secondary Skill button to rapidly fire the Secondary Skill. There is a 50% chance to consume no uses.",
+      "zh": "次要技能可长按进行快速发射，发射时有50%的几率不消耗使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10850,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3310_1",
+      "en": "Iron Wing - Fire Mode can launch 8 missiles consecutively from its shoulder cannon to attack enemies (numbers would be affected by attack speed). CD: 20s. -1s cooldown for every 1 missile launched by Nona or Iron Wing. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
+      "zh": "铁翼火力模式下可开启肩炮，连续发射8发追踪飞弹攻击敌人（数量受攻击速度影响），冷却时间20秒。冷却期间小玖或铁翼每发射一发飞弹，冷却时间-1秒。使用主要技能后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10851,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3310_2",
+      "en": "Iron Wing - Fire Mode can launch 12 missiles consecutively from its shoulder cannon to attack enemies (numbers would be affected by attack speed). CD: 15s. -1s cooldown for every 1 missile launched by Nona or Iron Wing. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
+      "zh": "铁翼火力模式下可开启肩炮，连续发射12发追踪飞弹攻击敌人（数量受攻击速度影响），冷却时间15秒。冷却期间小玖或铁翼每发射一发飞弹，冷却时间-1秒。使用主要技能后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10852,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3310_3",
+      "en": "Iron Wing - Fire Mode can launch 16 missiles consecutively from its shoulder cannon to attack enemies (numbers would be affected by attack speed). CD: 10s. -1s cooldown for every 1 missile launched by Nona or Iron Wing. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
+      "zh": "铁翼火力模式下可开启肩炮，连续发射16发追踪飞弹攻击敌人（数量受攻击速度影响），冷却时间10秒。冷却期间小玖或铁翼每发射一发飞弹，冷却时间-1秒。使用主要技能后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10853,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3312_1|talent_briefdesc_3312_1",
+      "en": "+100% DMG dealt when HP >50%. 20% DMG reduction when HP ≤50%",
+      "zh": "铁翼生命值大于50%时，铁翼造成的伤害增加100%；铁翼生命值小于等于50%时，铁翼受到的伤害降低20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10854,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3312_2|talent_briefdesc_3312_2",
+      "en": "+200% DMG dealt when HP >50%. 30% DMG reduction when HP ≤50%",
+      "zh": "铁翼生命值大于50%时，铁翼造成的伤害增加200%；铁翼生命值小于等于50%时，铁翼受到的伤害降低30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10855,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3312_3|talent_briefdesc_3312_3",
+      "en": "+150% DMG dealt, 20% DMG reduction. DMG increase effect doubles when HP >50%. DMG reduction effect doubles when HP ≤50%",
+      "zh": "铁翼造成的伤害增加150%，受到的伤害降低20%。铁翼生命值大于50%时，该觉醒增加伤害的效果翻倍；生命值小于等于50%时，该觉醒降低受到伤害的效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10856,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3314_1",
+      "en": "Auto release [Mecha Drop] on Critical every 15s. Each Pistol hit reduces interval by 0.2s. Store 10% Weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
+      "zh": "每隔15秒，武器暴击时会自动释放【天降神兵】，手枪命中1次敌人可减少0.2秒间隔时间。10%的武器伤害会被储存，释放【天降神兵】时消耗全部储存伤害并对命中的敌人造成等量的真实伤害。若此次命中少于3个敌人，则返还30%储存伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10857,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3314_2",
+      "en": "Auto release [Mecha Drop] on Critical every 13s. Each Pistol hit reduces interval by 0.3s. Store 15% Weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
+      "zh": "每隔13秒，武器暴击时会自动释放【天降神兵】，手枪命中1次敌人可减少0.3秒间隔时间。15%的武器伤害会被储存，释放【天降神兵】时消耗全部储存伤害并对命中的敌人造成等量的普通伤害。若此次命中少于3个敌人，则返还30%储存伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10858,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3314_3",
+      "en": "Auto release [Mecha Drop] on Critical every 10s. Each Pistol hit reduces interval by 0.5s. Store 20% Weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
+      "zh": "每隔10秒，武器暴击时会自动释放【天降神兵】，手枪命中1次敌人可减少0.5秒间隔时间。20%的武器伤害会被储存，释放【天降神兵】时消耗全部储存伤害并对命中的敌人造成等量的普通伤害。若此次命中少于3个敌人，则返还30%储存伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10859,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3315_1",
+      "en": "+20% Lucky Shot Chance on Pistol Critical. Triggering Lucky Shot causes bullets to ricochet, dealing 8% DMG per hit. Max 2/4 ricochets for 2x/3x CritX",
+      "zh": "手枪暴击时，幸运一击几率+20%，且触发幸运一击时子弹会进行弹射，每次造成8%的伤害。幸运一击造成2/3倍伤害则最多弹射2/4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10860,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3315_2",
+      "en": "+40% Lucky Shot Chance on Pistol Critical. Triggering Lucky Shot causes bullets to ricochet, dealing 10% DMG per hit. Max 3/5 ricochets for 2x/3x CritX",
+      "zh": "手枪暴击时，幸运一击几率+40%，且触发幸运一击时子弹会进行弹射，每次造成10%的伤害。幸运一击造成2/3倍伤害则最多弹射3/5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10861,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3315_3",
+      "en": "When Pistol lands a Critical, +60% Lucky Shot Chance for 3s. When a Lucky Shot is triggered, the bullet ricochets, dealing 12% DMG per hit. If the Lucky Shot deals 2x/3x/4x DMG, it ricochets up to 4/6/9 times.",
+      "zh": "手枪暴击时，幸运一击几率+60%，持续3秒，且触发幸运一击时子弹会进行弹射，每次造成12%的伤害。幸运一击造成2/3/4倍伤害则最多弹射4/6/9次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10862,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3318_1",
+      "en": "+10 Shield capacity. Shield regenerates for 3s immediately after breaking, cannot be interrupted. CD: 20s",
+      "zh": "护盾上限+10。护盾破碎后会立即开始回复且不会被打断，持续3秒，冷却时间20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10863,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3318_2",
+      "en": "+20 Shield capacity. Shield regenerates for 5s immediately after breaking, cannot be interrupted. CD: 15s",
+      "zh": "护盾上限+20。护盾破碎后会立即开始回复且不会被打断，持续5秒，冷却时间15秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10864,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3318_3|talent_briefdesc_3318_3",
+      "en": "+30 Shield capacity. Shield fully restores immediately after breaking. Regeneration lasts 5s. CD: 10s",
+      "zh": "护盾上限+30。护盾破碎后立即回满，回复效果持续5秒，冷却时间10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10865,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5026_1|talent_intro_5026",
+      "en": "Iron Wing switches to Cannon Mode when above 20% HP in Fire Mode. Cannon Mode: Each shot Costs 8% max HP, attacks become lobbed dealing 300% DMG. Shoulder Cannon Upgrade fires half missiles. Attack Speed bonuses become Ineffective. Per 1% Ineffective Attack Speed, Hardwood Missile final DMG +1%. Per 50% Ineffective Attack Speed, Explosion Range +1m",
+      "zh": "铁翼在火力模式下，且生命值不小于20%时，可变为重炮模式。重炮模式：铁翼每次开火损失生命上限8%的生命值，攻击方式变为抛投，伤害为300%，【肩炮升级】发射的飞弹数量减半。铁翼的攻击速度加成将失效，每失效1%则硬木飞弹最终伤害提高1%，每失效50%飞弹爆炸范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10866,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3309_1",
+      "en": "+40% Attack Speed, +120% DMG of the next missile fired by the other one. (Up to 3 stacks)",
+      "zh": "攻击速度增加40%。另一方下一发飞弹的伤害增加120%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10867,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3309_2",
+      "en": "+80% Attack Speed, +240% DMG of the next missile fired by the other one. (Up to 3 stacks)",
+      "zh": "攻击速度增加80%。另一方下一发飞弹的伤害增加240%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10868,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3309_3",
+      "en": "+120% Attack Speed, +360% DMG of the next missile fired by the other one. (Up to 5 stacks)",
+      "zh": "攻击速度增加120%。另一方下一发飞弹的伤害增加360%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10869,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3310_1",
+      "en": "Shoulder cannon can launch 8 missiles consecutively (numbers would be affected by attack speed). CD: 20s. -1s cooldown for every 1 missile launched by Nona or Iron Wing.",
+      "zh": "肩炮可连续发射8发飞弹（数量受攻击速度影响），冷却时间20秒。冷却期间小玖或铁翼每发射一发飞弹，冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10870,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3310_2",
+      "en": "Shoulder cannon can launch 12 missiles consecutively (numbers would be affected by attack speed). CD 15s. -1s cooldown for every 1 missile launched by Nona or Iron Wing.",
+      "zh": "肩炮可连续发射12发飞弹（数量受攻击速度影响），冷却时间15秒。冷却期间小玖或铁翼每发射一发飞弹，冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10871,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3310_3",
+      "en": "Shoulder cannon can launch 16 missiles consecutively (numbers would be affected by attack speed). CD 10s. -1s cooldown for every 1 missile launched by Nona or Iron Wing.",
+      "zh": "肩炮可连续发射16发飞弹（数量受攻击速度影响），冷却时间10秒。冷却期间小玖或铁翼每发射一发飞弹，冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10872,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3314_1",
+      "en": "Auto release [Mecha Drop] on Critical every 15s. Each Pistol hit reduces interval by 0.2s. Store 10% Weapon DMG",
+      "zh": "每隔15秒，武器暴击时会自动释放【天降神兵】，手枪命中1次敌人可减少0.2秒间隔时间。10%的武器伤害会被储存。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10873,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3314_2",
+      "en": "Auto release [Mecha Drop] on Critical every 13s. Each Pistol hit reduces interval by 0.3s. Store 15% Weapon DMG",
+      "zh": "每隔13秒，武器暴击时会自动释放【天降神兵】，手枪命中1次敌人可减少0.3秒间隔时间。15%的武器伤害会被储存。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10874,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3314_3",
+      "en": "Auto release [Mecha Drop] on Critical every 10s. Each Pistol hit reduces interval by 0.5s. Store 20% Weapon DMG",
+      "zh": "每隔10秒，武器暴击时会自动释放【天降神兵】，手枪命中1次敌人可减少0.5秒间隔时间。20%的武器伤害会被储存。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10875,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3315_1",
+      "en": "+20% Lucky Shot Chance. Triggering Lucky Shot causes bullets to ricochet, dealing 8% DMG per hit. Max 2/4 ricochets for 2x/3x CritX",
+      "zh": "幸运一击几率+20%，且触发幸运一击时子弹会进行弹射，每次造成8%的伤害。幸运一击造成2/3倍伤害则最多弹射2/4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10876,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3315_2",
+      "en": "+40% Lucky Shot Chance. Triggering Lucky Shot causes bullets to ricochet, dealing 10% DMG per hit. Max 3/5 ricochets for 2x/3x CritX",
+      "zh": "幸运一击几率+40%，且触发幸运一击时子弹会进行弹射，每次造成10%的伤害。幸运一击造成2/3倍伤害则最多弹射3/5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10877,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3315_3",
+      "en": "+60% Lucky Shot Chance for 3s, and when Lucky Shot triggers, bullets ricochet, each dealing 12% DMG. Lucky Shot deals 2x/3x/4x or more DMG, ricochets up to 4/6/9 times",
+      "zh": "幸运一击几率+60%，持续3秒，且触发幸运一击时子弹会进行弹射，每次造成12%的伤害。幸运一击造成2/3/4倍及以上伤害则最多弹射4/6/9次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10878,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3318_1",
+      "en": "+10 Shield capacity. Regeneration lasts 3s. CD: 20s",
+      "zh": "护盾上限+10。回复效果持续3秒，冷却时间20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10879,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3318_2",
+      "en": "+20 Shield capacity. Regeneration lasts 5s. CD: 15s",
+      "zh": "护盾上限+20。回复效果持续5秒，冷却时间15秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10880,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3315",
+      "en": "On Pistol Critical, gain Lucky Shot Chance. Triggering Lucky Shot causes bullets to ricochet. Ricochet count scales with Lucky Shot CritX",
+      "zh": "手枪暴击时，幸运一击几率增加，且触发幸运一击时子弹会进行弹射，弹射次数与幸运一击造成的伤害倍数有关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10881,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3317",
+      "en": "Each Pistol Critical grants 1 stack (max 10). Next non-weakspot hit becomes Critical. +20% Critical DMG when stacks reach 5",
+      "zh": "每使用手枪造成1次暴击，下次未命中弱点的武器伤害必定暴击，最多可累计10次。效果累计不小于5次时，暴击伤害提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10891,
+      "section": "NormalText",
+      "rawKey": "state_name_33928|s7module_name_2044",
+      "en": "Meteor - Meteor Core",
+      "zh": "流星-流星核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10892,
+      "section": "NormalText",
+      "rawKey": "state_name_33946|benediction_name_13540",
+      "en": "Suicide Device",
+      "zh": "自爆装置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10893,
+      "section": "NormalText",
+      "rawKey": "state_name_33962|s7module_name_2088|state_name_39701|state_name_39703",
+      "en": "Weapon - Weapon Skill",
+      "zh": "武器-武器技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10894,
+      "section": "NormalText",
+      "rawKey": "state_desc_1015_1",
+      "en": "Lucky Shot Chance +(n*5)%",
+      "zh": "幸运一击增加(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10895,
+      "section": "NormalText",
+      "rawKey": "state_desc_1909_1",
+      "en": "CritX +(n*0.4)x. RoF +(n*8)%",
+      "zh": "暴击倍率+(n*0.4)x，射击速度+(n*8)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10896,
+      "section": "NormalText",
+      "rawKey": "state_desc_39667_1|state_desc_39720_1",
+      "en": "+40% Fire DMG",
+      "zh": "火焰伤害+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10897,
+      "section": "NormalText",
+      "rawKey": "state_desc_39668_1|state_desc_39721_1",
+      "en": "+40% Lightning DMG",
+      "zh": "雷电伤害+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10898,
+      "section": "NormalText",
+      "rawKey": "state_desc_39669_1|state_desc_39722_1",
+      "en": "+40% Corrosion DMG",
+      "zh": "腐蚀伤害+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10899,
+      "section": "NormalText",
+      "rawKey": "state_desc_39670_1",
+      "en": "+(n*Dam)% Skill DMG",
+      "zh": "技能伤害增加(n*Dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10900,
+      "section": "NormalText",
+      "rawKey": "state_desc_39671_1",
+      "en": "RoF +(dam*n)%",
+      "zh": "射击速度+(dam*n)%，伤害抗性-(dam*n))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10901,
+      "section": "NormalText",
+      "rawKey": "state_desc_39674_1",
+      "en": "Deals additional True DMG equal to (dam)% of Secondary Skill DMG",
+      "zh": "额外造成次要技能伤害(dam)%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10902,
+      "section": "NormalText",
+      "rawKey": "state_desc_39678_1",
+      "en": "Movement speed +(dam)%",
+      "zh": "移速增加(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10903,
+      "section": "NormalText",
+      "rawKey": "state_desc_39679_1",
+      "en": "CritX +(0.1*n)x.",
+      "zh": "暴击倍率+(0.1*n)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10904,
+      "section": "NormalText",
+      "rawKey": "state_desc_39681_1",
+      "en": "+(dam)% DMG dealt by Iron Wing, +(cdrate)% Attack Speed, Movement Speed, and Attack Range",
+      "zh": "铁翼造成的伤害增加(dam)%，攻击速度、移动速度和攻击范围增加(cdrate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10905,
+      "section": "NormalText",
+      "rawKey": "state_desc_39685_1",
+      "en": "+(30*n)% DMG for next shot",
+      "zh": "下次射击伤害增加(30*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10906,
+      "section": "NormalText",
+      "rawKey": "state_desc_39686_1",
+      "en": "Next shot's final DMG increased by (n/100)%",
+      "zh": "下次射击最终伤害提升(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10907,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13731|state_name_33954",
+      "en": "Runic Echo",
+      "zh": "符力回响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10908,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13734",
+      "en": "Charge Overload",
+      "zh": "充能超载",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10909,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13735",
+      "en": "Runic Energy Surge",
+      "zh": "符能奔涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10910,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13735",
+      "en": "+1 total point for Runic Energy sold in Store. When first obtaining this Spiritual Blessing, +1 total point to All existing Runic Energy (each direction's points do not exceed 5). Points gained this way are lost if this Spiritual Blessing is lost.",
+      "zh": "商店中出售的符能总点数+1，首次获得该灵佑时，所有已有符能总点数+1（符能各方向点数不超过5点）。失去该灵佑时将同时失去因此获得的点数。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11123,
+      "section": "NormalText",
+      "rawKey": "state_desc_39687_1",
+      "en": "Element DMG +(dam)%",
+      "zh": "元素伤害增加(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11124,
+      "section": "NormalText",
+      "rawKey": "state_desc_39688_1",
+      "en": "Lucky Shot Chance increased by (n*dam)%",
+      "zh": "幸运一击几率额外增加(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11125,
+      "section": "NormalText",
+      "rawKey": "state_desc_39689_1",
+      "en": "+(dam+n*lvl)% Elemental Effect Chance",
+      "zh": "元素异常几率增加(dam+n*lvl)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11126,
+      "section": "NormalText",
+      "rawKey": "state_desc_39690_1",
+      "en": "RoF increased by (n*dam)%",
+      "zh": "射速提升(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11127,
+      "section": "NormalText",
+      "rawKey": "state_desc_39691_1",
+      "en": "Weapon DMG increased by (dam)%, RoF increased by (cdrate)%",
+      "zh": "武器伤害增加(dam)%，射速增加(cdrate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11128,
+      "section": "NormalText",
+      "rawKey": "state_desc_39692_1",
+      "en": "CritX additionally increased by (n*dam/10000)x",
+      "zh": "暴击倍率额外增加(n*dam/10000)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11129,
+      "section": "NormalText",
+      "rawKey": "state_desc_39694_1",
+      "en": "Next Primary Skill final DMG +(n)%",
+      "zh": "下次主要技能伤害提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11130,
+      "section": "NormalText",
+      "rawKey": "state_desc_39695_1",
+      "en": "Next Primary Skill final DMG +(dam)%",
+      "zh": "下次主要技能伤害提高(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11131,
+      "section": "NormalText",
+      "rawKey": "state_desc_39698_1",
+      "en": "+ (n*dam)% Primary Skill DMG",
+      "zh": "主要技能伤害提高(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11132,
+      "section": "NormalText",
+      "rawKey": "state_desc_39703_1",
+      "en": "Weapon final DMG increased by (n*lvl)%",
+      "zh": "武器造成的最终伤害提高(n*lvl)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11133,
+      "section": "NormalText",
+      "rawKey": "state_desc_39704_1",
+      "en": "-(cdrate)% Primary Skill CD",
+      "zh": "主要技能冷却时间减少(cdrate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11225,
+      "section": "NormalText",
+      "rawKey": "state_desc_39700_1",
+      "en": "+(n*dam/100)% Skill DMG",
+      "zh": "技能伤害增加(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11226,
+      "section": "NormalText",
+      "rawKey": "state_desc_39702_2|state_desc_39702_3",
+      "en": "+(dam)% Skill DMG, +(cdrate)% Movement Speed",
+      "zh": "技能伤害增加(dam)%，移速增加(cdrate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11228,
+      "section": "NormalText",
+      "rawKey": "state_name_39710|settinginfopc_name_126",
+      "en": "Brisk Steps",
+      "zh": "轻快步伐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11229,
+      "section": "NormalText",
+      "rawKey": "state_desc_39699_1",
+      "en": "Dealing Primary Skill DMG to an enemy increases its Primary Skill DMG taken by (dam/100+n*lvl/100)%",
+      "zh": "对敌人造成主要技能伤害会使其受到的主要技能伤害增加(dam/100+n*lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11240,
+      "section": "NormalText",
+      "rawKey": "state_desc_33947_1",
+      "en": "+(n*8)% Total DMG",
+      "zh": "伤害提高(n*8)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11241,
+      "section": "NormalText",
+      "rawKey": "state_desc_39707_1",
+      "en": "+(n*dam)% Secondary Skill Final DMG",
+      "zh": "次要技能最终伤害提高+(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11245,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5419_3",
+      "en": "+4%/8%/12% DMG Resistance for every normal enemy/elite/ boss within 10 meters.",
+      "zh": "10米范围内每存在一个普通敌人/精英怪/首领，伤害抗性+4%/8%/12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11246,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_5419_3",
+      "en": "+4%/8%/12% DMG Resistance.",
+      "zh": "伤害抗性+4%/8%/12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11247,
+      "section": "NormalText",
+      "rawKey": "talent_intro_5426",
+      "en": "Decrease Reload Time and increase Attack Speed when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少，攻击速度增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11248,
+      "section": "NormalText",
+      "rawKey": "state_desc_33928_1",
+      "en": "[Meteor] Final DMG +(n*dam)%",
+      "zh": "【流星】最终伤害提高(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11249,
+      "section": "NormalText",
+      "rawKey": "state_desc_33948_1",
+      "en": "Next [Meteor] [Fire Ring] final DMG increased by (n*dam/100)%",
+      "zh": "下次【流星】【火圈】最终伤害提高(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11250,
+      "section": "NormalText",
+      "rawKey": "state_desc_39667_3",
+      "en": "Fire DMG +160%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
+      "zh": "火焰伤害+160%，使无属性主要技能与次要技能伤害转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11251,
+      "section": "NormalText",
+      "rawKey": "state_desc_39668_3|seasonpassive_desc_4007_51608_4|state_desc_39721_4",
+      "en": "+160% Lightning DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Lightning DMG",
+      "zh": "雷电伤害增加160%。使无属性主要技能和次要技能的伤害类型转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11252,
+      "section": "NormalText",
+      "rawKey": "state_desc_39669_3|seasonpassive_desc_4007_51609_4|state_desc_39722_4",
+      "en": "+160% Corrosion DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Corrosion DMG",
+      "zh": "腐蚀伤害增加160%。使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11253,
+      "section": "NormalText",
+      "rawKey": "state_desc_39713_1",
+      "en": "+(n*lvl/100)% Weapon DMG",
+      "zh": "武器伤害增加(n*lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11254,
+      "section": "NormalText",
+      "rawKey": "state_desc_39714_1",
+      "en": "+(dam/100)% skill DMG",
+      "zh": "技能伤害增加(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11255,
+      "section": "NormalText",
+      "rawKey": "state_desc_39715_1",
+      "en": "+(dam*n/100)% skill DMG",
+      "zh": "技能伤害增加(dam*n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11256,
+      "section": "NormalText",
+      "rawKey": "state_desc_39716_1",
+      "en": "After dealing Secondary Skill DMG (cdrate) times, the next Secondary Skill's Final DMG +(dam/100)%",
+      "zh": "累计造成(cdrate)次次要技能伤害后，下1次次要技能造成的伤害提高(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11304,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3319_1|talent_briefdesc_3319_1",
+      "en": "Hold Secondary Skill for rapid fire. +5 Heat per shot, -4 Heat per 0.2s stop. Max Heat: 100. No cost when Heat <100. +50% fire rate at max Heat",
+      "zh": "次要技能可长按进行快速发射，每发射1枚飞弹温度增加5度，每停止发射0.2秒温度降低4度，温度上限100。当温度小于100时，次要技能不消耗使用次数；当温度等于100时，次要技能发射速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11311,
+      "section": "NormalText",
+      "rawKey": "state_desc_8160_1",
+      "en": "-50% Reload Time",
+      "zh": "换弹时间-50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11312,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5426_1",
+      "en": "-30% Reload Time, +30% Attack Speed of for 4s when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少30%，攻击速度增加30%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11313,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5426_2",
+      "en": "-40% Reload Time, +45% Attack Speed of for 4s when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少40%，攻击速度增加45%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11314,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5426_3",
+      "en": "-60% Reload Time, +60% Attack Speed of for 6s when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少60%，攻击速度增加60%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11318,
+      "section": "NormalText",
+      "rawKey": "state_desc_39667_4|seasonpassive_desc_4007_51607_5|state_desc_39720_5",
+      "en": "+200% Fire DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG, and Fire DMG counter effect +25%",
+      "zh": "火焰伤害增加200%。使无属性主要技能和次要技能的伤害类型转化为火焰伤害，且火焰伤害的元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11319,
+      "section": "NormalText",
+      "rawKey": "state_desc_39668_4|seasonpassive_desc_4007_51608_5|state_desc_39721_5",
+      "en": "+200% Lightning DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Lightning DMG, and Lightning DMG counter effect +25%",
+      "zh": "雷电伤害增加200%。使无属性主要技能和次要技能的伤害类型转化为雷电伤害，且雷电伤害的元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11320,
+      "section": "NormalText",
+      "rawKey": "state_desc_39669_4|seasonpassive_desc_4007_51609_5|state_desc_39722_5",
+      "en": "+200% Corrosion DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Corrosion DMG, and Corrosion DMG counter effect +25%",
+      "zh": "腐蚀伤害增加200%。使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害，且腐蚀伤害的元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11322,
+      "section": "NormalText",
+      "rawKey": "state_desc_33956_1",
+      "en": "Can remotely rescue Iron Wing.",
+      "zh": "可远程救助铁翼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11326,
+      "section": "NormalText",
+      "rawKey": "state_desc_33934_1",
+      "en": "Current Lightning Blade count: (n)",
+      "zh": "当前雷刃数量:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11327,
+      "section": "NormalText",
+      "rawKey": "state_desc_39701_1",
+      "en": "+(n*lvl)% Weapon DMG",
+      "zh": "武器伤害增加(n*lvl)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11328,
+      "section": "NormalText",
+      "rawKey": "state_desc_39708_1",
+      "en": "Celestial Broken stacks: (n)",
+      "zh": "破空层数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11343,
+      "section": "NormalText",
+      "rawKey": "state_desc_39723_1",
+      "en": "Stored overflow damage (dam)",
+      "zh": "储存的溢出伤害(dam)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11344,
+      "section": "NormalText",
+      "rawKey": "state_desc_39711_3|state_desc_39711_4|state_desc_39711_5",
+      "en": "+(cdrate/100)% Primary Skill final DMG, (dam/100)% chance for Primary Skill to deal 1 extra instance of damage",
+      "zh": "主要技能伤害提高(cdrate/100)%，主要技能有(dam/100)%概率额外造成一次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11345,
+      "section": "NormalText",
+      "rawKey": "state_desc_39712_1|state_desc_39712_2",
+      "en": "+(cdrate/100)% Secondary Skill DMG",
+      "zh": "次要技能伤害提高(cdrate/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11346,
+      "section": "NormalText",
+      "rawKey": "state_desc_39712_3|state_desc_39712_4|state_desc_39712_5",
+      "en": "+(cdrate/100+dam/100)% Secondary Skill DMG",
+      "zh": "次要技能伤害提高(cdrate/100+dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11347,
+      "section": "NormalText",
+      "rawKey": "state_desc_39728_1",
+      "en": "+(n*34)% chance to Critical on next shot",
+      "zh": "下一次射击有(n*34)%几率暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11351,
+      "section": "NormalText",
+      "rawKey": "state_desc_39729_1",
+      "en": "+(dam/100+n*lvl/100)% DMG from Explosion Effect, Manipulation Effect increase DMG taken by target by (dam/100+n*lvl/100)%, +(dam/100+n*lvl/100)% trigger frequency for Miasma Effect",
+      "zh": "爆炸异常的伤害增加(dam/100+n*lvl/100)%，傀儡异常会使目标受到伤害增加(dam/100+n*lvl/100)%，瘴气异常触发频率增加(dam/100+n*lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11352,
+      "section": "NormalText",
+      "rawKey": "state_desc_39730_1",
+      "en": "(n)% chance to Obtain an additional point when gaining Weapon Skill resources",
+      "zh": "获得武器技能资源时有(n)%几率额外获得1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11353,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5027_1|talent_intro_5027",
+      "en": "Mecha Drop taunts enemies within 10m of Nona. Enemies within 10m of Iron Wing and taunted enemies are Pinged exposing weak points. Nona deals +200% Weapon DMG and +100% Lucky Shot Chance to Pinged enemies. Nona can remotely revive Iron Wing instantly with 60s CD. CD -1s per Lucky Shot triggered",
+      "zh": "释放【天降神兵】时，铁翼还会同时嘲讽小玖周围10米范围内的敌人。铁翼周围10米范围内的敌人以及被嘲讽的敌人会被标记并暴露弱点，小玖对标记敌人的武器伤害增加200%，幸运一击几率增加100%。小玖可远程立即救助倒地的铁翼，冷却时间60秒，每触发1次幸运一击，冷却时间减少1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11354,
+      "section": "NormalText",
+      "rawKey": "state_desc_33941_1",
+      "en": "[Gale] Total Damage Instances: (n)",
+      "zh": "【岚】累计造成伤害次数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11355,
+      "section": "NormalText",
+      "rawKey": "state_desc_33951_1",
+      "en": "Ammo Consumption Stacks: (n)",
+      "zh": "耗弹层数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11358,
+      "section": "NormalText",
+      "rawKey": "state_desc_39667_2|state_desc_39720_3",
+      "en": "Fire DMG +120%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
+      "zh": "火焰伤害+120%，使无属性主要技能与次要技能伤害转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11359,
+      "section": "NormalText",
+      "rawKey": "state_desc_39709_1",
+      "en": "Current stack number: (n)",
+      "zh": "当前状态层数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11360,
+      "section": "NormalText",
+      "rawKey": "state_desc_39711_1|state_desc_39711_2",
+      "en": "+(cdrate/100)% Primary Skill DMG",
+      "zh": "主要技能伤害提高(cdrate/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11361,
+      "section": "NormalText",
+      "rawKey": "state_desc_39720_4|seasonpassive_desc_4007_51607_4",
+      "en": "Fire DMG +160%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
+      "zh": "火焰伤害增加160%。使无属性主要技能和次要技能的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11366,
+      "section": "NormalText",
+      "rawKey": "state_name_39679",
+      "en": "Purgator Exclusive Inscription",
+      "zh": "彻幽专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11368,
+      "section": "NormalText",
+      "rawKey": "state_desc_32658_1",
+      "en": "Max Shield +(dam)",
+      "zh": "护盾上限+(dam)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11369,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23861|summon_name_3001_1054|monstergallerycls_name_6011|monstergallery_name_2386",
+      "en": "Bird Knight",
+      "zh": "飞鸟骑士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11370,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3805_2",
+      "en": "+15 Shield, +15 Max Shield for 2s. [Leaf Spirit] taunts enemies within 5m on spawn.",
+      "zh": "回复15点护盾值，2秒内护盾上限+15。【木灵】生成时嘲讽5米范围内的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11371,
+      "section": "NormalText",
+      "rawKey": "state_desc_39710_1",
+      "en": "Minimum Movement Speed temporarily increased, disappears after switching stages",
+      "zh": "最低移动速度临时提高，切换关卡后消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11387,
+      "section": "NormalText",
+      "rawKey": "state_desc_39738_1",
+      "en": "The next (n) shots deal AOE DMG",
+      "zh": "下(n)次射击造成范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11388,
+      "section": "NormalText",
+      "rawKey": "state_desc_39755_1",
+      "en": "Restores (dam/100)% of Total Max HP per second.",
+      "zh": "每秒回复生命总上限的(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11389,
+      "section": "NormalText",
+      "rawKey": "state_desc_39757_1",
+      "en": "Primary Skill CD -(cdrate)%, DMG +(dam)%",
+      "zh": "主要技能冷却时间-(cdrate)%,伤害+(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11390,
+      "section": "NormalText",
+      "rawKey": "state_desc_39760_1",
+      "en": "Piercing Aura DMG +(n)%",
+      "zh": "透骨罡气的伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11395,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21351|monstergallerycls_name_6010|monstergallery_name_2135",
+      "en": "Silverhook Ape",
+      "zh": "银钩雪猿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11471,
+      "section": "NormalText",
+      "rawKey": "state_desc_39758_1",
+      "en": "Movement Speed +(dam)%",
+      "zh": "移动速度+(dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11472,
+      "section": "NormalText",
+      "rawKey": "state_desc_39770_1",
+      "en": "Total consumed (n)",
+      "zh": "已累计消耗(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11473,
+      "section": "NormalText",
+      "rawKey": "state_desc_39772_1",
+      "en": "Secondary range +(n/100)%",
+      "zh": "次要范围增加(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11481,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23871|monster_name_3001_23862|monstergallery_name_2387",
+      "en": "Yellow-Brow Gunner",
+      "zh": "黄眉炮手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11501,
+      "section": "NormalText",
+      "rawKey": "state_desc_39761_1",
+      "en": "Overload Stacks: (n)",
+      "zh": "超载层数:(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11502,
+      "section": "NormalText",
+      "rawKey": "state_desc_39764_1|state_desc_39764_2",
+      "en": "Secondary Skill Final DMG +(n*dam)%",
+      "zh": "次要技能最终伤害+(n*dam)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11503,
+      "section": "NormalText",
+      "rawKey": "state_desc_39764_3|state_desc_39764_4",
+      "en": "Secondary Skill Final DMG +(n*dam)%, Secondary Skill range and target count +(n*cdrate)%",
+      "zh": "次要技能最终伤害+(n*dam)%，次要技能范围和目标数量+(n*cdrate)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11506,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23881|monster_name_3001_23863",
+      "en": "Snow Bird",
+      "zh": "雪地飞鸟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11508,
+      "section": "NormalText",
+      "rawKey": "state_desc_33945_1",
+      "en": "Lightning Blade Enhancement Chance +(n)%",
+      "zh": "雷刃强化几率+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11510,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3901",
+      "en": "Gain [Scattered Radiance] upon entering Flight. When [Moon Radiance] is above a certain value, shooting consumes [Moon Radiance] and grants [Scattered Radiance]",
+      "zh": "进入飞行时获得【散华】。【月华】大于一定值时，射击时会消耗【月华】并获得【散华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11513,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3907_1",
+      "en": "[Star Toss] and [<link=\"18\"><u>Star Pivot</u></link>] Base DMG +200%",
+      "zh": "【掷星】和【<link=\"18\"><u>星枢</u></link>】的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11514,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3907_2",
+      "en": "[Star Toss] and [<link=\"18\"><u>Star Pivot</u></link>] Base DMG +400%, DMG range +1m",
+      "zh": "【掷星】和【<link=\"18\"><u>星枢</u></link>】的基础伤害增加400%，伤害范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11515,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3907_3",
+      "en": "[Star Toss] and [<link=\"18\"><u>Star Pivot</u></link>] Base DMG +600%, DMG range +2m",
+      "zh": "【掷星】和【<link=\"18\"><u>星枢</u></link>】的基础伤害增加600%，伤害范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11516,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3907_3",
+      "en": "+600% Base DMG, +2m DMG range",
+      "zh": "基础伤害增加600%，伤害范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11517,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3907",
+      "en": "[Star Toss] and [Star Pivot] Base DMG increased",
+      "zh": "【掷星】和【星枢】的基础伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11528,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_24031|monstergallerycls_name_6009|monstergallery_name_2403",
+      "en": "Sun-Eclipse Ship",
+      "zh": "蚀日仓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11529,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3901_1",
+      "en": "Obtain 2 [<link=\"19\"><u>Scattered Radiance</u></link>] stacks when entering Flight. When [Moon Radiance] is above 100, firing consumes 100 [Moon Radiance] and grants 2 [Scattered Radiance] stacks",
+      "zh": "进入飞行时获得2层【<link=\"19\"><u>散华</u></link>】。【月华】大于100点时，射击时会消耗100点【月华】并获得2层【散华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11530,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3901_2",
+      "en": "Gain 3 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>] upon entering Flight. When [Moon Radiance] is over 100, firing consumes 100 [Moon Radiance] and grants 3 stacks of [Scattered Radiance]",
+      "zh": "进入飞行时获得3层【<link=\"19\"><u>散华</u></link>】。【月华】大于100点时，射击时会消耗100点【月华】并获得3层【散华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11531,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3901_3",
+      "en": "Gain 4 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>] when entering Flight. When [Moon Radiance] is greater than 90, firing will cost 90 [Moon Radiance] and gain 4 stacks of [Scattered Radiance]",
+      "zh": "进入飞行时获得4层【<link=\"19\"><u>散华</u></link>】。【月华】大于90点时，射击时会消耗90点【月华】并获得4层【散华】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11532,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3902_2",
+      "en": "Shot Counts required to obtain [<link=\"19\"><u>Scattered Radiance</u></link>] -1. When consuming [Scattered Radiance], that shot deals +150% DMG, Projectiles +1",
+      "zh": "获取【<link=\"19\"><u>散华</u></link>】需要的射击次数-1。消耗【散华】时，当次射击造成的伤害增加150%、弹道数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11533,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3902_3",
+      "en": "Shot Counts required to obtain [<link=\"19\"><u>Scattered Radiance</u></link>] -1. When consuming [Scattered Radiance], that shot deals +200% DMG, Projectiles +2",
+      "zh": "获取【<link=\"19\"><u>散华</u></link>】需要的射击次数-1。消耗【散华】时，当次射击造成的伤害增加200%、弹道数+2",
+      "wrapFont": true
+    }
+  ]
+}

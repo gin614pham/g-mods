@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p15",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 6455,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13723",
+      "en": "Scrolls Master",
+      "zh": "锦囊玉轴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6456,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13723",
+      "en": "Immediately obtain 3 random and enhanced scrolls which can combined as spiritual link",
+      "zh": "立即获得3个可以组成灵气连接的随机强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6457,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5421_1",
+      "en": "After defeating an enemy, +6 Max Shield/Armor, +3% DMG Resistance, up to 5 stacks. Lose 2 stacks when Shield/Armor is broken.",
+      "zh": "击败敌人后，护盾/护甲上限+6，伤害抗性+3%。最高5层，护盾/护甲破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6458,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5421_2",
+      "en": "After defeating an enemy, +8 Max Shield/Armor, +6% DMG Resistance, up to 5 stacks. Lose 2 stacks when Shield/Armor is broken.",
+      "zh": "击败敌人后，护盾/护甲上限+8，伤害抗性+6%。最高5层，护盾/护甲破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6459,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5421_3",
+      "en": "After defeating an enemy, +10 Max Shield/Armor, +9% DMG Resistance, up to 5 stacks. Lose 1 stacks when Shield/Armor is broken.",
+      "zh": "击败敌人后，护盾/护甲上限+10，伤害抗性+9%。最高5层，护盾/护甲破碎后层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6460,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_5421_1",
+      "en": "+6 Max Shield/Armor, +3% DMG Resistance. Lose 2 stacks when Shield/Armor is broken.",
+      "zh": "护盾/护甲上限+6，伤害抗性+3%。护盾/护甲破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6461,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_5421_2",
+      "en": "+8 Max Shield/Armor, +3% DMG Resistance. Lose 2 stacks when Shield/Armor is broken.",
+      "zh": "护盾/护甲上限+8，伤害抗性+6%。护盾/护甲破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6462,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_5421_3",
+      "en": "+10 Max Shield/Armor, +3% DMG Resistance. Lose 1 stacks when Shield/Armor is broken.",
+      "zh": "护盾/护甲上限+10，伤害抗性+9%。护盾/护甲破碎后层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6463,
+      "section": "NormalText",
+      "rawKey": "talent_intro_5421",
+      "en": "Increases Max Shield/Armor and DMG Resistance after defeating an enemy, up to 5 stacks. Lose stacks when your Shield/Armor is broken.",
+      "zh": "击败敌人后，增加护盾/护甲上限和伤害抗性。最高5层，护盾/护甲破碎后减少层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6464,
+      "section": "NormalText",
+      "rawKey": "state_desc_32588_3|state_desc_32864_3",
+      "en": "+(n*1%) DMG Resistance, and reset primary skill's cooldown immediately when Shield/Armor is broken.",
+      "zh": "伤害抗性+(n*1%)。护盾/护甲破碎时，重置主要技能冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6465,
+      "section": "NormalText",
+      "rawKey": "state_desc_32908_1",
+      "en": "+(50+(lvl*50))% Weapon DMG. -(lvl*0.5)s Tidal Aspis's cooldown for each enemy you kill",
+      "zh": "武器伤害+(n*(lvl*10+10))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6467,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5425_1",
+      "en": "When your Armor/Shield breaks, +30% weapon and Skill DMG, +20% RoF, +10% DMG Resistance and grants immunity to Slows for 6s.",
+      "zh": "护盾/护甲破碎时，武器和技能伤害增加30%，射击速度增加20%，伤害抗性+10%，并免疫减速效果，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6468,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5425_2",
+      "en": "When your Armor/Shield breaks, +60% weapon and Skill DMG, +35% RoF, +15% DMG Resistance and grants immunity to Slows for 6s.",
+      "zh": "护盾/护甲破碎时，武器和技能伤害增加60%，射击速度增加35%，伤害抗性+15%，并免疫减速效果，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6469,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5425_3",
+      "en": "When your Armor/Shield breaks, +100% weapon and Skill DMG, +50% RoF, +20% DMG Resistance and grants immunity to Slows for 10s.",
+      "zh": "护盾/护甲破碎时，武器和技能伤害增加100%，射击速度增加50%，伤害抗性+20%，并免疫减速效果，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6470,
+      "section": "NormalText",
+      "rawKey": "talent_intro_5425",
+      "en": "When your Armor/Shield breaks, gain more Weapon and Skill DMG, increase RoF and DMG Resistance and gain immunity to Slows.",
+      "zh": "护盾/护甲破碎时，会使武器和技能伤害、射击速度、伤害抗性增加，并免疫减速效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6471,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13547",
+      "en": "Want Them All",
+      "zh": "石破天惊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6472,
+      "section": "NormalText",
+      "rawKey": "state_name_1831|state_name_32961|benediction_name_13548|state_name_39681|suit_item_15075_1",
+      "en": "Mecha Crash",
+      "zh": "战斗核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6473,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13549",
+      "en": "Variable Scrolls",
+      "zh": "险中求富",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6474,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13547",
+      "en": "+200% total bonus from Assaulter, Generalist and Breacher talents. two weapon of different type share their bonuses; Soul Strike can obtain both bonus effects of Main Weapon and Second Weapon",
+      "zh": "天赋中的速射专精、均衡专精、爆发专精效果提高200%，不同类型的两把武器共享专精效果。破魂可以同时获得主副手两种类型武器的加成效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6475,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13548",
+      "en": "Iron Wing does not fall when Nona is not downed. Iron Wing grows as its own Max HP increases. For every 100 Max HP Iron Wing has, DMG +25%; Attack Speed, Movement Speed, and Attack Range +2%, up to a max of 200%. For every 1 Total HP Nona has, Iron Wing Max HP +2",
+      "zh": "小玖未倒地时，铁翼也不会倒地。铁翼会随自身生命上限提升而成长。铁翼每拥有100点生命上限，造成的伤害增加25%；攻击速度、移动速度和攻击范围增加2%，最高增加200%。小玖每拥有1点生命总值，铁翼生命上限增加2点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6476,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13549",
+      "en": "Every occult scroll can be reset one more time. Obtain 1 extra time to reset scrolls when acquiring 1 ascension. There is a 50% chance to upgrade scrolls to enhanced scrolls when resetting.",
+      "zh": "每个秘卷可以额外重置一次，且每获得1个觉醒额外获得1次重置次数，重置时有50%的几率将秘卷升级为强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6477,
+      "section": "NormalText",
+      "rawKey": "state_name_32916",
+      "en": "Raging Waves",
+      "zh": "惊涛骇浪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6478,
+      "section": "NormalText",
+      "rawKey": "state_desc_1831_1",
+      "en": "+300% total damage of [Mecha Drop] every third casting.",
+      "zh": "每施放2次天降神兵，下一次天降神兵造成的最终伤害+300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6479,
+      "section": "NormalText",
+      "rawKey": "state_desc_1833_1",
+      "en": "Weapon DMG and skill DMG -(n*10)%",
+      "zh": "武器和技能伤害-(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6490,
+      "section": "NormalText",
+      "rawKey": "state_desc_1835_1|state_desc_1836_1",
+      "en": "+50% Movement speed, +25% DMG Dealt",
+      "zh": "移动速度+50%，造成的伤害+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6516,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2911_2",
+      "en": "+2m Dash distance. Gain 6 stacks of \"Fist Sensation\" after dashing.",
+      "zh": "冲刺距离+2米。使用冲刺后获得6层“拳意”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6517,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2911_3",
+      "en": "+3m Dash distance. Gain 8 stacks of \"Fist Sensation\" after sprinting, extending the \"Fist Sensation\" duration to 3s.",
+      "zh": "冲刺距离+3米。使用冲刺后获得8层“拳意”，“拳意”持续时间提升至3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6518,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2916_2",
+      "en": "+15% Aspis's Slam DMG per stack, up to 6 stacks, gained from hitting an enemy. If no enemy is hit, all stacks are cleared.",
+      "zh": "挥盾攻击每击中1个敌人会增加1层状态，每层状态会使挥盾攻击的伤害+15%，最多6层。若未击中任何敌人，则清空所有层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6519,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2916_3",
+      "en": "+20% Aspis's Slam DMG per stack, up to 6 stacks, gained from hitting an enemy. If no enemy is hit, stacks -1.",
+      "zh": "挥盾攻击每击中1个敌人会增加1层状态，每层状态会使挥盾攻击的伤害+20%，最多6层。若未击中任何敌人，则层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6520,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2911_1",
+      "en": "+1m, gain 4 stacks of \"Fist Sensation\".",
+      "zh": "+1米，获得4层“拳意”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6521,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2911_2",
+      "en": "+2m, gain 6 stacks of \"Fist Sensation\".",
+      "zh": "+2米，获得6层“拳意”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6522,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2911_3",
+      "en": "+3m, gain 8 stacks of \"Fist Sensation\", \"Fist Sensation\" lasts for 3 seconds.",
+      "zh": "+3米，获得8层“拳意”，“拳意”持续时间提升至3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6523,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2916_1",
+      "en": "+ 10% DMG for the Aspis's Slam.",
+      "zh": "挥盾攻击的伤害+10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6524,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2916_2",
+      "en": "+ 15% DMG for the Aspis's Slam.",
+      "zh": "挥盾攻击的伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6525,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2916_3",
+      "en": "+ 20% DMG for the Aspis's Slam.If no enemy is hit, stacks -1.",
+      "zh": "挥盾攻击的伤害+20%。若未击中任何敌人，则层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6526,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2911",
+      "en": "Dash distance increased, gain \"Fist Sensation\" after dashing.",
+      "zh": "冲刺距离增加，使用冲刺后获得“拳意”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6527,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2916",
+      "en": "The Aspis's Slam gains 1 stack per enemy hit, each stack increases it DMG, up to 6 stacks. If no enemy is hit, all stacks are cleared.",
+      "zh": "挥盾攻击每击中1个敌人会增加1层状态，每层状态会使挥盾攻击的伤害增加，最多6层。若未击中任何敌人，则清空所有层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6528,
+      "section": "NormalText",
+      "rawKey": "state_desc_1737_1|state_desc_1848_1",
+      "en": "Weapon DMG and skill DMG +(n*(lvl*10+10))%. Movement speed +(n*(lvl*3+3))%",
+      "zh": "武器与技能伤害+(n*(lvl*10+10))%,移动速度+(n*(lvl*3+3))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6529,
+      "section": "NormalText",
+      "rawKey": "state_desc_32838_1",
+      "en": "+(n*(lvl*5+5))% Aspis's Slam DMG",
+      "zh": "挥盾伤害+(n*(lvl*5+5))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6530,
+      "section": "NormalText",
+      "rawKey": "state_desc_32852_1",
+      "en": "+(n*lvl*10)% Weapon DMG. +(n*((lvl*2)+2))% Movement Speed.",
+      "zh": "武器伤害+(n*lvl*10)%,移动速度+(n*(lvl*2+2))%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6531,
+      "section": "NormalText",
+      "rawKey": "state_desc_32853_1",
+      "en": "The stack of \"Fist Sensation\" will not decrease",
+      "zh": "“拳意”层数不会降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6532,
+      "section": "NormalText",
+      "rawKey": "state_desc_32923_1",
+      "en": "+300% [Hurtle] DMG.",
+      "zh": "猛撞最终伤害+300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6555,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25856_1",
+      "en": "When defeated, 25% chance to deal 20% of current Total HP as DMG to players within 5m.",
+      "zh": "被击败时有25%的几率对周围5米范围内的玩家造成其当前生命总值20%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6556,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25860_1",
+      "en": "After dealing DMG, change player's copper coin amount by -7 to +3 (CD: 1s).",
+      "zh": "对玩家造成伤害后，会使其铜币数量发生变化，变化范围-7至+3（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6557,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25863_1",
+      "en": "Deals 10% of the current Total HP as DMG to players within 5m with each attack.",
+      "zh": "每次攻击时对周围5米范围内的玩家造成该玩家当前生命总值10%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6623,
+      "section": "NormalText",
+      "rawKey": "state_name_32926",
+      "en": "Fancy Position",
+      "zh": "受击提示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6627,
+      "section": "NormalText",
+      "rawKey": "state_desc_32916_1",
+      "en": "+(n*50)% [Hurtle] DMG.",
+      "zh": "猛撞伤害+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6628,
+      "section": "NormalText",
+      "rawKey": "state_name_1847",
+      "en": "Piercing Bullet (Monster)",
+      "zh": "破法子弹（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6629,
+      "section": "NormalText",
+      "rawKey": "state_desc_1847_1",
+      "en": "Unable to receive healing",
+      "zh": "无法获得治疗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6630,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25851_1",
+      "en": "When geting injured, excess DMG above Total Max HP will be reduced, and 50% of remaining DMG will be shared with other carriers.",
+      "zh": "受到伤害时，超出生命总上限的部分伤害会被减免，并将剩余伤害的50%与其他携带者一同分摊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6631,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25862_1",
+      "en": "After dealing DMG, Prevents player from receiving healing for 3s. (CD: 5s).",
+      "zh": "造成伤害后，对应玩家3秒内无法获得治疗（冷却时间5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6650,
+      "section": "NormalText",
+      "rawKey": "state_name_32927",
+      "en": "DMG Zealot",
+      "zh": "轮回不止",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6669,
+      "section": "NormalText",
+      "rawKey": "relic_desc_15708_1",
+      "en": "-50% Max HP, +10% copper gained with this scroll",
+      "zh": "生命上限减少50%，铜币获取量增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6670,
+      "section": "NormalText",
+      "rawKey": "relic_desc_15708_2",
+      "en": "+10% copper gained with this scroll",
+      "zh": "铜币获取量增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6671,
+      "section": "NormalText",
+      "rawKey": "relic_desc_15709_1",
+      "en": "+80% Skill DMG. Every time you purchase from the Peddler, lose 1% Skill DMG. (Will not drop below 0%. Scroll cannot be discarded)",
+      "zh": "技能伤害增加80%。但在行脚商每购买1件商品，技能伤害减少1%（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6672,
+      "section": "NormalText",
+      "rawKey": "relic_desc_15709_2",
+      "en": "+80% Skill DMG. Every time you interact with the Peddler, gain 10% Skill DMG. Every time you purchase from the Peddler, lose 1% Skill DMG. (Will not drop below 0%. Scroll cannot be discarded)",
+      "zh": "技能伤害增加80%，每交互一个行脚商会使技能伤害额外增加10%。但在行脚商每购买1件商品，技能伤害减少1%（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6673,
+      "section": "NormalText",
+      "rawKey": "state_name_32938",
+      "en": "Swift as the wind - Slows enemies",
+      "zh": "迅捷如风—减速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6743,
+      "section": "NormalText",
+      "rawKey": "state_desc_32938_1",
+      "en": "Movement speed -(n*1%)",
+      "zh": "移动速度-(n*1%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6774,
+      "section": "NormalText",
+      "rawKey": "state_desc_32954_1",
+      "en": "+(n*30)% DMG",
+      "zh": "伤害+(n*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6775,
+      "section": "NormalText",
+      "rawKey": "state_desc_32955_1",
+      "en": "Movement speed +(20*n)%, +(20*n)% Attack Speed, +(150*n+150)% weapon DMG",
+      "zh": "移动速度+(10*n+10)%，射击速度+(10*n+10)%，武器伤害+(150*n+150)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6776,
+      "section": "NormalText",
+      "rawKey": "state_name_1857",
+      "en": "Dragon Breath",
+      "zh": "龙息成功激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6777,
+      "section": "NormalText",
+      "rawKey": "state_desc_1857_1",
+      "en": "Times of consecutive activations of Dragon Breath",
+      "zh": "龙息连续激活次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6781,
+      "section": "NormalText",
+      "rawKey": "state_name_1858|state_name_1862",
+      "en": "Recycle Bonus",
+      "zh": "回收增益",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6782,
+      "section": "NormalText",
+      "rawKey": "state_desc_1858_1",
+      "en": "+(n*2)% weapon DMG, +(n*10)% Skill DMG, -(n*0.5)% Cooldown",
+      "zh": "武器伤害+(n*2)%，技能伤害+(n*10)%，技能冷却-(n*0.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6784,
+      "section": "NormalText",
+      "rawKey": "state_desc_32740_1",
+      "en": "+(45*n)% Base DMG of Spiritual Flame.",
+      "zh": "炽炎有灵基础伤害+(45*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6785,
+      "section": "NormalText",
+      "rawKey": "state_desc_32962_1",
+      "en": "Flying Sword deals additional (n*3000) ture DMG to Bosses/Elites",
+      "zh": "飞剑对精英怪/首领附带(n*3000)点真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6788,
+      "section": "NormalText",
+      "rawKey": "state_name_32963",
+      "en": "Gradual Improvement",
+      "zh": "#渐入佳境#",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6790,
+      "section": "NormalText",
+      "rawKey": "state_desc_1859_1",
+      "en": "+(n*1)% Lucky Shot Chance.",
+      "zh": "幸运一击几率+(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6792,
+      "section": "NormalText",
+      "rawKey": "state_desc_1862_1",
+      "en": "+(n*2)% weapon DMG, +(n*20)% Skill DMG, -(n*1)% Cooldown",
+      "zh": "武器伤害+(n*2)%，技能伤害+(n*20)%，技能冷却-(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6793,
+      "section": "NormalText",
+      "rawKey": "state_desc_32971_1",
+      "en": "+(n*50) Flying Sword base DMG",
+      "zh": "飞剑基础伤害+(n*50)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6796,
+      "section": "NormalText",
+      "rawKey": "state_desc_32976_1",
+      "en": "[Fatal Bloom] base DMG: (400+160*n)",
+      "zh": "飞花基础伤害为(400+160*n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6816,
+      "section": "NormalText",
+      "rawKey": "state_name_32987|state_name_32988|relictalent_name_50014|commonnotify_desc_1363",
+      "en": "Elemental Pulses",
+      "zh": "元素之环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6817,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50001|state_name_33024|state_name_33032",
+      "en": "Thunder Mastery",
+      "zh": "驱雷策电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6818,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50002|state_name_33023|state_name_33020",
+      "en": "Electric Spark",
+      "zh": "电光火石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6819,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50003",
+      "en": "Thunderous Wrath",
+      "zh": "雷罚临身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6820,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50004|state_name_33026",
+      "en": "Piercing Lightning",
+      "zh": "雷光贯虹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6821,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50005",
+      "en": "Thunderous Chain",
+      "zh": "金虬银锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6822,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50006|state_name_32523",
+      "en": "Thunderous Arcanum",
+      "zh": "蕴雷秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6823,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50008",
+      "en": "Elemental Fusion",
+      "zh": "元素交融",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6824,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50009",
+      "en": "Elemental Embryo",
+      "zh": "元素灵胚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6825,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50010",
+      "en": "Elemental Ripple",
+      "zh": "元素涟漪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6826,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50011",
+      "en": "Arcane Saturation",
+      "zh": "源能充盈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6827,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50012",
+      "en": "Elemental Affinity",
+      "zh": "元素亲和",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6828,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50013",
+      "en": "Primordial Mastery",
+      "zh": "混元灵通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6829,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50015|state_name_33012|state_name_33863|suit_name_15307|module_name_16106|seasonsuit_name_15221",
+      "en": "Luxuriant Growth",
+      "zh": "生生不息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6830,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50016",
+      "en": "Spines Quiver",
+      "zh": "荆棘箭袋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6831,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50017",
+      "en": "Toxic Spines",
+      "zh": "剧毒针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6832,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50018",
+      "en": "Thorn Mastery",
+      "zh": "针衍万法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6833,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50019|state_name_33014",
+      "en": "Thorn Gear",
+      "zh": "针刺武装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6834,
+      "section": "NormalText",
+      "rawKey": "relictalent_name_50020|state_name_33015",
+      "en": "Harvest",
+      "zh": "种豆得瓜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6835,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50001_1",
+      "en": "-20% cooldown of Dash, release 3 bolts of lightning",
+      "zh": "冲刺的冷却时间减少20%，可释放3道雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6836,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50001_2",
+      "en": "-40% cooldown of Dash, release 4 bolts of lightning",
+      "zh": "冲刺的冷却时间减少40%，可释放4道雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6837,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50001_3",
+      "en": "-60% cooldown of Dash, release 5 bolts of lightning. Dash has no cooldown time for 3s after releasing 20 bolts of lightning",
+      "zh": "冲刺的冷却时间减少60%，可释放5道雷电。累计释放20道雷电后，冲刺技能无冷却时间，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6838,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50005_1",
+      "en": "+30% DMG dealt to enemies struck by Overcharge Thunder. Link 1 enemy and conduct 40% of DMG for 3 seconds.",
+      "zh": "对被强力雷电命中的敌人造成的伤害增加30%，并连结1名敌人传导40%伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6839,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50005_2",
+      "en": "+40% DMG dealt to enemies struck by Overcharge Thunder. Link 1 enemy and conduct 50% of DMG for 3 seconds.",
+      "zh": "对被强力雷电命中的敌人造成的伤害增加40%，并连结1名敌人传导50%伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6840,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50005_3",
+      "en": "+50% DMG dealt to enemies struck by Overcharge Thunder. Link 2 enemies and conduct 60% of DMG for 3 seconds.",
+      "zh": "对被强力雷电命中的敌人造成的伤害增加50%，并连结2名敌人传导60%伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6841,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50006_1",
+      "en": "40% of the excess DMG and 80% of the dealt lightning DMG will be stored in the Thunder Pool. Releasing Overcharge Thunder will consume stored DMG and deal an additional 50% true damage based on the total Thunder Pool amount",
+      "zh": "溢出伤害的40%和普通雷电造成的伤害的50%会被存储到雷池中。释放强力雷电时会额外消耗并附带雷池总量50%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6842,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50007_1|relictalent_briefdesc_50007_1|relictalent_intro_50007",
+      "en": "After using the dash, unleash a bolt of lightning on the nearest 2 enemies within 25m, dealing 300 Lightning DMG. +300 base DMG for each Arcane Jade obtained. Enhance the next primary skill (Up to 3 stacks) with every 160m moved, and release an Overcharged Thunder. +400% total DMG of Overcharged Thunder and cause 2s imprisoning.",
+      "zh": "使用冲刺技能后，对25米内最近的2个敌人释放1道雷电，造成300点雷电伤害。每获得1个秘能玉，基础伤害+300。每移动160米，强化下一次主要技能（最多储存3层），且在命中敌人时会释放1道强力雷电。强力雷电最终伤害提高400%并造成2秒禁锢。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6843,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50008_1",
+      "en": "Each basic elemental effect on an enemy increases the final DMG dealt by the Elemental Pulses by +50%. Having all 3 basic elemental effects further increases final DMG by an additional +50%",
+      "zh": "敌人每拥有1种基础元素异常状态，元素之环对其造成的最终伤害提高50%。同时拥有3种基础元素异常状态，则最终伤害再额外提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6844,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50008_2",
+      "en": "Each basic elemental effect on an enemy increases the final DMG dealt by the Elemental Pulses by +80%. Having all 3 basic elemental effects further increases final DMG by an additional +80%",
+      "zh": "敌人每拥有1种基础元素异常状态，元素之环对其造成的最终伤害提高80%。同时拥有3种基础元素异常状态，则最终伤害再额外提高80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6845,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50008_3",
+      "en": "Each basic elemental effect on an enemy increases the final DMG dealt by the Elemental Pulses by +120%. Having all 3 basic elemental effects further increases final DMG by an additional +120%",
+      "zh": "敌人每拥有1种基础元素异常状态，元素之环对其造成的最终伤害提高120%。同时拥有3种基础元素异常状态，则最终伤害再额外增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6846,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50009_1",
+      "en": "Elemental Pulses have special effects, and the DMG from special effects is related to the main weapon's level. Flame: Fires 4 fireballs; Lightning: Fires 6 lightning bolts; Corrosion: Fires 2 Blade Wave",
+      "zh": "元素之环拥有特殊效果，且特殊效果造成的伤害与主武器等级有关。火焰：发射4颗火球；雷电：发射6枚雷弹；腐蚀：发射2道剑气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6847,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50009_2",
+      "en": "Elemental Pulses have special effects, and the DMG from special effects is related to the main weapon's level. Flame: Fires 4 fireballs; Lightning: Fires 6 lightning bolts; Corrosion: Fires 2 Blade Wave. Special effects: +50% final DMG",
+      "zh": "元素之环拥有特殊效果，且特殊效果造成的伤害与主武器等级有关。火焰：发射4颗火球；雷电：发射6枚雷弹；腐蚀：发射2道剑气。特殊效果最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6848,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50009_3",
+      "en": "Elemental Pulses has Special Effects, and the DMG from Special Effects is related to the current weapon's level. Fire: Cast 6 Tracking Fireballs; Lightning: Cast 9 Lightning Bolts; Corrosion: Cast 3 wide-range Blade Wave. Special effects: +100% final DMG",
+      "zh": "元素之环拥有特殊效果，且特殊效果造成的伤害与主武器等级有关。火焰：发射6颗追踪火球；雷电：发射9枚雷弹；腐蚀：发射3道大范围剑气。特殊效果最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6849,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50010_1|relictalent_briefdesc_50010_1|relictalent_intro_50010",
+      "en": "Base DMG of Elemental Pulses reduced by 50%. When casting Elemental Pulses, there's an 80% chance to cast it an additional time, and a 20% chance to cast it two additional times. The range of additional casts is increased by 2m",
+      "zh": "元素之环的基础伤害减少50%。释放元素之环时，有80%的几率额外释放1次，有20%的几率额外释放2次。额外释放的元素之环范围比初始范围增加2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6850,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50011_1",
+      "en": "-3s cooldown of Elemental Pulses. -0.1s additional Cooldown when triggering an elemental effect",
+      "zh": "元素之环的冷却时间-3秒。造成元素异常时，冷却时间额外-0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6851,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50011_2",
+      "en": "-5s cooldown of Elemental Pulses. -0.2s additional Cooldown when triggering an elemental effect",
+      "zh": "元素之环的冷却时间-5秒。造成元素异常时，冷却时间额外-0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6852,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50011_3",
+      "en": "-7s cooldown of Elemental Pulses. -0.3s additional Cooldown when triggering an elemental effect",
+      "zh": "元素之环的冷却时间-7秒。造成元素异常时，冷却时间额外-0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6853,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50012_1",
+      "en": "+10% corresponding elemental DMG for each time Elemental Pulses deal DMG, last 12 seconds, up to 30 stacks",
+      "zh": "元素之环每造成一次伤害，自身对应元素伤害增加10%，持续12秒，最多叠加30层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6854,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50012_2",
+      "en": "+15% corresponding elemental DMG for each time Elemental Pulses deal DMG, last 12 seconds, up to 30 stacks",
+      "zh": "元素之环每造成一次伤害，自身对应元素伤害增加15%，持续12秒，最多叠加30层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6855,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50012_3",
+      "en": "+20% corresponding elemental DMG each time Elemetal Pulses deals DMG for 12s (up to 30 stacks). Randomly select the element type of Elemental Pulses from weapons 1&2",
+      "zh": "元素之环每造成一次伤害，自身对应元素伤害增加20%，持续12秒，最多叠加30层。元素之环的元素类型随机从主副武器的元素类型中抽取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6856,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50013_1",
+      "en": "Targets hit by Elemental Pulses receive enhanced Fusion Effect for 4 seconds. Combustion Effect: +10% Final damage ; Miasma Effect: +20% DMG trigger frequency; Manipulation Effect: +15% target DMG taken, +100% DMG dealt",
+      "zh": "被元素之环命中的目标，受到的混合异常将获得额外加成，持续4秒。爆炸异常：最终伤害提高10%；瘴气异常：伤害触发频率提高20%；傀儡异常：目标受到的伤害增加15%，造成的伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6857,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50013_2",
+      "en": "Targets hit by Elemental Pulses receive enhanced Fusion Effect for 4 seconds. Combustion Effect: +20% Final damage ; Miasma Effect: +40% DMG trigger frequency; Manipulation Effect: +30% target DMG taken, +200% DMG dealt",
+      "zh": "被元素之环命中的目标，受到的混合异常将获得额外加成，持续4秒。爆炸异常：最终伤害提高20%；瘴气异常：伤害触发频率提高40%；傀儡异常：目标受到的伤害增加30%，造成的伤害提高200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6858,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50013_3",
+      "en": "Targets hit by Elemental Pulses receive enhanced Fusion Effect for 4 seconds. Combustion Effect: +30% Final damage ; Miasma Effect: +60% DMG trigger frequency; Manipulation Effect: +45% target DMG taken, +350% DMG dealt",
+      "zh": "被元素之环命中的目标，受到的混合异常将获得额外加成，持续4秒。爆炸异常：最终伤害提高30%；瘴气异常：伤害触发频率提高60%；傀儡异常：目标受到的伤害增加45%，造成的伤害提高350%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6859,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50014_1|relictalent_briefdesc_50014_1|relictalent_intro_50014",
+      "en": "Release a random Elemental Pulses at the location of target and deal 600 elemental DMG with a 30% chance to trigger elemental effect, cooldown: 10s. +600 base DMG and +9% chance to cause elemental effect for each obtained Arcane Jade. -0.2s cooldown for each time an elemental effect is triggered, this effect can trigger a maximum of once every 0.5 seconds.",
+      "zh": "武器命中后会在目标处释放一次随机元素的元素之环，对敌人造成600点元素伤害并有30%的几率触发元素异常，冷却时间10秒。每获得1个秘能玉，基础伤害+600，元素异常几率+9%。每次造成元素异常，冷却时间-0.2秒，该效果每0.5秒最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6860,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50015_1",
+      "en": "-0.3s Generation Time for thorny spines. After using primary skill, gain a buff: double the effect of generation time reduction for 6s",
+      "zh": "荆棘针刺的生成时间-0.3秒。释放主要技能后，获得增益：生成时间减少的效果翻倍，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6861,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50015_2",
+      "en": "-0.5s Generation Time for thorny spines. After using primary skill, gain a buff: double the effect of generation time reduction for 8s",
+      "zh": "荆棘针刺的生成时间-0.5秒。释放主要技能后，获得增益：生成时间减少的效果翻倍，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6862,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50015_3",
+      "en": "-0.7s Generation Time for thorny spines. After using primary skill, gain a buff: double the effect of generation time reduction for 10s; +1s buff time for every 10 ammo consumed or 1 secondary skill used",
+      "zh": "荆棘针刺的生成时间-0.7秒。释放主要技能后，获得增益：生成时间减少的效果翻倍，持续10秒；每消耗10发弹药或1次次要技能使用次数，持续时间回复1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6863,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50016_1",
+      "en": "+5 thorny spines capacity. 20% chance to generate thorny spines when using secondary skill",
+      "zh": "荆棘针刺上限+5。使用次要技能有20%的几率生成荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6864,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50016_2",
+      "en": "+10 thorny spines capacity. 30% chance to generate Thorn Spikes when using secondary skill",
+      "zh": "荆棘针刺上限+10。使用次要技能有30%的几率生成荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6865,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50016_3",
+      "en": "+15 thorny spines capacity. 40% chance to generate thorny spines when using secondary skill",
+      "zh": "荆棘针刺上限+15。使用次要技能有40%的几率生成荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6866,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50017_1|relictalent_briefdesc_50017_1|relictalent_intro_50017",
+      "en": "When total ammo for all types exceeds 60% of the capacity, randomly consume 1 ammo from the other weapon to increase total DMG of thorny spines by 250%",
+      "zh": "当所有种类弹药的备弹数量之和大于总上限的60%时，将随机消耗2发非主武器的弹药使荆棘针刺的最终伤害提高250%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6867,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50018_1",
+      "en": "20% chance to use secondary skill on the target when thorny spines hit. If secondary skill uses are above 60% of the capacity, chance increases to 60% and cost secondary skill uses",
+      "zh": "荆棘针刺命中时有20%的几率向目标使用1次次要技能。若次要技能使用次数大于上限的60%，则几率变为60%并消耗次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6868,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50019_1",
+      "en": "+4 Max HP, +4 Max Shield/Armor when generating thorny spines (up to 4 stacks per second)",
+      "zh": "生成荆棘针刺时，生命上限+4，护盾/护甲上限+4（每秒最多获得4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6869,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50019_2",
+      "en": "+7 Max HP, +7 Max Shield/Armor when generating thorny spines (up to 4 stacks per second)",
+      "zh": "生成荆棘针刺或受到伤害时，生命上限+7，护盾/护甲上限+7（每秒最多获得4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6870,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50019_3",
+      "en": "+10 Max HP, +10 Max Shield/Armor when generating thorny spines (up to 5 stacks per second). When taking DMG, generate 1 thorny spine to attack the assailant",
+      "zh": "生成荆棘针刺或受到伤害时，生命上限+10，护盾/护甲上限+10（每秒最多获得5层）。受到伤害时，会生成1枚荆棘针刺射向攻击者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6871,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50020_1",
+      "en": "For every 24 thorny spines generated, restore 6 uses of secondary skills and gain 1 temporary use of the primary skill",
+      "zh": "每生成24枚荆棘针刺，会回复6次次要技能使用次数，并获得1次临时的主要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6872,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50020_2",
+      "en": "For every 20 thorny spines generated, restore 6 uses of secondary skills and gain 1 temporary use of the primary skill",
+      "zh": "每生成20枚荆棘针刺，会回复6次次要技能使用次数，并获得1次临时的主要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6873,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50020_3",
+      "en": "For every 16 thorny spines generated, restore 6 uses of secondary skills and gain 1 temporary use of the primary skill. 5% chance to restore extra 10% of secondary skill uses when generating thorny spines",
+      "zh": "每生成16枚荆棘针刺，会回复6次次要技能使用次数，并获得1次临时的主要技能使用次数。生成荆棘针刺时有5%的几率额外回复10%的次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6874,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50021_1|relictalent_briefdesc_50021_1|relictalent_intro_50021",
+      "en": "Generate 1 thorny spine every 2 seconds, which can track targets automatically when aiming at them. Each thorny spine deals corrosion DMG equalled to total Max HP, with a 30% chance to cause Decay Effect. +(total Max Hp*0.6) base DMG for every arcane jade. Maximum storage of thorny spines is 10",
+      "zh": "每2秒生成1枚荆棘针刺，瞄准目标可发射追踪。每枚荆棘针刺造成等于自身生命总上限的腐蚀伤害，并有30%的几率造成腐化异常。每获得1个秘能玉，基础伤害+（生命总上限*0.6）。荆棘针刺上限为10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6875,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50001_1",
+      "en": "-20% cooldown, release 3 bolts of lightning",
+      "zh": "冷却时间减少20%，释放3道雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6876,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50001_2",
+      "en": "-40% cooldown, release 4 bolts of lightning",
+      "zh": "冷却时间减少40%，释放4道雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6877,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50001_3",
+      "en": "-60% cooldown, release 5 bolts of lightning. The Dash has no cooldown for 3s after releasing 20 bolts of lightning",
+      "zh": "冷却时间减少60%，释放5道雷电。累计释放20道雷电后，冲刺技能无冷却时间，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6878,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50005_1",
+      "en": "+30% DMG, link 1 enemy and conduct 30% DMG",
+      "zh": "伤害+30%，连结1名敌人传导40%伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6879,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50005_2",
+      "en": "+40% DMG, link 1 enemy and conduct 50% DMG",
+      "zh": "伤害+40%，连结1名敌人传导50%伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6880,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50005_3",
+      "en": "+50% DMG, link 2 enemies and conduct 60% DMG",
+      "zh": "伤害+50%，连结2名敌人传导60%伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6881,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50006_1",
+      "en": "40% of the excess DMG and 50% of the dealt lightning DMG",
+      "zh": "溢出伤害的40%和普通雷电造成的伤害的50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6882,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50008_1",
+      "en": "+50% final DMG. +50% additional final DMG when having all 3 types",
+      "zh": "最终伤害提高50%。同时拥有3种，则最终伤害再额外提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6883,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50008_2",
+      "en": "+80% final DMG. +80% additional final DMG when having all 3 types",
+      "zh": "最终伤害提高80%。同时拥有3种，则最终伤害再额外提高80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6884,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50008_3",
+      "en": "+120% final DMG. +120% additional final DMG when having all 3 types",
+      "zh": "最终伤害提高120%。同时拥有3种，则最终伤害再额外提高120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6885,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50009_1",
+      "en": "Flame: Fires 4 fireballs; Lightning: Fires 6 lightning bolts; Corrosion: Fires 2 Blade Wave",
+      "zh": "火焰：发射4颗火球；雷电：发射6枚雷弹；腐蚀：发射2道剑气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6886,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50009_2",
+      "en": "Flame: Fires 4 fireballs; Lightning: Fires 6 lightning bolts; Corrosion: Fires 2 Blade Wave. Special effects: +50% final DMG",
+      "zh": "火焰：发射4颗火球；雷电：发射6枚雷弹；腐蚀：发射2道剑气。特殊效果最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6887,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50009_3",
+      "en": "Fire: Cast 6 Tracking Fireballs; Lightning: Cast 9 Lightning Bolts; Corrosion: Cast 3 wide-range Blade Waves. Special effects: +100% final DMG",
+      "zh": "火焰：发射6颗追踪火球；雷电：发射9枚雷弹；腐蚀：发射3道大范围剑气。特殊效果最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6888,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50011_1",
+      "en": "-3s Cooldown. -0.1s additional Cooldown when triggering an elemental effect",
+      "zh": "冷却时间-3秒。造成元素异常时，冷却时间额外-0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6889,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50011_2",
+      "en": "-5s Cooldown. -0.2s additional Cooldown when triggering an elemental effect",
+      "zh": "冷却时间-5秒。造成元素异常时，冷却时间额外-0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6890,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50011_3",
+      "en": "-7s Cooldown. -0.3s additional Cooldown when triggering an elemental effect",
+      "zh": "冷却时间-7秒。造成元素异常时，冷却时间额外-0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6891,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50012_1",
+      "en": "+10% Elemental Damage, last 12 seconds, up to 30 stacks",
+      "zh": "元素伤害+10%，持续12秒，最多30层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6892,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50012_2",
+      "en": "+15% Elemental Damage, last 12 seconds, up to 30 stacks",
+      "zh": "元素伤害+15%，持续12秒，最多30层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6893,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50012_3",
+      "en": "+20% elemental DMG for 12s (up to 30 stacks). Randomly select the element type of Elemental Pulses from weapons 1&2",
+      "zh": "元素伤害+20%，持续12秒，最多30层。元素之环的元素类型随机从主副武器的元素类型中抽取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6894,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50013_1",
+      "en": "Combustion Effect: +10% Final damage ; Miasma Effect: +20% DMG trigger frequency; Manipulation Effect: +15% target DMG taken, +100% DMG dealt",
+      "zh": "爆炸异常：最终伤害提高10%；瘴气异常：伤害触发频率提高20%；傀儡异常：目标受到的伤害增加15%，造成的伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6895,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50013_2",
+      "en": "Combustion Effect: +20% Final damage ; Miasma Effect: +40% DMG trigger frequency; Manipulation Effect: +30% target DMG taken, +200% DMG dealt",
+      "zh": "爆炸异常：最终伤害提高20%；瘴气异常：伤害触发频率提高40%；傀儡异常：目标受到的伤害增加30%，造成的伤害提高200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6896,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50013_3",
+      "en": "Combustion Effect: +30% Final damage ; Miasma Effect: +60% DMG trigger frequency; Manipulation Effect: +45% target DMG taken, +350% DMG dealt",
+      "zh": "爆炸异常：最终伤害提高30%；瘴气异常：伤害触发频率提高60%；傀儡异常：目标受到的伤害增加45%，造成的伤害提高350%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6897,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50015_1",
+      "en": "-0.3s Generation Time. Buff lasts for 6s",
+      "zh": "生成时间-0.3秒。增益持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6898,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50015_2",
+      "en": "-0.5s Generation Time. Buff lasts for 8s",
+      "zh": "生成时间-0.5秒。增益持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6899,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50015_3",
+      "en": "-0.7s Generation Time. Buff lasts for 10s, +1s buff time for every 10 ammo consumed or 1 secondary skill used",
+      "zh": "生成时间-0.7秒。增益持续10秒，每消耗10发弹药或1次次要技能使用次数，持续时间回复1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6900,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50016_1",
+      "en": "+5 capacity. 20% Chance",
+      "zh": "上限+5。20%的几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6901,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50016_2",
+      "en": "+10 capacity. 30% Chance",
+      "zh": "上限+10。30%的几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6902,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50016_3",
+      "en": "+15 capacity. 40% Chance",
+      "zh": "上限+15。40%的几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6903,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50018_1",
+      "en": "20% chance. If secondary skill uses are above 60% of the capacity, chance increases to 60%",
+      "zh": "20%的几率。若次要技能使用次数大于上限的60%，则几率变为60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6904,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50019_1",
+      "en": "+4 Max Hp and + 4 Max Shield/Armor (up to 4 stacks per second)",
+      "zh": "生命上限+4，护盾/护甲上限+4（每秒最多获得4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6905,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50019_2",
+      "en": "Triggered as well when taking DMG. +7 Max HP, +7 Max Shield/Armor (up to 4 stacks per second)",
+      "zh": "受到伤害时也会触发。生命上限+7，护盾/护甲上限+7（每秒最多获得4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6906,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50019_3",
+      "en": "Triggered as well when taking DMG. +10 Max HP, +10 Max Shield/Armor (up to 5 stacks per second). When taking DMG, generate 1 thorny spine to attack the assailant",
+      "zh": "受到伤害时也会触发。生命上限+10，护盾/护甲上限+10（每秒最多获得5层）。受到伤害时，会生成1枚荆棘针刺射向攻击者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6907,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50020_1",
+      "en": "For every 24 thorny spines generated",
+      "zh": "每生成24枚荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6908,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50020_2",
+      "en": "For every 20 thorny spines generated",
+      "zh": "每生成20枚荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6909,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50020_3",
+      "en": "For every 16 thorny spines generated. 5% chance to restore extra 10% of secondary skill uses when generating thorny spines",
+      "zh": "每生成16枚荆棘针刺。生成荆棘针刺时有5%的几率额外回复10%的次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6910,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50001",
+      "en": "Decrease cooldown of Dash, release multiple bolts of lightning",
+      "zh": "冲刺的冷却时间减少，可释放多道雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6911,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50005",
+      "en": "Increases DMG dealt to enemies struck by Overcharge Thunder and can link nearby enemies, conducting a portion of the DMG for 3 seconds.",
+      "zh": "对被强力雷电命中的敌人造成的伤害增加，并能连结附近的敌人传导部分伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6912,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50006",
+      "en": "Part of the excess DMG and dealt lightning DMG will be stored in the Thunder Pool. Releasing Overcharge Thunder will consume stored DMG and deal an additional 50% true damage based on the total Thunder Pool amount",
+      "zh": "部分溢出伤害和普通雷电造成的伤害会被存储到雷池中。释放强力雷电时会额外消耗并附带雷池总量50%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6913,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50008",
+      "en": "Each basic elemental effect on an enemy increases the final DMG dealt by the Elemental Pulses",
+      "zh": "敌人每拥有1种基础元素异常状态，都会使元素之环对其造成的最终伤害提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6914,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50009",
+      "en": "Elemental Pulses of different elements have special effects, and the DMG from special effects is related to the main weapon's level",
+      "zh": "不同元素的元素之环拥有特殊效果，且特殊效果造成的伤害与主武器等级有关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6915,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50011",
+      "en": "Cooldown of Elemental Pulses is reduced. Triggering an elemental effect will further reduces the cooldown",
+      "zh": "元素之环的冷却时间减少。造成元素异常时将额外减少冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6916,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50012",
+      "en": "Each time Elemental Pulses deals DMG, it increases the corresponding elemental DMG",
+      "zh": "元素之环每造成一次伤害使自身对应元素伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6917,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50013",
+      "en": "Targets hit by Elemental Pulses receive enhanced Fusion Effect for 4 seconds",
+      "zh": "被元素之环命中的目标，受到的混合异常将获得额外加成，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6918,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50015",
+      "en": "Generation time of thorny spines is reduced. After using the primary skill, gain a continuous buff: double the effect of generation time reduction",
+      "zh": "荆棘针刺的生成时间减少。释放主要技能后，获得持续性增益：生成时间减少的效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6919,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50016",
+      "en": "Increase thorny spines capacity. Chance to generate thorny spines when using secondary skill",
+      "zh": "荆棘针刺上限增加。使用次要技能有几率生成荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6920,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50018",
+      "en": "Chance to use secondary skill once on the target when thorny spines hit. Chance increases and cost secondary skill uses if secondary skill uses are above 60% of the capacity",
+      "zh": "荆棘针刺命中时有几率向目标使用1次次要技能。若次要技能使用次数大于上限的60%，则几率增加并消耗次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6921,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50019",
+      "en": "Increase Max HP and Shield/Armor for 6s when generating thorn spines",
+      "zh": "生成荆棘针刺时，生命上限增加，护盾/护甲上限增加，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6922,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50020",
+      "en": "Restore 6 uses of secondary skills and gain 1 temporary use of the primary skill after generating a certain number of thorny spines.",
+      "zh": "生成一定数量的荆棘针刺，会回复6次次要技能使用次数，并获得1次临时的主要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6928,
+      "section": "NormalText",
+      "rawKey": "state_desc_1858_2",
+      "en": "+(n*2)% weapon DMG, +(n*10)% Skill DMG, -90% Cooldown",
+      "zh": "武器伤害+(n*2)%，技能伤害+(n*10)%，技能冷却-90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6929,
+      "section": "NormalText",
+      "rawKey": "state_desc_1862_2",
+      "en": "+(n*2)% weapon DMG, +(n*20)% Skill DMG, -90% Cooldown",
+      "zh": "武器伤害+(n*2)%，技能伤害+(n*20)%，技能冷却-90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6930,
+      "section": "NormalText",
+      "rawKey": "state_name_32993",
+      "en": "Elemental Affinity - Fire",
+      "zh": "元素亲和-火焰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6935,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3506",
+      "en": "After causing Unbalanced state, DMG resistance increased for 5s",
+      "zh": "造成失衡后，伤害抗性提高，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6936,
+      "section": "NormalText",
+      "rawKey": "state_name_33008",
+      "en": "Elemental Affinity - Corrosion",
+      "zh": "元素亲和-腐蚀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6937,
+      "section": "NormalText",
+      "rawKey": "state_name_33009",
+      "en": "Elemental Affinity - Lightning",
+      "zh": "元素亲和-雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6948,
+      "section": "NormalText",
+      "rawKey": "state_desc_32961_1",
+      "en": "DMG of Pistol can store uses",
+      "zh": "手枪伤害可存储次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6978,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50002_1",
+      "en": "+2% movement speed for each bolt of lightning released, last for 10s, up to 25 stacks. +1% skill DMG for every 1% extra movement speed",
+      "zh": "每释放1道雷电，移动速度+2%，持续10秒，最多25层。每有1%的移动速度加成，技能伤害+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6979,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50002_2",
+      "en": "+3% movement speed for each bolt of lightning released, last for 10s, up to 25 stacks. +1.5% skill DMG for every 1% extra movement speed",
+      "zh": "每释放1道雷电，移动速度+3%，持续10秒，最多25层。每有1%的移动速度加成，技能伤害+1.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6980,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50002_3",
+      "en": "+4% movement speed for each bolt of lightning released, last for 10s, up to 25 stacks. +2% skill DMG for every 1% extra movement speed",
+      "zh": "每释放1道雷电，移动速度+4%，持续10秒，最多25层。每有1%的移动速度加成，技能伤害+2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6981,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50003_1|relictalent_briefdesc_50003_1|relictalent_intro_50003",
+      "en": "Lightning's Imprisoning duration becomes 4 second, +80% DMG dealt to Imprisoning enemies",
+      "zh": "强力雷电的禁锢时间变为4秒。对被禁锢的敌人造成的伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6982,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50004_1",
+      "en": "-20m required movement distance for enhanced primary skill, return 50% after releasing enhanced primary skill",
+      "zh": "强化主要技能所需的移动距离-20米，释放强化主要技能后返还50%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6983,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50004_2",
+      "en": "-30m required movement distance for enhanced primary skill, return 70% after releasing enhanced primary skill",
+      "zh": "强化主要技能所需的移动距离-30米，释放强化主要技能后返还70%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6984,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50004_3",
+      "en": "-40m required movement distance for enhanced primary skill, return 90% after releasing enhanced primary skill",
+      "zh": "强化主要技能所需的移动距离-40米，释放强化主要技能后返还90%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6985,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50002_1",
+      "en": "+2% movement speed, +1% skill DMG.",
+      "zh": "移动速度+2%。技能伤害+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6986,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50002_2",
+      "en": "+3% movement speed, +1.5% skill DMG.",
+      "zh": "移动速度+3%。技能伤害+1.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6987,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50002_3",
+      "en": "+4% movement speed, +2% skill DMG.",
+      "zh": "移动速度+4%。技能伤害+2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6988,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50004_1",
+      "en": "-20m required movement distance, return 50% cooldown of primary skill",
+      "zh": "所需移动距离-20米，返还50%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6989,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50004_2",
+      "en": "-30m required movement distance, return 70% cooldown of primary skill",
+      "zh": "所需移动距离-30米，返还70%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6990,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50004_3",
+      "en": "-40m required movement distance, return 90% cooldown of primary skill",
+      "zh": "所需移动距离-40米，返还90%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6991,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50002",
+      "en": "Each bolt of lightning released increases movement speed for 10s, up to 25 stacks. Increase skill DMG for every 1% extra movement speed",
+      "zh": "每释放1道雷电，移动速度增加，持续10秒，最多25层。每有1%的移动速度加成，技能伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6992,
+      "section": "NormalText",
+      "rawKey": "relictalent_intro_50004",
+      "en": "Decrease movement distance required for enhanced primary skill. Return cooldown after releasing enhanced primary skill.",
+      "zh": "减少强化主要技能所需的移动距离，释放强化主要技能后返还冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6993,
+      "section": "NormalText",
+      "rawKey": "state_desc_1866_1|state_desc_1869_1",
+      "en": "+(n*0.75)% total Weapon DMG for every stack.",
+      "zh": "每有1层状态，武器最终伤害+(n*0.75)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6994,
+      "section": "NormalText",
+      "rawKey": "state_desc_33023_1|state_desc_33484_1|state_desc_39766_1",
+      "en": "Movement Speed +(n)%",
+      "zh": "移动速度+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6995,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50018_2",
+      "en": "30% chance to use secondary skill on the target when thorny spines hit. If secondary skill uses are above 60% of the capacity, chance increases to 80% and cost secondary skill uses",
+      "zh": "荆棘针刺命中时有30%的几率向目标使用1次次要技能。若次要技能使用次数大于上限的60%，则几率变为80%并消耗次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6996,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50018_3",
+      "en": "40% chance to use secondary skill on the target when thorny spines hit. If secondary skill uses are above 60% of the capacity, chance increases to 100% and cost secondary skill uses",
+      "zh": "荆棘针刺命中时有40%的几率向目标使用1次次要技能。若次要技能使用次数大于上限的60%，则几率变为100%并消耗次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6997,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50018_2",
+      "en": "30% chance. If secondary skill uses are above 60% of the capacity, chance increases to 80%",
+      "zh": "30%的几率。若次要技能使用次数大于上限的60%，则几率变为80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6998,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50018_3",
+      "en": "40% chance. If secondary skill uses are above 60% of the capacity, chance increases to 100%",
+      "zh": "40%的几率。若次要技能使用次数大于上限的60%，则几率变为100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6999,
+      "section": "NormalText",
+      "rawKey": "state_name_1871",
+      "en": "Pure Bomb",
+      "zh": "浓缩炸药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7003,
+      "section": "NormalText",
+      "rawKey": "state_desc_1867_1",
+      "en": "+(n*0.75)% weapon damage",
+      "zh": "武器最终伤害+(n*0.75)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7004,
+      "section": "NormalText",
+      "rawKey": "state_desc_33012_1",
+      "en": "Double the effect of generation time reduction on thorny spines",
+      "zh": "荆棘针刺生成时间减少的效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7005,
+      "section": "NormalText",
+      "rawKey": "state_desc_33014_1",
+      "en": "+(n*(lvl*3+1)) HP and Armor/Shield Capacity",
+      "zh": "生命和护盾/护甲上限+(n*(lvl*3+1))",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7014,
+      "section": "NormalText",
+      "rawKey": "state_desc_32993_1",
+      "en": "+((5+5*lvl)*n)% Fire DMG",
+      "zh": "火焰伤害+((5+5*lvl)*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7015,
+      "section": "NormalText",
+      "rawKey": "state_desc_33008_1",
+      "en": "+((5+5*lvl)*n)% Corrosion DMG",
+      "zh": "腐蚀伤害+((5+5*lvl)*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7016,
+      "section": "NormalText",
+      "rawKey": "state_desc_33009_1",
+      "en": "+((5+5*lvl)*n)% Lightning DMG",
+      "zh": "雷电伤害+((5+5*lvl)*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7017,
+      "section": "NormalText",
+      "rawKey": "state_desc_33015_1",
+      "en": "Restore secondary skill uses after generate ((28-4*lvl)-n)thorny spines",
+      "zh": "再生成((28-4*lvl)-n)个荆棘针刺后回复次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7018,
+      "section": "NormalText",
+      "rawKey": "state_desc_33032_1",
+      "en": "No CDs on Dash",
+      "zh": "冲刺技能无冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7022,
+      "section": "NormalText",
+      "rawKey": "state_desc_32523_1|state_desc_33045_1|state_desc_33127_1",
+      "en": "Stored (dam) DMG",
+      "zh": "累计储存了(dam)点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7023,
+      "section": "NormalText",
+      "rawKey": "state_desc_33024_1",
+      "en": "After releasing (20-n) bolts of lightning, no CD on Dash.",
+      "zh": "再释放(20-n)道雷电后，冲刺技能无冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7079,
+      "section": "NormalText",
+      "rawKey": "state_name_1868",
+      "en": "Multiboom",
+      "zh": "多重爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7080,
+      "section": "NormalText",
+      "rawKey": "state_desc_1868_1",
+      "en": "+1 explosion",
+      "zh": "爆炸次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7093,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50006_2",
+      "en": "50% of the excess DMG and 100% of the dealt lightning DMG will be stored in the Thunder Pool. Releasing Overcharge Thunder will consume stored DMG and deal an additional 50% true damage based on the total Thunder Pool amount",
+      "zh": "溢出伤害的50%和普通雷电造成的伤害的100%会被存储到雷池中。释放强力雷电时会额外消耗并附带雷池总量50%的真实伤害",
+      "wrapFont": true
+    }
+  ]
+}

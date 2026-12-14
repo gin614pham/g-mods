@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p04",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 1848,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1009",
+      "en": "Resupply [Cleave] to the maximum",
+      "zh": "补充【挥砍】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1850,
+      "section": "NormalText",
+      "rawKey": "model_desc_3004",
+      "en": "Keep your distance, use grenades or other aoe skill to kill them quickly. Watch out for the fire aoe damage after they explode.",
+      "zh": "保持距离，使用手雷或其它范围伤害技能快速消灭它们，并小心其爆炸后残留的范围火焰伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1851,
+      "section": "NormalText",
+      "rawKey": "model_desc_3282|model_desc_3299",
+      "en": "The Elite Corrupt Monk can constantly summon Latern Spirits, which are very dangerous if not killed quickly. They can also summon their own mirror images which will fire charged beams at the player. Be extra careful when a swarm of Exploding Lantern Spirits is coming.",
+      "zh": "虚妄僧会持续的召唤自身镜像与灯笼鬼。时刻记得清理灯笼鬼，并注意躲避虚妄僧与镜像发射的射线。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1852,
+      "section": "NormalText",
+      "rawKey": "monstergallerycls_name_4010|monstergallery_name_3282|monster_name_3001_32821|monster_name_3008_32821|monster_name_3001_32823|monster_name_3020_32821|monster_name_3020_32823",
+      "en": "Elite Corrupt Monk",
+      "zh": "精英虚妄僧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1853,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2301",
+      "en": "A normal paper umbrella, which had no hope of becoming a monster, once received the demonic aura from Yoruhime-Maru and was changed into a spirit that floated in the air.",
+      "zh": "本身无望成妖的纸伞，被夜姬丸赋予了妖气，变化成了在空中飘飞的精怪。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1854,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3282",
+      "en": "A Powerful Corrupt Monk who can even create its own mirror image with demonic aura.",
+      "zh": "修为强大的虚妄僧，甚至可以用妖气凝结出自身的镜像。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1859,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1048|roomchallenge_desc_3020_1048|roomchallenge_desc_3008_1048",
+      "en": "1048",
+      "zh": "1048",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1860,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1049|roomchallenge_desc_3020_1049|roomchallenge_desc_3008_1049",
+      "en": "1049",
+      "zh": "1049",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1861,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1048|roomchallenge_windesc_3020_1048|roomchallenge_windesc_3008_1048",
+      "en": "1048",
+      "zh": "1048",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1862,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1049|roomchallenge_windesc_3020_1049|roomchallenge_windesc_3008_1049",
+      "en": "1049",
+      "zh": "1049",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1863,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1048|roomchallenge_losedesc_3020_1048|roomchallenge_losedesc_3008_1048",
+      "en": "All enemies become Yaksha of the Seas!",
+      "zh": "敌人都变成巡海夜叉了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1864,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1049|roomchallenge_losedesc_3020_1049|roomchallenge_losedesc_3008_1049",
+      "en": "All enemies become Bandit Hermit!",
+      "zh": "敌人都变成马贼隐士了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1874,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1068",
+      "en": "Share",
+      "zh": "共享",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1875,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1050|roomchallenge_desc_3020_1050|roomchallenge_desc_3008_1050",
+      "en": "1050",
+      "zh": "1050",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1876,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1051|roomchallenge_desc_3020_1051|roomchallenge_desc_3008_1051",
+      "en": "1051",
+      "zh": "1051",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1877,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1052|roomchallenge_desc_3020_1052|roomchallenge_desc_3008_1052",
+      "en": "1052",
+      "zh": "1052",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1878,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1053|roomchallenge_desc_3020_1053|roomchallenge_desc_3008_1053",
+      "en": "1053",
+      "zh": "1053",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1879,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1054|roomchallenge_desc_3020_1054|roomchallenge_desc_3008_1054",
+      "en": "1054",
+      "zh": "1054",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1880,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1055|roomchallenge_desc_3020_1055|roomchallenge_desc_3008_1055",
+      "en": "1055",
+      "zh": "1055",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1881,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1056|roomchallenge_desc_3020_1056|roomchallenge_desc_3008_1056",
+      "en": "1056",
+      "zh": "1056",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1882,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1050|roomchallenge_windesc_3020_1050|roomchallenge_windesc_3008_1050",
+      "en": "1050",
+      "zh": "1050",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1883,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1051|roomchallenge_windesc_3020_1051|roomchallenge_windesc_3008_1051",
+      "en": "1051",
+      "zh": "1051",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1884,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1052|roomchallenge_windesc_3020_1052|roomchallenge_windesc_3008_1052",
+      "en": "1052",
+      "zh": "1052",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1885,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1053|roomchallenge_windesc_3020_1053|roomchallenge_windesc_3008_1053",
+      "en": "1053",
+      "zh": "1053",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1886,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1054|roomchallenge_windesc_3020_1054|roomchallenge_windesc_3008_1054",
+      "en": "1054",
+      "zh": "1054",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1887,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1055|roomchallenge_windesc_3020_1055|roomchallenge_windesc_3008_1055",
+      "en": "1055",
+      "zh": "1055",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1888,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1056|roomchallenge_windesc_3020_1056|roomchallenge_windesc_3008_1056",
+      "en": "1056",
+      "zh": "1056",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1889,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1050|roomchallenge_losedesc_3001_1080|roomchallenge_losedesc_3020_1050|roomchallenge_losedesc_3020_1080|roomchallenge_losedesc_3008_1050",
+      "en": "Decrease movement speed for a short time whenever your shield/armor breaks!",
+      "zh": "英雄被破盾或破甲后短暂减速！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1890,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1051|roomchallenge_losedesc_3020_1051|roomchallenge_losedesc_3008_1051",
+      "en": "Delay monster's death time when it is killed!",
+      "zh": "怪物被击杀时，延迟其死亡时间！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1891,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1052|roomchallenge_losedesc_3001_1079|roomchallenge_losedesc_3001_1124|roomchallenge_losedesc_3020_1052|roomchallenge_losedesc_3020_1079|roomchallenge_losedesc_3008_1052",
+      "en": "Monster will heal other monsters around based on lost HP",
+      "zh": "怪物会根据已损失生命值治疗周围的其他怪物！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1892,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1053|roomchallenge_losedesc_3001_1081|roomchallenge_losedesc_3020_1053|roomchallenge_losedesc_3020_1081|roomchallenge_losedesc_3008_1053",
+      "en": "#s(182|After monsters are injured, 60% of DMG taken to HP will be recovered over 4s|9033)",
+      "zh": "怪物受到伤害后，4秒内回复此伤害60%的生命值！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1893,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1054|roomchallenge_losedesc_3001_1082|roomchallenge_losedesc_3020_1054|roomchallenge_losedesc_3020_1082|roomchallenge_losedesc_3008_1054",
+      "en": "Monsters are shielded and are immune to damage and all other negative effects. Shields break 1s after being hit!",
+      "zh": "怪物首次受伤时，短时间内免疫伤害和控制！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1894,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1055|roomchallenge_losedesc_3001_1092|roomchallenge_losedesc_3020_1055|roomchallenge_losedesc_3020_1092|roomchallenge_losedesc_3008_1055",
+      "en": "Trigger slow-down effect once getting close to the monster",
+      "zh": "贴近怪物时触发减速效果！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1895,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1056|roomchallenge_losedesc_3001_1083|roomchallenge_losedesc_3001_1126|roomchallenge_losedesc_3020_1056|roomchallenge_losedesc_3020_1083|roomchallenge_losedesc_3008_1056",
+      "en": "Fewer monsters remains, stronger attributes they have",
+      "zh": "剩余怪物数量越少，怪物属性越强！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1911,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1042|clientsg_name_1044|clientsg_name_1058|clientsg_name_1059|clientsg_name_1069|clientsg_name_1077|clientsg_name_1087|clientsg_name_1097|coursewindows_name_2025|clientsg_name_1099|clientsg_name_1101|clientsg_name_1103|clientsg_name_1106|clientsg_name_1108|clientsg_name_1119|clientsg_name_1120|clientsg_name_1121|clientsg_name_1127|clientsg_name_1128|clientsg_name_1130|clientsg_name_1132|clientsg_name_1133|clientsg_name_1134|clientsg_name_1135|clientsg_name_1137",
+      "en": "Hint",
+      "zh": "提示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1912,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1053",
+      "en": "Host Migration",
+      "zh": "转让主机",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1913,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1053",
+      "en": "The host player [{0}] has left the room \\n The host is being transferred...",
+      "zh": "主机玩家[{0}]退出了房间\\n正在转让主机中...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1920,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1135|build_name_3001_1136|build_name_3001_1137|build_name_3008_1135|build_name_3008_1136|build_name_3008_1137",
+      "en": "Corrosion Spout",
+      "zh": "毒素喷口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1995,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1069",
+      "en": "Explore",
+      "zh": "探查",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1996,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6079",
+      "en": "Cancel teleportation",
+      "zh": "取消传送",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2024,
+      "section": "NormalText",
+      "rawKey": "model_desc_2341|model_desc_2342|model_desc_2343|model_desc_2347|model_desc_2348|model_desc_2349",
+      "en": "Keep moving and avoid Copper Mine from Dragon Qian.",
+      "zh": "保持移动，及时躲避钱龙抛出的铜币手雷！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2027,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1143|build_name_3001_1144|build_name_3001_1145|build_name_3001_1146|build_name_3001_1147|build_name_3001_1148|build_name_3001_1149|build_name_3001_1151|build_name_3008_1143|build_name_3008_1144|build_name_3008_1145|build_name_3008_1146|build_name_3008_1147|build_name_3008_1148|build_name_3008_1149|build_name_3008_1151",
+      "en": "Spike Trap",
+      "zh": "地刺陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2028,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1057|roomchallenge_desc_3020_1057|roomchallenge_desc_3008_1057",
+      "en": "1057",
+      "zh": "1057",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2029,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1057|roomchallenge_windesc_3020_1057|roomchallenge_windesc_3008_1057",
+      "en": "1057",
+      "zh": "1057",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2030,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1057|roomchallenge_losedesc_3001_1084|roomchallenge_losedesc_3020_1057|roomchallenge_losedesc_3020_1084|roomchallenge_losedesc_3008_1057",
+      "en": "Traps will be spawned beneath the hero once in a while",
+      "zh": "每隔一段时间会在英雄脚下生成陷阱！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2043,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1058|roomchallenge_desc_3001_1071|roomchallenge_desc_3001_1072|roomchallenge_desc_3020_1058|roomchallenge_desc_3020_1071|roomchallenge_desc_3020_1072|roomchallenge_desc_3008_1058|roomchallenge_desc_3008_1071|roomchallenge_desc_3008_1072",
+      "en": "Attack Dragon Qian to get rewards!",
+      "zh": "攻击钱龙获得奖励！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2044,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1058|roomchallenge_windesc_3001_1071|roomchallenge_windesc_3001_1072|roomchallenge_windesc_3020_1058|roomchallenge_windesc_3020_1071|roomchallenge_windesc_3020_1072|roomchallenge_windesc_3008_1058|roomchallenge_windesc_3008_1071|roomchallenge_windesc_3008_1072",
+      "en": "Attack Dragon Qian to get rewards!",
+      "zh": "攻击钱龙获得奖励！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2045,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1058|roomchallenge_losedesc_3001_1071|roomchallenge_losedesc_3001_1072|roomchallenge_losedesc_3020_1058|roomchallenge_losedesc_3020_1071|roomchallenge_losedesc_3020_1072|roomchallenge_losedesc_3008_1058|roomchallenge_losedesc_3008_1071|roomchallenge_losedesc_3008_1072",
+      "en": "Attack Dragon Qian to get rewards!",
+      "zh": "攻击钱龙获得奖励！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2046,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1059|roomchallenge_desc_3020_1059|roomchallenge_desc_3008_1059",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止敌人破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2047,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1059|roomchallenge_windesc_3020_1059|roomchallenge_windesc_3008_1059",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止敌人破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2048,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1059|roomchallenge_losedesc_3020_1059|roomchallenge_losedesc_3008_1059",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止敌人破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2049,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1060|roomchallenge_desc_3020_1060|roomchallenge_desc_3008_1060",
+      "en": "1060",
+      "zh": "1060",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2050,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1061|roomchallenge_desc_3020_1061|roomchallenge_desc_3008_1061",
+      "en": "1061",
+      "zh": "1061",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2051,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1060|roomchallenge_windesc_3020_1060|roomchallenge_windesc_3008_1060",
+      "en": "1060",
+      "zh": "1060",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2052,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1061|roomchallenge_windesc_3020_1061|roomchallenge_windesc_3008_1061",
+      "en": "1061",
+      "zh": "1061",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2053,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1060|roomchallenge_losedesc_3001_1061|roomchallenge_losedesc_3020_1060|roomchallenge_losedesc_3020_1061|roomchallenge_losedesc_3008_1060|roomchallenge_losedesc_3008_1061",
+      "en": "Elite Spearman appears!",
+      "zh": "精英右矛兵出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2054,
+      "section": "NormalText",
+      "rawKey": "model_desc_5532",
+      "en": "Clean up all monsters on the field in time to protect the seal",
+      "zh": "注意及时清理场上刷新的怪物，守护封印稳定",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2063,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3083",
+      "en": "The Elite Spearman, a heavily armored terracotta soldier with halberd on hand that has stronger combat effectiveness.",
+      "zh": "右矛兵中的精英，身披重甲手持斧戟的他们拥有更为强大的战斗力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2067,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1059",
+      "en": "The purchase has timed out, please repurchase",
+      "zh": "购买已超时，请重新购买解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2152,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1305",
+      "en": "Fatal Current",
+      "zh": "惊雷引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2153,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1305",
+      "en": "Activate the electric current hidden in Lei Luo's tattoos, granting +30% Movement Speed and +50% Skill DMG for {0}s. <br><br><color=#E0C480> During this period, each shot that hits an enemy will trigger [Fatal current] </color>, +100% DMG and summoning a [Thunderbolt] dealing {1} Lightning DMG, then the skill ends.",
+      "zh": "激活身上的雷纹以活化电流，使自身获得30%的移动速度加成和50%的技能伤害加成，持续{0}秒。<br><br><color=#E0C480>技能期间射击命中敌人时，施展【雷霆一击】</color>使本次伤害增加100%，并对该敌人召唤一道{1}点雷电伤害的【惊雷】，随后结束技能。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2162,
+      "section": "NormalText",
+      "rawKey": "throw_name_1412",
+      "en": "Chain Lightning",
+      "zh": "连环闪电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2163,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1412",
+      "en": "Launch a bolt of lightning, dealing {0} Lightning DMG. It will <color=#E0C480>bounce to another nearby enemy after hitting one, up to 2 times.</color>",
+      "zh": "向敌人发射一道闪电造成{0}点雷电伤害，闪电在命中敌人后会<color=#E0C480>弹射到附近的另一个敌人，最多弹射2次。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2164,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3284",
+      "en": "Rare individuals among Arrogant Lobsters, which can launch continuous attacks through their claws.",
+      "zh": "敖龙中的稀有个体，可以使用双螯发射连续的攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2165,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3909",
+      "en": "Made with the essence of the mountains as its core, this giant puppet possesses a peculiar ability to control earth and rocks.",
+      "zh": "以山石精蕴为核心制成的巨型傀儡，拥有统御山石的奇特能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2166,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1062|roomchallenge_desc_3020_1062|roomchallenge_desc_3008_1062",
+      "en": "Stone Monsters show up, don't shoot them!",
+      "zh": "小心射击，不要惊醒石化怪物！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2167,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1063|roomchallenge_desc_3020_1063|roomchallenge_desc_3008_1063",
+      "en": "1063",
+      "zh": "1063",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2168,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1064|roomchallenge_desc_3020_1064|roomchallenge_desc_3008_1064",
+      "en": "1064",
+      "zh": "1064",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2169,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1062|roomchallenge_windesc_3020_1062|roomchallenge_windesc_3008_1062",
+      "en": "Stone Monsters show up, don't shoot them!",
+      "zh": "小心射击，不要惊醒石化怪物！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2170,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1063|roomchallenge_windesc_3020_1063|roomchallenge_windesc_3008_1063",
+      "en": "1063",
+      "zh": "1063",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2171,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1064|roomchallenge_windesc_3020_1064|roomchallenge_windesc_3008_1064",
+      "en": "1064",
+      "zh": "1064",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2172,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1062|roomchallenge_losedesc_3020_1062|roomchallenge_losedesc_3008_1062",
+      "en": "Stone Monsters show up, don't shoot them!",
+      "zh": "小心射击，不要惊醒石化怪物！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2173,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1063|roomchallenge_losedesc_3001_1064|roomchallenge_losedesc_3020_1063|roomchallenge_losedesc_3020_1064|roomchallenge_losedesc_3008_1063|roomchallenge_losedesc_3008_1064",
+      "en": "Elite Lobster appears!",
+      "zh": "精英敖龙出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2174,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2014|coursewindows_name_2016|coursewindows_name_2021",
+      "en": "New Random BOSS Unlocked",
+      "zh": "随机首领解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2175,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2014",
+      "en": "As you explore further, Golem awakens! You may encounter Golem at the Eternal Palace.",
+      "zh": "随着冒险的深入，你将有机会在长生殿中遭遇新首领-连城",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2179,
+      "section": "NormalText",
+      "rawKey": "model_desc_3142",
+      "en": "The Elite Hermit is capable of throwing out landmines which detonate a few seconds after being triggered. The Desert Coyotes that they summon will also drop a landmine upon killed. Its weapon can be fired several times in quick succession, so do not drop your guard after a shot.",
+      "zh": "注意观察，小心来自精英马贼隐士的偷袭和他扔出的地雷。优先击败他召唤的土狼可以获得更多的周旋空间。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2202,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1163|build_name_3008_1163|roomchallenge_name_3001_1057|roomchallenge_name_3001_1084|roomchallenge_name_3020_1057|roomchallenge_name_3020_1084|roomchallenge_name_3008_1057|roomchallenge_name_3001_1142",
+      "en": "Quicksand Trap",
+      "zh": "流沙陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2203,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1065|roomchallenge_desc_3020_1065|roomchallenge_desc_3008_1065",
+      "en": "1065",
+      "zh": "1065",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2204,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1066|roomchallenge_desc_3020_1066|roomchallenge_desc_3008_1066",
+      "en": "1066",
+      "zh": "1066",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2205,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1065|roomchallenge_windesc_3020_1065|roomchallenge_windesc_3008_1065",
+      "en": "1065",
+      "zh": "1065",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2206,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1066|roomchallenge_windesc_3020_1066|roomchallenge_windesc_3008_1066",
+      "en": "1066",
+      "zh": "1066",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2207,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1065|roomchallenge_losedesc_3001_1066|roomchallenge_losedesc_3020_1065|roomchallenge_losedesc_3020_1066|roomchallenge_losedesc_3008_1065|roomchallenge_losedesc_3008_1066",
+      "en": "Elite Hermit appears!",
+      "zh": "精英马贼隐士出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2208,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3142",
+      "en": "A leader among bandits that likes to summon coyotes to attack passing caravans.",
+      "zh": "马贼中的小头目，喜欢召令土狼冲袭过往的商队。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2212,
+      "section": "NormalText",
+      "rawKey": "frame_name_1001|frame_desc_1001",
+      "en": "Default Frame",
+      "zh": "默认边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2213,
+      "section": "NormalText",
+      "rawKey": "frame_name_1002",
+      "en": "Million Treasure",
+      "zh": "百万宝贝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2214,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1002",
+      "en": "Exclusive frame for celebrating 1 million copies sold",
+      "zh": "庆祝销量破100万份专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2219,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1010",
+      "en": "A mysterious bun filled with an unknown filling. Recovers 100% HP.",
+      "zh": "神奇的包子，不知道里面是什么，但可以恢复100%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2341,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1061",
+      "en": "Confirm to start Daily Challenge?\\n<size=19><color=red>（Starting Daily Challenge will lose current saved progress）</color></size>",
+      "zh": "确认要开启每日试炼？\\n<size=19><color=red>（开启每日试炼将失去已保存的主线进度）</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2371,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3917",
+      "en": "Its wings are made of wind - with them, it can fly. According to ancient tales, the Wind God could carry sand across the desert with gusts of wind. Usually, people could only see the tornadoes and sandstorms rather than the true face of the Wind God so they believe the stories to be nonsense.",
+      "zh": "秉风为翼，插翅而飞。相传风神敕令风云，卷携黄沙，肆虐大漠之中，但常人只见龙吸尘卷，狂风沙暴，未能得见其踪，故隐其说，以为无稽。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2395,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1011",
+      "en": "Thunder Orb Resupply",
+      "zh": "雷珠补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2396,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1011",
+      "en": "Resupply [Chain Lightning] to the maximum",
+      "zh": "补充【连环闪电】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2400,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2015",
+      "en": "As you explore further, you will find other places in Anxi Dessert. Meanwhile, Wind God becomes alert! You may meet Wind God at the Quicksand Pool.",
+      "zh": "随着冒险的深入，你会遇到安西大漠的其他场景，并有机会在流沙泊中遭遇新首领-风神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2405,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3281",
+      "en": "Kappa, who has cultivated their power for many years, can now not only summon more magical balls, but also teleport.",
+      "zh": "经年修行的河童，拥有了深厚的修为，不止可以凝聚更多的法球，还获得了闪烁移动的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2407,
+      "section": "NormalText",
+      "rawKey": "model_desc_4241|model_desc_4242|model_desc_4250",
+      "en": "Homing tornadoes can be destroyed by leading them into sand vortexes. The locations of these traps are marked on the minimap. When Wind God becomes invincible, leading it into sand vortexes can disrupt the sandstorm it created. Avoid vortex or you will be trapped and take constant DMG.",
+      "zh": "注意躲避地面出现的气旋，陷入其中时可以使用冲刺脱离。 被龙卷追击时，可以使用气旋快速消弭龙卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2408,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6080",
+      "en": "Use {0} to escape!",
+      "zh": "使用{0}挣脱！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2409,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1067|roomchallenge_desc_3020_1067|roomchallenge_desc_3008_1067",
+      "en": "1067",
+      "zh": "1067",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2410,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1068|roomchallenge_desc_3020_1068|roomchallenge_desc_3008_1068",
+      "en": "1068",
+      "zh": "1068",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2411,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1067|roomchallenge_windesc_3020_1067|roomchallenge_windesc_3008_1067",
+      "en": "1067",
+      "zh": "1067",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2412,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1068|roomchallenge_windesc_3020_1068|roomchallenge_windesc_3008_1068",
+      "en": "1068",
+      "zh": "1068",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2413,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1067|roomchallenge_losedesc_3001_1068|roomchallenge_losedesc_3020_1067|roomchallenge_losedesc_3020_1068|roomchallenge_losedesc_3008_1067|roomchallenge_losedesc_3008_1068",
+      "en": "Elite Kappa appears!",
+      "zh": "精英河童出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 2414,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1070",
+      "en": "Hold {0} to rotate",
+      "zh": "按住{0}转动模型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2419,
+      "section": "NormalText",
+      "rawKey": "clientstate_desc_1004",
+      "en": "Effect is triggered when 5 consecutive shots hit the target",
+      "zh": "5连发全部命中敌人后触发效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2425,
+      "section": "NormalText",
+      "rawKey": "model_desc_4238",
+      "en": "Pay attention to the quicksand under your feet, you can dash through the quicksand if necessary",
+      "zh": "注意躲避脚下的流沙，必要时可以使用冲刺技能穿过流沙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2578,
+      "section": "NormalText",
+      "rawKey": "playtheme_name_2200_1001",
+      "en": "Headhunter",
+      "zh": "猎头人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2629,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1063",
+      "en": "Do you want to return the lobby?\\n<size=18><color=#17a002>(Game progress has been saved at Scene {0}-Entrance)</color></size>",
+      "zh": "你确定要返回大厅吗？\\n<size=18><color=#17a002>(游戏进度已于{0}保存)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2692,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1312",
+      "en": "Swords Out",
+      "zh": "出鞘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2693,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1312",
+      "en": "Unsheathe multiple flying swords, each dealing {0} DMG. <color=#E0C480> The number of flying swords is determined by the stacks of \"Blade Heart\". </color> Each stack can summon 3 flying swords. For every 15 ammo consumed, gain 1 stack of \"Blade Heart\" (up to 6 stacks).",
+      "zh": "向前方发出多把飞剑，每把飞剑造成{0}点普通伤害。<color=#E0C480>飞剑的数量由“剑心”层数决定，</color>每层“剑心”会发射3把飞剑。每消耗15发弹药，可获得1层“剑心”（最高6层）。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2694,
+      "section": "NormalText",
+      "rawKey": "throw_name_1419",
+      "en": "Fatal Bloom",
+      "zh": "飞花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2695,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1419",
+      "en": "Summon blooms ahead, deal {0} normal DMG to enemies within 6 meters, and mark to affected enemies for 6s.<color=#E0C480> For every 12 hits on marked enemies, trigger an additional Fatal Bloom DMG.</color>",
+      "zh": "在前方召唤花瓣，命中时对其6米范围内的敌人造成{0}点普通伤害，并标记其中的敌人6秒。<color=#E0C480>每对被标记的敌人造成12次伤害，会额外触发一次飞花的伤害。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2874,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1064|clientsg_name_1122",
+      "en": "Talent Update",
+      "zh": "天赋更新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2875,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1064",
+      "en": "Talent system has been updated to version 2.0. All soul essence has been returned, please reallocate your talents. \\n<size=19><color=#5BF200>(unused soul essence will be retained, you can allocate them in the \"Talent\" page)</color></size>",
+      "zh": "天赋系统升级至2.0版本，已返还所有精魄，请重新分配天赋。\\n<size=19><color=#5BF200>（未消耗的精魄将予以保留，并可在天赋界面进行升级）</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2886,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1071",
+      "en": "Recycle (Hold)",
+      "zh": "回收（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2887,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1065",
+      "en": "Please confirm your Talent selection",
+      "zh": "是否确认天赋选择？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2904,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1072",
+      "en": "Visit Spiritual Remnant",
+      "zh": "访问灵佑使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2905,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1073",
+      "en": "Visit Phantom Peddler",
+      "zh": "访问奇货商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2912,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1066",
+      "en": "Unlock Hero",
+      "zh": "英雄解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2913,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1066",
+      "en": "Requires <sprite name=icon_cash><color=#5BF200>{0}</color> to unlock, proceed?",
+      "zh": "即将消耗<sprite name=icon_cash><color=#5BF200>{0}</color>解锁，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2963,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3918",
+      "en": "It is said that there was a fabled mountain in the distant sea, which is called the residence of the immortals. Once, there was a mythical snake that caused chaos in the sea. The immortals appeared and sealed it under the ocean's watery abyss. The sea waves began to calm down, and there was no trouble for thousands of years.",
+      "zh": "世说，远海有仙山存，谓神人之所居。时有异蛇弄海，而神人出，镇之于深渊之下；于时，海波始平，千年无患。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2981,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1012",
+      "en": "Peach Blossom Supply",
+      "zh": "桃花补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2982,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1012",
+      "en": "Resupply [Fatal Bloom] to the maximum",
+      "zh": "补充【飞花】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2984,
+      "section": "NormalText",
+      "rawKey": "frame_name_1003",
+      "en": "Pioneer",
+      "zh": "开荒勇士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2985,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1003",
+      "en": "Early Access 1st anniversary avatar frame",
+      "zh": "抢先体验发售一周年专属边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2988,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1013|enhance_name_13801",
+      "en": "Fierce",
+      "zh": "猛攻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2989,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1014|enhance_name_13802",
+      "en": "Expanded",
+      "zh": "扩容",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2990,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1015|enhance_name_13803",
+      "en": "Nimble",
+      "zh": "灵巧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2991,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1016|enhance_name_13804",
+      "en": "Agile",
+      "zh": "神速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2992,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1017|enhance_name_13805|advancedmanual_name_1009|wandcomp_name_1003|state_name_33762|s6diceability_name_51301|s8gemitem_name_2015|s8ability_name_51715",
+      "en": "Critical Hit",
+      "zh": "暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2993,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1018|enhance_name_13806",
+      "en": "Multiple",
+      "zh": "多重",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2994,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1019|enhance_name_13807",
+      "en": "Lucky",
+      "zh": "幸运",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2995,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1013",
+      "en": "Enhance weapon base DMG",
+      "zh": "增加武器的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2996,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1014",
+      "en": "Increase magazine capacity",
+      "zh": "增加武器的弹夹容量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2997,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1015",
+      "en": "Reduce reload time",
+      "zh": "减少武器的换弹时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2998,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1016",
+      "en": "Increase RoF",
+      "zh": "增加武器的射击速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2999,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1018",
+      "en": "Increase projectiles",
+      "zh": "增加武器的弹道数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3000,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1019",
+      "en": "Increase Lucky Shot Chance",
+      "zh": "增加武器的幸运一击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3001,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1017",
+      "en": "Complete normal difficulty to unlock",
+      "zh": "通关普通难度解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3002,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1018",
+      "en": "Complete elite difficulty to unlock",
+      "zh": "通关精英难度解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3003,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1019|c_syschat_name_1026",
+      "en": "Complete nightmare difficulty to unlock",
+      "zh": "通关噩梦难度解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3004,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1019",
+      "en": "•Obtain spiritual blessings that enhance abilities\\n•Enhanced occult scrolls and weapons appear\\n•More Selectable Game Contents\\n•Greatly increased drop rate of soul essence",
+      "zh": "•获取提升能力的灵佑\\n•出现强化秘卷和武器\\n•更多可选游戏内容\\n•大幅提升精魄掉落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3005,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2016",
+      "en": "As you explore further, Abyssal Serpent appears! You may encounter Abyssal Serpent at Dinghai Bay.",
+      "zh": "随着冒险的深入，你将有机会在定海湾中遭遇新首领-虬蛇",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3193,
+      "section": "NormalText",
+      "rawKey": "model_desc_3920|model_desc_3921|model_desc_4249|model_desc_4265|model_desc_3922",
+      "en": "Its body is heavily protected, only eyes and golden scales are vulnerable. Its attacks may come from different directions, so keep an eye on where it moves. The wave attack cannot be dodged, only by jumping over.",
+      "zh": "注意躲避虬蛇的连续技能，打击虬蛇攻击后暴露的金色鳞片更容易对其造成有效伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3226,
+      "section": "NormalText",
+      "rawKey": "model_desc_2128|model_desc_5622",
+      "en": "Avoid their jump-slash attack promptly. Aiming at the weakness on their chest is effective against it. Weapons with lightning element is your go-to choice to break their Shield.",
+      "zh": "注意及时躲避跳砍攻击，攻击胸部弱点能够给予有效伤害。使用雷电伤害的武器更容易击碎它的护盾。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3227,
+      "section": "NormalText",
+      "rawKey": "model_desc_2164|model_desc_2165|model_desc_5629",
+      "en": "Notice their line of sight and move away or stay in a cover. DO NOT attempt to involve in a head-to-head fight against them. Target their weakness between their attack interval. Corrosion skills and weapons are their bane.",
+      "zh": "留意狙击预警线，及时移动或寻找掩体。不要尝试跟它们正面交火，在其攻击间隔瞄准弱点消灭它们。 腐蚀伤害的技能和武器能更快地消灭它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3243,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1075",
+      "en": "Ping",
+      "zh": "标记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3244,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1076|emoticon_name_1023",
+      "en": "Thanks",
+      "zh": "感谢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3245,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1077|emoticon_name_1002|emoticon_name_1005|emoticon_name_1008|emoticon_name_1011|emoticon_name_1014|emoticon_name_1017|emoticon_name_1031|emoticon_name_1034|emoticon_name_1037|emoticon_name_1041|emoticon_name_1050|emoticon_name_1054|emoticon_name_1066|emoticon_name_1069|emoticon_name_1089|emoticon_name_1086",
+      "en": "Help",
+      "zh": "求助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3246,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1078",
+      "en": "Encouragement",
+      "zh": "鼓励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3271,
+      "section": "NormalText",
+      "rawKey": "model_desc_3924|model_desc_3926",
+      "en": "As the battle heats up and players are injured, the Pole Monarch will constantly gain might from the spiritual aura until it goes berserk. However, you can stop it from obtaining the aura by smashing aura jars. When the Pole Monarch tries to forcibly break the spiritual jade, it's time to concentrate all your firepower to defeat it once and for all.",
+      "zh": "通过命中玩家以及时间的推移，极地妖王会不断获得灵气直至狂暴状态。击碎灵气装置能够阻止妖王汲取灵气，在妖王企图强行击碎灵玉时集中火力将其击败。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3327,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1206201|levelconfig_name_1402101|levelconfig_name_1402102|levelconfig_name_1402103|levelconfig_name_1402104|levelconfig_name_1402105|levelconfig_name_7402104|levelconfig_name_7402103|levelconfig_name_1402106|levelconfig_name_7402102|levelconfig_name_7402101|levelconfig_name_7402105|levelconfig_name_7402106|levelconfig_name_1402107|levelconfig_name_1402108|levelconfig_name_7402107|levelconfig_name_7402108",
+      "en": "Hyperborean Jokul - Stage 2",
+      "zh": "终北雪山-第二关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3329,
+      "section": "NormalText",
+      "rawKey": "careerpf_name_1323",
+      "en": "Tidal Aspis",
+      "zh": "潮汐之盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3330,
+      "section": "NormalText",
+      "rawKey": "careerpf_desc_1314",
+      "en": "Summon a Tidal Aspis to block all attacks from frontal enemies for 5 seconds. When you re-cast this skill or when this skill expires, the Aspis will be retracted, dealing AoE DMG to enemies in front. When holding the Aspis, shooting becomes Striking Punch, and [Dash] is enhanced to [Fierce Charge], which doubles movement distance and knocks back enemies on his way, dealing {0} normal DMG in the end.",
+      "zh": "召唤水盾，格挡所有来自前方敌人的攻击，持续5秒，期间再次使用可结束技能并攻击前方敌人。举盾时，开火键可使用冲拳，且【冲刺】强化为【猛撞】，移动距离翻倍，并能击退敌人和造成{0}点普通伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3334,
+      "section": "NormalText",
+      "rawKey": "throw_name_1420|throw_name_1427",
+      "en": "Striking Punch",
+      "zh": "冲拳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3335,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1420",
+      "en": "Punch ahead with your powerful fist and cause {0} normal DMG to a small area in front. For every 1 meter of movement, +1 stack of \"Fist Sensation\" for 2s. Each stack of \"Fist Sensation\" increases Striking Punch DMG by 5%.",
+      "zh": "挥动左拳对前方小范围内的敌人造成{0}点普通伤害。每移动1米可获得1层“拳意”，持续2秒，每层“拳意”会使下次冲拳的伤害增加5%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3431,
+      "section": "NormalText",
+      "rawKey": "enhance_name_13808|wordtips_name_1020|commonnotify_desc_9616|s6dicepresettemplate_name_1005|commonnotify_desc_1356|commontag_name_1008|commontag_desc_1008",
+      "en": "Elemental",
+      "zh": "元素",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3432,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1020",
+      "en": "Increases the weapon's elemental effect chance.",
+      "zh": "增加武器的元素异常触发几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3440,
+      "section": "NormalText",
+      "rawKey": "model_desc_2401|model_desc_3401",
+      "en": "Pay attention to avoid the barrages from it and destroy it ASAP to prevent other enemies from being healed continuously.",
+      "zh": "注意躲避它的炮击轰炸，尽快将其击毁以避免其他敌人获得持续性的治疗效果。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3448,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1079",
+      "en": "Enhanced",
+      "zh": "强化描述",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3449,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1080",
+      "en": "Unenhanced",
+      "zh": "未强化描述",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3461,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1201219|levelconfig_name_1401201|levelconfig_name_1401202|levelconfig_name_1401203|levelconfig_name_1401204|levelconfig_name_1401205|levelconfig_name_7401201|levelconfig_name_7401202|levelconfig_name_7401203|levelconfig_name_7401204|levelconfig_name_1401206|levelconfig_name_7401205|levelconfig_name_1401207|levelconfig_name_1401209|levelconfig_name_1401210|levelconfig_name_1401208|levelconfig_name_1401211|levelconfig_name_1401212|levelconfig_name_1401214|levelconfig_name_1401213",
+      "en": "Snowy Fairyland",
+      "zh": "雪山秘境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3466,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1401101|levelconfig_name_1401102|levelconfig_name_1401103|levelconfig_name_1401104|levelconfig_name_1401105|levelconfig_name_7401101|levelconfig_name_7401102|levelconfig_name_7401103|levelconfig_name_7401105|levelconfig_name_7401104|levelconfig_name_1401106|levelconfig_name_1401107|levelconfig_name_7401106|levelconfig_name_7401107",
+      "en": "Hyperborean Jokul - Stage 1",
+      "zh": "终北雪山-第一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3475,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1073|roomchallenge_desc_3020_1073",
+      "en": "1073",
+      "zh": "1073",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3476,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1074|roomchallenge_desc_3020_1074",
+      "en": "1074",
+      "zh": "1074",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3477,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1075|roomchallenge_desc_3020_1075",
+      "en": "1075",
+      "zh": "1075",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3478,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1073|roomchallenge_windesc_3020_1073",
+      "en": "1073",
+      "zh": "1073",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3479,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1074|roomchallenge_windesc_3020_1074",
+      "en": "1074",
+      "zh": "1074",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3480,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1075|roomchallenge_windesc_3020_1075",
+      "en": "1075",
+      "zh": "1075",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3481,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1073|roomchallenge_losedesc_3020_1073",
+      "en": "All enemies transform into Horsehead or Horned Beetle upon being defeated.",
+      "zh": "敌人被击败后化身马头锐士或独角金龟!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3482,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1074|roomchallenge_losedesc_3001_1122|roomchallenge_losedesc_3020_1074",
+      "en": "All enemies transform into Dark-faced Bandit or Desert Boar upon being defeated.",
+      "zh": "敌人被击败后化身黑面流寇或大漠幼豚!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3483,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1075|roomchallenge_losedesc_3001_1123|roomchallenge_losedesc_3020_1075",
+      "en": "All enemies transform into White Shark or Exploding Lantern Spirit upon being defeated.",
+      "zh": "敌人被击败后化身白鲛或自爆灯笼鬼!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3543,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1400001|levelconfig_name_1400011",
+      "en": "Hyperborean Jokul - Entrance",
+      "zh": "终北雪山-入口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3544,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1403001|levelconfig_name_1403002",
+      "en": "Jade Summit - Final Stage",
+      "zh": "终北雪山-碎玉台",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3545,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1076|roomchallenge_desc_3020_1076",
+      "en": "Weapons won't trigger $text in this area. The limited effect will be changed upon reloading.",
+      "zh": "当前区域武器无法触发$text，换弹后切换随机元素异常类型!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3546,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1077|roomchallenge_desc_3020_1077",
+      "en": "1077",
+      "zh": "1077",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3547,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1076|roomchallenge_windesc_3001_1106|roomchallenge_windesc_3020_1076|roomchallenge_windesc_3020_1106",
+      "en": "Challenge Success!",
+      "zh": "挑战成功!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3548,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1077|roomchallenge_windesc_3020_1077",
+      "en": "1077",
+      "zh": "1077",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3549,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1076|roomchallenge_losedesc_3001_1106|roomchallenge_losedesc_3020_1076|roomchallenge_losedesc_3020_1106",
+      "en": "Challenge Failed!",
+      "zh": "挑战失败!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3550,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1077|roomchallenge_losedesc_3020_1077",
+      "en": "Enemy attacks always inflict Elemental Effects. Remove all effects and be immune to them for 1s upon dashing, killing, and using the primary skill.",
+      "zh": "怪物的攻击必定触发元素异常！使用冲刺/主要技能或击败敌人后可解除元素异常，并免疫元素异常，持续1秒!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3551,
+      "section": "NormalText",
+      "rawKey": "model_desc_3164|model_desc_3165",
+      "en": "After destroying the mirror images, they can conjure new ones instantly. Do not act rashly. Pay attention to their skill and aim at the most unique of them, and dodge their AoE attack.",
+      "zh": "破坏镜像后，猎手会立即制造新的镜像。不要轻举妄动，耐心观察他的技能，集火消灭最独特的那个，并注意躲避范围攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3556,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1021|clientsg_name_1067|c_syschat_name_1022|c_syschat_name_1028",
+      "en": "Matchmaking restricted!",
+      "zh": "匹配受限！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3557,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1021",
+      "en": "You have been temporarily suspended from matchmaking for cheating. \\nTime remaining: {0}.",
+      "zh": "由于系统检测到你的作弊行为，你的匹配功能已受到限制。\\n恢复正常还需：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3564,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2013",
+      "en": "Matchmaking available!",
+      "zh": "匹配开放！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3565,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1067",
+      "en": "You have been temporarily suspended from matchmaking for cheating. Ban will be lifted on {0}.",
+      "zh": "由于系统检测到你的作弊行为，在{0}前，你的匹配功能将会受到限制。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3566,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1022",
+      "en": "Matchmaking restricted due to banned teammate(s) in your squad.",
+      "zh": "由于存在匹配功能受限的队友，本次匹配将会受到限制！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3567,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1421|throw_desc_1428",
+      "en": "Punch ahead with your powerful fist and cause {0} normal DMG to a small area in front. For every 1 meter of movement, +1 stack of \"Fist Sensation\" for 2s. Each stack of \"Fist Sensation\" increases Striking Punch DMG by 5%.",
+      "zh": "挥动左拳痛击前方，对前方小范围内敌人造成{0}点普通伤害。每移动1米可获得1层“拳意”，持续2秒，每层“拳意”使下次冲拳伤害增加5%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3569,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1001",
+      "en": "Kill [Horned Beetle] 50 times.",
+      "zh": "击败【魔化 独角金龟】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3570,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1002|unlock_unlockdesc_1069",
+      "en": "Kill [Desert Boar] 50 times.",
+      "zh": "击败【大漠幼豚】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3571,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1003",
+      "en": "Kill [Desert Coyote] 20 times.",
+      "zh": "击败【大漠土狼】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3572,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1004",
+      "en": "Kill [Grenadier] 10 times.",
+      "zh": "击败【魔化 投雷散兵】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3573,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1005",
+      "en": "Kill [Flame Grenadier] 5 times.",
+      "zh": "击败【魔化 火雷散兵】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3574,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1006",
+      "en": "Kill [Elite Coyote] 1 time.",
+      "zh": "击败【精英土狼】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3575,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1007",
+      "en": "Kill [Foot Soldier] 50 times",
+      "zh": "击败【魔化 徒甲兵】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3576,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1008",
+      "en": "Kill [Lightning Grenadier] 50 times with Elemental DMG.",
+      "zh": "使用元素伤害击败【魔化 电雷散兵】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3577,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1009",
+      "en": "Kill [Spearman] 50 times with a Crit.",
+      "zh": "暴击击败【魔化 右矛兵】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3578,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1010",
+      "en": "Kill [Lightning Swordsman] 50 times with Non-explosion DMG.",
+      "zh": "使用非爆炸类伤害击败【流寇电刀手】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3579,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1012",
+      "en": "Kill [Shielded Crossbowman] 30 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【魔化 徒盾弩兵】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3580,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1013",
+      "en": "Kill [Spearman] 30 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【魔化 右矛兵】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3581,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1014|unlock_unlockdesc_1042|unlock_unlockdesc_1223",
+      "en": "Kill [Spearman] 20 times in Longling Tomb-Stage 2.",
+      "zh": "在龙陵墓穴第二关击败【魔化 右矛兵】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3582,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1015",
+      "en": "Kill [Heavy Crossbowman] 50 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【魔化 重弩锐士】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3583,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1016",
+      "en": "Kill [Horsehead] 50 times.",
+      "zh": "击败【魔化 马头锐士】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3584,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1017",
+      "en": "Kill [Longbowman] 50 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【魔化 长弩锐士】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3585,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1018",
+      "en": "Kill [Bandit Hermit] 50 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【马贼隐士】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3586,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1019",
+      "en": "Kill [Bandit Tactician] 20 times with a Crit.",
+      "zh": "暴击击败【马贼军师】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3587,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1020",
+      "en": "Kill [Spear-Thrower] 100 times.",
+      "zh": "击败【魔化 投戟兵】100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3588,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1021",
+      "en": "Kill [LU WU] 1 time on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【陆吾】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3589,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1022",
+      "en": "Kill [ICHTHYOSAURUS OFFSPRING] 1 time on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【鱼龙后裔】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3590,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1023",
+      "en": "Kill [LU WU] 2 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【陆吾】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3591,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1024",
+      "en": "Kill [ICHTHYOSAURUS OFFSPRING] 2 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【鱼龙后裔】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3592,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1025",
+      "en": "Kill [LU WU] 3 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【陆吾】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3593,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1026",
+      "en": "Kill [ICHTHYOSAURUS OFFSPRING] 3 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【鱼龙后裔】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3594,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1027",
+      "en": "Kill [YORUHIME-MARU] 1 time on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【夜姬丸】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3595,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1028",
+      "en": "Kill [Catfish Warrior] 50 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【鲶人武士】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3596,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1029",
+      "en": "Kill [Corrupt Monk] afflicted with Burning 30 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败处于燃烧状态【虚妄僧】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3597,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1030",
+      "en": "Kill [Catfish Man] afflicted with Shock 30 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败处于电击状态【奔波儿灞】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3598,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1031",
+      "en": "Kill [Octopus] afflicted with Decay 30 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败处于腐化状态【八腕目】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3599,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1032",
+      "en": "Kill [YORUHIME-MARU] 2 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【夜姬丸】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3600,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1033",
+      "en": "Kill [Kappa] 20 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【河童】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3601,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1034",
+      "en": "Kill [YORUHIME-MARU] 3 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【夜姬丸】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3602,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1035",
+      "en": "Kill [Nihilation Monk] 10 times.",
+      "zh": "击败【虚无僧】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3603,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1036",
+      "en": "Kill [White Shark] 20 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【白鲛】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3604,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1037|unlock_unlockdesc_1244",
+      "en": "Kill [Yoruhime-Maru] 1 time.",
+      "zh": "击败【夜姬丸】1次",
+      "wrapFont": true
+    }
+  ]
+}

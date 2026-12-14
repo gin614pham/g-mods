@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p07",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 10119,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51364_2",
+      "en": "+15% DMG to target per 25% Total HP lost",
+      "zh": "目标的生命总值每降低25％，对其造成的伤害增加15％",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10120,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51364_3",
+      "en": "+30% DMG to target per 25% Total HP lost",
+      "zh": "目标的生命总值每降低25％，对其造成的伤害增加30％",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10121,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51364_4",
+      "en": "+10% final DMG to target per 25% Total HP lost",
+      "zh": "目标的生命总值每降低25％，对其造成的最终伤害提高10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10122,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51364_5",
+      "en": "+15% final DMG to target per 25% Total HP lost",
+      "zh": "目标的生命总值每降低25％，对其造成的最终伤害提高15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10123,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51366_2",
+      "en": "20% chance to cast Secondary Skill 2 extra times at 50% final DMG on Secondary Skill use; costs 2 extra uses",
+      "zh": "使用次要技能时，有20%几率额外施放2次造成50%最终伤害的次要技能，并额外消耗2次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10124,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51367_1",
+      "en": "Consuming Hero Skill Resource grants a 10%-20% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有10%-20%的几率返还当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10125,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51367_2",
+      "en": "Consuming Hero Skill Resource grants a 12%-24% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有12%-24%的几率返还当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10126,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51367_3",
+      "en": "Consuming Hero Skill Resource grants a 15%-30% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有15%-30%的几率返还当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10127,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51367_4",
+      "en": "Consuming Hero Skill Resource grants a 20%-40% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有20%-40%的几率返还当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10128,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51367_5",
+      "en": "Consuming Hero Skill Resource grants a 35%-60% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有35%-60%的几率返还当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10129,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51368_2",
+      "en": "On Primary Skill Use: Cost 20% max HP, +15% DMG; After Primary Skill Use: restore 40 HP per 3s, lasting 12s",
+      "zh": "使用主要技能时，消耗20%最大生命值并令其伤害提高15%。使用主要技能后，每3秒回复40点生命值，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10130,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51369_2",
+      "en": "+1 stack per enemy hit by Primary Skill (max 1 stack per enemy per second), lasts 5s; +6% Primary Skill DMG per stack when casting Primary Skill",
+      "zh": "主要技能每命中1个敌人时获得1层状态（1秒内多次命中同一敌人至多提供1层状态），持续5秒。施放主要技能时，增加状态层数*6%的主要技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10131,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51370_1",
+      "en": "+10% final damage when Dice deals direct damage",
+      "zh": "骰子直接造成伤害时，其最终伤害提高10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10132,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51370_2",
+      "en": "+20% final damage when Dice deals direct damage",
+      "zh": "骰子直接造成伤害时，其最终伤害提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10133,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51370_3",
+      "en": "+30% final damage when Dice deals direct damage, 10% chance to trigger 1 extra hit",
+      "zh": "骰子直接造成伤害时，其最终伤害提高30%，且有10%几率额外触发1次伤害效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10134,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51370_4",
+      "en": "+40% final damage when Dice deals direct damage, 20% chance to trigger 1 extra hit",
+      "zh": "骰子直接造成伤害时，其最终伤害提高40%，且有20%几率额外触发1次伤害效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10135,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51370_5",
+      "en": "+(Dice points*5)% final damage when Dice deals direct damage, (Dice points*3)% chance to trigger 1 extra hit",
+      "zh": "骰子直接造成伤害时，其最终伤害提高（其自身点数*5）%，且有（其自身点数*3）%几率额外触发1次伤害效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10136,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51371_1|seasonpassive_desc_4007_51643_1|seasonpassive_desc_4007_51567_1",
+      "en": "Enemy takes 2% increased Primary Skill DMG per Primary Skill hit (up to 5 stacks)",
+      "zh": "敌人每受到1次主要技能伤害，受到的主要技能伤害增加2%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10137,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51371_2|seasonpassive_desc_4007_51643_2|seasonpassive_desc_4007_51567_2",
+      "en": "Enemy takes 4% increased Primary Skill DMG per Primary Skill hit (up to 5 stacks)",
+      "zh": "敌人每受到1次主要技能伤害，受到的主要技能伤害增加4%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10138,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51371_3|seasonpassive_desc_4007_51567_3",
+      "en": "+6% Primary Skill DMG taken per hit (max 5 stacks)",
+      "zh": "敌人每受到1次主要技能伤害，受到的主要技能伤害增加6%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10139,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51371_4|seasonpassive_desc_4007_51567_4",
+      "en": "+8% Primary Skill DMG taken per hit (max 5 stacks)",
+      "zh": "敌人每受到1次主要技能伤害，受到的主要技能伤害增加8%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10140,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51371_5|seasonpassive_desc_4007_51567_5",
+      "en": "+10% Primary Skill DMG taken per hit (max 5 stacks)",
+      "zh": "敌人每受到1次主要技能伤害，受到的主要技能伤害增加10%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10141,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51372_2",
+      "en": "+0.2% DMG per 1 HP",
+      "zh": "每拥有1点生命值，所造成的伤害增加0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10142,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51373_2",
+      "en": "+7% Movement Speed after Dash (max 3 stacks), lasts 5s",
+      "zh": "冲刺后，增加7%的移动速度（最多3层），持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10143,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51374_2",
+      "en": "Obtain 1 stack every 1s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*0.5)% Weapon DMG Bonus for this Fire",
+      "zh": "每0.3秒获得1层状态（最多3层），开火时消耗所有状态，并扣除（状态层数*25）%生命值血量，当次射击获得（扣除血量*1）%武器伤害加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10144,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51374_3",
+      "en": "Obtain 1 stack every 0.7s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*0.7)% Weapon DMG Bonus for this Fire",
+      "zh": "每0.3秒获得1层状态（最多3层），开火时消耗所有状态，并扣除（状态层数*25）%生命值血量，当次射击获得（扣除血量*1.5）%武器伤害加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10145,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51374_4",
+      "en": "Obtain 1 stack every 0.5s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*1.25)% Weapon DMG Bonus for this Fire",
+      "zh": "每0.2秒获得1层状态（最多3层），开火时消耗所有状态，并扣除（状态层数*25）%生命值血量，当次射击获得（扣除血量*2）%武器伤害加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10146,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51374_5",
+      "en": "Obtain 1 stack every 0.3s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*2)% Weapon DMG Bonus for this Fire",
+      "zh": "每0.1秒获得1层状态（最多3层），开火时消耗所有状态，并扣除（状态层数*25）%生命值血量，当次射击获得（扣除血量*2.75）%武器伤害加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10147,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51375_1|seasonpassive_desc_4007_51562_1",
+      "en": "Secondary Skill Use limit +30%. Gain 2 Copper per Use",
+      "zh": "次要技能使用次数上限+30%。每消耗1次次要技能使用次数，获得2铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10148,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51375_2|seasonpassive_desc_4007_51562_2",
+      "en": "Secondary Skill Use limit +40%. Gain 4 Copper per Use",
+      "zh": "次要技能使用次数上限+40%。每消耗1次次要技能使用次数，获得4铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10149,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51375_3|seasonpassive_desc_4007_51562_3",
+      "en": "Secondary Skill Use limit +50%. Gain 6 Copper per Use",
+      "zh": "次要技能使用次数上限+50%。每消耗1次次要技能使用次数，获得6铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10150,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51375_4",
+      "en": "Secondary Skill Use limit +70%. Gain 8 Copper per Use",
+      "zh": "次要技能使用次数上限+70%。每消耗1次次要技能使用次数，获得8铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10151,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51375_5",
+      "en": "Secondary Skill Use limit +100%. Gain 10 Copper per Use",
+      "zh": "次要技能使用次数上限+100%。每消耗1次次要技能使用次数，获得10铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10152,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51376_1",
+      "en": "Restore 5% max HP when firing the last Ammo in magazine",
+      "zh": "消耗弹夹内最后1发弹药时，回复生命上限5%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10153,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51376_2",
+      "en": "Restore 10% max HP when firing the last Ammo in magazine",
+      "zh": "消耗弹夹内最后1发弹药时，回复生命上限10%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10154,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51376_3",
+      "en": "Restore 15% max HP when firing the last Ammo in magazine; Lucky Shot Chance +30%",
+      "zh": "消耗弹夹内最后1发弹药时，回复生命上限30%的生命值。幸运一击几率增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10155,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51376_4",
+      "en": "Restore 20% max HP when firing the last Ammo in magazine; Lucky Shot Chance +50%",
+      "zh": "消耗弹夹内最后1发弹药时，回复生命上限40%的生命值。幸运一击几率增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10156,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51376_5",
+      "en": "Restore 30% max HP when firing the last Ammo in magazine; Lucky Shot Chance +80%",
+      "zh": "消耗弹夹内最后1发弹药时，回复生命上限60%的生命值。幸运一击几率增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10157,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51377_2",
+      "en": "10% chance to be immune to damage",
+      "zh": "有10%的几率免疫受到的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10158,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51378_1|seasonpassive_desc_4007_51572_1",
+      "en": "+15% DMG per Elemental Effect on target",
+      "zh": "目标每有一种元素异常，对其造成的伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10159,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51378_2|seasonpassive_desc_4007_51572_2",
+      "en": "+25% DMG per Elemental Effect on target",
+      "zh": "目标每有一种元素异常，对其造成的伤害增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10160,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51378_3|seasonpassive_desc_4007_51572_3",
+      "en": "+40% DMG per Elemental Effect on target",
+      "zh": "目标每有一种元素异常，对其造成的伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10161,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51378_4|seasonpassive_desc_4007_51572_4",
+      "en": "+60% DMG per Elemental Effect on target",
+      "zh": "目标每有一种元素异常，对其造成的伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10162,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51378_5|seasonpassive_desc_4007_51572_5",
+      "en": "+100% DMG per Elemental Effect on target",
+      "zh": "目标每有一种元素异常，对其造成的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10163,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51379_2|commonnotify_desc_2636",
+      "en": "+0.1% final damage per 1% Movement Speed bonus",
+      "zh": "每有1%的移动速度加成，造成的最终伤害提高0.1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10164,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51379_3",
+      "en": "+0.2% final damage per 1% Movement Speed bonus",
+      "zh": "每有1%的移动速度加成，造成的最终伤害提高0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10165,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51379_4",
+      "en": "+0.3% final damage per 1% Movement Speed bonus",
+      "zh": "每有1%的移动速度加成，造成的最终伤害提高0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10166,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51380_1",
+      "en": "+1% next Primary Skill DMG per 0.1s since last Use, up to 25%",
+      "zh": "距离上一次使用主要技能每有0.1秒，下一次主要技能伤害增加1%，最高增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10167,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51380_2",
+      "en": "+1% next Primary Skill DMG per 0.1s since last Use, up to 60%",
+      "zh": "距离上一次使用主要技能每有0.1秒，下一次主要技能伤害增加1%，最高增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10168,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51380_3",
+      "en": "+2% next Primary Skill DMG per 0.1s since last Use, up to 100%",
+      "zh": "距离上一次使用主要技能每有0.1秒，下一次主要技能伤害增加2%，最高增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10169,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51380_4",
+      "en": "+2.5% next Primary Skill DMG per 0.1s since last Use, up to 200%",
+      "zh": "距离上一次使用主要技能每有0.1秒，下一次主要技能伤害增加2.5%，最高增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10170,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51380_5",
+      "en": "+4% next Primary Skill DMG per 0.1s since last Use, up to 300%",
+      "zh": "距离上一次使用主要技能每有0.1秒，下一次主要技能伤害增加4%，最高增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10171,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51381_2",
+      "en": "+6% Move Speed for every 20m moved during Primary Skill (up to 3 stacks)",
+      "zh": "主要技能持续期间，每移动20米，移速增加6%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10172,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51382_3",
+      "en": "Primary Skill duration +30%",
+      "zh": "主要技能持续时间增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10173,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51382_4",
+      "en": "Primary Skill duration +50%. Gain 10 max Shield/Armor per second during Primary Skill, up to 100",
+      "zh": "主要技能持续时间增加50%。主要技能持续期间，每秒获得10点护盾/护甲上限，最高100点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10183,
+      "section": "NormalText",
+      "rawKey": "s6diceability_name_51374|state_name_33789",
+      "en": "Blood Shot",
+      "zh": "浸血射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10191,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51305_1",
+      "en": "+40% Weapon Skill DMG",
+      "zh": "武器技能伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10192,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51305_2",
+      "en": "+60% Weapon Skill DMG",
+      "zh": "武器技能伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10193,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51305_3",
+      "en": "+60% Weapon Skill DMG; Every 200% Weapon Resources cost: +10% Weapon Skill DMG for 10s (max 5 stacks)",
+      "zh": "武器技能伤害增加60%，每消耗200%武器技能资源，武器技能伤害增加10%，持续10秒（最高叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10194,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51305_4",
+      "en": "+80% Weapon Skill DMG; Every 200% Weapon Resources cost: +20% Weapon Skill DMG for 10s (max 5 stacks)",
+      "zh": "武器技能伤害增加80%，每消耗200%武器技能资源，武器技能伤害增加20%，持续10秒（最高叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10195,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51305_5",
+      "en": "+120% Weapon Skill DMG; Every 200% Weapon Resources cost: +30% Weapon Skill DMG for 10s (max 5 stacks)",
+      "zh": "武器技能伤害增加120%，每消耗200%武器技能资源，武器技能伤害增加30%，持续10秒（最高叠加5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10202,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51328_5",
+      "en": "[Auto] Every 3s, Obtain 1 stack of Crystal Shield (max 3 stacks per Dice). Each Crystal Shield blocks 1 hit; when stacks exceed the limit, +50% all damage for 6s",
+      "zh": "【自动】每3秒获得一层琉璃之盾（单个骰子最高叠加3层）。每层琉璃之盾能抵挡1次伤害。层数溢出时，造成的所有伤害增加50%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10203,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51379_5",
+      "en": "+0.4% final damage per 1% Movement Speed bonus",
+      "zh": "每有1%的移动速度加成，造成的最终伤害提高0.4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10209,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51303_3|seasonpassive_desc_4007_51554_2",
+      "en": "+4% RoF per 1s continuous fire, up to 24% After reaching the cap, each shot consumes 1 extra bullet",
+      "zh": "每持续开火1秒，射击速度增加4%，最高24%，达到上限后每次射击额外扣除1发子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10210,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51303_4|seasonpassive_desc_4007_51554_3",
+      "en": "+6% RoF per 1s continuous fire, up to 36% After reaching the cap, each shot consumes 1 extra bullet",
+      "zh": "每持续开火1秒，射击速度增加6%，最高36%，达到上限后每次射击额外扣除1发子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10211,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51303_5|seasonpassive_desc_4007_51554_4",
+      "en": "+12% RoF per 1s continuous fire, up to 48% After reaching the cap, each shot consumes 1 extra bullet",
+      "zh": "每持续开火1秒，射击速度增加12%，最高48%，达到上限后每次射击额外扣除1发子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10212,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51307_3|seasonpassive_desc_4007_51553_2",
+      "en": "+60% Main weapon Magazine Capacity; restore 2% same Type reserve ammo per second",
+      "zh": "主武器弹夹容量增加60%。每秒回复2%与主武器同类型的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10213,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51307_4|seasonpassive_desc_4007_51553_3",
+      "en": "+90% Main Weapon Magazine Capacity. Restore 4% reserve ammo per second for the same type as Main Weapon. Restore 5% Magazine Ammo per second",
+      "zh": "主武器弹夹容量增加90%。每秒回复4%与主武器同类型的备弹，每秒回复5%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10214,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51307_5|seasonpassive_desc_4007_51553_4",
+      "en": "+120% Main weapon Magazine Capacity, +50% reserve ammo capacity; restore 6% same Type reserve ammo per second, restore 10% Magazine Ammo per second",
+      "zh": "主武器弹夹容量增加120%，携弹量增加50%。每秒回复6%与主武器同类型的备弹，每秒回复10%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10215,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51313_4",
+      "en": "+100% Fire DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Fire DMG",
+      "zh": "火焰伤害增加100%。使无属性主要技能和次要技能的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10216,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51313_5",
+      "en": "+120% Fire DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Fire DMG; +50% Element Counter Effect for Fire DMG (cannot stack)",
+      "zh": "火焰伤害增加120%。使无属性主要技能和次要技能的伤害类型转化为火焰伤害，且火焰伤害的元素克制效果增加50%（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10217,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51314_4",
+      "en": "+100% Lightning DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Lightning DMG",
+      "zh": "雷电伤害增加100%。使无属性主要技能和次要技能的伤害类型转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10218,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51314_5",
+      "en": "+120% Lightning DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Lightning DMG; +50% Element Counter Effect for Lightning DMG (cannot stack)",
+      "zh": "雷电伤害增加120%。使无属性主要技能和次要技能的伤害类型转化为雷电伤害，且雷电伤害的元素克制效果增加50%（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10219,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51315_4",
+      "en": "+100% Corrosion DMG. Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Corrosion DMG",
+      "zh": "腐蚀伤害增加100%。使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10220,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51315_5",
+      "en": "+120% Corrosion DMG. Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Corrosion DMG, +50% Element Counter Effect for Corrosion DMG (cannot stack)",
+      "zh": "腐蚀伤害增加120%。使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害，且腐蚀伤害的元素克制效果增加50%（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10221,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51317_3",
+      "en": "+40% Elemental Effect Chance.+10% DMG for Explosion Effect, +10% DMG taken for targets with Manipulation Effect. +10% trigger rate for Miasma Effect",
+      "zh": "元素异常几率提升40%。爆炸异常的伤害增加10%，傀儡异常会使目标受到伤害增加10%，瘴气异常触发频率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10222,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51317_4",
+      "en": "+60% Elemental Effect Chance.+20% DMG for Explosion Effect, +20% DMG taken for targets with Manipulation Effect. +20% trigger rate for Miasma Effect",
+      "zh": "元素异常几率提升60%。爆炸异常的伤害增加20%，傀儡异常会使目标受到伤害增加20%，瘴气异常触发频率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10223,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51317_5",
+      "en": "+100% Elemental Effect Chance.+40% DMG for Explosion Effect, +40% DMG taken for targets with Manipulation Effect. +40% trigger rate for Miasma Effect",
+      "zh": "元素异常几率提升100%。爆炸异常的伤害增加40%，傀儡异常会使目标受到伤害增加40%，瘴气异常触发频率增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10224,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51322_3|seasonpassive_desc_4007_51552_2",
+      "en": "Main Weapon Magazine switches to Special Magazine (except charged Weapon, Melee Weapons, Ejector, Staff); can only Reload 4 rounds; fire All rounds at once",
+      "zh": "主武器弹夹被替换为特殊弹夹（蓄力武器、近战武器、喷射器和法杖等除外），只能装填4发弹药，射击时可将特殊弹夹内的子弹全部射出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10225,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51322_4|seasonpassive_desc_4007_51552_3",
+      "en": "Main Weapon Magazine switches to Special Magazine (except charged Weapon, Melee Weapons, Ejector, Staff); can only Reload 6 rounds; fire All rounds at once",
+      "zh": "主武器弹夹被替换为特殊弹夹（蓄力武器、近战武器、喷射器和法杖等除外），只能装填6发弹药，射击时可将特殊弹夹内的子弹全部射出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10226,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51322_5|seasonpassive_desc_4007_51552_4",
+      "en": "Main Weapon Magazine switches to Special Magazine (except charged Weapon, Melee Weapons, Ejector, Staff); can only Reload 10 rounds; fire All rounds at once",
+      "zh": "主武器弹夹被替换为特殊弹夹（蓄力武器、近战武器、喷射器和法杖等除外），只能装填10发弹药，射击时可将特殊弹夹内的子弹全部射出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10227,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51323_3",
+      "en": "8% of damage dealt by skills will be stored; when dealing Weapon DMG, consumes 20% of capacity DMG and deals equal True DMG; max 1 trigger/s (if multiple effects stack, only the capacity DMG ratio stacks)",
+      "zh": "技能所造成伤害的8%会被储存。造成武器伤害时会消耗储存伤害的20%并造成等量的真实伤害，每秒最多触发1次（多个效果叠加时，仅叠加储存伤害的比例）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10228,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51323_4",
+      "en": "16% of damage dealt by skills will be stored; when dealing Weapon DMG, consumes 20% of capacity DMG and deals equal True DMG; max 1 trigger/s (if multiple effects stack, only the capacity DMG ratio stacks)",
+      "zh": "技能所造成伤害的16%会被储存。造成武器伤害时会消耗储存伤害的20%并造成等量的真实伤害，每秒最多触发1次（多个效果叠加时，仅叠加储存伤害的比例）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10229,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51323_5",
+      "en": "24% of damage dealt by skills and 50% of overflow damage will be stored; when dealing Weapon DMG, consumes 20% of capacity DMG and deals equal True DMG; max 1 trigger/s (if multiple effects stack, only the capacity DMG ratio stacks)",
+      "zh": "技能所造成伤害的24%和溢出伤害的50%会被储存。造成武器伤害时会消耗储存伤害的20%并造成等量的真实伤害，每秒最多触发1次（多个效果叠加时，仅叠加储存伤害的比例）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10230,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51325_3",
+      "en": "+0.5/1/2% DMG for each Normal/Rare/Legendary Occult Scroll owned. 0.5/8/50% chance to drop a [Curiosity Box] on Defeating or assisting in defeating Normal enemies/Elite/Boss",
+      "zh": "每拥有一个普通/稀有/传说秘卷，造成的伤害增加0.5/1/2%。击败或协助击败普通敌人/精英/首领时有0.5/8/50%的几率掉落一个【秘密魔匣】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10231,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51325_4",
+      "en": "+1/1.5/2.5% DMG for each Normal/Rare/LegendaryOccult Scroll owned. 0.5/12/100% chance to drop a [Curiosity Box] on Defeating or assisting in defeating Normal enemies/Elite/Boss",
+      "zh": "每拥有一个普通/稀有/传说秘卷，造成的伤害增加1/1.5/2.5%。击败或协助击败普通敌人/精英/首领时有0.5/12/100%的几率掉落一个【秘密魔匣】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10232,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51325_5",
+      "en": "+2.5% DMG for each Occult Scroll owned. 1/16/100% chance to drop an [Enhance·Curiosity Box] on Defeating or assisting in defeating Normal enemies/Elite/Boss",
+      "zh": "每拥有一个秘卷，造成的伤害增加2.5%。击败或协助击败普通敌人/精英/首领时有1/16/100%的几率掉落一个【强化·秘密魔匣】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10233,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51326_3",
+      "en": "Weapon Level +3; +1 additional Weapon Level per 10% Elemental Effect Chance, up to +20 additional Weapon Level per Dice",
+      "zh": "武器临时等级+3。武器每有10%的元素异常几率，武器临时等级额外+1，单个骰子最多使武器临时等级额外+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10234,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51326_4|seasonpassive_desc_4007_51581_4",
+      "en": "Weapon Level +6; +2 additional Weapon Level per 10% Elemental Effect Chance, up to +40 additional Weapon Level per Dice",
+      "zh": "武器临时等级+6。武器每有10%的元素异常几率，武器临时等级额外+2，单个骰子最多使武器临时等级额外+40",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10235,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51326_5",
+      "en": "Weapon Level +10; +4 additional Weapon Level per 10% Elemental Effect Chance, up to +80 additional Weapon Level per Dice",
+      "zh": "武器临时等级+10。武器每有10%的元素异常几率，武器临时等级额外+4，单个骰子最多使武器临时等级额外+80",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10236,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51327_3",
+      "en": "+40% charge speed for skills and charge Weapons",
+      "zh": "蓄力武器与技能的蓄力速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10237,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51327_4",
+      "en": "+60% charge speed for skills and charge Weapons",
+      "zh": "蓄力武器与技能的蓄力速度增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10238,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51327_5",
+      "en": "+100% charge speed for skills and charge Weapons",
+      "zh": "蓄力武器与技能的蓄力速度增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10239,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51330_3",
+      "en": "Every 5 hits by Primary Skill, next Primary Skill deals 3 extra hits for 40% DMG each",
+      "zh": "主要技能每造成5次伤害，下次主要技能伤害额外造成3次40%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10240,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51330_4",
+      "en": "Every 4 hits by Primary Skill, next Primary Skill deals 3 extra hits for 50% DMG each",
+      "zh": "主要技能每造成4次伤害，下次主要技能伤害额外造成3次50%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10241,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51330_5",
+      "en": "Every 4 hits by Primary Skill, next Primary Skill deals 4 extra hits for 50% DMG each. 5% chance to double extra hit count",
+      "zh": "主要技能每造成4次伤害，下次主要技能伤害额外造成4次50%的伤害。有5%的几率使额外造成伤害的次数翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10242,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51331_3|s6diceability_desc_51397_3",
+      "en": "While airborne, +3m Explosion Range, +50% Ballistic Speed, hold Jump to slow fall",
+      "zh": "处于空中时，爆炸范围增加3米，弹道速度增加50%，且长按跳跃键可延缓下落时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10243,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51331_4|s6diceability_desc_51397_4",
+      "en": "While airborne, +4m Explosion Range, +50% Ballistic Speed, hold Jump to slow fall",
+      "zh": "处于空中时，爆炸范围增加4米，弹道速度增加50%，且长按跳跃键可延缓下落时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10244,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51331_5|s6diceability_desc_51397_5",
+      "en": "While airborne, +5m Explosion Range, +100% Ballistic Speed, +30% Jump height, hold Jump to slow fall",
+      "zh": "处于空中时，爆炸范围增加5米，弹道速度增加100%，跳跃高度增加30%，且长按跳跃键可延缓下落时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10245,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51334_3",
+      "en": "After using Primary Skill: +20% Movement Speed for 2s (max 3 stacks per Dice), gain 1 temporary Dash Use",
+      "zh": "释放主要技能后，移动速度增加20%，持续2秒（单个骰子最高叠加3层），并获得1次临时的冲刺技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10246,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51334_4",
+      "en": "After using Primary Skill: +30% Movement Speed for 3s (max 3 stacks per Dice), gain 3 temporary Dash Use",
+      "zh": "释放主要技能后，移动速度增加30%，持续3秒（单个骰子最高叠加3层），并获得3次临时的冲刺技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10247,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51334_5",
+      "en": "After using Primary Skill: +60% Movement Speed, Dash costs no Use, lasts 5s (max 3 stacks per Dice)",
+      "zh": "释放主要技能后，移动速度增加60%，使用冲刺技能不消耗使用次数，持续5秒（单个骰子最高叠加3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10248,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51338_3|s6diceability_desc_51384_3|seasonpassive_desc_4007_51575_3",
+      "en": "After Dash, fire 5 homing shots at the nearest enemy within 25m, each hit deals (400+Ascension Level*100) Corrosion DMG",
+      "zh": "冲刺后，向25米范围内最近的敌人发射5枚追踪弹道，命中后造成（400+觉醒等级*100）点腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10249,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51338_4|s6diceability_desc_51384_4|seasonpassive_desc_4007_51575_4",
+      "en": "After Dash, fire 7 homing projectiles at the nearest enemy within 25m, each hit deals (500+Ascension Level*150) Corrosion DMG",
+      "zh": "冲刺后，向25米范围内最近的敌人发射7枚追踪弹道，命中后造成（500+觉醒等级*150）点腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10250,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51338_5|s6diceability_desc_51384_5|seasonpassive_desc_4007_51575_5",
+      "en": "After Dash, fire 10 homing projectiles at the nearest enemy within 25m, each hit deals (600+Ascension Level*150) Corrosion DMG",
+      "zh": "冲刺后，向25米范围内最近的敌人发射10枚追踪弹道，命中后造成（600+觉醒等级*150）点腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10251,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51339_3",
+      "en": "-20% Weapon Resource capacity. Gain 1 Weapon Resource every 2s",
+      "zh": "武器技能资源上限减少20%。每2秒回复1点武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10252,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51339_4",
+      "en": "-30% Weapon Resource capacity. Gain 1 Weapon Resource every 1s",
+      "zh": "武器技能资源上限减少30%。每1秒回复1点武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10253,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51339_5",
+      "en": "-40% Weapon Resource capacity. Gain 3 Weapon Resource every 1s",
+      "zh": "武器技能资源上限减少40%。每1秒回复3点武器资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10254,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51341_3",
+      "en": "+60% [Auto] Dice CD Speed",
+      "zh": "【自动】类骰子冷却速度加快60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10255,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51341_4",
+      "en": "+80% [Auto] Dice CD Speed; each time a [Auto] Dice triggers, Others [Auto] Dice CD -0.1s",
+      "zh": "【自动】类骰子冷却速度加快80%，每触发1个【自动】类骰子，其他【自动】类骰子冷却时间-0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10256,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51341_5",
+      "en": "+100% [Auto] Dice CD Speed; each time a [Auto] Dice triggers, Others [Auto] Dice CD -0.65s",
+      "zh": "【自动】类骰子冷却速度加快100%，每触发1个【自动】类骰子，其他【自动】类骰子冷却时间-0.65秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10257,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51342_5",
+      "en": "+1 stack for each enemy defeating or assisting in defeating; at 150 stacks, gain 1 free Revival. After Revival: +50% fire rate, -50% Primary Skill CD, +30% Movement Speed for 300s; immune to enemy damage and status effects for 300s",
+      "zh": "每击败或协助击败敌人时获得1层计数，计#NT#数达到150层时获得一次免费的复活次数。复活后射速增加50%，主要技能冷却时间减少50%，移动速度增加30%，持续5分钟；免疫敌人造成的伤害和状态，持续300秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10258,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51346_5",
+      "en": "+1/5/15 stacks when using Standard/large/Special Ammo; fire 1 extra Auto projectile that tracks enemy weak points per 20 stacks held when shooting; this projectile Lucky Shot +100%",
+      "zh": "消耗标准、大号、特种弹药时分别提供1层、5层、15层状态。射击时，每有20层状态将额外发射一条自动追踪敌人弱点的弹道并扣除相应层数，该弹道幸运一击增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10259,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51352_4",
+      "en": "[Auto] Every 5s, release a 12m shockwave centered on the player, dealing (Shield/Armor max*10) Lightning DMG; gain 50 temporary Shield/Armor per enemy hit for 5s. For every 25 extra Shield/Armor, +1% skill DMG",
+      "zh": "【自动】每5秒，以玩家为中心释放一道范围12米的冲击波，造成（护盾/护甲上限*10）点雷电伤害，每命中一个敌人获得50点临时护盾/护甲，持续5秒。每拥有25点额外护盾/护甲，使技能伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10260,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51352_5",
+      "en": "[Auto] Every 5s, release a 12m shockwave centered on the player, dealing (Shield/Armor max*15) Lightning DMG; gain 75 temporary Shield/Armor per enemy hit for 5s. For every 15 extra Shield/Armor, +1% skill DMG",
+      "zh": "【自动】每5秒，以玩家为中心释放一道范围12米的冲击波，造成（护盾/护甲上限*15）点雷电伤害，每命中一个敌人获得75点临时护盾/护甲，持续5秒。每拥有15点额外护盾/护甲，使技能伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10261,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51355_3",
+      "en": "+4 Secondary Skill DMG for 5s per stack when spending 0.1% current Copper on Use Secondary Skill, gain stacks equal to Copper spent (max 500)",
+      "zh": "使用次要技能时，扣除当前铜币的0.1%，并获得等同于扣除铜币数量的状态层数（最多500层）。每层状态增加4点次要技能基础伤害，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10262,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51355_4",
+      "en": "+5 Secondary Skill DMG for 5s per stack when spending 0.1% current Copper on Use Secondary Skill, gain stacks equal to Copper spent (max 500)",
+      "zh": "使用次要技能时，扣除当前铜币的0.1%，并获得等同于扣除铜币数量的状态层数（最多500层）。每层状态增加5点次要技能基础伤害，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10263,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51355_5",
+      "en": "+5 Secondary Skill DMG for 7s per stack when spending 0.1% current Copper on Use Secondary Skill, gain stacks equal to Copper spent (max 500), 30% chance to refund spent Copper",
+      "zh": "使用次要技能时，扣除当前铜币的0.1%，并获得等同于扣除铜币数量的状态层数（最多500层），且有30%几率返还扣除的铜币。每层状态增加5点次要技能基础伤害，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10264,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51359_3",
+      "en": "Obtain X Copper (X = Dice value) per kill or assist; +15% Copper gain",
+      "zh": "每次击败或协助击败敌人时，获得X铜币（X为骰子点数）。铜币获取量增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10265,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51359_4",
+      "en": "Obtain X Copper (X = Dice value) per kill or assist; +25% Copper gain",
+      "zh": "每次击败或协助击败敌人时，获得X铜币（X为骰子点数）。铜币获取量增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10266,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51359_5",
+      "en": "Obtain X Copper (X = Dice value) per kill or assist; +50% Copper gain",
+      "zh": "每次击败或协助击败敌人时，获得X铜币（X为骰子点数）。铜币获取量增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10267,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51362_3|seasonpassive_desc_4007_51559_2",
+      "en": "+20% Secondary Skill DMG for 5s per Secondary Skill Use spent (max 10 stacks)",
+      "zh": "每消耗一次次要技能使用次数，增加20%基础次要技能伤害，持续5秒（最多增加10次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10268,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51362_4|seasonpassive_desc_4007_51559_3",
+      "en": "+25% Secondary Skill DMG for 5s per Secondary Skill Use spent (max 10 stacks); per 5 Secondary Skill Use spent, deal 2 Secondary Skill effects to enemies in front",
+      "zh": "每消耗一次次要技能使用次数，增加25%基础次要技能伤害，持续5秒（最多增加10次）。每消耗5次次要技能使用次数，对前方敌人造成2次次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10269,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51362_5|seasonpassive_desc_4007_51559_4",
+      "en": "+40% Secondary Skill DMG for 5s per Secondary Skill Use spent (max 10 stacks); per 3 Secondary Skill Use spent, deal 3 Secondary Skill effects to enemies in front",
+      "zh": "每消耗一次次要技能使用次数，增加40%基础次要技能伤害，持续5秒（最多增加10次）。每消耗3次次要技能使用次数，对前方敌人造成3次次要技能效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10270,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51366_3",
+      "en": "25% chance to cast Secondary Skill 3 extra times at 50% final DMG on use; costs 3 extra Secondary Skill uses",
+      "zh": "使用次要技能时，有25%几率额外施放3次造成50%最终伤害的次要技能，并额外消耗3次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10271,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51366_4",
+      "en": "30% chance to cast Secondary Skill 4 extra times at 50% final DMG on use; costs 4 extra Secondary Skill uses",
+      "zh": "使用次要技能时，有30%几率额外施放4次造成50%最终伤害的次要技能，并额外消耗4次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10272,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51366_5",
+      "en": "45% chance to cast Secondary Skill 5 extra times at 50% final DMG on use; costs 5 extra Secondary Skill uses",
+      "zh": "使用次要技能时，有45%几率额外施放5次造成50%最终伤害的次要技能，并额外消耗5次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10273,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51368_3",
+      "en": "On Use: Cost 20% max HP, +20% DMG After Use: restore 60 HP per 3s, max HP +30 (max 90) (12s)",
+      "zh": "使用主要技能时，消耗20%最大生命值并令其伤害提高20%。使用主要技能后，每3秒回复60点生命值并增加30点生命上限（最高90点），持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10274,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51368_4",
+      "en": "On Use: Cost 20% max HP, +25% DMG After Use: restore 80 HP per 3s, max HP +60 (max 180) (12s)",
+      "zh": "使用主要技能时，消耗20%最大生命值并令其伤害提高25%。使用主要技能后，每3秒回复80点生命值并增加60点生命上限（最高180点），持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10275,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51368_5",
+      "en": "On Use: Cost 20% max HP, +40% DMG After Use: restore 100 HP per 2s, max HP +120 (max 360) (12s)",
+      "zh": "使用主要技能时，消耗20%最大生命值并令其伤害提高40%。使用主要技能后，每2秒回复100点生命值并增加120点生命上限（最高360点），持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10276,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51369_3",
+      "en": "+9% Primary Skill DMG per stack when casting Primary Skill Gain 1 stack per enemy hit (max 1 stack per enemy per second), lasts 5s",
+      "zh": "主要技能每命中1个敌人时获得1层状态（1秒内多次命中同一敌人至多提供1层状态），持续5秒。施放主要技能时，增加状态层数*9%的主要技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10277,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51369_4",
+      "en": "+12% Primary Skill DMG per stack when casting Primary Skill Gain 1 stack per enemy hit (max 1 stack per enemy per second), lasts 5s",
+      "zh": "主要技能每命中1个敌人时获得1层状态（1秒内多次命中同一敌人至多提供1层状态），持续5秒。施放主要技能时，增加状态层数*12%的主要技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10278,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51369_5",
+      "en": "+20% Primary Skill DMG per stack when casting Primary Skill Gain 1 stack per enemy hit (max 1 stack per enemy per second), lasts 5s",
+      "zh": "主要技能每命中1个敌人时获得1层状态（1秒内多次命中同一敌人至多提供1层状态），持续5秒。施放主要技能时，增加状态层数*20%的主要技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10279,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51372_3",
+      "en": "+0.3% DMG per 1 HP; restore 3% max HP on kill or assist",
+      "zh": "每拥有1点生命值，所造成的伤害增加0.3%。每次击败或协助击败敌人时，回复3%的最大生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10280,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51372_4",
+      "en": "+0.4% DMG per 1 HP; restore 5% max HP on kill or assist",
+      "zh": "每拥有1点生命值，所造成的伤害增加0.4%。每次击败或协助击败敌人时，回复5%的最大生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10281,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51372_5",
+      "en": "+0.6% DMG per 1 HP; restore 7% max HP on kill or assist",
+      "zh": "每拥有1点生命值，所造成的伤害增加0.6%。每次击败或协助击败敌人时，回复7%的最大生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10282,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51373_3",
+      "en": "+10% Movement Speed after Dash (max 3 stacks), lasts 5s",
+      "zh": "冲刺后，增加10%的移动速度（最多3层），持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10283,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51373_4",
+      "en": "+15% Movement Speed after Dash (max 3 stacks), lasts 5s; Dash distance +1m",
+      "zh": "冲刺后，增加15%的移动速度（最多3层），持续5秒。冲刺距离增加1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10284,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51373_5",
+      "en": "+15% Movement Speed after Dash (max 5 stacks), lasts 5s; Dash distance +3m",
+      "zh": "冲刺后，增加15%的移动速度（最多5层），持续5秒。冲刺距离增加3米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10285,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51377_3",
+      "en": "15% chance to be immune to damage On successful immunity, Movement Speed +10% (max 20%), lasts 3s",
+      "zh": "有15%的几率免疫受到的伤害，成功免疫伤害后移动速度增加10%（最多20%），持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10286,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51377_4",
+      "en": "20% chance to be immune to damage On successful immunity, Movement Speed +15% (max 30%), lasts 4s",
+      "zh": "有20%的几率免疫受到的伤害，成功免疫伤害后移动速度增加15%（最多30%），持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10287,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51377_5",
+      "en": "40% chance to be immune to damage On successful immunity, Movement Speed +25% (max 50%), lasts 5s",
+      "zh": "有40%的几率免疫受到的伤害，成功免疫伤害后移动速度增加25%（最多50%），持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10288,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51381_3",
+      "en": "+7% Move Speed and +3% final DMG for every 20m moved during Primary Skill (up to 4 stacks)",
+      "zh": "主要技能持续期间，每移动20米，移速增加7%，造成的最终伤害提高3%（最多4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10289,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51381_4",
+      "en": "+8% Move Speed and +6% final DMG for every 15m moved during Primary Skill (up to 4 stacks)",
+      "zh": "主要技能持续期间，每移动15米，移速增加8%，造成的最终伤害提高6%（最多4层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10290,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51381_5",
+      "en": "+10% Move Speed and +9% final DMG for every 15m moved during Primary Skill (up to 5 stacks)",
+      "zh": "主要技能持续期间，每移动15米，移速增加10%，造成的最终伤害提高9%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10291,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51382_5",
+      "en": "Primary Skill duration +80%. Gain 10 max Shield/Armor per second during Primary Skill, up to 300",
+      "zh": "主要技能持续时间增加80%。主要技能持续期间，每秒获得10点护盾/护甲上限，最高300点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10333,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15306|seasonsuit_intro_15220|seasonsuit_desc_15220_1",
+      "en": "[Leaf Spirit] DMG +60%",
+      "zh": "植物的基础伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10334,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15307|seasonsuit_intro_15221|seasonsuit_desc_15221_1",
+      "en": "[Parasite] triggered by [Verdant Orb]: DMG +80%",
+      "zh": "【森源法球】触发的【寄生】伤害比例+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10335,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15308|seasonsuit_intro_15222|seasonsuit_desc_15222_1",
+      "en": "When Weapon Skill resources are below 50%, +2 Weapon skill resources gain",
+      "zh": "武器技能资源低于50%时，每次获取的武器技能资源数量+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10336,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15309|seasonsuit_intro_15223|seasonsuit_desc_15223_1",
+      "en": "35% chance for [Leaf Spirit] attacks in the Nature domain to deal 1 extra instance of damage on hit",
+      "zh": "自然领域内的【木灵】攻击命中目标时，有35%的几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10337,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15310|seasonsuit_intro_15224|seasonsuit_desc_15224_1",
+      "en": "Leaf Spirit attacks grant +2 [Parasite] stacks",
+      "zh": "木灵攻击附加的【寄生】层数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10338,
+      "section": "NormalText",
+      "rawKey": "suit_name_15306|seasonsuit_name_15220|s8gemitem_name_2032|s8ability_name_51732|state_name_40046|s9talisman_name_52247",
+      "en": "Life Bloom",
+      "zh": "生机勃发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10339,
+      "section": "NormalText",
+      "rawKey": "suit_name_15308|seasonsuit_name_15222",
+      "en": "Renewal Cycle",
+      "zh": "枯荣往复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10340,
+      "section": "NormalText",
+      "rawKey": "suit_name_15309|seasonsuit_name_15223",
+      "en": "Gale Leaf",
+      "zh": "疾风劲草",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10341,
+      "section": "NormalText",
+      "rawKey": "suit_name_15310|seasonsuit_name_15224",
+      "en": "Deep Roots",
+      "zh": "根深蒂固",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10342,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51307_1",
+      "en": "+20% Main weapon Magazine Capacity",
+      "zh": "主武器弹夹容量增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10343,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51328_1",
+      "en": "[Auto] Every 12s, Obtain 1 stack of Crystal Shield (max 3 stacks per Dice). Each Crystal Shield blocks 1 hit; when stacks exceed the limit, +10% all damage for 6s",
+      "zh": "【自动】每12秒获得一层琉璃之盾（单个骰子最高叠加3层）。每层琉璃之盾能抵挡1次伤害。层数溢出时，造成的所有伤害增加10%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10344,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51338_1|s6diceability_desc_51384_1|seasonpassive_desc_4007_51575_1",
+      "en": "After Dash, fire 3 homing shots at the nearest enemy within 25m, each hit deals (200+Ascension Level*75) Corrosion DMG",
+      "zh": "冲刺后，向25米范围内最近的敌人发射3枚追踪弹道，命中后造成（200+觉醒等级*75）点腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10345,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51341_1",
+      "en": "+20% [Auto] Dice Cooldown Speed",
+      "zh": "【自动】类骰子冷却速度加快20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10346,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51382_2",
+      "en": "Primary Skill duration +20%",
+      "zh": "主要技能持续时间增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10366,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1006",
+      "en": "During your adventure, you can obtain various enhanced Dice. By combining them, you gain unique and diverse abilities. At the same time, players must challenge enemies enhanced by Dice.",
+      "zh": "冒险途中可获得各类不同的增益骰子，通过它们的组合搭配获得特色且各异的能力。与此同时，玩家需要挑战被骰子强化过的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10467,
+      "section": "NormalText",
+      "rawKey": "suit_item_15309_2|seasonsuit_item_15223_2",
+      "en": "Lush Foliage (Ⅲ)",
+      "zh": "枝繁叶茂（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10468,
+      "section": "NormalText",
+      "rawKey": "suit_item_15310_2|seasonsuit_item_15224_2",
+      "en": "Allies Summon (Ⅲ)",
+      "zh": "呼朋引伴（3级）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10469,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50236|devicecomp_desc_50236_1",
+      "en": "After every 4 attacks by Hound, the next attack restores 25% main Weapon's skill resources. Using Weapon Skill restores 10% Hound energy",
+      "zh": "碧霄每攻击4次，下一次攻击将回复当前手持武器25%武器技能资源；释放武器技能时回复10%碧霄能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10470,
+      "section": "NormalText",
+      "rawKey": "s6diceability_name_51349",
+      "en": "Element Clip",
+      "zh": "元素弹匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10471,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51340_1|s6diceability_desc_51385_1",
+      "en": "[Auto] Every 5s, call down Thunder on 2 enemies within 12m, causing 1.5s imprison and (100 + Ascension Level*50) Lightning DMG",
+      "zh": "【自动】每5秒对周围12米范围内的2个敌人降下落雷，造成1.5秒禁锢与少量（100+觉醒等级*50）雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10472,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51340_2|s6diceability_desc_51385_2",
+      "en": "[Auto] Every 5s, call down Thunder on 3 enemies within 12m, causing 1.5s imprison and (150 + Ascension Level*75) Lightning DMG",
+      "zh": "【自动】每5秒对周围12米范围内的3个敌人降下落雷，造成1.5秒禁锢与少量（150+觉醒等级*75）雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10473,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51340_3|s6diceability_desc_51385_3",
+      "en": "[Auto] Every 5s, call down Thunder on 3 enemies within 12m, causing 1.5s imprison and (200 + Ascension Level*100) Lightning DMG. If target is affected by a Others control effect while controlled, remove it and instantly deal (600+Ascension Level*200) Lightning DMG",
+      "zh": "【自动】每5秒对周围12米范围内的3个敌人降下落雷，造成1.5秒禁锢与少量（200+觉醒等级*100）雷电伤害。若敌人在被控制期间受到其他控制效果，则消除其他控制效果并立即造成（600+觉醒等级*200）点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10474,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51340_4|s6diceability_desc_51385_4",
+      "en": "[Auto] Every 5s, call down Thunder on 3 enemies within 12m, causing 1.5s imprison and (300 + Ascension Level*150) Lightning DMG. If target is affected by a Others control effect while controlled, remove it and instantly deal (900+Ascension Level*300) Lightning DMG",
+      "zh": "【自动】每5秒对周围12米范围内的3个敌人降下落雷，造成1.5秒禁锢与少量（300+觉醒等级*150）雷电伤害。若敌人在被控制期间受到其他控制效果，则消除其他控制效果并立即造成（900+觉醒等级*300）点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10475,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51340_5|s6diceability_desc_51385_5",
+      "en": "[Auto] Every 3s, call down Thunder on all enemies within 16m, causing 1.5s imprison and (600 + Ascension Level*300) Lightning DMG. If target is affected by a Others control effect while controlled, remove it and instantly deal (1800+Ascension Level*600) Lightning DMG",
+      "zh": "【自动】每3秒对周围16米范围内的所有敌人降下落雷，造成1.5秒禁锢与少量（600+觉醒等级*300）雷电伤害。若敌人在被控制期间受到其他控制效果，则消除其他控制效果并立即造成（1800+觉醒等级*600）点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10476,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51363_2|s6diceability_desc_51386_2",
+      "en": "[Auto] Every 5s, drop 2 Fortune Meteor, each dealing (total value of equipped Dice*10+100) Fire DMG 2 times",
+      "zh": "【自动】每5秒落下2颗承载了鸿运的流星，对怪物造成2次（装配骰子总点数*10+100）的火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10477,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51363_3|s6diceability_desc_51386_3",
+      "en": "[Auto] Every 5s, drop 2 Fortune Meteor, each dealing (total value of equipped Dice*15+200) Fire DMG 2 times; If the total value of equipped Dice>45, gain 1 stack per 10 kills/assists (max 10 stacks). Each stack increases total dice value for Fortune Meteor damage calculation by 1",
+      "zh": "【自动】每5秒落下2颗承载了鸿运的流星，对怪物造成2次（装配骰子总点数*15+200）的火焰伤害。如果装配的骰子总点数超过45，每击败或协助击败10名敌人获得一层状态（最多10层）。每层状态令鸿运流星伤害判定时的骰子总点数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10478,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51363_4|s6diceability_desc_51386_4",
+      "en": "[Auto] Every 5s, drop 3 Fortune Meteor, each dealing (total value of equipped Dice*20+200) Fire DMG 3 times; If the total value of equipped Dice>45, gain 1 stack per 10 kills/assists (max 25 stacks). Each stack increases total dice value for Fortune Meteor damage calculation by 1",
+      "zh": "【自动】每3秒落下3颗承载了鸿运的流星，对怪物造成3次（装配骰子总点数*20+200）的火焰伤害。如果装配的骰子总点数超过45，每击败或协助击败10名敌人获得一层状态（最多25层）。每层状态令鸿运流星伤害判定时的骰子总点数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10479,
+      "section": "NormalText",
+      "rawKey": "s6diceability_desc_51363_5|s6diceability_desc_51386_5",
+      "en": "[Auto] Every 5s, drop 4 Fortune Meteor, each dealing (total value of equipped Dice*25+400) Fire DMG 4 times; If the total value of equipped Dice>45, gain 1 stack per 10 kills/assists (max 25 stacks). Each stack increases total dice value for Fortune Meteor damage calculation by 1",
+      "zh": "【自动】每3秒落下4颗承载了鸿运的流星，对怪物造成4次（装配骰子总点数*25+400）的火焰伤害。如果装配的骰子总点数超过45，每击败或协助击败10名敌人获得一层状态（最多25层）。每层状态令鸿运流星伤害判定时的骰子总点数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10487,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50235|devicecomp_desc_50235_1",
+      "en": "When Verdant Orb Explosion triggers, releases Datura smoke for 4s (CD 7s). Enemies in Datura get +1 [Parasite] stack from [Verdant Orb]. For each +1 max Datura stack, max [Parasite] stacks +2",
+      "zh": "森源法球爆炸时释放岚烟烟雾，持续4秒（冷却时间7秒）。岚烟影响下的敌人受到【森源法球】添加的【寄生】层数+1。岚烟层数上限每增加1层，【寄生】层数上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10488,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50238|devicecomp_desc_50238_1",
+      "en": "When Cang Jue is in Datura, each skill hit +20% skill DMG for 5s (max 20 stacks), and applies 1 stack of \"Lan\" to hit enemies",
+      "zh": "苍玦处于岚烟中且每次造成技能伤害时，技能伤害增加20%，持续5秒（最多20层），并对命中的敌人施加一层“岚”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10489,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50239|devicecomp_desc_50239_1",
+      "en": "Hound prioritizes enemies with [Shadowbind]. Each time Hound deals DMG, also deals 50% Explosion DMG in a 0.8m radius",
+      "zh": "碧霄优先攻击带有【缚影印】的敌人。碧霄每次造成伤害时，额外造成1次范围0.8米的50%爆炸伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10490,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50240|devicecomp_desc_50240_1",
+      "en": "When Cang Jue cost Vigour, Matrix gains 50% of Cost energy. +4% final DMG to allied projectiles per 10 energy in Matrix",
+      "zh": "苍玦消耗气元时，守矩获得消耗量50%的能量。守矩每有10点能量，屏障对友方投射物的最终伤害提升效果提高4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10493,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1001",
+      "en": "Reroll",
+      "zh": "重掷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10494,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1003",
+      "en": "Refine",
+      "zh": "加工",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10495,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1005",
+      "en": "Copy",
+      "zh": "复制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10496,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1006",
+      "en": "Third Count",
+      "zh": "数三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10497,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1009",
+      "en": "Fuse",
+      "zh": "合成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10498,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1010",
+      "en": "Data Blackhole",
+      "zh": "数字黑洞",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10499,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1011",
+      "en": "Convert",
+      "zh": "转换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10500,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1012",
+      "en": "Recycle Enhance",
+      "zh": "强化分解",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10501,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1013",
+      "en": "Split",
+      "zh": "拆分",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10502,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1014",
+      "en": "Stargaze",
+      "zh": "观星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10503,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1015",
+      "en": "Charge Boost",
+      "zh": "充能增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10504,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1016",
+      "en": "Storage Interest",
+      "zh": "储存利息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10505,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_name_1017",
+      "en": "Lucky Number",
+      "zh": "幸运数字",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10506,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1001",
+      "en": "Select a rolled Dice to reroll",
+      "zh": "选择一个已投掷的骰子，使其重新投掷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10507,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1003",
+      "en": "Select a thrown Dice to +1 to 4 points. If it exceeds the Dice's max value, subtract the max value",
+      "zh": "选择一个已投掷的骰子，使其骰子点数增加1~4点，如果超过骰子最大点数则减去最大点数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10508,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1004",
+      "en": "Select an unused Dice to roll twice, taking the higher result as the final outcome",
+      "zh": "骰子进行投掷时，可投掷出2个点数并将更大的点数最为最终结果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10509,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1005",
+      "en": "Select a Dice to Copy; Obtain an identical unused Dice",
+      "zh": "选择一个骰子进行复制，获得一个尚未投掷的相同骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10510,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1006|s6dicespecialitem_desc_1018",
+      "en": "Double chance for 3 or multiples of 3 when rolling Dice",
+      "zh": "骰子进行投掷时，点数为3和3的倍数的数字概率翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10511,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1009",
+      "en": "Select 3 rolled Dice to merge; their effects and quality determine the new Dice",
+      "zh": "选择3个已投掷的骰子进行合成，根据所选骰子的效果与品质生成新的骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10512,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1010",
+      "en": "Randomly pick a number X (1-6); this roll can't result in X, X+3, or X+6",
+      "zh": "在1~6之间随机抽取一个点数X，本次投掷不会出现X、X+3、X+6",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10513,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1011",
+      "en": "Convert a rolled Dice to choose 1 of 3 random Dice, inheriting its original quality and value",
+      "zh": "选择一个已投掷的骰子进行转换，从3个随机骰子中选择一个作为骰子效果，骰子的品质与点数不变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10514,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1012",
+      "en": "50% chance to Obtain 4 energy when Recycling Dice",
+      "zh": "回收骰子时，有50%概率获得4点鸿运砂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10515,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1013",
+      "en": "When rolling Rare or Legendary Dice, split into 2/3 six-sided dice and use the total sum as the final result",
+      "zh": "骰子进行投掷时，将骰子拆为N个6面骰，分别投掷6面骰并将投掷结果相加作为骰子的点数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10516,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1014",
+      "en": "After Use, all Dice in the next Dice selection pack are rolled",
+      "zh": "使用后，下一个骰子自选包中的骰子都是已投掷的状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10517,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1015",
+      "en": "+50% active Fortune Card Charge Speed",
+      "zh": "主动改运灵宝充能加快50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10518,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1016",
+      "en": "Gain +1 energy after switching stages for every 5 energy owned (up to 5)",
+      "zh": "每拥有5点鸿运砂，切关时获得1点鸿运砂（最多获得5点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10519,
+      "section": "NormalText",
+      "rawKey": "s6dicespecialitem_desc_1017",
+      "en": "When roll result is 2/7/14, randomly add 1-4 points",
+      "zh": "投掷结果为2或7或14时，骰子的点数随机增加1-4点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10520,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1003|seasontask_desc_4007_1003|seasontask_desc_4008_1003|seasontask_desc_4009_1003",
+      "en": "Obtain 50 Secondary Skill charges in total",
+      "zh": "累计获得50次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10521,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1006",
+      "en": "Hit enemy's weak point 300 times",
+      "zh": "累计命中敌人弱点300次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10522,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1007",
+      "en": "Accumulate opening 10 dropped crystals",
+      "zh": "累计打开10个掉落水晶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10523,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1008",
+      "en": "Buy out all Peddler items 2 times in one In-game run",
+      "zh": "单局游戏中，买光行脚商的商品2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10524,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1011",
+      "en": "Accumulate Buy 30 Dice at Fortune Merchant",
+      "zh": "累计在鸿运商人处购买30个骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10525,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1012",
+      "en": "Select a red-grade Affix Dice",
+      "zh": "装配一个红色品质词条的骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10526,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1013",
+      "en": "Purchase 30 Occult Scrolls",
+      "zh": "累计在行脚商处购买30个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10527,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1014|seasontask_desc_4007_1014",
+      "en": "Cumulatively deal 10 million damage with Weapon Skill",
+      "zh": "累计使用武器技能造成1000万点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10528,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1015",
+      "en": "Obtain 6 or more Legendary Dice in a single In-game run",
+      "zh": "单局游戏内获得6个及以上的传说品质骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10529,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1016",
+      "en": "Accumulate Obtain 1000 Fortune Gem points",
+      "zh": "累计获得1000点鸿运砂点数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10530,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1017",
+      "en": "Equip 6 Dice of the same type and defeat a Boss in a single In-game run",
+      "zh": "单局游戏中，装备6个相同分类的骰子击败一次首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10531,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1018|seasontask_desc_4007_1018|seasontask_desc_4008_1018|seasontask_desc_4009_1018",
+      "en": "Spend 100000 Copper in total",
+      "zh": "累计消耗100000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10532,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1019",
+      "en": "Use active Fortune Card 10 times in a single In-game run",
+      "zh": "单局游戏中，使用10次主动改运灵宝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10533,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1020",
+      "en": "Accumulate Buy 3 red-grade Affix Dice at Fortune Merchant",
+      "zh": "累计在鸿运商人处购买3个红色品质词条的骰子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10534,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4006_1021",
+      "en": "Defeat 500 enemies in the air in a single In-game run",
+      "zh": "单局游戏中，在空中击杀500名敌人",
+      "wrapFont": true
+    }
+  ]
+}

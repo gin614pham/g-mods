@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p11",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 11773,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51689_3",
+      "en": "Primary Skill damage +15%. Primary Skill uses +1",
+      "zh": "主要技能伤害提高10%。主要技能使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11774,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51689_4",
+      "en": "Primary Skill damage +20%. Primary Skill uses +2",
+      "zh": "主要技能伤害提高15%。主要技能使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11775,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51690_1",
+      "en": "Final Damage dealt by actively using Secondary Skill +40%, range and number of targets +20%",
+      "zh": "主动使用次要技能造成的最终伤害提高40%，范围和目标数量增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11776,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51690_2",
+      "en": "Final Damage dealt by actively using Secondary Skill +80%, range and number of targets +40%",
+      "zh": "主动使用次要技能造成的最终伤害提高80%，范围和目标数量增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11777,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51690_3",
+      "en": "After active use, Final Damage dealt by Secondary Skill +120%, range and number of targets +60%, and this bonus lasts 1s",
+      "zh": "主动使用后，次要技能造成的最终伤害提高120%，范围和目标数量增加60%，且该加成持续1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11778,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51690_4",
+      "en": "After active use, Final Damage dealt by Secondary Skill +160%, range and number of targets +80%, and this bonus lasts 2s",
+      "zh": "主动使用后，次要技能造成的最终伤害提高160%，范围和目标数量增加80%，且该加成持续2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11779,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51691_1",
+      "en": "5% of DMG dealt by Secondary Skill is stored. When dealing Weapon DMG, cost 20% of stored DMG to deal equal True DMG",
+      "zh": "次要技能所造成伤害的5%会被储存。造成武器伤害时消耗储存伤害的20%并造成等量真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11780,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51691_2",
+      "en": "10% of DMG dealt by Secondary Skill is stored. When dealing Weapon DMG, cost 20% of stored DMG to deal equal True DMG",
+      "zh": "次要技能所造成伤害的10%会被储存。造成武器伤害时消耗储存伤害的20%并造成等量真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11781,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51691_3",
+      "en": "15% of DMG dealt by Secondary Skill and 20% of overflow DMG is stored. When dealing Weapon DMG, cost 20% of stored DMG to deal equal True DMG",
+      "zh": "次要技能所造成伤害的15%和溢出伤害的20%会被储存。造成武器伤害时消耗储存伤害的20%并造成等量真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11782,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51691_4",
+      "en": "20% of DMG dealt by Secondary Skill and 40% of overflow DMG is stored. When dealing Weapon DMG, cost 20% of stored DMG to deal equal True DMG",
+      "zh": "次要技能所造成伤害的20%和溢出伤害的40%会被储存。造成武器伤害时消耗储存伤害的20%并造成等量真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11783,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51692_1",
+      "en": "Causes 10% slow effect and increases Weapon DMG taken by 10%",
+      "zh": "造成10%迟缓效果并使其受到的武器伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11784,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51692_2",
+      "en": "Causes 20% slow effect and increases Weapon DMG taken by 20%",
+      "zh": "造成20%迟缓效果并使其受到的武器伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11785,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51692_3",
+      "en": "Causes 30% slow effect and increases Weapon DMG taken by 30%. If reapplied to a target already affected by mark, the effect of mark is increased by 25% (max once) and duration is refreshed",
+      "zh": "造成30%迟缓效果并使其受到的武器伤害增加30%。若对被标记影响的目标再次施加标记，则使标记效果提高25%（最多生效1次），并刷新持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11786,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51692_4",
+      "en": "Causes 40% slow effect and increases Weapon DMG taken by 40%, CD -3s. If reapplied to a target already affected by mark, the effect of mark is increased by 50% (max once) and duration is refreshed",
+      "zh": "造成40%迟缓效果并使其受到的武器伤害增加40%，冷却时间减少3秒。若对被标记影响的目标再次施加标记，则使标记效果提高50%（最多生效1次），并刷新持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11787,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51693_1",
+      "en": "Non-Critical Weapon DMG increased by 10%. When reserve ammo is not less than 50%, lose 2 random type reserve ammo per 1s",
+      "zh": "武器的非暴击伤害提高10%。备弹量不少于50%时，每1秒损失2发随机类型备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11788,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51693_2",
+      "en": "Non-Critical Weapon DMG increased by 20%. When reserve ammo is not less than 40%, lose 2 random type reserve ammo per 1s",
+      "zh": "武器的非暴击伤害提高20%。备弹量不少于40%时，每1秒损失2发随机类型备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11789,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51693_3",
+      "en": "Non-Critical Weapon DMG increased by 30%, and increased by an additional 10% when reserve ammo is not less than 30%, while losing 2 random type reserve ammo per 1s",
+      "zh": "武器的非暴击伤害提高30%，且备弹量不少于30%时额外提高10%，同时每1秒损失2发随机类型备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11790,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51693_4",
+      "en": "Non-Critical Weapon DMG increased by 40%, and increased by an additional 30% when reserve ammo is not less than 20%, while losing 2 random type reserve ammo per 1s",
+      "zh": "武器的非暴击伤害提高40%，且备弹量不少于30%时额外提高20%，同时每1秒损失2发随机类型备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11791,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51694_1",
+      "en": "When defeating or assisting in defeating Normal enemies/Elite/Boss, there is a {0}/{1}/{2}% chance to drop 1 [Curiosity Box]. After activated points reach 16, it has a 50% chance to become [Enhanced·Curiosity Box]. Damage dealt +{3}%",
+      "zh": "击败或协助击败普通敌人/精英/首领时有{0}/{1}/{2}%的几率掉落1个【秘密魔匣】，激活点数达到16点后，其有50%几率变为【强化·秘密魔匣】。造成伤害增加{3}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11793,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51689_1",
+      "en": "Primary Skill damage +5%",
+      "zh": "主要技能伤害提高5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11794,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_name_51501",
+      "en": "Initial Array",
+      "zh": "初始阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11795,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_name_51502|state_name_39817",
+      "en": "Origin Array",
+      "zh": "起源阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11796,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_name_51503",
+      "en": "Anchor Array",
+      "zh": "伴生阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11797,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_name_51504",
+      "en": "Condensation Array",
+      "zh": "凝元阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11798,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_name_51505",
+      "en": "Unity Array",
+      "zh": "抱一阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11799,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_name_51506",
+      "en": "Dualism Array",
+      "zh": "两仪阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11800,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_desc_51501",
+      "en": "Initial Rune Array",
+      "zh": "初始阵盘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11801,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_desc_51502",
+      "en": "The first 3 Rune Stones purchased from the Rune Stone Merchant will gain 3 Initial activation points, but points required to trigger the highest level effect +2",
+      "zh": "从符石商人处购买的前3个符石将获得3点初始激活点数，但触发最高级效果所需要的点数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11802,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_desc_51503",
+      "en": "After entering the game, 1 Runic Energy worth 6 points that cannot be dismantled, cannot be moved, and can Rotate will be generated in the backpack",
+      "zh": "进入游戏后，背包中将生成1个不可拆卸、不可移动、可以旋转的6点符能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11803,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_desc_51504",
+      "en": "The Runic Energy selection pack sold by the Rune Stone Merchant in Act 1 Boss level cannot be refreshed, but the Runic Energy points inside are additionally increased",
+      "zh": "一幕首领关的符石商人所出售的符能自选包无法刷新，但其中的符能点数获得额外提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11804,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_desc_51505",
+      "en": "Upon entering the game, 1 special Array Grid is generated in the inventory. This Array Grid initially gains 1 point. When its total points reach 10, all other Equipped Rune Stones gain 1 point",
+      "zh": "进入游戏后，背包内将生成1个特殊阵格：该阵格初始获得1点点数，当其总点数不小于10点时，所有其他已装配符石获得1点点数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11805,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_desc_51506",
+      "en": "After entering the game, 2 Special Array Grids will be generated in the backpack: if Main Array Grid gains x points, Sub Array Grid gains x/2 points",
+      "zh": "进入游戏后，背包内将生成2个特殊阵格：若主阵格获得x点点数，则副阵格获得x/2点点数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11806,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2142_1",
+      "en": "Primary Skill CD is reduced. For every Primary Skill cast, CD increases and Primary Skill damage increases. Resets after changing stages",
+      "zh": "主要技能冷却时间减少。每施放1次主要技能，冷却时间增加，同时主要技能伤害提高，切关后重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11807,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2143_1",
+      "en": "For every 1 Primary Skill use owned, Primary Skill damage increases",
+      "zh": "每拥有1次主要技能使用次数，主要技能伤害提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11808,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2144_1",
+      "en": "Weapon and skill charging speed increases, and final damage dealt increases",
+      "zh": "武器和技能的蓄力速度增加，且造成的最终伤害提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11809,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2145_1",
+      "en": "Final Damage dealt by actively using Secondary Skill is increased, range and number of targets increased, while additionally consuming 20% of Secondary Skill capacity. For every 1 consumption, all bonuses increase by 20%. Secondary Skill gains 3s CD after active use",
+      "zh": "主动使用次要技能造成的最终伤害提高，范围和目标数量增加，同时额外消耗次要技能储存上限的20%，每消耗1次则全部加成提高20%。主动使用后次要技能获得3秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11810,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2146_1",
+      "en": "A portion of damage dealt by Secondary Skill is stored. When dealing Weapon DMG, cost a portion of stored damage to deal equal amount of True DMG, 1s CD (when stacking multiple Rune Stones, only the storage damage ratio stacks)",
+      "zh": "次要技能所造成的一部分伤害会被储存。造成武器伤害时，消耗一部分储存伤害并造成等量真实伤害，冷却时间1秒（多个符石叠加时，仅叠加存储伤害的比例）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11811,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2147_1",
+      "en": "Shots apply a mark to the first enemy hit: causes slow effect and increases Weapon DMG taken. CD: 8s. When this enemy is defeated, the mark transfers to the nearest enemy and refreshes duration",
+      "zh": "射击会为首个命中的敌人施加标记：造成迟缓效果并使其受到的武器伤害增加，冷却时间8秒。该敌人被击败后，标记会转移给最近的敌人并刷新持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11835,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1047",
+      "en": "Unlock Rune Array. Refresh count +1 for Rune Stone Selection Pack and Runic Energy Selection Pack items at Rune Stone Merchant",
+      "zh": "解锁阵盘。符石商人处符石自选包和符能自选包商品刷新次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11841,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_unlock_51503",
+      "en": "Unlock after clearing a run with [Origin Array] or [Condensation Array]",
+      "zh": "使用【起源阵】或【凝元阵】通关一局后解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11842,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_unlock_51505",
+      "en": "Unlock at Season Level 40",
+      "zh": "赛季等级40级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11843,
+      "section": "NormalText",
+      "rawKey": "s7specialpassive_unlock_51506",
+      "en": "Unlock after clearing a run with [Anchor Array] or [Unity Array]",
+      "zh": "使用【伴生阵】或【抱一阵】通关一局后解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11956,
+      "section": "NormalText",
+      "rawKey": "seasonpacket_name_1003",
+      "en": "Season Spray Pack",
+      "zh": "赛季喷漆包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11957,
+      "section": "NormalText",
+      "rawKey": "seasonpacket_name_1004",
+      "en": "Combat Spray Pack",
+      "zh": "作战喷漆包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12015,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1051",
+      "en": "New Soul Jade Lock feature: Lock 1/2/3 Soul Jades when 4/8/12 Soul Jades are Inlaid; locked slots will not be selected when Inlaying",
+      "zh": "新增魂玉锁定功能：当已镶嵌魂玉达到4/8/12个时，可以锁定1/2/3个魂玉，其槽位不会在镶嵌魂玉时被选中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12016,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1052",
+      "en": "Soul Pendant Merchant will sell more types of Soul Jade, Unlock Soul Pendant [GLUTTONY'S Devour]. Initial Soul Sand +5, gain extra Soul Sand after completing room challenges",
+      "zh": "魂坠商人将出售更多种类的魂玉，解锁魂坠【吞天之噬】。初始魂砂+5，完成房间挑战后获得额外魂砂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12017,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1053",
+      "en": "Soul Pendants [GLUTTONY'S Devour], [Demon King Orb], [LU WU Shield] will gain more Exclusive Affixes. Unlock Spiritual Blessing [Demon Soul Surge]. Soul Jade Selection Pack price -5",
+      "zh": "魂坠【吞天之噬】、【妖王法球】、【陆吾护盾】将获得更多专属词条。解锁灵佑【妖魂激荡】。魂玉自选包价格-5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12018,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1054",
+      "en": "Unlock Soul Pendant [WIND GOD Tornado], Initial Soul Sand +5, Soul Jade quantity sold by Soul Pendant Merchant +2. Before entering Endless, gain 50 Soul Jade Selection Pack charge after defeating Boss enemies",
+      "zh": "解锁魂坠【风神龙卷】，初始魂砂+5，魂坠商人出售的魂玉数量+2。进入无尽前，击败首领敌人后获得50点魂玉自选包充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12019,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1065",
+      "en": "Unlock Sigil Arts and Cloud Scripts related to [Discard] and [Yin-Yang]",
+      "zh": "解锁【销毁】与【阴阳】相关的符术、云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12020,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1059",
+      "en": "Increased chance for Soul Pendant Merchant to sell discounted Soul Jade",
+      "zh": "魂坠商人出售打折魂玉的几率提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12023,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1005|seasontask_desc_4009_1005",
+      "en": "Deal 200 Critical hits in total",
+      "zh": "累计暴击200次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12024,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1007",
+      "en": "Trigger 4 different Gemini Inscriptions in total",
+      "zh": "累计触发过4个不同的双子铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12025,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1009|seasontask_desc_4009_1009",
+      "en": "Use Primary Skill 100 times in total",
+      "zh": "累计使用100次主要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12026,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1011",
+      "en": "Use Soul Pendant skill 30 times",
+      "zh": "累计使用30次魂坠技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12027,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1012",
+      "en": "Hit 8 enemies simultaneously with Soul Pendant skill in a single run",
+      "zh": "单局游戏中，使用魂坠技能同时命中8名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12028,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1013",
+      "en": "Complete 25 hidden Challenge Events in The Vault in total",
+      "zh": "累计完成藏宝室的隐藏挑战事件25次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12029,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1014|seasontask_desc_4009_1014",
+      "en": "Deal 10000000 DMG with Weapon Skills in total",
+      "zh": "累计使用武器技能造成10000000点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12030,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1015",
+      "en": "Reach 100 max Soul Pendant Energy in a single run",
+      "zh": "单局游戏中，魂坠能量上限达到100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12031,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1016",
+      "en": "Obtain 10 Soul Pendant skill Affixes in total",
+      "zh": "累计获得10次魂坠技能词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12032,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1017",
+      "en": "Soul Pendant skill buff duration exceeds 30s in a single run",
+      "zh": "单局游戏中，魂坠技能状态持续时间超过30秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12033,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1019",
+      "en": "Buy 8 Soul Jade Choice Packs in total in a single run",
+      "zh": "单局游戏中，累计购买8个魂玉自选包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12034,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1020",
+      "en": "Consume 8000 Soul Pendant Energy in total",
+      "zh": "累计消耗8000点魂坠能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12035,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1021|seasontask_desc_4009_1021",
+      "en": "Restore 1000 HP in total in a single run",
+      "zh": "单局游戏中，累计回复1000点生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12036,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1024",
+      "en": "Reach 2000 HP Limit in a single run",
+      "zh": "单局游戏中，生命上限达到2000",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12037,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1025",
+      "en": "Unlock 30 Soul Jade slots in total",
+      "zh": "累计解锁30个魂玉槽位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12038,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1026",
+      "en": "Move 80000 meters in total during Soul Pendant skill duration",
+      "zh": "魂坠技能持续期间，累计移动80000米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12039,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1027|seasontask_desc_4009_1027",
+      "en": "Defeat 500 enemies in [Crystal Vale] in total",
+      "zh": "累计在【暮雪晶谷】击败500名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12040,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1028",
+      "en": "Use [POLE MONARCH Orb] to store a total of 200 million DMG",
+      "zh": "单局游戏中，使用【妖王法球】，累计存储200000000点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12041,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1029",
+      "en": "Defeat or assist in defeating 4000 enemies in total within 10s after using Soul Pendant skill",
+      "zh": "在使用魂坠技能后的10秒内，累计击败或协助击败4000个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12042,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1030",
+      "en": "Used any four Soul Pendant skills",
+      "zh": "累计使用过任意四个魂坠技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12043,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1031|seasontask_desc_4009_1031",
+      "en": "Obtain 30 Enhanced Occult Scrolls in total",
+      "zh": "累计获得30个强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12044,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1032",
+      "en": "Shield/Armor changes by 80000 points in total",
+      "zh": "护盾/护甲值累计变化80000点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12045,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1033",
+      "en": "Dash 400 times while transformed into Tornado",
+      "zh": "化身龙卷期间，累计冲刺400次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12046,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1035",
+      "en": "Buy 10 discounted Soul Jades in a single run",
+      "zh": "单局游戏中，购买10个打折魂玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12047,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1036",
+      "en": "Restore 8000 Energy via Soul Jades in total",
+      "zh": "通过魂玉，累计回复8000点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12048,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1037",
+      "en": "Have 800 Soul Sand remaining at the end of the game",
+      "zh": "游戏结束时，累计剩余800个魂砂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12049,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1039",
+      "en": "Reach 12 Soul Jade slots in a single run",
+      "zh": "单局游戏中，魂玉槽位达到12个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12050,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1041",
+      "en": "Refresh at the Merchant 100 times in total",
+      "zh": "累计在商人处刷新100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12051,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1042",
+      "en": "In-game, equip 11 Legendary Soul Jades simultaneously",
+      "zh": "单局游戏中，同时装配11个传说品质魂玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12052,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1044|seasontask_desc_4009_1044",
+      "en": "Overkill 100000000 DMG in total",
+      "zh": "累计溢出100000000点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12053,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1045",
+      "en": "Deal 10000 hits with Soul Pendant skill in total",
+      "zh": "累计使用魂坠技能造成10000次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12054,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1047|seasontask_desc_4009_1047",
+      "en": "Complete 80 room challenges in total",
+      "zh": "累计完成80次房间挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12055,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4008_1050|seasontask_desc_4009_1050",
+      "en": "Defeat all Bosses in total",
+      "zh": "累计击败所有首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12059,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2001|s8ability_name_51701",
+      "en": "Energy Storage",
+      "zh": "储能秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12060,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2002|s8ability_name_51702",
+      "en": "Energy Recovery",
+      "zh": "回能秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12061,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2004|s8ability_name_51704",
+      "en": "Power Boost",
+      "zh": "威力增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12062,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2007|s8ability_name_51707",
+      "en": "Spirit Recovery",
+      "zh": "灵气回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12063,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2012|state_name_39749|s8ability_name_51712",
+      "en": "Soul Power Boost",
+      "zh": "魂法增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12064,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2014|s8ability_name_51714",
+      "en": "Soul Power Haste",
+      "zh": "魂法加速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12065,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2020|s9talisman_name_52227",
+      "en": "Quick Charge",
+      "zh": "快速充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12066,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2021|s8ability_name_51721",
+      "en": "Reserve Ammo",
+      "zh": "后备弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12067,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2024|s8ability_name_51724",
+      "en": "Mana Reserve",
+      "zh": "魔法储备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12068,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2052|s8ability_name_51752",
+      "en": "Mana Recovery",
+      "zh": "魔法回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12069,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2058|state_name_39836|s8ability_name_51758",
+      "en": "Soul Weapon Critical",
+      "zh": "魂武暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12070,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2065|s8ability_name_51765|state_name_39939|s9seal_name_52422",
+      "en": "Spirit Reserve",
+      "zh": "灵力储备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12071,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2066|s8gemitem_name_2074|s8ability_name_51766|s8ability_name_51774",
+      "en": "Energy Shield",
+      "zh": "能量护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12072,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2073|s8ability_name_51773",
+      "en": "Blood Shield",
+      "zh": "血气护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12073,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2077|s8ability_name_51777",
+      "en": "Weakness Reveal",
+      "zh": "弱点揭示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12074,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2079|s8ability_name_51779",
+      "en": "Lucky Charge",
+      "zh": "幸运充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12075,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2080|s8ability_name_51780",
+      "en": "Level Infusion",
+      "zh": "等级注能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12076,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2093|s8ability_name_51793",
+      "en": "Energy Flow",
+      "zh": "能量流转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12077,
+      "section": "NormalText",
+      "rawKey": "s8gemitem_name_2099|s8ability_name_51799",
+      "en": "Drain Magic",
+      "zh": "汲能魔法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12078,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51701_1",
+      "en": "Soul Pendant Energy Cap +10",
+      "zh": "魂坠能量上限增加10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12079,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51701_2",
+      "en": "Soul Pendant Energy Cap +15",
+      "zh": "魂坠能量上限增加15",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12080,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51701_3",
+      "en": "Soul Pendant Energy Cap +20",
+      "zh": "魂坠能量上限增加20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12081,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51702_1",
+      "en": "+4% Soul Pendant Energy recovered per 5s",
+      "zh": "每5秒回复4%的魂坠能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12082,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51702_2",
+      "en": "+6% Soul Pendant Energy recovered per 5s",
+      "zh": "每5秒回复6%的魂坠能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12083,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51702_3",
+      "en": "Restore 9% Soul Pendant energy every 5s",
+      "zh": "每5秒回复9%的魂坠能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12084,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51704_1",
+      "en": "+13% Soul Pendant skill Final DMG",
+      "zh": "魂坠技能最终伤害提高13%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12085,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51704_2",
+      "en": "+20% Soul Pendant skill Final DMG",
+      "zh": "魂坠技能最终伤害提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12086,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51704_3",
+      "en": "+30% Soul Pendant Skill Final DMG",
+      "zh": "魂坠技能最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12087,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51707_1",
+      "en": "Restore 1 Secondary Skill use per 32 Soul Pendant Energy Cost",
+      "zh": "每消耗32点魂坠能量，回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12088,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51707_2",
+      "en": "Restore 1 Secondary Skill use per 24 Soul Pendant Energy Cost",
+      "zh": "每消耗24点魂坠能量，回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12089,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51707_3",
+      "en": "Restore 1 Secondary Skill use per 16 Soul Pendant Energy Cost",
+      "zh": "每消耗16点魂坠能量，回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12090,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51710_1",
+      "en": "<sprite name=img_weapon>During Soul Pendant skill duration, primary weapon Magazine is replaced with Special Magazine (excluding Charge Weapons, Melee Weapons, Ejectors, Staffs, etc.), firing all rounds in Special Magazine when shooting. Special Magazine has 4 rounds, +15% Accuracy and Stability, cost 8 Energy per shot",
+      "zh": "<sprite name=img_weapon>魂坠技能持续期间，主武器弹夹被替换为特殊弹夹（蓄力武器、近战武器、喷射器、法杖等除外），射击时可将特殊弹夹内的子弹全部射出。特殊弹夹拥有4发子弹，精准性与稳定性提高15%，每次射击消耗8点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12091,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51710_2",
+      "en": "<sprite name=img_weapon>During Soul Pendant skill duration, primary weapon magazine is replaced with Special Magazine (excluding Charge Weapons, Melee Weapons, Ejectors, Staffs, etc.), firing all rounds in Special Magazine when shooting. Special Ammo has 6 rounds, +30% Accuracy and Stability, cost 8 Energy per shot",
+      "zh": "<sprite name=img_weapon>魂坠技能持续期间，主武器弹夹被替换为特殊弹夹（蓄力武器、近战武器、喷射器、法杖等除外），射击时可将特殊弹夹内的子弹全部射出。特殊弹夹拥有6发子弹，精准性与稳定性提高30%，每次射击消耗8点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12092,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51710_3",
+      "en": "<sprite name=img_weapon>During Soul Pendant skill duration, primary weapon magazine is replaced with Special Magazine (excluding Charge Weapons, Melee Weapons, Ejectors, Staffs, etc.), firing all rounds in Special Magazine when shooting. Special Magazine hold 8 rounds, +50% Accuracy and Stability, cost 8 Energy per shot",
+      "zh": "<sprite name=img_weapon>魂坠技能持续期间，主武器弹夹被替换为特殊弹夹（蓄力武器、近战武器、喷射器、法杖等除外），射击时可将特殊弹夹内的子弹全部射出。特殊弹夹拥有8发子弹，精准性与稳定性提高50%，每次射击消耗8点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12093,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51712_1",
+      "en": "For every 1s of continuous Soul Pendant skill casting, Primary Skill DMG +5% (max 100%), lasting for 3s after Soul Pendant skill ends",
+      "zh": "魂坠技能每持续施放1秒，主要技能伤害增加5%（最高100%），魂坠技能结束后再持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12094,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51712_2",
+      "en": "For every 1s of continuous Soul Pendant skill casting, Primary Skill DMG +8% (max 160%), lasting for 3s after Soul Pendant skill ends",
+      "zh": "魂坠技能每持续施放1秒，主要技能伤害增加8%（最高160%），魂坠技能结束后再持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12095,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51712_3",
+      "en": "+12% Primary Skill DMG per 1s of continuous Soul Pendant Skill (max 240%), lasts for 3s after Soul Pendant Skill ends",
+      "zh": "魂坠技能每持续施放1秒，主要技能伤害增加12%（最高240%），魂坠技能结束后再持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12096,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51720_1",
+      "en": "-2% Weapon Skill resources Cap per 15 Soul Pendant Energy Cap (max 20%)",
+      "zh": "每有15点魂坠能量上限，武器技能资源上限减少2%（最高16%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12097,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51720_2",
+      "en": "-3% Weapon Skill resources Cap per 15 Soul Pendant Energy Cap (max 30%)",
+      "zh": "每有15点魂坠能量上限，武器技能资源上限减少3%（最高24%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12098,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51720_3",
+      "en": "For every 15 max Soul Pendant energy, -4.5% max Weapon Skill resources (max 36%)",
+      "zh": "每有15点魂坠能量上限，武器技能资源上限减少4.5%（最高36%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12099,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51721_1",
+      "en": "Restore 12% primary weapon reserve ammo after casting Soul Pendant Skill",
+      "zh": "施放魂坠技能后，回复主武器备弹的12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12100,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51721_2",
+      "en": "Restore 18% primary weapon reserve ammo after casting Soul Pendant Skill",
+      "zh": "施放魂坠技能后，回复主武器备弹的18%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12101,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51721_3",
+      "en": "Restore 27% primary weapon reserve ammo after casting Soul Pendant Skill",
+      "zh": "施放魂坠技能后，回复主武器备弹的27%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12102,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51722_1",
+      "en": "Obtain 2 Weapon Skill resources per 20 Soul Pendant Energy recovered",
+      "zh": "每回复20点魂坠能量，获得2点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12103,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51722_2",
+      "en": "Obtain 3 Weapon Skill resources per 20 Soul Pendant Energy recovered",
+      "zh": "每回复20点魂坠能量，获得3点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12104,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51722_3",
+      "en": "Obtain 4 Weapon Skill resources per 20 Soul Pendant Energy recovered",
+      "zh": "每回复20点魂坠能量，获得4点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12105,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51723_1",
+      "en": "For every 10 max Soul Pendant energy, Secondary Skill range and target count +2%",
+      "zh": "每有10点魂坠能量上限，次要技能范围和目标数量增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12106,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51723_2",
+      "en": "For every 10 max Soul Pendant energy, Secondary Skill range and target count +3%",
+      "zh": "每有10点魂坠能量上限，次要技能范围和目标数量增加3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12107,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51723_3",
+      "en": "For every 10 max Soul Pendant energy, Secondary Skill range and target count +4.5%",
+      "zh": "每有10点魂坠能量上限，次要技能范围和目标数量增加4.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12108,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51724_1|s8ability_intro_51724_2",
+      "en": "Obtain 1 Primary Skill use per 45 Soul Pendant Energy Cap (max 1)",
+      "zh": "每有60点魂坠能量上限，获得1次主要技能使用次数（最多2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12109,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51724_3",
+      "en": "Obtain 1 Primary Skill use per 45 Soul Pendant Energy Cap (max 3)",
+      "zh": "每有40点魂坠能量上限，获得1次主要技能使用次数（最多3次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12110,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51727_2|s8ability_intro_51727_1",
+      "en": "Converts non-attribute Primary, Secondary, and Soul Pendant DMG Type to Fire DMG",
+      "zh": "使无属性主要、次要、魂坠的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12111,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51727_3",
+      "en": "Converts non-attribute Primary, Secondary, and Soul Pendant DMG Type to Fire DMG, +25% Fire Element counter effect",
+      "zh": "使无属性主要、次要、魂坠的伤害类型转化为火焰伤害，火焰伤害的元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12112,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51728_2|s8ability_intro_51728_1",
+      "en": "Converts non-attribute Primary, Secondary, and Soul Pendant DMG Type to Corrosion DMG",
+      "zh": "使无属性主要、次要、魂坠的伤害类型转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12113,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51728_3",
+      "en": "Converts non-attribute Primary, Secondary, and Soul Pendant DMG Type to Corrosion DMG, +25% Corrosive Element counter effect",
+      "zh": "使无属性主要、次要、魂坠的伤害类型转化为腐蚀伤害，腐蚀伤害的元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12114,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51729_2|s8ability_intro_51729_1",
+      "en": "Converts non-attribute Primary, Secondary, and Soul Pendant DMG Type to Lightning DMG",
+      "zh": "使无属性主要、次要、魂坠的伤害类型转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12115,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51729_3",
+      "en": "Converts non-attribute Primary, Secondary, and Soul Pendant DMG Type to Lightning DMG, +25% Lightning Element counter effect",
+      "zh": "使无属性主要、次要、魂坠的伤害类型转化为雷电伤害，雷电伤害的元素克制效果增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12116,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51730_1",
+      "en": "For every 5 max Soul Pendant energy, Elemental Effect Chance +0.4%",
+      "zh": "每有5点魂坠能量上限，元素异常几率提高0.4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12117,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51730_2",
+      "en": "For every 5 max Soul Pendant energy, Elemental Effect Chance +0.6%",
+      "zh": "每有5点魂坠能量上限，元素异常几率提高0.6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12118,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51730_3",
+      "en": "For every 5 max Soul Pendant energy, Elemental Effect Chance +1%",
+      "zh": "每有5点魂坠能量上限，元素异常几率提高1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12119,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51732_1",
+      "en": "For every 5 max Soul Pendant energy, max HP +0.8%",
+      "zh": "每有5点魂坠能量上限，生命上限增加0.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12120,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51732_2",
+      "en": "For every 5 max Soul Pendant energy, max HP +1.2%",
+      "zh": "每有5点魂坠能量上限，生命上限增加1.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12121,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51732_3",
+      "en": "For every 5 max Soul Pendant energy, max HP +1.8%",
+      "zh": "每有5点魂坠能量上限，生命上限增加1.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12122,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51733_1",
+      "en": "+20% Final DMG dealt when Shield/Armor is full. Gain 1 stack of Crystal Shield every 5s (up to 1 stack), blocking the next damage and granting 1s of damage immunity",
+      "zh": "护盾/护甲为满时，造成的最终伤害提高20%，每5秒获得1层琉璃之盾（最多1层），抵挡下次伤害并获得1秒免伤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12123,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51733_2",
+      "en": "+30% Final DMG dealt when Shield/Armor is full. Gain 1 stack of Crystal Shield every 5s (up to 2 stacks), blocking the next damage and granting 1s of damage immunity",
+      "zh": "护盾/护甲为满时，造成的最终伤害提高30%，每5秒获得1层琉璃之盾（最多2层），抵挡下次伤害并获得1秒免伤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12124,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51733_3",
+      "en": "+40% Final DMG dealt when Shield/Armor is full. Gain 1 stack of Crystal Shield every 5s (up to 3 stacks), blocking the next damage and granting 1s of damage immunity",
+      "zh": "护盾/护甲为满时，造成的最终伤害提高40%，每5秒获得1层琉璃之盾（最多3层），抵挡下次伤害并获得1秒免伤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12125,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51737_1",
+      "en": "<sprite name=img_ThirdskillDMG>During Soul Pendant skill duration, for every 40 HP restored, fire 1 Auto-tracking projectile, dealing (250+75*Ascension Level) normal DMG to enemies within 4m on hit, +2% DMG per 50 Max HP",
+      "zh": "<sprite name=img_ThirdskillDMG>魂坠技能持续期间，每回复40点生命值会发射1发自动追踪的弹道，命中时对4米范围内的敌人造成（250+75*觉醒等级）点普通伤害，每有50点生命上限，该伤害提高2%，",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12126,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51737_2",
+      "en": "<sprite name=img_ThirdskillDMG>During Soul Pendant skill duration, for every 30 HP restored, fire 1 Auto-tracking projectile, dealing (250+75*Ascension Level) normal DMG to enemies within 4m on hit, +3% DMG per 50 Max HP",
+      "zh": "<sprite name=img_ThirdskillDMG>魂坠技能持续期间，每回复30点生命值会发射1发自动追踪的弹道，命中时对4米范围内的敌人造成（250+75*觉醒等级）点普通伤害，每有50点生命上限，该伤害提高3%，",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12127,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51737_3",
+      "en": "<sprite name=img_ThirdskillDMG>During Soul Pendant skill duration, for every 20 HP restored, fire 1 Auto-tracking projectile, dealing (250+75*Ascension Level) normal DMG to enemies within 4m on hit, +4% DMG per 50 Max HP",
+      "zh": "<sprite name=img_ThirdskillDMG>魂坠技能持续期间，每回复20点生命值会发射1发自动追踪的弹道，命中时对4米范围内的敌人造成（250+75*觉醒等级）点普通伤害，每有50点生命上限，该伤害提高4%，",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12128,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51739_1",
+      "en": "<sprite name=img_weapon>During Soul Pendant skill, when Shield/Armor is above 110, automatically consume the excess, consuming 30 points each time to gain 1 stack, up to 20 stacks. Consume 1 stack when shooting to fire 2 auto-tracking projectiles, dealing 80% Weapon DMG on hit",
+      "zh": "<sprite name=img_weapon>魂坠技能持续期间，当护盾/护甲值高于110时，会自动消耗超出部分，每次消耗30点并获得1层状态，直到叠满20层。射击时消耗1层状态，并发射2条自动追踪的弹道，命中时造成80%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12129,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51739_2",
+      "en": "<sprite name=img_weapon>During Soul Pendant skill, when Shield/Armor is above 110, automatically consume the excess, consuming 30 points each time to gain 1 stack, up to 20 stacks. Consume 1 stack when shooting to fire 3 auto-tracking projectiles, dealing 80% Weapon DMG on hit",
+      "zh": "<sprite name=img_weapon>魂坠技能持续期间，当护盾/护甲值高于110时，会自动消耗超出部分，每次消耗30点并获得1层状态，直到叠满20层。射击时消耗1层状态，并发射3条自动追踪的弹道，命中时造成80%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12130,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51739_3",
+      "en": "<sprite name=img_weapon>During Soul Pendant skill, when Shield/Armor is above 110, automatically consume the excess, consuming 30 points each time to gain 1 stack, up to 20 stacks. Consume 1 stack when shooting to fire 4 auto-tracking projectiles, dealing 80% Weapon DMG on hit",
+      "zh": "<sprite name=img_weapon>魂坠技能持续期间，当护盾/护甲值高于110时，会自动消耗超出部分，每次消耗30点并获得1层状态，直到叠满20层。射击时消耗1层状态，并发射4条自动追踪的弹道，命中时造成80%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12131,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51752_3",
+      "en": "Gain 1 temporary use of Primary Skill per 40 Soul Pendant energy restored (max capacity 3)",
+      "zh": "每回复40点魂坠能量，获得1次主要技能临时使用次数（最多储存3次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12132,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51756_1",
+      "en": "Per 5 Soul Pendant energy restored, Secondary Skill Final DMG +4%, range and target count +3% (max 12 stacks). Consume all stacks after actively using Secondary Skill",
+      "zh": "每回复5点魂坠能量，次要技能最终伤害提高4%，范围和目标数量增加3%（最多12层）。主动使用次要技能后消耗全部层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12133,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51756_2",
+      "en": "Per 5 Soul Pendant energy restored, Secondary Skill Final DMG +6%, range and target count +4.5% (max 12 stacks). Consume all stacks after actively using Secondary Skill",
+      "zh": "每回复5点魂坠能量，次要技能最终伤害提高6%，范围和目标数量增加4.5%（最多12层）。主动使用次要技能后消耗全部层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12134,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51756_3",
+      "en": "Per 5 Soul Pendant energy restored, Secondary Skill Final DMG +9%, range and target count +7% (max 12 stacks). Consume all stacks after actively using Secondary Skill",
+      "zh": "每回复5点魂坠能量，次要技能最终伤害提高9%，范围和目标数量增加7%（最多12层）。主动使用次要技能后消耗全部层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12135,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51757_1",
+      "en": "While the Soul Pendant is active, using Secondary Skill has a 20% chance to be free. The chance is increased further by 12% when the Soul Pendant energy is above 30%",
+      "zh": "魂坠技能持续期间，使用次要技能时有20%几率不消耗使用次数，魂坠能量高于30%时，该几率增加12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12136,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51757_2",
+      "en": "During Soul Pendant skill, 30% chance to not consume use count when using Secondary Skill, +18% chance when Soul Pendant energy is above 30%",
+      "zh": "魂坠技能持续期间，使用次要技能时有30%几率不消耗使用次数，魂坠能量高于30%时，该几率增加18%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12137,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51757_3",
+      "en": "During Soul Pendant skill, 45% chance to not consume use count when using Secondary Skill, +27% chance when Soul Pendant energy is above 30%",
+      "zh": "魂坠技能持续期间，使用次要技能时有45%几率不消耗使用次数，魂坠能量高于30%时，该几率增加27%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12138,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51759_1",
+      "en": "+16% Skill DMG. +8% Skill DMG per 10 Soul Pendant energy cost for 6s",
+      "zh": "技能伤害增加16%。每消耗10点魂坠能量，技能伤害额外增加8%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12139,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51759_2",
+      "en": "+24% Skill DMG. +12% Skill DMG per 10 Soul Pendant energy cost for 6s",
+      "zh": "技能伤害增加24%。每消耗10点魂坠能量，技能伤害额外增加12%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12140,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51759_3",
+      "en": "+36% Skill DMG. +18% Skill DMG per 10 Soul Pendant energy cost for 6s",
+      "zh": "技能伤害增加36%。每消耗10点魂坠能量，技能伤害额外增加18%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12141,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51760_1",
+      "en": "Primary Weapon temporary Level +6 when Soul Pendant Energy is above 30%",
+      "zh": "魂坠能量高于30%时，主武器临时等级+6",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12142,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51760_2",
+      "en": "Primary Weapon temporary Level +9 when Soul Pendant Energy is above 30%",
+      "zh": "魂坠能量高于30%时，主武器临时等级+9",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12143,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51760_3",
+      "en": "Primary Weapon temporary Level +12 when Soul Pendant Energy is above 30%",
+      "zh": "魂坠能量高于30%时，主武器临时等级+12",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12144,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51761_1",
+      "en": "CritX +0.4x; +0.2x CritX per 10 Soul Pendant energy cost for 5s",
+      "zh": "暴击倍率+0.4x；每消耗10点魂坠能量，暴击倍率+0.2x，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12145,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51761_2",
+      "en": "CritX +0.6x; +0.3x CritX per 10 Soul Pendant energy cost for 5s",
+      "zh": "暴击倍率+0.6x；每消耗10点魂坠能量，暴击倍率+0.3x，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12146,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51761_3",
+      "en": "CritX +0.9x; +0.4x CritX per 10 Soul Pendant energy cost for 5s",
+      "zh": "暴击倍率+0.9x；每消耗10点魂坠能量，暴击倍率+0.4x，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12147,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51762_1",
+      "en": "+12% Lucky Shot Chance; +6% Lucky Shot Chance per 10 Soul Pendant energy consumed for 5s",
+      "zh": "幸运一击几率增加12%；每消耗10点魂坠能量，幸运一击几率增加6%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12148,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51762_2",
+      "en": "+18% Lucky Shot Chance; +9% Lucky Shot Chance per 10 Soul Pendant energy cost for 5s",
+      "zh": "幸运一击几率增加18%；每消耗10点魂坠能量，幸运一击几率增加9%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12149,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51763_1",
+      "en": "+24% Weapon DMG; +12% Weapon DMG per 10 Soul Pendant energy cost for 5s",
+      "zh": "武器伤害增加24%；每消耗10点魂坠能量，武器伤害增加12%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12150,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51763_2",
+      "en": "+36% Weapon DMG; +18% Weapon DMG per 10 Soul Pendant energy cost for 5s",
+      "zh": "武器伤害增加36%；每消耗10点魂坠能量，武器伤害增加18%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12151,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51763_3",
+      "en": "+54% Weapon DMG; +27% Weapon DMG per 10 Soul Pendant energy cost for 5s",
+      "zh": "武器伤害增加54%；每消耗10点魂坠能量，武器伤害增加27%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12152,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51765_1",
+      "en": "For every 35 max Soul Pendant energy, Secondary Skill capacity +1 (max +2)",
+      "zh": "每有35点魂坠能量上限，次要技能储存上限+1（最多+2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12153,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51765_2",
+      "en": "For every 30 max Soul Pendant energy, Secondary Skill capacity +1 (max +4)",
+      "zh": "每有30点魂坠能量上限，次要技能储存上限+1（最多+4）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12154,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51766_1",
+      "en": "For every 5 max Soul Pendant energy, max Shield/Armor +0.8%",
+      "zh": "每有5点魂坠能量上限，护盾/护甲上限增加0.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12155,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51766_2",
+      "en": "For every 5 max Soul Pendant energy, max Shield/Armor +1.2%",
+      "zh": "每有5点魂坠能量上限，护盾/护甲上限增加1.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12156,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51766_3",
+      "en": "For every 5 max Soul Pendant energy, max Shield/Armor +1.8%",
+      "zh": "每有5点魂坠能量上限，护盾/护甲上限增加1.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12157,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51771_1",
+      "en": "+5% RoF; +2% RoF per 10 Soul Pendant energy cost for 5s",
+      "zh": "射击速度增加5%；每消耗10点魂坠能量，射击速度增加2%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12158,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51771_2",
+      "en": "+7% RoF; +3% RoF per 10 Soul Pendant energy cost for 5s",
+      "zh": "射击速度增加7%；每消耗10点魂坠能量，射击速度增加3%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12159,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51771_3",
+      "en": "+10% RoF; +4% RoF per 10 Soul Pendant energy cost for 5s",
+      "zh": "射击速度增加10%；每消耗10点魂坠能量，射击速度增加4%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12160,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51772_1",
+      "en": "Final DMG dealt +4%. For every 30 Soul Pendant Energy restored, lose 50% HP. For every 100 HP lost this way, Final DMG dealt +2% for 4s",
+      "zh": "造成的最终伤害提高4%。每回复30点魂坠能量，扣除50%的生命值，每因此扣除100点，造成的最终伤害提高2%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12161,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51772_2",
+      "en": "Final DMG dealt +6%. For every 30 Soul Pendant Energy restored, lose 50% HP. For every 100 HP lost this way, Final DMG dealt +3% for 4s",
+      "zh": "造成的最终伤害提高6%。每回复30点魂坠能量，扣除50%的生命值，每因此扣除100点，造成的最终伤害提高3%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12162,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51772_3",
+      "en": "+9% Final DMG dealt. Per 30 Soul Pendant energy restored, deduct 50% HP, +4.5% Final DMG dealt per 100 deducted for 4s",
+      "zh": "造成的最终伤害提高9%。每回复30点魂坠能量，扣除50%的生命值，每因此扣除100点，造成的最终伤害提高4.5%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12163,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51773_1",
+      "en": "Cost 50% HP per 30 Soul Pendant energy restored, Obtain 6 temporary Shield/Armor for 6s per 100 HP lost this way",
+      "zh": "每累计回复30点第三技能能量，扣除自身50%生命上限的生命值，每因此扣除100点生命值，获得6点临时护盾/护甲值，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12164,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51773_2",
+      "en": "Cost 50% HP per 30 Soul Pendant energy restored, Obtain 9 temporary Shield/Armor for 6s per 100 HP lost this way",
+      "zh": "每累计回复30点第三技能能量，扣除自身50%生命上限的生命值，每因此扣除100点生命值，获得9点临时护盾/护甲值，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12165,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51773_3",
+      "en": "Cost 50% HP per 30 Soul Pendant energy restored, Obtain 12 temporary Shield/Armor for 6s per 100 HP lost this way",
+      "zh": "每累计回复30点第三技能能量，扣除自身50%生命上限的生命值，每因此扣除100点生命值，获得12点临时护盾/护甲值，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12166,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51775_1",
+      "en": "+4% Secondary Skill DMG for 6s per Soul Pendant skill hit (max 80%)",
+      "zh": "每造成1次魂坠技能伤害，次要技能伤害增加4%，持续6秒（最多80%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12167,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51775_2",
+      "en": "+6% Secondary Skill DMG for 6s per Soul Pendant skill hit (max 120%)",
+      "zh": "每造成1次魂坠技能伤害，次要技能伤害增加6%，持续6秒（最多120%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12168,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51775_3",
+      "en": "Secondary Skill DMG +9% per Soul Pendant skill damage instance for 6s (max 180%)",
+      "zh": "每造成1次魂坠技能伤害，次要技能伤害增加9%，持续6秒（最多180%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12169,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51776_1",
+      "en": "+60% All DMG when Soul Pendant energy is below 30%",
+      "zh": "魂坠能量低于30%时，造成的所有伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12170,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51776_2",
+      "en": "+90% All DMG when Soul Pendant energy is below 30%",
+      "zh": "魂坠能量低于30%时，造成的所有伤害增加90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12171,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51776_3",
+      "en": "+135% all damage dealt when Soul Pendant energy is below 30%",
+      "zh": "魂坠能量低于30%时，造成的所有伤害增加135%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12172,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51777_1",
+      "en": "After dealing Soul Pendant skill damage to an enemy, Weapon Final DMG against them +8% for 3s, shooting Final DMG on first hit +12%",
+      "zh": "每次对敌人造成魂坠技能伤害后，3秒内对其造成的武器最终伤害提高8%，首次命中的射击最终伤害额外提高12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12173,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51777_2",
+      "en": "After dealing Soul Pendant skill damage to an enemy, Weapon Final DMG dealt to them increases by 12% for 3s. Final DMG of the first hit shot increases by an additional 18%",
+      "zh": "每次对敌人造成魂坠技能伤害后，3秒内对其造成的武器最终伤害提高12%，首次命中的射击最终伤害额外提高18%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12174,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51777_3",
+      "en": "After dealing Soul Pendant skill damage to an enemy, Weapon Final DMG dealt to them increases by 18% for 3s. Final DMG of the first hit shot increases by an additional 27%",
+      "zh": "每次对敌人造成魂坠技能伤害后，3秒内对其造成的武器最终伤害提高18%，首次命中的射击最终伤害额外提高27%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12175,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51778_1",
+      "en": "Gain 1 stack for every 1 Soul Pendant energy recovered (up to 20 stacks). Consume all stacks when shooting, Weapon DMG of this shot increases by 12% per stack consumed. After consuming 20 stacks in total, Final DMG of the next shot increases by 25%",
+      "zh": "每回复1点魂坠能量获得1层状态（最多20层），射击时消耗所有状态，每消耗1层，本次射击的武器伤害增加12%。累计消耗20层后，下次射击的最终伤害提高25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12176,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51778_2",
+      "en": "Gain 1 stack for every 1 Soul Pendant energy recovered (up to 20 stacks). Consume all stacks when shooting, Weapon DMG of this shot increases by 20% per stack consumed. After consuming 20 stacks in total, Final DMG of the next shot increases by 40%",
+      "zh": "每回复1点魂坠能量获得1层状态（最多20层），射击时消耗所有状态，每消耗1层，本次射击的武器伤害增加20%。累计消耗20层后，下次射击的最终伤害提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12177,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51778_3",
+      "en": "Gain 1 stack for every 1 Soul Pendant energy recovered (up to 20 stacks). Consume all stacks when shooting, Weapon DMG of this shot increases by 30% per stack consumed. After consuming 20 stacks in total, Final DMG of the next shot increases by 60%",
+      "zh": "每回复1点魂坠能量获得1层状态（最多20层），射击时消耗所有状态，每消耗1层，本次射击的武器伤害增加30%。累计消耗20层后，下次射击的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12178,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51779_1",
+      "en": "Restore Soul Pendant Energy equal to Lucky Shot multiplier on Lucky Shot, 4s CD",
+      "zh": "造成幸运一击时回复等同于本次幸运一击倍数的魂坠能量，冷却时间4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12179,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51779_2",
+      "en": "Restore Soul Pendant Energy equal to Lucky Shot multiplier on Lucky Shot, 3s CD",
+      "zh": "造成幸运一击时回复等同于本次幸运一击倍数的魂坠能量，冷却时间3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12180,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51779_3",
+      "en": "Restore Soul Pendant Energy equal to Lucky Shot multiplier on Lucky Shot, 2s CD",
+      "zh": "造成幸运一击时回复等同于本次幸运一击倍数的魂坠能量，冷却时间2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12181,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51780_2",
+      "en": "For every 25 Soul Pendant energy recovered or consumed, Main Weapon Temporary Level +1 for 5s",
+      "zh": "主武器临时等级+2；每回复或消耗20点魂坠能量，主武器临时等级+1，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12182,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51780_3",
+      "en": "For every 20 Soul Pendant energy recovered or consumed, Main Weapon Temporary Level +1 for 5s",
+      "zh": "主武器临时等级+3；每回复或消耗15点魂坠能量，主武器临时等级+1，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12183,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51781_1",
+      "en": "Gain 1 stack for every 10 Soul Pendant energy consumed (up to 10 stacks). Consume 1 stack on shot hit, deal 25% of this damage to 2 nearest enemies. If this shot is a Critical, chain damage is also considered Critical",
+      "zh": "每消耗10点魂坠能量获得1层状态（最多10层）。射击命中时消耗1层状态，对2名最近的敌人造成本次伤害的25%，若本次射击暴击，连锁伤害也视作暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12184,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51782_1",
+      "en": "Gain 1 stack when dealing Primary Skill or Soul Pendant Skill DMG (max 50 stacks), lasts 4s. When dealing Primary Skill DMG, 5% chance to +90% Final DMG, +0.2% trigger chance per stack",
+      "zh": "造成主要技能伤害或魂坠技能伤害时获得1层状态（最多50层），持续4秒。造成主要技能伤害时，有5%的几率使最终伤害提高90%，每有1层状态，触发几率额外增加0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12185,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51782_2",
+      "en": "Gain 1 stack when dealing Primary Skill or Soul Pendant Skill DMG (max 50 stacks), lasts 4s. When dealing Primary Skill DMG, 5% chance to +120% Final DMG, +0.3% trigger chance per stack",
+      "zh": "造成主要技能伤害或魂坠技能伤害时获得1层状态（最多50层），持续4秒。造成主要技能伤害时，有5%的几率使最终伤害提高120%，每有1层状态，触发几率额外增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12186,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51782_3",
+      "en": "Gain 1 stack when dealing Primary Skill or Soul Pendant Skill DMG (max 50 stacks), lasts 4s. When dealing Primary Skill DMG, 5% chance to +150% Final DMG, +0.4% trigger chance per stack",
+      "zh": "造成主要技能伤害或魂坠技能伤害时获得1层状态（最多50层），持续4秒。造成主要技能伤害时，有5%的几率使最终伤害提高150%，每有1层状态，触发几率额外增加0.4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12187,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51783_1",
+      "en": "For every 5 Soul Pendant energy recovered or consumed, next Primary Skill DMG increases by 4% (max 48%)",
+      "zh": "每回复或消耗5点魂坠能量，下次主要技能伤害提高4%（最高48%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12188,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51783_2",
+      "en": "For every 5 Soul Pendant energy recovered or consumed, next Primary Skill DMG increases by 6% (max 72%)",
+      "zh": "每回复或消耗5点魂坠能量，下次主要技能伤害提高6%（最高72%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12189,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51783_3",
+      "en": "For every 5 Soul Pendant energy recovered or consumed, next Primary Skill DMG increases by 9% (max 108%)",
+      "zh": "每回复或消耗5点魂坠能量，下次主要技能伤害提高9%（最高108%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12190,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51784_1",
+      "en": "-20% Primary Skill CD during Soul Pendant skill duration; -10% Primary Skill CD when Soul Pendant skill is ready",
+      "zh": "魂坠技能持续期间，主要技能冷却时间减少20%；魂坠技能就绪时，主要技能冷却时间减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12191,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51784_2",
+      "en": "-30% Primary Skill CD during Soul Pendant skill duration; -15% Primary Skill CD when Soul Pendant skill is ready",
+      "zh": "魂坠技能持续期间，主要技能冷却时间减少30%；魂坠技能就绪时，主要技能冷却时间减少15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12192,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51784_3",
+      "en": "During Soul Pendant skill duration, Primary Skill CD -45%; When Soul Pendant skill is ready, Primary Skill CD -23%",
+      "zh": "魂坠技能持续期间，主要技能冷却时间减少45%；魂坠技能就绪时，主要技能冷却时间减少23%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12193,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51785_1",
+      "en": "After casting Soul Pendant skill, Movement Speed +16% for 7s, and gain 1 temporary Dash usage count",
+      "zh": "施放魂坠技能后，移动速度增加16%，持续7秒，并获得1次临时的冲刺技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12194,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51785_2",
+      "en": "After casting Soul Pendant skill, Movement Speed +24% for 7s, and gain 1 temporary Dash usage count",
+      "zh": "施放魂坠技能后，移动速度增加24%，持续7秒，并获得1次临时的冲刺技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 12195,
+      "section": "NormalText",
+      "rawKey": "s8ability_intro_51785_3",
+      "en": "After casting Soul Pendant skill, Movement Speed +36% for 7s, and gain 1 temporary Dash usage count",
+      "zh": "施放魂坠技能后，移动速度增加36%，持续7秒，并获得1次临时的冲刺技能使用次数",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p06",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 14951,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1100",
+      "en": "Select Save Location",
+      "zh": "选择存档位置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14952,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1101",
+      "en": "Fire Button",
+      "zh": "开火键",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14953,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1102",
+      "en": "Regular play or season tasks can obtain season experience to level up and achieve certain levels to claim season rewards. Players can continue leveling up for higher records if all unique season rewards are unlocked. Season avatar frame will record the highest level for commemoration.",
+      "zh": "游玩对局或完成赛季任务，可获得赛季经验来提升赛季等级，到达一定赛季等级后可获得赛季奖励。所有独特赛季奖励解锁完毕后，仍可以继续追求更高等级，赛季头像框会进行记录留念。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14954,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1103",
+      "en": "Lost Save Details",
+      "zh": "存档丢失详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14955,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1104",
+      "en": "Please objectively and honestly describe your issue about save loss. We will provide a backup save based on verification results",
+      "zh": "请客观、如实描述你所遇到的存档丢失问题，我们将基于查证结果来发放对应的备用存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14956,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1105",
+      "en": "Save loss",
+      "zh": "存档丢失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14957,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1106",
+      "en": "Difficulty Details",
+      "zh": "难度详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14958,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1107",
+      "en": "Gameplay Expansion",
+      "zh": "拓展玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14959,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1108",
+      "en": "More Challenge",
+      "zh": "战斗强度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14960,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1109",
+      "en": "Battle Support",
+      "zh": "战场支援",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14961,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1110",
+      "en": "Select all demon spirits without tagged affixes",
+      "zh": "选中所有未携带标记词条的妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14962,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1111",
+      "en": "Refresh All",
+      "zh": "全部刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14963,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1112",
+      "en": "Connection lost",
+      "zh": "失去连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14964,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1113",
+      "en": "Auto add/remove BOT",
+      "zh": "自动补充/删除机器人队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14965,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1114",
+      "en": "Teammates will be controlled by BOT if they leave or disconnect",
+      "zh": "队友离队或断线时将自动被托管",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14966,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1115",
+      "en": "Demon Spirit DMG:",
+      "zh": "妖灵伤害：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14967,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1116",
+      "en": "•Enemies have a chance to carry enhanced affixes",
+      "zh": "•怪物概率附带强化词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14968,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1117",
+      "en": "•Enemies Skill Enhanced",
+      "zh": "•怪物技能强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14969,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1118",
+      "en": "• Spiritual Remnant selling spiritual blessing",
+      "zh": "•出现售卖灵佑的灵佑使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14970,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1119",
+      "en": "•Phantom Peddler selling enhanced equipment appears",
+      "zh": "•出现售卖强化武备的奇货商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14971,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1120",
+      "en": "Cycle count:",
+      "zh": "循环次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14972,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1121",
+      "en": "Reincarnation",
+      "zh": "轮回",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14973,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1122",
+      "en": "Player Information",
+      "zh": "玩家信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14974,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1123",
+      "en": "Unable to hit 'Weak Spot'",
+      "zh": "无法命中“破绽”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14975,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1124",
+      "en": "Staff",
+      "zh": "法杖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14976,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1125",
+      "en": "Bizarre Dream:",
+      "zh": "怪奇梦境：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14977,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1126",
+      "en": "All affixes awakened",
+      "zh": "已唤醒所有词条！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14978,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1127",
+      "en": "Mark unawakened affixes",
+      "zh": "标记未唤醒词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14979,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1128",
+      "en": "Demon Spirit Merchant",
+      "zh": "妖灵商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14980,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1129",
+      "en": "Tag Affixes",
+      "zh": "标记词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14981,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1130",
+      "en": "Awake All",
+      "zh": "一键唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14982,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1131",
+      "en": "Select two demon spirits to fusion, the type of new demon spirit will inherit the main spirit. Able to filter and mark affixes in Affix Guide",
+      "zh": "选择两只妖灵进行合成，新妖灵的种类与主灵一致。同时下方的词条图鉴可进行词条筛选和标记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14983,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1132",
+      "en": "Mage",
+      "zh": "法师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14984,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1133",
+      "en": "Archer",
+      "zh": "射手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14985,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1134",
+      "en": "Light Armor",
+      "zh": "轻甲锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14986,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1135",
+      "en": "Heavy Armor",
+      "zh": "重装战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14987,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1136",
+      "en": "Guardian",
+      "zh": "护卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14988,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1137",
+      "en": "Reincarnation Difficulty",
+      "zh": "轮回难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14989,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1138",
+      "en": "Save",
+      "zh": "保存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14990,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1139",
+      "en": "Custom 1",
+      "zh": "自定义一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14991,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1140",
+      "en": "Custom 2",
+      "zh": "自定义二",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14992,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1141",
+      "en": "Custom 3",
+      "zh": "自定义三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14993,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1142",
+      "en": "Season Experience",
+      "zh": "赛季经验",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14994,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1143",
+      "en": "[Realm of Frost and Inkwash]",
+      "zh": "【墨雪画境】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14995,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1144",
+      "en": "+25% RoF, -25% reload time. If Momo is without Ink Spirit status, gain Ink Shade status when \"Ink Point\" is over 15",
+      "zh": "射击速度增加25%，换弹时间减少25%。非墨灵状态下，当“墨韵”不少于15点时，获得墨影状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14996,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1145",
+      "en": "Non-seasonal",
+      "zh": "非赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14997,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1146",
+      "en": "Weapon Skill:",
+      "zh": "武器技能：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14998,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1147",
+      "en": "Reviving",
+      "zh": "复活中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14999,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1148",
+      "en": "(Please try restoring the cloud save on the gaming platform first. If the issue persists, you can provide feedback on this interface.)",
+      "zh": "（请先在游戏平台方尝试恢复云存档。如仍有异常，可在此界面进行反馈。）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15000,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1149",
+      "en": "Please provide detailed information and fill in your account level and current season level.\\n·The new save is a general save and is not equivalent to the lost save.",
+      "zh": "请说明详情，并选择存档的天赋等级区间和当季赛季等级区间\\n·补发的存档为通用存档，不等同于丢失的存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15001,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1150",
+      "en": "Affixes are sealed by default and need to be awakened in the interface of Spirit Awake",
+      "zh": "词条默认为封印状态，需要在妖力唤醒界面进行词条唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15002,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1151",
+      "en": "Affixes of Demon spirit that is brought into the game from the storage, are sealed by default and need to be awakened in the interface of Spirit Awake",
+      "zh": "从仓库带入对局的妖灵，词条默认为封印状态，需要在妖力唤醒界面进行词条唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15003,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1152",
+      "en": "Sealed exclusive spell affixes can be awakened using other exclusive spell affixes with the same quality.",
+      "zh": "专属法术可用同品质的其他专属法术唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15004,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1153",
+      "en": "Account Level",
+      "zh": "存档等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15005,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1154",
+      "en": "Click here to enable/disable the screen shake of Frost Burial",
+      "zh": "点击此处开启/关闭成功【终结】敌人时的震屏表现",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15006,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1155",
+      "en": ":",
+      "zh": "：",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 15007,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1156",
+      "en": "Custom 4",
+      "zh": "自定义四",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15008,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1157",
+      "en": "Custom 5",
+      "zh": "自定义五",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15009,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1158",
+      "en": "True DMG",
+      "zh": "真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15010,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1159",
+      "en": "Gemini Inscription",
+      "zh": "双子铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15011,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1160",
+      "en": "Enhanced Occult Scroll",
+      "zh": "强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15012,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1161",
+      "en": "Monster Scroll",
+      "zh": "怪物秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15013,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1162",
+      "en": "(Reincarnation - Bizarre Dream)",
+      "zh": "(轮回-福祸相依)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15014,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1163",
+      "en": "Talent Essence",
+      "zh": "天赋精魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15015,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1164",
+      "en": "Obtained by resetting unlocked Talents, can only be used for Talent upgrades",
+      "zh": "通过重置已解锁的天赋获得，仅能用于天赋升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15016,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1165",
+      "en": "Reset All",
+      "zh": "重置所有天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15017,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1166",
+      "en": "Adjust Levels to:",
+      "zh": "等级调整至：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15018,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1167",
+      "en": "This occult scroll has no effect of this type",
+      "zh": "此秘卷没有该效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15019,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1168",
+      "en": "DMG mechanism",
+      "zh": "伤害机制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15020,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1169",
+      "en": "Critical DMG",
+      "zh": "暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15021,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1170",
+      "en": "Lucky Shot",
+      "zh": "幸运一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15022,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1171",
+      "en": "Explosion DMG",
+      "zh": "爆炸伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15023,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1172",
+      "en": "Combat Attributes",
+      "zh": "战斗属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15024,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1173",
+      "en": "Shield",
+      "zh": "护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15025,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1174",
+      "en": "Armor",
+      "zh": "护甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15026,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1175",
+      "en": "HP",
+      "zh": "生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15027,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1176",
+      "en": "DMG Reduction",
+      "zh": "伤害减免",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15028,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1177",
+      "en": "Elemental Mechanism",
+      "zh": "元素机制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15029,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1178",
+      "en": "Basic Element",
+      "zh": "基础元素",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15030,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1179",
+      "en": "Fire DMG",
+      "zh": "火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15031,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1180",
+      "en": "Corrosion DMG",
+      "zh": "腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15032,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1181",
+      "en": "Lightning DMG",
+      "zh": "雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15033,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1182",
+      "en": "Fusion Effect",
+      "zh": "混合异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15034,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1183",
+      "en": "Combustion",
+      "zh": "爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15035,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1184",
+      "en": "Manipulation",
+      "zh": "傀儡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15036,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1185",
+      "en": "Miasma",
+      "zh": "瘴气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15037,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1186",
+      "en": "Elementalist",
+      "zh": "元素使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15038,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1187",
+      "en": "Minikins",
+      "zh": "迷你怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15039,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1188",
+      "en": "Critical",
+      "zh": "暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15040,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1189",
+      "en": "Unfinished adventures exist, cannot reset talents",
+      "zh": "有未完的冒险，无法重置天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15041,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1190",
+      "en": "Ping color:",
+      "zh": "标记颜色：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15042,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1191",
+      "en": "Cannot be fused into the main spirit.",
+      "zh": "词条无法聚灵进入主灵中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15043,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1192",
+      "en": "Please approach and subdue the demonize enemy quickly!",
+      "zh": "请尽快靠近并降伏妖化怪！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15044,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1193",
+      "en": "Starlight shines, fate reverses, Boss Trial On! To counter the growing demon aura, heroes harness astral power to further activate the potential and resonance of Occult Scrolls, elevating Spiritual Link to Star Link. Zi Xiao's junior also becomes a Star Envoy, aiding players in their adventure.",
+      "zh": "星光照耀，祸福逆转，首领试炼开启！为了应对日益强盛的妖气侵袭，侠客们借星界之力，进一步激活秘卷的潜质与共鸣，将灵气连接推举为星光连接。紫鸮的同门师弟也化身星光使，将在冒险中为玩家提供助力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15045,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1194",
+      "en": "Richer and stronger Link effects will be available in game. Players select a Star Link Template before the game begins to activate powerful Star Link effects during the game.",
+      "zh": "对局内将有更丰富、更强大的套装效果。玩家在开局前选择一套星光连接组合包，即可在对局中激活强大的套装效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15046,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1195",
+      "en": "· Boss Trial",
+      "zh": "· 首领试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15047,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1196",
+      "en": "Powers from other Bosses will transcend time and space in BOSS Stage, be cautious!",
+      "zh": "在首领房间的战斗中，来自其他首领的威能将跨时空而来，少侠务必当心！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15048,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1197",
+      "en": "· Other Content",
+      "zh": "· 其他内容",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15049,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1198",
+      "en": "Temporary Backpack: Players have 3 Temporary Backpacks for storing Occult Scrolls temporarily . Occult Scrolls in the Temporary Backpack will not be activated and will not conflict with those in the backpack.",
+      "zh": "临时背包：可以存放3个背包内已有的重复秘卷。存放在临时背包的秘卷不生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15050,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1199",
+      "en": "Blank Scrolls: Obtain a certain number of Blank Scrolls during the match. They have no effect themselves, mainly used as cost material at Star Envoy.",
+      "zh": "空白秘卷：对局中会获得一定数量的空白秘卷。其本身没有任何效果，主要被用于星光使处，作为消耗素材",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15051,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1200",
+      "en": "Mysterious Occult Scrolls: Rarely obtained during matches. Recall to obtain an Occult Scroll of the same quality. Might have unexpected uses?",
+      "zh": "神秘秘卷：【祸福相依】奖励水晶中小概率掉落。回收后可以获得一个同品质秘卷。但其星力充盈，或许有意想不到的效用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15052,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1201",
+      "en": "· Star Envoy",
+      "zh": "· 星光使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15053,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1202",
+      "en": "New NPC—Star Envoy will assist in battle during the Season. It offers functions like Link Activation and Starlight Reception to help activate Links. Check in-game for details.",
+      "zh": "全新NPC——星光使将在赛季期间助力战斗。它会提供星光激活、星光接引等功能，助力少侠激活套装。具体效果请在局内探索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15054,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1203",
+      "en": "As the Season grade levels up, talents are auto-unlocked. (During season selection, Season talents will be all unlock)",
+      "zh": "随着赛季等级提升，自动解锁的天赋效果。（赛季回溯时，赛季天赋默认全部解锁）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15055,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1204",
+      "en": "Unlock new Spiritual Blessings through season talents, enhancing player abilities related to season gameplay.",
+      "zh": "通过赛季天赋解锁全新灵佑，增益玩家与赛季玩法相关的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15056,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1205",
+      "en": "Orange Starlight",
+      "zh": "橙色星光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15057,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1206",
+      "en": "Choose from 3 required Random Scrolls",
+      "zh": "可激活套装的秘卷三选一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15058,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1207",
+      "en": "which include at least 1 Core Link Occult Scroll.",
+      "zh": "必定包含1个核心套装秘卷选项",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15059,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1208",
+      "en": "Purple Starlight",
+      "zh": "紫色星光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15060,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1209",
+      "en": "Required Random Scroll for Link, choose one of two.",
+      "zh": "可激活套装的秘卷二选一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15061,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1210",
+      "en": "Blue Starlight",
+      "zh": "蓝色星光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15062,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1211",
+      "en": "A Random Scroll",
+      "zh": "获得一个随机秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15063,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1212",
+      "en": "Insert Occult Scroll, Recept starlight",
+      "zh": "放入秘卷，接引星光",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15064,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1213",
+      "en": "Starlight temporarily dim, please come back later.",
+      "zh": "星光暂时黯淡，请下次再来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15065,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1214",
+      "en": "Core Link",
+      "zh": "核心套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15066,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1215",
+      "en": "Extra Link",
+      "zh": "次要套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15067,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1216",
+      "en": "General Link",
+      "zh": "通用套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15068,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1217",
+      "en": "Preset Pack",
+      "zh": "预设组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15069,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1218",
+      "en": "Custom Pack",
+      "zh": "自定义组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15070,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1219",
+      "en": "Pack",
+      "zh": "组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15071,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1220",
+      "en": "Hero：",
+      "zh": "英雄：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15072,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1221",
+      "en": "Please select the Link to activate",
+      "zh": "选择你需要激活的套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15073,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1222",
+      "en": "Link Damage:",
+      "zh": "套装伤害：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15074,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1223",
+      "en": "Defense",
+      "zh": "防御",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15075,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1224",
+      "en": "Element",
+      "zh": "元素",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15076,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1225",
+      "en": "Function",
+      "zh": "功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15077,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1226",
+      "en": "Link Damage",
+      "zh": "套装伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15078,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1227",
+      "en": "Copy current pack",
+      "zh": "复制当前组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15079,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1228",
+      "en": "Import copied pack",
+      "zh": "导入复制的组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15080,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1229",
+      "en": "Shadowfade",
+      "zh": "隐身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15081,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1230",
+      "en": "Select Ascension to RESET",
+      "zh": "选择需要重置的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15082,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1231",
+      "en": "Remaining Reset Times:",
+      "zh": "剩余重置次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15083,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1232",
+      "en": "Type :",
+      "zh": "类型：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15084,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1233",
+      "en": "This Season introduces new gameplay - Star Link. Manage the Occult Scroll backpack at Star Envoy, activate Star Link, and unleash the powerful set effects. We also offer some Season Rewards for you",
+      "zh": "本赛季我们引入了全新的玩法——星光连接。在星光使处经营秘卷背包，激活星光连接，探索强力的套装效果。同时我们还提供了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15085,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1234",
+      "en": "Season 4 Has Begun",
+      "zh": "第四赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15086,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1235",
+      "en": "Star Link",
+      "zh": "星光连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15087,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1236",
+      "en": "Select Occult Scroll bonuses for monsters in the ready room. Defeat enemies carrying Monster Scrolls during the adventure for a chance to drop corresponding Occult Scrolls",
+      "zh": "在准备室为怪物选择秘卷增益。在冒险途中击败携带怪物秘卷的敌人，有几率掉落相应秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15088,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1237",
+      "en": "[Season Exclusive Gameplay]",
+      "zh": "【赛季专属玩法】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15089,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1238",
+      "en": "Cannot be selected at current difficulty",
+      "zh": "当前难度下，不可勾选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15090,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1239",
+      "en": "Set CD",
+      "zh": "套装冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15091,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1240",
+      "en": "No damage data for 'Set damage' type sets",
+      "zh": "暂无“套装伤害”类套装的伤害数据",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15092,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1241",
+      "en": "Extra points after activation will convert to",
+      "zh": "激活后溢出的点数将转化为",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15093,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1242",
+      "en": "Designate 1 Link and consume Occult Scroll to increase Activate Progression by 1",
+      "zh": "指定1个套装，消耗秘卷可使其激活进度<color=#6BDCDC>+1</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15094,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1243",
+      "en": "Include 1 core Occult Scroll option",
+      "zh": "必定包含1个核心秘卷选项",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15095,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1244",
+      "en": "The pack determines the sets available for use in-game. Select the appropriate pack based on the genre, then click the button to use.",
+      "zh": "组合包决定了游戏内可使用的套装。根据流派选择合适的模板，然后点击按钮进行使用。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15096,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1245",
+      "en": "Please select a pack to import",
+      "zh": "请选择组合包导入",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15097,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1246",
+      "en": "The set is fully activated",
+      "zh": "该套装已全部激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15098,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1247",
+      "en": "Pinned to Top Already",
+      "zh": "已激活置顶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15099,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1248",
+      "en": "Only available in Nightmare and Reincarnation difficulty. Select the combination before the adventure. Acquiring Occult Scrolls can activate powerful set effects during the journey. Star Envoy will appear during the adventure to assist players. Meanwhile, Monster Scrolls will make the adventure more challenging, and the Boss Trial even more difficult.",
+      "zh": "仅在噩梦和轮回难度开放。在冒险前选择使用的组合包，途中获取秘卷可激活强大的套装效果。星光使将出现在冒险途中，协助玩家。与此同时，怪物秘卷会使关卡更具挑战，首领试炼更是困难重重。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15100,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1249",
+      "en": "· Star Link",
+      "zh": "· 星光连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15101,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1250",
+      "en": "· Interdependent Fortunes",
+      "zh": "· 祸福相依",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15102,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1251",
+      "en": "Player Effects",
+      "zh": "玩家效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15103,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1252",
+      "en": "In Season 4, some Bizarre Dream gameplay will change, and can be experienced in Nightmare difficulty at least",
+      "zh": "第四赛季，部分怪奇梦境的拓展玩法会发生变化，并且可以在噩梦难度下提前体验",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15104,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1253",
+      "en": "(Season 4 exclusive)",
+      "zh": "（第四赛季限定）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15105,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1254",
+      "en": "Occult Scrolls can form even more powerful set effects! Players can Select different combination packs before battle based on different playstyles.",
+      "zh": "秘卷可以组成更加强力的套装效果！玩家可以在开战前根据不同流派选择使用不同的组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15106,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1255",
+      "en": "Click here to Select a set combination pack.",
+      "zh": "点击此处选择套装组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15107,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1256",
+      "en": "Click here to Select a preset combination pack to bring into the battlefield.",
+      "zh": "点击此处选择带入战场的预设组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15108,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1257",
+      "en": "Here you can view the set Details within the combination pack (General Sets are shared across all combination packs).",
+      "zh": "在这里可以查看组合包内的套装详情（通用套装为所有组合包共用）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15109,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1258",
+      "en": "Click \"Use\" to bring the combination pack into the battlefield.",
+      "zh": "点击使用即可将组合包带入战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15110,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1259",
+      "en": "You've unlocked the Custom Function, go try it out now!",
+      "zh": "你已解锁自定义功能，快去试用一下吧！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15111,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1260",
+      "en": "Click here to enter the Custom interface",
+      "zh": "点击此处进入自定义界面",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15112,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1261",
+      "en": "Click here to add a new blank bundle",
+      "zh": "点击此处新增一个空白组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15113,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1262",
+      "en": "You can include a fixed number of Core Sets and Normal Sets in the bundle",
+      "zh": "可将固定数量的核心套装和次要套装编入组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15114,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1263",
+      "en": "Select the core set for the bundle here; core sets are powerful but you can only select one",
+      "zh": "在这里选择组合包的核心套装，核心套装效果强力但只能选择1个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15115,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1264",
+      "en": "Select the secondary sets for the bundle here; you can select up to 8",
+      "zh": "在这里选择组合包的次要套装，次要套装最多只能选择8个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15116,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1265",
+      "en": "Finish editing and click to apply",
+      "zh": "完成编辑并点击保存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15117,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1266",
+      "en": "Season 4 - Bizarre Dream",
+      "zh": "第四赛季-怪奇梦境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15118,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1267",
+      "en": "Season 4 - Interdependent Fortunes",
+      "zh": "第四赛季-祸福相依",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15119,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1268",
+      "en": "Season 4 - Star Link",
+      "zh": "第四赛季-星光连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15120,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1269",
+      "en": "Elemental Codex · Weapon",
+      "zh": "元素宝典·武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15121,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1270",
+      "en": "Core Link :",
+      "zh": "核心套装：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15122,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1271",
+      "en": "Season 4 - [Star Link]. Each season has its unique gameplay, bidding players farewell after the season ends.",
+      "zh": "第四赛季——星光连接。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15123,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1272",
+      "en": "Fire Arcana",
+      "zh": "火焰秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15124,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1273",
+      "en": "Corrosion Arcana",
+      "zh": "腐蚀秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15125,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1274",
+      "en": "Lightning Arcana",
+      "zh": "雷电秘法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15126,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1275",
+      "en": "Custom",
+      "zh": "自定义",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15127,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1276",
+      "en": "CD and Link DMG",
+      "zh": "冷却缩减和套装伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15128,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1277",
+      "en": "Composition Requirement",
+      "zh": "组成条件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15129,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1278",
+      "en": "Extra Link :",
+      "zh": "次要套装：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15130,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1279",
+      "en": "Delete",
+      "zh": "删除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15131,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1280",
+      "en": "Core",
+      "zh": "核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15132,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1281",
+      "en": "Under starlight, Occult Scrolls, Weapons, and Ascensions form sets in specific combinations, providing bonus effects",
+      "zh": "星光照耀下，秘卷、觉醒在特定组合下，拼凑成套装，提供增益效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15133,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1282",
+      "en": "Star Envoy",
+      "zh": "星光使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15134,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1283",
+      "en": "Enter Search information...",
+      "zh": "输入搜索信息……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15135,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1284",
+      "en": "Temporary Backpack",
+      "zh": "临时背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15136,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1285",
+      "en": "Store Occult Scrolls temporarily. Stored Occult Scrolls won't activate effects or conflict with those in the backpack",
+      "zh": "临时存放秘卷，存入的秘卷不会激活效果也不与背包内秘卷冲突",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15137,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1286",
+      "en": "Link Activation",
+      "zh": "星光激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15138,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1287",
+      "en": "Starlight Reception",
+      "zh": "星光接引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15139,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1288",
+      "en": "Replace Pack",
+      "zh": "更换组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15140,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1289",
+      "en": "Replace",
+      "zh": "置换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15141,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1290",
+      "en": "Channel",
+      "zh": "接引",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15142,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1291",
+      "en": "Select and gain an Occult Scroll",
+      "zh": "选择并获取一个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15143,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1292",
+      "en": "Summon chance :",
+      "zh": "接引概率：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15144,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1293",
+      "en": "Ping Link",
+      "zh": "标记套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15145,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1294",
+      "en": "Activate/Ineffective",
+      "zh": "激活/失活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15146,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1295",
+      "en": "Choose a enhanced scroll",
+      "zh": "选择需要强化的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15147,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1296",
+      "en": "Mysterious Link",
+      "zh": "神秘连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15148,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1297",
+      "en": "Select Ascension to reduce",
+      "zh": "选择需要降级的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15149,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1298",
+      "en": "Select Occult Scroll to reroll",
+      "zh": "选择需要重随的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15150,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1299",
+      "en": "Sealed Ascension",
+      "zh": "被封印的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15151,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1300",
+      "en": "Ascension effect sealed, can be unlocked in the Seal Interface",
+      "zh": "觉醒效果已被封印，可在封印界面解除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15152,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1301",
+      "en": "DMG Bonus:",
+      "zh": "伤害加成：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15153,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1302",
+      "en": "Link Active Skill",
+      "zh": "套装主动技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15154,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1303",
+      "en": "Select Button Response Type",
+      "zh": "选择按钮响应类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15155,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1304",
+      "en": "Non-Combo Key",
+      "zh": "非组合键",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15156,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1305",
+      "en": "No Settings Available",
+      "zh": "暂无设置项",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15157,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1306",
+      "en": "Editing..",
+      "zh": "编辑中..",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15158,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1307",
+      "en": "Select Hero..",
+      "zh": "选择英雄..",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15159,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1308",
+      "en": "Extra points will be converted into [Blank Scroll]",
+      "zh": "溢出的点数将转化为【空白秘卷】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15160,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1309",
+      "en": "Repeated pickups will no longer increase link progress",
+      "zh": "重复拾取不再增加套装进度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15161,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1310",
+      "en": "Lifesaver",
+      "zh": "救命稻草！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15162,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1311",
+      "en": "Elemental Effect Chance :",
+      "zh": "元素异常概率：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15163,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1312",
+      "en": "Single-Core Pack (1+4)",
+      "zh": "单核组合包（1+4）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15164,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1313",
+      "en": "Single-Core Pack (1+6)",
+      "zh": "单核组合包（1+6）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15165,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1314",
+      "en": "Single-Core Pack (1+8)",
+      "zh": "单核组合包（1+8）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15166,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1315",
+      "en": "Dual-Core Pack (2+2)",
+      "zh": "双核组合包（2+2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15167,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1316",
+      "en": "Non-Core Pack (0+12)",
+      "zh": "次要组合包（0+12）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15168,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1317",
+      "en": "DMG",
+      "zh": "伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15169,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1318",
+      "en": "<color=#E0C480>Randomly obtain 【Astrology】 based on initial probability and backpack Secret Scroll quality</color>, <color=#6BDCDC>Common</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Cursed</color> Secret Scrolls correspond to <color=#6BDCDC>Common</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Morph Astrology</color> respectively. <color=#CC000A>Morph Astrology</color> can be treated as any 1 other type of 【Astrology】, <color=#CC000A>Morph Array</color> is treated as <color=#E4A747>Legendary Array</color>",
+      "zh": "<color=#E0C480>根据初始概率和背包秘卷品质随机获得【星象】</color>，<color=#6BDCDC>普通</color>/<color=#B56EEA>稀有</color>/<color=#E4A747>传说</color>/<color=#CC000A>诅咒</color>秘卷分别对应<color=#6BDCDC>普通</color>/<color=#B56EEA>稀有</color>/<color=#E4A747>传说</color>/<color=#CC000A>幻变星象</color>。<color=#CC000A>幻变星象</color>可视为其他任意1种【星象】，<color=#CC000A>幻变阵图</color>视为<color=#E4A747>传说阵图</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15170,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1319",
+      "en": "<color=#E0C480>Form [Astrohouse] when slots are filled with [Astroaspects]. If [Astroaspects] are same, </color>they form a <color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>Astrohouse; if [Astroaspects] are different, they form an <color=#9496AD>Impure Astrohouse</color>.",
+      "zh": "<color=#E0C480>槽位填满【星象】时会构成【阵图】。如果【星象】一致，</color>可分为<color=#6BDCDC>普通</color>/<color=#B56EEA>稀有</color>/<color=#E4A747>传说阵图</color>；若【星象】不一致时，则构成<color=#9496AD>斑驳阵图</color>",
+      "wrapFont": true
+    }
+  ]
+}

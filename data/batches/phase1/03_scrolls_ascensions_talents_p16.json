@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p16",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 7094,
+      "section": "NormalText",
+      "rawKey": "relictalent_desc_50006_3",
+      "en": "60% of the excess DMG and 150% of the dealt lightning DMG will be stored in the Thunder Pool. Releasing Overcharge Thunder will consume stored DMG and deal an additional 50% true damage based on the total Thunder Pool amount",
+      "zh": "溢出伤害的60%和普通雷电造成的伤害的150%会被存储到雷池中。释放强力雷电时会额外消耗并附带雷池总量50%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7095,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50006_2",
+      "en": "50% of the excess DMG and 100% of the dealt lightning DMG",
+      "zh": "溢出伤害的50%和普通雷电造成的伤害的100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7096,
+      "section": "NormalText",
+      "rawKey": "relictalent_briefdesc_50006_3",
+      "en": "60% of the excess DMG and 150% of the dealt lightning DMG",
+      "zh": "溢出伤害的60%和普通雷电造成的伤害的150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7097,
+      "section": "NormalText",
+      "rawKey": "relic_name_5866|suit_item_15083_2|suit_item_15087_5|seasonsuit_item_15083_2",
+      "en": "Enhancement Lover",
+      "zh": "额外服务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7098,
+      "section": "NormalText",
+      "rawKey": "relic_name_5868|state_name_1879|suit_item_15084_2|suit_item_15044_5|seasonsuit_item_15044_5|suit_item_15313_2",
+      "en": "Fortune Challenge",
+      "zh": "富贵在天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7099,
+      "section": "NormalText",
+      "rawKey": "relic_name_5870|state_name_1876|suit_item_15084_3",
+      "en": "Reascend",
+      "zh": "否极泰来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7100,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5866_1",
+      "en": "Unlimited enhancement for each craftsman, after the 3rd enhancement, +130 copper cost every time, free from the effect of [Craftsman's Inheritor] (cannot be discarded)",
+      "zh": "每个工匠的强化次数无限制，第3次强化后，强化费用每次增加130，不受【铁匠传人】的效果影响（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7101,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5867_1",
+      "en": "+5/10/15/20% skill DMG for each Normal/Rare/Exclusive/Gemini inscription on the holding weapon",
+      "zh": "主武器每有一条普通/稀有/专属/双子铭刻，技能伤害+5/10/15/20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7102,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5868_1",
+      "en": "Occult scroll drops, shops, and mysterious chests will only have [Curiosity Box]. After picking up 4 [Curiosity Box], it will be destroyed (cannot be discarded)",
+      "zh": "秘卷掉落物、商店、神秘宝箱只会刷新【秘密魔匣】。拾取4个【秘密魔匣】后，该秘卷自动销毁（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7103,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5869_1",
+      "en": "+1 stack when teammates casting primary or secondary skills (up to 10 stacks) within 15m. Clear all stacks upon you casting a primary or secondary skill, +10% skill DMG with each stack",
+      "zh": "周围15米范围内有队友使用主要或次要技能时，获得1层状态（最多10层）。使用主要或次要技能时清空所有层数，每层会使技能伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7104,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5870_1",
+      "en": "It will be destroyed once being discarded. Hero will lose all ascensions, and gain a corresponding number of golden goblets",
+      "zh": "丢弃该秘卷后自动销毁，自身失去所有觉醒，并获得对应次数的金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7105,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5871_1",
+      "en": "Every 3 seconds without using primary or secondary skills, +20% weapon DMG (up to 3 stacks). Every 3 seconds without firing, +20% skill DMG (up to 3 stacks)",
+      "zh": "每3秒不使用主要和次要技能，武器伤害增加20%（最多3层）。每3秒不进行武器射击，技能伤害增加20%（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7107,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5872_1",
+      "en": "+50% weapon and skill DMG when there are more than 2 enemies within 10m",
+      "zh": "周围10米范围内有2名以上的敌人，武器和技能伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7108,
+      "section": "NormalText",
+      "rawKey": "state_desc_33039_1",
+      "en": "Weapon DMG and skill DMG +50%",
+      "zh": "武器伤害和技能伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7111,
+      "section": "NormalText",
+      "rawKey": "relic_name_5875|suit_item_15084_4",
+      "en": "Reasonable Exclusive",
+      "zh": "扬长避短",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7112,
+      "section": "NormalText",
+      "rawKey": "state_name_1873|relic_name_5876|state_name_1885|suit_item_15087_3",
+      "en": "Empty Bonus",
+      "zh": "有始有终",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7113,
+      "section": "NormalText",
+      "rawKey": "relic_name_5873|state_name_1886|suit_item_15084_5",
+      "en": "Scroll Enhancer",
+      "zh": "华章天求",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7114,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5873_1",
+      "en": "Upon recycling a occult scroll, randomly enhance a held occult scroll, excluding [Scroll Enhancer]; after each successful enhancement, there is a 100% chance to destroy it. For each non-enhanced and non-cursed occult scroll in the backpack, -10% chance to destroy it (up to -90%). After each successful enhancement and if it is not destroyed, +20% chance to destroy it",
+      "zh": "每回收一个秘卷，随机强化一个持有秘卷，自身除外；每次强化成功后100%概率销毁【华章天求】。背包里每有一个非强化且非诅咒秘卷，销毁概率-10%（最多-90%）。每次强化成功且【华章天求】没有被销毁，销毁概率+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7117,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5875_1",
+      "en": "It will be destroyed once being discarded. -1 ascension with the lowest degree, +1 ascension with the highest degree randomly (ascensions with a level cap of 1 are not considered).",
+      "zh": "丢弃该秘卷后自动销毁，随机将一个最低等级的觉醒降低1级，然后使一个最高等级的觉醒升高1级（等级上限为1级的觉醒不参与判断）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7118,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5876_1",
+      "en": "+40% weapon DMG for 6s if the magazine is reloaded after being emptied",
+      "zh": "若弹夹清空后换弹，则武器伤害增加40%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7119,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5877_1",
+      "en": "After switching stages, HP drops to 1, obtaining 3 times the amount of copper for the deducted HP",
+      "zh": "切换关卡后生命值变为1，提供被扣除的生命值3倍数量的铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7134,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5874_1",
+      "en": "Provides one opportunity to pick up all 3 occult scrolls in a treasure chest at once. The occult scrolls obtained cannot be discarded, and after the selection opportunities are exhausted, [Greedy Choice] will automatically be destroyed (cannot be discarded).",
+      "zh": "提供1次将宝箱内3个秘卷全部拾取的机会。生效后获得的秘卷不可丢弃，全选次数耗尽后该秘卷自动销毁（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7135,
+      "section": "NormalText",
+      "rawKey": "state_desc_1873_1",
+      "en": "+40% weapon DMG",
+      "zh": "武器伤害+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7136,
+      "section": "NormalText",
+      "rawKey": "state_desc_1879_1",
+      "en": "(n) Curiosity Boxs Obtained",
+      "zh": "已获得(n)个秘密魔匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7137,
+      "section": "NormalText",
+      "rawKey": "state_desc_1881_1",
+      "en": "+(n)% weapon DMG",
+      "zh": "武器伤害加成+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7138,
+      "section": "NormalText",
+      "rawKey": "state_desc_33034_1",
+      "en": "+(n*20)% Skill DMG",
+      "zh": "技能伤害增加(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7139,
+      "section": "NormalText",
+      "rawKey": "state_desc_33035_1",
+      "en": "+(n*20)% weapon DMG",
+      "zh": "武器伤害增加(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7141,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5866_2",
+      "en": "Unlimited enhancement for each craftsman, after the 3rd enhancement, +100 copper cost every time, free from the effect of [Craftsman's Inheritor] (cannot be discarded)",
+      "zh": "每个工匠的强化次数无限制，第3次强化后，强化费用每次增加100，不受【铁匠传人】的效果影响（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7142,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5867_2",
+      "en": "+10/20/30/40% skill DMG for each Normal/Rare/Exclusive/Gemini inscription on both weapons in backpack",
+      "zh": "主武器和副武器合计每有一条普通/稀有/专属/双子铭刻，技能伤害+10/20/30/40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7143,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5868_2",
+      "en": "All Occult Scrolls from drops, purchases or mysterious chests are replaced by [Curiosity Box] or [Enhanced·Curiosity Box]. Acquiring [Curiosity Box] (including enhanced version) 6 times destroys this scroll. (cannot be discarded)",
+      "zh": "秘卷掉落物、商店、神秘宝箱只会刷新【秘密魔匣】或【强化·秘密魔匣】。拾取6个【秘密魔匣】后（包括强化版本），该秘卷自动销毁（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7144,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5869_2",
+      "en": "+1 stack when teammates casting primary or secondary skills (up to 20 stacks) within 15m. Clear all stacks upon you casting a primary or secondary skill, +20% skill DMG with each stack",
+      "zh": "周围15米范围内有队友使用主要或次要技能时，获得1层状态（最多20层）。使用主要或次要技能时清空所有层数，每层会使技能伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7145,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5871_2",
+      "en": "Every 3 seconds without using primary or secondary skills, +30% weapon DMG (up to 5 stacks). Every 3 seconds without firing, +30% skill DMG (up to 5 stacks)",
+      "zh": "每3秒不使用主要和次要技能，武器伤害增加30%（最多5层）。每3秒不进行武器射击，技能伤害增加30%（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7146,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5872_2",
+      "en": "+70% weapon and skill DMG when there are enemies within 10m",
+      "zh": "周围10米范围内有敌人时，武器和技能伤害增加70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7147,
+      "section": "NormalText",
+      "rawKey": "state_desc_1884_1",
+      "en": "+(n*20)% Skill DMG",
+      "zh": "技能伤害+(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7148,
+      "section": "NormalText",
+      "rawKey": "state_desc_33069_1",
+      "en": "+(n*30)% Skill DMG",
+      "zh": "技能伤害增加(n*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7149,
+      "section": "NormalText",
+      "rawKey": "state_desc_33070_1",
+      "en": "+(n*30)% weapon DMG",
+      "zh": "武器伤害增加(n*30)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7150,
+      "section": "NormalText",
+      "rawKey": "state_desc_33074_1",
+      "en": "Weapon DMG and skill DMG +70%",
+      "zh": "武器伤害和技能伤害+70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7152,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5876_2",
+      "en": "+60% weapon DMG for 6s when reloading if the ammo in the magazine is less than 50%",
+      "zh": "若弹夹少于50%时换弹，则武器伤害增加60%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7153,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5877_2",
+      "en": "After switching stages, HP drops to 1, obtaining 6 times the amount of copper for the deducted HP",
+      "zh": "切换关卡后生命值变为1，提供被扣除的生命值6倍数量的铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7154,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5870_2",
+      "en": "It will be destroyed once being discarded. Hero will lose all ascensions, and gain a corresponding number+1 of golden goblets",
+      "zh": "丢弃该秘卷后自动销毁，自身失去所有觉醒，并获得对应次数+1的金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7158,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5874_2",
+      "en": "Provides two opportunities to pick up all 3 occult scrolls in a treasure chest at once. The occult scrolls obtained cannot be discarded, and after the selection opportunities are exhausted, [Greedy Choice] will automatically be destroyed (cannot be discarded).",
+      "zh": "提供2次将宝箱内3个秘卷全部拾取的机会。生效后获得的秘卷不可丢弃，全选次数耗尽后该秘卷自动销毁（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7159,
+      "section": "NormalText",
+      "rawKey": "state_desc_33082_1",
+      "en": "CritX +(n*0.1)x.",
+      "zh": "武器暴击倍率+(n*0.1)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7166,
+      "section": "NormalText",
+      "rawKey": "state_desc_1886_1",
+      "en": "(n)% chance to destroy",
+      "zh": "当前销毁概率为(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7171,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5873_2",
+      "en": "Upon recycling a occult scroll, randomly enhance a held occult scroll, excluding [Scroll Enhancer]; after each successful enhancement, there is a 100% chance to destroy it. For each non-enhanced and non-cursed occult scroll in the backpack, -10% chance to destroy it (up to -100%). After each successful enhancement and if it is not destroyed, +15% chance to destroy it",
+      "zh": "每回收一个秘卷，随机强化一个持有秘卷，自身除外；每次强化成功后100%概率销毁【华章天求】。背包里每有一个非强化且非诅咒秘卷，销毁概率-10%（最多-100%）。每次强化成功且【华章天求】没有被销毁，销毁概率+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7186,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5875_2",
+      "en": "It will be destroyed once being discarded. Choose one ascension to decrease by 1 level, then choose another ascension to increase by 1 level.",
+      "zh": "丢弃该秘卷后自动销毁，选择一个觉醒降低1级，然后选择一个觉醒升高1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7228,
+      "section": "NormalText",
+      "rawKey": "state_name_33087|state_name_33135|devicecomp_name_50169",
+      "en": "Defense Component",
+      "zh": "防御组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7229,
+      "section": "NormalText",
+      "rawKey": "state_name_33095",
+      "en": "Hero Core",
+      "zh": "英雄核心-行者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7230,
+      "section": "NormalText",
+      "rawKey": "state_name_33119|devicecomp_name_50104",
+      "en": "Defense Module",
+      "zh": "防御模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7231,
+      "section": "NormalText",
+      "rawKey": "state_name_33144|state_name_33139",
+      "en": "Hero Core",
+      "zh": "英雄核心-紫鸮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7232,
+      "section": "NormalText",
+      "rawKey": "state_desc_33087_1",
+      "en": "Max Shield/Armor +(n*1), Max HP +(n*1).",
+      "zh": "生命上限+(n*1)，护盾上限+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7233,
+      "section": "NormalText",
+      "rawKey": "state_desc_33095_1",
+      "en": "Weapon Level +(n*1)",
+      "zh": "武器等级+(n*1)级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7234,
+      "section": "NormalText",
+      "rawKey": "state_desc_33119_1",
+      "en": "Max Shield/Armor +(n*lvl*2), Max HP +(n*lvl*2).",
+      "zh": "生命上限+(n*lvl*2)，护盾/护甲上限+(n*lvl*2)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7235,
+      "section": "NormalText",
+      "rawKey": "state_desc_33135_1",
+      "en": "Max Shield/Armor +(n*1), Max HP +(n*1).",
+      "zh": "生命上限+(n*1)，护甲上限+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7236,
+      "section": "NormalText",
+      "rawKey": "state_desc_33144_1",
+      "en": "+(n*2%) DMG amplification effects",
+      "zh": "屏障增伤效果+(n*2%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7238,
+      "section": "NormalText",
+      "rawKey": "state_name_33080",
+      "en": "Swift Module",
+      "zh": "岚烟-迅捷模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7239,
+      "section": "NormalText",
+      "rawKey": "state_name_33089|devicecomp_name_50103|devicecomp_name_50128|devicecomp_name_50145",
+      "en": "Enhancement Module",
+      "zh": "增幅模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7240,
+      "section": "NormalText",
+      "rawKey": "state_desc_33080_1",
+      "en": "Increase movement speed within [Datura]",
+      "zh": "正处于岚烟烟雾中，移动速度增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7241,
+      "section": "NormalText",
+      "rawKey": "state_desc_33089_1",
+      "en": "+(n*15)% Hound DMG",
+      "zh": "碧霄伤害+(n*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7242,
+      "section": "NormalText",
+      "rawKey": "state_name_33141",
+      "en": "Hero Core",
+      "zh": "英雄核心-千岁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7243,
+      "section": "NormalText",
+      "rawKey": "state_desc_33141_1",
+      "en": "Movement speed +(n*3)%",
+      "zh": "移动速度+(n*3)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7248,
+      "section": "NormalText",
+      "rawKey": "state_name_33134|devicecomp_name_50106|devicecomp_name_50126",
+      "en": "Specialized Module",
+      "zh": "特化模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7249,
+      "section": "NormalText",
+      "rawKey": "state_name_33138",
+      "en": "Hero Core",
+      "zh": "英雄核心-璃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7250,
+      "section": "NormalText",
+      "rawKey": "state_desc_33134_1",
+      "en": "+1s Duration of [Pollen]",
+      "zh": "施加的“岚”状态持续时间+1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7251,
+      "section": "NormalText",
+      "rawKey": "state_desc_33139_1",
+      "en": "Obtaining (n*1) occult scroll enhancement attempts from this Almighty Core",
+      "zh": "通过该墨核获得了(n*1)次秘卷提升次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7478,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_24231|monstergallery_name_2421|monster_name_3001_24211|monstergallerycls_name_2019|pet_name_2421",
+      "en": "Toxic Spiderling",
+      "zh": "剧毒幼蛛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7479,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20441|monstergallerycls_name_2016|monstergallery_name_2043",
+      "en": "Desert Fly",
+      "zh": "大漠飞虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7480,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_21311|monstergallerycls_name_2017|monstergallery_name_2131|pet_name_2131",
+      "en": "Shieldant",
+      "zh": "蚂蚁盾兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7481,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_22051|monstergallery_name_2205|frame_name_2028|hallgoods_name_1027",
+      "en": "Rogue Electrocuter",
+      "zh": "流寇电击者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7492,
+      "section": "NormalText",
+      "rawKey": "state_name_1893|state_name_1894|state_name_1895|suit_name_15046|seasonsuit_name_15202",
+      "en": "Battle Favor",
+      "zh": "鱼掌兼得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7493,
+      "section": "NormalText",
+      "rawKey": "state_desc_1894_1",
+      "en": "+25 Max HP/Shield/Armor",
+      "zh": "生命/护盾/护甲上限+25",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7494,
+      "section": "NormalText",
+      "rawKey": "state_desc_1895_1",
+      "en": "+25 Max HP/Shield/Armor. +50% DMG",
+      "zh": "生命/护盾/护甲上限+25，造成的伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7502,
+      "section": "NormalText",
+      "rawKey": "state_name_33158|state_name_33159|suit_name_15084",
+      "en": "Blessing of Curse",
+      "zh": "穷达有命",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7503,
+      "section": "NormalText",
+      "rawKey": "state_desc_33158_1",
+      "en": "Gained (n) extra non-cursed occult scrolls",
+      "zh": "额外获得了(n)个非诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7504,
+      "section": "NormalText",
+      "rawKey": "state_desc_33159_1",
+      "en": "Gained (n) extra cursed occult scrolls",
+      "zh": "额外获得了(n)个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7514,
+      "section": "NormalText",
+      "rawKey": "state_desc_33091_1",
+      "en": "+(25*n)% DMG",
+      "zh": "造成伤害+(25*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7515,
+      "section": "NormalText",
+      "rawKey": "state_desc_33101_1",
+      "en": "+(40*lvl) Shield cap, +(50*lvl)% Shield restoration speed from [Blank Domain]",
+      "zh": "护盾上限+(40*lvl)，【清域】提供的护盾回复速度+(50*lvl)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7516,
+      "section": "NormalText",
+      "rawKey": "state_desc_33101_2",
+      "en": "+(40*lvl) Shield cap, +200% Shield restoration speed from [Blank Domain]",
+      "zh": "护盾上限+(40*lvl)，【清域】提供的护盾回复速度+200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7518,
+      "section": "NormalText",
+      "rawKey": "state_desc_33125_1",
+      "en": "Gain 2 [Ink Points] and 3 Weapon Skill resources per second",
+      "zh": "每秒获得2点“墨韵”和3点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7519,
+      "section": "NormalText",
+      "rawKey": "state_desc_33149_1",
+      "en": "+(1*n)% DMG of Drawing Come True",
+      "zh": "挥墨成卷的伤害+(1*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7521,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13555|state_name_33124|suit_item_15099_1|seasonsuit_item_15099_1|suit_item_15304_1|seasonsuit_item_15228_1",
+      "en": "Rebirth from Brush",
+      "zh": "染墨新生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7527,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6752",
+      "en": "Frost Blood",
+      "zh": "凛-寒脉淬体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7528,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6753",
+      "en": "Precise Snowball",
+      "zh": "凛-化雪凝冰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7529,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6754",
+      "en": "Icy Internal",
+      "zh": "凛-冰心见微",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7530,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6755",
+      "en": "Chill Overflow",
+      "zh": "凛-寒气外溢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7531,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6761",
+      "en": "Lingering Rhythm",
+      "zh": "墨咻-墨韵悠扬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7532,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6762",
+      "en": "Ink Spirit Fusion",
+      "zh": "墨咻-灵墨交融",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7533,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6763",
+      "en": "Ink Armor",
+      "zh": "墨咻-墨御护体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7534,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6764",
+      "en": "Artist's Vision",
+      "zh": "墨咻-灵犀共鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7535,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6765",
+      "en": "Imitation",
+      "zh": "墨咻-临摹之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7537,
+      "section": "NormalText",
+      "rawKey": "talent_name_3501",
+      "en": "Winter is Coming",
+      "zh": "凛冬将至",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7538,
+      "section": "NormalText",
+      "rawKey": "talent_name_3502|suit_item_15078_4|seasonsuit_item_15078_4",
+      "en": "Bitter Windrush",
+      "zh": "冽风压境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7539,
+      "section": "NormalText",
+      "rawKey": "talent_name_3503|suit_item_15078_5|seasonsuit_item_15078_5",
+      "en": "Frostbite Edge",
+      "zh": "霜刃刺骨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7540,
+      "section": "NormalText",
+      "rawKey": "talent_name_3504|talent_name_3519|suit_item_15081_1|seasonsuit_item_15081_1",
+      "en": "Lethal Chill",
+      "zh": "珠残玉碎",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7541,
+      "section": "NormalText",
+      "rawKey": "talent_name_3505",
+      "en": "Sudden Frost",
+      "zh": "骤降霜威",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7542,
+      "section": "NormalText",
+      "rawKey": "talent_name_3506|state_name_33061",
+      "en": "Icy Defense",
+      "zh": "冰脉护体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7543,
+      "section": "NormalText",
+      "rawKey": "talent_name_3507|state_name_32957|suit_item_15080_3|seasonsuit_item_15080_3",
+      "en": "Chill Accumulation",
+      "zh": "积寒成冰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7544,
+      "section": "NormalText",
+      "rawKey": "talent_name_3508",
+      "en": "Frosty Gaze",
+      "zh": "寒眸洞烛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7545,
+      "section": "NormalText",
+      "rawKey": "talent_name_3509|suit_item_15083_1|state_name_33045|seasonsuit_item_15083_1",
+      "en": "Frost Energize",
+      "zh": "寒霜凝蕴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7546,
+      "section": "NormalText",
+      "rawKey": "talent_name_3510",
+      "en": "Blizzard Gale",
+      "zh": "疾风骤雪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7547,
+      "section": "NormalText",
+      "rawKey": "talent_name_3511|state_name_33067|suit_item_15080_4|seasonsuit_item_15080_4",
+      "en": "Moon Chaser",
+      "zh": "捕风弄月",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7548,
+      "section": "NormalText",
+      "rawKey": "talent_name_3512|suit_item_15080_5|seasonsuit_item_15080_5",
+      "en": "Ice Crush",
+      "zh": "凝冰渡厄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7549,
+      "section": "NormalText",
+      "rawKey": "talent_name_3513",
+      "en": "Glacial Sky",
+      "zh": "霜华满天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7550,
+      "section": "NormalText",
+      "rawKey": "talent_name_3514|suit_item_15082_1|seasonsuit_item_15082_1",
+      "en": "Freezing Time",
+      "zh": "凝时滞岁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7551,
+      "section": "NormalText",
+      "rawKey": "talent_name_3515|suit_item_15079_4|seasonsuit_item_15079_4",
+      "en": "Midwinter Storage",
+      "zh": "五气朝元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7552,
+      "section": "NormalText",
+      "rawKey": "talent_name_3516|suit_item_15079_5|seasonsuit_item_15079_5",
+      "en": "Snow Vortex",
+      "zh": "冰雪涡流",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7553,
+      "section": "NormalText",
+      "rawKey": "talent_name_3517|suit_item_15079_3|seasonsuit_item_15079_3",
+      "en": "Chill Overdose",
+      "zh": "朔风凛冽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7554,
+      "section": "NormalText",
+      "rawKey": "talent_name_3518|state_name_33041",
+      "en": "Coldwave Surge",
+      "zh": "寒流淬体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7555,
+      "section": "NormalText",
+      "rawKey": "talent_name_3601",
+      "en": "Sharp Penmanship",
+      "zh": "笔力遒劲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7556,
+      "section": "NormalText",
+      "rawKey": "talent_name_3602|state_name_33149|suit_item_15098_1|seasonsuit_item_15098_1|suit_item_15303_1|seasonsuit_item_15227_1",
+      "en": "Ink Flow",
+      "zh": "聚墨齐挥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7557,
+      "section": "NormalText",
+      "rawKey": "talent_name_3603",
+      "en": "Ink Curtain",
+      "zh": "墨幕铺陈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7558,
+      "section": "NormalText",
+      "rawKey": "talent_name_3606|state_name_33116",
+      "en": "Quick Sketch",
+      "zh": "水墨飘影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7559,
+      "section": "NormalText",
+      "rawKey": "talent_name_3607|suit_item_15099_3|seasonsuit_item_15099_3|suit_item_15304_3|seasonsuit_item_15228_3",
+      "en": "Surge Ink",
+      "zh": "墨潮奔涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7560,
+      "section": "NormalText",
+      "rawKey": "talent_name_3608|suit_item_15099_4|seasonsuit_item_15099_4|suit_item_15304_4|seasonsuit_item_15228_4",
+      "en": "Residual Traces",
+      "zh": "蚀墨残痕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7561,
+      "section": "NormalText",
+      "rawKey": "talent_name_3609|state_name_33091|suit_item_15096_1|seasonsuit_item_15096_1",
+      "en": "Colorful Black",
+      "zh": "斑斓浊色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7562,
+      "section": "NormalText",
+      "rawKey": "talent_name_3610|state_name_33274|suit_item_15099_5|seasonsuit_item_15099_5|suit_item_15304_5|seasonsuit_item_15228_5",
+      "en": "Domain Expansion",
+      "zh": "墨域扩张",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7563,
+      "section": "NormalText",
+      "rawKey": "talent_name_3611",
+      "en": "Continuous Design",
+      "zh": "珠连墨续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7564,
+      "section": "NormalText",
+      "rawKey": "talent_name_3612",
+      "en": "Ink and Blank, Yin and Yang",
+      "zh": "乾坤墨移",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7565,
+      "section": "NormalText",
+      "rawKey": "talent_name_3613|suit_item_15097_1|suit_item_15100_3|seasonsuit_item_15097_1|seasonsuit_item_15100_3|suit_item_15302_1|seasonsuit_item_15226_1",
+      "en": "Shade Drawing",
+      "zh": "墨影幽恒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7566,
+      "section": "NormalText",
+      "rawKey": "talent_name_3614",
+      "en": "Geometry Art",
+      "zh": "远绘近染",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7567,
+      "section": "NormalText",
+      "rawKey": "talent_name_3615|state_name_33268|suit_item_15100_4|state_name_33266|state_name_33308|state_name_33309|seasonsuit_item_15100_4",
+      "en": "Grinding Ink",
+      "zh": "墨染凡尘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7568,
+      "section": "NormalText",
+      "rawKey": "talent_name_3616|suit_item_15100_5|state_name_33100|seasonsuit_item_15100_5",
+      "en": "Leaving Blank",
+      "zh": "浴墨蚀心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7569,
+      "section": "NormalText",
+      "rawKey": "state_name_33085",
+      "en": "Ink Armor",
+      "zh": "墨御护体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7570,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3503_1",
+      "en": "Frost Burial will add 2 stacks of mark, up to 4. Each stack of mark on the target triggers 30% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 0.75s CDs",
+      "zh": "霜葬会对目标添加2层标记，上限4层。目标每有1层标记优先受到1次30%的霜葬伤害，若其失衡则每层额外返还0.75秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7571,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3503_2",
+      "en": "Frost Burial will add 2 stacks of mark, up to 6. Each stack of mark on the target triggers 60% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1s CDs",
+      "zh": "霜葬会对目标添加2层标记，上限6层。目标每有1层标记优先受到1次60%的霜葬伤害，若其失衡则每层额外返还1秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7572,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3503_3",
+      "en": "Frost Burial will add 2 stacks of mark, up to 8. Each stack of mark on the target triggers 90% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1.25s CDs",
+      "zh": "霜葬会对目标添加2层标记，击碎“破绽”添加1层标记，上限8层。目标每有1层标记优先受到1次90%的霜葬伤害，若其失衡则每层额外返还1.25秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7573,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3507_1|talent_briefdesc_3507_1",
+      "en": "Gain 1 stack of state on hitting 'Weak Spots', 3 stacks of state on shattering 'Weak Spots'. +1% skill and weapon DMG each stack for 6s",
+      "zh": "命中“破绽”获得1层状态，击碎“破绽”获得3层状态。每层状态增加1%的技能和武器伤害，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7574,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3507_2|talent_briefdesc_3507_2",
+      "en": "Gain 2 stacks of state on hitting 'Weak Spots', 5 stacks of state on shattering 'Weak Spots'. +2% skill and weapon DMG each stack for 6s",
+      "zh": "命中“破绽”获得2层状态，击碎“破绽”获得5层状态。每层状态增加2%的技能和武器伤害，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7575,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3507_3|talent_briefdesc_3507_3",
+      "en": "Gain 3 stacks of state on hitting 'Weak Spots', 7 stacks of state on shattering 'Weak Spots'. +3% skill and weapon DMG each stack for 8s",
+      "zh": "命中“破绽”获得3层状态，击碎“破绽”获得7层状态。每层状态增加3%的技能和武器伤害，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7576,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3508_1",
+      "en": "+10% size of \"Weak Spots\", -25% generation time. Each hit on 'Weak Spots' reduces generation time by 0.2s",
+      "zh": "“破绽”的尺寸增加10%，生成时间降低25%。每次命中“破绽”，生成时间减少0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7577,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3508_2",
+      "en": "+20% size of \"Weak Spots\", -50% generation time. Each hit on 'Weak Spots' reduces generation time by 0.4s. Breaking \"Weak Spots\" will reduce 50% generation time",
+      "zh": "“破绽”的尺寸增加20%，生成时间降低50%。每次命中“破绽”，生成时间减少0.4秒，击碎“破绽”则生成时间立即减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7578,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3508_3",
+      "en": "+30% size of \"Weak Spots\", -75% generation time and +1 cap. Each hit on 'Weak Spots' reduces generation time by 0.6s. Breaking \"Weak Spots\" will reduce 100% generation time",
+      "zh": "“破绽”的尺寸增加30%，生成时间降低75%，上限+1。每次命中“破绽”，生成时间减少0.6秒，击碎“破绽”则生成时间立即减少100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7579,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3509_2",
+      "en": "Weapon hits on \"Weak Spots\" will store 20% of weapon DMG. When shooting causes enemy Unbalanced, deals all stored weapon DMG to the enemy",
+      "zh": "武器命中“破绽”后会存储20%的武器伤害。当射击使敌人进入失衡时，造成并消耗全部存储的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7580,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3509_3",
+      "en": "Weapon hits on \"Weak Spots\" will store 30% of weapon DMG. When shooting causes enemy Unbalanced, deals all stored weapon DMG to all enemies within 5m",
+      "zh": "武器命中“破绽”后会存储30%的武器伤害。当射击使敌人进入失衡时，造成并消耗全部存储的武器伤害，范围5米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7581,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3512_1",
+      "en": "When bullet hits \"Weak Spot\", \\n splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 50% weapon damage (CD: 0.1s)",
+      "zh": "射击命中“破绽”后，向15米范围内最近的1名敌人溅射冰晶，自动瞄准其“破绽”并造成50%武器伤害，冷却时间0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7582,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3512_2",
+      "en": "When bullet hits \"Weak Spot\", \\n splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
+      "zh": "射击命中“破绽”后，向15米范围内最近的1名敌人溅射冰晶，自动瞄准其“破绽”并造成100%武器伤害，冷却时间0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7583,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3512_3",
+      "en": "When bullet hits \"Weak Spot\", \\n splash ice crystals to the nearest 2 enemies within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
+      "zh": "射击命中“破绽”后，向15米范围内最近的2名敌人溅射冰晶，自动瞄准其“破绽”并造成100%武器伤害，冷却时间0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7584,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3513_1",
+      "en": "+200% base DMG of Frozen Grenades",
+      "zh": "霜冻手雷的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7585,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3513_2",
+      "en": "+400% base DMG of Frozen Grenades",
+      "zh": "霜冻手雷的基础伤害增加400%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7586,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3513_3",
+      "en": "+600% base DMG of Frozen Grenades. +600% base DMG. +50% extra DMG for every \"Weak Spot\" on the enemy",
+      "zh": "霜冻手雷的基础伤害增加600%。敌人每有1个“破绽”，霜冻手雷的最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7587,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3514_1",
+      "en": "+50% Slow effect duration, +20% DMG taken by enemies under this state",
+      "zh": "迟缓效果的持续时间增加50%，该状态下的敌人受到的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7588,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3514_2",
+      "en": "+100% slow effect duration, enemies take +40% DMG, 50% chance to deal 1 extra Frozen Grenade DMG when 'Weak Spot' is generated",
+      "zh": "迟缓效果的持续时间增加100%，该状态下的敌人受到的伤害增加40%，并在其生成“破绽”时有50%概率额外造成1次霜冻手雷的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7589,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3514_3",
+      "en": "+150% Slow effect duration, +60% DMG taken by enemies under this state. Additional Freeze Grenades explosion when 'Weak Spots' are generated",
+      "zh": "迟缓效果的持续时间增加150%，该状态下的敌人受到的伤害增加60%，并在其生成“破绽”时额外造成1次霜冻手雷的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7590,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3515_1",
+      "en": "+4 capacity of Frozen Grenades. 50% chance to restore 1 use count when shattering \"Weak Spots\"",
+      "zh": "霜冻手雷的储存上限+4。击碎“破绽”后有50%的几率回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7591,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3515_2",
+      "en": "+6 capacity of Frozen Grenades. Restore 1 use when shattering \"Weak Spots\"",
+      "zh": "霜冻手雷的储存上限+6。击碎“破绽”后回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7592,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3515_3",
+      "en": "+8 capacity of Frozen Grenades. Restore 1 uses when shattering \"Weak Spots\". 25% chance to restore 1 use count when hitting \"Weak Spots\"",
+      "zh": "霜冻手雷的储存上限+8。击碎“破绽”后回复1次使用次数，且在命中“破绽”后有25%的几率回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7593,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3518_1",
+      "en": "When players are within Frozen Grenades' explosion radius, +10% movement speed and +50 temporary shield for 5s",
+      "zh": "自己或队友处于霜冻手雷的爆炸范围内时，增加10%的移动速度和50点临时护盾，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7594,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3518_2",
+      "en": "When players are within Frozen Grenades' explosion radius, +20% movement speed and +100 temporary shield for 5s",
+      "zh": "自己或队友处于霜冻手雷的爆炸范围内时，增加20%的移动速度和100点临时护盾，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7595,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3518_3",
+      "en": "When players are within Frozen Grenades' explosion radius, +30% movement speed and +150 temporary shield for 5s",
+      "zh": "自己或队友处于霜冻手雷的爆炸范围内时，增加30%的移动速度和150点临时护盾，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7596,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3503_1",
+      "en": "+2 stacks of mark, up to 4. Each stack of mark on the target triggers 30% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 0.75s CDs",
+      "zh": "添加2层标记，上限4层。目标每有1层标记优先受到1次30%的霜葬伤害，若其失衡则每层额外返还0.75秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7597,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3503_2",
+      "en": "+2 stacks of mark, up to 6. Each stack of mark on the target triggers 60% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1s CDs",
+      "zh": "添加2层标记，上限6层。目标每有1层标记优先受到1次60%的霜葬伤害，若其失衡则每层额外返还1秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7598,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3503_3",
+      "en": "+2 stacks of mark, up to 8. Each stack of mark on the target triggers 90% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1.25s CDs",
+      "zh": "添加2层标记，击碎“破绽”添加1层标记，上限8层。目标每有1层标记优先受到1次90%的霜葬伤害，若其失衡则每层额外返还1.25秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7599,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3508_1",
+      "en": "+10% size, -25% generation time. Each hit on 'Weak Spots' reduces generation time by 0.2s",
+      "zh": "尺寸增加10%，生成时间降低25%。每次命中“破绽”，生成时间减少0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7600,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3508_2",
+      "en": "+20% size, -50% generation time. Each hit on 'Weak Spots' reduces generation time by 0.4s. Breaking \"Weak Spots\" will reduce 50% generation time",
+      "zh": "尺寸增加20%，生成时间降低50%。每次命中“破绽”，生成时间减少0.4秒，击碎“破绽”则生成时间立即减少50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7601,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3508_3",
+      "en": "+30% size, -75% generation time and +1 cap. Each hit on 'Weak Spots' reduces generation time by 0.6s. Breaking \"Weak Spots\" will reduce 100% generation time",
+      "zh": "尺寸增加30%，生成时间降低75%，上限+1。每次命中“破绽”，生成时间减少0.6秒，击碎“破绽”则生成时间立即减少100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7602,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3509_1",
+      "en": "Stores 10% of weapon DMG",
+      "zh": "存储10%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7603,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3509_2",
+      "en": "Stores 20% of weapon DMG",
+      "zh": "存储20%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7604,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3509_3",
+      "en": "Stores 30% of weapon DMG. DMG dealt by Frost Energize will cover enemies within 5m of the target",
+      "zh": "存储30%的武器伤害。寒霜凝蕴造成的伤害会覆盖目标周围5米范围内的所有敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7605,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3512_1",
+      "en": "Splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 50% weapon damage (CD: 0.1s)",
+      "zh": "向15米范围内最近的1名敌人溅射冰晶，自动瞄准其“破绽”并造成50%武器伤害，冷却时间0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7606,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3512_2",
+      "en": "Splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
+      "zh": "向15米范围内最近的1名敌人溅射冰晶，自动瞄准其“破绽”并造成100%武器伤害，冷却时间0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7607,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3512_3",
+      "en": "Splash ice crystals to the nearest 2 enemies within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
+      "zh": "向15米范围内最近的2名敌人溅射冰晶，自动瞄准其“破绽”并造成100%武器伤害，冷却时间0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7608,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3513_3",
+      "en": "+600% base DMG. +50% extra DMG for every \"Weak Spot\" on the enemy",
+      "zh": "基础伤害增加600%。敌人每有1个“破绽”，最终伤害额外提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7609,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3514_1",
+      "en": "+50% duration, +20% DMG taken by enemies",
+      "zh": "持续时间增加50%，敌人受到的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7610,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3514_2",
+      "en": "+100% duration, +40% DMG enemies taken, 50% chance to deal 1 extra Frozen Grenade DMG when 'Weak Spot' is generated",
+      "zh": "持续时间增加100%，敌人受到的伤害增加40%，并在其生成“破绽”时有50%概率额外造成1次霜冻手雷的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7611,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3514_3",
+      "en": "+150% duration, +60% DMG taken by enemies. Additional Freeze Grenades explosion when 'Weak Spots' are generated",
+      "zh": "持续时间增加150%，敌人受到的伤害增加60%，并在其生成“破绽”时额外造成1次霜冻手雷的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7612,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3515_1",
+      "en": "+4 capacity. 50% chance to restore 1 use count",
+      "zh": "储存上限+4。有50%的几率回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7613,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3515_2",
+      "en": "+6 capacity. Restore 1 use count",
+      "zh": "储存上限+6。回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7614,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3515_3",
+      "en": "+8 capacity. Restore 1 uses. 25% chance to restore 1 use count when hitting \"Weak Spots\"",
+      "zh": "储存上限+8。回复1次使用次数，且在命中“破绽”后有25%的几率回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7615,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3518_1",
+      "en": "+10% movement speed and +50 temporary shield for 5s",
+      "zh": "增加10%的移动速度和50点临时护盾，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7616,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3518_2",
+      "en": "+20% movement speed and +100 temporary shield for 5s",
+      "zh": "增加20%的移动速度和100点临时护盾，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7617,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3518_3",
+      "en": "+30% movement speed and +150 temporary shield for 5s",
+      "zh": "增加30%的移动速度和150点临时护盾，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7618,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3502",
+      "en": "Increases Frost Burial's AoE DMG. This AoE DMG can directly shatter 'Weak Spots' and deals additional AoE DMG based on the number of 'Weak Spots' shattered",
+      "zh": "增加霜葬造成的范围伤害。该范围伤害可直接击碎“破绽”，并根据击碎的“破绽”数量造成额外的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7619,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3503",
+      "en": "Frost Burial will mark the target. Before casting Frost Burial, each stack of mark on the target triggers Frost Burial DMG. If Unbalanced, CD will be refunded",
+      "zh": "霜葬会对目标添加标记。释放霜葬并造成伤害前，目标每有1层标记就会优先受到1次霜葬伤害，若其失衡则额外返还冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7620,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3505",
+      "en": "Increase base DMG of Frost Burial",
+      "zh": "增加霜葬的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7621,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3508",
+      "en": "'Weak Spots' size increases, generation time decreases",
+      "zh": "“破绽”的尺寸增加，生成时间降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7622,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3509",
+      "en": "Weapon hits on \"Weak Spot\" store part of weapon DMG. When shooting causes Unbalanced, deals all stored weapon DMG to the enemy",
+      "zh": "武器命中“破绽”后会存储部分武器伤害。当射击使敌人进入失衡时，造成并消耗全部存储的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7623,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3510",
+      "en": "Increase DMG when shattering 'Weak Spot'. Each shatter on the same target increases subsequent DMG dealt",
+      "zh": "提高击碎“破绽”时的伤害。每次击碎同一目标的“破绽”后，提高后续对其造成的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7624,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3513",
+      "en": "Increases base DMG of Frozen Grenades",
+      "zh": "增加霜冻手雷的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7625,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3515",
+      "en": "Increase capacity of Frozen Grenades. Restores use count when shattering 'Weak Spots'",
+      "zh": "增加霜冻手雷的储存上限。击碎“破绽”后会回复一定的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7626,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3517",
+      "en": "Frozen Grenades deal higher DMG, but enemies will gradually recover during the slow effect",
+      "zh": "霜冻手雷会造成更高的伤害，但敌人会在迟缓效果持续期间逐渐回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7627,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3518",
+      "en": "Players within Frozen Grenades' explosion radius gain movement speed and temporary shield",
+      "zh": "霜冻手雷爆炸范围内的自己或队友会获得移速加成和临时护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7628,
+      "section": "NormalText",
+      "rawKey": "state_desc_33091_2|state_desc_33091_3",
+      "en": "+(40*n)% DMG",
+      "zh": "造成伤害+(40*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7630,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3507",
+      "en": "Skill and weapon DMG increase after hitting or shattering \"Weak Spot\"",
+      "zh": "命中或击碎“破绽”后，技能和武器伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7631,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3512",
+      "en": "When bullet hits \"Weak Spot\", splashe ice crystals to nearby enemies, auto-aim at their \"Weak Spot\" and deal weapon DMG",
+      "zh": "射击命中“破绽”后，会向周围敌人溅射冰晶，自动瞄准其“破绽”并造成武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7632,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3514",
+      "en": "Increases slow effect duration and DMG taken by enemies in this state",
+      "zh": "增加迟缓效果的持续时间，并增加该状态下的敌人受到的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7633,
+      "section": "NormalText",
+      "rawKey": "state_desc_33204_1",
+      "en": "+80% Secondary Skill DMG",
+      "zh": "次要技能伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7634,
+      "section": "NormalText",
+      "rawKey": "state_desc_33205_1",
+      "en": "+20% Total DMG",
+      "zh": "伤害提升20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7635,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13550|suit_item_15078_1|seasonsuit_item_15078_1",
+      "en": "Ultimate Execution",
+      "zh": "霜赐解脱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7636,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13553|suit_item_15079_1|seasonsuit_item_15079_1",
+      "en": "Cold Afterwind",
+      "zh": "冰破残响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7637,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13550",
+      "en": "+50% total DMG of Frost Burial . When the target is unbalanced or HP is below [Lethal Line], deal Frost Burial DMG to 1 additional enemy",
+      "zh": "霜葬的最终伤害提高50%。目标处于失衡或生命总值低于【终结线】时，会对额外1名敌人造成1次霜葬伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7638,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13551",
+      "en": "+1 Enemy's \"Weak Spots\" capacity, -50% \"Weak Spots\" generation interval,  -60% Unbalanced chance. Hitting a “Weak Spot” causes other “Weak Spots” to take 50% DMG",
+      "zh": "敌人的“破绽”上限+1，“破绽”的生成间隔减少50%，失衡概率降低60%。命中“破绽”后，目标的其他“破绽”会受到50%的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7639,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13553",
+      "en": "Frozen Grenade explosion has a 100% chance to randomly shatter 1 \"Weak Spot\" in the area and cause an extra explosion. Each extra explosion halves the trigger chance, DMG, and explosion range",
+      "zh": "霜冻手雷爆炸时有100%的概率随机击碎范围内的1个“破绽”并造成额外爆炸。每额外爆炸1次，触发概率、伤害和爆炸范围减半",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7671,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6751",
+      "en": "Cold Invasion",
+      "zh": "凛-极寒入侵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7672,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13555",
+      "en": "+200% Final Ink-DMG. Using [Ink Splash] will cost more \"Ink Point\", up to 30 points, +40% final DMG for each extra \"Ink Point\" cost. Momo grants 1 stack per second automatically and gains 1 stack when picking up an Ink Orb, up to a maximum of 24 stacks.  By using Ink Form with 24 stacks, Momo will gain 15 \"Ink Point\" and generate more Ink Orbs on the field",
+      "zh": "浊墨最终伤害提高200%。释放【墨锋四散】需要消耗更多的“墨韵”，最多消耗30点，每额外消耗1点会使最终伤害提高40%。每秒自动获得1层状态，拾取墨珠可获得1层，最多24层。释放灵墨化形可消耗24层，获得15点“墨韵”，并额外生成1波墨珠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7673,
+      "section": "NormalText",
+      "rawKey": "talent_name_5032|state_name_33277",
+      "en": "Iced Executor",
+      "zh": "天霜御魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7674,
+      "section": "NormalText",
+      "rawKey": "talent_name_5033",
+      "en": "Ice Smash",
+      "zh": "冰汽激荡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7675,
+      "section": "NormalText",
+      "rawKey": "talent_name_5034",
+      "en": "Triple Frozen",
+      "zh": "三重霜冻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7678,
+      "section": "NormalText",
+      "rawKey": "module_name_16090",
+      "en": "Hunting Moment",
+      "zh": "狩猎时刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7679,
+      "section": "NormalText",
+      "rawKey": "module_name_16091",
+      "en": "Soul Slayer",
+      "zh": "夺魂寒气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7683,
+      "section": "NormalText",
+      "rawKey": "state_desc_33229_1",
+      "en": "+(n)% DMG",
+      "zh": "伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7685,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13601",
+      "en": "+100% total DMG dealt by the demon spirit. +30% extra total DMG for each demonized enemy subdued, up to 400%",
+      "zh": "妖灵造成的最终伤害提高100%。每降伏1只妖化怪，妖灵最终伤害额外提高30%，最多提高至400%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7686,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13603",
+      "en": "50% chance to drop an extra spirit egg after subduing a demonized enemies. 30% chance to get an occult scroll when hatching a demon spirit egg. 70% chance to get an occult scroll when hatching a rare spirit egg, with 50% chance to be an enhanced occult scroll",
+      "zh": "降伏妖化怪后，有50%几率额外掉落1枚随机妖灵蛋。孵化普通蛋时，有30%几率获得一个随机秘卷。孵化稀有蛋时，有70%几率获得一个随机秘卷，该秘卷有50%几率为强化秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7701,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13601|state_name_33229",
+      "en": "Power Surge",
+      "zh": "妖力奔涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7702,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13602",
+      "en": "Blood Purity",
+      "zh": "妖脉神异",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7703,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13603",
+      "en": "Spirit Gifts",
+      "zh": "妖灵馈赠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7704,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13602",
+      "en": "Obtained demon spirit will always have 1 legendary attribute. For each attribute, player and demon spirit final damage +8%, legendary attribute effect doubled",
+      "zh": "获得的妖灵必定拥有1条传说词条。妖灵每拥有1条词条，玩家和妖灵的最终伤害提高8%，传说词条的提升效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7712,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3502_1",
+      "en": "+100% AoE DMG of Frost Burial. This AoE DMG can directly shatter \"Weak Spots\", and each broken \"Weak Spots\" deals an additional 50% AoE DMG",
+      "zh": "霜葬造成的范围伤害+100%。该范围伤害可直接击碎“破绽”，且每击碎1个“破绽”，额外造成1次50%的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7713,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3502_2",
+      "en": "+200% AoE DMG of Frost Burial. This AoE DMG can directly shatter \"Weak Spots\", and each broken \"Weak Spots\" deals an additional 100% AoE DMG",
+      "zh": "霜葬造成的范围伤害+200%。该范围伤害可直接击碎“破绽”，且每击碎1个“破绽”，额外造成1次100%的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7714,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3502_3",
+      "en": "+300% AoE DMG of Frost Burial. This AoE DMG can directly shatter \"Weak Spots\", and each broken \"Weak Spots\" deals an additional 150% AoE DMG",
+      "zh": "霜葬造成的范围伤害+300%。该范围伤害可直接击碎“破绽”，且每击碎1个“破绽”，额外造成1次150%的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7715,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3502_1",
+      "en": "+100% AoE DMG. For each \"Weak Spot\" shattered, deals an additional 50% AoE DMG",
+      "zh": "范围伤害+100%。每击碎1个“破绽”，额外造成1次50%的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7716,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3502_2",
+      "en": "+200% AoE DMG. For each \"Weak Spot\" shattered, deals an additional 100% AoE DMG",
+      "zh": "范围伤害+200%。每击碎1个“破绽”，额外造成1次100%的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7717,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3502_3",
+      "en": "+300% AoE DMG. For each \"Weak Spot\" shattered, deals an additional 150% AoE DMG",
+      "zh": "范围伤害+300%。每击碎1个“破绽”，额外造成1次150%的范围伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7733,
+      "section": "NormalText",
+      "rawKey": "state_desc_33251_1",
+      "en": "+(n*4)% Movement speed, effect doubles in Ink Spirit state",
+      "zh": "移动速度+(20+n*2)%，墨灵状态下效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7734,
+      "section": "NormalText",
+      "rawKey": "state_desc_33116_1",
+      "en": "+(n*1)% DMG",
+      "zh": "造成伤害+(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7735,
+      "section": "NormalText",
+      "rawKey": "state_desc_33266_1|state_desc_33308_1",
+      "en": "+(lvl*40)% DMG",
+      "zh": "造成伤害+(lvl*40)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7736,
+      "section": "NormalText",
+      "rawKey": "state_desc_33271_1",
+      "en": "+100% \"Ink Point\" gain",
+      "zh": "“墨韵”的获取量增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7740,
+      "section": "NormalText",
+      "rawKey": "talent_name_3604",
+      "en": "Ink Regeneration",
+      "zh": "墨迹再生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7741,
+      "section": "NormalText",
+      "rawKey": "talent_name_3605",
+      "en": "Pause and Turn",
+      "zh": "濡墨滞行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7742,
+      "section": "NormalText",
+      "rawKey": "talent_name_3617|state_name_33279",
+      "en": "Rhythmic Breathing",
+      "zh": "墨韵流影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7743,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3506_1",
+      "en": "After causing Unbalanced, 1.5x DMG resistance increase for 5s",
+      "zh": "造成失衡后，伤害抗性提高至1.5倍，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7744,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3506_2",
+      "en": "After causing Unbalanced, 2x DMG resistance increase for 5s",
+      "zh": "造成失衡后，伤害抗性提高至2倍，持续5秒",
+      "wrapFont": true
+    }
+  ]
+}

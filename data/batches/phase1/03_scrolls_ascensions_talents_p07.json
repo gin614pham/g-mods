@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p07",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 3247,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5701_2",
+      "en": "+50% weapon and skill DMG",
+      "zh": "武器伤害和技能伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3248,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5702_2",
+      "en": "-90% DMG taken from enemies over 15m away and +90% DMG taken from enemies within 15m when holding weapon #1. -90% DMG taken from enemies within 15m and +90% DMG taken from enemies over 15m away when holding weapon #2",
+      "zh": "主武器为1号位武器时，受到来自15米外的最终伤害降低90%，受到来自15米内的最终伤害提高90%；主武器为2号位武器时，受到来自15米内的最终伤害降低90%，受到来自15米外的最终伤害提高90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3249,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5703_2",
+      "en": "Max Armor/Shield gets doubled",
+      "zh": "护盾/护甲上限翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3250,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5704_2",
+      "en": "Convert all Shield/Armor to HP and recover 4% max HP/s. Increase HP recovery from this scroll by 4% for every 1% HP lost",
+      "zh": "所有护盾/护甲转化为生命值，同时每秒回复4%的最大生命值，每损失1%的生命值，该回复效果增强4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3251,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5705_2",
+      "en": "HP is fixed at 1 for 5s when taking lethal DMG, and recovers 50% Max HP and 50% Max Shield/Armor if any enemy is killed during this period (CD 120s).",
+      "zh": "生命值归零时触发，5秒内生命值将维持在1点。持续时间内击败任意敌人，回复50%的最大值生命值和50%的最大护盾值/护甲值（冷却时间120秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3252,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5706_2",
+      "en": "Your first purchase at any Peddler does not cost any copper; A random item at the Spiritual Remnant & Phantom Peddler does not cost any soul essence",
+      "zh": "在行脚商处购买的第一件商品不消耗铜币；灵佑使和奇货商处的随机一件商品不消耗精魄（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3253,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5707_2",
+      "en": "The weapon cannot reload automatically. When the magazine is empty, you can continue to fire, but each extra shot deals DMG to yourself equal to 1% of your total HP, gaining +10% Weapon DMG per shot for 5s (up to +100%).",
+      "zh": "武器无法自动换弹，当弹夹为空时仍可以继续射击，此时每次射击会对自身造成生命总值1%的伤害，同时武器伤害增加10%，持续5秒（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3254,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5709_2",
+      "en": "Whenever an ammo pack is picked up, it directly refills the magazine instead of reserve ammo, and increases your Movement Speed by 25% and Weapon DMG by 50% until next reload.",
+      "zh": "拾取的弹药会直接补充至弹夹内；拾取弹药后，直到下次换弹前移动速度增加25%，武器伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3255,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5710_2",
+      "en": "+60% weapon DMG for the first 30% ammo in the magazine, including the first shot.",
+      "zh": "弹夹内前30%的子弹（包含第一发）武器伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3256,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5712_2",
+      "en": "+50% Movement Speed and +50% DMG for at least 10s when your Shield/Armor is 0.",
+      "zh": "当护盾值/护甲值为0时，移动速度增加50%，且所有伤害增加50%（该加成最少持续10秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3257,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5713_2",
+      "en": "Upon defeating an enemy affected by Elemental Effect: +5% Elemental DMG and +5% Elemental Effect Chance for 10s",
+      "zh": "每击败一个处于元素异常的敌人，10秒内元素伤害增加5%，触发元素异常概率增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3258,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5714_2",
+      "en": "Recover 1% Max HP, 1% Shield/Armor, and 5 ammo directly to the magazine whenever you deal Elemental Effect to enemies. (CD:1s)",
+      "zh": "每造成一次元素异常，回复1%的最大生命值和1%的护盾/护甲，并补充5发弹药到主武器弹夹（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3259,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5715_2",
+      "en": "+25% Elemental DMG; When triggering Elemental Effect, it will also affect all nearby enemies within 5m of the target",
+      "zh": "元素伤害增加25%; 触发元素异常时，会将元素异常扩散给目标周围5米范围内的所有敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3260,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5717_2",
+      "en": "+50% max HP, restore 30% lost HP on dealing damage(0.5s CD)",
+      "zh": "生命上限提升50%，每次造成伤害会恢复已损失生命值*30%的生命值，冷却时间0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3261,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5718_2",
+      "en": "Secondary Skill Capacity gets doubled, and there's a 50% chance to not consume any use upon using secondary skill",
+      "zh": "次要技能储存上限增加100%，使用次要技能时有50%的概率不消耗使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3262,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5719_2",
+      "en": "Reset the cooldown of all skills and temporarily gain 1 Primary Skill charge (cannot be stacked), when you lose over 20% Total Max HP in a single hit (CD: 2s)",
+      "zh": "若玩家单次受到的伤害超过生命总上限的20%，重置所有技能的冷却时间，并获得一次临时的主要技能使用次数（不可叠加）。冷却时间2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3263,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13715|module_name_16103",
+      "en": "Ultimate Gambler",
+      "zh": "深度觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3264,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13716|state_name_1377",
+      "en": "Overconsumption",
+      "zh": "超前消费",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3265,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13718|module_name_16054|state_name_1833",
+      "en": "Craftsman's Inheritor",
+      "zh": "铁匠传人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3266,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13719",
+      "en": "Eye of Providence",
+      "zh": "全知之眼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3267,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13715",
+      "en": "You can refresh all available ascensions once per golden goblet",
+      "zh": "通过金爵选择觉醒时，可以刷新一次觉醒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3268,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13716",
+      "en": "+300% Weapon and Skill DMG, -50% Dash/Primary Skill cooldown, +50% Movement Speed, +50 Max HP and Max Shield/Armor. For every Legendary/Rare/Normal Occult Scroll you have, -3%/2%/1% total bonus mentioned above.",
+      "zh": "武器和技能伤害增加300%，冲刺/主要技能的冷却时间减少50%，移动速度增加50%，生命和护盾/护甲上限各增加50点。每携带一个传说/稀有/普通秘卷，加成效果整体减少3%/2%/1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3269,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13718|module_desc_16054",
+      "en": "Cost no copper when upgrade/reforge/etch/reroll at the craftsman. -10% Weapon and Skill DMG for each extra non-cursed scroll when having more than 20 non-cursed scrolls.",
+      "zh": "在工匠处强化/重铸/蚀刻/洗练武器不会消耗铜币，但携带超过20个非诅咒秘卷时，每多携带一个，武器和技能伤害减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3270,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13719",
+      "en": "Vaults and Peculiar Chests are visible on the minimap, and you will be able to acquire one extra Peculiar Chest every Act.",
+      "zh": "藏宝室和神秘宝箱会在小地图上显示，每一幕会额外获得一个神秘宝箱。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3274,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20651|monster_name_3008_20651|monster_name_3001_20652|monster_name_3008_20652|monstergallery_name_2065|monstergallerycls_name_6001|pet_name_2065",
+      "en": "Fisherman",
+      "zh": "渔夫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3275,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_39241|monster_name_3008_39241|monstergallery_name_3924|monstergallerycls_name_5007|monster_name_3001_39251|monster_name_3001_39261|frame_name_2013|emoticon_name_1152|hallgoods_name_1110",
+      "en": "POLE MONARCH",
+      "zh": "极地妖王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3285,
+      "section": "NormalText",
+      "rawKey": "state_name_32549",
+      "en": "Copycat-Fiery",
+      "zh": "狩猎季节-烈焰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3286,
+      "section": "NormalText",
+      "rawKey": "state_name_32550",
+      "en": "Copycat-Corrosive",
+      "zh": "狩猎季节-腐蚀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3287,
+      "section": "NormalText",
+      "rawKey": "state_name_32551",
+      "en": "Copycat-Lightning",
+      "zh": "狩猎季节-雷霆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3288,
+      "section": "NormalText",
+      "rawKey": "state_name_32552",
+      "en": "Copycat-Shielding",
+      "zh": "狩猎季节-守护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3289,
+      "section": "NormalText",
+      "rawKey": "state_name_32553",
+      "en": "Copycat-Resistive",
+      "zh": "狩猎季节-坚韧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3290,
+      "section": "NormalText",
+      "rawKey": "state_name_32554",
+      "en": "Copycat-Defensive",
+      "zh": "狩猎季节-坚固",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3291,
+      "section": "NormalText",
+      "rawKey": "state_name_32555",
+      "en": "Copycat-Immortal",
+      "zh": "狩猎季节-不朽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3292,
+      "section": "NormalText",
+      "rawKey": "state_name_32556",
+      "en": "Copycat-Healing",
+      "zh": "狩猎季节-治愈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3293,
+      "section": "NormalText",
+      "rawKey": "state_name_32557",
+      "en": "Copycat-Agile",
+      "zh": "狩猎季节-轻盈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3294,
+      "section": "NormalText",
+      "rawKey": "state_name_32558",
+      "en": "Copycat-Robust",
+      "zh": "狩猎季节-铁甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3295,
+      "section": "NormalText",
+      "rawKey": "state_name_32559",
+      "en": "Copycat-Powerful",
+      "zh": "狩猎季节-利刃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3296,
+      "section": "NormalText",
+      "rawKey": "state_name_32560",
+      "en": "Copycat-Aggressive",
+      "zh": "狩猎季节-高效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3297,
+      "section": "NormalText",
+      "rawKey": "state_desc_32549_1",
+      "en": "+(n*50)% Fire DMG. Guarantee burning effect",
+      "zh": "火焰伤害+(n*50)%，必定触发燃烧异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3298,
+      "section": "NormalText",
+      "rawKey": "state_desc_32550_1",
+      "en": "+(n*50)% Corrosion DMG. Guarantee decay effect",
+      "zh": "腐蚀伤害+(n*50)%，必定触发腐化异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3299,
+      "section": "NormalText",
+      "rawKey": "state_desc_32551_1",
+      "en": "+(n*50)% Lightning DMG. Guarantee shock effect",
+      "zh": "雷电伤害+(n*50)%，必定触发电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3300,
+      "section": "NormalText",
+      "rawKey": "state_desc_32552_1",
+      "en": "Max Shield/Armor +(n*50)%",
+      "zh": "护盾/护甲上限+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3301,
+      "section": "NormalText",
+      "rawKey": "state_desc_32553_1|state_desc_1403_1",
+      "en": "Gain immunity to any elemental effect​",
+      "zh": "免疫元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3302,
+      "section": "NormalText",
+      "rawKey": "state_desc_32554_1|state_desc_32614_1",
+      "en": "-(n*20)% DMG taken",
+      "zh": "受到的伤害-(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3303,
+      "section": "NormalText",
+      "rawKey": "state_desc_32555_1",
+      "en": "HP is fixed at 1 upon taking lethal DMG",
+      "zh": "受到致死伤害时，生命值维持在1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3304,
+      "section": "NormalText",
+      "rawKey": "state_desc_32556_1|state_desc_32613_1",
+      "en": "+(n*5)% HP/s.",
+      "zh": "每秒生命值回复(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3305,
+      "section": "NormalText",
+      "rawKey": "state_desc_32557_1",
+      "en": "Movement speed +(n*50)%",
+      "zh": "移动速度+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3306,
+      "section": "NormalText",
+      "rawKey": "state_desc_32558_1",
+      "en": "Max HP +(n*50)%.",
+      "zh": "生命上限+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3307,
+      "section": "NormalText",
+      "rawKey": "state_desc_32559_1|state_desc_32680_1|state_desc_32681_1",
+      "en": "+(n*50)% DMG",
+      "zh": "造成的伤害+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3308,
+      "section": "NormalText",
+      "rawKey": "state_desc_32560_1",
+      "en": "-(n*50)% Cooldown",
+      "zh": "冷却时间-(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3323,
+      "section": "NormalText",
+      "rawKey": "state_desc_1377_1",
+      "en": "Having {0} Legend scrolls、{1} Rare scrolls、{2} Normal scrolls, decrease the total bonus by{3}%.",
+      "zh": "目前携带{0}个传说秘卷、{1}个稀有秘卷、{2}个普通秘卷，加成效果降低{3}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3324,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13518|state_name_32612|state_name_32974|state_name_32976",
+      "en": "Thorny Bloom",
+      "zh": "飞花之棘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3325,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13518",
+      "en": "+160 base DMG of [Fatal Bloom] for each use of it for 30s (up to 10 stacks). When the mark disappears, [Fatal Bloom] will strike the enemy twice again, and the DMG of these two strikes will be increased: multiply by the number of times the enemy was hit by the sword during the mark duration",
+      "zh": "每主动使用一次飞花，飞花基础伤害增加160，持续30秒，最多10层。飞花标记消失时，会再次对敌人造成两次飞花伤害，且标记期间该名敌人每受到1次飞剑伤害，这两次飞花最终伤害都会提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3331,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5741_2",
+      "en": "Element DMG will always cause an Elemental Effect within 6s after swapping weapons.",
+      "zh": "切换武器后必定触发元素异常，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3332,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5742_2",
+      "en": "When picking up copper or ammo, recover 1 HP and increase max HP by 1 for 10s.",
+      "zh": "每次拾取铜币或弹药，生命值回复1点；同时生命上限增加1点，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3333,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5743_2",
+      "en": "While moving, the faster you move, the more DMG Resistance you gain (up to +20%) and the higher DMG you deal (up to +50% weapon and skill DMG).",
+      "zh": "处于移动状态时，移动的速度越快，伤害抗性增加的越多（最多+20%），造成的伤害越高（最多增加50%武器伤害和技能伤害）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3336,
+      "section": "NormalText",
+      "rawKey": "state_desc_1380_1",
+      "en": "+(n*100)% Leap base DMG with a (n*5)% chance of resetting cooldown.",
+      "zh": "跃击的基础伤害+(n*100)%，有(n*5)%的几率重置冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3337,
+      "section": "NormalText",
+      "rawKey": "state_desc_1381_1",
+      "en": "Reduces DMG you receive and increases DMG you inflict.",
+      "zh": "减轻受到的伤害，增加造成的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3348,
+      "section": "NormalText",
+      "rawKey": "state_desc_1382_1",
+      "en": "Effect is triggered after consuming 10 ammo",
+      "zh": "消耗10发弹药后触发效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3349,
+      "section": "NormalText",
+      "rawKey": "state_desc_1385_1",
+      "en": "+75% DMG",
+      "zh": "造成的伤害+75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3350,
+      "section": "NormalText",
+      "rawKey": "state_desc_1386_1",
+      "en": "Recharge 100% shield/armor when receiving damage",
+      "zh": "受到伤害后，护盾值/护甲值回复100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3352,
+      "section": "NormalText",
+      "rawKey": "state_name_32566|talent_name_2916|state_name_32777|state_name_32838",
+      "en": "Concussive Current",
+      "zh": "冲击之潮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3353,
+      "section": "NormalText",
+      "rawKey": "state_name_32570|state_name_32780",
+      "en": "Agile Titan",
+      "zh": "游身若水",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3354,
+      "section": "NormalText",
+      "rawKey": "state_name_32573|talent_name_2903|state_name_32782",
+      "en": "Unfathomable Ocean",
+      "zh": "大海无量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3355,
+      "section": "NormalText",
+      "rawKey": "state_name_32575|talent_name_2918|suit_item_15062_1|state_name_32784|seasonsuit_item_15062_1",
+      "en": "Ebb and Flow",
+      "zh": "潮起潮落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3356,
+      "section": "NormalText",
+      "rawKey": "state_name_32577|state_name_32786",
+      "en": "Hostile Gift",
+      "zh": "草船借箭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3357,
+      "section": "NormalText",
+      "rawKey": "state_name_32578|state_name_32787",
+      "en": "Formidable Aspis",
+      "zh": "摧枯拉朽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3358,
+      "section": "NormalText",
+      "rawKey": "state_name_32579|state_name_32580|talent_name_2917|state_name_32788|state_name_32789|state_name_32852",
+      "en": "Tidal Rhythm",
+      "zh": "涨落有时",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3359,
+      "section": "NormalText",
+      "rawKey": "state_name_32581|talent_name_2913|suit_item_15034_5|suit_item_15035_3|state_name_32790|state_name_1737|state_name_1848|seasonsuit_item_15034_5|seasonsuit_item_15035_3",
+      "en": "Wave Rider",
+      "zh": "踏浪前行",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3360,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5746_2",
+      "en": "+0.8% DMG Resistance for every 1% HP missing",
+      "zh": "每损失1%的生命总值，伤害抗性+0.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3361,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5748_2",
+      "en": "+10% DMG Resistance and +30% DMG Dealt for 10s whenever you consume 10 ammo.",
+      "zh": "每消耗10发弹药，伤害抗性+10%，武器伤害和技能伤害增加30%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3362,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5749_2",
+      "en": "Gain 4 stacks of Lightless Shield every 30s. Each stack provides damage immunity and is lost after getting hit. The amount of stacks is limited to 4",
+      "zh": "每30秒获得4层无光之盾，每层无光之盾可以抵挡一次伤害，抵挡后消失，最多保留4层无光之盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3363,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5750_2",
+      "en": "Gain 1 stack of Phantom Skin every 10s. A stack is consumed whenever you take DMG, restoring 100% of your Shield/Armor. You can only have up to 3 stacks of Phantom Skin at any given time.",
+      "zh": "每10秒获得1层幽魂皮肤，受到伤害后会消失，每消耗一层幽魂皮肤，护盾值/护甲值回复100%，最多保留3层幽魂皮肤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3364,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5751_2",
+      "en": "Using either the Primary Skill or Dash has a 33% chance to reset both skills' cooldowns",
+      "zh": "每次使用主要技能或冲刺技能，都有33%的几率重置所有技能的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3365,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5752_2",
+      "en": "Every 6s and every time you deal a crit hit (CD: 1s), you release an electromagnetic pulse that deals 350 Lightning DMG and inflicts the Shock effect. +50 Lightning DMG for each Ascension level",
+      "zh": "每隔6秒或每次对敌人造成暴击伤害时（冷却时间1秒），会向周围释放一次电磁脉冲，对敌人造成350点雷电伤害与电击异常。觉醒等级每有1级，伤害增加50点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3366,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5754_2",
+      "en": "+5% Movement Speed for every 10% of current total HP.",
+      "zh": "每拥有10%的生命总值，移动速度增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3367,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5756_2",
+      "en": "Each weapon hit costs 2 copper and increases weapon damage by 60%. The coins are refunded when an enemy is defeated in 5 hits or less. Critical hits, lucky shots and elemental effects will consume no copper",
+      "zh": "每次命中敌人时消耗2枚铜币使本次的武器伤害增加60%；若5次命中内击败敌人，则返还在该敌人消耗的铜币；若造成暴击/幸运一击/元素异常，则不消耗铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3368,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5759_2",
+      "en": "+50% Weapon and skill DMG and -90% DMG taken while in mid-air.",
+      "zh": "处在空中时，武器和技能的伤害增加50%，且受到的伤害额外减少90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3369,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5767_2",
+      "en": "+20% Lucky Shot Chance, and there is still a 20% chance to inflict a crit hit if you don't hit weaknesses.",
+      "zh": "幸运一击几率增加20%，未命中弱点时也有20%的几率造成暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3370,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5768_2",
+      "en": "+20% Lucky Shot Chance against enemies under an elemental effect; There's a 20% chance to apply an elemental effect when hitting an enemy not affected by any elemental effect.",
+      "zh": "攻击处于元素异常的敌人时，幸运一击几率增加20%；攻击未处于元素异常的敌人时，20%的几率对其造成元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3371,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5769_2",
+      "en": "Gain immunity to all DMG for 0.5s after swapping weapons.",
+      "zh": "切换武器后，在0.5秒内免疫伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3372,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5770_2",
+      "en": "+50% Lucky Shot Chance for 2s after dashing; -1s Dash cooldown after inflicting a lucky shot.",
+      "zh": "使用冲刺技能后，幸运一击几率增加50%，持续2秒；造成幸运一击后，冲刺技能剩余冷却时间减少1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3373,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5771_2",
+      "en": "+1% Lucky Shot Chance for every 1% total HP missing.",
+      "zh": "生命总值每降低1%，幸运一击几率增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3374,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5772_2",
+      "en": "+50% Lucky Shot Chance on a Crit Hit; +0.5x CritX on a Lucky Shot.",
+      "zh": "暴击时，幸运一击几率增加50%；造成幸运一击时，暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3375,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5773_2",
+      "en": "+15% DMG Resistance when your Shield/Armor is not 0.",
+      "zh": "护盾值/护甲值不为0时，伤害抗性+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3376,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5779_2",
+      "en": "Every 6s and every time you deal a crit hit (CD: 1s), you release a flame pulse that deals 350 Fire DMG and inflicts the Burning Effect. +50 DMG for each Ascension level",
+      "zh": "每隔6秒或每次对敌人造成暴击伤害时（冷却时间1秒），会向周围释放一次火焰脉冲，对敌人造成350点火焰伤害与燃烧异常。觉醒等级每有1级，伤害增加50点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3377,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5780_2",
+      "en": "Every 6s and every time you deal a crit hit (CD : 1s), you release a corrosive pulse that deals 350 Corrosion DMG and inflicts the Decay Effect. +50 Corrosion DMG for each Ascension level",
+      "zh": "每隔6秒或每次对敌人造成暴击伤害时（冷却时间1秒），会向周围释放一次腐蚀脉冲，对敌人造成350点腐蚀伤害与腐化异常。觉醒等级每有1级，伤害增加50点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3378,
+      "section": "NormalText",
+      "rawKey": "talent_name_2901",
+      "en": "Mighty Stream",
+      "zh": "江河之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3379,
+      "section": "NormalText",
+      "rawKey": "talent_name_2902|suit_item_15062_2|seasonsuit_item_15062_2",
+      "en": "Backfire",
+      "zh": "反击之潮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3380,
+      "section": "NormalText",
+      "rawKey": "talent_name_2904",
+      "en": "Unbearable Hurtle",
+      "zh": "盛气凌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3381,
+      "section": "NormalText",
+      "rawKey": "talent_name_2905|state_name_32583|state_name_32584|state_name_32595|state_name_32596|suit_item_15061_1|state_name_32792|state_name_32793|state_name_32801|seasonsuit_item_15061_1",
+      "en": "Irrepressible Surge",
+      "zh": "排山倒海",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3382,
+      "section": "NormalText",
+      "rawKey": "talent_name_2906|state_name_32587|state_name_32795|state_name_32588|state_name_32864|talent_name_5419",
+      "en": "Solid Shell",
+      "zh": "固若金汤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3383,
+      "section": "NormalText",
+      "rawKey": "talent_name_2907|suit_item_15036_1|seasonsuit_item_15036_1",
+      "en": "Clenched Fist",
+      "zh": "拳拳到肉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3384,
+      "section": "NormalText",
+      "rawKey": "talent_name_2908|suit_item_15034_4|seasonsuit_item_15034_4",
+      "en": "Wave-breaking Blow",
+      "zh": "破浪一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3385,
+      "section": "NormalText",
+      "rawKey": "talent_name_2909|suit_item_15036_2|seasonsuit_item_15036_2",
+      "en": "Dark Tide",
+      "zh": "暗潮涌动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3386,
+      "section": "NormalText",
+      "rawKey": "talent_name_2910|suit_item_15034_3|seasonsuit_item_15034_3",
+      "en": "Rogue Wave",
+      "zh": "滔天巨浪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3387,
+      "section": "NormalText",
+      "rawKey": "talent_name_2911|suit_item_15035_5|seasonsuit_item_15035_5",
+      "en": "Gradual Progression",
+      "zh": "逐积跬步",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3388,
+      "section": "NormalText",
+      "rawKey": "talent_name_2912",
+      "en": "Dominating Fist",
+      "zh": "霸道寸劲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3389,
+      "section": "NormalText",
+      "rawKey": "talent_name_2914|state_name_32585|suit_item_15035_4|state_name_32794|state_name_32586|seasonsuit_item_15035_4",
+      "en": "Battle Adrenaline",
+      "zh": "海纳百川",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3390,
+      "section": "NormalText",
+      "rawKey": "talent_name_2915|state_name_32908",
+      "en": "Restless Torrent",
+      "zh": "绵延不绝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3391,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2901_1",
+      "en": "+2 duration of Tide Aspis, each use of [Fierce Charge] recovers 0.5s duration (up to 3s). For every 1s of Tide Shield's max duration, + 10% DMG of [Fierce Charge] and [Shockwave]",
+      "zh": "潮汐之盾的持续时间+2秒，每使用1次【猛撞】，持续时间回复0.5秒（最多回复3秒）。潮汐之盾的持续时间上限每有1秒，则【猛撞】和【震荡】的伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3392,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2901_2",
+      "en": "+4 duration of Tide Aspis, each use of [Fierce Charge] recovers 0.5s duration (up to 3s). For every 1s of Tide Shield's max duration, + 15% DMG of [Fierce Charge] and [Shockwave]",
+      "zh": "潮汐之盾的持续时间+4秒，每使用1次【猛撞】，持续时间回复1秒（最多回复6秒）。潮汐之盾的持续时间上限每有1秒，则【猛撞】和【震荡】的伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3393,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2901_3",
+      "en": "+6 duration of Tide Aspis, each use of [Fierce Charge] recovers 0.5s duration (up to 3s). For every 1s of Tide Shield's max duration, + 20% DMG of [Fierce Charge] and [Shockwave]",
+      "zh": "潮汐之盾的持续时间+6秒，每使用1次【猛撞】或格挡1次，持续时间回复1秒。潮汐之盾的持续时间上限每有1秒，则【猛撞】和【震荡】的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3394,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2902_1",
+      "en": "Emit [Shockwave] every 1.2s while shielding, dealing DMG equal to [Fierce Charge] to enemies within 7m. 50% chance to release an additional [Shockwave] on each block",
+      "zh": "举盾期间每1.2秒施放1次【震荡】，对周围7米范围内的敌人造成数值等同于【猛撞】的伤害。每次格挡有50%的几率额外施放1次【震荡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3395,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2902_2",
+      "en": "Emit [Shockwave] every 1s while shielding, dealing DMG equal to [Fierce Charge] to enemies within 7m. 75% chance to release an additional [Shockwave] on each block",
+      "zh": "举盾期间每1秒施放1次【震荡】，对周围7米范围内的敌人造成数值等同于【猛撞】的伤害。每次格挡有75%的几率额外施放1次【震荡】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3396,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2902_3",
+      "en": "While shielding, cast [Shockwave] every 0.8s, dealing DMG equal to [Fierce Charge] to enemies within a 7m range. Each block will additionally cast one [Shockwave]. +1% DMG of [Fierce Charge] and [Shockwave] for every 1 point in max shield.",
+      "zh": "举盾期间每0.8秒施放1次【震荡】，对周围7米范围内的敌人造成数值等同于【猛撞】的伤害。每次格挡会额外施放1次【震荡】。每拥有1点护盾上限，【猛撞】和【震荡】的伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3397,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2903_1",
+      "en": "+150% base DMG of [Fierce Charge]. For every 1m displaced by [Fierce Charge], +20% base DMG for that instance(Displacement distance calculated at least by 30% of dash distance cap).",
+      "zh": "【猛撞】的基础伤害+150%。【猛撞】每位移1米，则当次的基础伤害增加20%（位移距离至少按冲刺距离上限的30%进行计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3398,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2903_2",
+      "en": "+300% base DMG of [Fierce Charge]. For every 1m displaced by [Fierce Charge], +20% base DMG for that instance(Displacement distance calculated at least by 50% of dash distance cap).",
+      "zh": "【猛撞】的基础伤害+300%。【猛撞】每位移1米，则当次的基础伤害增加20%（位移距离至少按冲刺距离上限的50%进行计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3399,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2903_3",
+      "en": "+450% base DMG of [Fierce Charge]. For every 1m displaced by [Fierce Charge], +20% base DMG for that instance(Displacement distance calculated at least by 70% of dash distance cap).",
+      "zh": "【猛撞】的基础伤害+450%。【猛撞】每位移1米，则当次的基础伤害增加20%（位移距离至少按冲刺距离上限的70%进行计算）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3400,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2904_1",
+      "en": "-20% DMG taken for enemies hit by [Fierce Charge], +25% DMG taken (50% for [Fierce Charge] and [Shockwave]), lasting 5s.",
+      "zh": "被【猛撞】命中的敌人，造成的伤害减少20%，受到的伤害增加25%，持续5秒。该加成对【猛撞】【震荡】造成的伤害翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3401,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2904_2",
+      "en": "-40% DMG taken for enemies hit by [Fierce Charge], +50% DMG taken (100% for [Fierce Charge] and [Shockwave]), lasting 5s.",
+      "zh": "被【猛撞】命中的敌人，造成的伤害减少40%，受到的伤害增加50%，持续5秒。该加成对【猛撞】【震荡】造成的伤害翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3402,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2904_3",
+      "en": "-60% DMG taken for enemies hit by [Fierce Charge], +75% DMG taken (150% for [Fierce Charge] and [Shockwave]), lasting 5s.",
+      "zh": "被【猛撞】命中的敌人，造成的伤害减少60%，受到的伤害增加75%，持续5秒。该加成对【猛撞】【震荡】造成的伤害翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3403,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2905_1|talent_briefdesc_2905_1|talent_intro_2905",
+      "en": "Gain 2 temporary Dash charges while defeat enemies during shielding. If an enemy is defeated within 1.2s after retracting the Aspis, Tidal Aspis enters a no-cooldown state for 2s.",
+      "zh": "举盾时击败敌人，则获得2次临时的冲刺使用次数。收盾后1.2秒内击败了敌人，则接下来的2秒内潮汐之盾进入无冷却状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3404,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2906_1|talent_desc_5419_1",
+      "en": "+2%/4%/6% DMG Resistance for every normal enemy/elite/ boss within 10 meters.",
+      "zh": "10米范围内每存在一个普通敌人/精英怪/首领，伤害抗性+2%/4%/6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3405,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2906_2|talent_desc_5419_2",
+      "en": "+3%/6%/9% DMG Resistance for every normal enemy/elite/ boss within 10 meters.",
+      "zh": "10米范围内每存在一个普通敌人/精英怪/首领，伤害抗性+3%/6%/9%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3406,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2906_3",
+      "en": "+4%/8%/12% DMG Resistance for every normal enemy/elite/boss within 10 meters. Reset Tidal Aspis's cooldown immediately when shield is broken.",
+      "zh": "10米范围内每存在一个普通敌人/精英怪/首领，伤害抗性+4%/8%/12%，护盾破碎时，重置潮汐之盾的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3407,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2907_1",
+      "en": "+100% Striking Punch Base DMG.",
+      "zh": "冲拳的基础伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3408,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2907_2",
+      "en": "+200% Striking Punch Base DMG.",
+      "zh": "冲拳的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3409,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2907_3",
+      "en": "+300% Striking Punch Base DMG, and deal 50% extra Striking Punch DMG to enemies whose remaining HP and Shield/Armor combined are higher than 75%.",
+      "zh": "冲拳的基础伤害增加300%，对生命总值（生命值+护盾/护甲值）高于75%的敌人额外造成50%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3410,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2909_1",
+      "en": "+4 Striking Punch Capacity. There is a 30% chance to recover 1 use of Striking Punch each time you use it when holding the Aspis.",
+      "zh": "冲拳的储存上限+4，举盾时使用冲拳，有30%的几率返还1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3411,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2909_2",
+      "en": "+8 Striking Punch Capacity. There is a 50% chance to recover 1 use of Striking Punch each time you use it when holding the Aspis.",
+      "zh": "冲拳的储存上限+8；举盾时使用冲拳，有50%的几率返还1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3412,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2909_3",
+      "en": "+12 Striking Punch Capacity. There is a 70% chance to recover 1 use of Striking Punch each time you use it when holding the Aspis.",
+      "zh": "冲拳的储存上限+12；举盾时使用冲拳，有70%的几率返还1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3413,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2910_1",
+      "en": "Each stack of \"Fist Sensation\" damage bonus increased to 10%.",
+      "zh": "每层“拳意”的伤害加成提升至10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3414,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2910_2",
+      "en": "Each stack of \"Fist Sensation\" damage bonus increased to 15%.",
+      "zh": "每层“拳意”的伤害加成提升至15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3415,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2910_3",
+      "en": "Each stack of \"Fist Sensation\" damage bonus increased to 25%.",
+      "zh": "每层“拳意”的伤害加成提升至25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3416,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2911_1",
+      "en": "+1m Dash distance. Gain 4 stacks of \"Fist Sensation\" after dashing.",
+      "zh": "冲刺距离+1米。使用冲刺后获得4层“拳意”",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3417,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2912_1",
+      "en": "The stacks of \"Fist Sensation\" won't drop below 5.",
+      "zh": "“拳意”不会低于5层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3418,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2913_1",
+      "en": "+20% weapon and Skill DMG, +6% Movement Speed for 6s (up to 5 stacks) with each Dash.",
+      "zh": "每使用1次冲刺，武器和技能伤害增加20%，移动速度增加6%，持续6秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3419,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2913_2",
+      "en": "+30% weapon and Skill DMG, +9% Movement Speed for 8s (up to 5 stacks) with each Dash.",
+      "zh": "每使用1次冲刺，武器和技能伤害增加30%，移动速度增加9%，持续8秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3420,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2913_3",
+      "en": "+40% weapon and Skill DMG, +12% Movement Speed for 10s (up to 5 stacks) with each Dash.",
+      "zh": "每使用1次冲刺，武器和技能伤害增加40%，移动速度增加12%，持续10秒（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3421,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2914_1",
+      "en": "10% chance for Shield Swing weapon DMG to crit; +4% additional critical hit chance for each 10 stacks of \"Fist Sensation\".",
+      "zh": "挥盾造成的武器伤害有10%的几率造成暴击，每拥有10层“拳意”额外增加4%的暴击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3422,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2914_2",
+      "en": "20% chance for Shield Swing weapon DMG to crit; +6% additional critical hit chance for each 10 stacks of \"Fist Sensation\".",
+      "zh": "挥盾造成的武器伤害有20%的几率造成暴击，每拥有10层“拳意”额外增加6%的暴击几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3423,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2914_3",
+      "en": "30% chance for Shield Swing weapon DMG to crit; +8% additional critical hit chance and 0.5x critical hit multiplier for each 10 stacks of \"Fist Sensation\".",
+      "zh": "挥盾造成的武器伤害有30%的几率造成暴击，每拥有10层“拳意”额外增加8%的暴击几率和0.5x的暴击倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3424,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2915_1|talent_briefdesc_2915_1",
+      "en": "+20% Weapon DMG per stack, up to 6 stacks. Gain 1 stack per shot and per dash. Clears stacks and deducts 5 reserve bullets when shooting at full stacks.",
+      "zh": "每次射击会获得1层状态，每次冲刺都会获得1层状态，每层状态会使武器伤害增加20%，最多6层。满层后射击会清空层数并扣除5发备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3425,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2916_1",
+      "en": "+10% Aspis's Slam DMG per stack, up to 6 stacks, gained from hitting an enemy. If no enemy is hit, all stacks are cleared.",
+      "zh": "挥盾攻击每击中1个敌人会增加1层状态，每层状态会使挥盾攻击的伤害+10%，最多6层。若未击中任何敌人，则清空所有层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3426,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2917_1|talent_briefdesc_2917_1",
+      "en": "+10% weapon DMG and +4% movement speed for 8s (up to 5 stacks) for every 10 stacks of \"Fist Sensation\" .",
+      "zh": "每获得10层“拳意”，8秒内武器伤害增加10%，移动速度增加4%（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3427,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2917_2|talent_briefdesc_2917_2",
+      "en": "+20% weapon DMG and +6% movement speed for 8s (up to 5 stacks) for every 10 stacks of \"Fist Sensation\" .",
+      "zh": "每获得10层“拳意”，8秒内武器伤害增加20%，移动速度增加6%（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3428,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2917_3|talent_briefdesc_2917_3",
+      "en": "+30% weapon DMG and +8% movement speed for 10s (up to 5 stacks) for every 8 stacks of \"Fist Sensation\" , 25% chance to gain 1 stack on weapon hit",
+      "zh": "每获得8层“拳意”，10秒内武器伤害增加30%，移动速度增加8%（最高5层）。武器命中敌人有25%几率获得1层状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3429,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2918_1|talent_briefdesc_2918_1|talent_intro_2918",
+      "en": "+2% max Shield for each stack of \"Fist Sensation\". The Tide Aspis will begins to recover at every 30 stacks of \"Fist Sensation\".",
+      "zh": "每层“拳意”使护盾上限增加2%。每获得30层“拳意”，护盾立即开始恢复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3430,
+      "section": "NormalText",
+      "rawKey": "state_name_32593",
+      "en": "White Water",
+      "zh": "覆舟之潮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3441,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_24011|monster_name_3008_24011|monstergallery_name_2401|monstergallerycls_name_6008",
+      "en": "Flying Saucer",
+      "zh": "贯月仓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3443,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2912_2",
+      "en": "The stacks of \"Fist Sensation\" won't drop below 10.",
+      "zh": "“拳意”不会低于10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3444,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2912_3",
+      "en": "\"Fist Sensation\" stacks will not fall below 25.",
+      "zh": "“拳意”不会低于25层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3445,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2915_2|talent_briefdesc_2915_2",
+      "en": "+30% Weapon DMG per stack, up to 8 stacks. Gain 1 stack per shot and 2 stacks per dash. Clears stacks and deducts 5 reserve bullets when shooting at full stacks.",
+      "zh": "每次射击会获得1层状态，每次冲刺都会获得2层状态，每层状态会使武器伤害增加30%，最多8层。满层后射击会清空层数并扣除5发备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3446,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2915_3|talent_briefdesc_2915_3",
+      "en": "+40% Weapon DMG per stack, up to 10 stacks. Gain 1 stack per shot and 3 stacks per dash. Clears stacks and deducts 5 reserve bullets when shooting at full stacks.",
+      "zh": "每次射击会获得1层状态，每次冲刺都会获得3层状态，每层状态会使武器伤害增加40%，最多10层。满层后射击会清空层数并扣除5发备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3450,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6701",
+      "en": "Swelling Tide",
+      "zh": "千岁-往复潮汐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3451,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6702",
+      "en": "Agile Titan",
+      "zh": "千岁-游身若水",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3452,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6703",
+      "en": "Unceasing Flow",
+      "zh": "千岁-滔滔不绝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3453,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6704",
+      "en": "Raging Waves",
+      "zh": "千岁-惊涛骇浪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3454,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6705",
+      "en": "Wild Punch",
+      "zh": "千岁-横冲直撞",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3455,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6701_1|sublime_desc_6701",
+      "en": "When retracting the Aspis, for every 1s of its remaining duration, -10% cooldown of Tidal Aspis",
+      "zh": "收盾时，每剩余1秒的持续时间，下次潮汐之盾的冷却时间减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3456,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6702_1",
+      "en": "+20 Max Shield. Grants +10% total Movement Speed for 6s upon using any hero skill or dashing.",
+      "zh": "护盾上限+20。使用冲刺/英雄技能后，移动速度增加10%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3457,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6703_1|sublime_desc_6703",
+      "en": "Holding the Aspis will restore 1 use of Striking Punch every 2s",
+      "zh": "举盾时，每2秒回复1次冲拳的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3458,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6704_1",
+      "en": "When not shielding, for every 1 use of striking punch, the Tidal Aspis's remaining cooldown reduces by 1s. If the punch hits, +50% DMG for the next [Fierce Charge], up to 3 stacks",
+      "zh": "未举盾期间，使用冲拳消耗的使用次数每有1次，潮汐之盾的剩余冷却时间减少1秒。若冲拳命中敌人，则下一次【猛撞】伤害增加50%，最多3层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3459,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6705_1",
+      "en": "+ 200 base DMG of [Fierce Charge]. Using striking punch while shielding reduces Dash cooldown by 0.5s",
+      "zh": "【猛撞】的基础伤害增加200。举盾期间使用冲拳会使冲刺冷却时间减少0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3460,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6702",
+      "en": "+20 Max Shield. Grants +10% total Movement Speed for 6s upon using any hero skill or dashing.",
+      "zh": "护盾上限+20。使用冲刺/英雄技能后，移动速度提高10%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3462,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23611|monster_name_3001_23612|monster_name_3008_23611|monster_name_3008_23612|monster_name_3001_23613|monster_name_3008_23613|monster_name_3001_23614|monster_name_3008_23614|monstergallery_name_2361|monstergallerycls_name_6006|frame_name_2020|hallgoods_name_1004",
+      "en": "Arctic Walrus",
+      "zh": "雪地原住",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3463,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23811|monster_name_3008_23811|monstergallery_name_2381|monstergallerycls_name_6007",
+      "en": "Mandrill Cavalry",
+      "zh": "魈骑兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3465,
+      "section": "NormalText",
+      "rawKey": "state_desc_1394_1",
+      "en": "+(n*50)% Explosive Grenade DMG",
+      "zh": "触爆手雷的伤害+(n*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3467,
+      "section": "NormalText",
+      "rawKey": "relic_name_5825|state_name_1399|state_name_1494|suit_item_15029_4|seasonsuit_item_15029_4|monsterrelic_name_25825",
+      "en": "Stone Skin",
+      "zh": "石化皮肤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3468,
+      "section": "NormalText",
+      "rawKey": "relic_name_5826|suit_item_15045_2|relic_name_15705|suit_item_15082_4|seasonsuit_item_15082_4|monsterrelic_name_25826",
+      "en": "Premium Membership",
+      "zh": "高级会员",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3469,
+      "section": "NormalText",
+      "rawKey": "relic_name_5827|suit_item_15019_2|suit_item_15041_2|suit_item_15067_3|seasonsuit_item_15019_2|seasonsuit_item_15041_2|seasonsuit_item_15067_3|monsterrelic_name_25827",
+      "en": "Spirit Bible",
+      "zh": "灵蕴宝典",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3470,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5825_1",
+      "en": "+30% DMG Resistance for 3s upon taking DMG. (Does not stack)",
+      "zh": "受到伤害后，伤害抗性+30%，持续3秒（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3471,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5826_1|relic_desc_15705_1",
+      "en": "Whenever you spend copper, gain 30% of it back.",
+      "zh": "消耗铜币时会返还30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3472,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5827_1|s6diceability_desc_51312_4",
+      "en": "+120% Skill DMG",
+      "zh": "技能伤害增加120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3474,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23812|monster_name_3008_23812|monster_name_3001_23851|monster_name_3008_23851|monstergallery_name_2385",
+      "en": "Mutant Penguin",
+      "zh": "黄眉枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3540,
+      "section": "NormalText",
+      "rawKey": "state_name_1403",
+      "en": "Immune to elemental effect",
+      "zh": "元素异常免疫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3541,
+      "section": "NormalText",
+      "rawKey": "state_desc_1397_1|task_buff_1108_1",
+      "en": "+30% weapon DMG",
+      "zh": "武器伤害+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3542,
+      "section": "NormalText",
+      "rawKey": "state_desc_1398_1",
+      "en": "+(n*1%) DMG",
+      "zh": "造成的伤害+(n*1%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3552,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_31641|monster_name_3001_31651|monster_name_3001_31642|monster_name_3001_31652|monster_name_3008_31641|monster_name_3008_31651|monstergallery_name_3164|monstergallerycls_name_4015",
+      "en": "Elite Thunderous Stalker",
+      "zh": "精英雷鸣猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3558,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13519|suit_item_15035_1|seasonsuit_item_15035_1",
+      "en": "Libra Warrior",
+      "zh": "左右互搏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3559,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13520",
+      "en": "Tsunami Punch",
+      "zh": "海啸之拳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3560,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13521|suit_item_15034_1|state_name_32853|seasonsuit_item_15034_1",
+      "en": "Power of the Ocean",
+      "zh": "定海之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3561,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13519",
+      "en": "\"Fist Sensation\" grants extra weapon DMG which is equivalent to 125% of the bonuses to Striking Punch.",
+      "zh": "“拳意”能够增加武器伤害，相当于对冲拳效果的125%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3562,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13520",
+      "en": "+2 Uses for [Tidal Aspis], +300% Final Shield Swinging DMG.",
+      "zh": "【潮汐之盾】的使用次数+2，挥盾造成的最终伤害提高300%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3563,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13521",
+      "en": "When \"Fist Sensation\" reaches 15/40/80 stacks, gain \"Power of the Ocean\" status for 3s. During status duration, \"Fist Sensation\" stacks don't decrease, and each punch extends duration by 1s, up to 3s.",
+      "zh": "“拳意”到达15/40/80层时，会获得“定海之力”的状态，持续3秒。状态持续期间“拳意”层数不会降低，每主动使用1次冲拳，持续时间增加1秒，最多增加3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3568,
+      "section": "NormalText",
+      "rawKey": "state_desc_1399_1|state_desc_1494_1|state_desc_33085_1|relic_desc_5825_2",
+      "en": "+30% DMG Resistance.",
+      "zh": "伤害抗性+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3666,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_33811|monster_name_3001_33813|monster_name_3008_33811|monstergallery_name_3382|monstergallerycls_name_4016",
+      "en": "Elite Mandrill Cavalry",
+      "zh": "精英魈骑兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3667,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_33812|monster_name_3001_33814|monster_name_3008_33812|monster_name_3001_33815|monster_name_3008_33815",
+      "en": "Elite Mutant Penguin",
+      "zh": "精英黄眉枪手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3670,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5727_2",
+      "en": "+50% copper gained with this scroll",
+      "zh": "铜币获取量增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3671,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5761_2",
+      "en": "Dash skill has 3 charges and its distance is increased by 3m.",
+      "zh": "冲刺技能可以储存3次，且冲刺距离+3米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3672,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5766_2",
+      "en": "+10% DMG Dealt for each elite or boss you defeated or assisted in defeating in the entire run.",
+      "zh": "每击败或协助击败一个精英/首领，所造成的伤害增加10%（包括获得秘卷前的击败）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3673,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5787_2",
+      "en": "Recover 100% Shield/Armor instantly when the Shield/Armor is broken. (Cooldown: 5s)",
+      "zh": "护盾/护甲破碎时，会立即恢复100%的护盾值/护甲值，冷却时间5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3674,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5788_2",
+      "en": "-4% HP per second when your Shield/Armor is more than 0. Recover 100% HP and negate excess DMG when your Shield/Armor gets broken.",
+      "zh": "当英雄的护盾/护甲值不为0时，每秒损失4%的生命值，当护盾/护甲值变为0时，立即回复100%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3675,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5789_2",
+      "en": "Recover 15% ammo to the magazine every second for 4s after dealing DMG to an enemy.",
+      "zh": "对敌人造成伤害后，每秒回复15%的弹药到弹夹内，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3676,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5790_2",
+      "en": "When casting a Secondary Skill, there is a 50% chance not to consume any use, and another 50% chance to deal +100% total DMG.",
+      "zh": "使用次要技能时，有50%的几率不消耗使用次数，有50%的几率使该技能的最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3705,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5791_2",
+      "en": "+15% weapon DMG for 3s whenever hitting the enemy (Can be stacked up to 50 times).",
+      "zh": "射击每有一发弹道命中敌人，武器伤害增加15%，持续3秒，最多可以叠加50层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3706,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5792_2",
+      "en": "Fill the magazine instantly after swapping weapons. +30% Lucky Shot Chance (Gradually decreases to 0% over 3s), and your first 3 shots won't consume ammo.",
+      "zh": "切换武器后，立即补充满弹夹，前3次攻击不消耗弹药，且幸运一击几率增加30%（在3秒内衰减至0）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3707,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5793_2",
+      "en": "Fill the magazine instantly after dashing, and shooting within 2s no longer consumes ammo",
+      "zh": "使用冲刺技能后，立即补充满弹夹，且在2秒内射击不消耗弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3708,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5794_2",
+      "en": "Dashing after taking damage restores 50% of Total HP lost in the last 2 seconds.",
+      "zh": "受到伤害后的2秒内释放冲刺技能，可以回复本次伤害50%的生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3709,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5805_2",
+      "en": "Grants +15% weapon DMG and +5% DMG Resistance to you for every [Mutual Respect] you and your teammate(s) own.",
+      "zh": "队伍中每有一名玩家（包括自己）持有秘卷“惺惺相惜”时，自身武器伤害增加15%，伤害抗性增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3710,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5806_2",
+      "en": "Increase the amount of HP recovered from buns by 50%. When you pick up/obtain a bun, all teammates receive 25% of the HP recovered; you receive 25% of HP recovered by teammates when they pick up/obtain buns.",
+      "zh": "包子的回复量提升50%；拾取/获得包子时，所有的队友获得25%的回复效果；队友拾取包子时，自己获得25%的回复效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3711,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5811_2",
+      "en": "The secondary skill can still be used when the number of uses is insufficient, but each use will cause DMG to you and grant +30% skill DMG for 5s. (Up to 5 stacks)",
+      "zh": "次要技能的使用次数不足时仍可使用，但每点使用次数的消耗都会对自身造成一次较大伤害，同时技能伤害增加30%，持续5秒（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3712,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5813_2",
+      "en": "Dash stacks 24 energy and has 50% chance to stack 120 energy. Using Primary or Secondary Skill consumes all energy and increase Skill DMG. +1% Skill DMG for each energy consumed. (Up to 600 energy can be stacked).",
+      "zh": "每次使用冲刺时储存24点能量，有50%的几率获得120点能量，使用主要技能或次要技能时消耗所有能量。每消耗1点能量增加1%的技能伤害，最高积累600点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3713,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5814_2",
+      "en": "Crit Hit obtains 4 energy and has 50% chance to obtain extra 16 energy. Using Primary or Secondary Skill consumes all energy and increase Skill DMG. +1% Skill DMG for each energy consumed. (Up to 500 energy can be obtained).",
+      "zh": "每次暴击获得4点能量，有50%的几率获得20能量，释放主要技能或次要技能时，消耗所有能量并增强技能伤害。每消耗1点能量增加1%的技能伤害，最高积累500点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3714,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5819_2",
+      "en": "When reloading and for 4s after reloading, +20% DMG Resistance and +30% movement speed.",
+      "zh": "换弹时和换弹后4秒内，伤害抗性增加20%，移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3715,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5821_2",
+      "en": "After taking DMG, restore 3% HP per second for 5s. (Up to 5 stacks)",
+      "zh": "受到伤害后，每秒回复3%的最大生命值，持续5秒（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3716,
+      "section": "NormalText",
+      "rawKey": "state_desc_1413_1",
+      "en": "-100% DMG taken, and +30% movement speed",
+      "zh": "受到的伤害-100%，移动速度+30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3717,
+      "section": "NormalText",
+      "rawKey": "state_desc_1414_1",
+      "en": "+(n*3)% HP/s.",
+      "zh": "每秒生命值回复(n*3)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3721,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23813|monster_name_3001_23831|monster_name_3008_23813|monster_name_3008_23831",
+      "en": "Snowy Mandrill",
+      "zh": "雪地山魈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3738,
+      "section": "NormalText",
+      "rawKey": "relic_name_5828|suit_item_15022_2|seasonsuit_item_15022_2|monsterrelic_name_25828|state_name_33798",
+      "en": "Elemental Magazine",
+      "zh": "元素弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3739,
+      "section": "NormalText",
+      "rawKey": "relic_name_5829|suit_item_15007_4|monsterrelic_name_25829",
+      "en": "Reasonable Luck",
+      "zh": "合理幸运",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3740,
+      "section": "NormalText",
+      "rawKey": "relic_name_5830|suit_item_15019_4|suit_item_15041_3|suit_item_15071_3|suit_item_15082_3|seasonsuit_item_15019_4|seasonsuit_item_15041_3|seasonsuit_item_15071_3|seasonsuit_item_15082_3|monsterrelic_name_25830",
+      "en": "Rich's Privileges",
+      "zh": "贵气凌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3741,
+      "section": "NormalText",
+      "rawKey": "relic_name_5831|state_name_1419|suit_item_15024_3|suit_item_15088_3|seasonsuit_item_15024_3|monsterrelic_name_25831",
+      "en": "Overwhelming Shield",
+      "zh": "涌能护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3742,
+      "section": "NormalText",
+      "rawKey": "relic_name_5832|state_name_1425|suit_item_15018_1|suit_item_15026_4|seasonsuit_item_15026_4|monsterrelic_name_25832",
+      "en": "Fight for Immortality",
+      "zh": "防弹痂壳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3743,
+      "section": "NormalText",
+      "rawKey": "relic_name_5833|suit_item_15009_3|suit_item_15040_5|seasonsuit_item_15040_5|monsterrelic_name_25833",
+      "en": "Hidden Transaction",
+      "zh": "幕后交易",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3744,
+      "section": "NormalText",
+      "rawKey": "relic_name_5834|suit_item_15023_3|suit_item_15030_4|seasonsuit_item_15023_3|seasonsuit_item_15030_4|monsterrelic_name_25834|suit_item_15320_4|seasonsuit_item_15236_4",
+      "en": "Terrific Crossfire",
+      "zh": "交叉火力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3745,
+      "section": "NormalText",
+      "rawKey": "relic_name_5835|suit_item_15016_4|suit_item_15041_5|suit_item_15068_5|seasonsuit_item_15041_5|seasonsuit_item_15068_5|monsterrelic_name_25835|suit_item_15306_2|seasonsuit_item_15220_2|suit_item_15318_4|seasonsuit_item_15234_4|suit_item_15321_3|seasonsuit_item_15237_3",
+      "en": "Surprise Bonus",
+      "zh": "意外过载",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3746,
+      "section": "NormalText",
+      "rawKey": "relic_name_5836|suit_item_15025_2|suit_item_15068_3|seasonsuit_item_15025_2|seasonsuit_item_15068_3|monsterrelic_name_25836",
+      "en": "Sucker Punch",
+      "zh": "趁其不备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3747,
+      "section": "NormalText",
+      "rawKey": "relic_name_5837|state_name_1436|suit_item_15041_4|suit_item_15096_2|seasonsuit_item_15041_4|seasonsuit_item_15096_2|monsterrelic_name_25837",
+      "en": "Enduring Caster",
+      "zh": "重型法师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3748,
+      "section": "NormalText",
+      "rawKey": "relic_name_5838|state_name_1418|state_name_1495|suit_item_15025_4|suit_item_15049_5|suit_item_15083_5|suit_item_15097_4|seasonsuit_item_15025_4|seasonsuit_item_15083_5|seasonsuit_item_15097_4|monsterrelic_name_25838|suit_item_15321_4|seasonsuit_item_15237_4",
+      "en": "Vindictive Nature",
+      "zh": "睚眦必报",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3749,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5828_1",
+      "en": "Deals an additional 50% DMG when Weapon DMG causes an elemental effect.",
+      "zh": "武器伤害触发元素异常时，会额外造成一次50%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3750,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5829_1",
+      "en": "+80% Lucky Shot Chance, but total Lucky Shot Chance won't exceed 150%.",
+      "zh": "幸运一击几率增加80%，但幸运一击几率无法超过150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3751,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5830_1",
+      "en": "Every time your skill deals DMG, it will inflict additional skill DMG based on how much copper you currently own. (For each enemy, the additional skill DMG occurs up to 1 time every 3s.)",
+      "zh": "每当技能造成伤害时，会额外造成基于当前铜币数量的技能伤害（每个敌人每3秒最多触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3752,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5831_1",
+      "en": "Shield recovery will not be stopped but -50% Recovery Speed.",
+      "zh": "护盾会持续回复，但是护盾回复速度下降50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3753,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5832_1",
+      "en": "Upon taking DMG, gain additional max Shield/Armor for 12s, equivalent to the DMG received. (CD: 45s)",
+      "zh": "受到伤害后，将此次伤害转化为护盾/护甲上限，持续12秒（冷却时间45秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3754,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5833_1",
+      "en": "There's a 33% chance to enhance a weapon by +1 extra level when enhancing your weapons at a craftsman.",
+      "zh": "在工匠处强化武器时，有33%的几率使武器等级额外+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3755,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5834_1",
+      "en": "Using secondary skill reduces primary skill cooldown by 1s.",
+      "zh": "使用次要技能会使主要技能的冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3756,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5835_1",
+      "en": "When dealing Skill DMG, there is a 15% chance to deal +100% total DMG.",
+      "zh": "造成技能伤害时，有15%的几率最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3757,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5836_1",
+      "en": "+45% Skill DMG when your skill hits an enemy with more than 70% HP.",
+      "zh": "对生命值高于70%的敌人造成的技能伤害增加45%",
+      "wrapFont": true
+    }
+  ]
+}

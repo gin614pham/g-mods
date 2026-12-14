@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p05",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 2710,
+      "section": "NormalText",
+      "rawKey": "talent_name_2705|suit_item_15060_4|seasonsuit_item_15060_4",
+      "en": "Furious Wave",
+      "zh": "凝光剑气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2711,
+      "section": "NormalText",
+      "rawKey": "talent_name_2706|suit_item_15060_3|seasonsuit_item_15060_3",
+      "en": "Luminous Heart",
+      "zh": "通明剑心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2712,
+      "section": "NormalText",
+      "rawKey": "talent_name_2707|suit_item_15031_1|seasonsuit_item_15031_1",
+      "en": "Glowing Bloom",
+      "zh": "灼灼飞华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2713,
+      "section": "NormalText",
+      "rawKey": "talent_name_2708",
+      "en": "Cursed Mark",
+      "zh": "飞魂缚影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2714,
+      "section": "NormalText",
+      "rawKey": "talent_name_2709",
+      "en": "Flower Chain",
+      "zh": "花开烂漫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2715,
+      "section": "NormalText",
+      "rawKey": "talent_name_2710",
+      "en": "No Escape",
+      "zh": "剑元朝华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2716,
+      "section": "NormalText",
+      "rawKey": "talent_name_2711|state_name_32529|state_name_32530",
+      "en": "Mark Chaser",
+      "zh": "散花聚影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2717,
+      "section": "NormalText",
+      "rawKey": "talent_name_2712",
+      "en": "Blade of Bloom",
+      "zh": "花剑相随",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2718,
+      "section": "NormalText",
+      "rawKey": "talent_name_2713",
+      "en": "Empathy with Sword",
+      "zh": "人剑合一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2719,
+      "section": "NormalText",
+      "rawKey": "talent_name_2714|state_name_32532|suit_item_15059_4|seasonsuit_item_15059_4",
+      "en": "Sword Enthusiast",
+      "zh": "剑元通脉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2720,
+      "section": "NormalText",
+      "rawKey": "talent_name_2715|state_name_32521",
+      "en": "Warlike Blade",
+      "zh": "兵戈武意",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2721,
+      "section": "NormalText",
+      "rawKey": "talent_name_2716|suit_item_15033_1|seasonsuit_item_15033_1",
+      "en": "Swordsman",
+      "zh": "蕴剑藏神",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2722,
+      "section": "NormalText",
+      "rawKey": "talent_name_2717|state_name_32512|suit_item_15059_5|seasonsuit_item_15059_5",
+      "en": "Sword Guard",
+      "zh": "剑元固体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2723,
+      "section": "NormalText",
+      "rawKey": "talent_name_2718|roomchallenge_name_3001_1052|roomchallenge_name_3001_1079|state_name_32684|state_name_32685|suit_item_15059_3|state_name_32694|roomchallenge_name_3001_1124|roomchallenge_name_3020_1052|roomchallenge_name_3020_1079|roomchallenge_name_3008_1052|seasonsuit_item_15059_3",
+      "en": "Selfless Dedication",
+      "zh": "移花接木",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2724,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2701_1",
+      "en": "Each stack of [Blade Heart] summons 1 additional flying sword with [Swords Out].",
+      "zh": "使用出鞘时，每层“剑心”额外发射1把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2725,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2702_1",
+      "en": "+100% Flying Sword base DMG",
+      "zh": "飞剑的基础伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2726,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2702_2",
+      "en": "+200% Flying Sword base DMG",
+      "zh": "飞剑的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2727,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2702_3",
+      "en": "+300% Flying Sword base DMG",
+      "zh": "飞剑的基础伤害增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2728,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2703_1",
+      "en": "After hitting an enemy with a flying sword, the inflicted enemy takes +4% DMG from flying swords within 1s (Can be stacked)",
+      "zh": "飞剑命中敌人后，1秒内使敌人受到的飞剑伤害额外增加4%（可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2729,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2703_2",
+      "en": "After hitting an enemy with a flying sword, the inflicted enemy takes +7% DMG from flying swords within 1s (Can be stacked)",
+      "zh": "飞剑命中敌人后，1秒内使敌人受到的飞剑伤害额外增加7%（可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2730,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2703_3",
+      "en": "After hitting an enemy with a flying sword, increase flying sword DMG against the enemy by 10% within 1.5s (Can be stacked)",
+      "zh": "飞剑命中敌人后，1.5秒内使敌人受到的飞剑伤害额外增加10%（可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2731,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2704_1",
+      "en": "+15% DMG Resistance while casting [Swords Out]",
+      "zh": "使用出鞘的过程中，伤害抗性+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2732,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2704_2",
+      "en": "+20% DMG Resistance while casting [Swords Out]",
+      "zh": "使用出鞘的过程中，伤害抗性+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2733,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2704_3",
+      "en": "+25% DMG Resistance while casting [Swords Out], and HP will not drop below 1 upon taking lethal DMG.",
+      "zh": "使用出鞘的过程中，伤害抗性+25%且受到致命伤害后生命值会维持在1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2734,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2705_1|talent_briefdesc_2705_1|talent_intro_2705",
+      "en": "Flying sword has a 40% chance to deal double damage, and there is an additional 20% chance to deal 3 times the damage when hitting enemies who are marked by [Fatal Bloom]",
+      "zh": "飞剑有40%的几率造成双倍伤害，命中被飞花标记的敌人时，有额外20%的几率造成3倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2735,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2706_1",
+      "en": "[Blade Heart] base stack +1, max stack +1",
+      "zh": "“剑心”初始层数和层数上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2736,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2706_2",
+      "en": "[Blade Heart] base stack +2, max stack +2",
+      "zh": "“剑心”初始层数和层数上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2737,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2706_3",
+      "en": "[Blade Heart] base stack +3, max stack +3. Ammo consumption required to gain a stack -5",
+      "zh": "“剑心”初始层数和层数上限+3。获取“剑心”所需的弹药消耗-5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2738,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2707_1",
+      "en": "+100% [Fatal Bloom] base DMG",
+      "zh": "飞花的基础伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2739,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2708_1",
+      "en": "Reduce enemy's movement speed by 30% and DMG dealt by 30% when the enemy is marked by [Fatal Bloom]",
+      "zh": "被飞花标记的敌人，移动速度降低30%，造成的伤害减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2740,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2709_1",
+      "en": "Hitting the enemy marked with Fatal Bloom will deal 100% Base Weapon DMG to up to 2 enemies within 15m, and mark them with Fatal Bloom.",
+      "zh": "射击命中被飞花标记的敌人时，会对目标15米内最近的2个敌人造成100%的武器基础伤害，并施加飞花标记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2741,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2709_2",
+      "en": "Hitting the enemy marked with Fatal Bloom will deal 100% Base Weapon DMG to up to 3 enemies within 15m, and mark them with Fatal Bloom. There is a 30% chance to deal DMG twice.",
+      "zh": "射击命中被飞花标记的敌人时，会对目标15米内最近的3个敌人造成100%的武器基础伤害，并施加飞花标记。且此次伤害有30%的几率触发2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2742,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2709_3",
+      "en": "Hitting the enemy marked with Fatal Bloom will deal 100% Base Weapon DMG to up to 4 enemies within 15m, and mark them with Fatal Bloom. There is a 100% chance to deal DMG twice.",
+      "zh": "射击命中被飞花标记的敌人时，会对目标15米内最近的4个敌人造成100%的武器基础伤害，并施加飞花标记。且此次伤害会触发2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2743,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2710_1|talent_briefdesc_2710_1|talent_intro_2710",
+      "en": "Enemies marked by [Fatal Bloom] take +20% DMG, and the flying swords summoned by [Swords Out] would home in on marked enemies",
+      "zh": "被飞花标记的敌人受到的伤害额外增加20%，且出鞘发射的飞剑将自动飞向被标记的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2744,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2711_1",
+      "en": "Each time [Fatal Bloom] marks an unmarked enemy, increase weapon DMG and skill DMG by 10% for 8s (up to 40%).",
+      "zh": "飞花每标记一个未被标记的敌人，武器和技能伤害增加10%，最多增加40%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2745,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2711_2",
+      "en": "Each time [Fatal Bloom] marks an unmarked enemy, increase weapon DMG and skill DMG by 20% for 8s (up to 80%).",
+      "zh": "飞花每标记一个未被标记的敌人，武器和技能伤害增加20%，最多增加80%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2746,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2711_3",
+      "en": "Each time [Fatal Bloom] marks an unmarked enemy, increase weapon DMG and skill DMG by 30% for 10s (up to 150%).",
+      "zh": "飞花每标记一个未被标记的敌人，武器和技能伤害增加30%，最多增加150%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2747,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2712_1",
+      "en": "Marking any enemy with [Fatal Bloom] summons flying swords equal to 100% of your [Blade Heart] stacks, randomly striking marked enemies.",
+      "zh": "使用飞花技能标记敌人后，召唤数量等同于“剑心”当前层数x1的飞剑，随机攻击被标记的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2748,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2712_2",
+      "en": "Marking any enemy with [Fatal Bloom] summons flying swords equal to 200% of your [Blade Heart] stacks, randomly striking marked enemies.",
+      "zh": "使用飞花技能标记敌人后，召唤数量等同于“剑心”当前层数x2的飞剑，随机攻击被标记的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2749,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2712_3",
+      "en": "Marking any enemy with [Fatal Bloom] summons flying swords equal to 250% of your [Blade Heart] stacks, randomly striking marked enemies.",
+      "zh": "使用飞花技能标记敌人后，召唤数量等同于“剑心”层数上限x2.5的飞剑，随机攻击被标记的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2750,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2713_1|talent_intro_2713",
+      "en": "When dealing weapon DMG to an enemy, there's a 10% chance to summon a flying sword to hit the same enemy",
+      "zh": "对敌人造成武器伤害时，有10%的几率对其召唤1把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2751,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2713_2",
+      "en": "When dealing weapon DMG to an enemy, there's a 10% chance to summon a flying sword with an additional 50% skill DMG to hit the same enemy",
+      "zh": "对敌人造成武器伤害时，有10%的几率对其召唤1把飞剑，且该飞剑的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2752,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2713_3",
+      "en": "When dealing DMG to an enemy, there's a 10% chance to summon a flying sword with an additional 100% skill DMG to hit the same enemy",
+      "zh": "对敌人造成伤害时，有10%的几率对其召唤1把飞剑，且该飞剑的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2753,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2714_1",
+      "en": "For every flying sword summoned, increase weapon DMG and skill DMG by 1.5% for 8s",
+      "zh": "每发出1把飞剑，武器和技能伤害增加1.5%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2754,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2714_2",
+      "en": "For every flying sword summoned, increase weapon DMG and skill DMG by 2.5% for 8s",
+      "zh": "每发出1把飞剑，武器和技能伤害增加2.5%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2755,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2714_3",
+      "en": "For every flying sword summoned, increase weapon DMG and skill DMG by 4% and lucky shot chance by 2% for 10s",
+      "zh": "每发出1把飞剑，武器和技能伤害增加4%，幸运一击几率+2%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2756,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2715_1",
+      "en": "For every 10 ammo consumed, for the next 3s, increase RoF by 10%, accuracy by 10%, and there's a 5% chance to recover ammo consumed when firing. (Can be stacked up to 3 times)",
+      "zh": "每消耗10发弹药，射击速度增加10%，精准度+10%，且射击时有5%的几率返还消耗的弹药，持续3秒（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2757,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2715_2",
+      "en": "For every 10 ammo consumed, for the next 3s, increase RoF by 15%, accuracy by 15%, and there's a 10% chance to recover ammo consumed when firing. (Can be stacked up to 3 times)",
+      "zh": "每消耗10发弹药，射击速度增加15%，精准度+15%，且射击时有10%的几率返还消耗的弹药，持续3秒（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2758,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2715_3",
+      "en": "For every 10 ammo consumed, for the next 3s, increase RoF by 20%, accuracy by 20%, and there's a 15% chance to recover ammo consumed when firing. (Can be stacked up to 5 times)",
+      "zh": "每消耗10发弹药，射击速度增加20%，精准度+20%，且射击时有15%的几率返还消耗的弹药，持续3秒（最高5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2759,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2716_1|talent_briefdesc_2716_1|talent_intro_2716",
+      "en": "For every stack of [Blade Heart] you own, increase weapon DMG and skill DMG by 8%",
+      "zh": "每拥有1层“剑心”，武器和技能伤害增加8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2760,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2717_1",
+      "en": "For every flying sword summoned, increase max shield by 2 for 6s, and recover 2 shield",
+      "zh": "每发出1把飞剑，护盾值回复2点，6秒内护盾上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2761,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2717_2",
+      "en": "For every flying sword summoned, increase max shield by 3 for 7s, and recover 3 shield",
+      "zh": "每发出1把飞剑，护盾值回复3点，7秒内护盾上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2762,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2717_3",
+      "en": "For every flying sword summoned, increase max shield by 4 for 8s, and recover 4 shield. When the max shield bonus exceeds 20 stacks, increase shield recharging speed by 50%",
+      "zh": "每发出1把飞剑，护盾值回复4点，8秒内护盾上限+4。层数超过20时，护盾回复速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2763,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2718_1",
+      "en": "Restore 50% of ammo in magazine on each kill and +40% Weapon DMG on subsequent shots based on the amount of recovered ammo (including the ammo exceeded the magazine capacity)",
+      "zh": "击败敌人后，回复50%的弹夹弹药。并且接下来同等数量弹药的武器伤害增加40%（包括超过弹夹上限部分）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2764,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2718_2",
+      "en": "Restore 75% of ammo in magazine on each kill and +50% Weapon DMG on subsequent shots based on the amount of recovered ammo (including the ammo exceeded the magazine capacity)",
+      "zh": "击败敌人后，回复75%的弹夹弹药。并且接下来同等数量弹药的武器伤害增加50%（包括超过弹夹上限部分）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2765,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2718_3",
+      "en": "Restore 100% of ammo in magazine on each kill and +100% Weapon DMG on subsequent shots based on the amount of recovered ammo (including the ammo exceeded the magazine capacity)",
+      "zh": "击败敌人后，回复100%的弹夹弹药。并且接下来同等数量弹药的武器伤害增加100%（包括超过弹夹上限部分）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2766,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6552",
+      "en": "Health Enhancement",
+      "zh": "生命强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2767,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6553|module_name_16022",
+      "en": "Skill Enhancement",
+      "zh": "技能增强",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2768,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6554",
+      "en": "Shield Enhancement",
+      "zh": "防御强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2769,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6556|module_name_16023",
+      "en": "Expert Proficiency",
+      "zh": "技艺专精",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2770,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6557",
+      "en": "Inscription Collector",
+      "zh": "慧眼识珠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2771,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6558",
+      "en": "DMG Resistance",
+      "zh": "伤害抵抗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2772,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6560|module_name_16001",
+      "en": "Stronger Arrow",
+      "zh": "没金饮羽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2773,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6561",
+      "en": "Starting Funds",
+      "zh": "启始资金",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2774,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6562",
+      "en": "Efficient Casting",
+      "zh": "高效施法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2775,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6563|module_name_16043",
+      "en": "Exclusive Inscription",
+      "zh": "专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2776,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6564",
+      "en": "Crit Enhancement",
+      "zh": "抵瑕踏隙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2777,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6565",
+      "en": "Haggle",
+      "zh": "讨价还价",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2778,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6567",
+      "en": "Timely Support",
+      "zh": "及时抢救",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2779,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6568",
+      "en": "Dazzling Treasures",
+      "zh": "琳琅满目",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2780,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6569",
+      "en": "Unexpected Luck",
+      "zh": "福至心灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2781,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6570|module_name_16047",
+      "en": "Skilled Craftsman",
+      "zh": "能工巧匠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2782,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6571|module_name_16052",
+      "en": "New Look",
+      "zh": "移宫换羽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2783,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6552_1",
+      "en": "Max HP +5.",
+      "zh": "生命上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2784,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6552_2",
+      "en": "Max HP +10.",
+      "zh": "生命上限+10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2785,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6552_3",
+      "en": "Max HP +15.",
+      "zh": "生命上限+15",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2786,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6552_4|talent_briefdesc_2030_1",
+      "en": "Max HP +20.",
+      "zh": "生命上限+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2787,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6552_5",
+      "en": "Max HP +25.",
+      "zh": "生命上限+25",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2788,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6553_1|seasonpassive_desc_4007_51650_2",
+      "en": "+10% Skill DMG",
+      "zh": "技能伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2789,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6553_2|s6diceability_desc_51312_1",
+      "en": "+20% Skill DMG",
+      "zh": "技能伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2790,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6553_3",
+      "en": "+30% Skill DMG",
+      "zh": "技能伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2791,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6553_4|seasonpassive_desc_4007_51641_1",
+      "en": "+40% Skill DMG",
+      "zh": "技能伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2792,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6553_5|state_desc_33467_1|s6diceability_desc_51312_2",
+      "en": "+50% Skill DMG",
+      "zh": "技能伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2793,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6554_1",
+      "en": "Max Shield/Armor +5",
+      "zh": "护盾/护甲上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2794,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6554_2",
+      "en": "Max Shield/Armor +10",
+      "zh": "护盾/护甲上限+10",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2795,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6554_3",
+      "en": "Max Shield/Armor +15",
+      "zh": "护盾/护甲上限+15",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2796,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6554_4",
+      "en": "Max Shield/Armor +20",
+      "zh": "护盾/护甲上限+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2797,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6554_5",
+      "en": "Max Shield/Armor +25",
+      "zh": "护盾/护甲上限+25",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2798,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6555_1|sublime_desc_6555",
+      "en": "Gain the ability to break glowing cracks and access the Vault. Complete dangerous challenges to earn Occult Scrolls and more.",
+      "zh": "拥有击碎发光裂隙的能力，以进入藏宝室探寻遗留世间的宝藏——秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2799,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6556_1",
+      "en": "Secondary Skill Capacity +1",
+      "zh": "次要技能的储存上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2800,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6556_2|wand_desc_1007_1",
+      "en": "Secondary Skill Capacity +2",
+      "zh": "次要技能的储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2801,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6556_3",
+      "en": "Secondary Skill Capacity +3",
+      "zh": "次要技能的储存上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2802,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6556_4|wand_desc_1007_2",
+      "en": "Secondary Skill Capacity +4",
+      "zh": "次要技能的储存上限+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2803,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6556_5|module_desc_16023",
+      "en": "Secondary Skill Capacity +5",
+      "zh": "次要技能的储存上限+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2804,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6557_1",
+      "en": "Chance of an exclusive inscription increases by 10%.",
+      "zh": "专属铭刻出现的概率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2805,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6557_2",
+      "en": "Chance of an exclusive inscription increases by 20%.",
+      "zh": "专属铭刻出现的概率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2806,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6557_3",
+      "en": "Chance of an exclusive inscription increases by 30%.",
+      "zh": "专属铭刻出现的概率增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2807,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6557_4",
+      "en": "Chance of an exclusive inscription increases by 40%.",
+      "zh": "专属铭刻出现的概率增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2808,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6557_5",
+      "en": "Chance of an exclusive inscription increases by 50%.",
+      "zh": "专属铭刻出现的概率增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2809,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6558_1",
+      "en": "Decrease damage taken by 3%.",
+      "zh": "伤害抗性增加3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2810,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6558_2",
+      "en": "Decrease damage taken by 6%.",
+      "zh": "伤害抗性增加6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2811,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6558_3",
+      "en": "Decrease damage taken by 9%.",
+      "zh": "伤害抗性增加9%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2812,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6558_4",
+      "en": "Decrease damage taken by 12%.",
+      "zh": "伤害抗性增加12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2813,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6558_5",
+      "en": "Decrease damage taken by 15%.",
+      "zh": "伤害抗性增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2814,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6559_1|sublime_desc_6559",
+      "en": "Cause <color=#A043FF>Gemini Inscriptions</color> to occasionally appear on weapons you find. Carry two weapons with the same <color=#A043FF>Gemini Inscription</color> to activate it and unleash their power.",
+      "zh": "解锁后会掉落携带<color=#A043FF>双子铭刻</color>的武器\\n  <color=#A043FF>双子铭刻 </color>：当两把武器具有同一条双子铭刻时才能生效，条件苛刻但威力强大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2815,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6560_1|seasonpassive_desc_4007_51631_1",
+      "en": "+5% Weapon DMG",
+      "zh": "武器伤害增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2816,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6560_2|seasonpassive_desc_4007_51631_2",
+      "en": "+10% Weapon DMG",
+      "zh": "武器伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2817,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6560_3",
+      "en": "+15% Weapon DMG",
+      "zh": "武器伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2818,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6560_4|s6diceability_desc_51302_1|seasonpassive_desc_4007_51556_1|seasonpassive_desc_4007_51583_1",
+      "en": "+20% Weapon DMG",
+      "zh": "武器伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2819,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6560_5",
+      "en": "+25% Weapon DMG",
+      "zh": "武器伤害增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2820,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6561_1",
+      "en": "Start with 100 copper.",
+      "zh": "初始铜币+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2821,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6561_2",
+      "en": "Start with 200 copper.",
+      "zh": "初始铜币+200",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2822,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6561_3",
+      "en": "Start with 300 copper.",
+      "zh": "初始铜币+300",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2823,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6561_4",
+      "en": "Start with 400 copper",
+      "zh": "初始铜币+400",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2824,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6561_5",
+      "en": "Start with 500 copper.",
+      "zh": "初始铜币+500",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2825,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6562_1",
+      "en": "Dash/Primary Skill cooldown -5%.",
+      "zh": "冲刺/主要技能的冷却时间减少5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2826,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6562_2",
+      "en": "Dash/Primary Skill cooldown -10%.",
+      "zh": "冲刺/主要技能的冷却时间减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2827,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6562_3",
+      "en": "Dash/Primary Skill cooldown -15%.",
+      "zh": "冲刺/主要技能的冷却时间减少15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2828,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6562_4",
+      "en": "Dash/Primary Skill cooldown -20%.",
+      "zh": "冲刺/主要技能的冷却时间减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2829,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6562_5",
+      "en": "Dash/Primary Skill cooldown -25%.",
+      "zh": "冲刺/主要技能的冷却时间减少25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2830,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6563_1",
+      "en": "Weapons can have 1 exclusive inscription.",
+      "zh": "武器最多拥有1条专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2831,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6563_2",
+      "en": "Weapons can have 2 exclusive inscriptions.",
+      "zh": "武器最多拥有2条专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2832,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6563_3",
+      "en": "Weapons can have 3 exclusive inscriptions.",
+      "zh": "武器最多拥有3条专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2833,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6564_1",
+      "en": "Weapon CritX +0.1x",
+      "zh": "武器的暴击倍率+0.1x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2834,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6564_2",
+      "en": "Weapon CritX +0.2x",
+      "zh": "武器的暴击倍率+0.2x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2835,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6564_3",
+      "en": "Weapon CritX +0.3x",
+      "zh": "武器的暴击倍率+0.3x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2836,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6564_4",
+      "en": "Weapon CritX +0.4x",
+      "zh": "武器的暴击倍率+0.4x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2837,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6564_5",
+      "en": "Weapon CritX +0.5x",
+      "zh": "武器的暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2838,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6565_1",
+      "en": "Peddler item sale price -5%.",
+      "zh": "行脚商的商品售价减少5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2839,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6565_2",
+      "en": "Peddler item sale price -10%.",
+      "zh": "行脚商的商品售价减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2840,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6565_3",
+      "en": "Peddler item sale price -15%.",
+      "zh": "行脚商的商品售价减少15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2841,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6565_4",
+      "en": "Peddler item sale price -20%.",
+      "zh": "行脚商的商品售价减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2842,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6565_5|suit_desc_15045",
+      "en": "Peddler item sale price -25%.",
+      "zh": "行脚商的商品售价减少25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2843,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6566_1",
+      "en": "Some weapons can be obtained from the Initial Treasure Chest in Longling Tomb-Entrance.",
+      "zh": "龙陵墓穴入口处的宝箱可以开出一部分武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2844,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6566_2",
+      "en": "Most weapons can be obtained from the Initial Treasure Chest in Longling Tomb-Entrance.",
+      "zh": "龙陵墓穴入口处的宝箱可以开出大部分武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2845,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6566_3",
+      "en": "Any weapon can be obtained from the Initial Treasure Chest in Longling Tomb-Entrance.",
+      "zh": "龙陵墓穴入口处的宝箱可以开出任何武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2846,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6567_1",
+      "en": "-20% Revive Time while reviving teammates",
+      "zh": "救助队友所用的时间减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2847,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6567_2",
+      "en": "-40% Revive Time while reviving teammates",
+      "zh": "救助队友所用的时间减少40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2848,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6567_3",
+      "en": "-60% Revive Time while reviving teammates",
+      "zh": "救助队友所用的时间减少60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2849,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6568_1",
+      "en": "Peddler's Item Slot +1",
+      "zh": "行脚商的商品栏位+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2850,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6568_2",
+      "en": "Peddler's Item Slot +2",
+      "zh": "行脚商的商品栏位+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2851,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6569_1",
+      "en": "Lucky Shot Chance +5%",
+      "zh": "幸运一击几率增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2852,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6569_2",
+      "en": "Lucky Shot Chance +10%",
+      "zh": "幸运一击几率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2853,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6569_3",
+      "en": "Lucky Shot Chance +15%",
+      "zh": "幸运一击几率增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2854,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6569_4|s6diceability_desc_51345_1|seasonpassive_desc_4007_51626_1|seasonpassive_desc_4007_51582_1",
+      "en": "Lucky Shot Change +20%",
+      "zh": "幸运一击几率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2855,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6569_5",
+      "en": "Lucky Shot Chance +25%",
+      "zh": "幸运一击几率增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2856,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6570_1|sublime_desc_6570",
+      "en": "Total enhancements +1 at the Craftsman",
+      "zh": "工匠提供一次额外的强化次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2857,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6571_1|sublime_desc_6571",
+      "en": "You can change the items displayed by the peddler.",
+      "zh": "可以更换行脚商所展示的商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2858,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6552",
+      "en": "Increase your Health maximum.",
+      "zh": "增强生命力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2859,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6553",
+      "en": "Increase damage dealt by your Skills.",
+      "zh": "强化技能威力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2860,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6554",
+      "en": "Increase your Shield and Armor maximum.",
+      "zh": "强化防御能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2861,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6556",
+      "en": "Get higher capacity for Secondary Skills.",
+      "zh": "增加次要技能的储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2862,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6557",
+      "en": "Increase the chance of Exclusive Inscriptions on the weapons you find.",
+      "zh": "解锁后遇到的武器有更高的几率携带专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2863,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6558",
+      "en": "Gain DMG Resistance",
+      "zh": "获得伤害抗性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2864,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6560",
+      "en": "Increase the power of your weapons.",
+      "zh": "使武器更具威力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2865,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6561",
+      "en": "Start your adventure with some copper.",
+      "zh": "进入战场后会获得初始铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2866,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6562",
+      "en": "Lower the cooldown of Dash/Primary Skill",
+      "zh": "减少冲刺/主要技能的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2867,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6563",
+      "en": "Cause <color=#D68B09>Exclusive Inscriptions</color> to occasionally appear on weapons you find. <color=#D68B09>Exclusive Inscriptions</color> are specific to each weapon type, and enhance them dramatically.",
+      "zh": "解锁后会掉落携带<color=#D68B09>专属铭刻</color>的武器\\n <color=#D68B09>专属铭刻 </color>：每种类型的武器都具有专属的铭刻，可以极大的提升武器威力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2868,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6564|wordtips_desc_1017",
+      "en": "Increase CritX",
+      "zh": "增加武器的暴击倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2869,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6565",
+      "en": "Purchase goods with lower prices at the Peddler",
+      "zh": "能以更低的价格购买行脚商的商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2870,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6566",
+      "en": "Get ability to open an initial Treasure Chest in Longling Tomb-Entrance",
+      "zh": "解锁后可以开启龙陵墓穴入口处的宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2871,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6567",
+      "en": "Reduces the time it takes to revive a teammate in multiplayer.",
+      "zh": "减少救助队友所用的时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2872,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6568",
+      "en": "The peddler offers more items for sale.",
+      "zh": "行脚商会提供更多的商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2873,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6569",
+      "en": "Increase the chance of Lucky Shots.",
+      "zh": "更容易触发幸运一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2878,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2701_2",
+      "en": "Each stack of [Blade Heart] summons 2 additional flying swords with [Swords Out].",
+      "zh": "使用出鞘时，每层“剑心”额外发射2把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2879,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2701_3",
+      "en": "Each stack of [Blade Heart] summons 3 additional flying swords with [Swords Out].",
+      "zh": "使用出鞘时，每层“剑心”额外发射3把飞剑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2880,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2707_2",
+      "en": "+200% [Fatal Bloom] base DMG",
+      "zh": "飞花的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2881,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2707_3",
+      "en": "+300% [Fatal Bloom] base DMG. -2 hits required to trigger [Fatal Bloom] additional DMG",
+      "zh": "飞花的基础伤害增加300%，触发飞花额外伤害所需的伤害次数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2882,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2708_2",
+      "en": "Reduce enemy's movement speed by 50% and DMG dealt by 45% when the enemy is marked by [Fatal Bloom]",
+      "zh": "被飞花标记的敌人，移动速度降低50%，造成的伤害减少45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2883,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2708_3",
+      "en": "Reduce enemy's movement speed by 70% and DMG dealt by 60% when the enemy is marked by [Fatal Bloom]",
+      "zh": "被飞花标记的敌人，移动速度降低70%，造成的伤害减少60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2884,
+      "section": "NormalText",
+      "rawKey": "relic_name_5949|state_name_33356|monsterrelic_name_25949",
+      "en": "Clumsy Throw",
+      "zh": "拙劣手艺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2885,
+      "section": "NormalText",
+      "rawKey": "relic_name_5951|state_name_33358|monsterrelic_name_25951",
+      "en": "Broken Gun",
+      "zh": "突然哑火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2888,
+      "section": "NormalText",
+      "rawKey": "state_name_32511",
+      "en": "Resilient Shield",
+      "zh": "秋水无痕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2889,
+      "section": "NormalText",
+      "rawKey": "relic_name_5822|suit_item_15046_5|seasonsuit_item_15202_5|monsterrelic_name_25822",
+      "en": "Effective Split",
+      "zh": "有效分裂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2890,
+      "section": "NormalText",
+      "rawKey": "relic_name_5823|monsterrelic_name_25823|commonnotify_desc_1364|suit_item_15313_3",
+      "en": "Curiosity Box",
+      "zh": "秘密魔匣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2891,
+      "section": "NormalText",
+      "rawKey": "relic_name_5824|state_name_1346|state_name_1347|state_name_1492|state_name_1493|suit_item_15047_3|suit_item_15098_2|seasonsuit_item_15098_2|monsterrelic_name_25824|suit_item_15303_2|seasonsuit_item_15227_2",
+      "en": "Good and Evil",
+      "zh": "亦正亦邪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2892,
+      "section": "NormalText",
+      "rawKey": "relic_name_5950|state_name_33357|monsterrelic_name_25950",
+      "en": "Moldy Bun",
+      "zh": "霉变包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2893,
+      "section": "NormalText",
+      "rawKey": "relic_name_5952|state_name_33359|monsterrelic_name_25952",
+      "en": "Sabotaged Magazine",
+      "zh": "弹夹克星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2899,
+      "section": "NormalText",
+      "rawKey": "state_desc_1346_1|state_desc_33509_2",
+      "en": "+(n*15) Max shield/armor",
+      "zh": "护盾/护甲上限+(n*15)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2900,
+      "section": "NormalText",
+      "rawKey": "state_desc_1347_1",
+      "en": "Lucky Shot Chance +15%",
+      "zh": "幸运一击几率+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2901,
+      "section": "NormalText",
+      "rawKey": "state_desc_1350_1|state_desc_1425_1",
+      "en": "Max Shield/Armor +(n*1)",
+      "zh": "护盾/护甲上限+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2902,
+      "section": "NormalText",
+      "rawKey": "state_desc_1351_1",
+      "en": "Effect is triggered after using dash for 2 times",
+      "zh": "使用2次冲刺技能后触发效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2916,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13501",
+      "en": "Battle Scarred",
+      "zh": "百战伤疤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2917,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13502",
+      "en": "Weapon Genius",
+      "zh": "武器全才",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2918,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13503|state_name_1394",
+      "en": "Atomic Bomb",
+      "zh": "乾坤一掷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2919,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13504",
+      "en": "Splinter Orb",
+      "zh": "分裂之球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2920,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13505|suit_item_15054_1|seasonsuit_item_15054_1",
+      "en": "Smogbound Zone",
+      "zh": "烟雾弥漫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2921,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13506|state_name_1355",
+      "en": "Elemental Maestro",
+      "zh": "元素大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2922,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13509",
+      "en": "Bladed Cleave",
+      "zh": "淘汰之刃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2923,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13510|state_name_1469|suit_item_15058_1|seasonsuit_item_15058_1",
+      "en": "Thunder & Glory",
+      "zh": "电光神曜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2924,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13511|suit_item_15057_1|seasonsuit_item_15057_1",
+      "en": "Lightning Messenger",
+      "zh": "雷电使者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2925,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13512",
+      "en": "High-powered Arc",
+      "zh": "高能电弧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2926,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13701",
+      "en": "Jackpot",
+      "zh": "公平交易",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2927,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13702",
+      "en": "Endless Assault",
+      "zh": "无限火力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2928,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13703|state_name_1505",
+      "en": "Fake Death",
+      "zh": "起死回生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2929,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13704",
+      "en": "Steady Profit",
+      "zh": "稳赚不赔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2930,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13705",
+      "en": "Skill Freak",
+      "zh": "技高一筹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2931,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13706|state_name_1352",
+      "en": "Field Proficiency",
+      "zh": "融会贯通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2932,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13707|module_name_16053",
+      "en": "Occult Booster",
+      "zh": "宝藏猎人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2933,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13708",
+      "en": "Royal Guard",
+      "zh": "千难万险",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2934,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13709",
+      "en": "Ultimate Firearm",
+      "zh": "顶级装备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2935,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13710|state_name_1356|state_name_1584|module_name_16031",
+      "en": "A Good Man",
+      "zh": "一个好人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2936,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13711|module_name_16021",
+      "en": "Copycat",
+      "zh": "狩猎季节",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2937,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13713|module_name_16049",
+      "en": "Supreme Craftsman",
+      "zh": "域外神匠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2938,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13501",
+      "en": "+5%/s HP. +1% DMG Resistance for every 2% HP you have.",
+      "zh": "每秒回复5%的生命值，每拥有2%的生命值，伤害抗性+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2939,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13502",
+      "en": "-50% Dual-Wield cooldown. +75% Lucky Shot Chance, and Weapon 1 & 2 share their highest weapon level while Dual-Wielding.",
+      "zh": "精英双持的冷却时间减少50%。双持期间，幸运一击几率+75%，且两把武器共享最高的武器等级。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2940,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13503",
+      "en": "When using a secondary skill, there is a 40% chance to toss all remaining grenades without consuming uses. +50% Explosive Grenade DMG for 1s, every time any grenade deals DMG (up to 1000%).",
+      "zh": "主动使用触爆手雷时，有40%的几率将全部触爆手雷投掷出去，且不消耗使用次数。触爆手雷每造成一次伤害，触爆手雷的伤害增加50%，最多增加1000%，持续1秒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2941,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13504",
+      "en": "When casting Energy Orb, an additional energy orb will be launched respectively to the left and right of the main one at the same time. -1s Energy Orb cooldown for every enemy hit by an energy orb.",
+      "zh": "使用源力法球时，额外向前方左右两侧各发射一颗源力法球。源力法球每命中一个敌人，其剩余冷却时间-1秒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2942,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13505",
+      "en": "+40% [Smoke Grenade] effective range, +5s duration; +20% DMG Resistance when you or your teammate is in the area of smoke grenade. +50% elemental DMG taken and +100% elemental effect chance of enemies when they are in the area of smoke grenade",
+      "zh": "烟雾手雷的伤害范围增加40%，持续时间+5秒。自身或队友处于烟雾区时，伤害抗性+20%。敌人处于烟雾区时，受到的元素伤害增加50%，且必定受到元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2943,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13506",
+      "en": "Elemental DMG won't get affected by the defense type. +60% DMG to enemies in 2 types of elemental effect. +90% DMG to enemies in 3 types of elemental effect",
+      "zh": "元素伤害不会因防御类型而衰减。对处于2种元素异常的敌人造成的伤害额外提高60%，如果是3种元素异常，则伤害再额外提高30%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2944,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13509",
+      "en": "Cleave instantly kills normal/elite monsters with 25% HP or less, and bosses with 15% HP or less. +30% Cleave DMG for every remaining charge of Cleave.",
+      "zh": "挥砍可以立即击败生命值不高于25%的普通怪/精英怪，或生命值不高于15%的首领。每剩余1次挥砍的使用次数，挥砍的伤害增加30%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2945,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13510",
+      "en": "-50% [Fatal Current] Cooldown. For each enemy hit by a thunderbolt, +40% base DMG for the next thunderbolt for 10s. (Up to 30 stacks)",
+      "zh": "惊雷引的冷却时间减少50%。惊雷每命中一个敌人，下次惊雷的基础伤害增加40%，持续10秒（最高30层）。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2946,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13511",
+      "en": "After dealing a crit hit, inflict Shock effect on the inflicted enemy and all enemies within 3m; When Lei Luo attacks an enemy affected by Shock effect, increases Weapon and Skill DMG by 200%.",
+      "zh": "造成暴击后，对敌人及其周围3米范围内的所有敌人造成电击异常。攻击处于电击异常的敌人时，武器和技能伤害增加200%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2947,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13512",
+      "en": "+3 bounces for Chain Lighting, +100% bouncing range. +150% base [Chain Lightning] DMG for each increase to the maximum bounces of [Chain Lightning].",
+      "zh": "连环闪电的弹射次数+3，弹射范围增加100%，连环闪电的弹射次数上限每增加1次，连环闪电的基础伤害增加150%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2948,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13701",
+      "en": "Get 2,000 copper immediately. +50% all copper gained.",
+      "zh": "立即获得2000铜币，且铜币获取量增加50%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2949,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13702",
+      "en": "Gain a secondary skill use every 3s. Secondary Skill Capacity gets doubled",
+      "zh": "每3秒获得一次次要技能的使用次数，次要技能储存上限增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2950,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13703",
+      "en": "You will not be killed when your HP is reduced to 0. Instead, you will enter a 10-second Fake Death state. Killing any enemy within this duration will end the state and make you Invulnerable for 3 seconds. (CD: 45s)",
+      "zh": "受到致命伤害后不会立即倒地，而是会进入“起死回生”状态，持续10秒。持续期间，击败任意敌人，“起死回生”状态消失且无敌3秒。(冷却时间45秒)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2951,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13704",
+      "en": "You can purchase 2 Enhanced Occult Scrolls from Phantom Peddler. Merch in Phantom Peddler can be refreshed once.",
+      "zh": "在奇货商处可以购买2个强化秘卷，奇货商的商品可以刷新一次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2952,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13705",
+      "en": "There is a 75%/25% chance for a Secondary Skill to deal 200%/300% DMG.",
+      "zh": "次要技能有75%的几率造成双倍伤害，有25%的几率造成三倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 2953,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13706",
+      "en": "+10% Lucky Shot Chance, -6% Dash/Primary Skill cooldown, for every elite/boss killed or assisted on kill in the entire run, up to 10 stacks. (Including enemies before obtaining this spiritual blessing)",
+      "zh": "每击败或协助击败一个精英/首领，幸运一击几率+10%，冲刺/主要技能的冷却时间减少6%，最多叠加10层（包括获得灵佑前的击败）。",
+      "wrapFont": true
+    }
+  ]
+}

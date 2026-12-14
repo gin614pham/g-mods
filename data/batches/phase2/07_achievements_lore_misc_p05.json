@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p05",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 3605,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1038",
+      "en": "Kill [Arrogant Lobster] 30 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【敖龙】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3606,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1039|unlock_unlockdesc_1040|unlock_unlockdesc_1245",
+      "en": "Kill [Heavy Crossbowman] 3 times in Longling-Tomb Stage 1.",
+      "zh": "在龙陵墓穴第一关击败【魔化 重弩锐士】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3607,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1041",
+      "en": "Kill [Shielded Crossbowman] 3 times in Longling Tomb-Stage 1.",
+      "zh": "在龙陵墓穴第一关击败【魔化 徒盾弩兵】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3608,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1043|unlock_unlockdesc_1044",
+      "en": "Kill [Grenadier] 32 times in Longling Tomb-Stage 2.",
+      "zh": "在龙陵墓穴第二关击败【魔化 投雷散兵】32次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3609,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1045",
+      "en": "Kill [Catfish Gunner] 100 times",
+      "zh": "击败【鲶人枪手】100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3610,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1047",
+      "en": "Kill [Lightning Grenadier] 20 times",
+      "zh": "击败【魔化 电雷散兵】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3611,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1048",
+      "en": "Kill [Horned Beetle] 150 times.",
+      "zh": "击败【魔化 独角金龟】150次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3612,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1049",
+      "en": "Kill [Bandit Tactician] 50 times.",
+      "zh": "击败【马贼军师】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3613,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1050|unlock_unlockdesc_1097",
+      "en": "Kill [GOLEM] 1 time.",
+      "zh": "击败【连城】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3614,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1051",
+      "en": "Kill [Bandit Gunner] 50 times.",
+      "zh": "击败【马贼枪手】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3615,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1052",
+      "en": "Kill [Elite Corrupt Monk] 3 times.",
+      "zh": "击败【精英虚妄僧】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3616,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1053",
+      "en": "Kill [Desert Worm] 30 times with a Crit.",
+      "zh": "暴击击败【大漠沙虫】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3617,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1054",
+      "en": "Kill [Rogue Henchman] 10 times.",
+      "zh": "击败【流寇帮凶】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3618,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1055",
+      "en": "Kill [Bandit Retainer] 20 times.",
+      "zh": "击败【马贼门客】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3619,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1056",
+      "en": "Kill [Catfish Grunt] 30 times.",
+      "zh": "击败【鲶人蚌兵】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3620,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1057",
+      "en": "Kill [Dark-faced Bandit] 20 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【黑面流寇】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3621,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1058",
+      "en": "Kill [Lightning Swordsman] 30 times.",
+      "zh": "击败【流寇电刀手】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3622,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1059",
+      "en": "Kill [Elite Horsehead] 3 times",
+      "zh": "击败【精英马头锐士】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3623,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1060",
+      "en": "Kill [Elite Corrupt Monk] 1 time",
+      "zh": "击败【精英虚妄僧】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3624,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1061",
+      "en": "Kill [Dragon Qian] 1 time",
+      "zh": "击败【钱龙】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3625,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1224",
+      "en": "Kill [Bomber] 20 times.",
+      "zh": "击败【魔化 硝石勇士】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3626,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1225",
+      "en": "Kill [Poison Grenadier] 10 times.",
+      "zh": "击败【魔化 毒雷散兵】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3627,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1226",
+      "en": "Kill [Horsehead] 10 times with Non-explosion DMG.",
+      "zh": "使用非爆炸类伤害击败【魔化 马头锐士】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3628,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1227",
+      "en": "Kill [Elite Hermit] 1 time.",
+      "zh": "击败【精英马贼隐士】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3629,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1228",
+      "en": "Kill [Spear-Thrower] 20 times.",
+      "zh": "击败【魔化 投戟兵】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3630,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1229",
+      "en": "Kill [Longbowman] 20 times.",
+      "zh": "击败【魔化 长弩锐士】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3631,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1230",
+      "en": "Kill [Lu Wu] 1 time.",
+      "zh": "击败【陆吾】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3632,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1231",
+      "en": "Kill [Desert Coyote] 40 times.",
+      "zh": "击败【大漠土狼】40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3633,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1232",
+      "en": "Kill [Ichthyosaurus Offspring] 1 time.",
+      "zh": "击败【鱼龙后裔】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3634,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1233",
+      "en": "Kill [Bandit Retainer] 40 times with a Crit.",
+      "zh": "暴击击败【马贼门客】40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3635,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1234",
+      "en": "Kill [Fire Lizard] 40 times with Fire DMG.",
+      "zh": "使用火焰伤害击败【烈焰沙蜥】40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3636,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1235",
+      "en": "Kill [Rogue Villain] 30 times with Corrosion DMG.",
+      "zh": "使用腐蚀伤害击败【流寇恶徒】30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3637,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1236",
+      "en": "Kill [Bandit Tactician] 40 times with a Crit.",
+      "zh": "暴击击败【马贼军师】40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3638,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1237",
+      "en": "Kill [White Shark] 60 times.",
+      "zh": "击败【白鲛】60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3639,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1238",
+      "en": "Kill [Catfish Grunt] 60 times.",
+      "zh": "击败【鲶人蚌兵】60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3640,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1239",
+      "en": "Kill [Catfish Gunner] 20 times with Lightning DMG.",
+      "zh": "使用雷电伤害击败【鲶人枪手】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3641,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1240",
+      "en": "Kill [Yaksha of the Seas] 60 times.",
+      "zh": "击败【巡海夜叉】60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3642,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1241",
+      "en": "Kill [Corrupt Monk] 100 times.",
+      "zh": "击败【虚妄僧】100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3643,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1242",
+      "en": "Kill [Arrogant Lobster] 40 times with Fire DMG.",
+      "zh": "使用火焰伤害击败【敖龙】40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3644,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1243",
+      "en": "Kill [Catfish Man] 100 times with a Crit.",
+      "zh": "暴击击败【奔波儿灞】100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3645,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1246|unlock_unlockdesc_1011",
+      "en": "Kill [Crossbowman] 15 times",
+      "zh": "击败【魔化 左弩兵】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3646,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1247",
+      "en": "Kill [Elite Lizard] 3 times",
+      "zh": "击败【精英沙蜥】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3647,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1248",
+      "en": "Kill [Rogue Arsonist] 3 times",
+      "zh": "击败【流寇纵火者】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3648,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1249",
+      "en": "Kill [Umbrella Spirit] 40 times",
+      "zh": "击败【伞妖】40次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3649,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1250",
+      "en": "Kill [Elite Arsonist] 5 times",
+      "zh": "击败【精英流寇纵毒者】5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3650,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1251",
+      "en": "Kill [Elite Spearman] 3 times",
+      "zh": "击败【精英右矛兵】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3651,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1252",
+      "en": "Kill [Elite Lobster] 1 time.",
+      "zh": "击败【精英敖龙】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3652,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1253",
+      "en": "Kill [Elite Yaksha] 2 times.",
+      "zh": "击败【精英巡海夜叉】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3653,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1254",
+      "en": "Kill [Heavy Crossbowman] 10 times.",
+      "zh": "击败【魔化 重弩锐士】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3654,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1255",
+      "en": "Kill [Foot Soldier] 60 times.",
+      "zh": "击败【魔化 徒甲兵】60次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3655,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1256",
+      "en": "Kill [Catfish Man] 20 times.",
+      "zh": "击败【奔波儿灞】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3656,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1257",
+      "en": "Kill any [Lantern Spirit] 50 times",
+      "zh": "击败任意【灯笼鬼】50次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3657,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1258",
+      "en": "Kill [Elite Catfish Warrior] 3 times",
+      "zh": "击败【精英鲶人武士】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3658,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1400",
+      "en": "Talent reaches Lv. 25.",
+      "zh": "天赋到达25级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3659,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1401",
+      "en": "Talent reaches Lv. 40.",
+      "zh": "天赋到达40级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3660,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1402",
+      "en": "Talent reaches Lv. 55.",
+      "zh": "天赋到达55级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3661,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1501",
+      "en": "Talent reaches Lv. 10.",
+      "zh": "天赋到达10级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3662,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1502",
+      "en": "Talent reaches Lv. 15.",
+      "zh": "天赋到达15级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3663,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1503",
+      "en": "Talent reaches Lv. 20.",
+      "zh": "天赋到达20级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3664,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1504",
+      "en": "Talent reaches Lv. 50.",
+      "zh": "天赋到达50级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3665,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1505",
+      "en": "Talent reaches Lv. 70.",
+      "zh": "天赋到达70级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3668,
+      "section": "NormalText",
+      "rawKey": "model_desc_6963|model_desc_6983|model_desc_7058|model_desc_7077",
+      "en": "Keep an eye on the moving pattern of the tornado and avoid it as best you can.",
+      "zh": "注意观察龙卷风的移动规律，躲开伤害范围。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3718,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1081",
+      "en": "<sprite name=icon_warcash>{0}<space=10>Switch",
+      "zh": "<sprite name=icon_warcash>{0}<space=10>替换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3722,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1078|roomchallenge_desc_3020_1078",
+      "en": "1078",
+      "zh": "1078",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3723,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1078|roomchallenge_windesc_3020_1078",
+      "en": "1078",
+      "zh": "1078",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3724,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1078|roomchallenge_losedesc_3001_1130|roomchallenge_losedesc_3020_1078",
+      "en": "Enemies have become enhanced! Players gain [Copycat] temporarily!",
+      "zh": "敌人都变成强化怪了！玩家获得临时灵佑【狩猎季节】!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 3732,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5520",
+      "en": "There's a great chance to obtain either 1 <color=#7DCAF7>normal scroll</color> or 1 <color=#A841FF>rare scroll</color>, with a chance of getting a <color=#FF8500>legendary scroll</color>.",
+      "zh": "大概率获得1个<color=#7DCAF7>普通秘卷</color>或<color=#A841FF>稀有秘卷</color>，一定概率获得1个<color=#FF8500>传说秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3733,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5521",
+      "en": "Gain a random <color=#7DCAF7>normal</color> or <color=#A841FF>rare</color> scroll.",
+      "zh": "随机获得1个<color=#7DCAF7>普通秘卷</color>或<color=#A841FF>稀有秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3761,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1001",
+      "en": "First Blood",
+      "zh": "初尝败绩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3762,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1002",
+      "en": "Death proof",
+      "zh": "锲而不舍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3763,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1003",
+      "en": "Accidental Explosion",
+      "zh": "意外爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3764,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1004",
+      "en": "All for Nothing",
+      "zh": "功亏一篑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3765,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1005",
+      "en": "Die after Revival",
+      "zh": "重蹈覆辙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3766,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1006",
+      "en": "Abstracted Driver",
+      "zh": "手抖驾校",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3767,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1007",
+      "en": "Lava Hell",
+      "zh": "烈火焚身",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3768,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1008",
+      "en": "Lethal Gas",
+      "zh": "致命毒气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3769,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1009",
+      "en": "Thunder Outrage",
+      "zh": "触电身亡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3770,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1010",
+      "en": "Painful Death",
+      "zh": "含恨而终",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3771,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1011",
+      "en": "Shopaholic",
+      "zh": "购物狂魔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3772,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1012",
+      "en": "Generous Boss",
+      "zh": "老板大气",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3773,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1013",
+      "en": "One more time",
+      "zh": "再洗一次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3774,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1014",
+      "en": "A penny left",
+      "zh": "穷困潦倒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3775,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1015",
+      "en": "Money for Nothing",
+      "zh": "不劳而获",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3776,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1016",
+      "en": "Enlightened Beast",
+      "zh": "开明之兽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3777,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1017",
+      "en": "Slayer of Ichthyosaur",
+      "zh": "力可降龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3778,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1018",
+      "en": "Powerful Fire",
+      "zh": "高绝火力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3779,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1019|module_name_16035",
+      "en": "Deft Move",
+      "zh": "灵巧身法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3780,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1020",
+      "en": "Rookie",
+      "zh": "初窥门径",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3781,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1021",
+      "en": "Junior",
+      "zh": "登堂入室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3782,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1022",
+      "en": "Field Proficiency",
+      "zh": "博古通今",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3783,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1023",
+      "en": "Expert",
+      "zh": "出神入化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3784,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1024",
+      "en": "Master",
+      "zh": "震古烁今",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3785,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1025",
+      "en": "New Beginning",
+      "zh": "新手上路",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3786,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1026",
+      "en": "Sharpshooter",
+      "zh": "精准射手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3787,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1027",
+      "en": "Tactical Sniper",
+      "zh": "远程打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3788,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1028",
+      "en": "Savage Butcher",
+      "zh": "白刃相接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3789,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1029",
+      "en": "Blacksmith's Apprentice",
+      "zh": "铁匠学徒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3790,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1030",
+      "en": "Just for Fun",
+      "zh": "小试牛刀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3791,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1031",
+      "en": "Best Equipment",
+      "zh": "精兵良器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3792,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1032",
+      "en": "Rambo",
+      "zh": "战争之王",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3793,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1033",
+      "en": "Grenade Master",
+      "zh": "技艺高超",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3794,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1034",
+      "en": "Dual-Wield Elite",
+      "zh": "双持精英",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3795,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1035",
+      "en": "Energy Orb Master",
+      "zh": "源力大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3796,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1036",
+      "en": "Happy-Go-Lucky",
+      "zh": "闲情逸致",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3797,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1037",
+      "en": "An Eye for Detail",
+      "zh": "列文虎克",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3798,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1038",
+      "en": "Elementary Upgrade",
+      "zh": "初级升华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3799,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1039",
+      "en": "Ultimate Grinder",
+      "zh": "钛合金肝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3800,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1040",
+      "en": "Chronic Disaster",
+      "zh": "多灾多难",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3801,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1041",
+      "en": "Burning City",
+      "zh": "烈焰焚城",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3802,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1042",
+      "en": "Poison Ivy",
+      "zh": "剧毒之触",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3803,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1043",
+      "en": "Electromagnetic Effect",
+      "zh": "电磁效应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3804,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1044",
+      "en": "Hallucination Poison",
+      "zh": "致幻毒药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3805,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1045",
+      "en": "Mad Bomber",
+      "zh": "爆炸狂徒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3806,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1046",
+      "en": "Gas Attack",
+      "zh": "毒气攻心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3807,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1047|module_name_16071",
+      "en": "Combat Medic",
+      "zh": "战地医生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3808,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1048",
+      "en": "Easy Win",
+      "zh": "躺赢选手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3809,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1049",
+      "en": "Team Captain",
+      "zh": "队伍大腿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3810,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1050",
+      "en": "Hard fight",
+      "zh": "艰难困苦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3811,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1051",
+      "en": "Death of Yoruhime-Maru",
+      "zh": "夜姬玉殒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3812,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1052",
+      "en": "No Way to Escape",
+      "zh": "在劫难逃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3813,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1053",
+      "en": "No Place to Hide",
+      "zh": "无处可躲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3814,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1054",
+      "en": "Crab Buffet",
+      "zh": "红烧海蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3815,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1055",
+      "en": "Wave-like Subtle Step",
+      "zh": "凌波微步",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3816,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1056",
+      "en": "Top Athlete",
+      "zh": "田径选手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3817,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1057",
+      "en": "Conqueror",
+      "zh": "新的结束",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3818,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1058",
+      "en": "Buzzer Beater",
+      "zh": "零秒出手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3819,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1059",
+      "en": "Worm Hunter",
+      "zh": "沙虫猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3820,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1060",
+      "en": "Battlefield Radar",
+      "zh": "战场雷达",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3821,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1061",
+      "en": "Air Strike",
+      "zh": "凌空一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3822,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1062",
+      "en": "Eyes on Weakness",
+      "zh": "避实就虚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3823,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1063",
+      "en": "Erudition",
+      "zh": "见多识广",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3824,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1064",
+      "en": "Painting Master",
+      "zh": "绘图大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3825,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1065",
+      "en": "Victory of Crown Prince",
+      "zh": "太子之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3826,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1066",
+      "en": "Victory of Ao Bai",
+      "zh": "獒乌之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3827,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1067",
+      "en": "Victory of Qing Yan",
+      "zh": "青燕之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3828,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1068",
+      "en": "Arms Dealer",
+      "zh": "军火大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3829,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1069",
+      "en": "Occultism Leader",
+      "zh": "秘术大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3830,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1070",
+      "en": "Art of Explosion",
+      "zh": "爆桶艺术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3831,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1071",
+      "en": "Victory of Lei Luo",
+      "zh": "雷落之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3832,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1072",
+      "en": "Son of Thunder",
+      "zh": "雷神附体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3833,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1073",
+      "en": "Philanthropist",
+      "zh": "乐善好施",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3834,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1074",
+      "en": "Lucky Draw",
+      "zh": "洪福齐天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3835,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1075",
+      "en": "Professional Athlete",
+      "zh": "竞速达人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3836,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1076",
+      "en": "Sports Car",
+      "zh": "极速精英",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3837,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1077",
+      "en": "The Sky is the Limit",
+      "zh": "超越极限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3838,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1078",
+      "en": "Fresh Start",
+      "zh": "锋芒初露",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3839,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1079",
+      "en": "Master of Daily Challenge",
+      "zh": "试炼大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3840,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1080",
+      "en": "Legendary Shot",
+      "zh": "传奇一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3841,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1081",
+      "en": "Advanced Weapon",
+      "zh": "高阶武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3842,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1082",
+      "en": "Everlasting Martyr",
+      "zh": "壮志难酬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3843,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1083",
+      "en": "Raging Winds",
+      "zh": "大漠风息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3844,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1084",
+      "en": "Victory of Tao",
+      "zh": "桃之夭夭",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3845,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1085",
+      "en": "Sword Storm",
+      "zh": "万剑朝宗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3846,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1086",
+      "en": "Pacified Serpent",
+      "zh": "深海巨兽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3847,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1087",
+      "en": "Drown Into Nightmare",
+      "zh": "噩梦新生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3848,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1088",
+      "en": "1 Life Clear",
+      "zh": "一命通关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3849,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1089|frame_name_1004",
+      "en": "Energy Chain",
+      "zh": "源力锁链",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3850,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1090|frame_name_1005",
+      "en": "Full Force",
+      "zh": "火力全开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3851,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1091|frame_name_1006",
+      "en": "Soaring Eagle",
+      "zh": "鹰击长空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3852,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1092|frame_name_1007|state_name_1477",
+      "en": "Thunderous Growl",
+      "zh": "虎啸雷吟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3853,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1093|frame_name_1008",
+      "en": "Sword Dance",
+      "zh": "剑舞芳华",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3854,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1094|frame_name_1009",
+      "en": "Blue Wave",
+      "zh": "碧波万顷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3855,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1001|emoticon_unlockdesc_1020|newunlock_desc_16078",
+      "en": "Die for the first time.",
+      "zh": "第一次倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3856,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1002",
+      "en": "Die 100 times.",
+      "zh": "累计倒地100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3857,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1003",
+      "en": "Killed by an Explosive/Corrosive Barrel.",
+      "zh": "因爆炸木桶/腐蚀爆桶的爆炸而倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3858,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1004",
+      "en": "Die when the BOSS has 10% HP or less remaining.",
+      "zh": "在首领还剩下10%以下的生命值时倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3859,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1005",
+      "en": "Die within 10 seconds after Revival.",
+      "zh": "复活后10秒内再次倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3860,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1006",
+      "en": "Be killed by a trap twice in a single game.",
+      "zh": "单局游戏中，被陷阱击败两次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3861,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1007",
+      "en": "Die from Burning.",
+      "zh": "处于燃烧异常时倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3862,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1008",
+      "en": "Die from Decay.",
+      "zh": "处于腐化异常时倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3863,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1009",
+      "en": "Die from Shock.",
+      "zh": "处于电击异常时倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3864,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1010",
+      "en": "Die with over 4,000 copper.",
+      "zh": "携带4000或以上的铜币时倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3865,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1011",
+      "en": "Buy 100 items from the Peddler.",
+      "zh": "累计在行脚商处购买100件商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3866,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1012|frame_desc_2014",
+      "en": "Buy everything at the Peddler.",
+      "zh": "买光行脚商的所有商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3867,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1013",
+      "en": "Spend over 2,000 copper to Reforge at the same Craftsman.",
+      "zh": "在一个工匠处花费超过2000铜币进行重铸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3868,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1014",
+      "en": "Unable to purchase any items at the Peddler in a BOSS Stage.",
+      "zh": "进入首领关卡时，所持铜币不足以购买行脚商的任何商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3869,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1015",
+      "en": "Purchase items from 3 Peddlers without spending copper in a single game.",
+      "zh": "单局游戏中，在3个行脚商处不消耗铜币来购买商品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3870,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1016|frame_desc_2007",
+      "en": "Defeat Lu Wu for the first time.",
+      "zh": "第一次击败陆吾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3871,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1017|frame_desc_2008",
+      "en": "Defeat Ichthyosaurus Offspring for the first time.",
+      "zh": "第一次击败鱼龙后裔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3872,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1018",
+      "en": "Defeat any boss within 10s.",
+      "zh": "10秒内击败任意首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3873,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1019",
+      "en": "Defeat any boss without taking any damage.",
+      "zh": "在没有受到伤害的情况下击败任意首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3874,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1020",
+      "en": "Equip 1 Occult Scroll.",
+      "zh": "携带1个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3875,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1021",
+      "en": "Equip 10 Occult Scrolls.",
+      "zh": "携带10个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3876,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1022",
+      "en": "Equip 15 Occult Scrolls.",
+      "zh": "携带15个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3877,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1023",
+      "en": "Equip 5 Legendary Occult Scrolls.",
+      "zh": "携带5个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3878,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1024",
+      "en": "Equip 10 Legendary Occult Scrolls.",
+      "zh": "携带10个传说秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3879,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1025",
+      "en": "Equip 2 weapons.",
+      "zh": "装备2把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3880,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1026",
+      "en": "Deal 100 consecutive Crit hits.",
+      "zh": "连续触发100次暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3881,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1027",
+      "en": "Kill 1,000 enemies at a distance of 30 meter or more.",
+      "zh": "累计击败1000个30米范围外的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3882,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1028",
+      "en": "Kill 1,000 enemies within a distance of 4 meters.",
+      "zh": "累计击败1000个4米范围内的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3883,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1029",
+      "en": "Upgrade Weapon once at the Craftsman.",
+      "zh": "在工匠处进行一次强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3884,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1030",
+      "en": "Reforge a weapon at the Craftsman.",
+      "zh": "在工匠处进行一次重铸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3885,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1031",
+      "en": "Have 5 Inscriptions on a Weapon.",
+      "zh": "获得一把拥有5条铭刻的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3886,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1032",
+      "en": "Fire 100,000 ammo.",
+      "zh": "累计消耗10万发弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3887,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1033",
+      "en": "Defeat 1,000 enemies with Secondary Skill.",
+      "zh": "累计使用次要技能击败1000个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3888,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1034",
+      "en": "With Ao Bai, have a single Dual-Wield last for over 60 seconds.",
+      "zh": "使用獒乌，单次精英双持的持续时间超过60秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3889,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1035",
+      "en": "With Crown Prince, use Energy Orb to freeze enemies for over 1,000 seconds in total.",
+      "zh": "使用太子，累计使用源力法球锁定敌人超过1000秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3890,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1036",
+      "en": "Break 3,000 Jars.",
+      "zh": "累计破坏3000个物品",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3891,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1037|emoticon_unlockdesc_1021|newunlock_desc_16079",
+      "en": "Discover a Hidden Stage for the first time.",
+      "zh": "第一次进入藏宝室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3892,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1038",
+      "en": "Upgrade the first Talent.",
+      "zh": "获得第一个天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3893,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1039",
+      "en": "Reach Level 100.",
+      "zh": "天赋等级达到100级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3894,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1040",
+      "en": "Be affected by Burning, Decay and Shock in a single game.",
+      "zh": "单局游戏中，受到过燃烧、腐化和电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3895,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1041",
+      "en": "Defeat 1,000 Burning enemies.",
+      "zh": "累计击败1000个处于燃烧异常的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3896,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1042",
+      "en": "Defeat 1,000 Decaying enemies.",
+      "zh": "累计击败1000个处于腐化异常的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3897,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1043",
+      "en": "Defeat 1,000 Shocked enemies.",
+      "zh": "累计击败1000个处于电击异常的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3898,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1044",
+      "en": "Inflict Manipulation Effect on enemies 50 times in a single game.",
+      "zh": "单局游戏中，对敌人造成50次傀儡异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3899,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1045",
+      "en": "Inflict Explosion Effect on enemies 50 times in a single game.",
+      "zh": "单局游戏中，对敌人造成50次爆炸异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3900,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1046",
+      "en": "Inflict Miasma Effect on enemies 50 times in a single game.",
+      "zh": "单局游戏中，对敌人造成50次瘴气异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3901,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1047",
+      "en": "Revive Teammates 100 times.",
+      "zh": "累计成功救助队友100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3902,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1048",
+      "en": "Revived after teammates pass a main stage.",
+      "zh": "队友完成主线关卡后，让自己从可以被救助的状态中复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3903,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1049",
+      "en": "Pass a stage with all teammates being knocked down.",
+      "zh": "队友皆无法战斗的情况下，自己独自完成任意关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3904,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1050",
+      "en": "Pass all stages with all teammates being knocked down 10 times or more in a single game.",
+      "zh": "通关时，队伍的总倒地数达到10次或以上",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3905,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1051|frame_desc_2009",
+      "en": "Kill Yoruhime-Maru for the first time.",
+      "zh": "第一次击败夜姬丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3906,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1052",
+      "en": "Be killed by an Exploding Lantern Spirit.",
+      "zh": "被自爆灯笼鬼击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3907,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1053",
+      "en": "Be hooked 5 times by White Shark in a battle.",
+      "zh": "单局游戏中，被白鲛的锁链击中5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3908,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1054",
+      "en": "Kill 30 Fiddler Crabs with Fire DMG in a battle.",
+      "zh": "单局游戏中，通过火焰伤害击败30只招潮蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3909,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1055",
+      "en": "Open all chests in the trap level without taking damage.",
+      "zh": "没有受到伤害的情况下，开启陷阱藏宝室的所有宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3910,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1056",
+      "en": "Open all chests in the jumping level.",
+      "zh": "开启跳跃藏宝室的所有宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3911,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1057",
+      "en": "Complete Elite difficulty for the first time.",
+      "zh": "第一次通关精英难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 3912,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1058",
+      "en": "Kill Corrupt Monk before the Exploding Lantern Spirits are summoned.",
+      "zh": "在虚妄僧还没有召唤出自爆灯笼鬼时将其击败",
+      "wrapFont": true
+    }
+  ]
+}

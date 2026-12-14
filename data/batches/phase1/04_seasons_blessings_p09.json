@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p09",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 11018,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51587_3",
+      "en": "Obtain 2 Lightning Blades per 4s or per 50%/4%/2% of Total Max HP. Deals (800+200*Ascension Level) Lightning DMG",
+      "zh": "每4秒或生命总上限50%/4%/2%；获得2个【雷刃】。造成（800+200*觉醒等级）点雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11019,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51587_4",
+      "en": "Obtain 2 Lightning Blades per 4s or per 30%/2%/1% of Total Max HP. Deals (1200+400*Ascension Level) Lightning DMG. Firing Lightning Blades launches 3 extra ones and applies imprison (CD 10s, -0.5s per Lightning Blade fired)",
+      "zh": "每4秒或生命总上限30%/2%/1%；获得2个【雷刃】。造成（1200+300*觉醒等级）点雷电伤害。发射【雷刃】时会额外发射3个并施加禁锢（冷却时间10秒，每发射1个【雷刃】减少0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11020,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51587_5",
+      "en": "Obtain 3 Lightning Blades per 3s or per 30%/2%/1% of Total Max HP. Deals (1800+600*Ascension Level) Lightning DMG. Firing Lightning Blades launches 6 extra ones and applies imprison (CD 10s, -0.5s per Lightning Blade fired)",
+      "zh": "每3秒或生命总上限30%/2%/1%；获得3个【雷刃】。造成（1800+400*觉醒等级）点雷电伤害。发射【雷刃】时会额外发射6个并施加禁锢（冷却时间10秒，每发射1个【雷刃】减少0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11021,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51588_1",
+      "en": "Cost 15 stacks to apply 1 stack of [Gale]. Each stack of [Gale] deals (100+1*Ascension Level) points of Corrosive Element Weapon DMG.",
+      "zh": "消耗15层状态添加1层【岚】，每1层【岚】造成（100+1*觉醒等级）点腐蚀元素的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11022,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51588_2",
+      "en": "Cost 15 stacks to apply 1 stack of [Gale]. Each stack of [Gale] deals (150+2*Ascension Level) points of Corrosive Element Weapon DMG.",
+      "zh": "消耗15层状态添加1层【岚】，每1层【岚】造成（150+2*觉醒等级）点腐蚀元素的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11023,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51588_3",
+      "en": "Cost 15 stacks to apply 1 stack of [Gale]. Each stack of [Gale] deals (200+4*Ascension Level) points of Corrosive Element Weapon DMG.",
+      "zh": "消耗15层状态添加1层【岚】，每1层【岚】造成（200+4*觉醒等级）点腐蚀元素的武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11024,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51588_4",
+      "en": "Cost 10 stacks to apply 1 stack of [Gale]. Each stack of [Gale] deals (250+6*Ascension Level) points of Corrosive Element Weapon DMG. After [Gale] deals damage 15 times in total, generate [Shadow Gale] and increase the duration of all [Shadow Gale] by 5s.",
+      "zh": "消耗10层状态添加1层【岚】，每1层【岚】造成（250+6*觉醒等级）点腐蚀元素的武器伤害。【岚】累计造成15次伤害后生成【幽岚】并使所有【幽岚】持续时间增加5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11025,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51588_5",
+      "en": "Cost 10 stacks to apply 1 stack of [Gale]. Each stack of [Gale] deals (300+10*Ascension Level) points of Corrosive Element Weapon DMG. After [Gale] deals damage 12 times in total, generate [Shadow Gale] and increase the duration of all [Shadow Gale] by 5s.",
+      "zh": "消耗10层状态添加1层【岚】，每1层【岚】造成（300+10*觉醒等级）点腐蚀元素的武器伤害。【岚】累计造成12次伤害后生成【幽岚】并使所有【幽岚】持续时间增加5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11026,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51589_1",
+      "en": "20% chance to apply 1 additional stack",
+      "zh": "有20%几率额外附加1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11027,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51589_2",
+      "en": "30% chance to apply 1 additional stack",
+      "zh": "有30%几率额外附加1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11028,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51589_3",
+      "en": "40% chance to apply 1 additional stack. If enemy's [Gale] stacks are not less than 5, applying [Gale] additionally inflicts 1 Elemental Effect (0.2s CD), and +40% [Gale] base DMG per Elemental Effect on the enemy.",
+      "zh": "有40%几率额外附加1层。若敌人的【岚】不小于5层，则附加【岚】时额外施加1种元素异常（冷却时间0.2秒），且敌人每拥有1种元素异常，【岚】的基础伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11029,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51589_4",
+      "en": "50% chance to apply 1 additional stack. If enemy's [Gale] stacks are not less than 5, applying [Gale] additionally inflicts 1 Elemental Effect (0.2s CD), and +80% [Gale] base DMG per Elemental Effect on the enemy.",
+      "zh": "有50%几率额外附加1层。若敌人的【岚】不小于5层，则附加【岚】时额外施加1种元素异常（冷却时间0.2秒），且敌人每拥有1种元素异常，【岚】的基础伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11030,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51590_1",
+      "en": "10% chance to be Enhanced: size increases and Final DMG +100%",
+      "zh": "有10%的几率得到强化：体积变大且最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11031,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51590_2",
+      "en": "20% chance to be Enhanced: size increases and Final DMG +150%",
+      "zh": "有20%的几率得到强化：体积变大且最终伤害提高150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11032,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51590_3",
+      "en": "30% chance to be Enhanced: size increases and Final DMG +200%. After applying Shock Effect, Enhance chance +15% for 3s",
+      "zh": "有30%的几率得到强化：体积变大且最终伤害提高200%。施加电击异常后强化几率增加15%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11033,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51590_4",
+      "en": "40% chance to be Enhanced: size increases and Final DMG +250%. After applying Shock Effect, Enhance chance +20% for 3s",
+      "zh": "有40%的几率得到强化：体积变大且最终伤害提高250%。施加电击异常后强化几率增加20%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11034,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51592_1",
+      "en": "+60% [Lightning Blade] base DMG",
+      "zh": "【雷刃】的基础伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11035,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51592_2",
+      "en": "+120% [Lightning Blade] base DMG, +1s imprison duration",
+      "zh": "【雷刃】的基础伤害增加120%，禁锢时间延长1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11036,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51593_1",
+      "en": "Final DMG +10%, chance +10%",
+      "zh": "最终伤害提高10%，几率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11037,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51593_2",
+      "en": "Final DMG +20%, chance +20%",
+      "zh": "最终伤害提高20%，几率增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11038,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51593_3",
+      "en": "Final DMG +30%, chance +30%. Stores 50% of the overflow DMG dealt by the [Meteor] itself. When overflow DMG exceeds 500, Cost all overflow DMG and drop 1 [Small Meteor], dealing an equal amount of True DMG (maximum 1 drop per second).",
+      "zh": "最终伤害提高30%，几率增加30%。储存【流星】本体造成的溢出伤害的50%，溢出伤害大于500时，消耗全部溢出伤害并落下1颗【小流星】，造成等量的真实伤害（每1秒最多落下1颗）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11039,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51593_4",
+      "en": "Final DMG +40%, chance +40%. Stores 100% of the overflow DMG dealt by the [Meteor] itself. When overflow DMG exceeds 500, Cost all overflow DMG and drop 1 [Small Meteor], dealing an equal amount of True DMG (maximum 1 drop per second).",
+      "zh": "最终伤害提高40%，几率增加40%。储存【流星】本体造成的溢出伤害的100%，溢出伤害大于500时，消耗全部溢出伤害并落下1颗【小流星】，造成等量的真实伤害（每1秒最多落下1颗）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11040,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51594_1",
+      "en": "For every 4 effective points activated, [Meteor] fall interval -0.1s (max -0.5s)",
+      "zh": "每激活4点有效点数，【流星】落下的时间间隔减少0.1秒（最高减少0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11041,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51594_3",
+      "en": "For every 4 effective points activated, [Meteor] fall interval -0.3s, and for each fully activated [Meteor]-related Rune Stone, additional -0.3s (max -2s)",
+      "zh": "每激活4点有效点数，【流星】落下的时间间隔减少0.3秒，且每有1个【流星】相关的符石完全激活，额外减少0.3秒（最高减少2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11042,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51594_4",
+      "en": "Per 4 active points, [Meteor] falling interval -0.4s. For each fully activated [Meteor]-related Rune Stone, -0.5s extra (max -3s)",
+      "zh": "每激活4点有效点数，【流星】落下的时间间隔减少0.4秒，且每有1个【流星】相关的符石完全激活，额外减少0.5秒（最高减少3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11043,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51596_1",
+      "en": "+80% [Meteor] base DMG",
+      "zh": "【流星】的基础伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11044,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51596_2",
+      "en": "+140% [Meteor] base DMG. +1s [Fire Ring] duration, +1m range",
+      "zh": "【流星】的基础伤害增加140%。【火圈】持续时间+1秒，范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11045,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51596_3",
+      "en": "+200% [Meteor] base DMG. +2s [Fire Ring] duration, +2m range",
+      "zh": "【流星】的基础伤害增加200%。【火圈】持续时间+2秒，范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11046,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51597_1",
+      "en": "Obtain +1",
+      "zh": "额外获得1个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11047,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51597_2",
+      "en": "Obtain +2",
+      "zh": "额外获得2个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11048,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51597_3",
+      "en": "Obtain +2. Immediately fires and fires +2 extra when [Lightning Blade] quantity reaches max",
+      "zh": "额外获得2个。【雷刃】数量达到上限时立即发射并额外发射2个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11049,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51597_4",
+      "en": "Obtain +3. Immediately fires and fires +4 extra when [Lightning Blade] quantity reaches max",
+      "zh": "额外获得3个。【雷刃】数量达到上限时立即发射并额外发射4个",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11050,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51598_1",
+      "en": "+80% [Gale] base DMG",
+      "zh": "【岚】的基础伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11051,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51598_2",
+      "en": "+120% [Gale] base DMG, -0.2s trigger interval. +5m/s [Shadow Gale] Movement Speed, +1m coverage",
+      "zh": "【岚】的基础伤害增加120%，触发间隔降低0.2秒。【幽岚】每秒移动速度+5米，覆盖范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11052,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51598_3",
+      "en": "+160% [Gale] base DMG, -0.3s trigger interval. +10m/s [Shadow Gale] Movement Speed, +2m coverage",
+      "zh": "【岚】的基础伤害增加160%，触发间隔降低0.3秒。【幽岚】每秒移动速度+10米，覆盖范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11053,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51599_1",
+      "en": "Max stacks +1",
+      "zh": "上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11054,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51599_2",
+      "en": "Max stacks +2",
+      "zh": "上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11055,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51599_3",
+      "en": "Max stacks +3. When an enemy with at least 3 stacks of [Gale] is defeated, remaining [Gale] stacks spread to 1 enemy within 20m. If the spread causes its [Gale] stacks to reach max, for each stack exceeding the max, deal 100% [Gale] DMG immediately (CD 0.5s)",
+      "zh": "上限+3。【岚】不低于3层的敌人被击败时，剩余的【岚】层数将传播给20米范围内的1名敌人，若传播令其【岚】层数达到上限，则每溢出1层【岚】，立即造成1次100%的【岚】伤害（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11056,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51599_4",
+      "en": "Max stacks +4. When an enemy with at least 3 stacks of [Gale] is defeated, remaining [Gale] stacks spread to 1 enemy within 20m. If the spread causes its [Gale] stacks to reach max, for each stack exceeding the max, deal 300% [Gale] DMG immediately (CD 0.5s)",
+      "zh": "上限+4。【岚】不低于3层的敌人被击败时，剩余的【岚】层数将传播给20米范围内的1名敌人，若传播令其【岚】层数达到上限，则每溢出1层【岚】，立即造成1次300%的【岚】伤害（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11057,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51605_1",
+      "en": "Restores 1% reserve ammo",
+      "zh": "回复1%子弹备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11058,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51605_2",
+      "en": "Restores 2% reserve ammo",
+      "zh": "回复2%子弹备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11059,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51605_3",
+      "en": "Restores 3% reserve ammo, and 1% Magazine ammo",
+      "zh": "回复3%子弹备弹，和1%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11060,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51605_4",
+      "en": "Restores 4% reserve ammo, and 2% Magazine ammo",
+      "zh": "回复4%子弹备弹，和2%的弹夹弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11061,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51607_3",
+      "en": "Fire DMG +120%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
+      "zh": "火焰伤害增加120%。使无属性主要技能和次要技能的伤害类型转化为火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11062,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51608_3|state_desc_39668_2|state_desc_39721_3",
+      "en": "+120% Lightning DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Lightning DMG",
+      "zh": "雷电伤害增加120%。使无属性主要技能和次要技能的伤害类型转化为雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11063,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51609_3|state_desc_39669_2|state_desc_39722_3",
+      "en": "+120% Corrosion DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Corrosion DMG",
+      "zh": "腐蚀伤害增加120%。使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11064,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51612_1",
+      "en": "Extra True DMG equals 3% of Secondary Skill DMG",
+      "zh": "额外造成次要技能伤害3%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11065,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51612_2",
+      "en": "Extra True DMG equals 5% of Secondary Skill DMG",
+      "zh": "额外造成次要技能伤害5%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11066,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51612_3",
+      "en": "Extra True DMG equals 8% of Secondary Skill DMG. Also, if stacks are no less than 7, Lotus continuously pulls nearby enemies",
+      "zh": "额外造成次要技能伤害8%的真实伤害，同时若状态不少于7层，莲花还会持续牵引周围的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11067,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51612_4",
+      "en": "Extra True DMG equals 10% of Secondary Skill DMG. Also, if stacks are no less than 5, Lotus continuously pulls nearby enemies",
+      "zh": "额外造成次要技能伤害10%的真实伤害，同时若状态不少于5层，莲花还会持续牵引周围的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11068,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51613_1",
+      "en": "+1 bloom count",
+      "zh": "莲花额外绽放次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11069,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51613_2",
+      "en": "+2 bloom count",
+      "zh": "莲花额外绽放次数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11070,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51613_3",
+      "en": "Bloom count +3. Lotus bloom range +0.5m, trigger interval reduced by 0.1s",
+      "zh": "莲花额外绽放次数+3。莲花绽放范围+0.5米，触发间隔减少0.1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11071,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51615_1",
+      "en": "+80% base DMG",
+      "zh": "基础伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11072,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51615_3",
+      "en": "+180% base DMG. If Lotus bloom deals no DMG, deals the same DMG to 1 enemy within 10m, and continues blooming until reaching max bloom count or no enemies in range",
+      "zh": "基础伤害增加180%，若莲花绽放时未造成伤害，会对10米范围内的1名敌人造成相同伤害，并持续绽放直到次数上限或范围内没有敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11073,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51615_4",
+      "en": "+260% base DMG. If Lotus bloom deals no DMG, deals the same DMG to 1 enemy within 20m, and continues blooming until reaching max bloom count or no enemies in range",
+      "zh": "基础伤害增加260%，若莲花绽放时未造成伤害，会对20米范围内的1名敌人造成相同伤害，并持续绽放直到次数上限或范围内没有敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11074,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51616_1",
+      "en": "+1% Movement Speed, up to 10%. Efficiency increased by 40%",
+      "zh": "移动速度增加1%，最多10%。效率提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11075,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51616_2",
+      "en": "+2% Movement Speed, up to 20%. Efficiency increased by 40%",
+      "zh": "移动速度增加2%，最多20%。效率提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11076,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51616_4",
+      "en": "+6% Movement Speed, up to 60%. Efficiency increased by 60%",
+      "zh": "移动速度增加6%，最多60%。效率提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11077,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51617_1|seasonpassive_desc_4007_51662_1",
+      "en": "+20% Movement Speed. Shield/Armor max +1",
+      "zh": "移动速度增加20%。护盾/护甲上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11078,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51617_2|seasonpassive_desc_4007_51662_2",
+      "en": "+20% Movement Speed. Shield/Armor max +2",
+      "zh": "移动速度增加20%。护盾/护甲上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11079,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51617_3|seasonpassive_desc_4007_51662_3",
+      "en": "+40% Movement Speed. Shield/Armor max +3",
+      "zh": "移动速度增加40%。护盾/护甲上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11080,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51617_4|seasonpassive_desc_4007_51662_4",
+      "en": "+40% Movement Speed. Shield/Armor max +4",
+      "zh": "移动速度增加40%。护盾/护甲上限+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11081,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51618_1",
+      "en": "-2% DMG Resistance. Max HP +30%",
+      "zh": "降低2%伤害抗性。生命上限增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11082,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51618_2",
+      "en": "-2% DMG Resistance. Max HP +60%",
+      "zh": "降低2%伤害抗性。生命上限增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11083,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51618_3",
+      "en": "-2% DMG Resistance. Max HP +90%, plus an additional 1% for every -1% DMG Resistance",
+      "zh": "降低2%伤害抗性。生命上限增加90%，每有-1%伤害抗性，额外增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11084,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51624_1",
+      "en": "Primary weapon temporary Level max +3.",
+      "zh": "主武器临时等级最多+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11085,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51624_2",
+      "en": "Primary weapon temporary Level max +6.",
+      "zh": "主武器临时等级最多+6",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11086,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51624_3",
+      "en": "Primary weapon temporary Level max +9. For every fully activated [Rune Stone], primary weapon temporary Level +1 additionally.",
+      "zh": "主武器临时等级最多+9。每有1个【符石】完全激活，主武器临时等级额外+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11087,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51624_4",
+      "en": "Primary weapon temporary Level max +12. For every fully activated [Rune Stone], primary weapon temporary Level +2 additionally.",
+      "zh": "主武器临时等级最多+12。每有1个【符石】完全激活，主武器临时等级额外+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11088,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51624_5",
+      "en": "Primary weapon temporary Level max +18. For every fully activated [Rune Stone], primary weapon temporary Level +3 additionally.",
+      "zh": "主武器临时等级最多+18。每有1个【符石】完全激活，主武器临时等级额外+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11089,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51625_1",
+      "en": "+30% Weapon DMG",
+      "zh": "武器伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11090,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51625_2",
+      "en": "+60% Weapon DMG",
+      "zh": "武器伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11091,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51625_3",
+      "en": "+90% Weapon DMG. For each point activated on all [Rune Stone], +1.5% Weapon DMG (max 45%)",
+      "zh": "武器伤害增加90%。所有【符石】每激活1点有效点数，武器伤害增加1.5%（最高45%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11092,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51626_2",
+      "en": "Lucky Shot Chance +40%.",
+      "zh": "幸运一击几率增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11093,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51626_3",
+      "en": "Lucky Shot Chance +60%.. For every 1 point activated on all [Rune Stones], +1% Lucky Shot Chance (max 30%)",
+      "zh": "幸运一击几率增加60%。所有【符石】每激活1点有效点数，幸运一击几率增加1%（最高30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11094,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51627_2",
+      "en": "+1.2x CritX",
+      "zh": "暴击倍率+1.2x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11095,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51627_3",
+      "en": "+1.8x CritX. For every 5 points activated on all [Rune Stones], +0.1x CritX (max 0.6x)",
+      "zh": "暴击倍率+1.8x。所有【符石】每激活5点有效点数，暴击倍率+0.1x（最多0.6x）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11096,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51628_1",
+      "en": "Obtain 1 point of Weapon Skill resources every 2s",
+      "zh": "每2秒获得1点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11097,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51628_2",
+      "en": "Obtain 1 point of Weapon Skill resources every 1.5s",
+      "zh": "每1.5秒获得1点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11098,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51628_3",
+      "en": "Obtain 1 point of Weapon Skill resources every 1s. For every 1 point activated on all [Rune Stones], 1% chance to Obtain an additional point when gaining Weapon Skill resources (max 30%)",
+      "zh": "每1秒获得1点武器技能资源，所有【符石】每激活1点有效点数，获得武器技能资源时有1%几率额外获得1点（最高30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11099,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51629_1",
+      "en": "+5% Elemental Effect Chance",
+      "zh": "元素异常几率增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11100,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51629_2",
+      "en": "+10% Elemental Effect Chance",
+      "zh": "元素异常几率增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11101,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51629_3",
+      "en": "+15% Elemental Effect Chance. Per 3 active points on all [Rune Stones], +1% Elemental Effect Chance (max 10%)",
+      "zh": "元素异常几率增加15%。所有【符石】每激活3点有效点数，元素异常几率增加1%（最高10%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11102,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51630_1",
+      "en": "Gain 1 stack every 0.6s (up to 5 stacks)",
+      "zh": "每0.6秒获得1层状态（最多5层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11103,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51630_2",
+      "en": "Gain 1 stack every 0.3s (up to 10 stacks)",
+      "zh": "每0.3秒获得1层状态（最多10层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11104,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51630_3",
+      "en": "Gain 2 stack every 0.3s (up to 15 stacks). After cumulatively consuming 60 stacks, +30% final DMG for next shot.",
+      "zh": "每0.3秒获得2层状态（最多15层）。累计消耗60层状态后，下1次射击的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11105,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51630_4",
+      "en": "Gain 3 stack every 0.3s (up to 30 stacks). After cumulatively consuming 60 stacks, +60% final DMG for next shot.",
+      "zh": "每0.3秒获得3层状态（最多30层）。累计消耗60层状态后，下1次射击的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11106,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51631_3",
+      "en": "+15% Weapon DMG. After cumulatively Costing 80 points of Weapon Skill resources, weapon final DMG increased by 20% for 4s",
+      "zh": "武器伤害增加15%。累计消耗80点武器技能资源后，武器造成的最终伤害提高20%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11107,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51631_4",
+      "en": "+20% Weapon DMG. After cumulatively Costing 80 points of Weapon Skill resources, weapon final DMG increased by 50% for 4s",
+      "zh": "武器伤害增加20%。累计消耗80点武器技能资源后，武器造成的最终伤害提高50%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11108,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51632_1",
+      "en": "+1% RoF",
+      "zh": "射击速度增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11109,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51632_2",
+      "en": "+2% RoF",
+      "zh": "射击速度增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11110,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51632_3",
+      "en": "+3% RoF. At max stacks, each shot has a 4% chance to fire an additional projectile that auto-tracks enemy weak points",
+      "zh": "射击速度增加3%。满层状态时，每次射击有4%几率额外发射1条自动追踪敌人弱点的弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11111,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51632_4",
+      "en": "+4% RoF. At max stacks, each shot has a 10% chance to fire an additional projectile that auto-tracks enemy weak points",
+      "zh": "射击速度增加4%。满层状态时，每次射击有10%几率额外发射1条自动追踪敌人弱点的弹道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11112,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51633_1",
+      "en": "-10% Reload Time. +40% Weapon DMG",
+      "zh": "换弹时间减少10%。武器伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11113,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51633_2",
+      "en": "-20% Reload Time. +80% Weapon DMG",
+      "zh": "换弹时间减少20%。武器伤害增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11114,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51633_3",
+      "en": "-30% Reload Time. +120% Weapon DMG, +6% RoF for 3s",
+      "zh": "换弹时间减少30%。武器伤害增加120%，射击速度增加6%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11115,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51633_4",
+      "en": "-40% Reload Time. +160% Weapon DMG, +15% RoF for 3s",
+      "zh": "换弹时间减少40%。武器伤害增加160%，射击速度增加15%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11116,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51634_1",
+      "en": "+0.5% Weapon DMG (up to 80%)",
+      "zh": "武器伤害增加0.5%（最高80%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11117,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51634_2",
+      "en": "+1% Weapon DMG (up to 160%)",
+      "zh": "武器伤害增加1%（最高160%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11118,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51634_3",
+      "en": "+1.5% Weapon DMG (up to 240%)",
+      "zh": "武器伤害增加1.5%（最高240%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11119,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51634_4",
+      "en": "+2% Weapon DMG (up to 320%)",
+      "zh": "武器伤害增加2%（最高320%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11120,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51635_1",
+      "en": "+30% Elemental Damage",
+      "zh": "元素伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11121,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51635_2",
+      "en": "+60% Elemental Damage",
+      "zh": "元素伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11122,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51635_3",
+      "en": "+90% Elemental Damage. Per 1 active point on all [Rune Stones], +1.5% Elemental Damage (max 45%)",
+      "zh": "元素伤害增加90%。所有【符石】每激活1点有效点数，元素伤害增加1.5%（最高45%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11134,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2051|state_name_33948|state_name_39723",
+      "en": "Meteor - Double Meteor",
+      "zh": "流星-双响流星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11135,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2052",
+      "en": "Meteor - Meteor Shower",
+      "zh": "流星-陨星如雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11136,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2055",
+      "en": "Lightning Blade - Thunder Crescendo",
+      "zh": "雷刃-惊雷叠奏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11137,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2084|state_name_39692",
+      "en": "Weapon - CritX",
+      "zh": "武器-暴击倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11138,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2085|state_name_39730",
+      "en": "Weapon - Quick Charge",
+      "zh": "武器-快速充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11139,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2091|state_name_39713",
+      "en": "Weapon - Mana Magazine",
+      "zh": "武器-盈能弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11140,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2094|state_name_39694",
+      "en": "Primary Skill - Mobile Charge",
+      "zh": "主要技能-机动充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11141,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2095|state_name_39698",
+      "en": "Primary Skill - Mana Surge",
+      "zh": "主要技能-魔力激涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11142,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2096",
+      "en": "Primary Skill - Gale Chain",
+      "zh": "主要技能-疾风连环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11143,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2098|state_name_39702",
+      "en": "Primary Skill - Melee Mage",
+      "zh": "主要技能-近战法师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11144,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2099|state_name_39704",
+      "en": "Primary Skill - Cooldown Acceleration",
+      "zh": "主要技能-加速冷却",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11145,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2102|state_name_39700",
+      "en": "Primary Skill - Inner Force to Spirit",
+      "zh": "主要技能-内力化灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11146,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2103|state_name_39695",
+      "en": "Primary Skill - Mana Charge",
+      "zh": "主要技能-魔法充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11147,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2104|state_name_39696",
+      "en": "Primary Skill - Domain Expansion",
+      "zh": "主要技能-领域展开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11148,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2105|state_name_39712",
+      "en": "Secondary Skill - Spirit Boost",
+      "zh": "次要技能-灵力增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11149,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2106|state_name_39715|state_name_39716",
+      "en": "Secondary Skill - Spirit Surge",
+      "zh": "次要技能-灵力激荡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11150,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2107|state_name_39666",
+      "en": "Secondary Skill - Spirit Burning",
+      "zh": "次要技能-灵力燃烧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11151,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2109|state_name_39709",
+      "en": "Secondary Skill - Spiritual Echo",
+      "zh": "次要技能-灵力回响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11152,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2110",
+      "en": "Secondary Skill - Spirit Restore",
+      "zh": "次要技能-回灵天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11153,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2111",
+      "en": "Secondary Skill - Multiple Cast",
+      "zh": "次要技能-多重施法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11154,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2115|state_name_39714",
+      "en": "Secondary Skill - Spirit Tide",
+      "zh": "次要技能-灵力潮涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11155,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2116",
+      "en": "Secondary Skill - DMG",
+      "zh": "次要技能-基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11156,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51636_1",
+      "en": "Final DMG +5% (up to 15%)",
+      "zh": "主要技能伤害提高5%（最高15%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11157,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51636_2",
+      "en": "Final DMG +5% (up to 30%)",
+      "zh": "主要技能伤害提高5%（最高30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11158,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51636_3",
+      "en": "Final DMG +5% (up to 45%). For each fully activated [Rune Stone], Primary Skill has a 2% chance to deal 1 additional instance of DMG when dealing damage",
+      "zh": "主要技能伤害提高5%（最高45%）。每有一个【符石】完全激活，主要技能造成伤害时有2%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11159,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51636_4",
+      "en": "+5% Final DMG (max 60%). For each fully activated [Rune Stone], Primary Skill has a 5% chance to deal 1 extra instance of DMG when dealing damage",
+      "zh": "主要技能伤害提高5%（最高60%）。每有一个【符石】完全激活，主要技能造成伤害时有5%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11160,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51636_5",
+      "en": "+5% Final DMG (max 75%). For each fully activated [Rune Stone], Primary Skill has a 10% chance to deal 1 extra instance of DMG when dealing damage",
+      "zh": "主要技能伤害提高5%（最高75%）。每有一个【符石】完全激活，主要技能造成伤害时有10%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11161,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51637_1",
+      "en": "+3% to next Primary Skill final DMG per 5m moved (up to 9%)",
+      "zh": "每移动5米，下1次主要技能伤害提高3%（最高9%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11162,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51637_2",
+      "en": "+6% to next Primary Skill final DMG per 5m moved (up to 18%)",
+      "zh": "每移动5米，下1次主要技能伤害提高6%（最高18%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11163,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51637_3",
+      "en": "+9% to next Primary Skill final DMG per 5m moved or per 1 Dash used (up to 27%)",
+      "zh": "每移动5米或使用1次冲刺，下1次主要技能伤害提高9%（最高27%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11164,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51637_4",
+      "en": "+9% to next Primary Skill final DMG per 5m moved or per 1 Dash used (up to 45%)",
+      "zh": "每移动5米或使用1次冲刺，下1次主要技能伤害提高9%（最高45%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11165,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51638_1",
+      "en": "Primary Skill final DMG +1%",
+      "zh": "主要技能伤害提高1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11166,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51638_2",
+      "en": "Primary Skill final DMG +2%",
+      "zh": "主要技能伤害提高2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11167,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51638_3",
+      "en": "Primary Skill final DMG +3%. Recover 1 stack after defeating an enemy (CD 3s)",
+      "zh": "主要技能伤害提高3%。击败敌人后回复1层状态（冷却时间3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11168,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51638_4",
+      "en": "Primary Skill final DMG +4%. Recover 1 stack after defeating an enemy (CD 3s)",
+      "zh": "主要技能伤害提高4%。击败敌人后回复1层状态（冷却时间3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11169,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51639_1",
+      "en": "-3% Primary Skill CD",
+      "zh": "减少3%的主要技能冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11170,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51639_2",
+      "en": "-6% Primary Skill CD",
+      "zh": "减少6%的主要技能冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11171,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51639_3",
+      "en": "-9% Primary Skill CD. 1% chance per Primary Skill hit to Obtain 1 temporary Primary Skill use (capacity up to 1)",
+      "zh": "减少9%的主要技能冷却时间。主要技能每造成1次伤害，有1%几率获得1次主要技能临时使用次数（最多储存1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11172,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51639_4",
+      "en": "-12% Primary Skill CD. 2% chance per Primary Skill hit to Obtain 1 temporary Primary Skill use (capacity up to 1)",
+      "zh": "减少12%的主要技能冷却时间。主要技能每造成1次伤害，有2%几率获得1次主要技能临时使用次数（最多储存1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11173,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51640_1",
+      "en": "15% chance to deal 1 extra hit of 30% DMG",
+      "zh": "有15%几率额外造成1次30%伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11174,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51640_2",
+      "en": "30% chance to deal 1 extra hit of 30% DMG",
+      "zh": "有30%几率额外造成1次30%伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11175,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51640_3",
+      "en": "40% chance to deal 1 extra hit of 30% DMG, 8% chance to deal 2 extra hits of 40% DMG",
+      "zh": "有40%几率额外造成1次30%伤害，有8%几率造成2次40%伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11176,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51640_4",
+      "en": "50% chance to deal 1 extra hit of 40% DMG, 15% chance to deal 2 extra hits of 40% DMG",
+      "zh": "有50%几率额外造成1次40%伤害，有15%几率造成2次40%伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11177,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51641_3",
+      "en": "+120% Skill DMG, +15% Movement Speed",
+      "zh": "技能伤害增加120%，移动速度增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11178,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51641_4",
+      "en": "+160% Skill DMG, +30% Movement Speed",
+      "zh": "技能伤害增加160%，移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11179,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51642_1",
+      "en": "-5% Primary Skill CD",
+      "zh": "主要技能冷却时间减少5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11180,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51642_2",
+      "en": "-10% Primary Skill CD",
+      "zh": "主要技能冷却时间减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11181,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51642_3",
+      "en": "-15% Primary Skill CD. Per 1 active points on all [Rune Stones], -0.5% extra (max 7.5%)",
+      "zh": "主要技能冷却时间减少15%，所有【符石】每激活1点有效点数，额外减少0.5%（最高7.5%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11182,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51643_3",
+      "en": "Enemy takes 6% increased Primary Skill DMG per Primary Skill hit (up to 5 stacks). +0.1% to this bonus per 1 active point on all [Rune Stones] (up to 3%)",
+      "zh": "敌人每受到1次主要技能伤害，受到的主要技能伤害增加6%（最多5层），所有【符石】每激活1点有效点数，则该加成额外增加0.1%（最高3%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11183,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51645_1",
+      "en": "When Cost Hero Skill resources, per 1 point Cost, +1% Skill DMG for 5s, up to 60 stacks (Compatible Heroes: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，每消耗1点，技能伤害增加1%，持续5秒，最多60层（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11184,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51645_3",
+      "en": "When Hero Skill resources are consumed, for every 1 point consumed, Skill DMG increases by 2.5%. For every 3 active points across all [Rune Stone], this bonus increases by an additional 0.1% (max 1%). Lasts 5s, up to 120 stacks. (Adaptable Heroes: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，每消耗1点，技能伤害增加2.5%，所有【符石】每激活3点有效点数，则该加成额外增加0.1%（最高1%），持续5秒，最多120层（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11185,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51646_1",
+      "en": "Every 0.5 seconds, gain 1 stack. For each stack, the next primary skill damage increases by 1% (up to 10 stacks).",
+      "zh": "每0.5秒获得1层状态。每有1层状态，下1次主要技能伤害提高1%（最多10层)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11186,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51646_2",
+      "en": "Every 0.5 seconds, gain 1 stack. For each stack, the next primary skill damage increases by 2% (up to 10 stacks).",
+      "zh": "每0.5秒获得1层状态。每有1层状态，下1次主要技能伤害提高2%（最多10层)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11187,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51646_3",
+      "en": "Every 0.5 seconds, gain 1 stack. For each stack, the next primary skill damage increases by 3% (up to 10 stacks). For every 2 effective points activated on all [Runes], this bonus increases by an additional 0.1% (maximum 1.5%).",
+      "zh": "每0.5秒获得1层状态。每有1层状态，下1次主要技能伤害提高3%（最多10层)，所有【符石】每激活2点有效点数，则该加成额外提高0.1%（最高1.5%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11188,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51647_1",
+      "en": "During Primary Skill duration, for each second elapsed, +5% skill DMG (max 50%)",
+      "zh": "主要技能持续期间，每持续1秒，技能伤害增加5%（最高50%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11189,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51647_2",
+      "en": "During Primary Skill duration, for each second elapsed, +10% skill DMG (max 100%)",
+      "zh": "主要技能持续期间，每持续1秒，技能伤害增加10%（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11190,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51647_3",
+      "en": "During Primary Skill duration, for each second elapsed, +15% skill DMG (max 150%). For each 8 point activated on all [Rune Stone], +15% extra to the bonus cap (max 75%)",
+      "zh": "主要技能持续期间，每持续1秒，技能伤害增加15%（最高150%），所有【符石】每激活8点有效点数，加成上限额外增加15%（最高75%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11191,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51648_1",
+      "en": "+5% Secondary Skill Final DMG (up to 15%)",
+      "zh": "次要技能伤害提高5%（最高15%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11192,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51648_2",
+      "en": "+5% Secondary Skill Final DMG (up to 30%)",
+      "zh": "次要技能伤害提高5%（最高30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11193,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51648_3",
+      "en": "Secondary skill damage increases by 5% (maximum 45%). For each fully activated [Rune], secondary skill damage increases by an additional 2%.",
+      "zh": "次要技能伤害提高5%（最高45%）。每有1个【符石】完全激活，次要技能伤害额外提高2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11194,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51648_4",
+      "en": "Secondary skill damage increases by 5% (maximum 60%). For each fully activated [Rune], secondary skill damage increases by an additional 5%.",
+      "zh": "次要技能伤害提高5%（最高60%）。每有1个【符石】完全激活，次要技能伤害额外提高5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11195,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51648_5",
+      "en": "Secondary skill damage increases by 5% (maximum 75%). For each fully activated [Rune], secondary skill damage increases by an additional 10%.",
+      "zh": "次要技能伤害提高5%（最高75%）。每有1个【符石】完全激活，次要技能伤害额外提高10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11196,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51649_2",
+      "en": "+4% Skill DMG (up to 60%)",
+      "zh": "技能伤害增加4%（最高60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11197,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51649_3",
+      "en": "+6% Skill DMG (up to 90%). After dealing Secondary Skill DMG 15 times, next Secondary Skill +40% Final DMG",
+      "zh": "技能伤害增加6%（最高90%）。累计造成15次次要技能伤害后，下1次次要技能伤害提高40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11198,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51649_4",
+      "en": "+8% Skill DMG (up to 120%). After dealing Secondary Skill DMG 10 times, next Secondary Skill +60% Final DMG",
+      "zh": "技能伤害增加8%（最高120%）。累计造成10次次要技能伤害后，下1次次要技能伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11199,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51650_3",
+      "en": "+15% Skill DMG. 10% chance to refund Cost uses when Cost Secondary Skill uses",
+      "zh": "技能伤害增加15%。消耗次要技能使用次数时有10%几率返还消耗次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11200,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51650_4",
+      "en": "+20% Skill DMG. 25% chance to refund Cost uses when Cost Secondary Skill uses",
+      "zh": "技能伤害增加20%。消耗次要技能使用次数时有25%几率返还消耗次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11201,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51651_1",
+      "en": "Every 1.5s. After 4 stacks",
+      "zh": "每1.5秒。累计4层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11202,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51651_2",
+      "en": "Every 1.5s. After 3 stacks",
+      "zh": "每1.5秒。累计3层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11203,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51651_3",
+      "en": "Every 1s. Accumulate 3 stacks. If no enemy is in front, stacks are not Auto consumed and can be stored up to 5 times.",
+      "zh": "每1秒。累计3层，若前方不存在敌人，则状态层数不会自动消耗且最多可储存5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11204,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51651_4",
+      "en": "Every 0.5s. Accumulate 3 stacks. If no enemy is in front, stacks are not Auto consumed and can be stored up to 10 times.",
+      "zh": "每0.5秒。累计3层，若前方不存在敌人，则状态层数不会自动消耗且最多可储存10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11205,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51652_2",
+      "en": "Gain 2 stacks",
+      "zh": "获得2层状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11206,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51652_3",
+      "en": "Gain 3 stacks. For each stack, Secondary Skill DMG increases by 0.3%.",
+      "zh": "获得3层状态。每有1层状态，次要技能造成的伤害提高0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11207,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51652_4",
+      "en": "Gain 4 stacks. For each stack, Secondary Skill DMG increases by 0.6%.",
+      "zh": "获得4层状态。每有1层状态，次要技能造成的伤害提高0.6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11208,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51653_2",
+      "en": "Every 9s",
+      "zh": "每9秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11209,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51653_3",
+      "en": "Every 6s, restoration doubled when Secondary Skill uses are below 30%",
+      "zh": "每6秒，次要技能使用次数小于30%时回复翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11210,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51653_4",
+      "en": "Every 3s, restoration doubled when Secondary Skill uses are below 50%",
+      "zh": "每3秒，次要技能使用次数小于50%时回复翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11211,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51656_1",
+      "en": "+1 Secondary Skill capacity",
+      "zh": "次要技能储存上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11212,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51656_2",
+      "en": "+2 Secondary Skill capacity",
+      "zh": "次要技能储存上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11213,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51656_3",
+      "en": "+3 Secondary Skill capacity, +1 per 10 active [Rune Stone] (up to +2)",
+      "zh": "次要技能储存上限+3，所有【符石】每激活10点有效点数，储存上限额外+1（最高+2）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11214,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51657_1",
+      "en": "+10% Secondary Skill range and target count",
+      "zh": "次要技能范围和目标数量增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11215,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51657_3",
+      "en": "+30% Secondary Skill range and target count, +0.5% per 1 active [Rune Stone] (up to 15%)",
+      "zh": "次要技能范围和目标数量增加30%，所有【符石】每激活1点有效点数，范围和目标数量额外增加0.5%（最高15%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11216,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51658_1",
+      "en": "Actively using a Secondary Skill costs 2 extra uses and increases skill DMG by 45% (lasts 5s)",
+      "zh": "主动施放次要技能时额外消耗2次使用次数，并使技能伤害增加45%（持续5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11217,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51658_2",
+      "en": "Actively using a Secondary Skill costs 2 extra uses and increases skill DMG by 90% (lasts 5s)",
+      "zh": "主动施放次要技能时额外消耗2次使用次数，并使技能伤害增加90%（持续5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11218,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51658_3",
+      "en": "Cost 2 additional Secondary Skill uses when actively casting, +135% Skill DMG for 5s. +5% Skill DMG per 1 active [Rune Stone] (up to 75%)",
+      "zh": "主动施放次要技能时额外消耗2次使用次数，并使技能伤害增加135%（持续5秒）。所有【符石】每激活1点有效点数，技能伤害额外增加5%（最高75%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11219,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51659_1",
+      "en": "+5% Secondary Skill base DMG",
+      "zh": "次要技能基础伤害增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11220,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51659_2",
+      "en": "+10% Secondary Skill base DMG",
+      "zh": "次要技能基础伤害增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11221,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51659_3",
+      "en": "+15% Secondary Skill base DMG. +2 Secondary Skill base DMG per 1 active point on all [Rune Stones] (up to 60).",
+      "zh": "次要技能基础伤害增加15%。所有【符石】每激活1点有效点数，次要技能基础伤害+2（最多60）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11222,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51660_1",
+      "en": "When Secondary Skill uses are below 30%, consumes 200 Copper to replenish 20% of max Secondary Skill uses (CD 8s)",
+      "zh": "次要技能使用次数小于30%时，将消耗200铜币补充次要技能使用次数上限的20%（冷却时间8秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11223,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51660_2",
+      "en": "When Secondary Skill uses are below 30%, consumes 300 Copper to replenish 30% of max Secondary Skill uses (CD 6s)",
+      "zh": "次要技能使用次数小于30%时，将消耗300铜币补充次要技能使用次数上限的30%（冷却时间6秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11224,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51660_3",
+      "en": "When Secondary Skill uses are below 30%, consumes 400 Copper to replenish 40% of max Secondary Skill uses (CD 4s)",
+      "zh": "次要技能使用次数小于30%时，将消耗400铜币补充次要技能使用次数上限的40%（冷却时间4秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11227,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51650_1",
+      "en": "+5% Skill DMG",
+      "zh": "技能伤害增加5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11230,
+      "section": "NormalText",
+      "rawKey": "suit_desc_15075",
+      "en": "Each Iron Wing attack hit reduces [Charging Crush] CD by 1s",
+      "zh": "铁翼每次攻击命中，减少【聚能冲击】的1秒冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11231,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2086|state_name_39689",
+      "en": "Element - Elemental Effect",
+      "zh": "元素-元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11232,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2108|state_name_39708",
+      "en": "Secondary Skill - Celestial Broken",
+      "zh": "次要技能-破空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11233,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51644_1",
+      "en": "When consuming Hero Skills resources, 6%-10% chance to refund 35% of the resources consumed this time. Max chance when single consumption exceeds 90 points (Suitable Heroes: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有6%-10%的几率返还35%当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11234,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51644_2",
+      "en": "When consuming Hero Skills resources, 12%-20% chance to refund 35% of the resources consumed this time. Max chance when single consumption exceeds 90 points (Suitable Heroes: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有12%-20%的几率返还35%当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11235,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51644_3",
+      "en": "When consuming Hero Skills resources, 25%-50% chance to refund 35% of the resources consumed this time. Max chance when single consumption exceeds 90 points. For each active point on all [Rune Stone], chance additionally increases by 1%, up to 25% (Suitable Heroes: Li, Momo, Cang Jue)",
+      "zh": "消耗英雄技能资源时，有25%-50%的几率返还35%当次消耗的资源，单次消耗超过90点时返还几率最大，所有【符石】每激活1点有效点数，几率额外增加1%，最高25%（适配英雄：璃、墨咻、苍玦）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11236,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51649_1",
+      "en": "+2% Skill DMG (up to 30%)",
+      "zh": "技能伤害增加2%（最高30%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11237,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51652_1",
+      "en": "Gain 1 stack",
+      "zh": "获得1层状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11238,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51653_1",
+      "en": "Every 12s",
+      "zh": "每12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11239,
+      "section": "NormalText",
+      "rawKey": "seasonpassive_desc_4007_51594_2",
+      "en": "For every 4 effective points activated, [Meteor] fall interval -0.2s (max -1s)",
+      "zh": "每激活4点有效点数，【流星】落下的时间间隔减少0.2秒（最高减少1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11242,
+      "section": "NormalText",
+      "rawKey": "s7module_name_2090|state_name_39691",
+      "en": "Weapon - Charged Magazine",
+      "zh": "武器-充能弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11243,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2081_1",
+      "en": "+30% Weapon DMG. For every 2 active points across all [Rune Stone], primary weapon temporary Level +1.",
+      "zh": "武器伤害增加30%。所有【符石】每激活2点有效点数，主武器临时等级+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11244,
+      "section": "NormalText",
+      "rawKey": "s7module_intro_2089_1",
+      "en": "Gain 1 stack for every 1s of continuous firing (up to 5 stacks). While firing, each stack increases RoF and has a 5% chance to consume 1 extra ammo. Lose 1 stack per second after stopping firing.",
+      "zh": "每持续射击1秒获得1层状态（最多5层）。射击时，每1层增加一定射击速度，并有5%几率额外消耗1发弹药。停止射击后，每1秒损失1层状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11257,
+      "section": "NormalText",
+      "rawKey": "seasontalent_desc_1067",
+      "en": "Unlock Sigil Arts and Cloud Scripts related to [Freeze]",
+      "zh": "解锁【冻结】相关的符术、云箓",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11258,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1011",
+      "en": "Cumulatively Obtain 10 Runic Energy",
+      "zh": "累计获得10个符能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11259,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1012",
+      "en": "In a single game, Use the one-click Select Function 1 time",
+      "zh": "单局游戏中，使用1次自动装配功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11260,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1015",
+      "en": "In a single In-game session, fully activate 1 Rune Stone requiring 10 energy points",
+      "zh": "单局游戏中，完全激活1个所需能量点数为10点的符石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11261,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1016",
+      "en": "Cumulatively Obtain 3 Runic Energy with point value >=10",
+      "zh": "累计获得3个点数大于等于10的符能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11262,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1017",
+      "en": "In a single In-game session, activate 30 effective energy points",
+      "zh": "单局游戏中，激活30点有效能量点数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11263,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1019",
+      "en": "In a single game, Select 1 Rune Stone that used 3 General Runic Energy",
+      "zh": "单局游戏中，装配1个使用了3个通用符能的符石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11264,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1020",
+      "en": "Accumulatively Obtain 15 General Runic Energy",
+      "zh": "累计获得15个通用符能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11265,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1024",
+      "en": "In one game, carry 2 seasonal exclusive spiritual blessings",
+      "zh": "单局游戏中，携带2个赛季灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 11266,
+      "section": "NormalText",
+      "rawKey": "seasontask_desc_4007_1026",
+      "en": "Cumulatively move 20000 meters",
+      "zh": "累计移动20000米",
+      "wrapFont": true
+    }
+  ]
+}

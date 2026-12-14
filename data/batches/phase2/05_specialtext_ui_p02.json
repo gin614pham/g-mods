@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p02",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 14071,
+      "section": "SpecialText",
+      "rawKey": "specialtext_220",
+      "en": "Use Smoke Grenade",
+      "zh": "使用烟雾手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14072,
+      "section": "SpecialText",
+      "rawKey": "specialtext_221",
+      "en": "Exit",
+      "zh": "退出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14073,
+      "section": "SpecialText",
+      "rawKey": "specialtext_222",
+      "en": "Use Energy Orb",
+      "zh": "使用源力球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14074,
+      "section": "SpecialText",
+      "rawKey": "specialtext_223",
+      "en": "Get to the Portal",
+      "zh": "靠近传送门",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14075,
+      "section": "SpecialText",
+      "rawKey": "specialtext_224",
+      "en": "Use copper to revive",
+      "zh": "铜币复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14076,
+      "section": "SpecialText",
+      "rawKey": "specialtext_225",
+      "en": "Lv.1：",
+      "zh": "等级1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14077,
+      "section": "SpecialText",
+      "rawKey": "specialtext_226",
+      "en": "Lv.2：",
+      "zh": "等级2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14078,
+      "section": "SpecialText",
+      "rawKey": "specialtext_227",
+      "en": "Lv.3：",
+      "zh": "等级3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14079,
+      "section": "SpecialText",
+      "rawKey": "specialtext_228",
+      "en": "Lv.4：",
+      "zh": "等级4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14080,
+      "section": "SpecialText",
+      "rawKey": "specialtext_229",
+      "en": "Lv.5：",
+      "zh": "等级5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14081,
+      "section": "SpecialText",
+      "rawKey": "specialtext_230",
+      "en": "Weapon I",
+      "zh": "武器Ⅰ",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14082,
+      "section": "SpecialText",
+      "rawKey": "specialtext_231",
+      "en": "Weapon II",
+      "zh": "武器Ⅱ",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14083,
+      "section": "SpecialText",
+      "rawKey": "specialtext_232",
+      "en": "Initial Weapon",
+      "zh": "初始武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14084,
+      "section": "SpecialText",
+      "rawKey": "specialtext_233",
+      "en": "An ordinary-looking pistol, but loaded with unlimited ammo.",
+      "zh": "平淡无奇的小手枪，但是有用不完的子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14085,
+      "section": "SpecialText",
+      "rawKey": "specialtext_234",
+      "en": "In Use",
+      "zh": "使用中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14086,
+      "section": "SpecialText",
+      "rawKey": "specialtext_235",
+      "en": "Press any key to skip",
+      "zh": "点击任意键跳过",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14087,
+      "section": "SpecialText",
+      "rawKey": "specialtext_236",
+      "en": "Elite Mode Unlocked!",
+      "zh": "精英难度开放！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14088,
+      "section": "SpecialText",
+      "rawKey": "specialtext_237",
+      "en": "Obtained less than 10 Soul Essence. Unable to learn Talent.",
+      "zh": "获得精魄数量小于10，无法学习天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14089,
+      "section": "SpecialText",
+      "rawKey": "specialtext_238",
+      "en": "Obtained copper",
+      "zh": "获得总铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14090,
+      "section": "SpecialText",
+      "rawKey": "specialtext_239",
+      "en": "Remaining：",
+      "zh": "剩余：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14091,
+      "section": "SpecialText",
+      "rawKey": "specialtext_240",
+      "en": "Cross the canyon and head to the Inn for meeting!",
+      "zh": "穿过峡谷，前往客栈接洽！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14092,
+      "section": "SpecialText",
+      "rawKey": "specialtext_241",
+      "en": "Use the Portal to get to the Inn",
+      "zh": "使用传送门前往客栈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14093,
+      "section": "SpecialText",
+      "rawKey": "specialtext_242",
+      "en": "ID:",
+      "zh": "编号:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14094,
+      "section": "SpecialText",
+      "rawKey": "specialtext_243",
+      "en": "Challenge Event",
+      "zh": "<cspace=0.2em>挑战事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14095,
+      "section": "SpecialText",
+      "rawKey": "specialtext_244",
+      "en": "Challenge Success",
+      "zh": "<cspace=0.2em>挑战成功",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14096,
+      "section": "SpecialText",
+      "rawKey": "specialtext_245",
+      "en": "Challenge Failed",
+      "zh": "<cspace=0.2em>挑战失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14097,
+      "section": "SpecialText",
+      "rawKey": "specialtext_246",
+      "en": "Email",
+      "zh": "联系邮箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14098,
+      "section": "SpecialText",
+      "rawKey": "specialtext_247",
+      "en": "Please enter your Email Address",
+      "zh": "请输入你的联系邮箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14099,
+      "section": "SpecialText",
+      "rawKey": "specialtext_248",
+      "en": "Game feedback",
+      "zh": "游戏体验反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14100,
+      "section": "SpecialText",
+      "rawKey": "specialtext_249",
+      "en": "Abnormal current location",
+      "zh": "所处地点异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14101,
+      "section": "SpecialText",
+      "rawKey": "specialtext_250",
+      "en": "Unable to interact with target",
+      "zh": "无法交互目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14102,
+      "section": "SpecialText",
+      "rawKey": "specialtext_251",
+      "en": "No Monsters appear",
+      "zh": "不刷怪了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14103,
+      "section": "SpecialText",
+      "rawKey": "specialtext_252",
+      "en": "Abnormal monster behavior",
+      "zh": "怪物行为异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14104,
+      "section": "SpecialText",
+      "rawKey": "specialtext_253",
+      "en": "Unable to fire",
+      "zh": "武器无法开火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14105,
+      "section": "SpecialText",
+      "rawKey": "specialtext_254",
+      "en": "Game crashes",
+      "zh": "游戏卡顿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14106,
+      "section": "SpecialText",
+      "rawKey": "specialtext_255",
+      "en": "Others",
+      "zh": "其他",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14107,
+      "section": "SpecialText",
+      "rawKey": "specialtext_256",
+      "en": "Enter next stage",
+      "zh": "即将进入下一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14108,
+      "section": "SpecialText",
+      "rawKey": "specialtext_257",
+      "en": "Select Save Data",
+      "zh": "选择存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14109,
+      "section": "SpecialText",
+      "rawKey": "specialtext_258",
+      "en": "Do you want to exit?",
+      "zh": "正在退出游戏，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14110,
+      "section": "SpecialText",
+      "rawKey": "specialtext_259",
+      "en": "Level Rewards",
+      "zh": "等级奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14111,
+      "section": "SpecialText",
+      "rawKey": "specialtext_260",
+      "en": "Battle",
+      "zh": "战斗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14112,
+      "section": "SpecialText",
+      "rawKey": "specialtext_261",
+      "en": "Survival",
+      "zh": "生存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14113,
+      "section": "SpecialText",
+      "rawKey": "specialtext_262",
+      "en": "Expedition",
+      "zh": "探索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14114,
+      "section": "SpecialText",
+      "rawKey": "specialtext_263",
+      "en": "Select Battlefield",
+      "zh": "选择战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14115,
+      "section": "SpecialText",
+      "rawKey": "specialtext_264",
+      "en": "Start",
+      "zh": "开始试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14116,
+      "section": "SpecialText",
+      "rawKey": "specialtext_265",
+      "en": "Click to continue",
+      "zh": "继续查看",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14117,
+      "section": "SpecialText",
+      "rawKey": "specialtext_266",
+      "en": "Enhanced Monster",
+      "zh": "强化怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14118,
+      "section": "SpecialText",
+      "rawKey": "specialtext_267",
+      "en": "Leave Team",
+      "zh": "离开队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14119,
+      "section": "SpecialText",
+      "rawKey": "specialtext_268",
+      "en": "Observing",
+      "zh": "观看中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14120,
+      "section": "SpecialText",
+      "rawKey": "specialtext_269",
+      "en": "Complete",
+      "zh": "完成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14121,
+      "section": "SpecialText",
+      "rawKey": "specialtext_270",
+      "en": "Progression",
+      "zh": "进度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14122,
+      "section": "SpecialText",
+      "rawKey": "specialtext_271",
+      "en": "Remaining Revives:",
+      "zh": "复活剩余次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14123,
+      "section": "SpecialText",
+      "rawKey": "specialtext_272",
+      "en": "<color=#00C6FF>Lightning DMG</color> is more effective against Shields.",
+      "zh": "<color=#00C6FF>雷电伤害</color>对护盾更有效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14124,
+      "section": "SpecialText",
+      "rawKey": "specialtext_273",
+      "en": "End the Tutorial",
+      "zh": "结束教程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14125,
+      "section": "SpecialText",
+      "rawKey": "specialtext_274",
+      "en": "In Elite Mode, monsters are stronger, but the rewards will also be greater. The world of unknown promises awaits you!",
+      "zh": "精英挑战中，怪物将会变得更加强大，同时奖励也会更加丰富，还有更多未知等着你去探索！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14126,
+      "section": "SpecialText",
+      "rawKey": "specialtext_275",
+      "en": "Elite Mode",
+      "zh": "精英难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14127,
+      "section": "SpecialText",
+      "rawKey": "specialtext_276",
+      "en": "Select Difficulty",
+      "zh": "选择难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14128,
+      "section": "SpecialText",
+      "rawKey": "specialtext_277",
+      "en": "Deploy",
+      "zh": "出战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14129,
+      "section": "SpecialText",
+      "rawKey": "specialtext_278",
+      "en": "Need to learn Previous Talent",
+      "zh": "需学习上级天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14130,
+      "section": "SpecialText",
+      "rawKey": "specialtext_279",
+      "en": "Controller",
+      "zh": "控制器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14131,
+      "section": "SpecialText",
+      "rawKey": "specialtext_280",
+      "en": "Controller Configuration",
+      "zh": "按键配置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14132,
+      "section": "SpecialText",
+      "rawKey": "specialtext_281",
+      "en": "Locked Only",
+      "zh": "只看未解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14133,
+      "section": "SpecialText",
+      "rawKey": "specialtext_282",
+      "en": "Total damage",
+      "zh": "累计总伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14134,
+      "section": "SpecialText",
+      "rawKey": "specialtext_283",
+      "en": "CD",
+      "zh": "冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14135,
+      "section": "SpecialText",
+      "rawKey": "specialtext_284",
+      "en": "Push to talk",
+      "zh": "按键发言",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14136,
+      "section": "SpecialText",
+      "rawKey": "specialtext_285",
+      "en": "Open mic",
+      "zh": "自由发言",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14137,
+      "section": "SpecialText",
+      "rawKey": "specialtext_286",
+      "en": "Battle Experience",
+      "zh": "战斗经历",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14138,
+      "section": "SpecialText",
+      "rawKey": "specialtext_287",
+      "en": "Monsters Killed",
+      "zh": "击杀怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14139,
+      "section": "SpecialText",
+      "rawKey": "specialtext_288",
+      "en": "Bosses Killed",
+      "zh": "击杀首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14140,
+      "section": "SpecialText",
+      "rawKey": "specialtext_289",
+      "en": "Highest DMG Dealt",
+      "zh": "最高单次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14141,
+      "section": "SpecialText",
+      "rawKey": "specialtext_290",
+      "en": "Unlock Requirement",
+      "zh": "解锁条件：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14142,
+      "section": "SpecialText",
+      "rawKey": "specialtext_291",
+      "en": "Unlock Progress",
+      "zh": "解锁进程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14143,
+      "section": "SpecialText",
+      "rawKey": "specialtext_292",
+      "en": "Hero Stats",
+      "zh": "英雄属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14144,
+      "section": "SpecialText",
+      "rawKey": "specialtext_293",
+      "en": "CD：",
+      "zh": "冷却时间：",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14145,
+      "section": "SpecialText",
+      "rawKey": "specialtext_294",
+      "en": "Capacity：",
+      "zh": "携带上限：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14146,
+      "section": "SpecialText",
+      "rawKey": "specialtext_295",
+      "en": "You can learn talent to gain more power by gaining soul essences through battle!",
+      "zh": "通过战斗获取精魄即可学习天赋，获得更强的力量！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14147,
+      "section": "SpecialText",
+      "rawKey": "specialtext_296",
+      "en": "Automatically unlock after level up",
+      "zh": "完成升级后自动解锁：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14148,
+      "section": "SpecialText",
+      "rawKey": "specialtext_297",
+      "en": "Synchronized with Display refresh rate",
+      "zh": "已与显示器刷新率同步",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14149,
+      "section": "SpecialText",
+      "rawKey": "specialtext_298",
+      "en": "Reforge Successfully",
+      "zh": "重铸成功",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14150,
+      "section": "SpecialText",
+      "rawKey": "specialtext_299",
+      "en": "Enhance Successfully",
+      "zh": "强化成功",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14151,
+      "section": "SpecialText",
+      "rawKey": "specialtext_300",
+      "en": "Enhance Weapon DMG",
+      "zh": "强化武器攻击力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14152,
+      "section": "SpecialText",
+      "rawKey": "specialtext_301",
+      "en": "Enhance",
+      "zh": "强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14153,
+      "section": "SpecialText",
+      "rawKey": "specialtext_302",
+      "en": "Reforge",
+      "zh": "重铸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14154,
+      "section": "SpecialText",
+      "rawKey": "specialtext_303",
+      "en": "Reforge Gemini Inscriptions",
+      "zh": "重铸双子铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14155,
+      "section": "SpecialText",
+      "rawKey": "specialtext_304",
+      "en": "Remaining Enhancements：",
+      "zh": "剩余可强化次数：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14156,
+      "section": "SpecialText",
+      "rawKey": "specialtext_305",
+      "en": "The Gemini Inscriptions have been reforged",
+      "zh": "双子铭刻已重铸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14157,
+      "section": "SpecialText",
+      "rawKey": "specialtext_306",
+      "en": "Occult Scroll Obtained",
+      "zh": "秘卷获取量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14158,
+      "section": "SpecialText",
+      "rawKey": "specialtext_307",
+      "en": "Elites killed",
+      "zh": "击杀精英",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14159,
+      "section": "SpecialText",
+      "rawKey": "specialtext_308",
+      "en": "More",
+      "zh": "更多",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14160,
+      "section": "SpecialText",
+      "rawKey": "specialtext_309",
+      "en": "Switch hero",
+      "zh": "切换英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14161,
+      "section": "SpecialText",
+      "rawKey": "specialtext_310",
+      "en": "Matching",
+      "zh": "匹配中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14162,
+      "section": "SpecialText",
+      "rawKey": "specialtext_311",
+      "en": "Unlocked Weapons",
+      "zh": "武器解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14163,
+      "section": "SpecialText",
+      "rawKey": "specialtext_312",
+      "en": "Unlocked Occult Scrolls",
+      "zh": "秘卷解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14164,
+      "section": "SpecialText",
+      "rawKey": "specialtext_313",
+      "en": "Adventure Notes",
+      "zh": "冒险手记",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14165,
+      "section": "SpecialText",
+      "rawKey": "specialtext_314",
+      "en": "Game Played",
+      "zh": "游戏时长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14166,
+      "section": "SpecialText",
+      "rawKey": "specialtext_315",
+      "en": "Recent Plays",
+      "zh": "最近游玩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14167,
+      "section": "SpecialText",
+      "rawKey": "specialtext_316",
+      "en": "Explored",
+      "zh": "已探索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14168,
+      "section": "SpecialText",
+      "rawKey": "specialtext_317",
+      "en": "Season Store",
+      "zh": "赛季商店",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14169,
+      "section": "SpecialText",
+      "rawKey": "specialtext_318",
+      "en": "Left",
+      "zh": "离队",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14170,
+      "section": "SpecialText",
+      "rawKey": "specialtext_319",
+      "en": "Talent is an important growth mechanism for heroes, Consuming soul essences can permanently strengthen your abilities",
+      "zh": "天赋是英雄的重要成长机制，消耗精魄可以永久强化你的能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14171,
+      "section": "SpecialText",
+      "rawKey": "specialtext_320",
+      "en": "Killing enemies can absorb <color=#FFCA00>Soul Essences</color>\\nRefining soul essences upgrades talents and strengthens heroes' attributes",
+      "zh": "击败敌人可以获取<color=#FFCA00>精魄</color>\\n炼化精魄可以升级天赋并强化英雄们的属性。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14172,
+      "section": "SpecialText",
+      "rawKey": "specialtext_321",
+      "en": "Talent Introduction",
+      "zh": "天赋说明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14173,
+      "section": "SpecialText",
+      "rawKey": "specialtext_322",
+      "en": "The selected attributes will be displayed in the right panel",
+      "zh": "选中的属性会显示到右侧面板中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14174,
+      "section": "SpecialText",
+      "rawKey": "specialtext_323",
+      "en": "Upgrade Talent",
+      "zh": "提升天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14175,
+      "section": "SpecialText",
+      "rawKey": "specialtext_324",
+      "en": "Soul Essence can not be brought back to the inn, Please consume them as much as possible",
+      "zh": "精魄不能被带回客栈，请尽量消耗完",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14176,
+      "section": "SpecialText",
+      "rawKey": "specialtext_325",
+      "en": "Refining",
+      "zh": "炼化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14177,
+      "section": "SpecialText",
+      "rawKey": "specialtext_326",
+      "en": "As highly skilled craftsmen, they can enhance weapons or reforge weapons' gemini inscriptions",
+      "zh": "作为拥有高超技艺的工匠，他们可以强化所持武器的威力或为武器更换双子铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14178,
+      "section": "SpecialText",
+      "rawKey": "specialtext_327",
+      "en": "That Jade Pendant is able to connect to your vitality, helping you to refine and enhance your <color=#FFCA00>Soul Essence</color>.",
+      "zh": "那玉佩能勾连气脉，助你炼化<color=#FFCA00>精魄</color>，兼具凝神守魄的作用。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14179,
+      "section": "SpecialText",
+      "rawKey": "specialtext_328",
+      "en": "Confirm",
+      "zh": "<color=#BCA56C>确认</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14180,
+      "section": "SpecialText",
+      "rawKey": "specialtext_329",
+      "en": "Click to manage save data",
+      "zh": "点击切换存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14181,
+      "section": "SpecialText",
+      "rawKey": "specialtext_330",
+      "en": "New!",
+      "zh": "新解锁！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14182,
+      "section": "SpecialText",
+      "rawKey": "specialtext_331",
+      "en": "Skip the Tutorial",
+      "zh": "跳过教程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14183,
+      "section": "SpecialText",
+      "rawKey": "specialtext_332",
+      "en": "Check",
+      "zh": "查看觉醒详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14184,
+      "section": "SpecialText",
+      "rawKey": "specialtext_333",
+      "en": "Waiting to be ready",
+      "zh": "等待就绪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14185,
+      "section": "SpecialText",
+      "rawKey": "specialtext_334",
+      "en": "Early Acess Announcement",
+      "zh": "抢先体验公告",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14186,
+      "section": "SpecialText",
+      "rawKey": "specialtext_335",
+      "en": "Network fluctuations, system reconnecting...",
+      "zh": "网络波动，系统重连中...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14187,
+      "section": "SpecialText",
+      "rawKey": "specialtext_336",
+      "en": "Ascensions determine the direction of growth of this adventure. Level 3 Ascensions have powerful additonal effects.  Reasonably matching Ascensions, Occult Scrolls and weapons can help you go further.",
+      "zh": "觉醒决定了本次冒险的成长方向，达到3级的觉醒会激发强大的额外效果。合理的搭配觉醒、秘卷及武器能帮你走的更远。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14188,
+      "section": "SpecialText",
+      "rawKey": "specialtext_337",
+      "en": "These are the Talents you can choose.",
+      "zh": "这些是可供强化的天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14189,
+      "section": "SpecialText",
+      "rawKey": "specialtext_338",
+      "en": "Each weapon has its own attribute, and the <color=#5ADF89>inscription</color> on the weapon also brings more diverse enhancement to the weapon.",
+      "zh": "不同的武器具有各自的特点\\n而武器上携带的<color=#5ADF89>铭刻</color>为武器带了更加多样的强化效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14190,
+      "section": "SpecialText",
+      "rawKey": "specialtext_339",
+      "en": "Different weapon consumes different ammo.",
+      "zh": "不同的武器会消耗不同的弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14191,
+      "section": "SpecialText",
+      "rawKey": "specialtext_340",
+      "en": "Select",
+      "zh": "选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14192,
+      "section": "SpecialText",
+      "rawKey": "specialtext_341",
+      "en": "Hand Over",
+      "zh": "交出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14193,
+      "section": "SpecialText",
+      "rawKey": "specialtext_342",
+      "en": "Artifice Lift Switch",
+      "zh": "机关梯开关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14194,
+      "section": "SpecialText",
+      "rawKey": "specialtext_343",
+      "en": "Artillery",
+      "zh": "炮台",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14195,
+      "section": "SpecialText",
+      "rawKey": "specialtext_344",
+      "en": "Target",
+      "zh": "护送目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14196,
+      "section": "SpecialText",
+      "rawKey": "specialtext_345",
+      "en": "Primary Skill",
+      "zh": "主要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14197,
+      "section": "SpecialText",
+      "rawKey": "specialtext_346",
+      "en": "Secondary Skill",
+      "zh": "次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14198,
+      "section": "SpecialText",
+      "rawKey": "specialtext_347",
+      "en": "Weapon Skill",
+      "zh": "武器技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14199,
+      "section": "SpecialText",
+      "rawKey": "specialtext_348",
+      "en": "Interact/Reload",
+      "zh": "交互/再装填",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14200,
+      "section": "SpecialText",
+      "rawKey": "specialtext_349",
+      "en": "Open/Close backpack",
+      "zh": "打开/关闭背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14201,
+      "section": "SpecialText",
+      "rawKey": "specialtext_350",
+      "en": "Interrupt Charging/Dual-Wielding",
+      "zh": "打断蓄力/精英双持",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14202,
+      "section": "SpecialText",
+      "rawKey": "specialtext_351",
+      "en": "Switch Fire Mode",
+      "zh": "切换射击模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14203,
+      "section": "SpecialText",
+      "rawKey": "specialtext_352",
+      "en": "Jump",
+      "zh": "跳跃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14204,
+      "section": "SpecialText",
+      "rawKey": "specialtext_353",
+      "en": "Switch between Weapon I & II",
+      "zh": "切换主/副武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14205,
+      "section": "SpecialText",
+      "rawKey": "specialtext_354",
+      "en": "Reset",
+      "zh": "重新设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14206,
+      "section": "SpecialText",
+      "rawKey": "specialtext_355",
+      "en": "Press a new button to rebind",
+      "zh": "按下新按键以重新绑定",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14207,
+      "section": "SpecialText",
+      "rawKey": "specialtext_356",
+      "en": "Weapon and Inscription",
+      "zh": "武器及铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14208,
+      "section": "SpecialText",
+      "rawKey": "specialtext_357",
+      "en": "Season Selection",
+      "zh": "赛季回溯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14209,
+      "section": "SpecialText",
+      "rawKey": "specialtext_358",
+      "en": "Ammo",
+      "zh": "弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14210,
+      "section": "SpecialText",
+      "rawKey": "specialtext_359",
+      "en": "Nothing appears in your Logbook",
+      "zh": "你的图鉴空空如也",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14211,
+      "section": "SpecialText",
+      "rawKey": "specialtext_360",
+      "en": "Open/Close Menu",
+      "zh": "打开/关闭战斗菜单",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14212,
+      "section": "SpecialText",
+      "rawKey": "specialtext_361",
+      "en": "Use the Artillery to break the barrier!",
+      "zh": "使用炮台破坏屏障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14213,
+      "section": "SpecialText",
+      "rawKey": "specialtext_362",
+      "en": "An abnormal data appears, please try to team up again!",
+      "zh": "数据异常，请重新组队！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14214,
+      "section": "SpecialText",
+      "rawKey": "specialtext_363",
+      "en": "Display/hide the cursor",
+      "zh": "唤出/隐藏光标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14215,
+      "section": "SpecialText",
+      "rawKey": "specialtext_364",
+      "en": "Exit the voice chat",
+      "zh": "退出小队语音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14216,
+      "section": "SpecialText",
+      "rawKey": "specialtext_365",
+      "en": "Join the voice chat",
+      "zh": "加入小队语音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14217,
+      "section": "SpecialText",
+      "rawKey": "specialtext_366",
+      "en": "Disconnected",
+      "zh": "你已断开连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14218,
+      "section": "SpecialText",
+      "rawKey": "specialtext_367",
+      "en": "Successfully join the voice chat",
+      "zh": "你已加入小队语音",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14219,
+      "section": "SpecialText",
+      "rawKey": "specialtext_368",
+      "en": "No locked Occult Scroll left",
+      "zh": "已无未解锁秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14220,
+      "section": "SpecialText",
+      "rawKey": "specialtext_369",
+      "en": "Insufficient ammo",
+      "zh": "弹药不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14221,
+      "section": "SpecialText",
+      "rawKey": "specialtext_370",
+      "en": "Reloading",
+      "zh": "换弹中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14222,
+      "section": "SpecialText",
+      "rawKey": "specialtext_371",
+      "en": "Aiding",
+      "zh": "正在救助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14223,
+      "section": "SpecialText",
+      "rawKey": "specialtext_372",
+      "en": "Triple Comeback",
+      "zh": "三重轮回",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14224,
+      "section": "SpecialText",
+      "rawKey": "specialtext_373",
+      "en": "Aim Assist",
+      "zh": "瞄准辅助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14225,
+      "section": "SpecialText",
+      "rawKey": "specialtext_374",
+      "en": "Revive this player\\n<size=16><color=red>（each player can only be revived once at the same peddler）",
+      "zh": "复活该队友\\n<size=16><color=red>（每个玩家在同一位行脚商处只能被复活一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14226,
+      "section": "SpecialText",
+      "rawKey": "specialtext_375",
+      "en": "After defeating the boss, you will be revived in next scene.",
+      "zh": "击败本关Boss后你将在下一幕复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14227,
+      "section": "SpecialText",
+      "rawKey": "specialtext_376",
+      "en": "Teammates can revive you at a <color=yellow>Peddler</color>.",
+      "zh": "队友可以在<color=yellow>行脚商</color>处复活你",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14228,
+      "section": "SpecialText",
+      "rawKey": "specialtext_377",
+      "en": "Never Give Up！",
+      "zh": "不要放弃！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14229,
+      "section": "SpecialText",
+      "rawKey": "specialtext_378",
+      "en": "Estimated:",
+      "zh": "预计时间:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14230,
+      "section": "SpecialText",
+      "rawKey": "specialtext_379",
+      "en": "Matching will help you find a room of your region. If there are few rooms in your region, you may expect longer matching time.",
+      "zh": "匹配将按照你所在的地区为你寻找房间。若所在地区房间数量稀少，可能会导致匹配时间较长。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14231,
+      "section": "SpecialText",
+      "rawKey": "specialtext_380",
+      "en": "Default",
+      "zh": "默认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14232,
+      "section": "SpecialText",
+      "rawKey": "specialtext_381",
+      "en": "Inverted",
+      "zh": "反转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14233,
+      "section": "SpecialText",
+      "rawKey": "specialtext_382",
+      "en": "Some operations miss a hotkey",
+      "zh": "部分操作未绑定键位",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14234,
+      "section": "SpecialText",
+      "rawKey": "specialtext_383",
+      "en": "Gunfire Reborn currently uses P2P networking, and the game will be linked between the host and other players. Ping represents the connectivity between the host and other players.\\n<size=18><color=#17a002>（We are trying our best to optimize the online matching experience！）</color></size>",
+      "zh": "《枪火重生》目前使用的是p2p联机模式，游戏连接建立在主机玩家和其他玩家之间，而Ping值代表着玩家与主机之间的连接情况。\\n<size=18><color=#17a002>（我们正在努力优化多人模式的联机体验！）</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14235,
+      "section": "SpecialText",
+      "rawKey": "specialtext_384",
+      "en": "Host",
+      "zh": "队长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14236,
+      "section": "SpecialText",
+      "rawKey": "specialtext_385",
+      "en": "Not Ready",
+      "zh": "未准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14237,
+      "section": "SpecialText",
+      "rawKey": "specialtext_386",
+      "en": "Challenge Event<color=#D68B09>（Hard）",
+      "zh": "<cspace=0.1em>挑战事件<color=#D68B09>（困难）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14238,
+      "section": "SpecialText",
+      "rawKey": "specialtext_387",
+      "en": "Challenge succeed! The Treasure Chest has been opened!",
+      "zh": "挑战成功，宝箱开启了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14239,
+      "section": "SpecialText",
+      "rawKey": "specialtext_388",
+      "en": "Challenge failed! The Treasure Chest is locked!",
+      "zh": "挑战失败，宝箱锁定了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14240,
+      "section": "SpecialText",
+      "rawKey": "specialtext_389",
+      "en": "Aid Interrupted",
+      "zh": "中断！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14241,
+      "section": "SpecialText",
+      "rawKey": "specialtext_390",
+      "en": "Team Information",
+      "zh": "队伍信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14242,
+      "section": "SpecialText",
+      "rawKey": "specialtext_391",
+      "en": "Up to 10 save data can be created.",
+      "zh": "你最多只能创建10个存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14243,
+      "section": "SpecialText",
+      "rawKey": "specialtext_392",
+      "en": "Discard the particular item",
+      "zh": "丢弃关键道具",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14244,
+      "section": "SpecialText",
+      "rawKey": "specialtext_393",
+      "en": "Squad ID",
+      "zh": "小队编号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14245,
+      "section": "SpecialText",
+      "rawKey": "specialtext_394",
+      "en": "Adventure Squad",
+      "zh": "冒险小队",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14246,
+      "section": "SpecialText",
+      "rawKey": "specialtext_395",
+      "en": "Join the Squad",
+      "zh": "加入队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14247,
+      "section": "SpecialText",
+      "rawKey": "specialtext_396",
+      "en": "Enter Squad ID",
+      "zh": "输入队伍编号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14248,
+      "section": "SpecialText",
+      "rawKey": "specialtext_397",
+      "en": "Join",
+      "zh": "加入",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14249,
+      "section": "SpecialText",
+      "rawKey": "specialtext_398",
+      "en": "Copy your Squad ID to clipboard",
+      "zh": "将你的小队编号复制到剪切板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14250,
+      "section": "SpecialText",
+      "rawKey": "specialtext_399",
+      "en": "Qing Yan",
+      "zh": "青燕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14251,
+      "section": "SpecialText",
+      "rawKey": "specialtext_400",
+      "en": "Nightmare Mode Unlocked!",
+      "zh": "噩梦难度开放！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14252,
+      "section": "SpecialText",
+      "rawKey": "specialtext_401",
+      "en": "Thanks",
+      "zh": "感谢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14253,
+      "section": "SpecialText",
+      "rawKey": "specialtext_402",
+      "en": "Encouragement",
+      "zh": "鼓励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14254,
+      "section": "SpecialText",
+      "rawKey": "specialtext_403",
+      "en": "Help",
+      "zh": "求助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14255,
+      "section": "SpecialText",
+      "rawKey": "specialtext_404",
+      "en": "Ping",
+      "zh": "标记信号",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14256,
+      "section": "SpecialText",
+      "rawKey": "specialtext_405",
+      "en": "Compare",
+      "zh": "武器对比",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14257,
+      "section": "SpecialText",
+      "rawKey": "specialtext_406",
+      "en": "The seal is loose. Be careful!",
+      "zh": "这里的封印松动了，小心应对！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14258,
+      "section": "SpecialText",
+      "rawKey": "specialtext_407",
+      "en": "<cspace=0.2em>Challenge Failed. The seal is about to explode...",
+      "zh": "<cspace=0.2em>挑战失败，即将爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14259,
+      "section": "SpecialText",
+      "rawKey": "specialtext_408",
+      "en": "Current Weapon",
+      "zh": "持有武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14260,
+      "section": "SpecialText",
+      "rawKey": "specialtext_409",
+      "en": "Special Effects",
+      "zh": "额外特效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14261,
+      "section": "SpecialText",
+      "rawKey": "specialtext_410",
+      "en": "Resurgency",
+      "zh": "复活节",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14262,
+      "section": "SpecialText",
+      "rawKey": "specialtext_411",
+      "en": "Unavoidable Confrontation",
+      "zh": "狭路相逢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14263,
+      "section": "SpecialText",
+      "rawKey": "specialtext_412",
+      "en": "Weapons, occult scrolls, achievements, and level frame cannot be unlocked in Daily Challenge.",
+      "zh": "每日试炼中无法解锁武器、秘卷、成就和头像框。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14264,
+      "section": "SpecialText",
+      "rawKey": "specialtext_413",
+      "en": "Locked",
+      "zh": "未解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14265,
+      "section": "SpecialText",
+      "rawKey": "specialtext_414",
+      "en": "Owned",
+      "zh": "已拥有普通版",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14266,
+      "section": "SpecialText",
+      "rawKey": "specialtext_415",
+      "en": "Choose Frame",
+      "zh": "边框选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14267,
+      "section": "SpecialText",
+      "rawKey": "specialtext_416",
+      "en": "Fall 2022",
+      "zh": "2022年·秋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14268,
+      "section": "SpecialText",
+      "rawKey": "specialtext_417",
+      "en": "Winter 2020",
+      "zh": "2020年·冬",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14269,
+      "section": "SpecialText",
+      "rawKey": "specialtext_418",
+      "en": "Spring 2023",
+      "zh": "2023年·春",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14270,
+      "section": "SpecialText",
+      "rawKey": "specialtext_419",
+      "en": "Summer 2022",
+      "zh": "2022年·夏",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14271,
+      "section": "SpecialText",
+      "rawKey": "specialtext_420",
+      "en": "Fall 2021\\n<size=15>(1.0 Launch)",
+      "zh": "2021年·秋\\n<size=15>（1.0版本）",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14272,
+      "section": "SpecialText",
+      "rawKey": "specialtext_421",
+      "en": "New Heroes",
+      "zh": "新英雄",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14273,
+      "section": "SpecialText",
+      "rawKey": "specialtext_422",
+      "en": "New Weapons",
+      "zh": "新武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14274,
+      "section": "SpecialText",
+      "rawKey": "specialtext_423",
+      "en": "New Enemies",
+      "zh": "新怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14275,
+      "section": "SpecialText",
+      "rawKey": "specialtext_424",
+      "en": "New Occult Scrolls",
+      "zh": "新秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14276,
+      "section": "SpecialText",
+      "rawKey": "specialtext_425",
+      "en": "New Level",
+      "zh": "新关卡类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14277,
+      "section": "SpecialText",
+      "rawKey": "specialtext_426",
+      "en": "Other Update",
+      "zh": "其他更新",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14278,
+      "section": "SpecialText",
+      "rawKey": "specialtext_427",
+      "en": "New Random BOSS",
+      "zh": "新随机首领",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14279,
+      "section": "SpecialText",
+      "rawKey": "specialtext_428",
+      "en": "New Mode",
+      "zh": "新模式",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14280,
+      "section": "SpecialText",
+      "rawKey": "specialtext_429",
+      "en": "New Elite Monster",
+      "zh": "新精英怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14281,
+      "section": "SpecialText",
+      "rawKey": "specialtext_430",
+      "en": "New Vault",
+      "zh": "新藏宝室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14282,
+      "section": "SpecialText",
+      "rawKey": "specialtext_431",
+      "en": "Final BOSS",
+      "zh": "最终首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14283,
+      "section": "SpecialText",
+      "rawKey": "specialtext_432",
+      "en": "Talent 2.0",
+      "zh": "天赋系统2.0",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14284,
+      "section": "SpecialText",
+      "rawKey": "specialtext_433",
+      "en": "New Main Level",
+      "zh": "新主线关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14285,
+      "section": "SpecialText",
+      "rawKey": "specialtext_434",
+      "en": "Main Storyline",
+      "zh": "主线剧情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14286,
+      "section": "SpecialText",
+      "rawKey": "specialtext_435",
+      "en": "Use <sprite name=sck304> to escape!",
+      "zh": "使用<sprite name=sck304>挣脱！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14287,
+      "section": "SpecialText",
+      "rawKey": "specialtext_436",
+      "en": "Melee Weapons",
+      "zh": "近战武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14288,
+      "section": "SpecialText",
+      "rawKey": "specialtext_437",
+      "en": "Most Commonly Used Weapon",
+      "zh": "常用武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14289,
+      "section": "SpecialText",
+      "rawKey": "specialtext_438",
+      "en": "Number of Falls",
+      "zh": "倒地次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14290,
+      "section": "SpecialText",
+      "rawKey": "specialtext_439",
+      "en": "Revival Times",
+      "zh": "救援次数",
+      "wrapFont": true
+    }
+  ]
+}

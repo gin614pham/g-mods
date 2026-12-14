@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p03",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 1506,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6034",
+      "en": "Press {0}/{1}+{2} to use Dash",
+      "zh": "使用{0}/{1}+{2}释放冲刺技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1507,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6043",
+      "en": "Press {0} to use Primary Skill",
+      "zh": "使用{0}释放主要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1508,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6051",
+      "en": "Approach the weapon and press {0} to pick it up",
+      "zh": "靠近武器，使用{0}拾取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1509,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6062",
+      "en": "Press {0} to use Secondary Skill",
+      "zh": "使用{0}释放次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1510,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6071",
+      "en": "Approach the Portal and Press {0} to leave",
+      "zh": "靠近传送门，并使用{0}交互",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1511,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1062",
+      "en": "Remove the mark",
+      "zh": "取消信标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1516,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1024|roomchallenge_desc_3020_1024|roomchallenge_desc_3008_1024",
+      "en": "1024",
+      "zh": "1024",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1517,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1025|roomchallenge_desc_3020_1025|roomchallenge_desc_3008_1025",
+      "en": "1025",
+      "zh": "1025",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1518,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1026|roomchallenge_desc_3020_1026|roomchallenge_desc_3008_1026",
+      "en": "1026",
+      "zh": "1026",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1519,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1027|roomchallenge_desc_3020_1027|roomchallenge_desc_3008_1027",
+      "en": "1027",
+      "zh": "1027",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1520,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1028|roomchallenge_desc_3020_1028|roomchallenge_desc_3008_1028",
+      "en": "1028",
+      "zh": "1028",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1521,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1029|roomchallenge_desc_3020_1029|roomchallenge_desc_3008_1029",
+      "en": "1029",
+      "zh": "1029",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1522,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1024|roomchallenge_windesc_3020_1024|roomchallenge_windesc_3008_1024",
+      "en": "1024",
+      "zh": "1024",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1523,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1025|roomchallenge_windesc_3020_1025|roomchallenge_windesc_3008_1025",
+      "en": "1025",
+      "zh": "1025",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1524,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1026|roomchallenge_windesc_3020_1026|roomchallenge_windesc_3008_1026",
+      "en": "1026",
+      "zh": "1026",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1525,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1027|roomchallenge_windesc_3020_1027|roomchallenge_windesc_3008_1027",
+      "en": "1027",
+      "zh": "1027",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1526,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1028|roomchallenge_windesc_3020_1028|roomchallenge_windesc_3008_1028",
+      "en": "1028",
+      "zh": "1028",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1527,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1029|roomchallenge_windesc_3020_1029|roomchallenge_windesc_3008_1029",
+      "en": "1029",
+      "zh": "1029",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1528,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1024|roomchallenge_losedesc_3020_1024|roomchallenge_losedesc_3008_1024",
+      "en": "All enemies transform into Exploding Lantern Spirit after being defeated",
+      "zh": "敌人被击败后化身自爆灯笼鬼",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1529,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1025|roomchallenge_losedesc_3020_1025|roomchallenge_losedesc_3008_1025",
+      "en": "All enemies transform into Fiddler Crab after being defeated",
+      "zh": "敌人被击败后化身招潮蟹",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1530,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1026|roomchallenge_losedesc_3020_1026|roomchallenge_losedesc_3008_1026",
+      "en": "All enemies become Bandit Tacticians",
+      "zh": "敌人都变成马贼军师了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1531,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1027|roomchallenge_losedesc_3020_1027|roomchallenge_losedesc_3008_1027",
+      "en": "All enemies transform into Desert Worm after being defeated",
+      "zh": "敌人被击败后化身大漠沙虫",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1532,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1028|roomchallenge_losedesc_3020_1028|roomchallenge_losedesc_3008_1028",
+      "en": "All enemies become Catfish Warrior",
+      "zh": "敌人都变成鲶人武士了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1533,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1029|roomchallenge_losedesc_3020_1029|roomchallenge_losedesc_3008_1029",
+      "en": "All enemies become Catfish Grunt",
+      "zh": "敌人都变成鲶人蚌兵了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1534,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1030|roomchallenge_desc_3020_1030|roomchallenge_desc_3008_1030",
+      "en": "1030",
+      "zh": "1030",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1535,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1030|roomchallenge_windesc_3020_1030|roomchallenge_windesc_3008_1030",
+      "en": "1030",
+      "zh": "1030",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1536,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1030|roomchallenge_losedesc_3020_1030|roomchallenge_losedesc_3008_1030",
+      "en": "The enemy leaves a corrosive area after being defeated",
+      "zh": "敌人被击败后会生成毒雾",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1542,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1063|clientsg_button_1062_3",
+      "en": "Feedback",
+      "zh": "反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1543,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5515",
+      "en": "Cursed Scroll",
+      "zh": "诅咒遗物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1544,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1032",
+      "en": "Skip the Tutorial",
+      "zh": "跳过教程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1545,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1032",
+      "en": "Are you sure that you want to skip the tutorial?",
+      "zh": "确认要跳过新手教程吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1546,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1132|build_name_3008_1132",
+      "en": "Element Spout",
+      "zh": "元素喷口",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1549,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_1001",
+      "en": "Dash",
+      "zh": "冲刺技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1550,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_1002",
+      "en": "Primary Skill：Energy Orb",
+      "zh": "主要技能：源力球",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1551,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_1003",
+      "en": "Secondary Skill：Smoke Grenade",
+      "zh": "次要技能：烟雾手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1552,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_1004",
+      "en": "Weapon and Inscription",
+      "zh": "武器及铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1553,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2002|sublime_name_6555",
+      "en": "Exploration",
+      "zh": "寻踪探秘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1554,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2003|sublime_name_6559|state_name_33310",
+      "en": "Gemini Inscription",
+      "zh": "双子铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1555,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2004|commonnotify_desc_9231|frame_name_2034|hallgoods_name_1044",
+      "en": "CRAFTSMAN",
+      "zh": "工匠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1556,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2005",
+      "en": "Rebirth",
+      "zh": "重生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1557,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2007|sublime_name_6566",
+      "en": "Arms Support",
+      "zh": "军火支援",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1558,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2008",
+      "en": "Challenge Event",
+      "zh": "挑战事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1559,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_1001",
+      "en": "An effective way to avoid danger. \\n Press $<fastmove> to Dash toward any direction.",
+      "zh": "一种有效地躲避危险的手段 \\n使用$<fastmove>向移动方向突进一段距离",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1560,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_1002",
+      "en": "The Unique skill that each hero has. \\n Press $<mainskill> to use the skill",
+      "zh": "英雄们各自的独门绝技\\n使用$<mainskill>释放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1561,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_1003",
+      "en": "A skill that requires a special item to release. \\n Press $<grenskill> to use the skill",
+      "zh": "需要拾取特殊物品才能释放的独特技能\\n使用$<grenskill>释放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1562,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_1004",
+      "en": "Each weapon has its own attribute, and the <color=blue>inscriptions</color> on the weapon also bring more diverse enhancement to the weapons.",
+      "zh": "不同的武器拥有各自的特点，而武器上存在的<color=blue>铭刻</color>也为武器带来更加多样的强化效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1563,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2001",
+      "en": "Talent is an important part of the hero's growth. By consuming soul essence, you can activate various powerful talent for the hero.",
+      "zh": "天赋是英雄成长的重要环节，通过消耗精魄可以为英雄激活各种强大的天赋属性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1564,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2002",
+      "en": "There are many powerful scrolls hidden behind the “glowing wall”; now you have ability to search for them.",
+      "zh": "发光的墙壁后都藏有强大的秘卷，如今你有能力好好搜罗一番了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1565,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2003",
+      "en": "When two weapons have the Gemini Inscriptions at the same time, they will active a very powerful attribute.",
+      "zh": "两把武器同时拥有双子铭刻，会激发出强大的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1566,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2004",
+      "en": "As a highly skilled man, craftsman can enhance weapons or reforge weapons' gemini inscriptions.",
+      "zh": "作为拥有技艺高超的工匠，他们可以强化所持武器的威力或为武器更换双子铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1567,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2005",
+      "en": "Falling does not mean failure, the hero can be reborn by consuming soul essence.",
+      "zh": "倒地不意味着失败，英雄可以通过消耗精魄完成重生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1568,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2006",
+      "en": "Some weapons have special skill, click $<weaponskill> to use.",
+      "zh": "部分武器具有额外的特殊技能，使用$<weaponskill>释放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1569,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2007",
+      "en": "Uncle Bao prepared some weapons for you in Longling Tomb-Entrance, maybe you can take one before setting off.",
+      "zh": "宝叔在龙陵墓穴的准备室为你准备了些武器，也许你可以在出发前寻找一下",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1570,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2008",
+      "en": "Challenge Event is the risk that may appear at any time in an adventure, but it also means unexpected goods.",
+      "zh": "挑战事件是冒险中随时可能出现的风险，但也伴随着意外的收获",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1571,
+      "section": "NormalText",
+      "rawKey": "model_desc_1020|model_desc_2082|model_desc_2097|model_desc_2098|model_desc_2099|model_desc_2117|model_desc_2119|model_desc_2121|model_desc_3002|model_desc_3904|model_desc_3905|model_desc_3906|model_desc_3907|model_desc_3908|model_desc_3909|model_desc_3910|model_desc_3912|model_desc_3919|model_desc_4232|model_desc_4233|model_desc_2096",
+      "en": "Pay attention to avoid!",
+      "zh": "注意躲避！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1572,
+      "section": "NormalText",
+      "rawKey": "model_desc_2001|model_desc_2002|model_desc_2003|model_desc_2004|model_desc_2421|model_desc_2423|model_desc_5600|model_desc_5601|model_desc_5602|model_desc_5646|model_desc_2006|model_desc_2007",
+      "en": "Horned Beetles often come in groups, making AoE weapons and skills very effective against them.",
+      "zh": "使用手雷或其它范围伤害的技能可以迅速清理掉这种怪物。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1573,
+      "section": "NormalText",
+      "rawKey": "model_desc_2021|model_desc_3021|model_desc_2022|model_desc_5603",
+      "en": "Desert Coyotes are low to the ground and well camouflaged, making them harder to spot. They will often spread out to attack players from different directions. The minimap can be used to help keep track of them.",
+      "zh": "保持移动或寻找掩体，找准时机打击它的头部弱点。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1574,
+      "section": "NormalText",
+      "rawKey": "model_desc_2041",
+      "en": "Desert Worms fire a constant stream of projectiles which home in on you, making it harder to fight other enemies simultaneously. Constantly moving sideways while firing back can quickly take them down. They don't move, making them an easy target.",
+      "zh": "雷电伤害的武器可以快速击碎它的护盾，不过记得要躲在掩体后面打它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1575,
+      "section": "NormalText",
+      "rawKey": "model_desc_2061|model_desc_5604",
+      "en": "Grenadier's explosives will detonate a few seconds after being thrown. Explosion range will be shown to help you avoid the impact.",
+      "zh": "及时离开手雷的爆炸范围，提前把它解决掉。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1576,
+      "section": "NormalText",
+      "rawKey": "model_desc_2062",
+      "en": "Flame Grenadier's explosives will explode into a fire pool that inflicts Burning, dealing Fire DMG over time. Keep out of the explosive's radius and the fire pool to avoid the sustained DMG.",
+      "zh": "及时离开手雷的爆炸范围，不要踏入手雷爆炸后的火焰残留。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1577,
+      "section": "NormalText",
+      "rawKey": "model_desc_2063",
+      "en": "Lightning Grenadier's explosives are capable of stunning. Be extra careful to avoid the explosive's radius when other enemies are nearby.",
+      "zh": "及时离开手雷的爆炸范围，否则被它命中后短时间内无法移动。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1578,
+      "section": "NormalText",
+      "rawKey": "model_desc_2064",
+      "en": "Poison Grenadier's explosives leave a lingering corrosion pool that inflicts Decay, slowing you down and making it harder to dodge attacks. Be careful to avoid the explosive's radius and the corrosion pool.",
+      "zh": "及时离开手雷的爆炸范围，不要踏入手雷爆炸后的腐蚀残留。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1579,
+      "section": "NormalText",
+      "rawKey": "model_desc_2081|model_desc_2087|model_desc_2089|model_desc_5606|model_desc_5610|model_desc_5611|model_desc_1108",
+      "en": "Foot Soldiers only have melee attacks, which can be easily avoided by sidestepping or dashing.",
+      "zh": "保持距离，攻击它的头部弱点。控制类技能可以帮你脱离险境。腐蚀伤害可以有效击碎它的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1580,
+      "section": "NormalText",
+      "rawKey": "model_desc_2083|model_desc_2088|model_desc_3083|model_desc_5607|model_desc_7050|model_desc_2091",
+      "en": "Spearmen only attempt to use melee attacks. Watch out for Spearmen's charged attack, which hits in a wide area in the direction they're facing.",
+      "zh": "保持距离，在它蓄力时及时躲闪。控制类技能可以帮你脱离险境。腐蚀伤害可以有效击碎它的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1581,
+      "section": "NormalText",
+      "rawKey": "model_desc_2084|model_desc_2085|model_desc_2086|model_desc_5608|model_desc_5609|model_desc_2090",
+      "en": "Lightning can be dangerous when surrounded by enemies, but Lightning Swordsmen only have melee attacks, which can be easily avoided by sidestepping or dashing.",
+      "zh": "保持距离，攻击它的头部弱点。对付它们火焰伤害更为有效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1582,
+      "section": "NormalText",
+      "rawKey": "model_desc_2101|model_desc_5612",
+      "en": "Their crossbow fires in volleys before taking a break. Take cover while they are firing, or keep your distance to avoid their projectiles.",
+      "zh": "左右移动或者寻找掩体躲避它的攻击。攻击它的头部弱点可以快速将其消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1583,
+      "section": "NormalText",
+      "rawKey": "model_desc_2102|model_desc_2107|model_desc_5613",
+      "en": "Shielded Crossbowmen use a metal shield to prevent DMG from projectiles, but their shields will break after taking enough DMG. Aiming around or above the shield will be effective as well.",
+      "zh": "徒盾弩兵的盾牌能有效阻挡伤害，所以瞄准头部进行打击才是消灭它们的好办法。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1584,
+      "section": "NormalText",
+      "rawKey": "model_desc_2103|model_desc_2105|model_desc_2108|model_desc_2109|model_desc_2110|model_desc_2383|model_desc_5614|model_desc_5616|model_desc_2388",
+      "en": "Bandit Gunner's rifle fires in bursts before repositioning. Take cover while they are firing, or keep distance as they do to avoid projectiles.",
+      "zh": "左右移动或者寻找掩体躲避它的攻击。瞄准它的头部弱点精确打击可以快速将其消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1585,
+      "section": "NormalText",
+      "rawKey": "model_desc_2106|model_desc_5615",
+      "en": "Catfish Grunts use a shield to prevents DMG from projectiles. Their shields will break after absorbing enough DMG. Their darts can accurately launch in bulk. Weapons with Lightning DMG will be the best assistance.",
+      "zh": "鲶人蚌兵的盾牌能有效阻挡伤害，所以瞄准头部进行打击才是消灭它们的好办法。雷电伤害的武器能对它造成更多伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1586,
+      "section": "NormalText",
+      "rawKey": "model_desc_2122|model_desc_5617|model_desc_5647",
+      "en": "Dark-faced Bandits will growl before charging forward and slamming the ground. They can also launch powerful explosive shells at you from a long distance. Flanking and hitting the scars on its back can eliminate it faster. Corrosion damage can quickly break their armor.",
+      "zh": "绕到黑面流寇的身后痛击其背后的疤痕弱点能更快地解决它。 腐蚀伤害能更为有效地击碎它们的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1587,
+      "section": "NormalText",
+      "rawKey": "model_desc_2123|model_desc_2127|model_desc_5618|model_desc_5623",
+      "en": "Horseheads are slow, but have a large, powerful shield that blocks projectiles. When attacking, their body will be exposed briefly, providing an opportunity to strike. Moreover, grenades and explosive weapons are recommended.",
+      "zh": "马头锐士只有在攻击时才会露出身体，只有这时才能对它们造成有效伤害。当然你也可以试试手雷或其它爆炸类武器。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1588,
+      "section": "NormalText",
+      "rawKey": "model_desc_2124|model_desc_5619",
+      "en": "Rogue Villains move close to you before lining up and firing their shotgun. Either kill them before they get close enough, or dash to the side as they raise their weapon. Taking cover as they fire can also protect you.",
+      "zh": "寻找掩体，注意远离它们。在合适的时候使用雷电伤害的武器打击头部弱点可以更快地消灭它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1589,
+      "section": "NormalText",
+      "rawKey": "model_desc_2125|model_desc_5620",
+      "en": "When being attacked, Rogue Henchmen will raise their large shields that block projectiles, however, they won't raise their shields while moving. Keep distance and flank them, they can be briefly knocked back when their shields take enough DMG.",
+      "zh": "保持距离，移动中的它们不会举起护盾，更容易被消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1590,
+      "section": "NormalText",
+      "rawKey": "model_desc_2126|model_desc_2402|model_desc_5621",
+      "en": "Yaksha of the Seas will swing their club before slamming it on the ground, creating a shock wave. Avoid getting close to it, since their melee attack is much stronger. Weapons with Corrosion DMG will help eliminate them.",
+      "zh": "保持距离，及时躲避巡海夜叉释放的冲击波。 使用腐蚀伤害攻击弱点可以更快地消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1591,
+      "section": "NormalText",
+      "rawKey": "model_desc_2141|model_desc_2144|model_desc_5624",
+      "en": "Their crossbow fires in volleys before taking a break. Take cover while they are firing, or keep your distance to avoid their projectiles. Lightning DMG can help break through their shield.",
+      "zh": "左右移动或寻找掩体躲避它的攻击。使用雷电伤害的武器或者攻击它的头部弱点可以更快消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1592,
+      "section": "NormalText",
+      "rawKey": "model_desc_2142|model_desc_5625",
+      "en": "Bandit Hermits like to turn invisible. Keep an eye out for their outlines to avoid getting surprised by their powerful Lightning weapons.",
+      "zh": "注意观察地图，时刻准备躲入掩体。 使用雷电伤害的武器可以快速击碎它的护盾。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1593,
+      "section": "NormalText",
+      "rawKey": "model_desc_2143|model_desc_5626|model_desc_2145",
+      "en": "Catfish Man will either charge up their shot and fire a stunning arrow, which knocks players back, or will fire a series of arrows. Take cover until they stop firing then shoot back, or keep your distance to help with avoiding their projectiles.",
+      "zh": "注意左右移动并寻找掩体躲避箭矢，避免被钉在墙上。使用雷电伤害的武器可以快速击碎它的护盾。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1594,
+      "section": "NormalText",
+      "rawKey": "model_desc_2161|model_desc_5627",
+      "en": "Longbowmen fire projectiles that home in on the player, taking a break afterwards. Their shots make a distinct sound, so take cover when hearing it. Skills and weapons with corrosion element are more effective than aiming at their weaknesses.",
+      "zh": "灵活左右移动或寻找掩体才能躲避长弩锐士的追踪箭矢。 对付它们时使用腐蚀伤害的技能或武器比瞄准弱点会更有效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1595,
+      "section": "NormalText",
+      "rawKey": "model_desc_2162|model_desc_5628",
+      "en": "Bandit Tacticians will mark you with a red laser sight before firing. Red warning blinks around screen edges will tell you that you are being targeted. Their powerful shot can be avoided by moving or dashing, skills and weapons with corrosion damage will help with eliminating them.",
+      "zh": "留意红色预警线，及时移动或寻找掩体。不要尝试跟它们正面交火，在其攻击间隔瞄准弱点消灭它们。 腐蚀伤害的技能和武器能更快地消灭它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1596,
+      "section": "NormalText",
+      "rawKey": "model_desc_2163",
+      "en": "Bandit Retainers fire bursts that home in on the player, taking a break afterwards. They are also capable of teleporting, making them unable to be hit briefly. Weapons and skills that can freeze or knock them back will help keep them still.",
+      "zh": "持续移动或寻找掩体躲避它的追踪箭矢，并切记时刻观察小地图。 腐蚀伤害的技能和武器能更快地消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1597,
+      "section": "NormalText",
+      "rawKey": "model_desc_2181|model_desc_4420|model_desc_5630",
+      "en": "White Sharks possess chain hooks, which will prevent your movement and drag you towards them. Don't get caught, or you may receive critical DMG from them.",
+      "zh": "留意它们抛出的锁链。瞄准头部弱点可以更快消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1598,
+      "section": "NormalText",
+      "rawKey": "model_desc_2201|model_desc_2205|model_desc_5632|model_desc_2208",
+      "en": "Rogue Arsonists use short range flamethrowers to deal high DMG. Either focus on killing them quickly before they reach you, or keep moving away from dead ends. Their oil barrel on their back can be exploited to kill them quickly. Lightning weapons are suggested.",
+      "zh": "保持移动远离它们，并时刻注意地形的死角。 打击它们背后的油桶可以快速消灭它们。 使用雷电伤害的武器更容易对付它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1599,
+      "section": "NormalText",
+      "rawKey": "model_desc_2202|model_desc_5633|model_desc_2207",
+      "en": "The Octopus wields a powerful weapon that fires a constant stream of corrosive projectiles, which can slow you down. Their weakness is hard to hit and they are difficult to interrupt while firing. Keep your distance to win more time to dodge the projectiles.",
+      "zh": "寻找掩体躲避它的攻击。在它攻击的间歇瞄准其头部弱点打击。腐蚀伤害的武器可以快速击碎它的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1600,
+      "section": "NormalText",
+      "rawKey": "model_desc_2203|model_desc_4215|model_desc_4236|model_desc_4237|model_desc_5634",
+      "en": "Watch out for twin mortars on Arrogant Lobsters, which fire barrages of fireballs through the air, leaving fire pools when they impact the ground. Keep moving, and watch where you step afterwards. If necessary, the fireballs can be shot down.",
+      "zh": "不要进入炮弹的爆炸范围。 摧毁火炮的发射口可以中断敖龙的攻击。瞄准敖龙的头部弱点进行打击可以更快地消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1601,
+      "section": "NormalText",
+      "rawKey": "model_desc_2221|model_desc_5635",
+      "en": "Bombers will charge at you and then self-destruct, and their heads will drop & explode briefly after death. Use AoE weapons or skills to annihilate them in group, or dash out of their blast radius.",
+      "zh": "保持距离，或在爆炸前及时使用冲刺技能脱离险境。手雷或其它范围伤害技能可以快速消灭它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1602,
+      "section": "NormalText",
+      "rawKey": "model_desc_2222",
+      "en": "Flame Bombers will charge at you and then self-destruct, and their heads will drop & explode briefly after death, leaving a fire area on the ground. Use AoE weapons or skills to annihilate them in group, or dash out of their blast radius.",
+      "zh": "保持距离，或在爆炸前及时使用冲刺技能脱离险境。手雷或其它范围伤害技能可以快速消灭它们。小心爆炸后残留的范围火焰伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1603,
+      "section": "NormalText",
+      "rawKey": "model_desc_2223",
+      "en": "Lightning Bombers will charge at you and then self-destruct, and their heads will drop & explode briefly after death. Be extra careful when you are surrounded by enemies, since you will be stunned if you are affected by the explosion. Use AoE weapons or skills to annihilate them in group, or dash out of their blast radius.",
+      "zh": "被雷电硝石命中后短时间内无法移动。保持距离，或在爆炸前及时使用冲刺技能脱离险境。手雷或其它范围伤害技能可以快速消灭它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1604,
+      "section": "NormalText",
+      "rawKey": "model_desc_2224",
+      "en": "Poison Bombers will charge at you and then self-destruct, and their heads will drop & explode briefly after death, leaving a corrosion area. Use AoE weapons or skills to annihilate them in group, or dash out of their blast radius.",
+      "zh": "保持距离，或在爆炸前及时使用冲刺技能脱离险境。手雷或其它范围伤害技能可以快速消灭它们。小心爆炸后残留的范围腐蚀伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1605,
+      "section": "NormalText",
+      "rawKey": "model_desc_2241|model_desc_2245|model_desc_5636",
+      "en": "Their spears are thrown in an overhead arc and have near-perfect accuracy, making it harder to avoid. A reasonable distance or dashing is required to avoid taking DMG.",
+      "zh": "及时移动或寻找掩体躲避投射物攻击。寻找机会打击头部弱点可以快速将其消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1606,
+      "section": "NormalText",
+      "rawKey": "model_desc_2242|model_desc_5637",
+      "en": "Fire Lizards can launch fire orbs from a long distance, creating a fire area upon hitting the ground. Keep in mind where they shot, and target at their heads to kill them swiftly.",
+      "zh": "及时移动或寻找掩体以躲避法球，但也要留意法球命中地面残留的范围伤害。寻找机会打击头部弱点可以快速将其消灭。。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1607,
+      "section": "NormalText",
+      "rawKey": "model_desc_2243|model_desc_2244|model_desc_5645",
+      "en": "Lightning Lizards can launch lightning orbs from a long distance, creating a lightning area upon hitting the ground. Keep in mind where they shot, and target at their heads to kill them swiftly.",
+      "zh": "注意移动并寻找掩体以躲避法球，但也要留意法球命中地面残留的范围伤害。寻找机会打击头部弱点可以快速将其消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1608,
+      "section": "NormalText",
+      "rawKey": "model_desc_2281|model_desc_4219|model_desc_3281|model_desc_5638",
+      "en": "Kappas will launch elemental orbs that home in on the player. The element is random, making the orbs highly versatile and dangerous when applying elemental effects. If necessary, the orbs can be shot down. AoE attacks can destroy all of the Kappa's orbs at once.",
+      "zh": "河童的法球可以被击碎。寻找掩体躲避法球攻击也是个好的选择。瞄准头部弱点可以快速将其消灭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1609,
+      "section": "NormalText",
+      "rawKey": "model_desc_2282|model_desc_5639",
+      "en": "Corrupt Monks summon Exploding Lantern Spirits, and can create dangerous swarms if not killed quickly. However, they do not attack players directly, making them harmless without other enemies nearby. Don't forget to clean up the fireballs that appear on its death.",
+      "zh": "虚妄僧会持续召唤自爆灯笼鬼，所以需要优先将其击杀。不要忘记清理它们死后出现的火球。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1610,
+      "section": "NormalText",
+      "rawKey": "model_desc_2283|model_desc_4221|model_desc_5640|model_desc_7007|model_desc_2285",
+      "en": "Move away from Nihilation Monks when you see them teleport close to you, since they will create a large damaging aura. Be careful with the magic orbs they create, which are slow but deal enormous DMG.",
+      "zh": "被虚无僧靠近吸血时尽快瞄准头部弱点消灭它才是最好的躲避方式。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1611,
+      "section": "NormalText",
+      "rawKey": "model_desc_2301|model_desc_2065|model_desc_5605|model_desc_5641",
+      "en": "Umbrella Spirits are highly agile with a small weak spot, which can make them hard to hit and kill quickly. Watch out for their orb attacks, which can deal several hits in quick succession if you fail to avoid.",
+      "zh": "及时移动或寻找掩体躲避投射物攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1612,
+      "section": "NormalText",
+      "rawKey": "model_desc_2321|model_desc_5642",
+      "en": "Fiddler Crabs create small water balls when in close range, and they are delicate. Any AoE weapons are capable of dealing with them.",
+      "zh": "提前找到它们，或寻找掩体遮蔽。腐蚀伤害的武器和技能可以快速消灭它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1613,
+      "section": "NormalText",
+      "rawKey": "model_desc_3001",
+      "en": "Watch out for the Elite Beetle's charging indication and dash out of the way quickly. The group of Horned Beetles it summons can be quickly taken care of with AoE attacks.",
+      "zh": "在它蓄力时注意躲避，并及时清除附近的独角金龟。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1614,
+      "section": "NormalText",
+      "rawKey": "model_desc_3087|model_desc_3089|model_desc_3088",
+      "en": "Take cover or stay far away when the Elite Catfish Warrior performs their constant blade waves. Be careful when they start charging, since they will rapidly close in on your position to perform a slash. Dash away before they reach you.",
+      "zh": "保持距离，狠狠打它的脑袋。控制类技能可以帮你脱离险境。腐蚀伤害可以有效击碎它的护甲。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1615,
+      "section": "NormalText",
+      "rawKey": "model_desc_3123",
+      "en": "The Elite Horsehead is slow, but has a large, powerful shield that blocks projectiles. When attacking, their body will be exposed briefly, providing an opportunity to strike. Occasionally it will summon Crossbowmen to assist it. Killing them first can make the fight much easier.",
+      "zh": "马头锐士只有在攻击时才会露出身体，只有这时才能对它造成有效伤害。当然你也可以试试手雷或其它爆炸类武器。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1616,
+      "section": "NormalText",
+      "rawKey": "model_desc_3125",
+      "en": "When being attacked, Elite Henchmen will raise their large shield to block projectiles, and they will not lower their shields while firing. However, shields cannot protect them when moving. Keep distance and flank them. Try to look for a high location to protect you.",
+      "zh": "保持距离，移动中的流寇帮凶不会举起护盾，更容易被击杀。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1617,
+      "section": "NormalText",
+      "rawKey": "model_desc_3242|model_desc_4211",
+      "en": "Watch out for the massive fireballs it channels. A large indicator will appear where the fireball is going to land. It also creates smaller elemental orbs which leave elemental areas. Remember where the areas are created and keep away from them while dealing with other attacks.",
+      "zh": "及时移动或寻找掩体以躲避法球，但也要留意法球命中地面残留的范围伤害。寻找机会打击头部弱点可以更快将其击杀。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1618,
+      "section": "NormalText",
+      "rawKey": "model_desc_3283",
+      "en": "Move away from them when you see them teleport close to you, since the large damaging area they create will steal your life and heal their them. Be careful with the magic orbs they create, which are slow but deal decent DMG.",
+      "zh": "保持移动，保持距离。被虚无僧靠近吸血时尽快瞄准头部弱点击杀它们才是最好的躲避方式。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1619,
+      "section": "NormalText",
+      "rawKey": "model_desc_3901",
+      "en": "Lu Wu has powerful attacks which often require dashing to avoid. Sometimes Lu Wu will attempt to recharge its Shield, which Lightning DMG can be used to quickly tear it apart. Attacks can be blocked by the large pillars in the room, if dashing cannot be performed.",
+      "zh": "及时使用冲刺技能可以躲避陆吾的大部分攻击。 使用雷电伤害的武器更容易击碎它的护盾。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1620,
+      "section": "NormalText",
+      "rawKey": "model_desc_3902|model_desc_5521|model_desc_5522|model_desc_4260|model_desc_4261|model_desc_4263|model_desc_7065",
+      "en": "The Crystal is Gluttony's weakness. Keep your distance, and be aware of its large AoE attacks.",
+      "zh": "吞天身上的水晶是其弱点所在。同时注意保持距离，及时规避其大范围攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1621,
+      "section": "NormalText",
+      "rawKey": "model_desc_3903|model_desc_3911|model_desc_4208",
+      "en": "Ichthyosaurus Offspring is heavily protected, only the mouth and tail are vulnerable. When it fires beams from mouth, running in the opposite direction at a close distance can help avoid it. The corrosive balls it fires can be shot down before landing. Weapons with Corrosion DMG will help as well.",
+      "zh": "鱼龙的麟甲难以被击穿，它的弱点另藏它处。鱼龙射出的毒球可以被击破。腐蚀类伤害的技能和武器更容易对付鱼龙后裔。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1622,
+      "section": "NormalText",
+      "rawKey": "model_desc_3913",
+      "en": "Golem's body is heavily protected, only the energy core in its chest is vulnerable. The laser is extremely hard to avoid, hiding behind a pillar can prevent you from taking DMG. The homing rocks it summons can be shot down or blocked by pillars. Stay away from rocks that are glowing, as they are about to explode.",
+      "zh": "可以借由连城召唤而出的石柱躲避大部分攻击。 注意，只有攻击胸前的核心能对连城造成伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1623,
+      "section": "NormalText",
+      "rawKey": "model_desc_3915|model_desc_3916|model_desc_4216|model_desc_4217|model_desc_4267",
+      "en": "The ship's cannons explode upon destruction, filling the battlefield with projectiles. Once water barrier is up it will fire multiple artilleries, which have indicators along the ground where it’s aiming. Firing a shell from the central cannon is the only way to break its barrier.",
+      "zh": "夜姬丸的无敌屏障只能被火炮击破。夜姬丸的火力会随着时间逐渐增强。及时击碎夜姬丸的毒雾水雷，可以拥有更多的躲避空间。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1624,
+      "section": "NormalText",
+      "rawKey": "model_desc_3917",
+      "en": "Homing tornadoes can be destroyed by leading them into sand vortexes. The locations of these traps are marked on the minimap. When Wind God becomes invincible, leading it into sand vortexes can disrupt the sandstorm it created. Avoid vortex or you will be trapped and take constant DMG.",
+      "zh": "注意躲避地面出现的气旋，陷入其中时可以使用冲刺脱离。 被龙卷追击时，可以使用气旋快速消弭龙卷。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1625,
+      "section": "NormalText",
+      "rawKey": "model_desc_4201",
+      "en": "Observe the terrain carefully to avoid Needlebit Trap. You can use Dash to pass through traps if necessary.",
+      "zh": "注意观察地形避开地刺，必要时可以使用冲刺技能穿过陷阱。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1626,
+      "section": "NormalText",
+      "rawKey": "model_desc_4203",
+      "en": "Pay attention to observe the regularity of the rolling stones, and look for the interval of the rolling stones to pass through",
+      "zh": "注意观察滚石的规律，寻找滚石间隔快速穿越。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1627,
+      "section": "NormalText",
+      "rawKey": "model_desc_4204|model_desc_4209|model_desc_4227|model_desc_4228|model_desc_4229|model_desc_4230|model_desc_4231|model_desc_4234|model_desc_4235",
+      "en": "Pay attention to the ground!",
+      "zh": "注意脚下！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1628,
+      "section": "NormalText",
+      "rawKey": "model_desc_4205|model_desc_4207|model_desc_4272",
+      "en": "Pay attention to the spitting interval of the trap, or simply dodge it. You can use Dash to pass through traps if necessary.",
+      "zh": "注意陷阱的喷吐间隔，或者干脆避开它，必要时可以使用冲刺技能穿过陷阱。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1629,
+      "section": "NormalText",
+      "rawKey": "model_desc_4210|model_desc_4224|model_desc_4225|model_desc_4226|model_desc_4275",
+      "en": "Pay attention to the spitting interval of the trap, or simply dodge it. You can use Dash to pass through traps if necessary.",
+      "zh": "注意陷阱的喷吐间隔，身临绝境时可以使用冲刺技能脱离险境。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1630,
+      "section": "NormalText",
+      "rawKey": "model_desc_4220",
+      "en": "Pay attention to avoid traps. You can also use Dash to pass through traps if necessary.",
+      "zh": "注意躲避陷阱，身临绝境时可以使用冲刺技能脱离险境。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1631,
+      "section": "NormalText",
+      "rawKey": "model_desc_4301|model_desc_4303|model_desc_4304|model_desc_4305|model_desc_6964|model_desc_4302",
+      "en": "Stay away from explosive barrels, or destroy them in advance.",
+      "zh": "远离炸药桶，或提前击碎它们。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1632,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6072",
+      "en": "Press {0} to improve talents by consuming <color=#FFCA00>Soul Essence</color>",
+      "zh": "按下{0}可以消耗<color=#FFCA00>精魄</color>提升天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1633,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6073",
+      "en": "Select, and press {0} to continue",
+      "zh": "选中，按下{0}继续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1634,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2009",
+      "en": "Ascension",
+      "zh": "觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1635,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2009",
+      "en": "Ascensions determine the direction of growth of this adventure. Level 3 Ascensions have powerful additional effects. Reasonably matching Ascensions, Occult Scrolls and weapons can help you go further.",
+      "zh": "觉醒决定了本次冒险的成长方向，达到3级的觉醒会激发强大的额外效果。合理的搭配觉醒、秘卷及武器能帮你走的更远。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1637,
+      "section": "NormalText",
+      "rawKey": "eanotice_desc_1001",
+      "en": "Update Roadmap 2024",
+      "zh": "2024更新计划",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1638,
+      "section": "NormalText",
+      "rawKey": "eanotice_desc_1003",
+      "en": "What's up! Gunfire Reborn Update Roadmap 2024 is now updated.\\nIf you have any problems or suggestions during the game, feel free to contact us with in-game feedback function. We will consider carefully on every feedback. Have fun in Gunfire Reborn!",
+      "zh": "大家好！《枪火重生》2024年的更新路线图现已发布。\\n你们可以一如既往地使用游戏中的反馈功能联系到我们，我们会认真对待大家的每一条反馈建议。祝你们游戏愉快！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1639,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1069",
+      "en": "If you don't have a strong set of Occult Scrolls or Ascensions, taking cover is your best option.",
+      "zh": "在没有足够强大的秘卷和觉醒的情况下，掩体是你最好的避难所。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1640,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1070",
+      "en": "Enemies have a very low hit rate on moving targets.",
+      "zh": "怪物对移动目标的命中率很低。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1641,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1071",
+      "en": "When a horde of Horned Beetles rush over, don't panic, they can be easily dispatched with a grenade or your starting weapon.",
+      "zh": "当成群的独角金龟冲过来时，不要慌，一颗手雷就可以轻松化解。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1642,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1072",
+      "en": "The Bomber's self-detonation has a delay, so don't panic when it's close, use your dash to quickly retreat to avoid the explosion.",
+      "zh": "硝石勇士的自爆是有延迟的，所以当它靠近的时候不要慌张，使用冲刺技能快速后撤即可躲开爆炸。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1643,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1073",
+      "en": "The Horsehead only shows itself when attacking, take advantage of this and strike accordingly!",
+      "zh": "马头锐士只有在攻击时才会移开盾牌。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1644,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1074",
+      "en": "The Longbowman's damage is very high, but his projectile speed is very low. Moving left or right, or finding cover, can help you avoid his tracking arrows.",
+      "zh": "长弩锐士的伤害非常高，但是弹道速度很慢，左右移动或寻找掩体可以躲避它的追踪箭矢。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1645,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1075",
+      "en": "Using your dash at the right time can help you avoid most of Lu Wu's attacks.",
+      "zh": "及时使用冲刺技能可以躲避陆吾的大部分攻击。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1646,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1076",
+      "en": "The weakness of the Dark-faced Bandit is on his back and he will become vulnerable after charging.",
+      "zh": "黑面流寇的弱点在其背部，当其冲锋结束后，就是他最脆弱的时候。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1647,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1077",
+      "en": "Don't be silly to face the fierce attack of Desert Worms, find a cover!",
+      "zh": "面对大漠沙虫的高频攻击，躲到掩体后面即可轻松应对。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1648,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1078",
+      "en": "The Corrupt Monk is not very dangerous, but the Exploding Lantern Spirits that he summons are.",
+      "zh": "虚妄僧本体的威胁不大，但是它召唤的自爆灯笼鬼却非常危险。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1649,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1079",
+      "en": "There are 3 different types of defenses, Flesh, Armor, and Shield. You can tell each apart by the color of the HP bar.",
+      "zh": "怪物的防御类型有3种：生命、护甲和护盾，可以通过计量槽颜色来区分。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1650,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1080",
+      "en": "For the monsters with a Flesh advantage (red HP bar), Fire DMG can be the most effective solution.",
+      "zh": "生命防御类型的怪物，计量槽颜色为红色，火焰伤害对其有奇效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1651,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1081",
+      "en": "For the monsters with an Armor advantage (yellow HP bar), Corrosive DMG can be the most effective solution.",
+      "zh": "护甲防御类型的怪物，计量槽颜色为黄色，腐蚀伤害对其有奇效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1652,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1082",
+      "en": "For the monsters with a Shield advantage (blue HP bar), Lightning DMG can be the most effective solution.",
+      "zh": "护盾防御类型的怪物，计量槽颜色为蓝色，雷电伤害对其有奇效。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1653,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1083",
+      "en": "A combination of Burn and Shock can trigger Manipulation, which confuses the target to attack nearby allies.",
+      "zh": "混合异常-傀儡：燃烧与电击异常混合，可以使目标混乱并攻击周围的其他敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1654,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1084",
+      "en": "A combination of Burn and Decay can trigger Combustion, which deals AoE damage to the target and enemies nearby.",
+      "zh": "混合异常-爆炸：燃烧和腐化异常混合，可以对目标及周围的敌人造成大量伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1655,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1085",
+      "en": "A combination of Shock and Decay can trigger Miasma, which deals DOT damage to the target and nearby enemies.",
+      "zh": "混合异常-瘴气：电击和腐化异常混合，可以对目标造成持续性真实伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1656,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1086",
+      "en": "Normal damage can be converted into Fire, Corrosive, or Lightning damage by a weapon inscription.",
+      "zh": "普通伤害的武器可以通过铭刻将伤害类型转化为火焰、腐蚀或雷电伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1657,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1087",
+      "en": "Ascensions, solid weapons, and Occult Scrolls are absolutely necessary to an effective play-style!",
+      "zh": "想要组建一套完美的玩法，觉醒、武器、秘卷缺一不可。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1658,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1088",
+      "en": "Each hero has a different play-style, you can preview them and their powers to apply better Ascensions in the combat.",
+      "zh": "每个英雄都有不同的成长方向，提前了解你的英雄能够更好地选择合适的觉醒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1659,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1089",
+      "en": "Pay attention to the glowing crack in the wall, it's the entrance to the Vault.",
+      "zh": "留意墙壁上的发光裂隙，那里是通往藏宝室的入口。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1660,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1090",
+      "en": "The Vault is your primary source of Occult Scrolls besides chests.",
+      "zh": "藏宝室是秘卷的最大产出地。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1661,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1091",
+      "en": "Peddler will offer an Occult Scroll discount if you have \"Haggle\" talent.",
+      "zh": "持有“讨价还价”天赋时，行脚商的秘卷会以较低的价格出售。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1662,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1092",
+      "en": "The Peddler can provide you with supplies, weapons, and even sometimes an Occult Scroll in the battlefield!",
+      "zh": "行脚商可以给你提供战场内的补给。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1663,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6074",
+      "en": "Press {0} to open backpack",
+      "zh": "使用{0}打开背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1664,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6075",
+      "en": "Press {0} to close backpack",
+      "zh": "使用{0}关闭背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1665,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2010",
+      "en": "Elemental DMG：<sprite name=thunder>Lightning DMG",
+      "zh": "元素伤害： <sprite name=thunder> 雷电伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1666,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2011",
+      "en": "Elemental DMG：<sprite name=fire>Fire DMG",
+      "zh": "元素伤害： <sprite name=fire> 火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1667,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2012",
+      "en": "Elemental DMG：<sprite name=posion>Corrosion DMG",
+      "zh": "元素伤害： <sprite name=poison> 腐蚀伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1668,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2010",
+      "en": "Lightning DMG deals 50% extra damage to Monster with Shield (Blue HP bar). <color=#a89c9c><size=8>\\n\\n<size=18>「Lightning DMG has a chance to deal Shock Effect that damage surrounding enemies and make them take extra damages. \\n*A combination of Shock Effect and Decay Effect will generate a Fusion Effect called <sprite name=duqi>Miasma.       *A combination of Shock Effect and Burning Effect will generate a Fusion Effect called <sprite name=zhihuan>Manipulation. 」",
+      "zh": "雷电伤害对护盾类（蓝色血条）怪物造成额外50%的伤害。<color=#a89c9c><size=8>\\n\\n<size=18>「雷电伤害有几率造成电击异常状态，对目标及周围的敌人造成伤害和增伤效果。\\n*电击和腐化混合触发<sprite name=duqi>瘴气。             *电击和燃烧混合触发<sprite name=zhihuan>傀儡。」",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1669,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2011",
+      "en": "Fire DMG deals 50% extra damage to Monster with Flesh (Red HP bar). <color=#a89c9c><size=8>\\n\\n<size=18>「Fire DMG has a chance to deal Burning Effect that deals a Continuous DMG to the enemy. \\n*A combination of Burning Effect and Decay Effect will generate a Fusion Effect called<sprite name=baozha>Explosion.       *A combination of Burning Effect and Shock Effect will generate a Fusion Effect called <sprite name=zhihuan>Manipulation.」",
+      "zh": "火焰伤害对肉体类（红色血条）怪物造成额外50%的伤害。<color=#a89c9c><size=8>\\n\\n<size=18>「火焰伤害有几率造成燃烧异常状态，使目标受到持续伤害。\\n*燃烧和腐化混合触发<sprite name=baozha>爆炸。             *燃烧和电击混合触发<sprite name=zhihuan>傀儡。」",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1670,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2012",
+      "en": "Corrosion DMG deals 50% extra damage to Monster with Armor (Yellow HP bar).<color=#a89c9c><size=8>\\n\\n<size=18>「Corrosion DMG has a chance to deal Decay Effect that slows down enemies' movement speed. \\n*A combination of Decay Effect and Burning Effect will generate a Fusion Effect called<sprite name=baozha>Explosion.      *A combination of Decay Effect and Shock Effect will generate a Fusion Effect called <sprite name=duqi>Miasma.」",
+      "zh": "腐蚀伤害对护甲类（黄色血条）怪物造成额外50%的伤害。<color=#a89c9c><size=8>\\n\\n<size=18>「腐蚀伤害有几率造成腐化异常状态，使目标移速减缓。\\n*腐化和燃烧混合触发<sprite name=baozha>爆炸。             *腐化和电击混合触发<sprite name=duqi>瘴气。」",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1676,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1064",
+      "en": "<sprite name=Lock>Unable to enter",
+      "zh": "<sprite name=Lock>不可进入",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1677,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6076",
+      "en": "Press {0} to continue",
+      "zh": "{0}继续",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1686,
+      "section": "NormalText",
+      "rawKey": "model_desc_4306|model_desc_6965",
+      "en": "Stay away or destroy them in advance. Also Pay attention to corrosive area; you can dash through it if necessary.",
+      "zh": "远离或提前击碎它们。同时注意躲避残留的毒雾，必要时可以使用冲刺技能穿过毒雾。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1688,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1030",
+      "en": "Are you sure you want to restore all options on Controller to default?",
+      "zh": "将 控制器 恢复为默认设置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1694,
+      "section": "NormalText",
+      "rawKey": "keyitem_name_6001",
+      "en": "Shell",
+      "zh": "炮弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1695,
+      "section": "NormalText",
+      "rawKey": "keyitem_desc_6001",
+      "en": "A shell which is necessary for the Artillery. It can be used to penetrate Yoruhime-Maru's invincible water shield.",
+      "zh": "驱动火炮所必须的炮弹，可以击穿夜姬丸的水幕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1696,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6077",
+      "en": "{0} Display/Hide the cursor",
+      "zh": "{0}唤出/隐藏光标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1699,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2125",
+      "en": "Rogue Henchman, good at using a huge shield, is usually regarded as a brother of Rogue Villain due to its size. However, the Rogue Villain isn't willing to recognize them as their brother due to how they always hides behind their shield.",
+      "zh": "擅长挥舞巨盾的流寇帮凶因为体型原因时常被看作是流寇恶徒的兄弟。 但流寇恶徒似乎并不愿承认这个喜欢蜷缩在巨盾之后的兄弟。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1701,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1033",
+      "en": "Select Save Data",
+      "zh": "切换存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1702,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1033",
+      "en": "Do you want to select this save slot?",
+      "zh": "即将打开存档，是否继续？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1704,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1031|roomchallenge_desc_3020_1031|roomchallenge_desc_3008_1031",
+      "en": "Escort target to designated destination!",
+      "zh": "限定时间护送目标到达目标点!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1709,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1034",
+      "en": "Apology",
+      "zh": "精魄补偿",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1710,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1034",
+      "en": "Dear Players: \\n\\nDue to the error of the saving files, some players are unable to save their game progress. We feel sorry for those inconveniences. Here are <color=#5BF200>{0}</color> Soul Essences for you. Thanks for your support and love! Enjoy the game!",
+      "zh": "亲爱的玩家：\\n\\n由于存档写入异常的情况，导致了部分玩家无法正常的保存游戏进度。对此我们深表歉意，并决定提供 <color=#5BF200>{0}</color> 精魄作为补偿。 感谢你的理解与支持，祝你游戏愉快！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1711,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1034_1",
+      "en": "Claim",
+      "zh": "领取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1712,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1035",
+      "en": "Match expired",
+      "zh": "匹配超时",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1713,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1035",
+      "en": "Match expired, automatically stop matching",
+      "zh": "匹配超时，已自动停止匹配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1731,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1036",
+      "en": "Inactive for a long time",
+      "zh": "长时间未响应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1732,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1036",
+      "en": "Since you are not ready for a long time, you have been removed from the team",
+      "zh": "由于长时间未准备就绪，已离开匹配队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1734,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2013",
+      "en": "You can join random teammates and adventure together via matchmaking. Do not attempt to cheat, or you will be suspended from matchmaking. We wish you a great co-op experience!\\nOnline multiplayer matching uses P2P networking, and the latency will be depended on the connectivity between the host and other players",
+      "zh": "匹配可以让你和其他玩家随机组队一同冒险，希望你在匹配模式中游戏愉快。请勿进行作弊，否则我们将会限制你的匹配功能。\\n多人游戏使用P2P的联机方式，网络延迟取决于玩家与房主之间的连接情况",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1735,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1037",
+      "en": "Do you want to exit?\\n<size=18><color=red>(You are the host of this game, your exit affects other players' gaming experience)</color></size>",
+      "zh": "你确定要放弃么？\\n（作为本场战斗的主机，你的退出会影响其他玩家的游戏体验！)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1736,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1037",
+      "en": "Host leaves the game",
+      "zh": "主机离开游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1752,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1032|roomchallenge_windesc_3001_1033|roomchallenge_windesc_3020_1032|roomchallenge_windesc_3020_1033|roomchallenge_windesc_3008_1032|roomchallenge_windesc_3008_1033",
+      "en": "Complete stage within limited time to obtain additional rewards",
+      "zh": "限时通过获得额外奖励",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1753,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1032|roomchallenge_losedesc_3001_1033|roomchallenge_losedesc_3020_1032|roomchallenge_losedesc_3020_1033|roomchallenge_losedesc_3008_1032|roomchallenge_losedesc_3008_1033",
+      "en": "Complete stage within limited time to obtain additional rewards",
+      "zh": "限时通过获得额外奖励",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1762,
+      "section": "NormalText",
+      "rawKey": "summon_name_3001_1008|summon_name_3008_1008",
+      "en": "Toxic Smog",
+      "zh": "毒桶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1763,
+      "section": "NormalText",
+      "rawKey": "summon_name_3001_1010|summon_name_3001_1011|summon_name_3008_1010|summon_name_3008_1011|monster_name_3001_39021|monstergallery_name_3902|monstergallerycls_name_5008|monster_name_3020_39021|monster_name_3001_39024|frame_name_2018|emoticon_name_1150|hallgoods_name_1108",
+      "en": "GLUTTONY",
+      "zh": "吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1775,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1065",
+      "en": "<sprite name=Lock>Must complete timed challenge.",
+      "zh": "<sprite name=Lock>需要完成限时挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1782,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1066",
+      "en": "Team Information",
+      "zh": "小队信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1783,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1067",
+      "en": "Display Mouse Pointer",
+      "zh": "唤出鼠标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1785,
+      "section": "NormalText",
+      "rawKey": "model_desc_3126|model_desc_3300",
+      "en": "Take cover or seek higher ground when they perform their wave attack, since it is hard to dodge even when being far away. Keep your distance when they run towards you to avoid their melee attacks, and dash out of the way once they get close enough.",
+      "zh": "注意躲避它的冲刺与锤击带来的冲击波，并及时远离它投射的地雷。使用腐蚀伤害可以更快地消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1786,
+      "section": "NormalText",
+      "rawKey": "model_desc_3201",
+      "en": "The Elite Arsonist has a long-range acid thrower that can inflict Decay, making their targets harder to escape. Being above or below them can help avoid their attacks.",
+      "zh": "注意保持距离，毒雾所带来的减速及其危险，背后的毒桶是它的致命弱点。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1787,
+      "section": "NormalText",
+      "rawKey": "model_desc_3203",
+      "en": "The twin mortars on elite lobsters can be temporarily disabled if they take enough damage. The fireball barrage launches one final massive fireball at the end, so be sure to move away quickly if you take cover from the barrage.",
+      "zh": "不要进入炮弹的爆炸范围。 摧毁火炮的发射口可以中断敖龙的攻击。瞄准它的头部弱点进行打击可以更快地消灭它。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1793,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1034|roomchallenge_desc_3020_1034|roomchallenge_desc_3008_1034",
+      "en": "1034",
+      "zh": "1034",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1794,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1034|roomchallenge_windesc_3020_1034|roomchallenge_windesc_3008_1034",
+      "en": "1034",
+      "zh": "1034",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1795,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1034|roomchallenge_losedesc_3001_1044|roomchallenge_losedesc_3020_1034|roomchallenge_losedesc_3020_1044|roomchallenge_losedesc_3008_1034|roomchallenge_losedesc_3008_1044",
+      "en": "Elite Beetle appears!",
+      "zh": "精英独角金龟出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1801,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3001",
+      "en": "Aberrations among Horned Beetles, whose mutations enable them to absorb even more evil energy to become humongous and resilient.",
+      "zh": "独角金龟中的异类，独特的异变使得他们吸收了更多的妖气，继而变得体型庞大且生命力顽强。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1802,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3126",
+      "en": "As a patrol commander, the Elite Yakshas leads various Yaksha of the Seas.",
+      "zh": "夜叉中的强者，作为驻海巡守统领着各部巡海夜叉。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1803,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3201",
+      "en": "Elite outlaws who love poison more than flames. Their larger frames haven't diminished their nimbleness one bit.",
+      "zh": "喜爱剧毒胜于烈焰的流寇强者，更加庞大的体型并未降低他们的灵活性。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1807,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1035|roomchallenge_desc_3020_1035|roomchallenge_desc_3008_1035",
+      "en": "1035",
+      "zh": "1035",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1808,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1036|roomchallenge_desc_3020_1036|roomchallenge_desc_3008_1036",
+      "en": "1036",
+      "zh": "1036",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1809,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1035|roomchallenge_windesc_3020_1035|roomchallenge_windesc_3008_1035",
+      "en": "1035",
+      "zh": "1035",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1810,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1036|roomchallenge_windesc_3020_1036|roomchallenge_windesc_3008_1036",
+      "en": "1036",
+      "zh": "1036",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1811,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1035|roomchallenge_losedesc_3001_1045|roomchallenge_losedesc_3020_1035|roomchallenge_losedesc_3020_1045|roomchallenge_losedesc_3008_1035|roomchallenge_losedesc_3008_1045",
+      "en": "Elite Arsonist appears!",
+      "zh": "精英流寇纵毒者出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1812,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1036|roomchallenge_losedesc_3001_1046|roomchallenge_losedesc_3020_1036|roomchallenge_losedesc_3020_1046|roomchallenge_losedesc_3008_1036|roomchallenge_losedesc_3008_1046",
+      "en": "Elite Yaksha appears!",
+      "zh": "精英巡海夜叉出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1822,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1037|roomchallenge_desc_3020_1037|roomchallenge_desc_3008_1037",
+      "en": "1037",
+      "zh": "1037",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1823,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1037|roomchallenge_windesc_3020_1037|roomchallenge_windesc_3008_1037",
+      "en": "1037",
+      "zh": "1037",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1824,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1037|roomchallenge_losedesc_3001_1047|roomchallenge_losedesc_3020_1037|roomchallenge_losedesc_3020_1047|roomchallenge_losedesc_3008_1037|roomchallenge_losedesc_3008_1047",
+      "en": "Elite Corrupt Monk appears!",
+      "zh": "精英虚妄僧出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1825,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1038|roomchallenge_desc_3020_1038|roomchallenge_desc_3008_1038",
+      "en": "1038",
+      "zh": "1038",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1826,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1039|roomchallenge_desc_3020_1039|roomchallenge_desc_3008_1039",
+      "en": "1039",
+      "zh": "1039",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1827,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1040|roomchallenge_desc_3020_1040|roomchallenge_desc_3008_1040",
+      "en": "1040",
+      "zh": "1040",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1828,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1041|roomchallenge_desc_3020_1041|roomchallenge_desc_3008_1041",
+      "en": "1041",
+      "zh": "1041",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1829,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1042|roomchallenge_desc_3020_1042|roomchallenge_desc_3008_1042",
+      "en": "1042",
+      "zh": "1042",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1830,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1043|roomchallenge_desc_3020_1043|roomchallenge_desc_3008_1043",
+      "en": "1043",
+      "zh": "1043",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1831,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1044|roomchallenge_desc_3020_1044|roomchallenge_desc_3008_1044",
+      "en": "1044",
+      "zh": "1044",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1832,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1045|roomchallenge_desc_3020_1045|roomchallenge_desc_3008_1045",
+      "en": "1045",
+      "zh": "1045",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1833,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1046|roomchallenge_desc_3020_1046|roomchallenge_desc_3008_1046",
+      "en": "1046",
+      "zh": "1046",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1834,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1047|roomchallenge_desc_3020_1047|roomchallenge_desc_3008_1047",
+      "en": "1047",
+      "zh": "1047",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1835,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1038|roomchallenge_windesc_3020_1038|roomchallenge_windesc_3008_1038",
+      "en": "1038",
+      "zh": "1038",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1836,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1039|roomchallenge_windesc_3020_1039|roomchallenge_windesc_3008_1039",
+      "en": "1039",
+      "zh": "1039",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1837,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1040|roomchallenge_windesc_3020_1040|roomchallenge_windesc_3008_1040",
+      "en": "1040",
+      "zh": "1040",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1838,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1041|roomchallenge_windesc_3020_1041|roomchallenge_windesc_3008_1041",
+      "en": "1041",
+      "zh": "1041",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1839,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1042|roomchallenge_windesc_3020_1042|roomchallenge_windesc_3008_1042",
+      "en": "1042",
+      "zh": "1042",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1840,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1043|roomchallenge_windesc_3020_1043|roomchallenge_windesc_3008_1043",
+      "en": "1043",
+      "zh": "1043",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1841,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1044|roomchallenge_windesc_3020_1044|roomchallenge_windesc_3008_1044",
+      "en": "1044",
+      "zh": "1044",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1842,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1045|roomchallenge_windesc_3020_1045|roomchallenge_windesc_3008_1045",
+      "en": "1045",
+      "zh": "1045",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1843,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1046|roomchallenge_windesc_3020_1046|roomchallenge_windesc_3008_1046",
+      "en": "1046",
+      "zh": "1046",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1844,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1047|roomchallenge_windesc_3020_1047|roomchallenge_windesc_3008_1047",
+      "en": "1047",
+      "zh": "1047",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1847,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1009",
+      "en": "Magical Feather Resupply",
+      "zh": "灵羽补给",
+      "wrapFont": true
+    }
+  ]
+}

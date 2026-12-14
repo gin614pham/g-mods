@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p13",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 5813,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3304_1",
+      "en": "Base DMG of [Mecha Drop] changes to 375% Attack Power. -1.5s Cooldown.",
+      "zh": "天降神兵的基础伤害提升至攻击力*375%，冷却时间-1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5814,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3304_2",
+      "en": "Base DMG of [Mecha Drop] changes to 600% Attack Power. -3s Cooldown.",
+      "zh": "天降神兵的基础伤害提升至攻击力*600%，冷却时间-3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5815,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3304_3",
+      "en": "Base DMG of [Mecha Drop] changes to 825% Attack Power. -3s Cooldown. +1 use.",
+      "zh": "天降神兵的基础伤害提升至攻击力*825%，冷却时间-3秒，使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5816,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3305_1",
+      "en": "Iron Wing's Max HP +25%, taunt duration +1.5s. +70% DMG reduction for 4.5s after Primary Skill",
+      "zh": "铁翼的生命上限+25%，嘲讽时间+1.5秒；释放主要技能后铁翼受到的伤害额外减少70%，持续4.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5817,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3305_2",
+      "en": "Iron Wing's Max HP +50%, taunt duration +3s. +85% DMG reduction for 6s after Primary Skill",
+      "zh": "铁翼的生命上限+50%，嘲讽时间+3秒；释放主要技能后铁翼受到的伤害额外减少85%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5818,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3305_3",
+      "en": "Iron Wing's Max HP +75%, taunt duration +4.5s. +100% DMG reduction for 7.5s after Primary Skill",
+      "zh": "铁翼的生命上限+75%，嘲讽时间+4.5秒；释放主要技能后铁翼受到的伤害额外减少100%，持续7.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5819,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3306_1",
+      "en": "Iron Wing - Strike Mode can release a shockwave forward, dealing DMG based on 300% Attack Power within a 6m range upon impact(CD: 12s). Obtain 1 temporary shockwave use after using [Mecha Drop].",
+      "zh": "铁翼冲击模式下可向前方发射冲击波，命中后在6米范围内造成攻击力*300%的伤害，冷却时间12秒。使用天降神兵后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5820,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3306_2",
+      "en": "Iron Wing - Strike Mode can release a shockwave forward, dealing DMG based on 600% Attack Power within a 6m range upon impact(CD: 10s). Obtain 1 temporary shockwave use after using [Mecha Drop].",
+      "zh": "铁翼冲击模式下可向前方发射冲击波，命中后在6米范围内造成攻击力*600%的伤害，冷却时间10秒。使用天降神兵后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5821,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3306_3",
+      "en": "Iron Wing - Strike Mode can release a shockwave forward, dealing DMG based on 900% Attack Power within a 6m range upon impact(CD: 8s). +60% Total DMG when there is only 1 enemy in the DMG range. Obtain 1 temporary shockwave use after using [Mecha Drop].",
+      "zh": "铁翼冲击模式下可向前方发射冲击波，命中后在6米范围内造成攻击力*900%的伤害，冷却时间8秒，伤害范围内仅有一个敌人时最终伤害提高60%。使用天降神兵后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5822,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3313_1",
+      "en": "-30% Reload Time, +30% Attack Speed of Nona and Iron Wing for 4s when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少30%，小玖和铁翼的攻击速度增加30%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5823,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3313_2",
+      "en": "-40% Reload Time, +45% Attack Speed of Nona and Iron Wing for 4s when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少40%，小玖和铁翼的攻击速度增加45%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5824,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3313_3",
+      "en": "-60% Reload Time, +60% Attack Speed of Nona and Iron Wing for 6s when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少60%，小玖和铁翼的攻击速度增加60%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5825,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3302_1",
+      "en": "+100% Attack Power, +20% Attack Speed.",
+      "zh": "攻击力增加100%，攻击速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5826,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3302_2",
+      "en": "+200% Attack Power, +40% Attack Speed.",
+      "zh": "攻击力增加200%，攻击速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5827,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3302_3",
+      "en": "+350% Attack Power, +60% Attack Speed. Obtain the new melee attack skill which can deal 200% Attack DMG.(CD: 3s)",
+      "zh": "攻击力增加350%，攻击速度增加60%。获得新的近战攻击技能，可造成攻击力*200%的伤害，冷却时间3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5828,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3303_1",
+      "en": "+30% Weapon DMG, +60% Skill DMG for 6s.",
+      "zh": "武器伤害增加30%，技能伤害增加60%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5829,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3303_2",
+      "en": "+60% Weapon DMG, +120% Skill DMG for 6s.",
+      "zh": "武器伤害增加60%，技能伤害增加120%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5830,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3303_3",
+      "en": "+100% Weapon DMG, +200% Skill DMG for 12s.",
+      "zh": "武器伤害增加100%，技能伤害增加200%，持续12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5831,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3304_1",
+      "en": "Base DMG changes to 375% Attack Power. -1.5s Cooldown.",
+      "zh": "基础伤害提升至攻击力*375%，冷却时间-1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5832,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3304_2",
+      "en": "Base DMG changes to 600% Attack Power. -3s Cooldown.",
+      "zh": "基础伤害提升至攻击力*600%，冷却时间-3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5833,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3304_3",
+      "en": "Base DMG changes to 825% Attack Power. -3s Cooldown. +1 use.",
+      "zh": "基础伤害提升至攻击力*825%，冷却时间-3秒，使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5834,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3305_1",
+      "en": "+25% Max HP, +1.5s Taunt Time. -70% DMG taken for 4.5s.",
+      "zh": "生命上限+25%，嘲讽时间+1.5秒。受到的伤害额外减少70%，持续4.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5835,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3305_2",
+      "en": "+50% Max HP, +3s Taunt Time. -85% DMG taken for 6s.",
+      "zh": "生命上限+50%，嘲讽时间+3秒。受到的伤害额外减少85%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5836,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3305_3",
+      "en": "+75% Max HP, +4.5s Taunt Time. -100% DMG taken for 7.5s.",
+      "zh": "生命上限+75%，嘲讽时间+4.5秒。受到的伤害额外减少100%，持续7.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5837,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3306_1",
+      "en": "Deal DMG based on 300% Attack Power, CD: 12s.",
+      "zh": "造成攻击力*300%的伤害，冷却时间12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5838,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3306_2",
+      "en": "Deal DMG based on 600% Attack Power, CD: 10s.",
+      "zh": "造成攻击力*600%的伤害，冷却时间10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5839,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3306_3",
+      "en": "Deal DMG based on 900% Attack Power(CD: 8s). +60% Total DMG when there is only 1 enemy in the DMG range.",
+      "zh": "造成攻击力*900%的伤害，冷却时间8秒，伤害范围内仅有一个敌人时最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5840,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3313_1|talent_briefdesc_5426_1",
+      "en": "-30% Reload Time, +30% Attack Speed for 4s.",
+      "zh": "换弹时间减少30%，攻击速度增加30%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5841,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3313_2|talent_briefdesc_5426_2",
+      "en": "-40% Reload Time, +45% Attack Speed for 4s.",
+      "zh": "换弹时间减少40%；攻击速度增加45%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5842,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3313_3|talent_briefdesc_5426_3",
+      "en": "-60% Reload Time, +60% Attack Speed for 6s.",
+      "zh": "换弹时间减少60%；攻击速度增加60%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5843,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3302",
+      "en": "Increase Attack Speed and Attack Power of Iron Wing.",
+      "zh": "铁翼攻击力和攻击速度增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5844,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3303",
+      "en": "Increase Weapon and Skill DMG after using primary skill.",
+      "zh": "使用主要技能后，武器伤害和技能伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5845,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3304",
+      "en": "Increase Base DMG and decrease cooldown for [Mecha Drop].",
+      "zh": "天降神兵的基础伤害增加，冷却时间减少",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5846,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3305",
+      "en": "Iron Wing gains Max HP and longer taunt duration. DMG reduction after using Primary Skill",
+      "zh": "铁翼的生命上限增加，天降神兵的嘲讽时间增加，且释放主要技能后铁翼受到的伤害减少",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5847,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3306",
+      "en": "Iron Wing - Strike Mode can release a shockwave forward, dealing DMG within a 6m radius upon impact. Obtain 1 temporary shockwave use after using [Mecha Drop].",
+      "zh": "铁翼冲击模式下可向前方发射冲击波，命中后在6米范围内造成伤害。使用天降神兵后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5848,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3308",
+      "en": "Increase Base DMG for [Hardwood Missile].",
+      "zh": "增加硬木飞弹的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5849,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3309",
+      "en": "Increase attack speed of Iron Wing - Fire Mode. After Nona or Iron Wing launches a missile, increase DMG of the next missile fired by the other one.",
+      "zh": "铁翼火力模式下的攻击速度增加。小玖或铁翼发射飞弹后，另一方下一发飞弹的伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5850,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3310",
+      "en": "Iron Wing - Fire Mode can launch tracking missiles from its shoulder cannon to attack enemies. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
+      "zh": "铁翼火力模式下可开启肩炮，发射追踪飞弹攻击敌人。使用主要技能后可获得一次临时使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5851,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3311",
+      "en": "Increase [Hardwood Missile] capacity. Iron Wing launching missiles will restore [Hardwood Missile] uses.",
+      "zh": "增加硬木飞弹的储存上限。铁翼发射飞弹会回复硬木飞弹使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5852,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3313",
+      "en": "Decrease Reload Time and increase Attack Speed of Nona and Iron Wing when reloading an empty magazine.",
+      "zh": "空弹夹装填弹药时，换弹时间减少，小玖和铁翼的攻击速度增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5853,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3316",
+      "en": "For every 1% increase in movement speed, Weapon DMG increases. Increase Movement Speed when use a pistol.",
+      "zh": "每增加1%的移动速度，武器伤害就会增加。使用手枪时移动速度增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5856,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_23412|monster_name_3001_23422|monster_name_3001_23432",
+      "en": "Dragon Oiam",
+      "zh": "钱尤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5860,
+      "section": "NormalText",
+      "rawKey": "state_name_1631|rareitem_name_7007",
+      "en": "Aqua Protection",
+      "zh": "水幕护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5861,
+      "section": "NormalText",
+      "rawKey": "state_name_1635|rareitem_name_7003",
+      "en": "Unlimited Mana",
+      "zh": "无限法力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5862,
+      "section": "NormalText",
+      "rawKey": "state_desc_1631_1|rareitem_desc_7007",
+      "en": "All players recover to full HP and become invincible for 20s.",
+      "zh": "使用后，所有玩家恢复满生命值并进入无敌状态，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5863,
+      "section": "NormalText",
+      "rawKey": "state_desc_1635_1|rareitem_desc_7003",
+      "en": "The Primary Skill cooldown of all players is 0 for 20s.",
+      "zh": "使用后，所有玩家的主要技能的冷却时间为0，效果持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5865,
+      "section": "NormalText",
+      "rawKey": "state_desc_1638_1|state_desc_1878_1",
+      "en": "+(n*10)% Skill DMG",
+      "zh": "技能伤害+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5866,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6741",
+      "en": "Armor Reinforcement",
+      "zh": "小玖-加固装甲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5867,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6742",
+      "en": "Improved Craft",
+      "zh": "小玖-改良工艺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5868,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6743",
+      "en": "Lucky Magazine",
+      "zh": "小玖-幸运弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5869,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6744",
+      "en": "Emergency Function",
+      "zh": "小玖-急救模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5870,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6745",
+      "en": "Aggressive Craft",
+      "zh": "小玖-激进工艺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5871,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6741_1|sublime_desc_6741",
+      "en": "+30 Max HP for Nona, +25% HP for Iron Wing.",
+      "zh": "小玖生命值+30，铁翼生命值+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5872,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6742_1",
+      "en": "+100 DMG for Iron Wing. +100 Base DMG for [Hardwood Missile].",
+      "zh": "铁翼攻击力+100，硬木飞弹的基础伤害+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5873,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6743_1|sublime_desc_6743",
+      "en": "+20% Lucky Shot Chance for 4s after fulfilling the magazine.",
+      "zh": "补满弹夹后，幸运一击几率+20%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5874,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6744_1|sublime_desc_6744",
+      "en": "When Nona is Knocked down, Iron Wing will go revive her .",
+      "zh": "当小玖倒地后，铁翼会对小玖进行救助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5875,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6745_1|sublime_desc_6745",
+      "en": "There is a 25% chance to deal +100% Iron Wing total DMG.",
+      "zh": "铁翼的最终伤害有25%几率增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5876,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6742",
+      "en": "+100 base DMG of [Hardwood Missiles]; +20 Attack Power of Iron Wing for each level of ascensions upgraded.",
+      "zh": "硬木飞弹的基础伤害+100；每提升1级觉醒，铁翼攻击力+20",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5877,
+      "section": "NormalText",
+      "rawKey": "state_name_1639|rareitem_name_7004",
+      "en": "Freezing Spell",
+      "zh": "定身诡术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5878,
+      "section": "NormalText",
+      "rawKey": "state_name_1641|rareitem_name_7005",
+      "en": "Perishing Snap",
+      "zh": "湮灭响指",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5879,
+      "section": "NormalText",
+      "rawKey": "state_desc_1639_1|rareitem_desc_7004",
+      "en": "All enemies will be frozen for 10s.",
+      "zh": "使用后，场上所有敌人会被锁定10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5880,
+      "section": "NormalText",
+      "rawKey": "state_desc_1641_1|rareitem_desc_7005",
+      "en": "Instantly defeat all normal enemies in the area and acquire their EXP automatically.",
+      "zh": "使用后，会立即击败场上所有的普通敌人，并自动获得对应的经验值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5887,
+      "section": "NormalText",
+      "rawKey": "state_name_1643|rareitem_name_7006",
+      "en": "Swift Charge",
+      "zh": "急速狂飙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5888,
+      "section": "NormalText",
+      "rawKey": "state_name_1645|rareitem_name_7009",
+      "en": "Spray Feast",
+      "zh": "子弹倾泻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5889,
+      "section": "NormalText",
+      "rawKey": "state_desc_1643_1",
+      "en": "+100% Movement Speed for all players for 20s. Nearby normal enemies will be defeated instantly for the duration.",
+      "zh": "使用后，所有玩家的移速+100%，持续20秒。在此期间会立即击败周围的普通敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5892,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13720",
+      "en": "Counterviolence",
+      "zh": "以暴制暴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5893,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13721|state_name_1646",
+      "en": "Skilled Trick",
+      "zh": "江湖把戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5894,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13720",
+      "en": "+1x CritX. Weapon DMG has a 50% chance to become a Crit Hit.",
+      "zh": "武器暴击倍率+1x，且武器伤害有50%的几率触发暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5895,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13721",
+      "en": "Every time you use the Weapon Skill, +20% Lucky Shot Chance for 10s (up to 10 stacks).",
+      "zh": "每使用一次武器技能，幸运一击几率+20%，持续10秒（最多10层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5896,
+      "section": "NormalText",
+      "rawKey": "state_desc_1646_1|state_desc_32767_1",
+      "en": "Lucky Shot Chance +(n*20)%",
+      "zh": "幸运一击几率+(n*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5897,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13722|state_name_1668",
+      "en": "Armed Caster",
+      "zh": "战斗法师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5898,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13722",
+      "en": "+50% Skill DMG for every 1x CritX of the held weapon.",
+      "zh": "主武器每有1x暴击倍率，技能伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5899,
+      "section": "NormalText",
+      "rawKey": "state_name_1648|rareitem_name_7010",
+      "en": "Elemental Support",
+      "zh": "元素支援",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5900,
+      "section": "NormalText",
+      "rawKey": "state_desc_1645_1",
+      "en": "+100% Weapon DMG and no ammo consumption for all players for 20s.",
+      "zh": "使用后，所有玩家的武器伤害+100%，并且射击不消耗弹药，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5901,
+      "section": "NormalText",
+      "rawKey": "state_desc_1648_1",
+      "en": "Increase DMG dealt to enemies affected by Elemental Effects for 20s. For every Elemental Effect, +50% DMG dealt.",
+      "zh": "使用后，20秒内所有玩家对处于元素异常的敌人造成的伤害增加。目标每有一种元素异常，伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5903,
+      "section": "NormalText",
+      "rawKey": "state_name_1650|rareitem_name_7011",
+      "en": "Statues Game",
+      "zh": "动静自如",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5904,
+      "section": "NormalText",
+      "rawKey": "state_name_1651",
+      "en": "Statues Game",
+      "zh": "动静自如-移动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5905,
+      "section": "NormalText",
+      "rawKey": "state_name_1652",
+      "en": "Statues Game",
+      "zh": "动静自如-静止",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5906,
+      "section": "NormalText",
+      "rawKey": "state_name_1655|state_name_1909",
+      "en": "Starlight Enhancement",
+      "zh": "星辉强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5907,
+      "section": "NormalText",
+      "rawKey": "state_desc_1650_1",
+      "en": "In the next 20s, players will be invincible while being stationary, and +50% Movement Speed while moving.",
+      "zh": "使用后，20秒内所有玩家在静止不动时会处于无敌状态，移动时移动速度会+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5908,
+      "section": "NormalText",
+      "rawKey": "state_desc_1651_1|state_desc_33879_1",
+      "en": "Movement speed +50%",
+      "zh": "移动速度+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5909,
+      "section": "NormalText",
+      "rawKey": "state_desc_1652_1",
+      "en": "DMG immunity",
+      "zh": "静止时伤害免疫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5910,
+      "section": "NormalText",
+      "rawKey": "state_desc_1655_1",
+      "en": "+2x CritX and Grant a crit hit, cost 0 stacks if hit the weakness.",
+      "zh": "暴击倍率+2x且必定造成暴击，若命中弱点则不消耗层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5913,
+      "section": "NormalText",
+      "rawKey": "state_desc_1663_1",
+      "en": "+(n*100)% DMG",
+      "zh": "造成伤害+(n*100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5919,
+      "section": "NormalText",
+      "rawKey": "state_desc_1668_1",
+      "en": "+(n*50/10000)% Skill DMG",
+      "zh": "技能伤害+(n*50/10000)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5923,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25701_1",
+      "en": "+35% DMG dealt.",
+      "zh": "造成的伤害增加35%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5924,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25702_1",
+      "en": "-50% DMG taken from enemies over 15m away; +50% DMG taken from enemies within 15m",
+      "zh": "受到来自15米外的伤害额外减少50%，受到来自15米内的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5925,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25703_1",
+      "en": "Max Armor/Shield gets doubled. If no Armor/Shield is equipped, obtain Armor/Shield equal to 200% of the max HP, and then the max HP is fixed at 1.",
+      "zh": "护盾/护甲上限翻倍。无护盾/护甲则获得2倍于生命上限的护盾/护甲，之后将生命上限固定为1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5926,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25704_1",
+      "en": "Convert all Shield/Armor to HP and recover 3% Max HP/s (Effects on elite enemy are reduced by 90%)",
+      "zh": "所有护盾/护甲转化为生命值，同时每秒回复3%的最大生命值（精英怪效果减少90%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5927,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25705_1",
+      "en": "When HP is reduced to 0, HP is fixed at 1 for 1s. Dealing each DMG on any enemy within this duration will recover 10% Max HP and 10% Max Shield/Armor. This effect will only trigger once.",
+      "zh": "生命值归零时触发，1秒内生命值将维持在1点。持续时间内每造成一次伤害会回复10%的最大值生命值和10%的最大护盾值/护甲值，该效果仅会触发一次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5928,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25706_1",
+      "en": "Drop 50% of copper when defeated.",
+      "zh": "被击败时掉落50%的铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5929,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25707_1",
+      "en": "Consume 5% total HP when dealing DMG and deal an additional 50% damage (CD: 1s)",
+      "zh": "造成伤害时，消耗自身5%的生命总值，额外造成一次50%的伤害（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5930,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25708_1",
+      "en": "After hitting player, consumes 17% of player's magazine ammo (CD: 2s)",
+      "zh": "命中玩家后，会扣除玩家弹夹内17%的弹药（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5931,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25710_1",
+      "en": "+50% DMG on the first hit against players before taking DMG from players, and -10% movement speed for 10s (up to 3 stacks)",
+      "zh": "受到玩家伤害前，对玩家造成的第1次伤害增加50%，且会使对应玩家的移动速度减低10%，持续10秒（最多3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5932,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25712_1",
+      "en": "+50% Movement Speed and +25% DMG when your Shield/Armor is 0. Doubles the time a shield resets before recharging.",
+      "zh": "当护盾值/护甲值为0时，移动速度增加50%，且所有伤害增加25%，护盾回复的时间间隔翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5933,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25713_1",
+      "en": "Releases a random 10m elemental pulse at own position causing Elemental Effect when affected by Elemental Effect (CD: 6s)",
+      "zh": "受到元素异常时，会在自身位置释放一次范围10米的随机元素脉冲并造成元素异常（冷却时间6秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5934,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25714_1",
+      "en": "There is a 30% chance to inflict an Elemental Effect when dealing DMG on players. Recover 10% Max HP in each Elemental Effect inflicted on players (Elite enemies reduce the effect by 80%). Trigger Max once per second.",
+      "zh": "对玩家造成伤害时有30%的几率造成元素异常。每对玩家造成一次元素异常，回复10%的最大生命值（精英怪效果减少80%），1秒最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5935,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25715_1",
+      "en": "When affected by Elemental Effect, there is a 50% chance to spread theElemental Effect to the player.",
+      "zh": "受到元素异常时，有50%几率将元素异常扩散给玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5936,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25716_1",
+      "en": "-40% Max HP and Max Shield/Armor, and gain 1 extra revive.",
+      "zh": "生命上限与护盾/护甲上限减少40%，同时获得1次额外的重生机会",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5937,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25717_1",
+      "en": "+3% Life Steal when dealing DMG, +50% Max HP. +50% DMG taken (Effects on the elite enemy are reduced by 80%). Trigger at most once in 1s.",
+      "zh": "生命上限提升50%，受到的最终伤害额外增加50%，造成伤害时回复3%的生命值（精英怪效果减少80%），1秒最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5938,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25719_1",
+      "en": "Every time the monster lose 20% of total HP, all negative effects on monster itself will be cleared",
+      "zh": "每损失20%的生命总值，清除自身所有减益状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5939,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25723_1",
+      "en": "Attacks deal additional True DMG equal to 10% of the player's Total HP.",
+      "zh": "攻击会额外造成玩家生命总值10%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5940,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25726_1",
+      "en": "+2.5% Max HP and Max Armor/Shield, +3% DMG, +2% movement speed (up to 20 stacks) for each defeated monster in the same area.",
+      "zh": "同区域内每有一个怪物被击败，生命上限和护盾/护甲上限都增加2.5%，伤害增加3%，移动速度增加2%（最多20层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5941,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25727_1|monsterrelic_desc_25756_1",
+      "en": "When dealing DMG to the player, their current copper amount -10 (can only trigger once per second).",
+      "zh": "对玩家造成伤害时会使玩家的当前铜币数量-10（每1秒最多触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5942,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25729_1",
+      "en": "Gain immunity to Slows and +20% Movement Speed",
+      "zh": "免疫减速效果，移动速度增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5943,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25732_1",
+      "en": "Begin to generate Shield when hitting the players.",
+      "zh": "攻击命中玩家时，护盾将立即开始回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5944,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25733_1",
+      "en": "Recover 3% Max Shield/Armor in each DMG inflicted on players (Effects on elite enemy are reduced by 80%).",
+      "zh": "每对玩家造成一次伤害，回复3%的最大护盾值/护甲值（精英怪效果减少80%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5945,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25734_1",
+      "en": "+100% DMG taken, but DMG taken from each hit won't exceed 14% of total max HP.",
+      "zh": "受到的伤害翻倍，但每次受到的伤害不会超过生命总上限（生命上限+护盾/护甲上限）的14%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5946,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25738_1",
+      "en": "+50% dealing DMG; -50% Max HP.",
+      "zh": "生命上限减少50%，造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5947,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25739_1",
+      "en": "Attacks deal additional True DMG equal to 33% of the player's Max Shield/Armor, which is only valid for Shields/Armor (CD: 1s)",
+      "zh": "攻击会额外造成玩家护盾/护甲上限33%的真实伤害，该伤害仅对护盾/护甲有效（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5948,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25741_1",
+      "en": "Every third attack will inflict Elemental Effect on the player.",
+      "zh": "每第3次攻击会对玩家造成所有元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5949,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25743_1",
+      "en": "+25% Movement Speed and -20% DMG taken.",
+      "zh": "移动速度+25%，受到的伤害额外-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5950,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25746_1",
+      "en": "-0.5% DMG taken for every 1% HP missing",
+      "zh": "每损失1%的生命值，受到的伤害额外减少0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5951,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25748_1",
+      "en": "After hitting player, -25% player's magazine capacity, lasting until the next reload (CD: 2s).",
+      "zh": "命中玩家后，玩家弹夹容量-25%，持续到下次换弹（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5952,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25749_1",
+      "en": "Gain 1 stack of Lightless Shield every 10s. \\nImmune to DMG and control for 1s. The monster can only have up to 1 stack at any given time.",
+      "zh": "每10秒获得1层无光之盾，抵挡伤害后1秒内免疫伤害和控制，最多保留1层无光之盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5953,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25750_1",
+      "en": "Gain 1 stack of Phantom Skin every 6s. A stack is consumed whenever the monster take DMG, restoring 10% of the monster's Shield/Armor (Effects on elite enemy are reduced by 80%). The monster can only have up to 3 stacks of Phantom Skin at any given time.",
+      "zh": "每6秒获得1层幽魂皮肤，受到伤害后会消失，每消耗一层幽魂皮肤，护盾值/护甲值回复30%（精英怪效果减少80%）。总共最多回复3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5954,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25752_1",
+      "en": "Leaves a Lightning area after being defeated.",
+      "zh": "被击败后会形成一片雷电区域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5955,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25754_1",
+      "en": "+30% movement speed when Shield/Armor is not 0.",
+      "zh": "护盾/护甲不为0时，移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5956,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25755_1",
+      "en": "Inflict the Decay Effect on the corresponding player when taking DMG (only trigger once in 8s). Remove decay effect after Dashing in 4s.",
+      "zh": "受到伤害时会使对应玩家进入腐化异常状态（8秒只会触发1次），4秒内使用冲刺技能会解除腐化异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5957,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25757_1",
+      "en": "Dealing damage to the player will increase the remaining cooldown time of their skills by 1s. This effect can trigger at most once every 3s.",
+      "zh": "对玩家造成伤害时会使该玩家技能的剩余冷却时间+1秒（每3秒最多触发1次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5958,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25759_1",
+      "en": "+50% DMG against players in the air.",
+      "zh": "攻击处在空中的玩家时，伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5959,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25761_1",
+      "en": "After being defeated, +100% the dash cooldown time of the corresponding player for 2s.",
+      "zh": "被击败后的2秒内，对应玩家使用的冲刺技能的冷却时间增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5960,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25763_1",
+      "en": "Only 50% of the basic reward will be dropped if other monsters within 7m radius are defeated.",
+      "zh": "自身和周围7米范围内的其他怪物被击败，只会掉落50%的基础奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5961,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25764_1",
+      "en": "After being defeated, recover other monsters' 20% Max HP (Effects on elite enemy are reduced by 95%).",
+      "zh": "被击败后，其他怪物会回复其自身生命总上限的20%（精英怪效果减少95%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5962,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25768_1",
+      "en": "50% chance to inflict a random Elemental Effects when dealing DMG",
+      "zh": "造成伤害时有50%几率随机造成一种元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5963,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25769_1",
+      "en": "Gain immunity to all DMG for 0.5s after every attack. (CD: 2s)",
+      "zh": "每次攻击后，免疫伤害0.5秒（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5964,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25771_1",
+      "en": "+0.5% DMG for each 1% HP lost.",
+      "zh": "生命总值每减少1%，伤害增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5965,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25772_1",
+      "en": "Dealing DMG to a player will cause the player to lose 2% HP per second for 5s (Cannot be stacked).",
+      "zh": "对玩家造成伤害时，会使该玩家每秒损失5%的生命总值，持续5秒（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5966,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25773_1",
+      "en": "-30% DMG taken when your Shield/Armor is not 0; +30% DMG taken when your Shield/Armor is 0.",
+      "zh": "护盾值/护甲值不为0时，受到的最终伤害额外降低30%，护盾值/护甲值为0时，受到的最终伤害额外提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5967,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25774_1",
+      "en": "+40% Movement Speed for 3s after each attack",
+      "zh": "每次攻击后，3秒内移动速度提升40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5968,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25775_1",
+      "en": "Restore full HP when not taking DMG for 4s.",
+      "zh": "4秒内不受任何伤害时，回复满生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5969,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25776_1",
+      "en": "After hitting player, player randomly obtains 1 Cursed Scroll effect for 5s",
+      "zh": "命中玩家后，玩家随机获得1个诅咒秘卷效果，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5970,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25777_1",
+      "en": "+40% Movement speed",
+      "zh": "移动速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5971,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25779_1",
+      "en": "Leaves a Firing area after being defeated",
+      "zh": "被击败后会形成一片火焰区域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5972,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25780_1",
+      "en": "Leaves a Corrosion area after being defeated",
+      "zh": "被击败后会形成一片腐蚀区域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5973,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25781_1",
+      "en": "DMG is converted to Fire DMG and -30% Fire DMG taken.",
+      "zh": "伤害转化为火焰伤害，并且受到的火焰伤害额外降低30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5974,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25782_1",
+      "en": "DMG is converted to Lightning DMG and -30% Lightning DMG taken.",
+      "zh": "伤害转化为雷电伤害，并且受到的雷电伤害额外降低30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5975,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25783_1",
+      "en": "DMG is converted to Corrosion DMG and -30% Corrosion DMG taken.",
+      "zh": "伤害转化为腐蚀伤害，并且受到的腐蚀伤害额外降低30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5976,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25784_1",
+      "en": "When hit by enemies, -10% Movement Speed for 10s. 25% chance to immune to all DMG",
+      "zh": "被命中后移动速度降低10%，持续10秒。有25%的几率免疫所有伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5977,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25785_1",
+      "en": "+15% DMG Dealt for each Cursed Scroll carried by the attacked player.",
+      "zh": "被攻击的玩家每携带1个诅咒秘卷，伤害增加15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5978,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25787_1",
+      "en": "Recover 40% Shield/Armor instantly when the Shield/Armor is broken for the first time.",
+      "zh": "护盾/护甲首次破碎时，会立即恢复40%的护盾值/护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5979,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25788_1",
+      "en": "-2% HP per second when Shields/Armor is full. Restore 100% HP when Shields/Armor gets fully broken.",
+      "zh": "当怪物的护盾/护甲值为100%时，每秒损失2%的生命值，当护盾/护甲值由100%变为0时，立即回复100%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5980,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25790_1",
+      "en": "After dealing DMG, there is a 50% chance to restore 10% Total Max HP (Elite enemies reduce the effect by 80%); 50% chance to deal DMG of 10% Total HP (Elite enemies reduce the effect by 80%). Trigger at most once in 1s.",
+      "zh": "造成伤害后，50%几率回复自身生命总上限的10%（精英怪效果减少80%）； 50%几率对自身造成生命总值10%的伤害（精英怪效果减少80%），1秒最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5981,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25791_1",
+      "en": "When dealing DMG on a player, -4% of total Max HP of the player for 8s. (Up to 10 stacks)",
+      "zh": "对玩家造成伤害时，该玩家的生命总上限减少4%，持续8秒（最多10层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5982,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25794_1",
+      "en": "Dealing DMG within 0.5s upon a DMG taking, restore 20% of the total HP (Health + Shield/Armor) lost from the damage taken.",
+      "zh": "受到伤害后的0.5秒内造成伤害，可以回复本次受到伤害的20%生命总值（生命值+护盾/护甲值）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5983,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25795_1",
+      "en": "Always in Burning Effect, restore 6% of total HP per second (Effects on elite enemy are reduced by 80%). After recovering 25% of Max HP, the healing efficiency decreases to 50% of its original value.",
+      "zh": "自身会一直处于燃烧异常，每秒回复6%生命值（精英怪效果减少80%）。累计回复25%生命值后回复效率衰减至原来的50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5984,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25796_1",
+      "en": "Always in Decay Effect, -20% damage taken and +40% movement speed.",
+      "zh": "自身会一直处于腐化异常，受到的伤害额外降低20%，移动速度增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5985,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25797_1",
+      "en": "Always in Lightning Effect, +50% DMG.",
+      "zh": "自身会一直处于电击异常，伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5986,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25798_1",
+      "en": "Gain immunity to all DMG for 1s after every 3 attacks. (CD: 3s)",
+      "zh": "每3次攻击后，免疫伤害1秒（冷却时间3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5987,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25801_1",
+      "en": "Deal DMG of 15% total Max HP and Shock Effect to players within a 12m radius when Shield/Armor breaks.",
+      "zh": "护盾/护甲破碎时，对自身周围12米范围内的玩家造成电击异常和玩家生命总值15%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5988,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25802_1",
+      "en": "-30% DMG dealing of monster, but each attack deals damage twice.",
+      "zh": "怪物的伤害降低30%，但每次攻击造成两次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5989,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25803_1",
+      "en": "Increase weapon DMG when hitting the player away from you. The further they are, the larger the bonus (up to 100%)",
+      "zh": "命中玩家时增加伤害，与玩家之间的距离越远，获得的伤害加成越高（最高100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5990,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25804_1",
+      "en": "+20% Movement Speed for 3s after inflicting or being inflicted the decay effect.",
+      "zh": "造成或自身处于腐化异常时，移动速度提高20%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5991,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25805_1",
+      "en": "Grants +5% DMG and -3% DMG taken to monster itself for every [Mutual Respect] itself and the nearby monster(s) own.",
+      "zh": "周围每有一名怪物（包括自己）持有秘卷“惺惺相惜”时，自身伤害增加5%，受到的伤害额外减少3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5992,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25806_1",
+      "en": "Gain 2% lost HP per second, while enemies within 15m will gain 25% of the effect（Effects on elite enemy are reduced by 80%）.",
+      "zh": "每秒回复2%已损失的生命值，周围15米内的怪物则获得原效果的25%回复效果（精英怪效果减少80%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5993,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25807_1",
+      "en": "+15% DMG for yourself and monsters within a 15m radius.",
+      "zh": "自身及周围15米范围内的怪物伤害增加15%（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5994,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25808_1",
+      "en": "There is a 70% chance to convert drop copper into ammo when defeated.",
+      "zh": "自身被击败时，掉落的铜币有70%的几率变为弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5995,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25810_1",
+      "en": "After taking DMG, +1 consumption of the corresponding player's secondary skill for 2s. (CD: 6s)",
+      "zh": "受到伤害后，对应玩家的次要技能消耗+1，持续2秒（冷却时间6秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5996,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25811_1",
+      "en": "-70% Attack Interval, dealing 5% True DMG (Current HP+Shield/ Armor)to monster itself in each missing attack, this effect will not knock it down.",
+      "zh": "攻击间隔减少70%，每次攻击未命中会对自身造成生命总值（当前生命值+当前护盾/护甲值）5%的真实伤害，该伤害不会致死",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5997,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25813_1",
+      "en": "Charge 10 points of energy in each attack, up to 200 points of energy. Each point of energy +1% DMG dealt when attacking.",
+      "zh": "每次攻击储存10点能量，最高积累200点能量。攻击时每点能量都会增加1%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5998,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25815_1",
+      "en": "When not within a 12m radius of a hero, gain 1 stack of effect every 0.5s (up to 20 stacks). Lose 1 stack every 0.5s when within a 12m radius of a hero. Each stack + 2% DMG. When at 20 stacks, +10% DMG.",
+      "zh": "自身周围12米内没有英雄时，每0.5秒获得1层状态（最高20层）。反之，每0.5秒失去一层状态。每层状态增加2%伤害，20层时，额外增加10%伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5999,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25817_1",
+      "en": "When dealing DMG to players, -3% random reserve ammo of this player. (CD: 2s)",
+      "zh": "对玩家造成伤害时，该玩家随机减少一种弹药的3%备弹（冷却时间2秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6000,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25818_1",
+      "en": "Release a lightning around the players within a 10m radius in each attack.",
+      "zh": "每次攻击后在周围10米内的玩家身旁释放一道雷电",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6001,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25820_1",
+      "en": "After hitting a player, this player and other players within 5m around them will receive 10% DMG of their total Max HP. (CD: 3s)",
+      "zh": "攻击命中玩家时，该玩家及其周围5米范围内的其他玩家会受到各自生命总值10%的伤害（冷却时间3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6002,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25821_1",
+      "en": "After taking DMG, restore 3% HP per second for 5s (Effects on the elite enemy are reduced by 80%). Trigger at most once in 10s.",
+      "zh": "受到伤害后，每秒回复3%的最大生命值，持续5秒（精英怪效果减少80%），10秒内最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6003,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25823_1",
+      "en": "Charge 10 energy in each attack. (CD: 2s) Every 20 stacks will summon a monster without carrying Curiosity Box.",
+      "zh": "每次攻击储存10点能量（冷却时间2秒）。每积累20点能量，召唤一个不携带秘密魔匣的怪物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6004,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25825_1",
+      "en": "-30% DMG taken for 3s upon taking DMG. (Does not stack)",
+      "zh": "受到伤害后，接下来3秒内受到的最终伤害额外降低30%（不可叠加）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6005,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25827_1",
+      "en": "Generates 1 special shield that blocks 10% of Total Max HP in skill DMG. If no skill DMG in 5s, re-obtain the special shield",
+      "zh": "生成1个特殊护盾，可以抵挡10%生命总上限的技能伤害。5秒内未受到技能伤害，会重新获得特殊护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6006,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25831_1",
+      "en": "Shield recovery will not be stopped but -50% Recovery Speed. (Effects on elite enemy are reduced by 25%)",
+      "zh": "护盾会持续回复，但是护盾回复速度下降50%（精英怪效果额外下降25%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6007,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25833_1",
+      "en": "After dealing DMG to a player, that player gains 2 stacks of effect for 10 seconds. Trigger Max once per second. -1 weapon level that the player holding for each effect (Up to 8 tacks).",
+      "zh": "对玩家造成伤害后，该玩家获得2层状态，持续10秒，1秒最多触发1次。每层状态会使玩家主武器等级-1（最多8层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6008,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25835_1",
+      "en": "15% chance to summon a lightning strike at players' location when dealing DMG to players",
+      "zh": "对玩家造成伤害时，有15%的几率在玩家位置召唤1道落雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6009,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25836_1",
+      "en": "When dealing DMG to players with full shield/armor or during shield recovery, +50% DMG and -20% movement speed for 5s",
+      "zh": "对护盾/护甲为满或者护盾处于回复阶段的玩家造成伤害时，伤害增加50%且玩家移动速度降低20%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6010,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25837_1",
+      "en": "+1% DMG for each 1% total Max HP.",
+      "zh": "每拥有1%的生命总值，伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6011,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25838_1",
+      "en": "Fires 1 Blade Wave at players when taking DMG (CD:5s)",
+      "zh": "受到玩家伤害时，对玩家释放1道剑气（冷却时间5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6012,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25847_1",
+      "en": "+50% DMG, obtain an extra occult scroll when the own scroll is greater than or equal to 3.",
+      "zh": "伤害提升50%，自身秘卷大于等于3个时，额外获得一个秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6013,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25848_1",
+      "en": "+75% DMG when you have more than 50% HP.",
+      "zh": "当生命值高于50%时，伤害增加75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6014,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25850_1",
+      "en": "50% chance to drop 1 coppers when inflicting DMG. +20% DMG taken after dropping copper, up to 5 stacks (Can trigger at most once every 3 seconds)",
+      "zh": "受到伤害时有50%的概率掉落1枚铜币。且掉落铜币后，造成伤害增加20%，最多5层（每3秒最多触发一次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6015,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25906_1",
+      "en": "20% chance to drop double amount of coppers",
+      "zh": "有20%概率掉落双倍铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6016,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25915_1",
+      "en": "+100% duration when affected by Elemental Effect",
+      "zh": "受到元素异常时，元素异常的持续时间翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6017,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25928_1",
+      "en": "After being defeated, player recovers reserve ammo equal to magazine count",
+      "zh": "被击败后，玩家回复与弹夹数量相同的备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6018,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25929_1",
+      "en": "+100% DMG taken from sources within 10m and -10% Movement Speed.",
+      "zh": "受到来自10米内的伤害翻倍，移动速度减缓10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6019,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25946_1",
+      "en": "+0.25% DMG taken for each 1% HP missing.",
+      "zh": "生命值每降低1%，受到的伤害额外增加0.25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6020,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25948_1",
+      "en": "After being defeated by a player, there is a 10% chance to gain 1 stack for this player. (Up to 3 stacks) Consume 1 stack to gain 1 extra level when upgrading the weapon.",
+      "zh": "被击败后，对应玩家有10%的几率获得1层状态（最多3层）。在武器升级时，会消耗1层状态使其额外提升1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6021,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25949_1",
+      "en": "After being defeated by a player, +50% Skill DMG on the player for 3 seconds.",
+      "zh": "被玩家击败后，对应玩家的技能伤害增加50%，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6022,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25950_1",
+      "en": "Initial HP is randomly generated between 50% to 90%.",
+      "zh": "初始生命值随机在50%-90%之间生成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6023,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25951_1",
+      "en": "15% chance to cause only 1 DMG when dealing DMG.",
+      "zh": "造成伤害时有15%的几率仅造成1点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6024,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25952_1",
+      "en": "After being defeated, the corresponding player has a 30% chance to restore the consumed ammo when shooting for 5s.",
+      "zh": "被击败后，对应玩家射击时有30%几率返还消耗的弹药，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6025,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25953_1",
+      "en": "-30% DMG dealing to the player with more than 80% of the total.",
+      "zh": "对生命总值大于80%的玩家造成伤害减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6026,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25954_1",
+      "en": "-0.2% movement speed for each 1% total HP.",
+      "zh": "每拥有1%的生命总值，移速降低0.2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6027,
+      "section": "NormalText",
+      "rawKey": "monsterrelic_desc_25955_1",
+      "en": "Every missing shot causes 10% True DMG of the total HP (Current HP+Shield/ Armor) to monster itself. This effect will not knock it down.",
+      "zh": "每次攻击未命中会对自身造成生命总值（当前生命值+当前护盾/护甲值）10%的真实伤害，该伤害不会致死",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6028,
+      "section": "NormalText",
+      "rawKey": "state_desc_1689_1",
+      "en": "-5% total HP/s.",
+      "zh": "每秒损失5%生命总值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6029,
+      "section": "NormalText",
+      "rawKey": "state_desc_1697_1",
+      "en": "-30% DMG taken",
+      "zh": "受到的伤害-30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6057,
+      "section": "NormalText",
+      "rawKey": "state_name_1689",
+      "en": "Merciless Strike (Monster)",
+      "zh": "无情打击（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6058,
+      "section": "NormalText",
+      "rawKey": "state_name_1710",
+      "en": "Clumsy Throw (Monster)",
+      "zh": "拙劣手艺（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6059,
+      "section": "NormalText",
+      "rawKey": "state_desc_1709_1",
+      "en": "Movement speed +50%, damage dealt +25%, shield recharge speed -100%",
+      "zh": "移动速度+50%，造成的伤害+25%，护盾回复间隔翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6060,
+      "section": "NormalText",
+      "rawKey": "state_desc_1710_1|task_buff_1205_1",
+      "en": "+50% Skill DMG",
+      "zh": "技能伤害+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6063,
+      "section": "NormalText",
+      "rawKey": "state_desc_1716_1",
+      "en": "+(n*15) Max HP/Shield/Armor",
+      "zh": "生命、护盾/护甲上限+(n*15)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6067,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3119_1|talent_desc_3120_1",
+      "en": "Deal 200% DMG when Blazing Meteor hit only 1 enemy. (Blazing Nova needs to hit 3 enemies)",
+      "zh": "火陨仅命中1个敌人时，造成2倍伤害（流星火陨需命中3个敌人）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6068,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3119_2|talent_desc_3120_2",
+      "en": "Deal 200% DMG when Blazing Meteor hits only 1 enemy, and there is a 50% chance to deal 300% DMG. (Blazing Nova needs to hit 3 enemies)",
+      "zh": "火陨仅命中1个敌人时，造成2倍伤害，并有50%几率造成3倍伤害（流星火陨需命中3个敌人）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6069,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3119_3|talent_desc_3120_3",
+      "en": "Deal 300% DMG when Blazing Meteor hits only 1 enemy, and there is a 20% chance to deal 400% DMG. (Blazing Nova needs to hit 6 enemies)",
+      "zh": "火陨仅命中1个敌人时，造成3倍伤害，并有20%几率造成4倍伤害（流星火陨需命中6个敌人）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6070,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3119|talent_intro_3120",
+      "en": "Increases DMG when Blazing Meteor hit only 1 enemy. (Blazing Nova needs to hit 3/3/6 enemies)",
+      "zh": "火陨仅命中1个敌人时，提高所造成的伤害（流星火陨需命中3/3/6个敌人）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6071,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2045_1",
+      "en": "Increase 30% Total DMG if grenades or explosive weapons deal DMG to 3 enemies or fewer",
+      "zh": "触爆手雷和爆炸类武器命中3个及以下敌人时，所造成的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6072,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2045_2",
+      "en": "Increase 45% Total DMG if grenades or explosive weapons deal DMG to 5 enemies or fewer",
+      "zh": "触爆手雷和爆炸类武器命中5个及以下敌人时，所造成的最终伤害提高45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6073,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2045_3",
+      "en": "Increase 60% Total DMG if grenades or explosive weapons deal DMG to 7 enemies or fewer",
+      "zh": "触爆手雷和爆炸类武器命中7个及以下敌人时，所造成的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6074,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2045_1",
+      "en": "+30% DMG when hitting 3 enemies or lower.",
+      "zh": "命中3个及以下敌人时，所造成的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6075,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2045_2",
+      "en": "+45% DMG when hitting 5 enemies or lower.",
+      "zh": "命中5个及以下敌人时，所造成的最终伤害提高45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6076,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2045_3",
+      "en": "+60% DMG when hitting 7 enemies or lower.",
+      "zh": "命中7个及以下敌人时，所造成的最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6077,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2045",
+      "en": "Increase DMG if grenades or explosive weapons deal DMG to enemies.",
+      "zh": "触爆手雷和爆炸类武器命中一定数量的敌人时，提高所造成的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6099,
+      "section": "NormalText",
+      "rawKey": "state_name_1755",
+      "en": "Extra Surprise (Monster)",
+      "zh": "额外惊喜（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6100,
+      "section": "NormalText",
+      "rawKey": "talent_name_2220",
+      "en": "Gigantic Explosion",
+      "zh": "巨型爆破",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6101,
+      "section": "NormalText",
+      "rawKey": "talent_name_2227|state_name_33506|state_name_33507|seasonsuit_name_15215",
+      "en": "Tranquil Wind",
+      "zh": "以逸待劳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6102,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2220_1",
+      "en": "+2m displacement range and AoE of Leap",
+      "zh": "跃击的位移距离+2米，伤害范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6103,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2220_2",
+      "en": "+4m displacement range and AoE of Leap",
+      "zh": "跃击的位移距离+4米，伤害范围+4米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6104,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2220_3",
+      "en": "+6m displacement range and AoE of Leap. +20% Leap DMG for each enemy within the range of Leap.",
+      "zh": "跃击的位移距离+6米，伤害范围+6米，伤害范围内每存在一个敌人，跃击的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6105,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2221_1",
+      "en": "-20% Leap cooldown. After using Leap, +30 max Armor for 7s.",
+      "zh": "跃击的冷却时间减少20%，使用跃击后，护甲上限+30，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6106,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2221_2",
+      "en": "-40% Leap cooldown. After using Leap, +60 max Armor for 7s.",
+      "zh": "跃击的冷却时间减少40%，使用跃击后，护甲上限+60，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6107,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2221_3",
+      "en": "-60% Cooldown and have a 30% chance to reset Cooldown. After using Leap, +100 max Armor for 7s.",
+      "zh": "跃击的冷却时间减少60%，且有30%的几率重置冷却时间，使用跃击后，护甲上限+100，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6108,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2222_1|talent_briefdesc_2222_1|talent_intro_2222",
+      "en": "+5% total Leap DMG for 1m displacement of Leap.",
+      "zh": "跃击时每位移1米，跃击的最终伤害提高5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6109,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2223_1",
+      "en": "After a Leap, +75% weapon and Skill DMG for 6s. Each enemy hit by a shot during this period restores 1 point of Armor (up to 12 HP/s).",
+      "zh": "跃击结束后的6秒内，武器和技能伤害增加75%。期间每射击命中一个敌人，回复1点护甲值（每秒最多12点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6110,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2223_2",
+      "en": "After a Leap, +100% weapon and Skill DMG for 6s. Each enemy hit by a shot during this period restores 2 point of Armor (up to 18 HP/s).",
+      "zh": "跃击结束后的6秒内，武器和技能伤害增加100%。期间每射击命中一个敌人，回复2点护甲值（每秒最多18点）",
+      "wrapFont": true
+    }
+  ]
+}

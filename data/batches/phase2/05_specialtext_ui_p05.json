@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p05",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 14731,
+      "section": "SpecialText",
+      "rawKey": "specialtext_880",
+      "en": "Season Tasks and Rewards",
+      "zh": "赛季任务和奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14732,
+      "section": "SpecialText",
+      "rawKey": "specialtext_881",
+      "en": "Each season comes with season tasks. Completing tasks will grant soul essence and increase your season levels. Upon reaching certain season levels, special rewards can be obtained. You can view the details by clicking on the season icon.",
+      "zh": "每个赛季都会有赛季任务，完成任务可获得精魄奖励并提升赛季等级。到达一定赛季等级后可获得特殊奖励。具体内容可点击赛季图标进行查看。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14733,
+      "section": "SpecialText",
+      "rawKey": "specialtext_882",
+      "en": "Arcane Ascension Mechanism",
+      "zh": "秘能觉醒机制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14734,
+      "section": "SpecialText",
+      "rawKey": "specialtext_883",
+      "en": "Only available in Nightmare and Reincarnation difficulty. At the start of battles, you can choose one from: Thunderous Steps, Elemental Pulses and Thorny Carapace. You will then obtain the Arcane Ascensions through boss drops and multiple-choice chests.",
+      "zh": "仅在噩梦和轮回难度开放。在战斗开始时，可在步步惊雷、元素之环和荆棘外壳中选择一项作为本局的基础秘能。在首领掉落物和宝箱多选奖励中，可拾取秘能玉从而获得相应的秘能觉醒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14735,
+      "section": "SpecialText",
+      "rawKey": "specialtext_884",
+      "en": "Seasons",
+      "zh": "赛季模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14736,
+      "section": "SpecialText",
+      "rawKey": "specialtext_885",
+      "en": "Season 1 - [Arcane Ascensions]. Each season has its unique gameplay, bidding players farewell after the season ends.",
+      "zh": "第一赛季——秘能觉醒。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14737,
+      "section": "SpecialText",
+      "rawKey": "specialtext_886",
+      "en": "Arcane Ascensions",
+      "zh": "秘能觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14738,
+      "section": "SpecialText",
+      "rawKey": "specialtext_887",
+      "en": "Thunder roars, an unknown power scattered on the mortal realm, seemingly originating from occult scrolls. After extensive exploration, it was discovered that there were three scrolls that could absorb this power. Thus, the era of [Arcane Ascensions] starts from now on...",
+      "zh": "惊雷划空，不知名的力量散落人间，与秘卷似出同源。经过长时间的摸索，发现有三个秘卷可吸收这股力量为己所用，自此秘能觉醒开启……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14739,
+      "section": "SpecialText",
+      "rawKey": "specialtext_888",
+      "en": "There are Arcane Jades with three different qualities",
+      "zh": "有三种不同品质的秘能玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14740,
+      "section": "SpecialText",
+      "rawKey": "specialtext_889",
+      "en": "The jade contains mysterious power. Pick up to obtain 1 Arcane Ascension",
+      "zh": "蕴含神秘力量的玉石。拾取可获得一个秘能觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14741,
+      "section": "SpecialText",
+      "rawKey": "specialtext_890",
+      "en": "The jade contains mysterious power. Pick up to select 1 of 2 Arcane Ascensions",
+      "zh": "蕴含神秘力量的玉石。拾取可在2个秘能觉醒中选择1项获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14742,
+      "section": "SpecialText",
+      "rawKey": "specialtext_891",
+      "en": "The jade contains mysterious power. Pick up to select 1 of 3 Arcane Ascensions",
+      "zh": "蕴含神秘力量的玉石。拾取可在3个秘能觉醒中选择1项获得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14743,
+      "section": "SpecialText",
+      "rawKey": "specialtext_892",
+      "en": "Quest",
+      "zh": "任务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14744,
+      "section": "SpecialText",
+      "rawKey": "specialtext_893",
+      "en": "Season Level",
+      "zh": "赛季等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14745,
+      "section": "SpecialText",
+      "rawKey": "specialtext_894",
+      "en": "Season",
+      "zh": "赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14746,
+      "section": "SpecialText",
+      "rawKey": "specialtext_895",
+      "en": "Pinned Task",
+      "zh": "置顶任务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14747,
+      "section": "SpecialText",
+      "rawKey": "specialtext_896",
+      "en": "Sort by progress",
+      "zh": "按进度排序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14748,
+      "section": "SpecialText",
+      "rawKey": "specialtext_897",
+      "en": "Incomplete",
+      "zh": "未完成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14749,
+      "section": "SpecialText",
+      "rawKey": "specialtext_898",
+      "en": "Gameplay",
+      "zh": "玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14750,
+      "section": "SpecialText",
+      "rawKey": "specialtext_899",
+      "en": "Season Tasks",
+      "zh": "赛季任务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14751,
+      "section": "SpecialText",
+      "rawKey": "specialtext_900",
+      "en": "Tasks completed this time:",
+      "zh": "本次完成任务：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14752,
+      "section": "SpecialText",
+      "rawKey": "specialtext_901",
+      "en": "Reward",
+      "zh": "奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14753,
+      "section": "SpecialText",
+      "rawKey": "specialtext_902",
+      "en": "Complete tasks can level up season grades and obtain corresponding rewards",
+      "zh": "完成任务可提升赛季等级，并获取对应等级奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14754,
+      "section": "SpecialText",
+      "rawKey": "specialtext_903",
+      "en": "Season grade levelled up",
+      "zh": "赛季等级提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14755,
+      "section": "SpecialText",
+      "rawKey": "specialtext_904",
+      "en": "Reward unlocked",
+      "zh": "解锁奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14756,
+      "section": "SpecialText",
+      "rawKey": "specialtext_905",
+      "en": "Explosion Range",
+      "zh": "爆炸范围",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14757,
+      "section": "SpecialText",
+      "rawKey": "specialtext_906",
+      "en": "Claim",
+      "zh": "领取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14758,
+      "section": "SpecialText",
+      "rawKey": "specialtext_907",
+      "en": "Selected",
+      "zh": "已选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14759,
+      "section": "SpecialText",
+      "rawKey": "specialtext_908",
+      "en": "Used Hero:",
+      "zh": "已使用英雄：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14760,
+      "section": "SpecialText",
+      "rawKey": "specialtext_909",
+      "en": "Used Spiritual Blessing:",
+      "zh": "已使用灵佑：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14761,
+      "section": "SpecialText",
+      "rawKey": "specialtext_910",
+      "en": "Reincarnation-9",
+      "zh": "轮回-九",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14762,
+      "section": "SpecialText",
+      "rawKey": "specialtext_911",
+      "en": "During the adventure, you may encounter the Training Master, from whom you can accept tasks to receive blessings and curses. Upon completion, curses are removed. (Vault and boss stages do not count towards progress.)",
+      "zh": "在冒险过程中可遇到<color=yellow>训练大师</color>，向其领取任务后可获得<color=yellow>祝福与厄运</color>。完成任务后，厄运移除。（藏宝室与首领关卡不计任务进度）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14763,
+      "section": "SpecialText",
+      "rawKey": "specialtext_912",
+      "en": "In Process",
+      "zh": "进行中任务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14764,
+      "section": "SpecialText",
+      "rawKey": "specialtext_913",
+      "en": "Ended",
+      "zh": "已结束任务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14765,
+      "section": "SpecialText",
+      "rawKey": "specialtext_914",
+      "en": "Replace a random <color=#5ADF89>normal inscription</color=#5ADF89> of the selected weapon with a <color=#7DCAF7>rare inscription</color=#7DCAF7>.",
+      "zh": "提升1条<color=#5ADF89>普通铭刻</color=#5ADF89>为<color=#7DCAF7>稀有铭刻</color=#7DCAF7>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14766,
+      "section": "SpecialText",
+      "rawKey": "specialtext_915",
+      "en": "Replace a random non-exclusive inscription of the selected weapon with an <color=#FF8500> exclusive inscription </color=#FF8500>.",
+      "zh": "提升1条铭刻为<color=#FF8500>专属铭刻</color=#FF8500>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14767,
+      "section": "SpecialText",
+      "rawKey": "specialtext_916",
+      "en": "Season 2",
+      "zh": "第二赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14768,
+      "section": "SpecialText",
+      "rawKey": "specialtext_917",
+      "en": "Season 3",
+      "zh": "第三赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14769,
+      "section": "SpecialText",
+      "rawKey": "specialtext_918",
+      "en": "Season 4",
+      "zh": "第四赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14770,
+      "section": "SpecialText",
+      "rawKey": "specialtext_919",
+      "en": "Season 2 - [Destiny Mechanism]. Each season has its unique gameplay, bidding players farewell after the season ends.",
+      "zh": "第二赛季——天枢秘器。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14771,
+      "section": "SpecialText",
+      "rawKey": "specialtext_920",
+      "en": "New Stage of Act 2",
+      "zh": "二幕新关卡",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14772,
+      "section": "SpecialText",
+      "rawKey": "specialtext_921",
+      "en": "Quarter 3",
+      "zh": "第三季度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14773,
+      "section": "SpecialText",
+      "rawKey": "specialtext_922",
+      "en": "Quarter 4",
+      "zh": "第四季度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14774,
+      "section": "SpecialText",
+      "rawKey": "specialtext_923",
+      "en": "Ongoing!",
+      "zh": "进行中！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14775,
+      "section": "SpecialText",
+      "rawKey": "specialtext_924",
+      "en": "Effect:",
+      "zh": "基础效果：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14776,
+      "section": "SpecialText",
+      "rawKey": "specialtext_925",
+      "en": "Base DMG:",
+      "zh": "基础伤害：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14777,
+      "section": "SpecialText",
+      "rawKey": "specialtext_926",
+      "en": "RoF:",
+      "zh": "射击速度：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14778,
+      "section": "SpecialText",
+      "rawKey": "specialtext_927",
+      "en": "Energy Cap:",
+      "zh": "能量上限：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14779,
+      "section": "SpecialText",
+      "rawKey": "specialtext_928",
+      "en": "Energy Restore:",
+      "zh": "能量回复：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14780,
+      "section": "SpecialText",
+      "rawKey": "specialtext_929",
+      "en": "Energy Cost:",
+      "zh": "能量消耗：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14781,
+      "section": "SpecialText",
+      "rawKey": "specialtext_930",
+      "en": "Sorting Method",
+      "zh": "排序方式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14782,
+      "section": "SpecialText",
+      "rawKey": "specialtext_931",
+      "en": "Matching unavailable in past season",
+      "zh": "当前为过往赛季，无法匹配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14783,
+      "section": "SpecialText",
+      "rawKey": "specialtext_932",
+      "en": "button combom",
+      "zh": "组合键",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14784,
+      "section": "SpecialText",
+      "rawKey": "specialtext_933",
+      "en": "The second season has begun!",
+      "zh": "第二赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14785,
+      "section": "SpecialText",
+      "rawKey": "specialtext_934",
+      "en": "This season, we introduce a brand-new gameplay named [Destiny Mechanism]. Players can play a flexible and powerful device and freely combine Almighty Core to customize their combat style. Additionally, Seasonal Rewards are also available for folks to obtain.",
+      "zh": "本赛季我们引入了全新的玩法——天枢秘器，操控灵活且强大的秘器，自由搭配墨核，自定义战斗风格。同时我们还提供了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14786,
+      "section": "SpecialText",
+      "rawKey": "specialtext_935",
+      "en": "Season Gameplay",
+      "zh": "赛季玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14787,
+      "section": "SpecialText",
+      "rawKey": "specialtext_936",
+      "en": "Available only in Nightmare and Reincarnation. At the beginning, you can choose one from Datura, Hound and Matrix as the mechanism for this game. Almighty Core will drop during the combat, which can be equipped in the backpack to enhance the device's abilities.",
+      "zh": "仅在噩梦和轮回难度开放。战斗开始时，可在岚烟、碧霄、守矩中选择一件作为本局的秘器。在战斗过程中会掉落墨核，可在背包内装配墨核，以强化秘器的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14788,
+      "section": "SpecialText",
+      "rawKey": "specialtext_937",
+      "en": "As the demonic aura surged more fiercely, the pressure on the folks also increased. One day, Nona returned from visiting her sect and brought back three devices overflowing with mysterious energy. Once connected with the internal spiritual energy, those devices will unleash incredible power...",
+      "zh": "随着妖气愈发狂涌，侠客们的压力也越来越大。某日，小玖从师门探亲归来，带回了三件外溢神秘能量的造物。造物与体内灵气相连后，有不可思议之威能……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14789,
+      "section": "SpecialText",
+      "rawKey": "specialtext_938",
+      "en": "Mechanism Effect",
+      "zh": "秘器效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14790,
+      "section": "SpecialText",
+      "rawKey": "specialtext_939",
+      "en": "Almighty Core Description",
+      "zh": "墨核说明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14791,
+      "section": "SpecialText",
+      "rawKey": "specialtext_940",
+      "en": "Almighty Core can be equipped in the backpack interface to enhance the the device. There are three kinds of Almighty Core: General, Mechanism-Exclusive, and Hero-Exclusive",
+      "zh": "墨核可在背包界面中进行装配，以强化秘器。墨核总共分为3种：通用墨核、秘器专属、英雄专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14792,
+      "section": "SpecialText",
+      "rawKey": "specialtext_941",
+      "en": "General Almighty Core",
+      "zh": "通用墨核",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14793,
+      "section": "SpecialText",
+      "rawKey": "specialtext_942",
+      "en": "Can be equipped with all three mechanisms, popular and practical.",
+      "zh": "3种秘器均可装配，大众且实用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14794,
+      "section": "SpecialText",
+      "rawKey": "specialtext_943",
+      "en": "Mechanism-Exclusive",
+      "zh": "秘器专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14795,
+      "section": "SpecialText",
+      "rawKey": "specialtext_944",
+      "en": "Only the specific mechanism can be equipped, possessing incredible abilities. Some Almighty Core may even be mutually repulsive and cannot be equipped at the same time.",
+      "zh": "特定秘器才可装配，有不可思议之能，有些墨核甚至会出现互斥，无法同时装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14796,
+      "section": "SpecialText",
+      "rawKey": "specialtext_945",
+      "en": "Hero-Exclusive",
+      "zh": "英雄专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14797,
+      "section": "SpecialText",
+      "rawKey": "specialtext_946",
+      "en": "Closely related to the selected Hero and Device, better compatible with both of their abilities.",
+      "zh": "与所选英雄、秘器息息相关，能更好的兼容二者的能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14798,
+      "section": "SpecialText",
+      "rawKey": "specialtext_947",
+      "en": "Special Event-Dimension Portal",
+      "zh": "通幽石事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14799,
+      "section": "SpecialText",
+      "rawKey": "specialtext_948",
+      "en": "In some stages, Dimension Portal will appear: summoning enemies continuously via costing its own HP. Destroy the Dimension Portal as soon as possible is the wise choice.",
+      "zh": "在某些关卡中，会出现通幽石：以自身血量为代价，持续召唤敌人。尽快摧毁通幽石才是明智的选择。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14800,
+      "section": "SpecialText",
+      "rawKey": "specialtext_949",
+      "en": "Dimension Portal Feature",
+      "zh": "通幽石机制",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14801,
+      "section": "SpecialText",
+      "rawKey": "specialtext_950",
+      "en": "Season 1",
+      "zh": "第一赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14802,
+      "section": "SpecialText",
+      "rawKey": "specialtext_951",
+      "en": "Unlock after defeating the boss",
+      "zh": "击败首领后解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14803,
+      "section": "SpecialText",
+      "rawKey": "specialtext_952",
+      "en": "Destiny Mechanism",
+      "zh": "天枢秘器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14804,
+      "section": "SpecialText",
+      "rawKey": "specialtext_953",
+      "en": "Almighty Core",
+      "zh": "墨核",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14805,
+      "section": "SpecialText",
+      "rawKey": "specialtext_954",
+      "en": "Progression:",
+      "zh": "任务进度：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14806,
+      "section": "SpecialText",
+      "rawKey": "specialtext_955",
+      "en": "Basic Gameplay",
+      "zh": "基础玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14807,
+      "section": "SpecialText",
+      "rawKey": "specialtext_956",
+      "en": "Mechanism and Almighty Core",
+      "zh": "秘器与墨核",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14808,
+      "section": "SpecialText",
+      "rawKey": "specialtext_957",
+      "en": "Almighty cores are categorized into General, Hero-Exclusive and Mechanism-Exclusive. Initially, you can equip up to 3 Almighty Cores, with no restrictions on the types. After defeating a boss, an additional slot will be unlocked, and up to 6 equipable slots. Almighty Cores can be installed or removed at any time.",
+      "zh": "墨核种类分为通用、秘器专属、英雄专属，初始可装配3个墨核，种类不限；每次击败首领后会增加1个装配槽位，最多可装配6个墨核。墨核可以随时装配或卸载。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14809,
+      "section": "SpecialText",
+      "rawKey": "specialtext_958",
+      "en": "· Total 10 types of General Almighty Core. They can be equipped with any mechanism.",
+      "zh": "· 通用墨核共10种，可在任意秘器上进行装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14810,
+      "section": "SpecialText",
+      "rawKey": "specialtext_959",
+      "en": "· Total 3 types of mechanism, each mechanism has 10 types of Almighty cores including Hero-Exclusive and Mechanism-Exclusive",
+      "zh": "· 秘器共3种，每种秘器含有秘器专属、英雄专属在内共10种墨核",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14811,
+      "section": "SpecialText",
+      "rawKey": "specialtext_960",
+      "en": "Datura",
+      "zh": "岚烟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14812,
+      "section": "SpecialText",
+      "rawKey": "specialtext_961",
+      "en": "Hound",
+      "zh": "碧霄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14813,
+      "section": "SpecialText",
+      "rawKey": "specialtext_962",
+      "en": "Matrix",
+      "zh": "守矩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14814,
+      "section": "SpecialText",
+      "rawKey": "specialtext_963",
+      "en": "Mechanism-Exclusive (Mutually repulsive)",
+      "zh": "秘器专属（互斥）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14815,
+      "section": "SpecialText",
+      "rawKey": "specialtext_964",
+      "en": "New gameplay: Dimension Portal",
+      "zh": "新玩法—通幽石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14816,
+      "section": "SpecialText",
+      "rawKey": "specialtext_965",
+      "en": "Dimension Portal",
+      "zh": "通幽石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14817,
+      "section": "SpecialText",
+      "rawKey": "specialtext_966",
+      "en": "Dimension Portals will appear in certain stages and continuously summon enemies. The Dimension Portal will slowly lose its HP, and mechanisms can deal more damage to it. It would be wise to destroy the Dimension Portal as soon as possible.",
+      "zh": "在某些关卡中，会出现通幽石：持续召唤敌人。通幽石会缓慢损失其生命值，秘器可对通幽石造成更多伤害。尽快摧毁通幽石才是明智的选择。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14818,
+      "section": "SpecialText",
+      "rawKey": "specialtext_967",
+      "en": "Scroll Quality - Descending",
+      "zh": "秘卷品质-降序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14819,
+      "section": "SpecialText",
+      "rawKey": "specialtext_968",
+      "en": "Scroll Quality - Ascending",
+      "zh": "秘卷品质-升序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14820,
+      "section": "SpecialText",
+      "rawKey": "specialtext_969",
+      "en": "Pickup Order",
+      "zh": "拾取顺序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14821,
+      "section": "SpecialText",
+      "rawKey": "specialtext_970",
+      "en": "Hero Core",
+      "zh": "英雄核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14822,
+      "section": "SpecialText",
+      "rawKey": "specialtext_971",
+      "en": "Burning Effect",
+      "zh": "燃烧异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14823,
+      "section": "SpecialText",
+      "rawKey": "specialtext_972",
+      "en": "Decay Effect",
+      "zh": "腐化异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14824,
+      "section": "SpecialText",
+      "rawKey": "specialtext_973",
+      "en": "Shock Effect",
+      "zh": "电击异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14825,
+      "section": "SpecialText",
+      "rawKey": "specialtext_974",
+      "en": "Mutually repulsive",
+      "zh": "形态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14826,
+      "section": "SpecialText",
+      "rawKey": "specialtext_975",
+      "en": "You have 10 level 1 General Almighty Cores, click to assemble.",
+      "zh": "玩家开局拥有10个不可丢弃的1级通用墨核，可点击进行装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14827,
+      "section": "SpecialText",
+      "rawKey": "specialtext_976",
+      "en": "You will revive after beating the Boss",
+      "zh": "击败本关Boss后你将复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14828,
+      "section": "SpecialText",
+      "rawKey": "specialtext_977",
+      "en": "Unavailable under Nightmare Level",
+      "zh": "普通和精英难度下，无法进行赛季回溯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14829,
+      "section": "SpecialText",
+      "rawKey": "specialtext_978",
+      "en": "(Auto Loot)",
+      "zh": "（自动拾取）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14830,
+      "section": "SpecialText",
+      "rawKey": "specialtext_979",
+      "en": "Welcome to the Eternal nightmare of demonic bane. You may start your journey of endless adventure after defeating the Boss in the last fight of Hyperborean Jokul",
+      "zh": "妖祸不尽，长梦罔极。击败终北雪山终结战的首领后，可以继续踏上<color=#F15626>愈发艰险</color>的无尽旅程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14831,
+      "section": "SpecialText",
+      "rawKey": "specialtext_980",
+      "en": "The space in the Arsenal is insufficient, and imprinting is not possible.",
+      "zh": "宝库空间不足，无法注灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14832,
+      "section": "SpecialText",
+      "rawKey": "specialtext_981",
+      "en": "Not enough Soul Essence",
+      "zh": "精魄不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14833,
+      "section": "SpecialText",
+      "rawKey": "specialtext_982",
+      "en": "Demon Vanquishment",
+      "zh": "降妖伏魔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14834,
+      "section": "SpecialText",
+      "rawKey": "specialtext_983",
+      "en": "Add/Delete All",
+      "zh": "一键添加/删除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14835,
+      "section": "SpecialText",
+      "rawKey": "specialtext_984",
+      "en": "Demon Spirit Record",
+      "zh": "词条图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14836,
+      "section": "SpecialText",
+      "rawKey": "specialtext_985",
+      "en": "Demon Spirit",
+      "zh": "妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14837,
+      "section": "SpecialText",
+      "rawKey": "specialtext_986",
+      "en": "Summon Bias",
+      "zh": "孵化倾向",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14838,
+      "section": "SpecialText",
+      "rawKey": "specialtext_987",
+      "en": "Acquirement Time",
+      "zh": "时间顺序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14839,
+      "section": "SpecialText",
+      "rawKey": "specialtext_988",
+      "en": "Quick Filter",
+      "zh": "一键筛选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14840,
+      "section": "SpecialText",
+      "rawKey": "specialtext_989",
+      "en": "Fuse All",
+      "zh": "一键聚灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14841,
+      "section": "SpecialText",
+      "rawKey": "specialtext_990",
+      "en": "Please select demon spirits to spirit storage",
+      "zh": "请选择妖灵带入妖灵仓库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14842,
+      "section": "SpecialText",
+      "rawKey": "specialtext_991",
+      "en": "Storage Capacity",
+      "zh": "仓库容量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14843,
+      "section": "SpecialText",
+      "rawKey": "specialtext_992",
+      "en": "Release",
+      "zh": "放生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14844,
+      "section": "SpecialText",
+      "rawKey": "specialtext_993",
+      "en": "Spiritual Puppet Ⅰ",
+      "zh": "灵傀壹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14845,
+      "section": "SpecialText",
+      "rawKey": "specialtext_994",
+      "en": "Spiritual Puppet Ⅱ",
+      "zh": "灵傀贰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14846,
+      "section": "SpecialText",
+      "rawKey": "specialtext_995",
+      "en": "Spiritual Puppet Ⅲ",
+      "zh": "灵傀叁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14847,
+      "section": "SpecialText",
+      "rawKey": "specialtext_996",
+      "en": "Select Ascensions to Remove",
+      "zh": "选择需要移除的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14848,
+      "section": "SpecialText",
+      "rawKey": "specialtext_997",
+      "en": "<sprite name=sck323>Select",
+      "zh": "<sprite name=sck323>选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14849,
+      "section": "SpecialText",
+      "rawKey": "specialtext_998",
+      "en": "<sprite name=sck323>Release",
+      "zh": "<sprite name=sck323>放生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14850,
+      "section": "SpecialText",
+      "rawKey": "specialtext_999",
+      "en": "Demonic Aura Rampage",
+      "zh": "妖气肆虐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14851,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1000",
+      "en": "<color=#B700FF>Special Demonized Enemies</color> appear! Subdue it quickly",
+      "zh": "<color=#B700FF>特殊妖化怪</color>出现！请尽快降伏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14852,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1001",
+      "en": "Demonized Enemies appeared! Please subdue it quickly",
+      "zh": "妖化怪出现！请尽快降伏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14853,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1002",
+      "en": "Demonic Aura Rampage <color=#B700FF>(Special)</color>",
+      "zh": "妖气肆虐 <color=#B700FF>(特殊)</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14854,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1003",
+      "en": "Please subdue the demonize enemy quickly",
+      "zh": "请尽快降伏妖化怪！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14855,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1004",
+      "en": "Select Ascension",
+      "zh": "选择觉醒进行封印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14856,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1005",
+      "en": "Remove Ascension",
+      "zh": "移除觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14857,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1006",
+      "en": "Demon Spirit DMG",
+      "zh": "妖灵伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14858,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1007",
+      "en": "Accelerate explosion speed",
+      "zh": "加快爆炸速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14859,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1008",
+      "en": "Rolling attacks include corrosion balls",
+      "zh": "翻滚攻击中会附带毒球攻击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14860,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1009",
+      "en": "Increase shot count in one turn, after a certain count of shots, it will attack all targets in front",
+      "zh": "增加连射次数，每射击一定次数后会攻击面前的所有目标",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14861,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1010",
+      "en": "Gain DMG reduction, increased resilience, and increased movement speed when HP is low",
+      "zh": "获得伤害减免、韧性增加，血量较低时提高移动速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14862,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1011",
+      "en": "Toxic Spiderling",
+      "zh": "剧毒幼蛛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14863,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1012",
+      "en": "Spider Hunter",
+      "zh": "蜘蛛猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14864,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1013",
+      "en": "Desert Fly",
+      "zh": "大漠飞虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14865,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1014",
+      "en": "Shieldant",
+      "zh": "蚂蚁盾兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14866,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1015",
+      "en": "Desert Titan",
+      "zh": "荒漠泰坦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14867,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1016",
+      "en": "Rogue Torchbearer",
+      "zh": "流寇火炬手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14868,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1017",
+      "en": "Rogue Electrocuter",
+      "zh": "流寇电击者",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14869,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1018",
+      "en": "The Path of Reincarnation is about to begin, please be aware",
+      "zh": "轮回之路即将开启，请留意：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14870,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1019",
+      "en": "Enemy attributes and skills are <color=#F15626>Greatly Enhanced!</color>",
+      "zh": "敌人属性和技能获得<color=#F15626>大幅增强！</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14871,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1020",
+      "en": "<color=#4FD8F1>Spiritual Remnant and Phantom Peddler appear.</color> You can spend soul essence to buy spiritual blessings, enhanced occult scrolls, and enhanced weapons",
+      "zh": "<color=#4FD8F1>灵佑使和奇货商出没。</color>可消耗精魄向其购买灵佑、强化秘卷与强化武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14872,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1021",
+      "en": "Challenging Reincarnation for the first time will <color=#4FD8F1>not consume soul essence</color>. Subsequent challenges will also receive soul essence consumption reduction",
+      "zh": "首次挑战轮回将<color=#4FD8F1>不会消耗精魄</color>。后续轮回挑战中也会获得精魄消耗减免",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14873,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1022",
+      "en": "· You can select up to 2 ascensions of other heroes, and upgrade them later through Golden Goblets",
+      "zh": "·最多可选择2个其他英雄的觉醒，后续可通过金爵进行升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14874,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1023",
+      "en": "· You can remove up to 2 of your own ascensions, and they will not appear first when using the Golden Goblets<color=#17a002>(Removed ascensions that have been upgraded will still take effect)</color>",
+      "zh": "·最多可移除2个自身的觉醒，在使用金爵时不会优先出现<color=#17a002>（已升级的觉醒被移除，效果依旧生效）</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14875,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1024",
+      "en": "Weak Spots",
+      "zh": "破绽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14876,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1025",
+      "en": "\"Weak Spots\" appear on the enemies. Hitting the \"Weak Spots” guarantees critical hit and may cause Unbalance. The [Lethal Line] will be increased when the targets get Unbalanced. \"Weak Spots\" shattered after 6 hits, and consecutive hits on the same [Weak Spot] increase the chance of Unbalance",
+      "zh": "敌人的身上会生成“破绽”，武器命中“破绽”后必定暴击，且有概率使其进入失衡状态。目标失衡可使【终结线】提高。“破绽”在被命中6次后碎裂，连续命中同一个“破绽”会使失衡概率提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14877,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1026",
+      "en": "Ink Spirit",
+      "zh": "墨灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14878,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1027",
+      "en": "Final DMG taken reduced by 60%. Upon recieving a fatal hit, HP stay at 1 and the duration of [Ink Form] is reduced by 2s.",
+      "zh": "受到的最终伤害降低60%。受到致命伤害后生命值维持在1点并减少2秒变身持续时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14879,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1028",
+      "en": "Transforming into Ink Spirit fully restores <color=#6BDCDC>\"Ink Point\"</color> and unlock its limit. Using [Ink Splash] will reduce 0.8s per missing <color=#6BDCDC>\"Ink Point\"</color>. Cost all <color=#6BDCDC>\"Ink Point\"</color> after transformation ends",
+      "zh": "变身时立即回复所有<color=#6BDCDC>“墨韵”</color>并解除<color=#6BDCDC>“墨韵”</color>上限。使用【墨锋四散】时，<color=#6BDCDC>“墨韵”</color>不足则每点对应减少0.8秒。变身结束后将消耗所有<color=#6BDCDC>“墨韵”</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14880,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1029",
+      "en": "Ink Domain",
+      "zh": "浊域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14881,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1030",
+      "en": "Generate a ring-shaped area of 8 to 16 meters around self, dealing 75 Ink DMG every 0.5s to enemies within. During Ink Form, [Ink Domain] will be changed to a 5m radius solid circle",
+      "zh": "与敌人进行战斗期间，以自身为中心生成1个8至16米的环状区域，每0.5秒对区域内的敌人造成75点浊墨伤害。灵墨化形期间【浊域】从环形变为半径5米的圆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14882,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1031",
+      "en": "Ink Point",
+      "zh": "墨韵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14883,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1032",
+      "en": "Capacity is 30 points. -2 <color=#6BDCDC>\"Ink Point\"</color> per second if Momo is not in Ink Spirit status",
+      "zh": "上限30点。非墨灵状态下，每秒减少2点<color=#6BDCDC>“墨韵”</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14884,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1033",
+      "en": "Ink Shade",
+      "zh": "墨影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14885,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1034",
+      "en": "+25% RoF, -25% reload time. If Momo is without Ink Spirit status, gain Ink Shade status when <color=#6BDCDC>\"Ink Point\"</color> is over 15",
+      "zh": "射击速度增加25%，换弹时间减少25%。非墨灵状态下，当<color=#6BDCDC>“墨韵”</color>不少于15点时，获得墨影状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14886,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1035",
+      "en": "Blank Domain",
+      "zh": "清域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14887,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1036",
+      "en": "While inside, restore 10 shields and 2 <color=#6BDCDC>\"Ink Point\"</color> per second, <color=#6BDCDC>\"Ink Point\"</color> will not decay, +30% movement speed",
+      "zh": "自身处于其中时，每秒回复10点护盾值和2点<color=#6BDCDC>“墨韵”</color>，且<color=#6BDCDC>“墨韵”</color>不会随时间减少，移动速度增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14888,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1037",
+      "en": "Click here to enable/disable first-person Ink Domain effects (effective after combat)",
+      "zh": "点击此处开启/关闭第一人称浊域特效（脱离战斗后生效）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14889,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1038",
+      "en": "If you lost your save, you can click the button in the upper right corner of the main interface to provide feedback.",
+      "zh": "存档丢失，可在主界面右上角点击反馈按钮进行反馈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14890,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1039",
+      "en": "They would be control by bot once they are offline",
+      "zh": "队友离线后将被机器人队友托管",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14891,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1040",
+      "en": "Unlock on Level 10. Freely add/remove bot teammates",
+      "zh": "玩家等级不小于10级解锁。可自动补充/删除机器人队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14892,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1041",
+      "en": "Seasonal Data",
+      "zh": "赛季数据",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14893,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1042",
+      "en": "Hide Season Grades",
+      "zh": "隐藏赛季等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14894,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1043",
+      "en": "Season 3 is Available Now!",
+      "zh": "第三赛季已开启！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14895,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1044",
+      "en": "This season introduces a new gameplay - Demon Vanquishment. Defeat then subdue powerful demonized enemies and fight alongside unique demon spirits. Seasonal rewards await you to acquire as well.",
+      "zh": "本赛季我们引入了全新的玩法——降妖伏魔，击败并降伏强大的妖化怪，与独特的妖灵伙伴共同战斗。同时我们还提供了一些赛季奖励以待少侠获取。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14896,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1045",
+      "en": "Available only in Nightmare and Reincarnation difficulties. Encounter special demonized enemies during your adventure. Defeat and subdue them to obtain spirit eggs. Hatch to get demon spirits that follow the player. Each demon spirit have different attributes and abilities with different affixes.",
+      "zh": "仅在噩梦和轮回难度开放。冒险途中会遇到特殊的妖化敌人，击败并降伏后可掉落妖灵蛋。孵化可获得追随玩家的妖灵，每个妖灵拥有不同的词条，从而获得不同的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14897,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1046",
+      "en": "Terrifying monsters emitting dreadful demon aura have appeared. Heroes are summoned to subdue them. After a fierce battle, the demon aura condenses into an egg. Upon closer inspection, the egg exudes spiritual energy and divine light, hinting at a mystical creature within...",
+      "zh": "世间惊现散发着骇人妖气的可怖怪物，侠客们应召前往讨伐。经过一番鏖战将其击败后，漫天的妖气竟凝聚幻化成一枚蛋。近观可见蛋体灵气氤氲、神光流转，似有某种玄奇的生灵蕴育其中......",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14898,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1047",
+      "en": "Encounter demonized enemies during your adventure. Defeat and subdue them to obtain spirit eggs. Hatch to get demon spirits that follow the player",
+      "zh": "冒险途中会遇到特殊的妖化敌人。击败并降伏后可掉落妖灵蛋，孵化可获得追随玩家的妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14899,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1048",
+      "en": "Powerful demonized enemies appear with overwhelming demon aura! After being defeated, they enter a weak state. Players must seize this opportunity to subdue them, or they will reborn. Besides, there are even stronger and special demonized monsters",
+      "zh": "强大的妖化怪伴随泼天的妖气登场！妖化怪在被击败后会进入虚弱状态，玩家需要趁此机会靠近将其降伏，否则妖化怪会重新投入战斗。此外妖化怪之中，也会有更强大、特殊的存在",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14900,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1049",
+      "en": "· Demon Spirit and Affixes",
+      "zh": "· 妖灵与词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14901,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1050",
+      "en": "A mystical creature that can fight alongside players, with innate affixes enhancing demon spirit abilities.",
+      "zh": "可以与玩家并肩作战的玄妙生灵，其天生自带的词条会强化妖灵的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14902,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1051",
+      "en": "Demon spirits are categorized into seven types: Light Armor, Mage, Archer, Guardian, Heavy Armor, Elementalist, and Minikins. Each demon spirit has distinct combat type",
+      "zh": "妖灵分为轻甲锐士、法师、射手、护卫、重装战士、元素使、迷你怪七类，每类妖灵都有着各异的作战倾向。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14903,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1052",
+      "en": "Talent effects automatically unlock as the season level increases. Season talents are only effective in matches with 'Demon Subjugation,' and their effects are closely related to this gameplay.",
+      "zh": "随着赛季等级提升，自动解锁的天赋效果。赛季天赋仅在开启【降妖伏魔】的对局生效，效果也与【降妖伏魔】的玩法息息相关。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14904,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1053",
+      "en": "· Season-exclusive spiritual blessing",
+      "zh": "· 赛季专属灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14905,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1054",
+      "en": "New spiritual blessings related to season gameplay. They can only be drawn in matches with 'Demon Subjugation,' enhancing player abilities related to the season gameplay.",
+      "zh": "与赛季玩法相关的全新灵佑。仅在开启【降妖伏魔】的对局可被抽取，增益玩家与赛季玩法相关的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14906,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1055",
+      "en": "Combine two demon spirits to obtain a new demon spirit that retains some of their attributes. Through spirit fusion, players can experiment with more attribute combinations to cultivate a demon spirit that suits them better.",
+      "zh": "选择两只妖灵进行合成，获得一只保留它们部分词条的新生妖灵。通过聚灵，玩家可尝试更多的词条搭配，培养更适合自身的妖灵。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14907,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1056",
+      "en": "· Demon spirit warehouse and spirit awakening",
+      "zh": "· 妖灵仓库和妖力唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14908,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1057",
+      "en": "After an adventure, players can store demon spirits in the demon spirit warehouse. In the preparation interface, a demon spirit from the warehouse can be brought into battle. Attributes of demon spirits brought from the warehouse will be sealed and require consuming a demon spirit with the same attributes to awaken.",
+      "zh": "冒险结束后，玩家可将妖灵存入妖灵仓库。在备战界面，可将妖灵仓库的一只妖灵带入战场与自己一同作战。从仓库带入场内的妖灵，词条会被封印，需要消耗带有相同词条的妖灵才能唤醒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14909,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1058",
+      "en": "Season talents",
+      "zh": "赛季天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14910,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1059",
+      "en": "The demonized enemy has been subdued",
+      "zh": "妖化怪已被降伏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14911,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1060",
+      "en": "Special",
+      "zh": "特殊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14912,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1061",
+      "en": "Player Buff:",
+      "zh": "己方增益：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14913,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1062",
+      "en": "· Spirit Fusion",
+      "zh": "· 聚灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14914,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1063",
+      "en": "· Season talents",
+      "zh": "· 赛季天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14915,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1064",
+      "en": "· Demonic Aura Rampage",
+      "zh": "· 妖气肆虐",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14916,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1065",
+      "en": "Demonized Enemies",
+      "zh": "妖化怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14917,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1066",
+      "en": "Season 3 - [Demon Vanquishment]. Each season has its unique gameplay, bidding players farewell after the season ends.",
+      "zh": "第三赛季——降妖伏魔。每个赛季都有各自独特的玩法，且在赛季结束后将会暂别玩家。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14918,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1067",
+      "en": "Attack Interval",
+      "zh": "攻击间隔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14919,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1068",
+      "en": "Spell Cooldown",
+      "zh": "法术间隔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14920,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1069",
+      "en": "Reborn Time",
+      "zh": "复活时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14921,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1070",
+      "en": "Demon Spirit Type",
+      "zh": "妖灵类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14922,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1071",
+      "en": "Affixes Count",
+      "zh": "词条数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14923,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1072",
+      "en": "Spirit Storage",
+      "zh": "妖灵仓库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14924,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1073",
+      "en": "Spirit Awake",
+      "zh": "妖力唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14925,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1074",
+      "en": "Awake",
+      "zh": "唤醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14926,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1075",
+      "en": "Summon Bias:",
+      "zh": "孵化倾向：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14927,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1076",
+      "en": "All Demon Spirits",
+      "zh": "全部妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14928,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1077",
+      "en": "Spirit Fusion",
+      "zh": "聚灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14929,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1078",
+      "en": "Main Spirit",
+      "zh": "主灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14930,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1079",
+      "en": "Fusion Result",
+      "zh": "聚灵结果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14931,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1080",
+      "en": "Sell",
+      "zh": "出 售",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14932,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1081",
+      "en": "Preset Template",
+      "zh": "预设",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14933,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1082",
+      "en": "Activated Affixes:",
+      "zh": "已唤醒词条：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14934,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1083",
+      "en": "[Realm of Frost and Inkwash] Exclusive Weapons",
+      "zh": "【墨雪画镜】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14935,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1084",
+      "en": "All Affixes",
+      "zh": "全部词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14936,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1085",
+      "en": "Weapon DMG",
+      "zh": "武器伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14937,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1086",
+      "en": "Demon Spirit Spell",
+      "zh": "妖灵法术",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14938,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1087",
+      "en": "Hero DMG",
+      "zh": "英雄伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14939,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1088",
+      "en": "Survivability",
+      "zh": "生存能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14940,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1089",
+      "en": "Affix Template",
+      "zh": "词条模板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14941,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1090",
+      "en": "Primary Skill Build",
+      "zh": "主要技能流派",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14942,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1091",
+      "en": "Secondary Skill Build",
+      "zh": "次要技能流派",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14943,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1092",
+      "en": "Weapon Build",
+      "zh": "武器流派",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14944,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1093",
+      "en": "Demon Spirit DMG Build",
+      "zh": "妖灵伤害流派",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14945,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1094",
+      "en": "Custom Template",
+      "zh": "自定义模板",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14946,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1095",
+      "en": "Open Editor",
+      "zh": "打开词条编辑器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14947,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1096",
+      "en": "Unsaved",
+      "zh": "未保存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14948,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1097",
+      "en": "Editor",
+      "zh": "编辑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14949,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1098",
+      "en": "Tag:",
+      "zh": "模板标签：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14950,
+      "section": "SpecialText",
+      "rawKey": "specialtext_1099",
+      "en": "Return to Template",
+      "zh": "返回词条模板",
+      "wrapFont": true
+    }
+  ]
+}

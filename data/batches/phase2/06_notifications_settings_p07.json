@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p07",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 7688,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9524|commonnotify_desc_9534",
+      "en": "All",
+      "zh": "全部",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7729,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9528",
+      "en": "•Slightly increased enemies' attributes",
+      "zh": "•怪物属性小幅提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7730,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9529",
+      "en": "•Moderately increased enemies' attributes",
+      "zh": "•怪物属性中幅提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7731,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9530",
+      "en": "•Greatly increased enemies' attributes",
+      "zh": "•怪物属性大幅提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7732,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9531",
+      "en": "•Enemies Skill Enhanced",
+      "zh": "•怪物技能增强",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7737,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9532",
+      "en": "This weapon cannot hit Weak Spot",
+      "zh": "该武器无法命中破绽",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7738,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9533",
+      "en": "-{0}% Soul Essence Cost this run",
+      "zh": "本局游戏精魄消耗-{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7819,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_121",
+      "en": "Arachnophobia Safe Mode",
+      "zh": "蜘蛛恐惧症安全模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7820,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_121",
+      "en": "<b>Arachnophobia Safe Mode:</b>\\nWhen enabled, spiders' appearance will be replaced with other enemies",
+      "zh": "<b>蜘蛛恐惧症安全模式：</b>\\n开启后蜘蛛的外观会替换成其他敌人的形象，游戏玩法和难度不受影响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7821,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_552|remapkey_desc_552",
+      "en": "Nona's Mechanoid Transformation",
+      "zh": "小玖机甲变形",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7822,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_553|remapkey_desc_553",
+      "en": "Emotion Wheel",
+      "zh": "表情轮盘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7897,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9535",
+      "en": "Mage",
+      "zh": "法师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7898,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9536",
+      "en": "Archer",
+      "zh": "射手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7899,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9537",
+      "en": "Guardian",
+      "zh": "护卫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7900,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9538",
+      "en": "Heavy Armor",
+      "zh": "重装战士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7901,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9539",
+      "en": "Light Armor",
+      "zh": "轻甲锐士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7902,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9540",
+      "en": "Select Save Location",
+      "zh": "选择存档位置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7903,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9542",
+      "en": "Spirit Egg Auto-picked",
+      "zh": "妖灵蛋已被自动拾取",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7904,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9543",
+      "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵蛋</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7905,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9544",
+      "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵蛋</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7906,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9545",
+      "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵蛋</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7907,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9546",
+      "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵蛋</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7908,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9547|commonnotify_desc_9552|commondrop_name_5535",
+      "en": "Spirit Egg",
+      "zh": "妖灵蛋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7909,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9548",
+      "en": "$$playername-has found a <color=yellow>Spirit Egg</color>",
+      "zh": "$$playername-标记了一个<color=yellow>妖灵蛋</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7928,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9549",
+      "en": "Custom 1",
+      "zh": "自定义一",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7929,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9550",
+      "en": "Custom 2",
+      "zh": "自定义二",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7930,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9551",
+      "en": "Custom 3",
+      "zh": "自定义三",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7931,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9553",
+      "en": "Demon Spirit Egg (Hatched)",
+      "zh": "妖灵蛋（已孵化）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7932,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9554|clientsg_button_1125_2",
+      "en": "Rare",
+      "zh": "稀有",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7933,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9555",
+      "en": "Unhatched Demon Spirit Egg",
+      "zh": "未孵化的妖灵蛋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7934,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9556",
+      "en": "Hatched demon spirit egg, click to summon a demon spirit",
+      "zh": "已孵化的妖灵蛋，点击后可召唤一只妖灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7935,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9559",
+      "en": "No summoned demon spirit or main spirit set",
+      "zh": "未设置出战妖灵或主灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7936,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9561",
+      "en": "Suitable sub spirits filtered",
+      "zh": "已筛选合适的辅灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7937,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9562",
+      "en": "Copper insufficient, this demon spirit is set to summoned",
+      "zh": "铜币耗尽，该妖灵已设置出战",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7938,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9563",
+      "en": "Fusion Complete, Auto Set as summoned demon spirit",
+      "zh": "聚灵完毕，该妖灵已设置出战",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7949,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9564",
+      "en": "Your demon spirit already has all marked affixes",
+      "zh": "你的妖灵已拥有所有标记词条",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7950,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9565",
+      "en": "The demon spirit brought from spirit storage cannot participate in spirit fusion",
+      "zh": "带入的妖灵无法聚灵!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7951,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9566",
+      "en": "·Defensive Demon Spirit\\n·Strength with stronger defense attribute\\n·As an impenetrable shield, make hero freely unleash firepower to strike at the enemy",
+      "zh": "·生命值属性突出的防御妖灵\\n·防御属性越强，发挥的作用越大\\n·为后方玩家提供可靠的输出环境，更便于痛击敌人弱点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7952,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9567",
+      "en": "·Melee Spell Demon Spirit\\n·Balanced attributes\\n·Melee bonus traits, ideal for charging with players",
+      "zh": "·以物理法术为主的近战妖灵\\n·攻守兼备，各项属性均不俗\\n·词条有近战加成，适合与玩家一同冲锋陷阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7953,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9568",
+      "en": "·Melee Agile Demon Spirit\\n·The more damage taken, the stronger power\\n·Weapon bonus, suitable for weapon builds",
+      "zh": "·灵活敏捷的近战妖灵\\n·受到的伤害越多，愈发的强大\\n·词条有武器加成，适配武器流派玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7954,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9569",
+      "en": "·Spell Firepower Demon Spirit\\n·Various spells with quick spell casting\\n·Primary Skill bonus, suitable for Primary Skill Build",
+      "zh": "·倾泻法术的输出系妖灵\\n·法术种类繁多，并能更快调用法术的施放\\n·词条有主要技能加成，适配主要技能玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7955,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9570",
+      "en": "·Weapon Firepower Demon Spirit\\n·Denser firepower, triggers additional effects through attacks\\n·Secondary Skill bonus, suitable for Secondary Skill Build",
+      "zh": "·火力强劲的远程输出妖灵\\n·具有更密集的输出火力，通过攻击触发额外效果\\n·词条有次要技能加成，适配次要技能玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7983,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9571",
+      "en": "Auto Fusion for the summoned demon spirit or main spirit based on tagged affixes",
+      "zh": "根据标记词条，为出战妖灵或主灵进行自动聚灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7984,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9572",
+      "en": "Select suitable sub spirits for the deployed demon spirit or main spirit based on tagged affixes",
+      "zh": "根据标记词条，为出战妖灵或主灵选择合适的辅灵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7985,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9573",
+      "en": "No sellable demon spirit in the backpack",
+      "zh": "背包内无可出售的妖灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7986,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9574",
+      "en": "All sellable demon spirits carry marked affixes",
+      "zh": "所有可出售妖灵均携带标记词条",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7995,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9575",
+      "en": "Awakening completed",
+      "zh": "已完成唤醒操作",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7996,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9576",
+      "en": "Not enough copper",
+      "zh": "铜币不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7997,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9577",
+      "en": "All affixes awakened",
+      "zh": "已唤醒所有词条",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7998,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9578",
+      "en": "Filtered",
+      "zh": "已筛选",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7999,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9579",
+      "en": "No awakenable affixes",
+      "zh": "没有可唤醒词条",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8004,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9580",
+      "en": "•Traps appeared!",
+      "zh": "•战场内出现陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8005,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9581",
+      "en": "•Traps are scattered throughout stages",
+      "zh": "•战场内陷阱遍布",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8006,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9582",
+      "en": "•Random Medium to Hard Challenge Events",
+      "zh": "•随机的中高难度挑战事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8007,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9583",
+      "en": "•Random Hard Challenge Events",
+      "zh": "•随机的高难度挑战事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8008,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9584",
+      "en": "•Enemies have a chance to carry enhanced affixes",
+      "zh": "•怪物概率附带强化词条",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8009,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9585",
+      "en": "• Spiritual Remnant selling spiritual blessing",
+      "zh": "•出现售卖灵佑的灵佑使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8010,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9586",
+      "en": "•Phantom Peddler selling enhanced equipment appears",
+      "zh": "•出现售卖强化武备的奇货商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8011,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9587",
+      "en": "• Soul Essence Cost -{0}%",
+      "zh": "•精魄消耗-{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8012,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9588",
+      "en": "Please select a demon spirit first",
+      "zh": "请先选择妖灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8013,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9589",
+      "en": "Awake success",
+      "zh": "成功唤醒",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8014,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9590",
+      "en": "•Random Insane Challenge Events",
+      "zh": "•随机的极高难度挑战事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8029,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9591",
+      "en": "Backpack is full, please release some demon spirits first",
+      "zh": "背包已满，请先清理背包",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8038,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_293",
+      "en": "Third-Person Sensitivity",
+      "zh": "第三人称灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8039,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_293",
+      "en": "<b>Third-Person Sensitivity：</b>\\nOnly affect the camera speed in TPS",
+      "zh": "<b>第三人称灵敏度：</b>\\n仅影响第三人称下玩家移动镜头时的速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8049,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2409",
+      "en": "No storage demon spirit alongside ",
+      "zh": "未携带仓库中的妖灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8052,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_528",
+      "en": "Third-Person Horizontal Sensitivity",
+      "zh": "第三人称水平灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8053,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_529",
+      "en": "Third-Person Vertical Sensitivity",
+      "zh": "第三人称垂直灵敏度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8054,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_528",
+      "en": "<b>Third-Person Horizontal Sensitivity：</b>\\nOnly affect the speed of horizontal camera movement via controller in TPS",
+      "zh": "<b>第三人称水平灵敏度：</b>\\n仅影响第三人称下玩家通过控制器水平方向移动镜头时的速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8055,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_529",
+      "en": "<b>Third-Person Vertical Sensitivity：</b>\\nOnly affect the speed of Vertical camera movement via controller in TPS",
+      "zh": "<b>第三人称垂直灵敏度：</b>\\n仅影响第三人称下玩家通过控制器垂直方向移动镜头时的速度。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8060,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2410",
+      "en": "No other demon spirit in the backpack",
+      "zh": "背包内无其他妖灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8061,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9557",
+      "en": "No tagged affixes, please tag in the Demon Spirit Record first",
+      "zh": "未标记词条，请先在词条图鉴进行标记",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8062,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9558",
+      "en": "No Suitable Sub Spirit",
+      "zh": "暂无合适的妖灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8063,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9592",
+      "en": "Successfully Saved",
+      "zh": "保存成功",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8064,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9593",
+      "en": "Unable to add BOT, unlock at level 10",
+      "zh": "目前无法添加机器人队友，10级后解锁此功能",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8154,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2137",
+      "en": " Obtained <color=yellow>$name</color>",
+      "zh": " 已获得<color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8156,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2411",
+      "en": "Please select main sprit and sub sprit",
+      "zh": "请选择放入主灵和辅灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8157,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2412",
+      "en": "Spirit Fusion unavailable now, please increase season level",
+      "zh": "未开启聚灵功能，请提升赛季等级",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8158,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2413",
+      "en": "Unawakened affixes have been auto-marked",
+      "zh": "未唤醒词条已被自动标记",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8159,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2414",
+      "en": "Unawakened affixes have been canceled auto-marking",
+      "zh": "未唤醒词条已取消自动标记",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8162,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9594",
+      "en": "Enhanced·$reward ！",
+      "zh": "你得到了强化·$reward ！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8167,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9595",
+      "en": "Abandon reconnection after {0} seconds",
+      "zh": "{0}秒后可以放弃重连",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8182,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9596",
+      "en": "Abandoning will return to the lobby",
+      "zh": "放弃重连后将会返回大厅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8183,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9597",
+      "en": "Abandoning will continue this adventure alone",
+      "zh": "放弃重连后将会以单人继续本场冒险",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8184,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9598",
+      "en": "Host connect failed, please check the local network and wait for the host to reconnect…",
+      "zh": "与主机连接异常，请检查本地网络并等待主机重新连接...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8185,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9599",
+      "en": "Server connection failed, please check the local network and wait for server to reconnect…",
+      "zh": "与服务器连接异常，请检查本地网络并等待服务器重新连接...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8288,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2415",
+      "en": "Tagged Affixes Has Reached The Limit",
+      "zh": "标记词条已达上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8302,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9600",
+      "en": "The demon spirit is locked",
+      "zh": "妖灵已锁定",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8320,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9601",
+      "en": "Operation too frequent, please try again after one day.",
+      "zh": "操作过于频繁，请一天后再试",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8322,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_122",
+      "en": "Non-matching mode only uses P2P connections",
+      "zh": "非匹配模式仅P2P连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8323,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_122",
+      "en": "<b>Non-matching mode only uses P2P connections：</b>\\nChanging the connection method in multiplayer games only takes effect in non-matching mode and ultimately depends on the host's settings.",
+      "zh": "<b>非匹配模式仅P2P连接：</b>\\n更改多人游戏时的连接方式，仅在非匹配模式下生效，并最终取决于队长的相关设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8324,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9602",
+      "en": "Elementalist",
+      "zh": "元素使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8325,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9603",
+      "en": "Minikins",
+      "zh": "迷你怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8326,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9604",
+      "en": "·Element-affined ranged Demon Spirit\\n·Enhances elemental effects through synergy with player's elemental reactions\\n·Affixes focus on functional buffs, optimized for the Elemental Build.",
+      "zh": "·亲和元素的远程妖灵\\n·与玩家的元素反应形成连携，强化元素影响的效果\\n·词条以功能性增益为主，适配元素流玩法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8327,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9605",
+      "en": "·Unique team combat ability\\n·Sacrifice for buffs, continuously engage in battle\\n·Clustered Minikins can exponentially amplify the effect of affixes",
+      "zh": "·具有独特的团队作战能力\\n·牺牲换取增益，能够源源不断投入战斗\\n·群聚的迷你怪能成倍发挥词条的效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8338,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1231",
+      "en": "Insufficient level will lead to insufficient prerequisites for unlocking some talents",
+      "zh": "等级不足，会导致部分天赋前置条件不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8344,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7268",
+      "en": "Monster·{0}",
+      "zh": "怪物·{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8345,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9607",
+      "en": "You hit the enemy's weak spot!\\nShooting weak spots can deal <color=#DAB340>Crit DMG</color>",
+      "zh": "你命中了敌人的弱点！\\n射击弱点部位可造成<color=#DAB340>暴击伤害</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8346,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9608",
+      "en": "You dealt Lucky Shot!\\nLucky Shot have a chance to deal <color=#FF8500>double</color>, <color=#D900FF>triple</color>, <color=#FF000F>quadruple or more</color>DMG",
+      "zh": "你造成了幸运一击！\\n幸运一击有几率造成<color=#FF8500>二倍</color>、<color=#D900FF>三倍</color>、<color=#FF000F>四倍及以上</color>的多倍伤害",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8347,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9609",
+      "en": "You triggered Fusion Effect!\\n<color=#D95800>Burning</color> and <color=#009a02>Decay</color> mix triggers an explosion,\\ndealing massive DMG to the target and surrounding units and knocking them back",
+      "zh": "你触发了混合异常！\\n<color=#D95800>燃烧</color>和<color=#009a02>腐化</color>混合时触发爆炸，\\n对目标及周围单位造成大量伤害并击退它们",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8348,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9610",
+      "en": "You triggered Fusion Effect!\\n<color=#D95800>Burning</color> and <color=#0bb9f1>Shock</color> mix triggers Manipulation,\\ncausing the target to become confused and attack other nearby enemies",
+      "zh": "你触发了混合异常！\\n<color=#D95800>燃烧</color>和<color=#0bb9f1>电击</color>混合时触发傀儡，\\n使目标混乱并攻击周围的其他敌人",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8349,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9611",
+      "en": "You triggered Fusion Effect!\\n<color=#0bb9f1>Shock</color> and <color=#009a02>Decay</color> mix triggers miasma,\\ndealing continuous true DMG to the target",
+      "zh": "你触发了混合异常！\\n<color=#0bb9f1>电击</color>和<color=#009a02>腐化</color>混合时触发瘴气，\\n对目标持续造成真实伤害",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8354,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9612",
+      "en": "You dealt <color=#0bb9f1>Lightning DMG</color>!\\n<color=#0bb9f1>Lightning DMG</color> is more effective against Shields.",
+      "zh": "你造成了<color=#0bb9f1>雷电伤害</color>！\\n<color=#0bb9f1>雷电伤害</color>对护盾更加有效。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8355,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9613",
+      "en": "You dealt <color=#D95800>Fire DMG</color>!\\n<color=#D95800>Fire DMG</color> is more effective against HP.",
+      "zh": "你造成了<color=#D95800>火焰伤害</color>！\\n<color=#D95800>火焰伤害</color>对生命更加有效。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8356,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9614",
+      "en": "You dealt <color=#009a02>Corrosion DMG</color>!\\n<color=#009a02>Corrosion DMG</color> is more effective against Armor.",
+      "zh": "你造成了<color=#009a02>腐蚀伤害</color>！\\n<color=#009a02>腐蚀伤害</color>对护甲更加有效。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8358,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9615",
+      "en": "Enhance limit reached",
+      "zh": "强化数量已达上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8387,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2417",
+      "en": "Unfinished adventures exist, cannot reset talents",
+      "zh": "有未完的冒险，无法重置天赋",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8388,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2418",
+      "en": "<color=yellow>$name has been destroyed",
+      "zh": "<color=yellow>$name已被销毁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8389,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2419",
+      "en": "<color=#DAC383>Select the curse scroll to be Ineffective $times</color>",
+      "zh": "<color=#DAC383>选择想要失效的诅咒秘卷$times</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8390,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2420",
+      "en": "Ineffective",
+      "zh": "失效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8391,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2421",
+      "en": "Trigger <color=red>[Mistaken Delivery]</color>, Occult Scroll switched to <color=#97875A>$name</color>",
+      "zh": "触发<color=red>【货不对板】</color>，秘卷被替换为<color=#97875A>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8392,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9622",
+      "en": "Custom 4",
+      "zh": "自定义四",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8393,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9623",
+      "en": "Custom 5",
+      "zh": "自定义五",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8394,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9624",
+      "en": "Remaining times: {0}",
+      "zh": "剩余次数：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8395,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9626",
+      "en": "You dealt Lucky Shot!\\nWeapon shots have a chance to deal multiple DMG when hitting enemies.",
+      "zh": "你造成了幸运一击！\\n武器射击命中敌人时有几率造成多倍伤害。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8396,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9627",
+      "en": "Mutex with {0}",
+      "zh": "与{0}互斥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8397,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9629",
+      "en": "Ping set: ({0})",
+      "zh": "已标记套装：（{0}）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8398,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9630",
+      "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：这里有<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8399,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9631",
+      "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：这里有<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8400,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9632",
+      "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：这里有<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8401,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9633",
+      "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：这里有<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8402,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9634",
+      "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：我遇到了<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8403,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9635",
+      "en": "$$playername：<color=yellow>Star Envoy</color> is here",
+      "zh": "$$playername：<color=yellow>星光使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8404,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9636",
+      "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：我遇到了<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8405,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9637",
+      "en": "$$playername：<color=yellow>Star Envoy</color> is here",
+      "zh": "$$playername：<color=yellow>星光使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8406,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9638",
+      "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：我遇到了<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8407,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9639",
+      "en": "$$playername：<color=yellow>Star Envoy</color> is here",
+      "zh": "$$playername：<color=yellow>星光使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8408,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9640",
+      "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：我遇到了<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8409,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9641",
+      "en": "$$playername：<color=yellow>Star Envoy</color> is here",
+      "zh": "$$playername：<color=yellow>星光使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8410,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9642",
+      "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：这里有<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8411,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9643",
+      "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername：我遇到了<color=yellow>星光使</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8412,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9644",
+      "en": "$$playername：<color=yellow>Star Envoy</color> is here",
+      "zh": "$$playername：<color=yellow>星光使</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8413,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9645",
+      "en": "$$playername-has found a <color=yellow>Star Envoy</color>",
+      "zh": "$$playername-标记了一个<color=yellow>星光使</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8414,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9646",
+      "en": "Star Envoy",
+      "zh": "星光使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8415,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9648",
+      "en": "Activation conditions met, no need to add more",
+      "zh": "已达成激活条件，无需再添加",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8416,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9649",
+      "en": "Insufficient activations!",
+      "zh": "剩余次数已用尽，无法选择",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8417,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9651",
+      "en": "Fortune leans on misfortune, you obtained ",
+      "zh": "福兮祸之所倚，你获得了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8418,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9652",
+      "en": "Link On",
+      "zh": "套装已开启",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8419,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9653",
+      "en": "Link Off",
+      "zh": "套装已关闭",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8480,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2422",
+      "en": "Temporary Backpack Full",
+      "zh": "临时背包已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8481,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2426",
+      "en": "Owned same Occult Scroll or [Enhanced] Occult Scroll",
+      "zh": "已拥有相同秘卷或【强化】秘卷",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8482,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9659",
+      "en": "Activated successfully!",
+      "zh": "已激活完成！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8546,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2429",
+      "en": "<color=red>[$name1]</color> has been destroyed, obtain [$name2] ",
+      "zh": "<color=red>【$name1】</color>已销毁，获得【$name2】",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8560,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9662",
+      "en": "Star Envoy did not respond to you...",
+      "zh": "星光使没有回应你...",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8567,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2430",
+      "en": "Select limit reached",
+      "zh": "选择数量已达上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8657,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9666",
+      "en": "Occult Scroll not inserted, unable to connect",
+      "zh": "未选择消耗秘卷，无法接引",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8658,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9667",
+      "en": "Retry Chance: {0}％",
+      "zh": "再来一次概率：{0}％",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8659,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9668",
+      "en": "Reception probability: {0}%.",
+      "zh": "接引概率：{0}％",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8668,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9670",
+      "en": "Seal",
+      "zh": "封印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8669,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9672",
+      "en": "The mysterious power of the Occult Scroll, can only be discovered after collecting all the necessary scrolls",
+      "zh": "神秘未知的秘卷之力，在集齐后才能一探究竟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8764,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1331",
+      "en": "Select quantity exceeded limit",
+      "zh": "选择数量已超出上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8765,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9677",
+      "en": "Deposit",
+      "zh": "存款",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8766,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9678|commonnotify_desc_9699",
+      "en": "Replace",
+      "zh": "置换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8767,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9679",
+      "en": "Reset",
+      "zh": "重随",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8769,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9680",
+      "en": "[Copper Bank]: Withdraw $cash<sprite name=icon_warcash>",
+      "zh": "【铜币银行】：获得$cash<sprite name=icon_warcash>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8770,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9681",
+      "en": "Trigger <color=#e3ce9a>[Arcane Conversion]</color>, Occult Scroll $name1 switched to <color=#e3ce9a>$name2</color>",
+      "zh": "触发<color=#e3ce9a>【新旧交替】</color>，秘卷$name1被替换为<color=#e3ce9a>$name2</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8773,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9682",
+      "en": "Trigger <color=#e3ce9a>[Sweet After Bitter]</color>, return Occult Scroll <color=#e3ce9a>$name</color>",
+      "zh": "触发<color=#e3ce9a>$name</color>，返还秘卷<color=#e3ce9a>$relic</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8774,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9683",
+      "en": "Probability",
+      "zh": "概率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8775,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2138",
+      "en": "Core Link",
+      "zh": "核心套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8776,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2139",
+      "en": "Extra Link",
+      "zh": "次要套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8777,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2141",
+      "en": "General Link",
+      "zh": "通用套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8786,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1332",
+      "en": "Unlock at Season Level 15",
+      "zh": "赛季等级15级解锁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8789,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_123",
+      "en": "Critical Reticle Color",
+      "zh": "暴击准星颜色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8790,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_123",
+      "en": "<b>Crit Reticle Color:</b>\\nAdjust Crit Reticle Color",
+      "zh": "<b>暴击准星颜色：</b>\\n调整暴击敌人后准星颜色。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8793,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9686",
+      "en": "Inserting the selected Occult Scroll will cause <color=#e3ce9a>[Arcane Conversion]</color> to be ineffective, thus cannot be inserted",
+      "zh": "放入所选秘卷会导致<color=#e3ce9a>【新旧交替】</color>失效，因此无法放入",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8795,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9687",
+      "en": "<color=#00FF4F>$$playername1</color> used [Teleport Rescue] to save <color=#00FF4F>$$playername2",
+      "zh": "<color=#00FF4F>$$playername1</color>使用【超距救援】救助了 <color=#00FF4F>$$playername2",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8802,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9688",
+      "en": "<color=red>$name has been destroyed",
+      "zh": "<color=red>$name</color>已被销毁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8803,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_554|remapkey_desc_554",
+      "en": "Link Active Skill",
+      "zh": "套装主动技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8932,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9689",
+      "en": "+15% Skill DMG and Weapon DMG per count, currently +{0}%",
+      "zh": "每点计数可使技能伤害和武器伤害+15%，当前+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8933,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9690",
+      "en": "+15 shield/armor limit per count, currently +{0}",
+      "zh": "每点计数可使护盾或者护甲上限+15点，当前+{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8934,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9691",
+      "en": "+5% Movement Speed for each count, currently +{0}%",
+      "zh": "每点计数可使移动速度+5%，当前+{0}%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8944,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9693",
+      "en": "Trigger<color=#e3ce9a>$name</color>, return<color=#e3ce9a>Blank Scrolls</color>",
+      "zh": "触发<color=#e3ce9a>$name</color>，返还<color=#e3ce9a>空白秘卷</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8947,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1333",
+      "en": "Dual-Core Pack",
+      "zh": "双核组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8948,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1334",
+      "en": "Non-Core Pack",
+      "zh": "次要组合包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8949,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9694",
+      "en": "Weapon Levels are the same, cannot replace",
+      "zh": "武器等级一致，无法置换",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8950,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9695",
+      "en": "Weapon Level replacement successful",
+      "zh": "武器等级置换成功",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8951,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9696",
+      "en": "Insufficient Gold, cannot replace",
+      "zh": "金币不足，无法置换",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8952,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9697",
+      "en": "At least two weapons are required to complete Level Replacement",
+      "zh": "至少需要两把武器才能完成等级置换",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8953,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9698",
+      "en": "Weapons in Transcendent Arsenal cannot replace Level",
+      "zh": "神兵宝库中的武器无法置换等级",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8954,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9700",
+      "en": "Condition {0}",
+      "zh": "条件{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8955,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9701",
+      "en": "Power Gem {0}",
+      "zh": "增幅玉{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8957,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9703",
+      "en": "Condition",
+      "zh": "条件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8958,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9704|commonnotify_desc_2442",
+      "en": "Power Gem",
+      "zh": "增幅玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8959,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2431",
+      "en": "Added all secondary Links",
+      "zh": "已加入所有次要套装",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8980,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9706",
+      "en": "Select All",
+      "zh": "全选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8989,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2432",
+      "en": "$$playername-has found a <color=yellow>Talisman【$name】</color>",
+      "zh": "$$playername-标记了一个<color=yellow>令牌【$name】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 8990,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2433",
+      "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8991,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2434",
+      "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8992,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2435",
+      "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8993,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2436",
+      "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8994,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2438",
+      "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>增幅玉【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8995,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2439",
+      "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>增幅玉【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8996,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2440",
+      "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>增幅玉【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8997,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2441",
+      "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
+      "zh": "$$playername：这里有<color=yellow>增幅玉【$name】</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 8998,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2443",
+      "en": "$$playername-marked <color=yellow>Power Gem【$name】</color>",
+      "zh": "$$playername-标记了<color=yellow>增幅玉【$name】</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9021,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2444",
+      "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9022,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2445",
+      "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9023,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2446",
+      "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9024,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2447",
+      "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
+      "zh": "$$playername：这里有<color=yellow>令牌商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9025,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2448",
+      "en": "Talisman Peddler",
+      "zh": "令牌商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9026,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2449",
+      "en": "$$playername-has found a <color=yellow>Talisman Peddler</color>",
+      "zh": "$$playername-标记了一个<color=yellow>令牌商人</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9027,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1232",
+      "en": "New Pack Type Unlocked",
+      "zh": "有新的组合包类型已解锁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9066,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2452",
+      "en": "Not enough Fortune Gem",
+      "zh": "鸿运砂不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9097,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2453|s6dicespecialitem_name_1019",
+      "en": "Store Membership",
+      "zh": "商店会员",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9098,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2454",
+      "en": "Limit total purchases to 2 items when interacting with the next 1 Peddlers（{0}/{1}）",
+      "zh": "在下1个交互的行脚商处购买的商品不超过2个（{0}/{1}）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9099,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2455",
+      "en": "<color=#6bdcdc>Normal</color>",
+      "zh": "<color=#6bdcdc>普通</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9100,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2456",
+      "en": "<color=#b56eea>Rare</color>",
+      "zh": "<color=#b56eea>稀有</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9101,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2457",
+      "en": "<color=#e4a747>Legendary</color>",
+      "zh": "<color=#e4a747>传说</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9127,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2437",
+      "en": "Talisman",
+      "zh": "令牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9171,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2142",
+      "en": "<color=#00FF4F>$name</color> revives <color=#00FF4F>$$playername</color>",
+      "zh": "<color=#00FF4F>$name</color>复活了 <color=#00FF4F>$$playername",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9304,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9712",
+      "en": "•Added triggerable traps",
+      "zh": "•增加可触发陷阱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9305,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9713",
+      "en": "•Monster skills have been greatly enhanced",
+      "zh": "•怪物技能大幅强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9306,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9714",
+      "en": "•More severe penalty for getting knocked down",
+      "zh": "•倒地后惩罚更严重",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9307,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9715",
+      "en": "•Enemies Skill Enhanced",
+      "zh": "•怪物技能强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9332,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9711",
+      "en": "•Monster attributes have been greatly increased",
+      "zh": "•怪物属性巨幅提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9338,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2459",
+      "en": "Unlock at Season Level {0}",
+      "zh": "赛季等级{0}级解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9350,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2460",
+      "en": "Locked",
+      "zh": "令牌未解锁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 9437,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2461",
+      "en": "【{0}】【{1}】Exclusive",
+      "zh": "【{0}】【{1}】专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9438,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2462",
+      "en": "Spiritual Blessing【{0}】Exclusive",
+      "zh": "灵佑【{0}】专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9440,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2458",
+      "en": "【{0}】Exclusive",
+      "zh": "【{0}】专属",
+      "wrapFont": true
+    }
+  ]
+}

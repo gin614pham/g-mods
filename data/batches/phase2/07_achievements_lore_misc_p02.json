@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p02",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 1009,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1011|roomchallenge_windesc_3020_1011|roomchallenge_windesc_3008_1011",
+      "en": "1011",
+      "zh": "1011",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1010,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1012|roomchallenge_windesc_3001_1023|roomchallenge_windesc_3001_1031|roomchallenge_windesc_3020_1012|roomchallenge_windesc_3020_1023|roomchallenge_windesc_3020_1031|roomchallenge_windesc_3008_1012|roomchallenge_windesc_3008_1023|roomchallenge_windesc_3008_1031",
+      "en": "Escort target to designated destination!",
+      "zh": "限定时间护送目标到达目标点!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1011,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1013|roomchallenge_windesc_3020_1013|roomchallenge_windesc_3008_1013",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止怪物破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1012,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1014|roomchallenge_windesc_3020_1014|roomchallenge_windesc_3008_1014",
+      "en": "Seal is stabilizing",
+      "zh": "封印稳定中",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1013,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1015|roomchallenge_windesc_3020_1015|roomchallenge_windesc_3008_1015",
+      "en": "1015",
+      "zh": "1015",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1014,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1001|roomchallenge_losedesc_3020_1001|roomchallenge_losedesc_3008_1001",
+      "en": "All enemies transform into the Horned Beetle after being defeated",
+      "zh": "敌人被击败后会化身独角金龟",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1015,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1002|roomchallenge_losedesc_3001_1038|roomchallenge_losedesc_3020_1002|roomchallenge_losedesc_3020_1038|roomchallenge_losedesc_3008_1002|roomchallenge_losedesc_3008_1038",
+      "en": "The Elite Horsehead appears!",
+      "zh": "精英马头锐士出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1016,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1003|roomchallenge_losedesc_3020_1003|roomchallenge_losedesc_3008_1003",
+      "en": "#s(182|The enemy explodes after being defeated|9033)",
+      "zh": "敌人被击败后会发生爆炸",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1017,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1004|roomchallenge_losedesc_3020_1004|roomchallenge_losedesc_3008_1004",
+      "en": "All enemies become Bomber!",
+      "zh": "敌人都变成硝石勇士了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1018,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1005|roomchallenge_losedesc_3020_1005|roomchallenge_losedesc_3008_1005",
+      "en": "All enemies transform into the Desert Boar after being defeated",
+      "zh": "敌人被击败后化身大漠幼豚",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1019,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1006|roomchallenge_losedesc_3001_1011|roomchallenge_losedesc_3001_1039|roomchallenge_losedesc_3020_1006|roomchallenge_losedesc_3020_1011|roomchallenge_losedesc_3020_1039|roomchallenge_losedesc_3008_1006|roomchallenge_losedesc_3008_1011|roomchallenge_losedesc_3008_1039",
+      "en": "Elite Lizard appears!",
+      "zh": "精英沙蜥出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1020,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1007|roomchallenge_losedesc_3001_1040|roomchallenge_losedesc_3020_1007|roomchallenge_losedesc_3020_1040|roomchallenge_losedesc_3008_1007|roomchallenge_losedesc_3008_1040",
+      "en": "Elite Coyote appears!",
+      "zh": "精英土狼出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1021,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1008|roomchallenge_losedesc_3020_1008|roomchallenge_losedesc_3008_1008",
+      "en": "All enemies become Spearman!",
+      "zh": "敌人都变成右矛兵了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1022,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1009|roomchallenge_losedesc_3020_1009|roomchallenge_losedesc_3008_1009",
+      "en": "All enemies become Lightning Swordsman!",
+      "zh": "敌人都变成流寇电刀手了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1023,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1010|roomchallenge_losedesc_3020_1010|roomchallenge_losedesc_3008_1010",
+      "en": "Complete stage within limited time to obtain additional rewards",
+      "zh": "限时通过获得额外奖励",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1024,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1012|roomchallenge_losedesc_3001_1023|roomchallenge_losedesc_3001_1031|roomchallenge_losedesc_3020_1012|roomchallenge_losedesc_3020_1023|roomchallenge_losedesc_3020_1031|roomchallenge_losedesc_3008_1012|roomchallenge_losedesc_3008_1023|roomchallenge_losedesc_3008_1031",
+      "en": "Escort the target to the destination within limited time!",
+      "zh": "限定时间护送目标到达目标点!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1025,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1013|roomchallenge_losedesc_3020_1013|roomchallenge_losedesc_3008_1013",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止怪物破坏封印",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1026,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1014|roomchallenge_losedesc_3020_1014|roomchallenge_losedesc_3008_1014",
+      "en": "Seal is stabilizing",
+      "zh": "封印稳定中!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1027,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1015|roomchallenge_losedesc_3020_1015|roomchallenge_losedesc_3008_1015",
+      "en": "Increase Crit DMG; decrease all other damage!",
+      "zh": "暴击伤害提高，其他伤害降低！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1051,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2003",
+      "en": "Common wandering ghosts that hide in lanterns. They drive their paper-made body to absorb the life of enemy.",
+      "zh": "常见的游魂附着在了灯笼上，驱使着纸糊的身体舔舐敌人的生命。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1052,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2004",
+      "en": "Wandering ghosts that are summoned by Corrupt Monks. Hiding in lanterns, with their anger igniting the fire, they attack their enemies by charging at them and exploding.",
+      "zh": "被虚妄僧召令的游魂附着在了灯笼上，怨气激荡起火焰，驱使着易爆的身躯，冲向敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1053,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2087",
+      "en": "The pride of Catfish Warriors makes them prefer swords rather than guns.",
+      "zh": "鲶人一族的武士，武者的骄傲使他们放下手中的枪械，专注于刀术的使用。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1054,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2105",
+      "en": "Being equipped with exquisite firearms, the Catfish Gunner is still one of the bottom soldiers of Yoruhime-Maru's army.",
+      "zh": "配备了精制枪械的鲶人海军，是夜姬丸的底层士兵之一。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1055,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2106",
+      "en": "Not proficient in escaping, the Catfish Ninjas toss shurikens while hiding behind the shell of the Clam Spirit.",
+      "zh": "不善遁术的鲶人忍者，喜欢将身体掩盖在蚌精的外壳下，远远的投掷飞镖。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1056,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2124",
+      "en": "It is said that Rogue Villains are somehow bound by blood with the Lizards. However, their humongous and heavier bodies prove otherwise. Rogue Villains that are entrusted with heavy responsibility love carrying a shotgun while monitoring their subordinates.",
+      "zh": "传闻流寇恶徒与沙蜥一族有着血脉关系，但庞大的体型与笨重的身躯似乎否定了这一观点。 被委以重任的流寇恶徒，最喜欢端着霰弹枪监察底层的盗匪。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1057,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2126",
+      "en": "Wearing a ghastly mask, the Yaksha of the Seas was originally a ghost who was imprisoned under Jade Summit by the Spirit Realm. Somehow, it was released to provoke catastrophes all around the world.",
+      "zh": "带着狰狞恶鬼面具的巡海夜叉，原是封印在碎玉台下的妖鬼，不知为何被释放出来为祸人间。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1058,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2143",
+      "en": "The Catfish Man who proactively allies himself with Yoruhime-Maru is hardly a flattering one. Despite this, they are a rather a skilled archer.",
+      "zh": "主动投靠夜姬丸的奔波儿灞，拥有着与谄媚不相符的高超箭术。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1059,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2181",
+      "en": "White Shark has a fearful reputation that causes kids to cry at night. He especially likes to pull opponents close with his chain while watching them scream helplessly under his fearful gaze.",
+      "zh": "白鲛的声名在海域有着能止小儿夜啼的恐怖。他尤其喜欢使用锁链将敌人拉至身前，并看着他们在自己的凶残注视下，因无力而恐慌绝望地尖叫。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1060,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2202",
+      "en": "The Octopus is not a mere transport soldier for Yoruhime-Maru's army. Excelling in maneuvering a heavy machine gun enables him to be one of the most prominent forces.",
+      "zh": "作为夜姬丸运载兵的八腕目，并非如人们所想的那样地位低下，擅长使用重型机枪的他们也是战斗的主要火力之一。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1061,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2203",
+      "en": "They are proud of their bloodline. An inevitable attack awaits whoever makes fun of them.",
+      "zh": "以敖为姓的原则彰显了他们对于血脉的自豪。倘若嘲笑他们虾类的本质，便会迎来连环的炮火轰炸。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1062,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2243",
+      "en": "A lizard tribe that excels in witchcraft and lightning manipulation. They have a powerful body unlike other wizards and attack enemies who try to approach them with their bone staves.",
+      "zh": "精通巫术的沙蜥一族，善用雷霆的他们，拥有不同于其他巫师的强健身躯，善用珍藏的头骨法杖，狠狠敲击试图靠近的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1063,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2244",
+      "en": "A lizard tribe that excels in witchcraft and poison manipulation. They have a powerful body unlike other wizards and attack enemies who try to approach them with their bone staves.",
+      "zh": "精通巫术的沙蜥一族，善用毒素的他们，拥有不同于其他巫师的强健身躯，善用珍藏的头骨法杖，狠狠敲击试图靠近的敌人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1064,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2281",
+      "en": "The Kappa, who resided in the waters, possesses a plate filled with demonic aura on his head. He may not be as strong as before, but he is capable of manipulating magical balls.",
+      "zh": "原本生活的水域被妖气侵染，隐世的河童变得狂暴，伤及无辜。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1065,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2282",
+      "en": "A monk who can summon Lantern Spirits. He abandoned his religion due to indulging in the power of demonic aura.",
+      "zh": "与虚无僧一同修行的僧侣，能够招来灯笼鬼。因沉迷妖气的力量，而背弃了原有的信仰。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1066,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2283",
+      "en": "A friend of the Corrupt Monk. The Nihilation Monk devotes himself to monasticism and has developed extrasensory through demonic aura, which allows him to light flicker to any location to steal life from enemies.",
+      "zh": "与虚妄僧一同修行的僧侣。注重色身修行的虚无僧，被妖气赋予了简易的神足通，能闪烁到各个位置，汲取敌人的生命。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1067,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2321",
+      "en": "Due to the fact that the Fiddler Crabs were chased to the shore by Youruhime-Maru, they are always hiding while making magical balls. Being reluctant to work for Yoruhime-Maru, they will just flee upon spotting any danger!",
+      "zh": "因夜姬丸被驱赶上岸的招潮蟹，往往躲在后方喷吐法球，一旦察觉危险靠近便会一哄而散。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1068,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3087",
+      "en": "The masters of the Catfish Warriors, they are so proficient in swordsmanship that they can unleash aura of their swords.",
+      "zh": "鲶人武士中的刀术大师，精于刀术的他们甚至可以挥舞出刀气。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1069,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3125",
+      "en": "The experienced Rogue Henchman gains behemoth powers through activating their bloodlines, allowing them to use their gigantic shields skillfully.",
+      "zh": "身经百战的流寇帮凶激活了自身的血脉，拥有了更强力量的他们，能更加娴熟的使用手中的巨盾。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1070,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3283",
+      "en": "The Elite Monk, with powerful demonic aura, is the leader of the Nihilation Monks. Besides possessing the ability to life steal, he is able to heal others by life steal as well.",
+      "zh": "虚无僧中的首座，浸染妖气的精英虚无僧，除了可以汲取敌人的生命，还能用所汲取的生命治疗他人。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1071,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3915",
+      "en": "The battleship is made up of the remains of a turreted ship that was built a thousand years ago. Although the battleship has undergone various changes, its alchemy power is still as strong as ever. The battleship of Yoruhime-Maru is much sturdier as it is further transformed by demonic aura.",
+      "zh": "使用千年前楼船残骸改造而成的战船，船体几经变化，但其上的方术力量依然没有被磨灭。随着妖气的进一步改造，夜姬丸的船体也变得越发坚固。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1080,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1001",
+      "en": "Back",
+      "zh": "退出至大厅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1081,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1002|clientsg_button_1029_1|clientsg_button_1031_1|clientsg_button_1045_1|clientsg_button_1047_1|clientsg_button_1051_1|clientsg_name_1062",
+      "en": "Exit game",
+      "zh": "退出游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1082,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1003",
+      "en": "Restore to default settings",
+      "zh": "恢复默认设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1083,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1004",
+      "en": "Unsaved changes",
+      "zh": "改动未保存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1084,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1005",
+      "en": "Save image settings?",
+      "zh": "是否保存画面设置？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1085,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1006|clientsg_name_1007|clientsg_name_1008|clientsg_name_1009|clientsg_name_1030",
+      "en": "Restoring default settings",
+      "zh": "正在恢复默认设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1086,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1010",
+      "en": "Exit from watching match",
+      "zh": "退出观战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1087,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1011",
+      "en": "Delete friends",
+      "zh": "删除好友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1088,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1012",
+      "en": "Restart",
+      "zh": "重新开始",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1089,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1013|clientsg_name_1063|clientsg_button_1063_2|clientsg_name_1072|clientsg_name_1095|clientsg_name_1098|clientsg_name_1104",
+      "en": "Quit",
+      "zh": "返回大厅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1090,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1014",
+      "en": "Create Save Data",
+      "zh": "新建存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1091,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1015",
+      "en": "Delete Save Data",
+      "zh": "删除存档",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1092,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1016|clientsg_name_1017|clientsg_name_1065|clientsg_name_1124",
+      "en": "Refine",
+      "zh": "炼化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1093,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1019|clientsg_name_1041",
+      "en": "Connection lost",
+      "zh": "连接中断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1094,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1020",
+      "en": "The host player has left the room.",
+      "zh": "主机玩家离开房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1095,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1021|clientsg_button_1063_1",
+      "en": "Abandon adventure",
+      "zh": "放弃冒险",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1096,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1022|clientsg_name_1023|clientsg_name_1026|clientsg_button_1068_1",
+      "en": "Disconnected",
+      "zh": "断开连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1097,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1001",
+      "en": "Are you sure you want to go back to lobby?",
+      "zh": "退出至大厅，是否确认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1098,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1002|clientsg_desc_1062",
+      "en": "Are you sure you want to quit game?",
+      "zh": "即将退出游戏，是否确认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1099,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1003",
+      "en": "Are you sure you want to restore to default settings?",
+      "zh": "恢复默认设置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1100,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1004",
+      "en": "There are unsaved changes to settings. Do you want to save and apply the changes ?",
+      "zh": "你的设置改动未应用，是否保存？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1101,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1005",
+      "en": "Restore to previous settings after {0} s.",
+      "zh": "将在{0}秒后恢复之前的设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1102,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1006",
+      "en": "Are you sure you want to restore all options on Game Setting to default?",
+      "zh": "将 游戏设置 恢复为默认设置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1103,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1007",
+      "en": "Are you sure you want to restore all options on Mouse/Keyboard to default?",
+      "zh": "将 鼠标/键盘 恢复为默认设置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1104,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1008",
+      "en": "Are you sure you want to restore all options on Video to default?",
+      "zh": "将 视频 恢复为默认设置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1105,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1009",
+      "en": "Are you sure you want to restore all options on Audio to default?",
+      "zh": "将 音频 恢复为默认设置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1106,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1010",
+      "en": "Do you want to exit from watching match?",
+      "zh": "是否确定退出观战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1107,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1011",
+      "en": "Are you sure you want to delete this friend?",
+      "zh": "确定删除该好友？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1108,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1012",
+      "en": "Saved progress will be lost upon restart of challenge.",
+      "zh": "重新开始挑战将失去已保存的进度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1109,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1013",
+      "en": "Do you want to return the lobby?\\n<size=18><color=#17a002>(Game progress has been saved at Scene {0}-Entrance)</color></size>",
+      "zh": "你确定要返回大厅吗?\\n<size=18><color=#17a002>(游戏进度已于第{0}幕入口处保存)</color></size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1110,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1014",
+      "en": "Do you want to create new save data?",
+      "zh": "确定要创建一个新的存档吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1111,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1015",
+      "en": "<color=#FF0000><size=26>Talent Level: {0}</color></size><size=10>\\n\\n</size><size=26>Deleted save data cannot be recovered. Proceed?\\n</size>",
+      "zh": "<color=#FF0000><size=26>存档等级：{0}</color></size><size=10>\\n\\n</size><size=26>删除后无法恢复，确定要删除存档吗？\\n</size>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1112,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1016",
+      "en": "Unrefined Soul Essence cannot be taken back to the inn! Do you want to go back to Inn?",
+      "zh": "未被炼化的精魄无法随玩家重生至客栈。是否确认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1113,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1017",
+      "en": "Dimension Pouch will remain a maximum of<color=#5BF200> {0}</color> Soul Essence Do you want to exit?",
+      "zh": "时空行囊最多可为你保留<color=#5BF200>{0}</color>精魄。是否退出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1114,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1018",
+      "en": "Do you want to quit?",
+      "zh": "你确定要放弃？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1115,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1019",
+      "en": "Connection lost by host player[{0}], the game ends.",
+      "zh": "主机玩家[{0}]连接中断，游戏结束",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1116,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1020",
+      "en": "Host player[{0}] has exited the room.",
+      "zh": "主机玩家[{0}]退出了房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1117,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1021",
+      "en": "Do you want to abandon this adventure and return to the lobby?",
+      "zh": "你确定要放弃本次冒险并返回大厅吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1118,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1022",
+      "en": "Network connection error from the host. Awaiting response({0})",
+      "zh": "主机网络连接异常，等待响应({0})",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1119,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1023",
+      "en": "Disconnected",
+      "zh": "你已断开连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1120,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1001_1|clientsg_button_1002_1|clientsg_button_1003_1|clientsg_button_1004_1|clientsg_button_1005_1|clientsg_button_1006_1|clientsg_button_1007_1|clientsg_button_1008_1|clientsg_button_1009_1|clientsg_button_1010_1|clientsg_button_1011_1|clientsg_button_1012_1|clientsg_button_1013_1|clientsg_button_1014_1|clientsg_button_1015_1|clientsg_button_1016_1|clientsg_button_1017_1|clientsg_button_1018_1|clientsg_button_1019_1|clientsg_button_1020_1|clientsg_button_1021_1|clientsg_button_1023_1|clientsg_button_1024_1|clientsg_button_1025_1|clientsg_button_1026_1|clientsg_button_1028_1|clientsg_button_1032_1|eanotice_desc_1002|clientsg_button_1030_1|clientsg_button_1033_1|clientsg_button_1035_1|clientsg_button_1036_1|clientsg_button_1037_1|clientsg_button_1041_1|clientsg_button_1042_1|clientsg_button_1043_1|clientsg_button_1044_1|clientsg_button_1046_1|clientsg_button_1056_1|clientsg_button_1057_1|clientsg_button_1059_1|clientsg_button_1060_1|clientsg_button_1061_1|clientsg_button_1062_1|clientsg_button_1064_1|clientsg_button_1065_1|clientsg_button_1066_1|clientsg_button_1067_1|clientsg_button_1069_1|clientsg_button_1070_1|clientsg_button_1071_1|clientsg_button_1072_1|clientsg_button_1073_1|clientsg_button_1074_1|clientsg_button_1075_1|clientsg_button_1076_1|clientsg_button_1077_1|clientsg_button_1080_1|clientsg_button_1081_1|clientsg_button_1082_1|clientsg_button_1083_1|clientsg_button_1086_1|conversation_desc_6088|clientsg_button_1088_1|clientsg_button_1089_1|clientsg_button_1090_1|clientsg_button_1091_1|clientsg_button_1092_1|clientsg_button_1093_1|clientsg_button_1094_1|clientsg_button_1095_1|clientsg_button_1096_1|clientsg_button_1097_1|clientsg_button_1098_1|clientsg_button_1099_1|clientsg_button_1100_1|clientsg_button_1101_1|clientsg_button_1102_1|clientsg_button_1103_1|clientsg_button_1104_1|clientsg_button_1107_1|clientsg_button_1109_1|clientsg_button_1110_1|clientsg_button_1111_1|clientsg_button_1112_1|clientsg_button_1113_1|clientsg_button_1114_1|clientsg_button_1115_1|clientsg_button_1116_1|clientsg_button_1117_1|clientsg_button_1122_1|clientsg_button_1123_1|clientsg_button_1124_1|clientsg_button_1126_1|clientsg_button_1127_1|clientsg_button_1128_1|clientsg_button_1130_1|clientsg_button_1131_1|clientsg_button_1132_1|clientsg_button_1133_1|clientsg_button_1135_1|clientsg_button_1137_1|clientsg_button_1138_1|clientsg_button_1139_1|clientsg_button_1140_1|clientsg_button_1141_1|clientsg_button_1142_1|clientsg_button_1143_1",
+      "en": "Confirm",
+      "zh": "确认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1121,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1001_2|clientsg_button_1002_2|clientsg_button_1003_2|clientsg_button_1004_2|clientsg_button_1005_2|clientsg_button_1006_2|clientsg_button_1007_2|clientsg_button_1008_2|clientsg_button_1009_2|clientsg_button_1010_2|clientsg_button_1011_2|clientsg_button_1012_2|clientsg_button_1013_2|clientsg_button_1014_2|clientsg_button_1015_2|clientsg_button_1016_2|clientsg_button_1017_2|clientsg_button_1018_2|clientsg_button_1019_2|clientsg_button_1020_2|clientsg_button_1021_2|conversation_desc_1035|clientsg_button_1024_2|clientsg_button_1027_1|clientsg_button_1032_2|clientsg_button_1030_2|clientsg_button_1033_2|clientsg_button_1037_2|clientsg_button_1054_2|clientsg_button_1055_2|clientsg_button_1058_2|clientsg_button_1061_2|clientsg_button_1062_2|clientsg_button_1063_3|clientsg_button_1065_2|clientsg_button_1066_2|clientsg_button_1070_2|clientsg_button_1071_2|clientsg_button_1073_2|clientsg_button_1075_2|clientsg_button_1076_2|clientsg_button_1079_3|clientsg_button_1082_2|clientsg_button_1083_2|clientsg_button_1084_2|clientsg_button_1086_2|clientsg_button_1088_2|clientsg_button_1089_2|conversation_desc_1092|clientsg_button_1092_2|clientsg_button_1093_2|clientsg_button_1095_2|clientsg_button_1096_2|clientsg_button_1098_2|clientsg_button_1099_2|clientsg_button_1100_2|clientsg_button_1102_2|clientsg_button_1103_2|clientsg_button_1104_2|clientsg_button_1107_2|clientsg_button_1109_2|clientsg_button_1110_2|clientsg_button_1111_2|clientsg_button_1112_2|clientsg_button_1113_2|clientsg_button_1114_2|clientsg_button_1117_2|clientsg_button_1123_2|clientsg_button_1124_2|clientsg_button_1125_4|clientsg_button_1126_2|clientsg_button_1127_2|clientsg_button_1128_2|clientsg_button_1129_3|clientsg_button_1130_2|clientsg_button_1132_2|clientsg_button_1133_2|clientsg_button_1136_3|clientsg_button_1137_2|clientsg_button_1138_2|clientsg_button_1139_2|clientsg_button_1140_2|clientsg_button_1141_2|clientsg_button_1142_2|clientsg_button_1143_2",
+      "en": "Cancel",
+      "zh": "取消",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1122,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1022_1",
+      "en": "Connection lost",
+      "zh": "失去连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1123,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1001",
+      "en": "Pick up",
+      "zh": "拾取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1124,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1002",
+      "en": "Replace current weapon",
+      "zh": "替换当前武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1125,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1003",
+      "en": "You already have this Occult Scroll.",
+      "zh": "你已拥有该秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1126,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1004|conversation_desc_1012",
+      "en": "Discard",
+      "zh": "丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1127,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1005",
+      "en": "Hold {0} to Discard",
+      "zh": "长按{0}丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1128,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1006",
+      "en": "This Occult Scroll cannot be Discarded",
+      "zh": "该秘卷无法丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1129,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1007",
+      "en": "Compare",
+      "zh": "武器对比",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1130,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1008",
+      "en": "Abandon Talent Rewards",
+      "zh": "放弃天赋奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1131,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1009|emoticon_name_1157|hallgoods_name_1099",
+      "en": "Revival",
+      "zh": "复活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1132,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1011",
+      "en": "Rescue<space=0.5em>{0}",
+      "zh": "救助<space=0.5em><color=red>{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1133,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1013",
+      "en": "Cancel",
+      "zh": "中断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1134,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1014",
+      "en": "<sprite name=Lock>Locked",
+      "zh": "<sprite name=Lock>锁定",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1135,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1015",
+      "en": "<sprite name=Lock>Challenge failed",
+      "zh": "<sprite name=Lock>挑战失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1136,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1016",
+      "en": "<sprite name=Lock>Need to activate the talent<b>“Arms Support”</b>",
+      "zh": "<sprite name=Lock>需要在大厅处激活10级天赋<b>「军火支援」</b>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1137,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1017",
+      "en": "Fire",
+      "zh": "开炮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1138,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1018",
+      "en": "<sprite name=Lock>“Shell” required",
+      "zh": "<sprite name=Lock>需要「炮弹」",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1139,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1019|settinginfopc_name_269|settinginfopc_desc_269|remapkey_name_531|remapkey_desc_531",
+      "en": "Fire",
+      "zh": "开火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1140,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1020",
+      "en": "Activate",
+      "zh": "启动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1141,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1021",
+      "en": "No weapon to be forged",
+      "zh": "你没有可铸造的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1142,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1022",
+      "en": "Visit peddler",
+      "zh": "访问行脚商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1143,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1023",
+      "en": "Visit craftsman",
+      "zh": "访问工匠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1144,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1024",
+      "en": "Open treasure chest",
+      "zh": "打开宝箱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1145,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1025",
+      "en": "Perform rescue",
+      "zh": "进行救助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1146,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1026",
+      "en": "Open Golden Goblet",
+      "zh": "打开金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1147,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1027",
+      "en": "Rest",
+      "zh": "休息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1148,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1028",
+      "en": "Enter the Vault",
+      "zh": "进入藏宝室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1149,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1029",
+      "en": "Enter next stage",
+      "zh": "进入下一关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1150,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1030",
+      "en": "Exit the Vault",
+      "zh": "离开藏宝室",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1151,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1031",
+      "en": "Enter next scene",
+      "zh": "进入下一幕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1152,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1032",
+      "en": "Open backpack",
+      "zh": "点击<sprite name=package>打开背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1153,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1033",
+      "en": "Close backpack",
+      "zh": "关闭背包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1154,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1034",
+      "en": "Back",
+      "zh": "返回上一级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1155,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1036",
+      "en": "Back to the inn",
+      "zh": "回到客栈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1156,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1037",
+      "en": "Exit newbie training",
+      "zh": "离开新手试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1157,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1038",
+      "en": "Chat",
+      "zh": "交谈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1158,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1039",
+      "en": "Insufficient copper",
+      "zh": "铜币不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1159,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1040|clientsg_button_1054_1|clientsg_button_1055_1|clientsg_button_1058_1",
+      "en": "Buy",
+      "zh": "购买",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1160,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1041",
+      "en": "Sold out",
+      "zh": "售罄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1161,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1042|commonnotify_desc_7119|clientsg_name_1024",
+      "en": "Exit",
+      "zh": "离开",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1162,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1043",
+      "en": "Escort",
+      "zh": "护送",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1163,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1044|conversation_desc_1091",
+      "en": "Level Up",
+      "zh": "升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1164,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1045",
+      "en": "Cancel upgrade",
+      "zh": "撤销升级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1165,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1046",
+      "en": "Complete",
+      "zh": "完成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1166,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1047",
+      "en": "Check level rewards",
+      "zh": "查看等级奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1167,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1048",
+      "en": "Check record",
+      "zh": "查看记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1168,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1049",
+      "en": "Hold {0} to rotate",
+      "zh": "按住{0}转动武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1169,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1050",
+      "en": "Change selection",
+      "zh": "修改选择",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1178,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1059",
+      "en": "Choose the Occult Scroll",
+      "zh": "选择此秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1179,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1051",
+      "en": "Observe previous player",
+      "zh": "观看上一个玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1180,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1052",
+      "en": "Observe next player",
+      "zh": "观看下一个玩家",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1181,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1053",
+      "en": "Restore to default",
+      "zh": "恢复默认",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1182,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1054",
+      "en": "Apply",
+      "zh": "应用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1183,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1055",
+      "en": "Check Ascension Scroll",
+      "zh": "查看觉醒图卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1184,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1024",
+      "en": "Confirm to leave current team?",
+      "zh": "确认离开当前组队？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1185,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1001",
+      "en": "Number of Team members is not matched.",
+      "zh": "队伍人数不符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1186,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1002",
+      "en": "Waiting for teammates",
+      "zh": "等待队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1187,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1003",
+      "en": "Teammate is not ready.",
+      "zh": "队友未准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1188,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1007",
+      "en": "Unavailable",
+      "zh": "不可用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1189,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1008|c_syschat_name_1009",
+      "en": "Please wait",
+      "zh": "请稍候",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1190,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1011",
+      "en": "Talent Level",
+      "zh": "天赋等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1191,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1013",
+      "en": "Unable to change deployed hero",
+      "zh": "无法更换出战英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1192,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1001",
+      "en": "Maximum{0}players",
+      "zh": "最多只能{0}人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1193,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1002",
+      "en": "There is still teammate who has yet to leave the battlefield.",
+      "zh": "仍有队友未退出战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1194,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1003",
+      "en": "Teammate is not ready.",
+      "zh": "还有队友没有准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1195,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1004",
+      "en": "{0} chance of dealing <color=red><b>Burning</b></color=red>.",
+      "zh": "{0}对敌人造成<color=red><b>燃烧</b></color=red>异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1196,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1005",
+      "en": "{0} chance of dealing <color=red><b>Shock</b></color=red>.",
+      "zh": "{0}对敌人造成<color=red><b>电击</b></color=red>异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1197,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1006",
+      "en": "{0} chance of dealing <color=red><b>Decay</b></color=red>.",
+      "zh": "{0}对敌人造成<color=red><b>腐化</b></color=red>异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1198,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1007",
+      "en": "Activate drawing to unlock\"{0}\".",
+      "zh": "激活图纸\"{0}\"后解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1199,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1008",
+      "en": "Reconnecting...",
+      "zh": "重新连接中...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1200,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1009",
+      "en": "There is still teammate who has yet to join the team.",
+      "zh": "有玩家暂未加入队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1201,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1010",
+      "en": "Knife Money reward can be obtained through adventure stage. Can be used to activate drawing, upgrade heroes, revive in battlefield, etc.",
+      "zh": "冒险关卡可以获得刀币奖励。可用于图纸激活、英雄升级、战场内复活等。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1202,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1011",
+      "en": "Increase with capability of talent system unlocked by player. Higher level indicates more play time, more items, stronger traits and more exciting game experience.",
+      "zh": "随着玩家解锁天赋系统的功能而提升。更高的等级意味着更长的游玩时间，更多的道具，更强的属性，以及更丰富的游玩体验",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1203,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1012",
+      "en": "Activating drawing can unlock more Occult Scrolls!",
+      "zh": "激活图纸可解锁更多秘卷！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1204,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1013",
+      "en": "Another hero is battling, unable to be replaced.",
+      "zh": "另一位英雄还在战场中鏖战，不能更换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1205,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1014",
+      "en": "At least level {0} for matching game.",
+      "zh": "至少需要{0}级才可以进行匹配游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1207,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1025",
+      "en": "Back to log in page.",
+      "zh": "返回登录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1208,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1025",
+      "en": "Unable to connect !",
+      "zh": "大厅连接失败，返回登录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1303,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1026",
+      "en": "Unable to connect to the server, please check your network connection.",
+      "zh": "与服务器断开连接，请检查你的网络设置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1304,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1015",
+      "en": "Not connected to network.",
+      "zh": "未连接网络",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1305,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1015",
+      "en": "Function can only be used upon connection to network.",
+      "zh": "需要连接网络才能使用此功能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1306,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1056",
+      "en": "Give<sprite name=icon_warcash>{0} to exchange items.",
+      "zh": "给予<sprite name=icon_warcash>{0}换取道具",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1307,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1057",
+      "en": "<sprite name=Lock>Insufficient money, require<color=red><sprite name=icon_warcash> {0}</color=red>.",
+      "zh": "<sprite name=Lock>金钱不足，需要<color=red><sprite name=icon_warcash>{0}</color=red>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1308,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1058",
+      "en": "<sprite name=Lock>Vault? Seems to need a special talent to explore.",
+      "zh": "<sprite name=Lock>藏宝室？ 似乎需要特殊的天赋才能探索",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1355,
+      "section": "NormalText",
+      "rawKey": "c_syschat_name_1016",
+      "en": "Game continues",
+      "zh": "游戏未结束",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1356,
+      "section": "NormalText",
+      "rawKey": "c_syschat_desc_1016",
+      "en": "Ongoing battle",
+      "zh": "战斗还在进行中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1358,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5509",
+      "en": "<color=#BCA56C>Simple Gift Box</color>",
+      "zh": "<color=#BCA56C>简陋的礼盒</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1359,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5510|commondrop_name_5516|commondrop_name_5521",
+      "en": "<color=#BCA56C>Normal Gift Box</color>",
+      "zh": "<color=#BCA56C>普通的礼盒</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1360,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5511|commondrop_name_5520",
+      "en": "<color=#BCA56C>Luxurious Gift Box</color>",
+      "zh": "<color=#BCA56C>华美的礼盒</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1361,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5512",
+      "en": "<color=#BCA56C>Precious Occult Scroll</color>",
+      "zh": "<color=#BCA56C>珍贵的秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1362,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5513",
+      "en": "<color=#BCA56C>Damaged Occult Scroll</color>",
+      "zh": "<color=#BCA56C>破损的秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1363,
+      "section": "NormalText",
+      "rawKey": "commondrop_name_5514",
+      "en": "<color=#BCA56C>Dusty Occult Scroll</color>",
+      "zh": "<color=#BCA56C>尘封的秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1364,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5509",
+      "en": "Small chance of obtaining <color=#CB2808>Cursed Scroll</color>, high chance of obtaining <color=#63B1AE>Normal Scroll</color> and <color=#A039D0>Rare Scroll</color>",
+      "zh": "小概率获得<color=#CB2808>诅咒秘卷</color>，大概率获得<color=#63B1AE>普通秘卷</color>及<color=#A039D0>稀有秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1365,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5510",
+      "en": "Extremely small chance of obtaining <color=#CB2808>Cursed Scroll</color>, high chance of obtaining <color=#63B1AE>Normal Scroll</color> and <color=#A039D0>Rare Scroll</color>, extremely small chance of obtaining <color=#ee972e>Legendary Scroll</color>",
+      "zh": "极小概率获得<color=#CB2808>诅咒秘卷</color>，大概率获得<color=#63B1AE>普通秘卷</color>及<color=#A039D0>稀有秘卷</color>，极小概率获得<color=#ee972e>传奇秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1366,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5511",
+      "en": "High chance of obtaining <color=#63B1AE>Normal Scroll</color> and <color=#A039D0>Rare Scroll</color>, certain chance of obtaining <color=#E4A747>Legendary Scroll</color>",
+      "zh": "大概率获得<color=#63B1AE>普通秘卷</color>及<color=#A039D0>稀有秘卷</color>，一定概率获得<color=#E4A747>传奇秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1367,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5512",
+      "en": "Obtain random <color=#A039D0>Rare Scroll</color> or <color=#E4A747>Legendary Scroll</color>",
+      "zh": "获得随机<color=#A039D0>稀有秘卷</color>或<color=#E4A747>传奇秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1368,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5513",
+      "en": "Certain chance of obtaining <color=#CB2808>Cursed Scroll</color>, high chance of obtaining <color=#63B1AE>Normal Scroll</color>, <color=#A039D0>Rare Scroll</color> and <color=#E4A747>Legendary Scroll</color>",
+      "zh": "一定概率获得<color=#CB2808>诅咒秘卷</color>，大概率获得<color=#63B1AE>普通秘卷</color>，<color=#A039D0>稀有秘卷</color>，及<color=#E4A747>传奇秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1369,
+      "section": "NormalText",
+      "rawKey": "commondrop_desc_5514",
+      "en": "Obtain <color=#BCA56C>Random Scroll</color>, higher chance of obtaining <color=#A039D0>Rare Scroll</color> and <color=#E4A747>Legend Scroll</color>",
+      "zh": "获得<color=#BCA56C>随机秘卷</color>，更高概率获得<color=#A039D0>稀有秘卷</color>和<color=#E4A747>传奇秘卷</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1370,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1060",
+      "en": "<sprite name=Lock>Artifice Lift is running",
+      "zh": "<sprite name=Lock>机关梯运行中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1371,
+      "section": "NormalText",
+      "rawKey": "throw_name_1409",
+      "en": "Explosive Grenade",
+      "zh": "触爆手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1372,
+      "section": "NormalText",
+      "rawKey": "throw_name_1410",
+      "en": "Smoke Grenade",
+      "zh": "烟雾手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1373,
+      "section": "NormalText",
+      "rawKey": "throw_name_1411",
+      "en": "Cleave",
+      "zh": "挥砍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1374,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1409",
+      "en": "Throw an unstable high-explosive grenade, the grenade will immediately explode upon contact with enemies, dealing {0} normal DMG to enemies within 4 meters.",
+      "zh": "投掷不稳定的高爆手雷，手雷会在触碰敌人时立即爆炸，对其4米范围内的敌人造成{0}点普通伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1375,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1410",
+      "en": "Throw a corrosion-smoke grenade, the grenade will generate a 5-meter smoke zone upon contact ground, lasting for {0}s.<color=#E0C480> Deals {1} Corrosion DMG per second to enemies in the zone.</color>",
+      "zh": "投掷装满腐蚀烟雾的手雷，手雷会在触碰地面时生成一个5米范围的烟雾区，持续{0}秒，<color=#E0C480>每秒对其中的敌人造成{1}点腐蚀伤害。</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1376,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1411",
+      "en": "Perform a powerful cleave, dealing {0} normal DMG to enemies in a 7-meter frontal cone.",
+      "zh": "奋力挥砍，对前方扇形7米范围内的敌人造成{0}点普通伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1378,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1016|roomchallenge_desc_3020_1016|roomchallenge_desc_3008_1016",
+      "en": "1016",
+      "zh": "1016",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1379,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1017|roomchallenge_desc_3020_1017|roomchallenge_desc_3008_1017",
+      "en": "1017",
+      "zh": "1017",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1380,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1018|roomchallenge_desc_3020_1018|roomchallenge_desc_3008_1018",
+      "en": "1018",
+      "zh": "1018",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1381,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1019|roomchallenge_desc_3020_1019|roomchallenge_desc_3008_1019",
+      "en": "1019",
+      "zh": "1019",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1382,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1016|roomchallenge_windesc_3020_1016|roomchallenge_windesc_3008_1016",
+      "en": "1016",
+      "zh": "1016",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1383,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1017|roomchallenge_windesc_3020_1017|roomchallenge_windesc_3008_1017",
+      "en": "1017",
+      "zh": "1017",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1384,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1018|roomchallenge_windesc_3020_1018|roomchallenge_windesc_3008_1018",
+      "en": "1018",
+      "zh": "1018",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1385,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1019|roomchallenge_windesc_3020_1019|roomchallenge_windesc_3008_1019",
+      "en": "1019",
+      "zh": "1019",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1386,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1016|roomchallenge_losedesc_3001_1041|roomchallenge_losedesc_3020_1016|roomchallenge_losedesc_3020_1041|roomchallenge_losedesc_3008_1016|roomchallenge_losedesc_3008_1041",
+      "en": "Elite Monk appears!",
+      "zh": "精英虚无僧出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1387,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1017|roomchallenge_losedesc_3001_1042|roomchallenge_losedesc_3020_1017|roomchallenge_losedesc_3020_1042|roomchallenge_losedesc_3008_1017|roomchallenge_losedesc_3008_1042",
+      "en": "Elite Catfish Warrior appears!",
+      "zh": "精英鲶人武士出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1388,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1018|roomchallenge_losedesc_3001_1043|roomchallenge_losedesc_3020_1018|roomchallenge_losedesc_3020_1043|roomchallenge_losedesc_3008_1018|roomchallenge_losedesc_3008_1043",
+      "en": "Elite Henchman appears!",
+      "zh": "精英流寇帮凶出现了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1389,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1019|roomchallenge_losedesc_3020_1019|roomchallenge_losedesc_3008_1019",
+      "en": "All enemies become Venomous Lizard!",
+      "zh": "敌人都变成剧毒沙蜥了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1391,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1020|roomchallenge_desc_3020_1020|roomchallenge_desc_3008_1020",
+      "en": "survive within limited time!",
+      "zh": "限时存活!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1392,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1020|roomchallenge_windesc_3020_1020|roomchallenge_windesc_3008_1020",
+      "en": "survive within limited time!",
+      "zh": "限时存活!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1393,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1020|roomchallenge_losedesc_3020_1020|roomchallenge_losedesc_3008_1020",
+      "en": "survive within limited time!",
+      "zh": "限时存活!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1397,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1300101|levelconfig_name_1300201|levelconfig_name_1300102|levelconfig_name_1300103|levelconfig_name_1300104|levelconfig_name_1300105|levelconfig_name_1301901|levelconfig_name_1301902|levelconfig_name_1300305|levelconfig_name_1300106|levelconfig_name_1300107|levelconfig_name_1300108|levelconfig_name_1300109|levelconfig_name_1300110|levelconfig_name_7300102|levelconfig_name_7300103|levelconfig_name_1301201|levelconfig_name_1301202|levelconfig_name_1301903|levelconfig_name_1300701|levelconfig_name_1300702|levelconfig_name_7301201|levelconfig_name_7301202|levelconfig_name_1300111|levelconfig_name_7300104|levelconfig_name_1301904|levelconfig_name_1301906|levelconfig_name_1301203|levelconfig_name_1301204|levelconfig_name_1301205|levelconfig_name_1301208|levelconfig_name_1301206|levelconfig_name_1301207|levelconfig_name_1302703|levelconfig_name_1301210|levelconfig_name_1302704|levelconfig_name_1301209|levelconfig_name_1301211|levelconfig_name_1301212|levelconfig_name_1301213|levelconfig_name_1301214",
+      "en": "Shoreside Valley",
+      "zh": "汀洲小岸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1440,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2006|remapkey_name_538|remapkey_desc_538|settinginfopc_name_258|s6diceability_name_51305|state_name_33806|s8gemitem_name_2107|state_name_39940|s8ability_name_51807",
+      "en": "Weapon Skill",
+      "zh": "武器技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1466,
+      "section": "NormalText",
+      "rawKey": "throw_name_8001",
+      "en": "Smoke Grenade Explosion",
+      "zh": "烟雾手雷爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1467,
+      "section": "NormalText",
+      "rawKey": "throw_desc_8001",
+      "en": "Smoke generated by Talent",
+      "zh": "天赋触发的烟雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1468,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1027",
+      "en": "Connecting",
+      "zh": "正在连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1469,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1028",
+      "en": "Connection Failed",
+      "zh": "连接失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1470,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1027",
+      "en": "Connecting to Host",
+      "zh": "正在连接主机房间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1471,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1028",
+      "en": "Failed to connect to the host",
+      "zh": "与主机房间连接失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1474,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1021|roomchallenge_desc_3020_1021|roomchallenge_desc_3008_1021",
+      "en": "1021",
+      "zh": "1021",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1475,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1022|roomchallenge_desc_3020_1022|roomchallenge_desc_3008_1022",
+      "en": "1022",
+      "zh": "1022",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1476,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1023|roomchallenge_desc_3020_1023|roomchallenge_desc_3008_1023",
+      "en": "Escort target to the destination within limited time!",
+      "zh": "限定时间护送目标到达目标点!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1477,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1021|roomchallenge_windesc_3020_1021|roomchallenge_windesc_3008_1021",
+      "en": "10219034",
+      "zh": "10219034",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1478,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1022|roomchallenge_windesc_3020_1022|roomchallenge_windesc_3008_1022",
+      "en": "1022",
+      "zh": "1022",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1479,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1021|roomchallenge_losedesc_3001_1022|roomchallenge_losedesc_3020_1021|roomchallenge_losedesc_3020_1022|roomchallenge_losedesc_3008_1021|roomchallenge_losedesc_3008_1022",
+      "en": "Continue to be injured and defeat enemies to get healing!",
+      "zh": "持续受伤！击败敌人获得治疗",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 1502,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1061",
+      "en": "Press {0} to use",
+      "zh": "按下{0}使用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1503,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6011",
+      "en": "Press {0} to move forward",
+      "zh": "使用{0}前进",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1504,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6021",
+      "en": "Press {0} to jump over obstacles",
+      "zh": "使用{0}跳跃，可以越过障碍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 1505,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6033",
+      "en": "Press {0} to fire",
+      "zh": "使用{0}开火",
+      "wrapFont": true
+    }
+  ]
+}

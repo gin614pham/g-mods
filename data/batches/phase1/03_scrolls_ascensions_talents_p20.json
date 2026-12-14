@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p20",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 9849,
+      "section": "NormalText",
+      "rawKey": "state_desc_33806_1|state_desc_33895_1",
+      "en": "Weapon Skill DMG +((lvl+dam*n)/100)%",
+      "zh": "武器技能伤害+((lvl+dam*n)/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9850,
+      "section": "NormalText",
+      "rawKey": "state_desc_33808_1",
+      "en": "Cloudbind Seal DMG +(lvl*n)",
+      "zh": "锁云诀基础伤害增加(lvl*n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9851,
+      "section": "NormalText",
+      "rawKey": "state_desc_33810_1",
+      "en": "+(n)% Skill DMG",
+      "zh": "技能伤害提升(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9852,
+      "section": "NormalText",
+      "rawKey": "state_desc_33825_1",
+      "en": "Free triggers: (n)",
+      "zh": "无消耗触发次数：(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9860,
+      "section": "NormalText",
+      "rawKey": "state_desc_33818_1",
+      "en": "Restore (n) HP per sec, can exceed Max HP",
+      "zh": "持续恢复(n)点生命值，可突破生命上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9861,
+      "section": "NormalText",
+      "rawKey": "state_desc_33835_1",
+      "en": "All DMG dealt +(n/100)%",
+      "zh": "造成的所有伤害增加(n/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9870,
+      "section": "NormalText",
+      "rawKey": "module_name_16104",
+      "en": "Leaf Pact",
+      "zh": "木灵契约",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9871,
+      "section": "NormalText",
+      "rawKey": "module_name_16105",
+      "en": "Vital Seizure",
+      "zh": "生机篡夺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9872,
+      "section": "NormalText",
+      "rawKey": "module_desc_16104",
+      "en": "[Leaf Spirit] attack range doubles. Every 3s, spawns a [Leaf Spirit] (prioritizes converting seeds in the natural domain). While using Verdant Orb Select [Leaf Spirit], spawns a seed underfoot every 1s",
+      "zh": "【木灵】的攻击距离翻倍。每隔5秒，在自然领域内生成一只【木灵】（优先转化自然领域内的种子）。使用【森源法球】抓取【木灵】时，每1秒在脚下生成一枚种子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9873,
+      "section": "NormalText",
+      "rawKey": "module_desc_16105",
+      "en": "Normal enemies affected by Corrosion can be directly targeted as Absorb. Throwing an absorbed Monster instantly defeats the target and triggers an extra [Verdant Orb] effect on the same Monster within skill range. Corrosion DMG +40%",
+      "zh": "受到腐蚀异常影响的普通敌人可直接作为抓取目标。掷出抓取的怪物时将其直接击败，并在技能范围内同种怪物身上额外触发1次【森源法球】效果。腐蚀伤害+40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9877,
+      "section": "NormalText",
+      "rawKey": "state_desc_33795_1",
+      "en": "Weapon DMG +(n*lvl/100)%",
+      "zh": "武器伤害+(n*lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9878,
+      "section": "NormalText",
+      "rawKey": "state_desc_33798_1",
+      "en": "Element DMG +(lvl/100)%",
+      "zh": "元素伤害+(lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9879,
+      "section": "NormalText",
+      "rawKey": "state_desc_33838_1",
+      "en": "During [Rage Morph], enter [Unrivaled] when you reach 6 stacks",
+      "zh": "【怒罡化形】持续期间，拥有6层时可以进入【无双】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9880,
+      "section": "NormalText",
+      "rawKey": "state_desc_33839_1",
+      "en": "+(lvl)m Explosion radius.+300% Projectile speed",
+      "zh": "爆炸范围增加(lvl)米，弹道速度增加(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9881,
+      "section": "NormalText",
+      "rawKey": "state_desc_33841_1",
+      "en": "DMG taken decreased by (lvl)%",
+      "zh": "受到的伤害降低(lvl)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9882,
+      "section": "NormalText",
+      "rawKey": "talent_name_3707",
+      "en": "Shattering Strike",
+      "zh": "罡劲贯岳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9883,
+      "section": "NormalText",
+      "rawKey": "talent_name_3708|suit_item_15301_1|seasonsuit_item_15225_1",
+      "en": "Star Tempest",
+      "zh": "疾星骤雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9884,
+      "section": "NormalText",
+      "rawKey": "talent_name_3709",
+      "en": "Final Verdict",
+      "zh": "千钧破障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9885,
+      "section": "NormalText",
+      "rawKey": "talent_name_3711|state_name_33760",
+      "en": "Mountain Guard",
+      "zh": "磐岳周天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9886,
+      "section": "NormalText",
+      "rawKey": "state_desc_33770_1",
+      "en": "+(2*n)% Skill DMG",
+      "zh": "技能伤害+(2*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9888,
+      "section": "NormalText",
+      "rawKey": "talent_name_3801|suit_item_15309_3|seasonsuit_item_15223_3",
+      "en": "Spirit Enhancement",
+      "zh": "灵植强化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9889,
+      "section": "NormalText",
+      "rawKey": "talent_name_3802|suit_item_15306_1|seasonsuit_item_15220_1",
+      "en": "Vernal Emergence",
+      "zh": "雨后春笋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9890,
+      "section": "NormalText",
+      "rawKey": "talent_name_3803|suit_item_15309_5|seasonsuit_item_15223_5",
+      "en": "Vitality Surge",
+      "zh": "生意盎然",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9891,
+      "section": "NormalText",
+      "rawKey": "talent_name_3804",
+      "en": "Lush Foliage",
+      "zh": "枝繁叶茂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9892,
+      "section": "NormalText",
+      "rawKey": "talent_name_3805|state_name_33784",
+      "en": "Guardian Spirit",
+      "zh": "灵植庇护",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9893,
+      "section": "NormalText",
+      "rawKey": "talent_name_3806|suit_item_15309_4|seasonsuit_item_15223_4",
+      "en": "Forest Domain",
+      "zh": "森林领域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9894,
+      "section": "NormalText",
+      "rawKey": "talent_name_3807|suit_item_15310_3|seasonsuit_item_15224_3",
+      "en": "Parasite Mastery",
+      "zh": "蛊术精进",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9895,
+      "section": "NormalText",
+      "rawKey": "talent_name_3809|suit_item_15307_1|seasonsuit_item_15221_1",
+      "en": "Rapid Decay",
+      "zh": "迅猛侵蚀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9896,
+      "section": "NormalText",
+      "rawKey": "talent_name_3810|state_name_33756|suit_item_15310_4|seasonsuit_item_15224_4",
+      "en": "Nature Reincarnation",
+      "zh": "自然轮回",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9897,
+      "section": "NormalText",
+      "rawKey": "talent_name_3811",
+      "en": "Forest Boon",
+      "zh": "森林馈赠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9898,
+      "section": "NormalText",
+      "rawKey": "talent_name_3812|suit_item_15310_5|seasonsuit_item_15224_5",
+      "en": "Spore Spread",
+      "zh": "孢尘扩散",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9899,
+      "section": "NormalText",
+      "rawKey": "talent_name_3813",
+      "en": "Deep Corrosion",
+      "zh": "深度腐蚀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9900,
+      "section": "NormalText",
+      "rawKey": "talent_name_3815|state_name_33623|state_name_33937",
+      "en": "Energy Recall",
+      "zh": "能源回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9901,
+      "section": "NormalText",
+      "rawKey": "talent_name_3816",
+      "en": "Thornfield",
+      "zh": "荆棘密布",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9902,
+      "section": "NormalText",
+      "rawKey": "talent_name_3817",
+      "en": "Natural Shield",
+      "zh": "自然屏障",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9903,
+      "section": "NormalText",
+      "rawKey": "talent_name_3818|suit_item_15308_1|seasonsuit_item_15222_1",
+      "en": "Mana Convert",
+      "zh": "法力转化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9904,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3815_1",
+      "en": "+2% Weapon Skill Lucky Shot Chance and 1% chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
+      "zh": "主武器每有1点武器技能资源上限，武器技能幸运一击几率增加2%，并有1%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9905,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3815_2",
+      "en": "+4% Weapon Skill Lucky Shot Chance and 2% chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
+      "zh": "主武器每有1点武器技能资源上限，武器技能幸运一击几率增加4%，并有2%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9906,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3815_3",
+      "en": "+8% Weapon Skill Lucky Shot Chance and 3% chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
+      "zh": "主武器每有1点武器技能资源上限，武器技能幸运一击几率增加8%，并有3%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9907,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3817_3",
+      "en": "Activate a barrier in the natural zone. The barrier blocks projectiles or absorbs damage for Yoyo within the zone, 6 total uses. Gains Invincibility for 0.3s after each block or absorb. Restore 1 use for every 16 Weapon Skill resources spent or casting Weapon Skill with Staff 3 times",
+      "zh": "激活自然领域的屏障。屏障可阻挡弹道，或在呦呦处于领域内时为其抵消伤害，总共6次。每次阻挡弹道或抵消伤害后屏障无敌0.3秒。每消耗16点武器技能资源，或使用法杖类武器施放3次武器技能后，回复1次次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9908,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3815_1",
+      "en": "+2% Lucky Shot Chance, 1% chance to deal 1 extra hit",
+      "zh": "幸运一击几率增加2%，有1%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9909,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3815_2",
+      "en": "+4% Lucky Shot Chance, 2% chance to deal 1 extra hit",
+      "zh": "幸运一击几率增加4%，有2%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9910,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3815_3",
+      "en": "+8% Lucky Shot Chance, 3% chance to deal 1 extra hit",
+      "zh": "幸运一击几率增加8%，有3%几率额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9911,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3712",
+      "en": "Increase DMG after Dash; after [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]",
+      "zh": "施放冲刺技能后伤害增加，施放【闪身】后强化下次【基础式】或【进阶式】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9912,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3817",
+      "en": "Activate a barrier in the natural zone. The barrier blocks projectiles or absorbs damage for Yoyo within the zone, sharing a limited number of uses. Gains Invincibility for 0.3s after each block or absorb",
+      "zh": "激活自然领域的屏障。屏障可阻挡弹道，或在呦呦处于领域内时为其抵消伤害，二者共用一定次数。每次阻挡弹道或抵消伤害后屏障无敌0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9913,
+      "section": "NormalText",
+      "rawKey": "state_name_33770",
+      "en": "Verdant Heart",
+      "zh": "寸草之心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9914,
+      "section": "NormalText",
+      "rawKey": "state_name_33838|benediction_name_13563",
+      "en": "Unrivaled Swiftness",
+      "zh": "迅影无双",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9915,
+      "section": "NormalText",
+      "rawKey": "state_name_33841",
+      "en": "Stone Guard",
+      "zh": "磐罡返生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9916,
+      "section": "NormalText",
+      "rawKey": "state_desc_33837_1|state_desc_39919_1|state_desc_34023_1",
+      "en": "Lucky Shot Chance +(n)%",
+      "zh": "幸运一击几率+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9917,
+      "section": "NormalText",
+      "rawKey": "state_desc_33852_1",
+      "en": "Gain extra Vigour per second equal to 2% of Vigour Max",
+      "zh": "每秒额外获得气元上限2%的气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9918,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13560|suit_item_15309_1",
+      "en": "Forest Infusion",
+      "zh": "森意灌注",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9919,
+      "section": "NormalText",
+      "rawKey": "talent_name_3808",
+      "en": "Allies Summon",
+      "zh": "呼朋引伴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9920,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13566|state_name_33852",
+      "en": "Vigour Surge",
+      "zh": "气循渊涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9921,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13566",
+      "en": "[Vigour Surge]: +60 Max Vigour. Gain 3% of max Vigour per second. For 20 seconds after entering or exiting [Fist Stance], gain an extra 2% of max Vigour per second.",
+      "zh": "气元上限+60，每秒获得气元上限3%的气元。进入或退出【拳法姿态】后，每秒额外获得气元上限2%的气元，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9925,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6782",
+      "en": "Every 2 casts of [Spirit Summon]: +1 [Leaf Spirit] summons next cast",
+      "zh": "每释放2次【木灵召唤】，下一次【木灵召唤】额外召唤1只【木灵】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9926,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6783",
+      "en": "Gain 4 Weapon skill resources when using [Spirit Summon]. Gain 2 Weapon skill resources when a seed is converted into a [Leaf Spirit]",
+      "zh": "使用【木灵召唤】时，获得4点武器技能资源。当种子被转化为【木灵】时，获得2点武器技能资源",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9927,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6784",
+      "en": "+2% skill DMG per [Leaf Spirit] or seed on field",
+      "zh": "场上每有1只【木灵】或1枚种子，技能伤害增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9928,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6785",
+      "en": "+50% chance to inflict Corrosive abnormal status",
+      "zh": "造成腐蚀异常的几率提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10174,
+      "section": "NormalText",
+      "rawKey": "state_desc_33851_1|state_desc_39717_1",
+      "en": "+ (dam/100)% Final DMG",
+      "zh": "最终伤害+(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10181,
+      "section": "NormalText",
+      "rawKey": "state_desc_33824_1",
+      "en": "+(n*dam/100)% Total DMG from Parasite",
+      "zh": "【寄生】最终伤害提高(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10182,
+      "section": "NormalText",
+      "rawKey": "state_desc_33849_1",
+      "en": "Judgment points +(n)",
+      "zh": "判定点数+(n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10196,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5041_1|talent_briefdesc_5041_1|talent_intro_5041",
+      "en": "[Shadowbind] duration reduced to 2s. For every 0.4s reduced from base duration, [Cloudbind Seal] final DMG +20%",
+      "zh": "【缚影印】的持续时间降低至2秒。与原持续时间相比，每降低0.4秒，【锁云诀】的最终伤害提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10197,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5042_1|talent_briefdesc_5042_1|talent_intro_5042",
+      "en": "When [Enhanced Cloudbind Seal] hits an enemy, it also applies Enhanced [Shadowbind] to the nearest enemy within 12m (if no valid enemy, Obtain 60 Vigour). Hitting a target affected by Enhanced [Shadowbind] also deals 100% DMG to all other enemies affected by Enhanced [Shadowbind]",
+      "zh": "【强化锁云诀】命中敌人时，同时对周围12米范围内最近的敌人再次施加强化【缚影印】（若范围内无符合条件的敌人则获得60点气元）。射击命中被强化【缚影印】影响的目标时，对受强化【缚影印】影响的其他敌人造成1次100%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10198,
+      "section": "NormalText",
+      "rawKey": "state_desc_33857_1",
+      "en": "Next Primary Skill DMG +(n*dam/100)%",
+      "zh": "下一次主要技能伤害+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10199,
+      "section": "NormalText",
+      "rawKey": "state_desc_33858_1",
+      "en": "Movement Speed +(dam/100)%",
+      "zh": "移动速度增加(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10200,
+      "section": "NormalText",
+      "rawKey": "state_desc_33864_1",
+      "en": "Allied projectiles final damage +(n)%",
+      "zh": "友方投射物的最终伤害提升效果提高(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10201,
+      "section": "NormalText",
+      "rawKey": "state_desc_33866_1|state_desc_39896_1",
+      "en": "Skill DMG +(n*dam/100)%",
+      "zh": "技能伤害+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10208,
+      "section": "NormalText",
+      "rawKey": "module_desc_16106",
+      "en": "+1% DMG per 4 HP; restore 2% max HP on enemy defeat",
+      "zh": "每拥有4点生命值，造成的伤害增加1%。击败敌人后回复生命上限2%的生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10295,
+      "section": "NormalText",
+      "rawKey": "talent_name_5037",
+      "en": "Wild Growth",
+      "zh": "狂野生长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10296,
+      "section": "NormalText",
+      "rawKey": "talent_name_5038",
+      "en": "Blooming Field",
+      "zh": "遍地生花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10297,
+      "section": "NormalText",
+      "rawKey": "talent_name_5039|state_name_33826",
+      "en": "Domain Expansion",
+      "zh": "领域扩张",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10298,
+      "section": "NormalText",
+      "rawKey": "talent_name_5040|state_name_33868",
+      "en": "Shadow Fist",
+      "zh": "破空拳影",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10299,
+      "section": "NormalText",
+      "rawKey": "talent_name_5041",
+      "en": "Ephemeral Seal",
+      "zh": "昙华天诀",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10300,
+      "section": "NormalText",
+      "rawKey": "talent_name_5042",
+      "en": "Cloud Prison",
+      "zh": "云囚镇渊",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10301,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3806_1|talent_briefdesc_3806_1|talent_intro_3806",
+      "en": "Enemies in the domain: +100% chance to be affected by Elemental Effect; +20% final damage taken",
+      "zh": "领域内的敌人受到元素异常的几率提高100%，受到的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10302,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3812_1|talent_briefdesc_3812_1|talent_intro_3812",
+      "en": "When an enemy with at least 5 stacks of [Parasite] is defeated, its stacks spread to 1 enemy within 10m. If max stacks are reached, any excess stacks spread to the next enemy (CD 2s). When an enemy's [Parasite] reaches max stacks, it can be absorbed by [Verdant Orb]",
+      "zh": "【寄生】不低于5层的敌人被击败时，其层数将传播给10米范围内的1名敌人，如果层数达到上限则会再将剩余层数传播给下一名敌人（冷却时间2秒）。敌人身上【寄生】达到上限后，可以被【森源法球】吸附抓取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10303,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3816_1",
+      "en": "+0.4% DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy",
+      "zh": "敌人每拥有1%减速效果时，其受到呦呦自身和【木灵】的伤害增加0.4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10304,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3816_2",
+      "en": "+0.8% DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy",
+      "zh": "敌人每拥有1%减速效果时，其受到呦呦自身和【木灵】的伤害增加0.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10305,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3816_3",
+      "en": "+1.2% DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy. When weapon skill hits, inflicts 30% slow for 5s",
+      "zh": "敌人每拥有1%减速效果时，其受到呦呦自身和【木灵】的伤害增加1.2%。武器技能命中敌人后造成30%减速效果，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10306,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3816_1",
+      "en": "+0.4%",
+      "zh": "增加0.4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10307,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3816_2",
+      "en": "+0.8%",
+      "zh": "增加0.8%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10308,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3816_3",
+      "en": "+1.2%; Weapon Skill inflicts 30% slow on hit, lasts 5s",
+      "zh": "增加1.2%。武器技能命中敌人后造成30%减速效果，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10314,
+      "section": "NormalText",
+      "rawKey": "state_name_33697|state_name_39837|s8gemitem_name_2059|s8ability_name_51759",
+      "en": "Spirit Boost",
+      "zh": "灵力增幅",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10315,
+      "section": "NormalText",
+      "rawKey": "state_name_33698",
+      "en": "Agility Boost",
+      "zh": "迅捷之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10316,
+      "section": "NormalText",
+      "rawKey": "state_name_33750|benediction_name_13562",
+      "en": "Spiritual Domain",
+      "zh": "灵枢圣域",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10317,
+      "section": "NormalText",
+      "rawKey": "state_name_33824|benediction_name_13561|suit_item_15310_1|seasonsuit_item_15224_1",
+      "en": "Leaf Essence",
+      "zh": "草木一芥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10318,
+      "section": "NormalText",
+      "rawKey": "state_name_33830",
+      "en": "Bounce Dagger",
+      "zh": "弹射飞镖敌方减速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10319,
+      "section": "NormalText",
+      "rawKey": "state_name_33831",
+      "en": "Bounce Dagger",
+      "zh": "弹射飞镖自身增速",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10320,
+      "section": "NormalText",
+      "rawKey": "state_name_33848",
+      "en": "Hero Core",
+      "zh": "英雄核心-呦呦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10321,
+      "section": "NormalText",
+      "rawKey": "state_name_33864|state_name_33866",
+      "en": "Hero Core",
+      "zh": "英雄核心-苍玦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10322,
+      "section": "NormalText",
+      "rawKey": "state_desc_33735_3",
+      "en": "+120% Fire DMG; Primary Skill and Secondary Skill（non-attribute）damage becomes Fire DMG; +50% Fire Element counter effect",
+      "zh": "火焰伤害+120%，使无属性主要技能与次要技能伤害转化为火焰伤害，火焰元素克制效果+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10323,
+      "section": "NormalText",
+      "rawKey": "state_desc_33736_3",
+      "en": "+120% Lightning DMG; Primary Skill and Secondary Skill（non-attribute）damage becomes Lightning DMG; +50% Lightning Element counter effect",
+      "zh": "雷电伤害+120%，使无属性主要技能与次要技能伤害转化为雷电伤害，雷电元素克制效果+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10324,
+      "section": "NormalText",
+      "rawKey": "state_desc_33737_3",
+      "en": "+120% Corrosion DMG; Primary Skill and Secondary Skill（non-attribute）damage becomes Corrosion DMG; +50% Corrosive Element counter",
+      "zh": "腐蚀伤害+120%，使无属性主要技能与次要技能伤害转化为腐蚀伤害，腐蚀元素克制+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10325,
+      "section": "NormalText",
+      "rawKey": "state_desc_33789_1",
+      "en": "The next shot consumes (25*n)% HP, damage +[consumed HP*(dam/100)]%",
+      "zh": "下次射击扣除(25*n)%生命值，伤害+扣除血量*(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10326,
+      "section": "NormalText",
+      "rawKey": "state_desc_33834_1",
+      "en": "Secondary SkillDMG +(n*dam)",
+      "zh": "次要技能基础伤害+(n*dam)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10327,
+      "section": "NormalText",
+      "rawKey": "state_desc_33846_1",
+      "en": "Secondary SkillDMG +(n*dam/100)%",
+      "zh": "次要技能基础伤害+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10328,
+      "section": "NormalText",
+      "rawKey": "state_desc_33863_1|state_desc_39750_1|state_desc_39989_1|state_desc_40018_1",
+      "en": "+(n)% DMG dealt",
+      "zh": "造成的伤害增加(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10329,
+      "section": "NormalText",
+      "rawKey": "state_desc_33868_1",
+      "en": "Skill final damage +(25*n)%",
+      "zh": "技能最终伤害+(25*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10330,
+      "section": "NormalText",
+      "rawKey": "state_desc_33870_1",
+      "en": "+(dam/100)% Total DMG",
+      "zh": "伤害+(dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10331,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13567|state_name_33878|state_name_33879|state_name_33880|state_name_33881",
+      "en": "Corrosive Wither",
+      "zh": "腐蚀凋零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10332,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13567",
+      "en": "+20% Corrosion DMG for 10s per Decay Effect triggered (max 200%). Every 4 triggers, deal imprison lasting 1s to enemy and gain 50% Movement Speed for 2s. Every 9 triggers, +1% final Corrosion DMG (max 80%, includes triggers before Spiritual Blessing)",
+      "zh": "每1次造成腐化异常时，腐蚀伤害增加20%，持续10秒（最多200%）。每4次造成腐化异常时，对敌人造成禁锢，自身获得50%加速，持续2秒。每9次造成腐化异常时，腐蚀最终伤害永久提高1%（最多80%）（获得灵佑前的造成也计入）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10358,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6781",
+      "en": "Forest Vault",
+      "zh": "呦呦-森林宝库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10359,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6782",
+      "en": "Mana Overflow",
+      "zh": "呦呦-灵力充盈",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10360,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6783",
+      "en": "Photosynthesis",
+      "zh": "呦呦-光合作用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10361,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6784",
+      "en": "Verdant Heart",
+      "zh": "呦呦-寸草之心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10362,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6785",
+      "en": "Corrosion Affinity",
+      "zh": "呦呦-腐蚀亲和",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10369,
+      "section": "NormalText",
+      "rawKey": "module_name_16107",
+      "en": "Vigour Absorb",
+      "zh": "气元汲取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10370,
+      "section": "NormalText",
+      "rawKey": "module_desc_16107",
+      "en": "Per Normal/Elite enemy defeated within 25m: Obtain 1/30 Vigour",
+      "zh": "周围25米范围内每有一名普通/精英敌人被击败，获得1/30点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10371,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3701_1",
+      "en": "+180% [Cloudbind Seal] DMG",
+      "zh": "【锁云诀】的基础伤害增加180%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10372,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3701_2",
+      "en": "+360% [Cloudbind Seal] DMG, +1m damage range",
+      "zh": "【锁云诀】基础伤害增加360%，伤害范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10373,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3701_3",
+      "en": "+540% [Cloudbind Seal] DMG, +2m damage range. +100% final damage if only 1 enemy is hit",
+      "zh": "【锁云诀】基础伤害增加540%，伤害范围+2米，仅命中一个敌人时使最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10374,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3702_1",
+      "en": "[Shadowbind] explodes after taking 4 Explosion DMG or when expiring, dealing 200% [Cloudbind Seal] DMG to enemies within 5m",
+      "zh": "【缚影印】受到4次爆炸伤害或消失后会被引爆并对5米范围内的敌人造成1次200%的【锁云诀】伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10375,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3702_2",
+      "en": "[Shadowbind] explodes after 4 Explosion DMG or when expiring, dealing 2x 150% [Cloudbind Seal] damage to enemies within 6m, 20% chance to apply [Shadowbind] to hit enemies",
+      "zh": "【缚影印】受到4次爆炸伤害或消失后会被引爆并对6米范围内的敌人造成2次150%的【锁云诀】伤害，并有20%的几率对命中的敌人施加【缚影印】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10376,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3702_3",
+      "en": "[Shadowbind] explodes after 4 Explosion DMG or when expiring, dealing 2x 200% [Cloudbind Seal] damage to enemies within 7m, 30% chance to apply [Shadowbind] to those hit",
+      "zh": "【缚影印】受到4次爆炸伤害或消失后会被引爆并对7米范围内的敌人造成2次200%的【锁云诀】伤害，并有30%的几率对命中的敌人施加【缚影印】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10377,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3703_1",
+      "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 30 Vigour to cast [Cloudbind Seal] on the nearest enemy, +300 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
+      "zh": "施放【锁云诀】命中敌人时，若气元不少于60点，则消耗30点气元，对其最近的1名敌人施放【锁云诀】，并增加300点【锁云诀】基础伤害，持续6秒。施放【强化锁云诀】后，后续4次【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10378,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3703_2",
+      "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 30 Vigour to cast [Cloudbind Seal] on the nearest 2 enemy, +450 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
+      "zh": "施放【锁云诀】命中敌人时，若气元不少于60点，则消耗30点气元，对其最近的2名敌人施放【锁云诀】，并增加450点【锁云诀】基础伤害，持续6秒。施放【强化锁云诀】后，后续4次【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10379,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3703_3",
+      "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 20 Vigour to cast [Cloudbind Seal] on the nearest 2 enemy, +600 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 6 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
+      "zh": "施放【锁云诀】命中敌人时，若气元不少于60点，则消耗20点气元，对其最近的2名敌人施放【锁云诀】，并增加600点【锁云诀】基础伤害，持续6秒。施放【强化锁云诀】后，后续6次【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10380,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3704_1",
+      "en": "[Shadowbind] duration and size +20%. Affected enemies deal 30% less damage",
+      "zh": "【缚影印】的持续时间和尺寸增加20%。被其影响的敌人造成的伤害减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10381,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3704_2",
+      "en": "[Shadowbind] duration and size +40%. Affected enemies deal 45% less damage",
+      "zh": "【缚影印】的持续时间和尺寸增加40%。被其影响的敌人造成的伤害减少45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10382,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3704_3",
+      "en": "[Shadowbind] duration and size +60%. Enemies affected deal -60% DMG",
+      "zh": "【缚影印】的持续时间和尺寸增加60%。被其影响的敌人造成的伤害减少60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10383,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3705_1",
+      "en": "Secondary Skill max charges +3. Recover 1 Secondary Skill use for every 35% max HP lost or per Obtain 40 Vigour",
+      "zh": "次要技能存储上限+3。每累计损失35%的最大生命值或获得40点气元，回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10384,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3705_2",
+      "en": "Secondary Skill max charges +6. Recover 1 Secondary Skill use for every 25% max HP lost or per Obtain 30 Vigour",
+      "zh": "次要技能存储上限+6。每累计损失25%的最大生命值或获得30点气元，回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10385,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3705_3",
+      "en": "Secondary Skill max charges +9. Recover 1 Secondary Skill use for every 15% max HP lost or per Obtain 20 Vigour",
+      "zh": "次要技能存储上限+9。每累计损失15%的最大生命值或获得20点气元，回复1次次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10386,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3706_1|talent_briefdesc_3706_1|talent_intro_3706",
+      "en": "+1 Vigour recovery per second; recovery effect +100/200% after generating 40/200 [Shadowbind]",
+      "zh": "每秒额外回复1点气元。累计生成40/200个【缚影印】后，回复效果提升100/200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10387,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3707_1",
+      "en": "+100% base Attack Power for [Strikes]",
+      "zh": "【招式】的基础攻击力增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10388,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3707_2",
+      "en": "+200% base Attack Power for [Strikes]",
+      "zh": "【招式】的基础攻击力增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10389,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3707_3",
+      "en": "+300% base Attack Power for [Strikes], +50% final DMG to Elite/Boss enemies",
+      "zh": "【招式】的基础攻击力增加300%，对精英/首领敌人造成的最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10390,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3708_1",
+      "en": "[Basic Strike III]: Restores +5 Vigour on hit. Unlock [Basic Strike IV - Flash Star]: Rapid punches, up to 2s; each hit deals Attack Power*80% DMG and restores +2 Vigour",
+      "zh": "【基础式-叁】命中敌人时额外回复5点气元。解锁【基础式-肆-疾星】：快速出拳，最多持续2秒。每拳命中敌人时造成攻击力*80%的伤害并回复2点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10391,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3708_2",
+      "en": "[Basic Strike III]: Restores +10 Vigour on hit. Unlock [Basic Strike IV - Flash Star]: Rapid punches, up to 4s; each hit deals Attack Power*120% DMG and restores +3 Vigour",
+      "zh": "【基础式-叁】命中敌人时额外回复10点气元。解锁【基础式-肆-疾星】：快速出拳，最多持续4秒。每拳命中敌人时造成攻击力*120%的伤害并回复3点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10392,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3708_3",
+      "en": "[Basic Strike III]: Restores +20 Vigour on hit. Unlock [Basic Strike IV - Flash Star]: Rapid punche; each hit deals Attack Power*200% DMG and restores +4 Vigour",
+      "zh": "【基础式-叁】命中敌人时额外回复20点气元。解锁【基础式-肆-疾星】：快速出拳。每拳命中敌人时造成攻击力*200%的伤害并回复4点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10393,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3709_1",
+      "en": "[Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*1200%/1800%; Unlock [Advanced Strike III - Verdict]: Cost 30 Vigour, deals Attack Power*2400% DMG. If Combo count ≥30, no Vigour cost",
+      "zh": "【进阶式-壹】/【进阶式-贰】的基础伤害变为攻击力*1200%/1800%。解锁【进阶式-叁-千钧】：消耗30点气元，造成攻击力*2400%的伤害，当连击次数不小于30时，无需消耗气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10394,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3709_2",
+      "en": "[Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*1500%/2400%; Unlock [Advanced Strike III - Verdict]: no Vigour cost, deals Attack Power*3200% DMG; If Combo ≥30, deal extra DMG to Normal/Elite/Boss enemies equal to 20/4/1% of their Total Max HP",
+      "zh": "【进阶式-壹】/【进阶式-贰】的基础伤害变为攻击力*1500%/2400%。解锁【进阶式-叁-千钧】：无需消耗气元，造成攻击力*3200%的伤害，当连击次数不小于30时，对普通/精英/首领敌人额外造成其生命总上限20/4/1%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10395,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3709_3",
+      "en": "[Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*2000%/3600%; Unlock [Advanced Strike III - Verdict]: no Vigour cost, deals Attack Power*4800% DMG, range increases to 20m; If Combo count ≥30, deals extra DMG to Normal/Elite/Boss enemies equal to 30/6/1.5% of their Total Max HP",
+      "zh": "【进阶式-壹】/【进阶式-贰】的基础伤害变为攻击力*2000%/3600%。解锁【进阶式-叁-千钧】：无需消耗气元，造成攻击力*4800%的伤害，范围提升至20米，当连击次数不小于30时，对普通/精英/首领敌人额外造成其生命总上限30/6/1.5%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10396,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3710_1|talent_briefdesc_3710_1|talent_intro_3710",
+      "en": "+10s [Combo] duration; +25% attack speed for [Basic Strike] and [Advanced Strike] when Combo ≥20 or Vigour ≥30",
+      "zh": "【连击】的持续时间延长至10秒。连击次数不小于20或气元不小于30时，【基础式】和【进阶式】的攻击速度增加25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10397,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3711_1",
+      "en": "+20 max HP. +100 max HP additionally during [Rage Morph]. For every 120 Vigour Cost, next [Guard Stance] has no Secondary Skill Use or Vigour cost (max 2 stacks)",
+      "zh": "生命上限增加20点。【怒罡化形】持续期间，生命上限额外增加100点。每消耗120点气元，下次施放【御势】不消耗次要技能使用次数和气元（最多叠加2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10398,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3711_2",
+      "en": "+40 max HP. +250 max HP additionally during [Rage Morph]. For every 90 Vigour Cost, next [Guard Stance] has no Secondary Skill Use or Vigour cost (max 2 stacks)",
+      "zh": "生命上限增加40点。【怒罡化形】持续期间，生命上限额外增加250点。每消耗90点气元，下次施放【御势】不消耗次要技能使用次数和气元（最多叠加2次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10399,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3711_3",
+      "en": "+60 max HP. +400 max HP additionally during [Rage Morph]. For every 90 Vigour Cost, next [Guard Stance] has no Secondary Skill Use or Vigour cost, and +100% HP recovered (max 3 stacks)",
+      "zh": "生命上限增加60点。【怒罡化形】持续期间，生命上限额外增加400点。每消耗90点气元，下次施放【御势】不消耗次要技能使用次数和气元，且回复的生命值提高100%（最多叠加3次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10400,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3712_1",
+      "en": "After Dash: +40% DMG for 4s. After [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]: +50% Vigour recovery from [Basic Strike], +30% final DMG from [Advanced Strike]",
+      "zh": "施放冲刺技能后，所造成的伤害增加40%，持续4秒。施放【闪身】后，强化下次【基础式】或【进阶式】：【基础式】的气元回复提高50%、【进阶式】的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10401,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3712_2",
+      "en": "After Dash: +60% DMG for 6s. After [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]: +50% Vigour recovery from [Basic Strike], +30% final DMG from [Advanced Strike]; [Quick Step] CD -33% per 10 [Combo] stack",
+      "zh": "施放冲刺技能后，所造成的伤害增加60%，持续6秒。施放【闪身】后，强化下次【基础式】或【进阶式】：【基础式】的气元回复提高50%、【进阶式】的最终伤害提高30%。【连击】每增加10，令【闪身】的冷却时间减少33%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10402,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3712_3",
+      "en": "After Dash: +80% DMG for 8s. After [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]: +100% Vigour recovery from [Basic Strike], +60% final DMG from [Advanced Strike]; [Quick Step] CD -66% per 10 [Combo] stack",
+      "zh": "施放冲刺技能后，所造成的伤害增加80%，持续8秒。施放【闪身】后，强化下次【基础式】或【进阶式】：【基础式】的气元回复提高100%、【进阶式】的最终伤害提高60%。【连击】每增加10，令【闪身】的冷却时间减少66%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10403,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3713_1",
+      "en": "+20% Lucky Shot Chance when hitting Shadowbind; +10% extra per 1s Shadowbind lasts (max +40%)",
+      "zh": "射击命中【缚影印】时，幸运一击几率增加20%。【缚影印】每持续1秒，该幸运一击几率加成额外增加10%（最高额外增加40%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10404,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3713_2",
+      "en": "+40% Lucky Shot Chance when hitting Shadowbind; +20% extra per 1s Shadowbind lasts (max +60%)",
+      "zh": "射击命中【缚影印】时，幸运一击几率增加40%。【缚影印】每持续1秒，该幸运一击几率加成额外增加20%（最高额外增加60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10405,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3713_3",
+      "en": "+60% Lucky Shot Chance when shooting [Shadowbind]. +40% per 1s [Shadowbind] lasts (max +80%)",
+      "zh": "射击命中【缚影印】时，幸运一击几率增加60%。【缚影印】每持续1秒，该幸运一击几率加成额外增加40%（最高额外增加80%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10406,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3714_1|talent_briefdesc_3714_1",
+      "en": "Gain 10 Vigour for every 75% Magazine Capacity worth of Ammo that hits enemies, max once every 5s",
+      "zh": "每有数量为75%弹夹容量的弹药命中敌人，获得10点气元，5秒最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10407,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3714_2|talent_briefdesc_3714_2",
+      "en": "Gain 20 Vigour per 75% Magazine Ammo hit on enemies, triggers at most once every 5s",
+      "zh": "每累计75%弹夹弹药命中敌人，获得20点气元，5秒最多触发1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10408,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3714_3|talent_briefdesc_3714_3",
+      "en": "Gain 20 Vigour per 50% Magazine Ammo hit on enemies, triggers at most once every 3s. Consecutive hits grant +1 extra Vigour",
+      "zh": "每累计50%弹夹弹药命中敌人，获得20点气元，3秒最多触发1次。射击连续命中获得的气元额外增加1点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10409,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3715_1",
+      "en": "+20% DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal], instantly defeat Normal enemies with HP below 10%",
+      "zh": "对被【强化锁云诀】所施加的【缚影印】影响的敌人造成的伤害增加20%，并可立即击败生命值总值低于10%的普通敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10410,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3715_2",
+      "en": "+40% DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal], instantly defeat Normal enemies with HP below 15%",
+      "zh": "对被【强化锁云诀】所施加的【缚影印】影响的敌人造成的伤害增加40%，并可立即击败生命值总值低于15%的普通敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10411,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3715_3",
+      "en": "+60% DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal]; instantly defeat Normal enemies with HP below 20% or Elite enemies with Total HP below 5%",
+      "zh": "对被【强化锁云诀】所施加的【缚影印】影响的敌人造成的伤害增加60%，并可立即击败生命值总值低于20%的普通敌人或生命总值低于5%的精英敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10412,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3716_1",
+      "en": "+20% RoF for 3s when hitting enemies on high ground (not stackable). -25% damage taken from non-high-ground enemies",
+      "zh": "射击命中高处敌人时，射击速度增加20%，持续3秒（不可叠加）。受到来自非高处敌人的伤害降低25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10413,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3716_2",
+      "en": "+40% RoF for 3s when hitting enemies on high ground (not stackable). -35% damage taken from non-high-ground enemies",
+      "zh": "射击命中高处敌人时，射击速度增加40%，持续3秒（不可叠加）。受到来自非高处敌人的伤害降低35%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10414,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3716_3",
+      "en": "+60% RoF for 3s when hitting enemies on high ground (not stackable) -45% damage taken from non-high-ground enemies",
+      "zh": "射击命中高处敌人时，射击速度增加60%，持续3秒（不可叠加）。受到来自非高处敌人的伤害降低45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10415,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3717_1",
+      "en": "+12% all DMG every 10 Vigour Cost, lasts 6s",
+      "zh": "每消耗10点气元，所有伤害增加12%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10416,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3717_2",
+      "en": "+18% all DMG every 10 Vigour Cost, lasts 8s",
+      "zh": "每消耗10点气元，所有伤害增加18%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10417,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3717_3",
+      "en": "+24% all DMG every 10 Vigour Cost, lasts 10s",
+      "zh": "每消耗10点气元，所有伤害增加24%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10418,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3701_1",
+      "en": "+180% DMG",
+      "zh": "基础伤害增加180%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10419,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3701_2",
+      "en": "+360% DMG, +1m damage range",
+      "zh": "基础伤害增加360%，伤害范围+1米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10420,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3701_3",
+      "en": "+540% DMG, +2m damage range; DMG doubles if only 1 enemy is hit",
+      "zh": "基础伤害增加540%，伤害范围+2米，仅命中一个敌人时伤害翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10421,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3702_1",
+      "en": "After taking 4 instances of Explosion DMG or when expiring, detonates to deal 200% [Cloudbind Seal] DMG once to enemies within 5m",
+      "zh": "受到4次爆炸伤害或消失后会被引爆并对5米范围内的敌人造成1次200%的【锁云诀】伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10422,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3702_2",
+      "en": "After taking 4 instances of Explosion DMG or when expiring, detonates to deal 150% [Cloudbind Seal] DMG twice to enemies within 6m, 20% chance to inflict [Shadowbind] on hit enemies",
+      "zh": "受到4次爆炸伤害或消失后会被引爆并对6米范围内的敌人造成2次150%的【锁云诀】伤害，并有20%的几率对命中的敌人施加【缚影印】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10423,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3702_3",
+      "en": "After taking 4 instances of Explosion DMG or when expiring, detonates to deal 200% [Cloudbind Seal] DMG twice to enemies within 7m, 30% chance to inflict [Shadowbind] on hit enemies",
+      "zh": "受到4次爆炸伤害或消失后会被引爆并对7米范围内的敌人造成2次200%的【锁云诀】伤害，并有30%的几率对命中的敌人施加【缚影印】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10424,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3703_1",
+      "en": "Cost 30 Vigour, cast [Cloudbind Seal] on 1 extra enemy and +300 DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] have no Vigour requirement or Cost for this effect",
+      "zh": "消耗30点气元，对额外1名敌人施放【锁云诀】，并增加300点基础伤害，持续6秒。施放【强化锁云诀】后，后续4次【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10425,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3703_2",
+      "en": "Cost 30 Vigour: Cast [Cloudbind Seal] on 2 extra enemies and +450 DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] have no Vigour requirement or Cost for this effect",
+      "zh": "消耗30点气元，对额外2名敌人施放【锁云诀】，并增加450点基础伤害，持续6秒。施放【强化锁云诀】后，后续4次【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10426,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3703_3",
+      "en": "Cost 20 Vigour: Cast Cloudbind Seal on 2 extra enemies and +600 DMG for 6s. After casting Enhanced Cloudbind Seal, next 6 [Cloudbind Seal] have no Vigour requirement or Cost for this effect",
+      "zh": "消耗20点气元，对额外2名敌人施放【锁云诀】，并增加600点基础伤害，持续6秒。施放【强化锁云诀】后，后续6次【锁云诀】无气元要求和消耗便可触发上述效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10427,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3704_1",
+      "en": "+20%; enemies deal -30% DMG",
+      "zh": "增加20%，敌人造成的伤害减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10428,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3704_2",
+      "en": "+40%; enemies deal -45% DMG",
+      "zh": "增加40%，敌人造成的伤害减少45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10429,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3704_3",
+      "en": "+60%; enemies deal -60% DMG",
+      "zh": "增加60%，敌人造成的伤害减少60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10430,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3705_1",
+      "en": "+3 max charges, lose 35% HP or Obtain 40 Vigour to restore 1 charge",
+      "zh": "上限+3，损失35%生命值或获得40气元，回复1次次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10431,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3705_2",
+      "en": "+6 max charges, lose 25% HP or Obtain 30 Vigour to restore 1 charge",
+      "zh": "上限+6，损失25%生命值或获得30气元，回复1次次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10432,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3705_3",
+      "en": "+9 max charges, lose 15% HP or Obtain 20 Vigour to restore 1 charge",
+      "zh": "上限+9，损失15%生命值或获得20气元，回复1次次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10433,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3707_1",
+      "en": "+100%",
+      "zh": "增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10434,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3707_2",
+      "en": "+200%",
+      "zh": "增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10435,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3707_3",
+      "en": "+300%, +50% final DMG to Elite/Boss enemies",
+      "zh": "增加300%，对精英/首领敌人造成的最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10436,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3708_1",
+      "en": "+5 Vigour restored. [Swift Star]: Rapid punches for up to 2s. Each punch deals Attack Power *80% DMG and restores 2 Vigour",
+      "zh": "额外回复5点气元。【疾星】：快速出拳，最多持续2秒。每拳命中敌人时造成攻击力*80%的伤害并回复2点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10437,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3708_2",
+      "en": "+10 Vigour restored. [Swift Star]: Rapid punches for up to 4s. Each punch deals Attack Power *120% DMG and restores 3 Vigour",
+      "zh": "额外回复10点气元。【疾星】：快速出拳，最多持续4秒。每拳命中敌人时造成攻击力*120%的伤害并回复3点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10438,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3708_3",
+      "en": "+20 Vigour restored. [Swift Star]: Rapid punches; each punch deals Attack Power*200% DMG and restores 4 Vigour",
+      "zh": "额外回复20点气元。【疾星】：快速出拳。每拳命中敌人时造成攻击力*200%的伤害并回复4点气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10439,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3709_1",
+      "en": "DMG becomes Attack Power*1200%/1800%; [Verdict]: Attack Power*2400% DMG",
+      "zh": "基础伤害变为攻击力*1200%/1800%。【千钧】：造成攻击力*2400%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10440,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3709_2",
+      "en": "DMG becomes Attack Power*1500%/2400%. [Verdict]: no Vigour cost, Attack Power*3200% DMG; when Combo ≥30, deal extra DMG to Normal/Elite/Boss enemies equal to 20/4/1% of their Total Max HP",
+      "zh": "基础伤害变为攻击力*1500%/2400%。【千钧】：无需消耗气元，造成攻击力*3200%的伤害。当连击次数不小于30时，对普通/精英/首领敌人额外造成其生命总上限20/4/1%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10441,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3709_3",
+      "en": "DMG becomes Attack Power*2000%/3600%. [Verdict]: no Vigour cost, Attack Power*4800% DMG, range increases to 20m; when Combo ≥30, deal extra DMG to Normal/Elite/Boss enemies equal to 30/6/1.5% of their Total Max HP",
+      "zh": "基础伤害变为攻击力*2000%/3600%。【千钧】：无需消耗气元，造成攻击力*4800%的伤害，范围提升至20米。当连击次数不小于30时，对普通/精英/首领敌人额外造成其生命总上限30/6/1.5%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10442,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3711_1",
+      "en": "+20. Extra +100. For every 120 Vigour Cost, next [Guard Stance] costs nothing (max 2 stacks)",
+      "zh": "增加20点。额外增加100点。每消耗120点气元，下次施放【御势】无消耗（最多叠加2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10443,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3711_2",
+      "en": "+40. Extra +250. For every 90 Vigour Cost, next [Guard Stance] costs nothing (max 2 stacks)",
+      "zh": "增加40点。额外增加250点。每消耗90点气元，下次施放【御势】无消耗（最多叠加2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10444,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3711_3",
+      "en": "+60. Extra +450. For every 90 Vigour Cost, next [Guard Stance] costs nothing and +100% HP recovered (max 3 stacks)",
+      "zh": "增加60点。额外增加450点。每消耗90点气元，下次施放【御势】无消耗且回复的生命值提高100%（最多叠加3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10445,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3712_1",
+      "en": "+40% for 4s. [Basic Strike]: Vigour recovery +50%. [Advanced Strike]: final DMG +30%",
+      "zh": "增加40%，持续4秒。【基础式】的气元回复提高50%、【进阶式】的最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10446,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3712_2",
+      "en": "+60% for 6s. [Basic Strike]: Vigour recovery +50%. [Advanced Strike]: final DMG +30%; [Quick Step] CD -33% per 10 [Combo] stack",
+      "zh": "增加60%，持续6秒。【基础式】的气元回复提高50%、【进阶式】的最终伤害提高30%。【连击】每增加10，【闪身】的冷却时间减少33%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10447,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3712_3",
+      "en": "+80% for 8s. [Basic Strike]: Vigour recovery +100%. [Advanced Strike]: final DMG +60%; [Quick Step] CD -66% per 10 [Combo] stack",
+      "zh": "增加80%，持续8秒。【基础式】的气元回复提高100%、【进阶式】的最终伤害提高60%。【连击】每增加10，【闪身】的冷却时间减少66%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10448,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3713_1",
+      "en": "+20% Lucky Shot Chance; additional +10% (up to +40% total)",
+      "zh": "幸运一击几率增加20%；额外增加10%（最高额外增加40%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10449,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3713_2",
+      "en": "+40% Lucky Shot Chance; additional +20% (up to +60% total)",
+      "zh": "幸运一击几率增加40%；额外增加20%（最高额外增加60%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10450,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3713_3",
+      "en": "+60% Lucky Shot Chance; additional +40% (up to +80% total)",
+      "zh": "幸运一击几率增加60%；额外增加40%（最高额外增加80%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10451,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3715_1",
+      "en": "+20% DMG; instantly defeats Normal enemies with total HP below 10%",
+      "zh": "伤害增加20%，并可立即击败生命值总值低于10%的普通敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10452,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3715_2",
+      "en": "+40% DMG; instantly defeats Normal enemies with total HP below 15%",
+      "zh": "伤害增加40%，并可立即击败生命值总值低于15%的普通敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10453,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3715_3",
+      "en": "+60% DMG; instantly defeats Normal enemies with total HP below 20% or Elite enemies with Total HP below 5%",
+      "zh": "伤害增加60%，并可立即击败生命值总值低于20%的普通敌人或生命总值低于5%的精英敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10454,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3716_1",
+      "en": "+20% RoF for 3s (not stackable) -25% damage taken",
+      "zh": "射速增加20%，持续3秒（不可叠加）。受到的伤害降低25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10455,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3716_2",
+      "en": "+40% RoF for 3s (not stackable) -35% damage taken",
+      "zh": "射速增加40%，持续3秒（不可叠加）。受到的伤害降低35%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10456,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3716_3",
+      "en": "+60% fire rate for 3s (cannot stack); -45% DMG taken",
+      "zh": "射速增加60%，持续3秒（不可叠加）。受到的伤害降低45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10457,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3717_1",
+      "en": "+12% all damage for 6s",
+      "zh": "所有伤害增加12%，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10458,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3717_2",
+      "en": "+18% all damage for 8s",
+      "zh": "所有伤害增加18%，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10459,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3717_3",
+      "en": "+24% all damage for 10s",
+      "zh": "所有伤害增加24%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10460,
+      "section": "NormalText",
+      "rawKey": "state_name_33876",
+      "en": "Forest Infusion - the number of Leaf Spirit",
+      "zh": "森意灌注-已召唤木灵数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10461,
+      "section": "NormalText",
+      "rawKey": "state_desc_33784_1",
+      "en": "Max shield +(10*n)",
+      "zh": "护盾上限+(10*n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10462,
+      "section": "NormalText",
+      "rawKey": "state_desc_33784_2",
+      "en": "Max shield +(15*n)",
+      "zh": "护盾上限+(15*n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10463,
+      "section": "NormalText",
+      "rawKey": "state_desc_33784_3",
+      "en": "Max shield +(20*n)",
+      "zh": "护盾上限+(20*n)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10464,
+      "section": "NormalText",
+      "rawKey": "state_desc_33803_1",
+      "en": "Element DMG +(n*lvl/100)%",
+      "zh": "元素伤害增加(n*lvl/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10465,
+      "section": "NormalText",
+      "rawKey": "state_desc_33878_1",
+      "en": "+(n*dam/100)% Corrosion DMG",
+      "zh": "腐蚀伤害+(n*dam/100)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10466,
+      "section": "NormalText",
+      "rawKey": "state_desc_33881_1",
+      "en": "+(n)% Corrosion DMG",
+      "zh": "腐蚀最终伤害+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10481,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6771",
+      "en": "Dash capacity +1; +1 more during [Rage Morph]. Vigour cost halved when activating [Rage Morph]",
+      "zh": "冲刺技能储存上限+1，【怒罡化形】持续期间额外+1。施展或退出【怒罡化形】时消耗的气元减半",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10482,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6772",
+      "en": "Max HP +20; take 50% less DMG when HP <60% during [Rage Morph]",
+      "zh": "生命上限+20。【怒罡化形】持续期间，若生命值低于60%时，受到的伤害降低50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10483,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6773",
+      "en": "[Enhanced Cloudbind Seal] does not Cost Secondary Skill Uses. [Shadowbind] applied by [Enhanced Cloudbind Seal] transfers to the enemy nearest to Cang Jue when the target is defeated, with remaining duration +0.5s. If Secondary Skill Uses ≥3, casting [Guard Stance] doesn't Cost Vigour but instead consumes 2 extra Secondary Skill Use ; if Uses <3, casting [Guard Stance] doesn't Cost Secondary Skill Use charge",
+      "zh": "【强化锁云诀】不消耗次要技能使用次数，【强化锁云诀】施加的【缚影印】在目标被击败后，会转移给离苍玦最近的敌人，剩余持续时间增加0.5秒。次要技能使用次数不低于3时，施放【御势】不消耗气元而是额外消耗2次次要技能使用次数；使用次数低于3时，施放【御势】不消耗次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10484,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6774",
+      "en": "Weapon DMG to [Shadowbind] +50%. During [Rage Morph], [Strikes] base Attack Power +100",
+      "zh": "对【缚影印】造成的武器伤害增加50%。【怒罡化形】持续期间，【招式】的基础攻击力增加100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10485,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6775",
+      "en": "When total Ascension Level ≥6, you can Select 1 unactivated Ascension to level up by 1 in the Hero interface",
+      "zh": "当觉醒的总等级不低于6级时，可在英雄界面选择1个未激活的觉醒提升1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10486,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5040_1|talent_briefdesc_5040_1|talent_intro_5040",
+      "en": "Cast [Advanced Strike I]/[Advanced Strike II]/[Advanced Strike III] to gain 1/2/3 stacks for 15s. Each stack: +25% final skill DMG. At 6+ stacks: [Basic Strike] attack speed +75%, [Flash Star] range greatly increased but no longer obtain Vigour",
+      "zh": "释放【进阶式-壹】/【进阶式-贰】/【进阶式-叁】时分别获得1/2/3层状态，持续15秒。每层状态使技能最终伤害提高25%。状态不少于6层时，【基础式】的攻击速度增加75%，【疾星】攻击范围大幅增加但不再获得气元",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10491,
+      "section": "NormalText",
+      "rawKey": "state_desc_33856_2|state_desc_33856_3|state_desc_33856_4",
+      "en": "Movement Speed +(n*dam/100)%, +(n*lvl*3)% DMG dealt",
+      "zh": "移动速度+(n*dam/100)%，造成伤害+(n*lvl*3)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10492,
+      "section": "NormalText",
+      "rawKey": "state_name_33793",
+      "en": "Faster Dice cooldown",
+      "zh": "骰子冷却速度加快",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10560,
+      "section": "NormalText",
+      "rawKey": "sublime_desc_6781",
+      "en": "Drop a Staff per 50 enemies defeated; 50% chance for Corrosive Element Type, Inscriptions +1",
+      "zh": "每击败50个敌人，掉落一把法杖；该法杖有50%几率为腐蚀元素类型，且铭刻数额外+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10563,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5038_1|talent_briefdesc_5038_1|talent_intro_5038",
+      "en": "Seeds on the field Explosion every 5s, triggering the effect of [Verdant Orb]. Parasite DMG from [Verdant Orb] +200%",
+      "zh": "场上的种子每隔5秒发生一次爆炸，造成一次【森源法球】的效果。【森源法球】触发的寄生伤害比例+200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10565,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3718_1|talent_intro_3718|talent_briefdesc_3718_1",
+      "en": "+60 Max Vigour. +30% Movement Speed when Vigour ≤60, effect persists for 6s after Vigour >60",
+      "zh": "气元上限增加60。当气元不高于60时，移动速度增加30%，气元大于60后效果仍持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10566,
+      "section": "NormalText",
+      "rawKey": "state_name_33766",
+      "en": "Unrivaled",
+      "zh": "无双",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10567,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3818_1|talent_briefdesc_3818_1|talent_intro_3818",
+      "en": "All Skill DMG bonuses are 50% more effective on Staff weapons, and an additional 50% more effective on its Weapon Skill.",
+      "zh": "技能伤害加成对法杖类武器的效果提高50%，对其武器技能的效果额外提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10568,
+      "section": "NormalText",
+      "rawKey": "state_name_33882",
+      "en": "[Wild Rite] Achievement",
+      "zh": "【荒野祭仪】成就",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10569,
+      "section": "NormalText",
+      "rawKey": "state_desc_33882_1",
+      "en": "Full stack [Parasite] effect triggered (n) times in total",
+      "zh": "累计触发了(n)次满层【寄生】效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 10574,
+      "section": "NormalText",
+      "rawKey": "monster_name_3001_20911|monstergallerycls_name_1013|monstergallery_name_2091",
+      "en": "Pikeman",
+      "zh": "魔化 左枪兵",
+      "wrapFont": true
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "batchId": "04_seasons_blessings_p02",
+  "phase": "phase1",
+  "category": "04_seasons_blessings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 7052,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1030",
+      "en": "Used five different heroes and completed a run with each of them.",
+      "zh": "使用5个不同的英雄通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7053,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1031",
+      "en": "Completed on Reincarnation 9 with 25 different Spiritual Blessings",
+      "zh": "累计携带25个不同的灵佑通关轮回第9层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7054,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1032",
+      "en": "Revived teammates 30 times",
+      "zh": "累计参与救助30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7055,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1033",
+      "en": "Completed a run without being downed",
+      "zh": "倒地次数为0的情况下通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7056,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1035",
+      "en": "Dealt more total DMG than any teammate in a single run",
+      "zh": "游戏通关时，总伤害高于任意一个队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7057,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1036",
+      "en": "Defeated 100 enemies with Crit Hits in a single run",
+      "zh": "单局游戏中，暴击击败100个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7058,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1037",
+      "en": "Defeated 150 enemies with Skill DMG in a single run",
+      "zh": "单局游戏中，通过技能伤害击败150个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7059,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1038",
+      "en": "Defeated 10 enemies within 5s for 3 times in a single run",
+      "zh": "单局游戏中，累计3次在5秒内击败10个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7060,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1039",
+      "en": "Had 80% or more DMG Resistance for cumulatively 100s in a single run",
+      "zh": "单局游戏中，伤害抗性达到80%，累计持续100秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7061,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1040",
+      "en": "Completed the Reincarnation mode with 3 different heroes",
+      "zh": "使用3个不同的英雄通关轮回难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7062,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1041",
+      "en": "Defeated/Assisted to defeat 50 enemies with animate weapons. Animate weapons include: Dual Fang,Justice,Fire Dragon,Jet Octopus and Hell",
+      "zh": "使用活化武器击败/助攻50个敌人。活化武器包括：青晞、蜥燚、火焰狂龙、望潮、地狱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7063,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1042",
+      "en": "Completed a team run with at least 2 heroes that have eyewear. (Qian Sui, Zi Xiao and Nona)",
+      "zh": "组队通关时，队伍里至少有2个戴有眼镜的英雄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7064,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1043",
+      "en": "Completed a Reincarnation run without selecting more than 3 Bizarre Dream options",
+      "zh": "勾选不多于3个怪奇梦境选项的情况下通关一次轮回难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7065,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1044",
+      "en": "In the Reincarnation mode, upgraded an Ascension obtained from the Ascension Fusion to Lv. 3",
+      "zh": "轮回难度中，将通过他山之石获得的觉醒升至3级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7066,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1045",
+      "en": "Sent an emote",
+      "zh": "发送一次表情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7067,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1046",
+      "en": "In the Reincarnation mode, got at least 3 Cursed Scrolls from Interdependent Fortunes in a single run",
+      "zh": "轮回难度，单局游戏中通过福祸相依获得至少3个诅咒秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7068,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1047",
+      "en": "In the Reincarnation mode, activated 4 sets with Spirit Connections in a single run",
+      "zh": "轮回难度，单局游戏中通过灵气链接激活4个套装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7069,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1048",
+      "en": "In the Reincarnation mode, completed 8 requests through Mission from Above",
+      "zh": "轮回难度，累计通过天降大任接取8次任务",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7070,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1049",
+      "en": "In the Reincarnation mode, stored a weapon with 3 exclusive inscriptions in the Divine Vault and completed the run",
+      "zh": "轮回难度，将一把拥有3条专属铭刻的武器存入神兵宝库中并通关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7071,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1050",
+      "en": "Completed the Reincarnation 9 and passed the 2nd act in the Endless Journey mode",
+      "zh": "轮回第9层，在无尽旅途模式下通过无尽第二幕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7072,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1051",
+      "en": "Obtained 30 Arcane Jades",
+      "zh": "累计获得30个秘能玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7073,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1052",
+      "en": "Obtained 150% movement speed bonus in a single run",
+      "zh": "单局游戏中，获得150%的速度加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7074,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1053",
+      "en": "Defeat the Pole Monarch and the Gluttony Sands in a single run of Endless Journey",
+      "zh": "在无尽旅途单局游戏中分别击败极地妖王和吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7075,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1054",
+      "en": "Held at least 30 ascensions in a single run",
+      "zh": "单局游戏中，拥有30个或以上的觉醒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7076,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1055",
+      "en": "Imprisoned enemies 300 times",
+      "zh": "累计禁锢敌人300次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7077,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1056",
+      "en": "Shot 500 thorny spines",
+      "zh": "累计发射500枚荆棘针刺",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7078,
+      "section": "NormalText",
+      "rawKey": "seasontask_1_desc_1057",
+      "en": "Released Elemental Pulses 100 times",
+      "zh": "累计释放100次元素之环",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7106,
+      "section": "NormalText",
+      "rawKey": "suit_item_15081_5|relic_name_5872|state_name_33038|state_name_33039|state_name_33073|state_name_33074|suit_item_15085_2|suit_item_15096_5|seasonsuit_item_15081_5|seasonsuit_item_15096_5|monsterrelic_name_25872",
+      "en": "Battle Nature",
+      "zh": "临危不惧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7123,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1001",
+      "en": "At the start of battles, you can choose one from: Thunderous Steps, Elemental Pulses and Thorny Carapace. You will then obtain the Arcane Ascensions through boss drops and multiple-choice chests.",
+      "zh": "在战斗开始时，可在步步惊雷、元素之环和荆棘外壳中选择一项作为本局的基础秘能。在首领掉落物和宝箱多选奖励中，可拾取秘能玉从而获得相应的秘能觉醒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7165,
+      "section": "NormalText",
+      "rawKey": "newseason_desc_1002",
+      "en": "Available only in Nightmare and Reincarnation. At the beginning, you can choose one from Datura, Hound and Matrix as the mechanism for this game. Almighty Core will drop during the combat, which can be equipped in the backpack to enhance the device's abilities.",
+      "zh": "战斗开始时，可在岚烟、破空、守矩中选择一件作为本局的秘器。在战斗过程中会掉落墨核，可在背包内装配墨核，以强化秘器的能力。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7252,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50100",
+      "en": "Overflowing Fragrance",
+      "zh": "溢芳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7253,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50101",
+      "en": "Cloud Surround",
+      "zh": "云绕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7254,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50102",
+      "en": "Flash in tha pan",
+      "zh": "昙花",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7255,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50105",
+      "en": "Swift Module",
+      "zh": "迅捷模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7256,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50107|devicecomp_name_50124|devicecomp_name_50148",
+      "en": "Expansion Module",
+      "zh": "扩容模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7257,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50108|devicecomp_name_50123|devicecomp_name_50143",
+      "en": "Polyenergy Module",
+      "zh": "聚能模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7258,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50120",
+      "en": "Stars Chaser",
+      "zh": "逐星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7259,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50121|s6diceability_name_51362|state_name_33682|state_name_33810",
+      "en": "Celestial Broken",
+      "zh": "破空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7260,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50122",
+      "en": "Thunderous Vibration",
+      "zh": "震霆",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7261,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50125",
+      "en": "Conversion Module",
+      "zh": "转化模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7262,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50127",
+      "en": "Pressure Module",
+      "zh": "加压模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7263,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50140",
+      "en": "Combat Mode",
+      "zh": "独善",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7264,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50141",
+      "en": "Control Mastery",
+      "zh": "御道",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7265,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50142",
+      "en": "Sky Shield",
+      "zh": "天幕",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7266,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50144",
+      "en": "Charging Module",
+      "zh": "能源模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7267,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50146",
+      "en": "Expansion Module",
+      "zh": "拓展模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7268,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50147",
+      "en": "Energy-saving Module",
+      "zh": "节能模块",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7269,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50160",
+      "en": "Expansion Component",
+      "zh": "扩容组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7270,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50161",
+      "en": "Extension Component",
+      "zh": "拓展组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7271,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50162",
+      "en": "Energy Component",
+      "zh": "能源组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7272,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50163",
+      "en": "Conversion Component",
+      "zh": "转化组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7273,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50164",
+      "en": "Siege Component",
+      "zh": "攻坚组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7274,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50165",
+      "en": "Swift Component",
+      "zh": "迅捷组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7275,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50166",
+      "en": "Supply Component",
+      "zh": "补给组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7276,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50167",
+      "en": "Cooldown Component",
+      "zh": "冷却组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7277,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50168",
+      "en": "Enhancement Component",
+      "zh": "增幅组件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7278,
+      "section": "NormalText",
+      "rawKey": "devicecomp_name_50200|devicecomp_name_50201|devicecomp_name_50202|devicecomp_name_50203|devicecomp_name_50204|devicecomp_name_50205|devicecomp_name_50206|devicecomp_name_50207|devicecomp_name_50208|devicecomp_name_50209|devicecomp_name_50210|devicecomp_name_50211|devicecomp_name_50212|devicecomp_name_50213|devicecomp_name_50214|devicecomp_name_50215|devicecomp_name_50216|devicecomp_name_50217|devicecomp_name_50218|devicecomp_name_50219|devicecomp_name_50220|devicecomp_name_50221|devicecomp_name_50222|devicecomp_name_50223|devicecomp_name_50224|devicecomp_name_50225|devicecomp_name_50226|devicecomp_name_50227|devicecomp_name_50228|devicecomp_name_50230|devicecomp_name_50229|devicecomp_name_50231|devicecomp_name_50232|devicecomp_name_50233|devicecomp_name_50234|devicecomp_name_50235|devicecomp_name_50236|devicecomp_name_50237|devicecomp_name_50238|devicecomp_name_50239|devicecomp_name_50240|devicecomp_name_50241|devicecomp_name_50242|devicecomp_name_50243|devicecomp_name_50244|devicecomp_name_50245|devicecomp_name_50246",
+      "en": "Hero Core",
+      "zh": "英雄核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7279,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50100|devicecomp_desc_50100_1",
+      "en": "Additionally deal true DMG of (1/0.3/0.15% * 'Pollen' stacks) maximum health when deal DMG to normal/elites/bosses enemies. When dealing any DMG to enemies with 'Pollen' status, Datura has a 20% chance to trigger once (base DMG*'Pollen' status stacks) normal DMG, with 1s cooldown",
+      "zh": "岚烟对普通敌人/精英怪/首领造成伤害时会额外造成其生命总上限的1/0.3/0.15%*状态层数的真实伤害。玩家对带有“岚”状态的敌人造成任意伤害时，岚烟都有20%的几率触发1次数值为（基础伤害*“岚”状态层数）的普通伤害，冷却时间1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7280,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50101|devicecomp_desc_50101_1",
+      "en": "Deployment action changes to Turn-on/Turn-off. When turn-on, creates smoke at the user's location, Max stack 'Pollen' is reduced by 75%, dealing (base DMG* 'Pollen' status stacks on all enemies) DMG per second to enemies",
+      "zh": "部署操作变为激活/关闭。激活时在自身位置生成烟雾，“岚”状态上限减少75%，每秒对敌人造成（基础伤害*所有敌人的“岚”状态层数）的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7281,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50102|devicecomp_desc_50102_1",
+      "en": "-75% Total DMG. Causing every 4 stacks of 'Pollen' status, you will release a secondary skill to the target once",
+      "zh": "最终伤害-75%。对目标每添加4层“岚”状态，就会对其使用1次次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7282,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50103",
+      "en": "Increase Datura's base DMG",
+      "zh": "岚烟的基础伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7283,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50104",
+      "en": "Chance to add an additional stack when causing the \"Pollen\" status. For each stack of \"Pollen\" caused to an enemy, the hero gains temporary maximum health and shield/armor for 3s.",
+      "zh": "施加“岚”状态时有几率额外+1层。每给敌人施加1层“岚”状态，玩家就会获得持续3秒的生命上限和护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7284,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50105",
+      "en": "+3% smoke range for every 10% movement speed bonus when deploying(up to +30%). Increases movement speed for players, decreases for enemies within the smoke",
+      "zh": "释放烟雾时，自身每有10%的移速加成，烟雾范围+3%（最多+30%）。烟雾内自身和队友的移动速度增加，敌人的移动速度减少",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7285,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50106",
+      "en": "After using the primary skill, +1s the duration of the \"Pollen\" status for a period, extending a small amount of duration for every 10 \"Pollen\" statuses caused",
+      "zh": "使用主要技能后，一段时间内施加的“岚”状态的持续时间+1秒，每施加10层“岚”状态，持续时间就会回复少许",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7286,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50107",
+      "en": "Increase Energy cap. Enhance all energy restoration effects for each stack of \"Pollen\" status on the enemy",
+      "zh": "能量上限增加。敌人每有1层“岚”状态，所有的能量回复效果提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7287,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50108",
+      "en": "Increase the max stacks of \"Pollen\" status. For each stack of \"Pollen\" status on the enemy, +4% enemy DMG taken.",
+      "zh": "“岚”状态层数上限增加。敌人每有1层“岚”状态，受到的伤害+4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7288,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50120|devicecomp_desc_50120_1",
+      "en": "Attack mode changes to laser with weapon DMG type, -50% energy cost per laser, +100% total shooting frequency. After dealing DMG every 4 times, the next attack triggers a guaranteed critical hit from the weapon",
+      "zh": "攻击方式变为发射激光，伤害类型变为武器伤害，射击频率提升100%，每道激光的能量消耗降低50%。碧霄每造成4次伤害，下次伤害会额外触发1次主武器必定暴击的射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7289,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50121|devicecomp_desc_50121_1",
+      "en": "Hound no longer attacks enemies automatically. For dealing DMG every 6 times, Hound will launch a missile at the target with whom the player deals DMG next time. When the energy cost to 0, the Hound can not launch missiles until energy is restored to 100%, with 0.5% energy restored for each DMG dealt by the player during this period",
+      "zh": "碧霄不再自动攻击敌人。玩家每造成6次伤害，碧霄将对玩家下次造成伤害的目标立即发射一颗飞弹。能量耗尽后在回复至上限前，将不再发射飞弹，在此期间玩家每造成1次伤害，回复0.5%的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7290,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50122|devicecomp_desc_50122_1",
+      "en": "Hound will no longer cost energy while shooting. +0.5% Hound's total DMG for each point of current energy. If Hound does not deal damage within 5 seconds, +4 energy points cost per second (up to 20 energy points cost per second). \\nAt 40 energy, +50% RoF; \\nAt 80 energy, Hound's total DMG increase to 0.8%; \\nAt 140 energy, hitting will cause once DMG to an additional enemy within 5m; \\nAt 200 energy, attacking will cause elemental effect and 50% chance of triggering an Elemental Effect.",
+      "zh": "碧霄射击将不再消耗能量，每有1点能量，碧霄的最终伤害提高0.5%。碧霄5秒内未造成伤害，则能量以每秒+4的速度递增消耗，最多每秒消耗20点能量。\\n能量到达40点：射击频率+50%；\\n能量到达80点：碧霄的最终伤害加成提高至0.8%\\n能量到达160点：命中目标后，对其5米范围内的一名敌人额外造成1次伤害\\n能量到达200点：射击附带元素属性，且有50%的几率触发元素异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7291,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50123",
+      "en": "When energy is above 50%,+3 energy Hound costs and causes an additional attack. When energy is below 25%, the Hound increases energy restoration per second and reduces total DMG",
+      "zh": "当前能量不低于50%时，能量消耗+3点，额外造成1次伤害。当前能量小于25%时，每秒能量回复增加，最终伤害降低",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7292,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50124",
+      "en": "Increases energy cap. Hound can automatically charge within 12 meters of heroes",
+      "zh": "能量上限增加。玩家在碧霄12米范围内可自动为其充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7293,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50125",
+      "en": "When current energy is not higher than 50% of the energy cap, using a secondary skill will consume an additional 50% usage and restore some energy (Cooldown 6s)",
+      "zh": "当前能量不高于能量上限的50%时，使用次要技能会额外消耗50%的使用次数，并回复一定能量（冷却时间6秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7294,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50126",
+      "en": "After moving a certain distance, the Hound's next attack will imprison targets within 5m and increase their DMG taken by 50%. While being stationary, -1 energy cost and imprison target for 0.5s",
+      "zh": "碧霄每移动一定距离后，下次攻击会对命中目标周围5米范围内的敌人造成禁锢并使其受到的伤害增加50%。碧霄持续静止一段时间后，能量消耗-1并禁锢目标0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7295,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50127",
+      "en": "Increases base RoF. When current energy exceeds a certain vaule, the bonus effect doubles",
+      "zh": "射击频率增加。当前能量大于一定阈值时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7296,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50128",
+      "en": "Increases base DMG. Within 3 seconds, increase additional DMG based on energy changes",
+      "zh": "基础伤害增加。3秒内，根据能量变化，碧霄伤害会额外增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7297,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50140|devicecomp_desc_50140_1",
+      "en": "The barrier can move with the caster but no longer blocks enemy projectiles. Energy cost changes to 12 per second, dealing 300% barrier DMG to enemies upon contact, and projectiles from caster gain an additional 120% barrier DMG after dealing DMG 15 times when passing through",
+      "zh": "屏障可跟随自身移动，但不再阻挡敌方投射物。能量消耗变为每秒12点，对接触屏障的敌人造成300%的屏障伤害，自身穿过屏障的投射物每造成15次伤害时附带1次120%的屏障伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7298,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50141|devicecomp_desc_50141_1",
+      "en": "+200% base DMG. The generated barrier moves forward, costing 30 energy points. It has no blocking or DMG amplification effects on projectiles, and is able to penetrate enemies. Slowing effect of the barrier on enemies is reduced by 50%, hitting enemies already slowed by the barrier causes imprisoning, with every 5% of slowing effect adding 0.3s of imprisoning",
+      "zh": "基础伤害额外提升200%。生成的屏障会向前移动，并消耗30点能量。该屏障对投射物无阻拦或增伤效果，可穿透敌人。屏障对敌人的减速效果降低50%，命中已被屏障减速的敌人时会造成禁锢，每有5%的减速效果，禁锢持续0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7299,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50142|devicecomp_desc_50142_1",
+      "en": "Deploying the barrier costs 40 energy points, lasts for 4s, and blocking enemy projectiles no longer costs energy",
+      "zh": "部署屏障时消耗40点能量，屏障持续4秒，且阻挡敌方投射物将不会消耗能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7300,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50143",
+      "en": "Projectiles from players passing through the barrier receive a further increase in total DMG.",
+      "zh": "友方投射物穿过屏障时，最终伤害会进一步提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7301,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50144",
+      "en": "Barrier restores energy after dealing DMG 3 times or when its projectiles pass through and defeat an enemy",
+      "zh": "屏障每造成3次伤害或自身投射物穿过屏障并击败敌人后，回复能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7302,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50145",
+      "en": "Base DMG increased.+20% Barrier DMG for 4s after dealing DMG once (up to +100%)",
+      "zh": "基础伤害增加。屏障每造成1次伤害，4秒内屏障伤害+20%（最多+100%）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7303,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50146",
+      "en": "Increases barrier length and height. Energy cost reduced for 2s after deploying barrier (energy cost to block enemy projectiles not affected by this bonus)",
+      "zh": "屏障的长度和高度增加。部署屏障后的2秒内，能量消耗减少（阻挡敌方投射物所消耗的能量不受此加成影响）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7304,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50147",
+      "en": "Additional energy cost is reduced when blocking projectiles. Increases duration of barriers when in the Sky Shield",
+      "zh": "阻挡投射物时，额外的能量消耗减少。天幕中屏障的持续时间增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7305,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50148",
+      "en": "Energy cap increased. When energy is below a certain threshold, restore 3 energy points per second",
+      "zh": "能量上限增加。能量低于一定阈值时，额外每秒回复3点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7306,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50161",
+      "en": "Increase Mechanism Range",
+      "zh": "秘器范围增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7307,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50162",
+      "en": "Mechanism still restores energy when deployed; when not deployed, the restoration effect is tripled",
+      "zh": "秘器被部署后，提供能量回复，未部署时提供的效果变为3倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7308,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50163",
+      "en": "When deals certain amount of DMG, Mechanism will restore an additional 5 energy",
+      "zh": "秘器每对敌人造成一定次数的伤害，额外回复5点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7309,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50164",
+      "en": "Mechanism increases total DMG dealt to Elites/Bosses/Dimension Portal",
+      "zh": "秘器对精英/首领/通幽石的最终伤害提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7310,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50165",
+      "en": "When Mechanism cost certain amount of energy, hero will gain a temporary dash (up to 3 stacks)",
+      "zh": "秘器每消耗一定能量，获得1次临时的冲刺使用次数（最多存储3次）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7311,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50166",
+      "en": "When Mechanism cost certain amount of energy, hero will restore a secondary skill usage and +15 random reserve ammo",
+      "zh": "秘器每消耗一定能量，回复1次次要技能的使用次数和15发随机备弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7312,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50167",
+      "en": "When Mechanism cost certain amount of energy, hero will have a chance to refresh the cooldown of the Primary Skill",
+      "zh": "秘器每消耗一定能量，有几率刷新主要技能的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7313,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50168",
+      "en": "Mechanism increases DMG dealt. Additionally increases DMG for every 1 point of energy capacity.",
+      "zh": "秘器的伤害增加。每拥有1点能量上限，伤害将会额外增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7314,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50169",
+      "en": "A portion of energy restoration is converted into a health and shield/armor cap for 5s",
+      "zh": "能量回复的一部分会转化为持续5秒的生命上限与护盾/甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7315,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50200|devicecomp_desc_50200_1",
+      "en": "When Ao Bai causes explosion DMG, it will cause the \"Pollen\" status to all enemies with a 0.4s cooldown",
+      "zh": "獒乌造成爆炸伤害时会施加“岚”状态，该效果对每个敌人有0.4秒的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7316,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50201|devicecomp_desc_50201_1",
+      "en": "Hound dealing DMGs every 8 times will causes an additional explosion at the target, dealing 300% DMG with the same AoE as a grenade",
+      "zh": "碧霄每第8次伤害会在目标处额外造成1次300%的爆炸伤害，爆炸范围与触爆手雷相同",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7317,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50202|devicecomp_desc_50202_1",
+      "en": "During dual wielding, +50% energy restoration speed, +60% increase effect on projectiles from players passing through the barrier",
+      "zh": "双持期间，能量回复速度+50%，屏障对友方投射物的最终伤害提升效果提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7318,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50203|devicecomp_desc_50203_1",
+      "en": "Smoke Grenades will release Datura smoke at the explosion site（with 2s cooldown）, the Datura smoke duration equals 33% of the grenade's duration (CD: 2s)",
+      "zh": "烟雾手雷会在爆炸处释放岚烟的烟雾（冷却时间2秒），该烟雾的持续时间等于烟雾手雷持续时间的33%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7319,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50204|devicecomp_desc_50204_1",
+      "en": "Hound prioritizes attacking imprisoned enemies, +50% total DMG dealt to them",
+      "zh": "碧霄会优先攻击被禁锢的敌人，且对其造成的最终伤害提高50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7320,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50205|devicecomp_desc_50205_1",
+      "en": "Have a chance to add elemental effect to projectiles when no-elemental projectiles pass through barrier. +2.5% DMG for each energy point difference between current energy and energy cap.",
+      "zh": "无元素属性的投射物穿过屏障后，附加随机元素属性。当前能量与能量上限每差1点，太子伤害+2.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7321,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50206|devicecomp_desc_50206_1",
+      "en": "Leap will cost 20% of current energy, creating smoke at both the start and end position, with a 3s cooldown. +5% Smoke range for every 5 points of energy cost",
+      "zh": "跃击会消耗当前能量的20%，分别在跃击的起点和终点各生成1次烟雾，冷却时间3秒。当次跃击每消耗5点能量，烟雾范围+5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7322,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50207|devicecomp_desc_50207_1",
+      "en": "Hound Attack mode changes to shotgun: Each attack will launch 5 projectiles,-60% total DMG of each projectile. Hound will automatically attacks enemies with -80% attack range",
+      "zh": "碧霄的攻击变为霰弹枪模式：每次发射5发弹道，最终伤害降低60%。会自动攻击敌人，攻击距离-80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7323,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50208|devicecomp_desc_50208_1",
+      "en": "When cleave hits the barrier, it will release a nova towards the reticle that can penetrate twice, casting a secondary skill on all enemies hit by the nova without cost",
+      "zh": "挥砍命中屏障时，会向准星方向释放一道可穿透2次的冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7324,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50209|devicecomp_desc_50209_1",
+      "en": "Chain Lightning hitting enemies with \"Pollen\" status will additionally bounce to all enemies within 5m",
+      "zh": "连环闪电命中带有“岚”状态的敌人时在目标处触发5米范围的闪电爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7325,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50210|devicecomp_desc_50210_1",
+      "en": "A 40% chance to trigger a Thunderbolt upon hitting an enemy (Cooldown 0.5s)",
+      "zh": "碧霄命中敌人后对目标触发1次惊雷（冷却时间0.5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7326,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50211|devicecomp_desc_50211_1",
+      "en": "When own projectiles pass through a barrier and crit, deals True DMG equal to 50% of this DMG to one enemy within 15m of the target",
+      "zh": "自身投射物穿过屏障并暴击时，会对目标周围15米范围内的1名敌人造成数值为此次伤害50%的真实伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7327,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50212|devicecomp_desc_50212_1",
+      "en": "Causing a Fatal Bloom or causing 8 times of Fatal Bloom DMG will additionally cause one stack of \"Pollen\" status",
+      "zh": "对目标添加飞花标记或造成8次飞花伤害时，会额外施加1层“岚”状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7328,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50213|devicecomp_desc_50213_1",
+      "en": "Each time Hound's attack will have 50% chance to launch a Flying Sword and charge [Blade Heart]",
+      "zh": "碧霄每次攻击都有50%几率发射1把飞剑并为“剑心”充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7329,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50214|devicecomp_desc_50214_1",
+      "en": "When the flying sword passes through a barrier, it costs an additional 4 energy points to imbue the flying sword with the DMG and effects of Fatal Bloom (CD: 1 second)",
+      "zh": "飞剑穿过屏障时，会额外消耗4点能量使飞剑附带飞花的伤害和效果（冷却时间1秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7330,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50215|devicecomp_desc_50215_1",
+      "en": "When causing each stack of \"Pollen\", +3% movement speed for 8s, the max stacks count equals 20% Max Energy value. +2% skill DMG for every 1% movement speed bonus",
+      "zh": "添加“岚”状态后，8秒内自身移动速度+3%，该移速加成的层数上限等于能量上限的20%。自身每拥有1%的移动速度加成，技能伤害+2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7331,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50216|devicecomp_desc_50216_1",
+      "en": "Hound has a chance to deal double DMG when dealing DMG. +1% chance for each stack of [Fist Sensation]",
+      "zh": "碧霄造成伤害时，有几率造成2倍伤害。每有1层拳意，几率+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7332,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50217|devicecomp_desc_50217_1",
+      "en": "When Striking Punch hits a barrier, it will release a nova towards the reticle, casting a secondary skill on all enemies hit by the nova without cost",
+      "zh": "冲拳命中屏障时，会向准星方向释放一道冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7333,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50218|devicecomp_desc_50218_1",
+      "en": "Essence Chain hitting enemies will cost 5 energy points and cause a stack of \"Pollen\" when energy is above 50%",
+      "zh": "能量不低于50%时，镇妖命中敌人会消耗5点能量并施加1层“岚”状态",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7334,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50219|devicecomp_desc_50219_1",
+      "en": "For each time Hound deals a DMG, the using weapon gains +1 \"Temporary Level\" for 8s. The maximum Temporary Level is equal to the highest weapon level among both weapons",
+      "zh": "碧霄每造成1次伤害，武器+1“临时等级”，持续8秒。临时等级最多等于主/副武器中最高的武器等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7335,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50220|devicecomp_desc_50220_1",
+      "en": "+2 to the number of [Cudgel] after Soul Strike passes through a barrier. The range of Soul Strike increases with the length/width of the barrier",
+      "zh": "破魂穿过屏障后，【猛击】次数+2。破魂的范围会随着屏障长度/宽度的提升而提升",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7336,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50221|devicecomp_desc_50221_1",
+      "en": "When Li and the mechanism cost energy, 50% of it will charge the other",
+      "zh": "璃和秘器在消耗能量时，其中的50%会为对方进行充能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7337,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50222|devicecomp_desc_50222_1",
+      "en": "For each card that passes through the barrier, the total DMG of projectiles from players by the barrier is increased by an additional 2% for 4s",
+      "zh": "每有1张卡牌穿过屏障，则屏障对友方投射物的最终伤害提升效果提高2%，持续4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7338,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50223|devicecomp_desc_50223_1",
+      "en": "Each stack of \"Pollen\" caused a 2% chance to gain once occult scroll upgrade. For each remaining occult scroll upgrade, +12% skill DMG",
+      "zh": "每施加1层“岚”状态，有2%的几率获得1次秘卷升级次数。每剩余1次秘卷升级次数，技能伤害+12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7339,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50224|devicecomp_desc_50224_1",
+      "en": "When the Hound deals DMG every 3 times, player will obtain a most probable [Astrohouse], with a 20% chance to obtain the [Impure Astrohouse]",
+      "zh": "碧霄每造成3次伤害，获得1个当前概率最高的【星象】，有20%的几率获得【幻变星象】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7340,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50225|devicecomp_desc_50225_1",
+      "en": "+50% base energy cost for Datura, generating an additional smoke at the Ironwing position. For each stack of \"Pollen\" on the enemy, +25% skill DMG dealt to that enemy",
+      "zh": "岚烟的基础能量消耗+50%，会额外在铁翼位置生成1次烟雾。敌人每有1层“岚”状态，对其造成的技能伤害+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7341,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50226|devicecomp_desc_50226_1",
+      "en": "When Iron Wing releases a nova in Strike mode, Hound also releases a nova. When Iron Wing launches shoulder cannon in Fire mode, Hound also launches shoulder cannons. DMG is affected by Hound's DMG bonuses.",
+      "zh": "铁翼冲击模式下发射冲击波时，碧霄也会发射冲击波。铁翼火力模式下发射肩炮时，碧霄也会发射肩炮。伤害受碧霄伤害加成影响。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7342,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50227|devicecomp_desc_50227_1",
+      "en": "When the barrier is active and \"Control Mastery\" is not equipped, there will be a barrier being cast in front of Iron Wing as well. All attacks from Iron Wing receive the total DMG bonus of Matrix",
+      "zh": "屏障激活且自身未装配“御道”时，铁翼面前也会展开一道相同效果的屏障。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7343,
+      "section": "NormalText",
+      "rawKey": "devicecomp_intro_50228|devicecomp_desc_50228_1",
+      "en": "+50% of Datura's base energy cost, causing \"Pollen\" status will add an extra stack and a 30% chance to trigger the Decay Effect. When energy is below 40%, Li costs 50% of current energy and restores Datura energy double of cost. (5s cooldown)",
+      "zh": "岚烟的基础能量消耗+50%，施加“岚”状态时会额外增加1层，且有30%几率触发腐蚀异常。当能量低于40%时，消耗璃自身50%的能量，并回复对应2倍数值的岚烟能量（冷却时间5秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7344,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50103_1",
+      "en": "+100% base DMG.+0.3% Datura's DMG for every 1 energy point",
+      "zh": "基础伤害+100%。每拥有1点能量，岚烟的伤害增加0.3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7345,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50103_2",
+      "en": "+150% base DMG. +0.6% Datura's DMG for every 1 energy point",
+      "zh": "基础伤害+150%。每拥有1点能量，岚烟的伤害增加0.6%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7346,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50103_3",
+      "en": "+250% base DMG. +1% Datura's DMG for every 1 energy point",
+      "zh": "基础伤害+250%。每拥有1点能量，岚烟的伤害增加1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7347,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50104_1",
+      "en": "30% chance to add an additional stack. Gain 2 points of maximum health and shield/armor for 3s",
+      "zh": "30%的几率额外+1层。获得2点生命上限和护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7348,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50104_2",
+      "en": "60% chance to add an additional stack. Gain 4 points of maximum health and shield/armor for 3s",
+      "zh": "60%的几率额外+1层。获得4点生命上限和护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7349,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50104_3",
+      "en": "100% chance to add an additional stack. Gain 6 points of maximum health and shield/armor for 3s",
+      "zh": "100%的几率额外+1层。获得6点生命上限和护盾/护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7350,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50105_1",
+      "en": "+10% players' movement speed, -20% enemies' movement speed",
+      "zh": "自身和队友的移动速度+10%，敌人的移动速度-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7351,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50105_2",
+      "en": "+20% players' movement speed, -30% enemies' movement speed",
+      "zh": "自身和队友的移动速度+20%，敌人的移动速度-30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7352,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50105_3",
+      "en": "+30% players' movement speed,-40% enemies' movement speed",
+      "zh": "自身和队友的移动速度+30%，敌人的移动速度-40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7353,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50106_1",
+      "en": "+1s to the duration of \"Pollen\" status caused within 6s; recover duration for 0.5s",
+      "zh": "6秒内施加的“岚”状态的持续时间+1秒；持续时间回复0.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7354,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50106_2",
+      "en": "+1s to the duration of \"Pollen\" status caused within 8s; recover duration for 0.5s",
+      "zh": "8秒内施加的“岚”状态的持续时间+1秒；持续时间回复1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7355,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50106_3",
+      "en": "+1s to the duration of \"Pollen\" status caused within 15s; recover duration for 1.5s",
+      "zh": "15秒内施加的“岚”状态的持续时间+1秒；持续时间回复1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7356,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50107_1",
+      "en": "+60 Energy cap. +1% Energy restoration effects",
+      "zh": "能量上限+60。能量回复效果提升1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7357,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50107_2",
+      "en": "+90 Energy cap. +1.5% Energy restoration effects",
+      "zh": "能量上限+90。能量回复效果提升1.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7358,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50107_3",
+      "en": "+120 Energy cap.+2% Energy restoration effects",
+      "zh": "能量上限+120。能量回复效果提升2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7359,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50108_1",
+      "en": "+1 Max stacks.",
+      "zh": "层数上限+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7360,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50108_2",
+      "en": "+2 Max stacks.",
+      "zh": "层数上限+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7361,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50108_3",
+      "en": "+3 Max stacks.",
+      "zh": "层数上限+3",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7362,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50123_1",
+      "en": "Additionally deals a 75% DMG attack. +4 energy restoration per second, -30% total DMG",
+      "zh": "额外造成1次75%的伤害。每秒能量回复+4，最终伤害降低30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7363,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50123_2",
+      "en": "Additionally deals a 100% DMG attack. +4 energy restoration per second, -15% total DMG",
+      "zh": "额外造成1次100%的伤害。每秒能量回复+4，最终伤害降低15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7364,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50123_3",
+      "en": "Additionally deals a 125% DMG attack. +4 energy restoration per second",
+      "zh": "额外造成1次125%的伤害。每秒能量回复+4，不再降低最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7365,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50124_1",
+      "en": "+30 energy cap. +3 energy restoration per second",
+      "zh": "能量上限+30。每秒回复3点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7366,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50124_2",
+      "en": "+60 energy cap. +4 energy restoration per second",
+      "zh": "能量上限+60。每秒回复4点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7367,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50124_3",
+      "en": "+100 energy cap. +5 energy restoration per second",
+      "zh": "能量上限+100。每秒回复5点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7368,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50125_1",
+      "en": "Restore 15% energy, +2% energy restoration for each additional usage",
+      "zh": "回复能量上限的15%，每额外消耗1次使用次数，回复+2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7369,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50125_2",
+      "en": "Restore 20% energy, +3% energy restoration for each additional usage",
+      "zh": "回复能量上限的20%，每额外消耗1次使用次数，回复+3%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7370,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50125_3",
+      "en": "Restore 25% energy, +4% energy restoration for each additional usage",
+      "zh": "回复能量上限的25%，每额外消耗1次使用次数，回复+4%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7371,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50126_1",
+      "en": "Moving every 30m, the next attack causes 2s of imprisoning. Stationary for 3s",
+      "zh": "每移动30米，下次攻击造成2秒禁锢。持续静止3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7372,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50126_2",
+      "en": "Moving every 25m, the next attack causes 3s of imprisoning. Stationary for 2.5s",
+      "zh": "每移动25米，下次攻击造成3秒禁锢。持续静止2.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7373,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50126_3",
+      "en": "Moving every 20m, the next attack causes 4s of imprisoning. Stationary for 2s",
+      "zh": "每移动20米，下次攻击造成4秒禁锢。持续静止2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7374,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50127_1",
+      "en": "+30% base RoF. When current energy exceeds 50% of energy cap, the bonus effect doubles",
+      "zh": "射击频率+30%。当前能量大于能量上限的50%时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7375,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50127_2",
+      "en": "+40% base RoF. When current energy exceeds 40% of energy cap, the bonus effect doubles",
+      "zh": "射击频率+40%。当前能量大于能量上限的40%时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7376,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50127_3",
+      "en": "+50% base RoF. When current energy exceeds 30% of energy cap, the bonus effect doubles",
+      "zh": "射击频率+50%。当前能量大于能量上限的30%时，加成效果翻倍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7377,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50128_1",
+      "en": "+60% base DMG. Within 3 seconds, +15% DMG by every 10 points of energy change",
+      "zh": "基础伤害+60%。3秒内，能量变化每有10点，碧霄伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7378,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50128_2",
+      "en": "+120% base DMG. Within 3 seconds, +15% DMG by every 8 points of energy change",
+      "zh": "基础伤害+120%。3秒内，能量变化每有8点，碧霄伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7379,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50128_3",
+      "en": "+240% base DMG. Within 3 seconds, +15% DMG by every 6 points of energy change",
+      "zh": "基础伤害+240%。3秒内，能量变化每有6点，碧霄伤害+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7380,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50143_1",
+      "en": "+10% total DMG",
+      "zh": "最终伤害额外提高10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7381,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50143_2",
+      "en": "+20% total DMG",
+      "zh": "最终伤害额外提高20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7382,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50143_3",
+      "en": "+30% total DMG",
+      "zh": "最终伤害额外提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7383,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50144_1",
+      "en": "Restore 7% energy cap",
+      "zh": "回复能量上限7%的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7384,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50144_2",
+      "en": "Restore 10% energy cap",
+      "zh": "回复能量上限10%的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7385,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50144_3",
+      "en": "Restore 13% energy cap",
+      "zh": "回复能量上限13%的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7386,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50145_1",
+      "en": "+100% Base DMG",
+      "zh": "基础伤害+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7387,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50145_2",
+      "en": "+200% Base DMG",
+      "zh": "基础伤害+200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7388,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50145_3",
+      "en": "+300% Base DMG",
+      "zh": "基础伤害+300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7389,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50146_1",
+      "en": "+30% length and height. -10% energy cost",
+      "zh": "长度和高度+30%。能量消耗减少10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7390,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50146_2",
+      "en": "+40% length and height. -20% energy cost",
+      "zh": "长度和高度+40%。能量消耗减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7391,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50146_3",
+      "en": "+50% length and height. -30% energy cost",
+      "zh": "长度和高度+50%。能量消耗减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7392,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50147_1",
+      "en": "Additional energy cost reduced to 80% of the original. Duration +0.3 seconds",
+      "zh": "额外的能量消耗变为原来的80%。持续时间+0.3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7393,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50147_2",
+      "en": "Additional energy cost reduced to 60% of the original. Duration +0.6 seconds",
+      "zh": "额外的能量消耗变为原来的60%。持续时间+0.6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7394,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50147_3",
+      "en": "Additional energy cost reduced to 40% of the original. Duration +1 second",
+      "zh": "额外的能量消耗变为原来的40%。持续时间+1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7395,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50148_1",
+      "en": "+30 Energy cap. Energy < 20%",
+      "zh": "能量上限+30。能量低于20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7396,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50148_2",
+      "en": "+60 Energy cap. Energy < 30%",
+      "zh": "能量上限+60。能量低于30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7397,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50148_3",
+      "en": "+100 Energy cap. Energy < 40%",
+      "zh": "能量上限+100。能量低于40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7398,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50160_1",
+      "en": "+30 Energy Cap",
+      "zh": "能量上限+30",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7399,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50160_2",
+      "en": "+60 Energy Cap",
+      "zh": "能量上限+60",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7400,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50160_3",
+      "en": "+100 Energy Cap",
+      "zh": "能量上限+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7401,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50161_1",
+      "en": "+10% Mechanism Range",
+      "zh": "秘器范围+10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7402,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50161_2",
+      "en": "+15% Mechanism Range",
+      "zh": "秘器范围+15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7403,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50161_3",
+      "en": "+20% Mechanism Range",
+      "zh": "秘器范围+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7404,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50162_1",
+      "en": "+1 Energy point per second",
+      "zh": "+1点能量/秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7405,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50162_2",
+      "en": "+2 Energy points per second",
+      "zh": "+2点能量/秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7406,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50162_3",
+      "en": "+3 Energy points per second",
+      "zh": "+3点能量/秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7407,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50163_1",
+      "en": "Requires dealing DMG 5 times",
+      "zh": "需要造成5次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7408,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50163_2",
+      "en": "Requires dealing DMG 4 times",
+      "zh": "需要造成4次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7409,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50163_3",
+      "en": "Requires dealing DMG 3 times",
+      "zh": "需要造成3次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7410,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50164_1",
+      "en": "+15% Total DMG",
+      "zh": "最终伤害提升15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7411,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50164_2",
+      "en": "+30% Total DMG",
+      "zh": "最终伤害提升30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7412,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50164_3",
+      "en": "+50% Total DMG",
+      "zh": "最终伤害提升50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7413,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50165_1|devicecomp_desc_50166_1",
+      "en": "Every 35 energy points cost",
+      "zh": "每消耗35点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7414,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50165_2|devicecomp_desc_50166_2",
+      "en": "Every 25 energy points cost",
+      "zh": "每消耗25点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7415,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50165_3|devicecomp_desc_50166_3",
+      "en": "Every 15 energy points cost",
+      "zh": "每消耗15点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7416,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50167_1",
+      "en": "For every 35 energy cost, there's a 20% chance to refresh",
+      "zh": "每消耗35点能量，有20%的几率刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7417,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50167_2",
+      "en": "For every 25 energy cost, there's a 20% chance to refresh",
+      "zh": "每消耗25点能量，有20%的几率刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7418,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50167_3",
+      "en": "For every 15 energy cost, there's a 20% chance to refresh",
+      "zh": "每消耗15点能量，有20%的几率刷新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7419,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50168_1",
+      "en": "+50% DMG. For every 1 point of energy capacity, DMG increases an additional 0.5%.",
+      "zh": "伤害+50%。每拥有1点能量上限，伤害额外+0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7420,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50168_2",
+      "en": "+100% DMG. For every 1 point of energy capacity, DMG increases an additional 1%.",
+      "zh": "伤害+100%。每拥有1点能量上限，伤害额外+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7421,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50168_3",
+      "en": "+150% DMG. For every 1 point of energy capacity, DMG increases an additional 2%.",
+      "zh": "伤害+150%。每拥有1点能量上限，伤害额外+2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7422,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50169_1",
+      "en": "When energy is not full, 30% of energy restoration; when energy is full, 60% of energy restoration",
+      "zh": "能量未满时，能量回复的30%；能量已满时，能量回复的60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7423,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50169_2",
+      "en": "When energy is not full, 40% of energy restoration; when energy is full, 90% of energy restoration",
+      "zh": "能量未满时，能量回复的40%；能量已满时，能量回复的90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7424,
+      "section": "NormalText",
+      "rawKey": "devicecomp_desc_50169_3",
+      "en": "When energy is not full, 50% of energy restoration; when energy is full, 120% of energy restoration",
+      "zh": "能量未满时，能量回复的50%；能量已满时，能量回复的120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7426,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1001",
+      "en": "Completed a run without being downed in Reincarnation level",
+      "zh": "轮回难度下，倒地数为0的情况下通关游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7427,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1002",
+      "en": "Switch to [Arcane Ascensions] and play a game",
+      "zh": "切换至【秘能觉醒】并进行一场游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7428,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1003",
+      "en": "Revived teammates 30 times",
+      "zh": "累计成功救助队友30次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7429,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1004|seasontask_desc_4004_1036",
+      "en": "Share your Occult Scrolls 30 times",
+      "zh": "累计分享30次自身的秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7430,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1005",
+      "en": "Complete a run using 3 different mechanisms",
+      "zh": "分别使用3种秘器通关一次游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7431,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1006",
+      "en": "Defeat 20 enemies using Foundry",
+      "zh": "使用熔炉累计击败20名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7432,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1007",
+      "en": "Accumulate 6000 stacks of \"Pollen\"",
+      "zh": "累计叠加6000层“岚”层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7433,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1008",
+      "en": "Have 2 level 3 Almighty Cores in a run",
+      "zh": "单局游戏中，拥有2个3级墨核",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7434,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1009",
+      "en": "After Dimension Portal is activated, destroy it within 3s",
+      "zh": "通幽石激活后，3秒内将其摧毁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7435,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1010",
+      "en": "Mechanism DMG exceeds 40% of total DMG when completing a run",
+      "zh": "游戏通关时，秘器造成的伤害大于总伤害的40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7436,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1011|seasontask_desc_4004_1006",
+      "en": "Use secondary skills 200 times",
+      "zh": "累计使用次要技能200次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7437,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1012",
+      "en": "Attack 2000 times with Hound",
+      "zh": "碧霄累计攻击2000次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7438,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1013",
+      "en": "Block 200 projectiles with Matrix",
+      "zh": "守矩累计阻拦200个投射物",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7439,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1014",
+      "en": "Consume 200000 energy with mechanisms",
+      "zh": "秘器累计消耗200000点能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7440,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1015",
+      "en": "Complete a run with 6 Almighty Cores equipped on the mechanism, all being Exclusive or Hero Cores",
+      "zh": "游戏通关时，秘器装配满6个墨核，且都为专属墨核或英雄核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7441,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1016",
+      "en": "Defeat 1000 enemies with mechanisms",
+      "zh": "秘器累计击败1000名敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7442,
+      "section": "NormalText",
+      "rawKey": "seasontask_2_desc_1017",
+      "en": "Used all mutually repulsive Almighty Cores",
+      "zh": "使用过所有互斥的专属墨核",
+      "wrapFont": true
+    }
+  ]
+}

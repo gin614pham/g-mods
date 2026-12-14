@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p06",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 5778,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_328",
+      "en": "<b>Dynamic Graphic Adjustment:</b>\\n When FPS is too low, the graphic settings will be lowered automatically to have better performance.",
+      "zh": "<b>画面动态调整：</b>\\n开启后在平均帧数较低时，会临时降低画面相关设置等级，降低硬件负载提升游戏帧数。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5779,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9365",
+      "en": "Gunfire Reborn will be experience server downtime due to maintenance during $time.(Maintenance time may vary due to the progression, prevailing the in-game finish time)",
+      "zh": "$time将进行维护，届时无法进入游戏（根据维护进度，可能提前或延后开服，以游戏内实际开服时间为准）。",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5780,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_290",
+      "en": "Use Spiritual Seal/Recall Mechanism/Use Season Skill",
+      "zh": "使用灵印/回收秘器/使用赛季技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5781,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_290",
+      "en": "Use Spiritual Seal\\n<b>When Mechanism recall bind middle mouse button is Off:",
+      "zh": "使用灵印\\n<b>秘器回收绑定中键设为关闭时：</b>\\nG键回收秘器</b>\\nG键使用魂坠",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5782,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9366",
+      "en": "$$playername used used [Aqua Protection].\\nHP is fully recovered and become invincible for the duration.",
+      "zh": "$$playername已使用【水幕护盾】\\n持续时间内获得伤害免疫，并回满生命值",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5854,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9367",
+      "en": "{0} Player Count",
+      "zh": "{0}人难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5855,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9368",
+      "en": "Lone Wolf is available in single play only.",
+      "zh": "【百里单骑】仅可单人游玩",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5864,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9371",
+      "en": "$$playername used [Unlimited Mana].\\nPrimary Skill cooldown is 0 for the duration.",
+      "zh": "$$playername已使用【无限法力】\\n持续时间内主要技能的冷却时间为0",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5881,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9372",
+      "en": "$$playername used [Freezing Spell].\\nAll enemies are frozen temporarily.",
+      "zh": "$$playername已使用【定身诡术】\\n场上所有敌人会被短暂锁定",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5882,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9373",
+      "en": "$$playername used [Elemental Support].\\nIncrease the DMG dealt to enemies affected by Elemental Effects.",
+      "zh": "$$playername已使用【元素支援】\\n持续时间内对处于元素异常的敌人会造成额外伤害",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5883,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9374",
+      "en": "$$playername used [Perishing Snap].\\nCurrent normal enemies are defeated.",
+      "zh": "$$playername已使用【湮灭响指】\\n当前的普通敌人被击败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5884,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9375",
+      "en": "$$playername used [Statues Game].\\nPlayers will be invincible while being stationary, and increase Movement Speed while moving.",
+      "zh": "$$playername已使用【动静自如】\\n持续时间内静止时会处于无敌状态，移动时会增加移速",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5885,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9376",
+      "en": "$$playername used [Swift Charge].\\nMovement Speed is increased, and nearby normal enemies will be defeated instantly.",
+      "zh": "$$playername已使用【急速狂飙】\\n移速得到提升，且在持续时间内会立即击败周围的普通敌人",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5886,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9377",
+      "en": "$$playername used [Spray Feast].\\nWeapon DMG is increased and no ammo consumption.",
+      "zh": "$$playername已使用【子弹倾泻】\\n持续时间内武器伤害增加，并且射击不消耗弹药",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5890,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9380",
+      "en": "The player is reported, and the result will be confirmed in time.",
+      "zh": "该用户已被举报，将会尽快处理",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5891,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9381",
+      "en": "Report too frequently. Please try again later",
+      "zh": "举报过于频繁，请稍后尝试",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5902,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9382",
+      "en": "Searching the area......",
+      "zh": "正在搜寻该区域······",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5911,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9383",
+      "en": "Treasure is not here. Move to the next area!",
+      "zh": "宝藏不在这里！快前往下一区域！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5914,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9387",
+      "en": "New Plan Added",
+      "zh": "已成功添加新方案",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5915,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9388",
+      "en": "Failed to Add New Plan",
+      "zh": "新方案添加失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5916,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9389",
+      "en": "Current Plan Deleted",
+      "zh": "已成功删除所选方案",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5917,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9390",
+      "en": "Failed to Delete the Current Plan",
+      "zh": "当前方案删除失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5918,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9391",
+      "en": "Plan Limit Reached",
+      "zh": "方案数量已达上限",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5920,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9392",
+      "en": "Not compatible with <color=#DAC383>{0}</color>",
+      "zh": "与<color=#DAC383>{0}</color>互斥",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5921,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9393",
+      "en": "#s(121|<color=yellow>Your teammate</color> found the treasure!)",
+      "zh": "<color=yellow>你的队友</color>已经找到了宝藏！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5922,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9394",
+      "en": "You found the treasure!",
+      "zh": "你找到了宝藏！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6047,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9396",
+      "en": "New Plan",
+      "zh": "新方案",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6048,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9397",
+      "en": "Only leader can change the selection",
+      "zh": "只有队长才能修改选项",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6049,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_119",
+      "en": "Display other players' nickname",
+      "zh": "显示其他玩家昵称",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6050,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_119",
+      "en": "<b> Display other players' nickname: </b>\\n will display other players' nickname after turning on.",
+      "zh": "<b>显示其他玩家昵称：</b>\\n开启后会显示其他玩家的昵称。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6065,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9402",
+      "en": "You have already selected the Ascension",
+      "zh": "你已经选过觉醒了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6066,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9403",
+      "en": "You have already obtained this Ascension",
+      "zh": "你已经获得了这个觉醒",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6079,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9404",
+      "en": "Iron Wing is temporarily unable to execute the command",
+      "zh": "铁翼暂时无法执行该命令",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6080,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9405",
+      "en": "Iron Wing is temporarily unable to fight",
+      "zh": "铁翼暂时无法战斗",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6088,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9406",
+      "en": "Please aim at enemies",
+      "zh": "请瞄准怪物",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6193,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9408",
+      "en": "<sprite name=icon_4515>Card Pack are maxed.",
+      "zh": "<sprite name=icon_4515>卡包已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6194,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9409",
+      "en": "<sprite name=icon_4515>Insufficient Card Pack.",
+      "zh": "<sprite name=icon_4515>卡包不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6198,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2357",
+      "en": "Insufficient energy.",
+      "zh": "水柱能量不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6240,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9410",
+      "en": "Can't collect weapons as the backup weapons are full",
+      "zh": "备用武器已满，无法存入",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6259,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9411",
+      "en": "<sprite name=icon_4516>Lens are maxed.",
+      "zh": "<sprite name=icon_4516>镜片已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6260,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9412",
+      "en": "<sprite name=icon_4516>Insufficient Lens.",
+      "zh": "<sprite name=icon_4516>镜片不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6286,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9413",
+      "en": "Obtain the chance to reset occult scrolls",
+      "zh": "你获得了重置秘卷的机会",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6307,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9414",
+      "en": "Cannot pick up any teammates' occult scrolls.",
+      "zh": "无法拾取队友秘卷",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6308,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9415",
+      "en": "Cannot share any Scrolls",
+      "zh": "无法分享秘卷",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6401,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2358",
+      "en": "Challenge succeed! Allow to visit Arsenal guard",
+      "zh": "挑战成功，可访问宝库卫士",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6403,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9416",
+      "en": "Arsenal guard",
+      "zh": "宝库卫士",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6404,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2359",
+      "en": "$$playername:I've found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：这里有<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6405,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2360",
+      "en": "$$playername-has found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername-标记了一处<color=yellow>宝库卫士</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6406,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2361",
+      "en": "$$playername：I found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：我遇到了<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6407,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2362",
+      "en": "$$playername：<color=yellow>Arsenal guard</color> is here",
+      "zh": "$$playername：<color=yellow>宝库卫士</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6408,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9417",
+      "en": "$$playername:I've found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：这里有<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6409,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9418",
+      "en": "$$playername：I found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：我遇到了<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6410,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9419",
+      "en": "$$playername：<color=yellow>Arsenal guard</color> is here",
+      "zh": "$$playername：<color=yellow>宝库卫士</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6411,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9420",
+      "en": "$$playername:I've found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：这里有<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6412,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9421",
+      "en": "$$playername：I found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：我遇到了<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6413,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9422",
+      "en": "$$playername：<color=yellow>Arsenal guard</color> is here",
+      "zh": "$$playername：<color=yellow>宝库卫士</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6414,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9423",
+      "en": "$$playername:I've found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：这里有<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6415,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9424",
+      "en": "$$playername：I found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：我遇到了<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6416,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9425",
+      "en": "$$playername：<color=yellow>Arsenal guard</color> is here",
+      "zh": "$$playername：<color=yellow>宝库卫士</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6417,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9426",
+      "en": "$$playername:I've found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：这里有<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6418,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9427",
+      "en": "$$playername：I found a <color=yellow>Arsenal guard</color>",
+      "zh": "$$playername：我遇到了<color=yellow>宝库卫士</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6419,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9428",
+      "en": "$$playername：<color=yellow>Arsenal guard</color> is here",
+      "zh": "$$playername：<color=yellow>宝库卫士</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6421,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2363",
+      "en": "<color=#00FF4F>$name</color> is aiding <color=#00FF4F>$$playername</color>",
+      "zh": "<color=#00FF4F>$name</color>正在救助 <color=#00FF4F>$$playername",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6422,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2364",
+      "en": "<color=#00FF4F>$$playername</color> is aiding <color=#00FF4F>$name</color>",
+      "zh": "<color=#00FF4F>$$playername</color>正在救助 <color=#00FF4F>$name",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6423,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2365",
+      "en": "<color=red>$name</color> has been downed and needs urgent help",
+      "zh": "<color=red>$name</color>倒地，情况危急",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6424,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2366",
+      "en": "Unstable Connection. May impact on gaming experience.",
+      "zh": "与战场连接不稳定，可能会对本局游戏体验造成影响",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6425,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9398",
+      "en": "Ranking, unable to switch the mode.",
+      "zh": "匹配中，无法更换模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6466,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9429",
+      "en": "The other party has not spoken recently. Please confirm again.",
+      "zh": "对方近期没有发言，请重新确认",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6554,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7260",
+      "en": "Spiritual Blessing",
+      "zh": "灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6558,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2367",
+      "en": "You have accepted a task.",
+      "zh": "你已领取一个任务",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6559,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2368",
+      "en": "You can maximum have 3 tasks simultaneously.",
+      "zh": "最多同时执行3个任务",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6624,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2369",
+      "en": "$text <color=green>Task success</color>",
+      "zh": "$text <color=green>任务完成</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6625,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2370",
+      "en": "$text <color=red>Task failure</color>",
+      "zh": "$text <color=red>任务失败</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6633,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2371",
+      "en": "$$playername:I've found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：这里有<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6634,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2372",
+      "en": "$$playername：I found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：我遇到了<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6635,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2373",
+      "en": "$$playername：<color=yellow>Training Master</color> is here",
+      "zh": "$$playername：<color=yellow>训练大师</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6636,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2374",
+      "en": "$$playername-has found a <color=yellow>Training Master</color>",
+      "zh": "$$playername-标记了一处<color=yellow>训练大师</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6637,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9430",
+      "en": "$$playername:I've found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：这里有<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6638,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9431",
+      "en": "$$playername：I found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：我遇到了<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6639,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9432",
+      "en": "$$playername：<color=yellow>Training Master</color> is here",
+      "zh": "$$playername：<color=yellow>训练大师</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6640,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9433",
+      "en": "$$playername:I've found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：这里有<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6641,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9434",
+      "en": "$$playername：I found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：我遇到了<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6642,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9435",
+      "en": "$$playername：<color=yellow>Training Master</color> is here",
+      "zh": "$$playername：<color=yellow>训练大师</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6643,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9436",
+      "en": "$$playername:I've found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：这里有<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6644,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9437",
+      "en": "$$playername：I found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：我遇到了<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6645,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9438",
+      "en": "$$playername：<color=yellow>Training Master</color> is here",
+      "zh": "$$playername：<color=yellow>训练大师</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6646,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9439",
+      "en": "$$playername:I've found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：这里有<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6647,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9440",
+      "en": "$$playername：I found a <color=yellow>Training Master</color>",
+      "zh": "$$playername：我遇到了<color=yellow>训练大师</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6648,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9441",
+      "en": "$$playername：<color=yellow>Training Master</color> is here",
+      "zh": "$$playername：<color=yellow>训练大师</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6649,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9442|frame_name_2051|hallgoods_name_1068",
+      "en": "Training Master",
+      "zh": "训练大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6663,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9399",
+      "en": "Occupying this area······",
+      "zh": "正在占领该区域······",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6668,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2375",
+      "en": "Select",
+      "zh": "请选择",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6752,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1322",
+      "en": "Steam server is experiencing issues, and the DLC cannot be used temporarily.",
+      "zh": "steam服务器异常，DLC暂时无法使用",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6753,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1323",
+      "en": "Steam server is experiencing issues, and the matchmaking functionality is temporarily affected.",
+      "zh": "steam服务器异常，匹配功能暂时受到影响",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6754,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7262",
+      "en": "<color=#DAC383>Select the Occult Scroll you want to replace$times",
+      "zh": "<color=#DAC383>选择你要替换的秘卷$times",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6755,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7263",
+      "en": "<color=#737373>Select the Occult Scroll you want to replace$times",
+      "zh": "<color=#737373>选择你要替换的秘卷$times",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6756,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7264",
+      "en": "<color=#DAC383>Select the Acsension you want to replace.$times",
+      "zh": "<color=#DAC383>选择你要替换的觉醒$times",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6757,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7265",
+      "en": "<color=#737373>Select the Acsension you want to replace.$times",
+      "zh": "<color=#737373>选择你要替换的觉醒$times",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6758,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7266",
+      "en": "You cannot replace the occult scrolls that cannot be discarded!",
+      "zh": "不可丢弃的秘卷无法替换！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6759,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9447",
+      "en": "The space in the Arsenal is insufficient, and imprinting is not possible.",
+      "zh": "宝库空间不足，无法注灵",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6760,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9448",
+      "en": "The inscription does not meet the upgrade conditions.",
+      "zh": "武器铭刻不满足升级条件",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6789,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9449",
+      "en": "Only playable on the difficulty of the Reincarnation 9.",
+      "zh": "【无尽旅途】仅限轮回第9层难度游玩",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6794,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9450",
+      "en": "Endless Journey - Stage {0}",
+      "zh": "无尽旅途-第{0}关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6795,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2136",
+      "en": "<color=yellow>$name</color> has left the game and will be replaced by a robot teammate.",
+      "zh": "<color=yellow>$name</color>已离线，将补充机器人队友",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6808,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7267",
+      "en": "<color=red>reticent</color>",
+      "zh": "<color=red>无言</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6811,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1324",
+      "en": "Please check \"Match\" first before making any modifications.",
+      "zh": "请先勾选“匹配”，再进行修改",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6812,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9452",
+      "en": "Boundless Dream - Stage {0}",
+      "zh": "无垠梦境-第{0}关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6813,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9453",
+      "en": "Reincarnation - Endless Journey",
+      "zh": "轮回-无尽旅途",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6814,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9454",
+      "en": "Alternative difficulty levels are unavailable for [Endless Journey]",
+      "zh": "勾选【无尽旅途】时，无法选择备选难度",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6815,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9455",
+      "en": "Changing this option is unavailable while matchmaking",
+      "zh": "匹配中无法修改此选项",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6925,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9456",
+      "en": "[Boundless Dream] and [Endless Journey] cannot be selected at the same time",
+      "zh": "【无垠梦境】与【无尽旅途】无法同时勾选",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6938,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9457",
+      "en": "The Golden Goblet has been recycled. Recycle Bonus +2",
+      "zh": "金爵已回收，回收增益层数+$times",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6939,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9458|frame_name_2052|frame_name_2053",
+      "en": "Avatar",
+      "zh": "头像",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6940,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9459",
+      "en": "Avatar frame",
+      "zh": "头像框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6941,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9460|conversation_desc_1144|emoticon_name_1125|emoticon_name_1126|emoticon_name_1127|emoticon_name_1128|emoticon_name_1129|emoticon_name_1130|emoticon_name_1131|emoticon_name_1132|emoticon_name_1133|emoticon_name_1134|emoticon_name_1135|emoticon_name_1136|emoticon_name_1137|emoticon_name_1138|emoticon_name_1139|emoticon_name_1140|emoticon_name_1141|emoticon_name_1142",
+      "en": "Emoticon",
+      "zh": "表情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6945,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9462",
+      "en": "Arcane Ascensions are full, +1 Recycle Bonus Stack",
+      "zh": "秘能觉醒已满，回收增益层数+1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6949,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9463",
+      "en": "Task pinned successfully",
+      "zh": "任务置顶成功",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7006,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3146",
+      "en": "You got a <color=#7DCAF7>Arcane Jade</color=#7DCAF7>!",
+      "zh": "你得到了1个<color=#7DCAF7>秘能玉</color=#7DCAF7>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7007,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3183",
+      "en": "You got a <color=#A841FF>Arcane Jade</color=#A841FF>!",
+      "zh": "你得到了1个<color=#A841FF>秘能玉</color=#A841FF>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7008,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3193",
+      "en": "You got a <color=#FF8500>Arcane Jade</color=#FF8500>!",
+      "zh": "你得到了1个<color=#FF8500>秘能玉</color=#FF8500>！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7009,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3735",
+      "en": "Gain a <color=#A841FF>Arcane Jade</color=#A841FF>",
+      "zh": "获得1个<color=#A841FF>秘能玉</color=#A841FF><sprite name=icon_ArcaneJade_2>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7010,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3736",
+      "en": "Gain a <color=#7DCAF7>Arcane Jade</color=#7DCAF7>",
+      "zh": "获得1个<color=#7DCAF7>秘能玉</color=#7DCAF7><sprite name=icon_ArcaneJade_1>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7011,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3737",
+      "en": "Gain a <color=#FF8500>Arcane Jade</color=#FF8500>",
+      "zh": "获得1个<color=#FF8500>秘能玉</color=#FF8500><sprite name=icon_ArcaneJade_3>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7012,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3738",
+      "en": "Give one<color=#A841FF> Rare Scroll</color=#A841FF><space=0.5em>",
+      "zh": "交出1个<color=#A841FF>稀有秘卷</color=#A841FF><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7013,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3739",
+      "en": "Give one<color=#FF8500> legendary scroll</color=#FF8500><space=0.5em>",
+      "zh": "交出1个<color=#FF8500>传说秘卷</color=#FF8500><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7020,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9464",
+      "en": "Idle Animation",
+      "zh": "待机动作",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7021,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9465",
+      "en": "Weapon Skin",
+      "zh": "武器皮肤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7086,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2376",
+      "en": "$$playername:I've found a <color=yellow>Arcane Jade</color>",
+      "zh": "$$playername：这里有<color=yellow>秘能玉</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7087,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2377",
+      "en": "$$playername-has found a <color=yellow>Arcane Jade</color>",
+      "zh": "$$playername-标记了一个<color=yellow>秘能玉</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7088,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9236",
+      "en": "$$playername:I've found a <color=yellow>Arcane Jade</color>",
+      "zh": "$$playername：这里有<color=yellow>秘能玉</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7089,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9384",
+      "en": "$$playername:I've found a <color=yellow>Arcane Jade</color>",
+      "zh": "$$playername：这里有<color=yellow>秘能玉</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7090,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9385",
+      "en": "$$playername:I've found a <color=yellow>Arcane Jade</color>",
+      "zh": "$$playername：这里有<color=yellow>秘能玉</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7091,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9466",
+      "en": "$$playername:I've found a <color=yellow>Arcane Jade</color>",
+      "zh": "$$playername：这里有<color=yellow>秘能玉</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7092,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3740",
+      "en": "Give one<color=#7DCAF7> Occult Scroll</color=#7DCAF7><space=0.5em>",
+      "zh": "交出1个<color=#7DCAF7>秘卷</color=#7DCAF7><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7120,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9468",
+      "en": "Matching unavailable in past season",
+      "zh": "非当季赛季无法匹配",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7121,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9469",
+      "en": " Beyond The Distance or Target Not Available",
+      "zh": "距离不够或目标不符合选取条件",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7122,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9470",
+      "en": "You cannot change this option when matchmaking is checked",
+      "zh": "勾选匹配时无法更改此选项",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7167,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2378",
+      "en": "<color=#6BDCDC>$relicname</color> has been enhanced",
+      "zh": "<color=#6BDCDC>$relicname</color>已被强化",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7168,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2379",
+      "en": "<color=#B56EEA>$relicname</color> has been enhanced",
+      "zh": "<color=#B56EEA>$relicname</color>已被强化",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7169,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2380",
+      "en": "<color=#E4A747>$relicname</color> has been enhanced",
+      "zh": "<color=#E4A747>$relicname</color>已被强化",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7170,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2381",
+      "en": "<color=yellow>[Scroll Enhancer] has been destroyed",
+      "zh": "<color=yellow>华章天求已被销毁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7172,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2382",
+      "en": "No Upgradable Ascension",
+      "zh": "已无可升级觉醒",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7173,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1325",
+      "en": "Purchase Succeeded",
+      "zh": "购买成功！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7174,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2383",
+      "en": "Acquired \"Imitation\", viewable in Backpack - Hero",
+      "zh": "已获得“临摹之力”，可在背包-英雄界面查看",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7178,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9471",
+      "en": "Insufficient mechanism energy",
+      "zh": "秘器能量不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7179,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9472",
+      "en": "{0} and {1} are mutually repulsive and cannot be equipped at the same time",
+      "zh": "{0}与{1}互斥，无法装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7180,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9473",
+      "en": "Max level, unable to pick up",
+      "zh": "墨核已满级，无法拾取",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7181,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1326",
+      "en": "Purchase failed, please try again later.",
+      "zh": "购买失败，请稍后再试",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7182,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2384",
+      "en": "Scroll Quality - Descending",
+      "zh": "秘卷品质-降序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7183,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2385",
+      "en": "Scroll Quality - Ascending",
+      "zh": "秘卷品质-升序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7184,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2386",
+      "en": "Pickup Order",
+      "zh": "拾取顺序",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7185,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9474",
+      "en": "The device has be recalled, please deploy again",
+      "zh": "秘器已回收，请重新部署",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7188,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9475",
+      "en": "$id1_$level1",
+      "zh": "$id1_$level1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7189,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9476",
+      "en": "The slot is full",
+      "zh": "装备槽已满，无法装备",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7190,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9477",
+      "en": "Discarded <color=#6bdcdc>{0}</color>",
+      "zh": "已丢弃<color=#6bdcdc>{0}</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7191,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9478",
+      "en": "Discarded <color=#b56eea>{0}</color>",
+      "zh": "已丢弃<color=#b56eea>{0}</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7192,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9479",
+      "en": "Discarded <color=#e4a7a7>{0}</color>",
+      "zh": "已丢弃<color=#e4a7a7>{0}</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7195,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9480",
+      "en": "+1 Recycle Bonus after Almighty Core is recycled",
+      "zh": "墨核已回收，回收增益层数+1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7199,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9481",
+      "en": "Energy depleted, Mechanism Recalled",
+      "zh": "能量耗尽，秘器已回收",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7205,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_120",
+      "en": "Defeat Reticle Color",
+      "zh": "击杀准星颜色",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7206,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_120",
+      "en": "<b>Defeat Reticle Color:</b>\\nAdjust Defeat Reticle Color",
+      "zh": "<b>击杀准星颜色：</b>\\n调整击杀敌人后准星颜色。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7208,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9482",
+      "en": "Energy depleted, Mechanism Shutdowned",
+      "zh": "能量耗尽，秘器已关闭",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7209,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2390",
+      "en": "Mechanism DMG :{0}",
+      "zh": "秘器伤害：{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7212,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_549",
+      "en": "Mechanism deploy (button combom)",
+      "zh": "秘器部署（组合键）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7213,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_550",
+      "en": "Mechanism recall (button combom)",
+      "zh": "秘器回收（组合键）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7214,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_291|settinginfopc_desc_291|remapkey_desc_549",
+      "en": "Mechanism deploy",
+      "zh": "秘器部署",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7215,
+      "section": "NormalText",
+      "rawKey": "remapkey_desc_550",
+      "en": "Mechanism recall",
+      "zh": "秘器回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7216,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9483",
+      "en": "+1 Almighty Core Slot",
+      "zh": "墨核装备槽位+1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7217,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9486",
+      "en": "Activate",
+      "zh": "激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7218,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9488|commonnotify_desc_1352",
+      "en": "Release",
+      "zh": "释放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7219,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9490",
+      "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
+      "zh": "$$playername：这里有<color=yellow>墨核</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7220,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9491",
+      "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
+      "zh": "$$playername：这里有<color=yellow>墨核</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7221,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9492",
+      "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
+      "zh": "$$playername：这里有<color=yellow>墨核</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7222,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9493",
+      "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
+      "zh": "$$playername：这里有<color=yellow>墨核</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7223,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9494",
+      "en": "Almighty Core",
+      "zh": "墨核",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7224,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9495",
+      "en": "$$playername-has found a <color=yellow>Almighty Core</color>",
+      "zh": "$$playername-标记了一个<color=yellow>墨核</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7225,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9496",
+      "en": "Energy less than $text, unable to deploy.",
+      "zh": "能量不足$text，无法部署",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7237,
+      "section": "NormalText",
+      "rawKey": "remapkey_name_551|remapkey_desc_551",
+      "en": "Talk",
+      "zh": "发言",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7244,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_name_292",
+      "en": "Bind Mechanism recall to middle mouse button",
+      "zh": "秘器回收绑定中键",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7245,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_desc_292",
+      "en": "<b>Turn-on: </b>\\nKey'X' deploy Mechanism， middle mouse button recall\\n<b>Turn-off：</b>\\nKey 'X' deploy mechanism, Key 'G' recall mechanism",
+      "zh": "<b>开启：</b>\\n秘器X键部署，中键回收\\n<b>关闭：</b>\\n秘器X键部署，G键回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7246,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_292_1|clientsg_button_1106_1|clientsg_button_1108_1|clientsg_button_1119_1|clientsg_button_1120_1|clientsg_button_1121_1|clientsg_button_1134_1",
+      "en": "Yes",
+      "zh": "是",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7247,
+      "section": "NormalText",
+      "rawKey": "settinginfopc_muldesc_292_2|clientsg_button_1106_2|clientsg_button_1108_2|clientsg_button_1119_2|clientsg_button_1120_2|clientsg_button_1121_2|clientsg_button_1134_2",
+      "en": "No",
+      "zh": "否",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7425,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9497",
+      "en": "You cannot discard a level 1 General Almighty Core.",
+      "zh": "1级通用墨核无法丢弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7477,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9498",
+      "en": "Almighty Cores have been picked up",
+      "zh": "墨核已被自动拾取",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7484,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2391",
+      "en": "<sprite name=icon_4517>Insufficient Frozen Grenades.",
+      "zh": "<sprite name=icon_4517>霜冻手雷不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7485,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2392",
+      "en": "<sprite name=icon_4517>Frozen Grenades are maxed.",
+      "zh": "<sprite name=icon_4517>霜冻手雷已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7497,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1327",
+      "en": "Spiritual Puppet Ⅰ",
+      "zh": "灵傀壹",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7498,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1328",
+      "en": "Spiritual Puppet Ⅱ",
+      "zh": "灵傀贰",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7499,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1329",
+      "en": "Spiritual Puppet Ⅲ",
+      "zh": "灵傀叁",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7500,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2393",
+      "en": "[Blessing of Curse] was triggered , obtained <color=#97875A>$name</color>",
+      "zh": "触发【穷达有命】，获得了<color=#97875A>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7505,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9525|commonnotify_desc_2651",
+      "en": "Season 3",
+      "zh": "第三赛季",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7507,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9499|commonnotify_desc_1345|commontag_name_1007|commontag_desc_1007",
+      "en": "General",
+      "zh": "通用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7513,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2399",
+      "en": "Incubator Full",
+      "zh": "当前温室已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7520,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9500",
+      "en": "No enemies detected within range",
+      "zh": "射程范围内未检测到敌人",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7536,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2400",
+      "en": "Insufficient stacks, unable to cast",
+      "zh": "层数不足，无法释放",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7629,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2020",
+      "en": "<size=38><sprite name=icon_pet></size>Spirit Egg Hatched",
+      "zh": "<size=38><sprite name=icon_pet></size>妖灵蛋已孵化",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7640,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9501",
+      "en": "Demon Spirit summoned, unable to sold",
+      "zh": "妖灵出战中，不可出售",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7641,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9503",
+      "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7642,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9504",
+      "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7643,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9505",
+      "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7644,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9506",
+      "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7645,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9507",
+      "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7646,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9508",
+      "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
+      "zh": "$$playername：<color=yellow>妖灵商人</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7647,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9509",
+      "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7648,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9510",
+      "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
+      "zh": "$$playername：<color=yellow>妖灵商人</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7649,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9511",
+      "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7650,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9512",
+      "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
+      "zh": "$$playername：<color=yellow>妖灵商人</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7651,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9513",
+      "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7652,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9514",
+      "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
+      "zh": "$$playername：<color=yellow>妖灵商人</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7653,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9515",
+      "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：这里有<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7654,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9516",
+      "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername：我遇到了<color=yellow>妖灵商人</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7655,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9517",
+      "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
+      "zh": "$$playername：<color=yellow>妖灵商人</color>在这里",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7656,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9518",
+      "en": "$text",
+      "zh": "$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7657,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9519",
+      "en": "$$playername-has found a <color=yellow>Demon Spirit Merchant</color>",
+      "zh": "$$playername-标记了一个<color=yellow>妖灵商人</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7658,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9520",
+      "en": "Demon Spirit Merchant",
+      "zh": "妖灵商人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7659,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2403",
+      "en": "<sprite name=icon_4518>Insufficient Scroll.",
+      "zh": "<sprite name=icon_4518>卷轴不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7660,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2404",
+      "en": "<sprite name=icon_4518>Scroll are maxed.",
+      "zh": "<sprite name=icon_4518>卷轴已满",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7661,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_9521",
+      "en": "Summoned Demon Spirit has updated",
+      "zh": "出战妖灵已更新",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7677,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1230",
+      "en": "Unavailable in current Season$name",
+      "zh": "当前赛季无法使用$name",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7687,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2407",
+      "en": "HP not full, unable to summon",
+      "zh": "血量未满，无法出战",
+      "wrapFont": false
+    }
+  ]
+}

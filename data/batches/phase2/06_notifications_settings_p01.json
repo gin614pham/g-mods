@@ -1,0 +1,1768 @@
+{
+  "batchId": "06_notifications_settings_p01",
+  "phase": "phase2",
+  "category": "06_notifications_settings",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 425,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1001",
+      "en": "$text",
+      "zh": "$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 426,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1002",
+      "en": "Lv.$level",
+      "zh": "$level级",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 427,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1003",
+      "en": "Failed to add $$name as a friend",
+      "zh": "添加$$name为好友失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 428,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1004",
+      "en": "Copied to clipboard",
+      "zh": "已复制到剪切板中",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 429,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1005",
+      "en": "Server is under maintenance. Please try again later",
+      "zh": "服务器维护中，请稍后再试",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 430,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1006",
+      "en": "Your account has been banned",
+      "zh": "您已被顶号",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 431,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1007",
+      "en": "$text",
+      "zh": "$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 432,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1008",
+      "en": "Request has been sent",
+      "zh": "已发送申请",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 433,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1009",
+      "en": "Save Data Corrupted. Please check save files.",
+      "zh": "存档损坏，请检查存档文件",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 434,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1201",
+      "en": "Invited!",
+      "zh": "已成功邀请！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 435,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1202",
+      "en": "Failed to invite",
+      "zh": "邀请失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 436,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1203",
+      "en": "A teammate is not ready yet!",
+      "zh": "有队友尚未准备!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 437,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1204",
+      "en": "You have been removed from the team.",
+      "zh": "你已被请出队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 438,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1205",
+      "en": "<color=yellow>$$name</color> has become the leader.",
+      "zh": "<color=yellow>$$name</color>成为队长",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 439,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1206",
+      "en": "Cannot invite as the team is full",
+      "zh": "队伍已满，无法继续邀请",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 440,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1207",
+      "en": "You have joined the team successfully",
+      "zh": "你已成功加入队伍",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 441,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1208",
+      "en": "<color=yellow>$$name</color> joined the team.",
+      "zh": "<color=yellow>$$name</color>加入队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 442,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1209",
+      "en": "Cannot join as the team is full",
+      "zh": "队伍已满，无法加入",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 443,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1210",
+      "en": "Cannot join as the team has been disbanded",
+      "zh": "队伍已解散，无法加入",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 444,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1211",
+      "en": "<color=yellow>$$name</color> left the team.",
+      "zh": "<color=yellow>$$name</color>离开队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 445,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1212",
+      "en": "<color=yellow>$$name</color> was asked to leave the team.",
+      "zh": "<color=yellow>$$name</color>被请离队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 446,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1213",
+      "en": "Cannot join as invite has been canceled",
+      "zh": "邀请已取消，无法加入",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 447,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1214",
+      "en": "Invite has expired",
+      "zh": "邀请已过期",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 448,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1215",
+      "en": "Failed to cancel. <color=yellow>$$name</color> has joined the team",
+      "zh": "取消失败， <color=yellow>$$name</color>已进入队伍",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 449,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1216",
+      "en": "Please try again after a while",
+      "zh": "请稍候再试",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 450,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1217",
+      "en": "Team objectives changed to $playmode [$round]",
+      "zh": "队伍目标改为$playmode【$round】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 451,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1218",
+      "en": "Joined a public room",
+      "zh": "加入公共房间",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 452,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1301",
+      "en": "Upgrade Successful! Talent Rank +1",
+      "zh": "升级成功，天赋等级+1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 453,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1302",
+      "en": "Not enough Soul Essence. Upgrade failed.",
+      "zh": "精魄不足，升级失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 454,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1303",
+      "en": "Upgrade failed",
+      "zh": "升级失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 455,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1304",
+      "en": "$heroname has been deployed!",
+      "zh": "$heroname出战！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 456,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1305",
+      "en": "$iconpath",
+      "zh": "$iconpath",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 457,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_1306",
+      "en": " Not enough $moneytype. Failed to upgrade",
+      "zh": "$moneytype不足，购买失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 458,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2001",
+      "en": "Stage: $levelnum",
+      "zh": "关卡:$levelnum",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 459,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2002",
+      "en": "Enter next stage",
+      "zh": "即将进入下一关",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 460,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2004",
+      "en": "$target",
+      "zh": "$target",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 461,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2005",
+      "en": "$target",
+      "zh": "$target",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 462,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2007",
+      "en": " Room challenge",
+      "zh": "房间挑战",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 463,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2008",
+      "en": "Portal opened, Minimum Movement Speed temporarily increased",
+      "zh": "传送门已开启，最低移动速度临时提高",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 464,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2009",
+      "en": "$target",
+      "zh": "$target",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 465,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2010",
+      "en": "$target",
+      "zh": "$target",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 466,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2011",
+      "en": "$target",
+      "zh": "$target",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 467,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2012",
+      "en": "Thank you for your feedback! We'll keep making things better!",
+      "zh": "感谢你的反馈，我们会做得更好!",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 468,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2101",
+      "en": "<color=red>$$playername</color> has been downed and needs urgent help",
+      "zh": "<color=red>$$playername</color>倒地，情况危急",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 469,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2102",
+      "en": "<color=#00FF4F>$$playername</color> has revived",
+      "zh": "<color=#00FF4F>$$playername</color>复活了",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 470,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2103",
+      "en": "<color=#00FF4F>$$playername1</color> is aiding <color=#00FF4F>$$playername2</color>",
+      "zh": "<color=#00FF4F>$$playername1</color>正在救助 <color=#00FF4F>$$playername2",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 471,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2105",
+      "en": "Come back when you get a better weapon!",
+      "zh": "找到更好的武器再来找我吧！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 472,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2106|commonnotify_desc_2265|commonnotify_desc_2408",
+      "en": "$iconpath",
+      "zh": "$iconpath",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 473,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2107",
+      "en": "You purchased <color=yellow>$name</color> successfully.",
+      "zh": " <color=yellow>$name</color>购买成功",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 474,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2108",
+      "en": "Refreshed!",
+      "zh": "刷新成功！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 475,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2109|commonnotify_desc_9329|commonnotify_desc_9446|commonnotify_desc_2220",
+      "en": "Not enough Soul Essence.",
+      "zh": "精魄不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 476,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2110",
+      "en": "Sold out!",
+      "zh": "卖光了！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 477,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2111",
+      "en": "Completed the mission: #Y$name#n",
+      "zh": "完成任务 <color=yellow>$name</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 478,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2112",
+      "en": "Basic weapons cannot be upgraded!",
+      "zh": "只有基础武器是没有办法强化的！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 479,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2113",
+      "en": "The craftsman's modifications have made your weapon stronger",
+      "zh": "经过工匠的改造，武器的威力得到了提升",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 480,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2114",
+      "en": "The craftsman gave your weapon a new Gemini inscription!",
+      "zh": "工匠为你的武器替换了新的双子铭刻！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 481,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2115",
+      "en": "Can't make a deal without money!",
+      "zh": "你这点钱我很难办事啊！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 482,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2116",
+      "en": "$text",
+      "zh": "$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 483,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2117",
+      "en": "You already have this Occult Scroll and cannot pick it up again",
+      "zh": "你已拥有该秘卷，无法重复拾取",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 484,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2118",
+      "en": "Not enough copper",
+      "zh": "铜币不足",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 485,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2201",
+      "en": "You have no weapons to forge",
+      "zh": "你没有可铸造的武器",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 486,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2208",
+      "en": "Portal has been opened",
+      "zh": "传送门已开启",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 487,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2209",
+      "en": "<color=yellow>$$name</color>: Come here, I've got a Golden Goblet",
+      "zh": " <color=yellow>$$name</color>：我这有金爵，快来",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 488,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2210",
+      "en": "<color=yellow>$$name</color> discovered the Vault",
+      "zh": " <color=yellow>$$name</color>发现了藏宝室的入口",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 489,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2216",
+      "en": "$sid",
+      "zh": " $sid",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 490,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2217",
+      "en": "Switch：$text",
+      "zh": "切换：$text",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 491,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2221",
+      "en": "Not enough revives. Revive failed.",
+      "zh": "复活次数不足，复活失败",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 492,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2222",
+      "en": "<color=yellow>$$player</color> encounters the <color=red>$monster</color>",
+      "zh": " <color=yellow>$$player</color>遭遇了<color=red>$monster</color>",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 493,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2223",
+      "en": "Monster wave $group is coming",
+      "zh": "第$group波怪物来袭",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 494,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2224",
+      "en": "The last wave of monsters",
+      "zh": "最后一波怪物来袭",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 495,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3001",
+      "en": "Adventurers, everything comes at a cost…",
+      "zh": "冒险者，想要获得什么，必须先失去点什么……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 496,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3002",
+      "en": "I look forward to our next transaction…",
+      "zh": "期待我们的下次交易……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 497,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3003",
+      "en": "<color=yellow>Magic potions</color=yellow> for a stronger physique! Come before everything is taken!",
+      "zh": "强身健体<color=yellow>魔法药剂</color=yellow>！手快有手慢无！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 498,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3004",
+      "en": "No money no trade!",
+      "zh": "一手交钱，一手交货！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 499,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3005",
+      "en": "May you be <color=red>cursed</color=red> forever…",
+      "zh": "愿<color=red>诅咒</color=red>伴随着你……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 500,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3006",
+      "en": "The taste of the living is simply exquisite... Now, give me your life! I'll give you something of equivalent value.",
+      "zh": "生命的滋味如此醇美……狂欢、盛宴！我会给你等价的回报。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 501,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3007",
+      "en": "Come and let me clean out your coffers!",
+      "zh": "快过来，让我来给你的钱包瘦瘦身！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 502,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3008",
+      "en": "Ye almighty spirits from the underworld, I summon thee!",
+      "zh": "恶魄所感，幽都有应，敬诚礼求，当以奉祭。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 503,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3009",
+      "en": "This mysterious land from ancient times is where the ancestors are worshiped and where bloodlines are awakened.",
+      "zh": "远古的神秘之地，祖先的祭拜之所，唤醒血脉的崇高之处",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 504,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3010",
+      "en": "Those who revere the unknown offer their respect and tribute here.",
+      "zh": "敬畏神秘的人们在此献上他们的礼敬",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 505,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3011",
+      "en": "There is a shrine here. Those who are pious shall receive great benefits, but those who are disrespectful shall be cursed.",
+      "zh": "神龛坐供奉于此，虔诚必受福德不尽，不敬则蒙殇夭多舛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 506,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3012",
+      "en": "All tools are meant to be used; be reverent and you shall be rewarded.",
+      "zh": "器物之道，利用于人，虔诚以敬，领就所得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 507,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3094",
+      "en": "Your bloodline response as the splendor of the Golden Goblet washes over you.",
+      "zh": "伴随着金爵的光辉你感受到了血脉深处的涌动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 508,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3095",
+      "en": "You got the weapon you wanted, but only you know what price you paid.",
+      "zh": "你如愿得到了想要的武器，失去了什么，却也只有你自己明白",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 509,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3096",
+      "en": "The shrine dims, but you can sense the surging power of the shrine.",
+      "zh": "神龛已经失去了光泽，而你仿佛感受到了神龛涌动起的力量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 510,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3097",
+      "en": "The monument is still there, but you no longer hear the mysterious chanting.",
+      "zh": "丰碑依然矗立，只是你再听不到若有若无的呢喃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 511,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3098",
+      "en": "Souls wander in the underworld, instilling fear among the living.",
+      "zh": "冥河涛涛，三魂游离，顿感恶魄主身，不寒而栗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 512,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3099",
+      "en": "Same-day deliveries! No returns!",
+      "zh": "当日送达，概不退换！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 513,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3101",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Trade]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[来做个交易吧]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 514,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3102",
+      "en": "<color=#AD975E>[Leave]</color>",
+      "zh": "<color=#AD975E>[转身离开]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 515,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3103",
+      "en": "You got a $reward!",
+      "zh": "你得到了 $reward ！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 516,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3104",
+      "en": "you drink the <color=yellow>magic potion</color=yellow> and feel your body change greatly",
+      "zh": "你喝下了<color=yellow>魔法药剂</color=yellow>，感觉身体有了明显的变化",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 517,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3105",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Choose the red magic potion]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[选择红色魔法药剂]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 518,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3106",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Choose the blue magic potion]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[选择蓝色魔法药剂]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 519,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3107",
+      "en": "You get a Golden Goblet!",
+      "zh": "你得到了金爵！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 520,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3108",
+      "en": "Due to the curse of $cost, you get $reward...",
+      "zh": "伴随着 $cost 的咒语，你得到了 $reward ……",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 521,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3109",
+      "en": "Due to the curse of $cost, you get a large pile of <color=yellow>copper</color=yellow>...",
+      "zh": "伴随着 $cost 的咒语，你得到了一大堆<color=yellow>铜币</color=yellow>……",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 522,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3110",
+      "en": "You get a small bag of copper, but you also feel a little dizzy",
+      "zh": "你得到了一小袋铜币，同时感到头重脚轻",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 523,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3111",
+      "en": "You get a bag of copper, but your vision becomes dim",
+      "zh": "你得到了一袋铜币，眼前有点发黑",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 524,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3112",
+      "en": "You get a large bag of copper, but all the heat seems to be sucked out of your body",
+      "zh": "你得到了一大袋铜币，却感觉丧失了所有的热量",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 525,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3113",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Offer your life]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[献出生命]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 526,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3114",
+      "en": "You paid $cost and got a Golden Goblet!",
+      "zh": "你交出了 $cost，得到了金爵！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 527,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3115",
+      "en": "Due to the curse of $cost, you get a Golden Goblet!",
+      "zh": "伴随着 $cost 的咒语，你得到金爵！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 528,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3116",
+      "en": "You get a bag of copper!",
+      "zh": "你得到了一袋铜币！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 529,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3117",
+      "en": "You feel your HP become stronger",
+      "zh": "你感觉生命值得到了提升",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 530,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3118",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Worship the gods]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[祭拜神明]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 531,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3119",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Sacrifice a life]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[奉献生命]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 532,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3120",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Seize the remnant]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[夺取秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 533,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3121",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Seize the weapon]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[夺取武器]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 534,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3122",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Money is the answer to everything]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[钱以通神]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 535,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3123",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Take away]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[拿走]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 536,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3124",
+      "en": "<color=#AD975E>[Take everything]</color>",
+      "zh": "<color=#AD975E>[拿走全部]</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 537,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3125",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Take out the remnant]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[拿出秘卷]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 538,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3126",
+      "en": "Get a hammer!!!",
+      "zh": "拿个锤子！！！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 539,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3127",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Apply force]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[注入力量]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 540,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3128",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Forcefully activate]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[强行激活]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 541,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3129",
+      "en": "You receive $reward for your offering!",
+      "zh": "有感你的奉敬，你被赏赐了$reward",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 542,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3130",
+      "en": "As the mysterious power surges, you feel like you receive the power you desire!",
+      "zh": "伴随着神秘力量的涌动，你仿佛得到了渴求的力量",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 543,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3131",
+      "en": "You can't shake the feeling that someone is laughing evilly at you as the money is being counted, but you feel that $reward is worth it!",
+      "zh": "你仿佛在算盘的噼啪声中听到了奸笑，但你觉得$reward物有所值",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 544,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3132",
+      "en": "The gods grant you prosperity. You receive a bag of copper",
+      "zh": "神明予你丰盛，你获得了一袋铜币",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 545,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3133",
+      "en": "The gods are angry. Although you receive $reward, it comes with a curse",
+      "zh": "神明盛怒，虽然你如愿获得了$reward，但诅咒如影随形",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 546,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3134",
+      "en": "After sensing your respect, the gods grant you wealth",
+      "zh": "有感你的奉敬，财富与你，不再难得",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 547,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3401",
+      "en": "Give <sprite name=icon_warcash><color=#ee972e>$replace</color=#ee972e><space=0.5em>",
+      "zh": "交出<sprite name=icon_warcash> <color=#ee972e>$replace</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 548,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3402",
+      "en": "Lose <color=#ee972e>$replace HP</color=#ee972e>",
+      "zh": "失去 <color=#ee972e>$replace生命值</color=#ee972e>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 549,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3403",
+      "en": "Lose <color=#ee972e>$replace Max HP</color=#ee972e>",
+      "zh": "失去 <color=#ee972e>$replace生命上限</color=#ee972e>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 550,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3404",
+      "en": "Lose <color=#ee972e>$replace Max Shield/Armor</color=#ee972e>",
+      "zh": "失去 <color=#ee972e>$replace护盾/护甲上限</color=#ee972e>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 551,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3405",
+      "en": "Give <color=#ee972e>$replace</color=#ee972e><space=0.5em>",
+      "zh": "交出 <color=#ee972e>$replace</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 552,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3406",
+      "en": "Hand over a random <color=#ee972e>Occult Scroll</color=#ee972e><space=0.5em>",
+      "zh": "随机交出一件<color=#ee972e>秘卷</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 553,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3407",
+      "en": "Get <color=#ee972e>Cursed Scroll $replace</color=#ee972e>",
+      "zh": "获得<color=#ee972e>诅咒秘卷 $replace</color=#ee972e>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 554,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3408",
+      "en": "Get a <color=red>Cursed Scroll</color><space=0.5em>",
+      "zh": "获得一个<color=red>诅咒秘卷</color><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 555,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3409",
+      "en": "Lose <color=#ee972e>$replace% current HP</color=#ee972e><space=0.5em>",
+      "zh": "失去<color=#ee972e>$replace%当前生命值</color=#ee972e><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 556,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3701",
+      "en": "Get <sprite name=icon_warcash><color=#3ac35a>$replace</color=#3ac35a>",
+      "zh": "获得<sprite name=icon_warcash><color=#3ac35a>$replace</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 557,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3702",
+      "en": "Gain <color=#3ac35a>$replace Max HP</color=#3ac35a>",
+      "zh": "增加<color=#3ac35a>$replace生命上限</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 558,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3703",
+      "en": "Gain <color=#3ac35a>$replace Max Shield/Armor</color=#3ac35a>",
+      "zh": "增加<color=#3ac35a>$replace护盾/护甲上限</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 559,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3704|commonnotify_desc_3709",
+      "en": "Get a </color=#3ac35a>Occult Scroll</color=#3ac35a>",
+      "zh": "随机获得一个<color=#3ac35a>秘卷</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 560,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3705",
+      "en": "Get <color=#3ac35a>$replace</color=#3ac35a>",
+      "zh": "获得 <color=#3ac35a>$replace</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 561,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3706",
+      "en": "Get <color=#3ac35a>Golden Goblet</color=#3ac35a>!",
+      "zh": "获得<color=#3ac35a>金爵</color=#3ac35a>！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 562,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3707",
+      "en": "Get a random <color=#3ac35a>weapon</color=#3ac35a>",
+      "zh": "随机获得一把<color=#3ac35a>武器</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 563,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_3708",
+      "en": "Recover<color=#3ac35a>$replace% HP</color=#3ac35a>",
+      "zh": "回复<color=#3ac35a>$replace%生命值</color=#3ac35a>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 564,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7000",
+      "en": "The portal is still charging. Please try again after %ds!",
+      "zh": "传送能量未集满，请%d秒后再试!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 565,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7001",
+      "en": "Not enough purchases remaining.",
+      "zh": "剩余购买次数不足",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 566,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7002|commonnotify_desc_7008",
+      "en": "Not enough copper.",
+      "zh": "你的铜币不够",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 567,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7003",
+      "en": "Challenge succeed! The Treasure Chest has been opened!",
+      "zh": "挑战成功，宝箱开启了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 568,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7004",
+      "en": "Challenge failed! The Treasure Chest is locked!",
+      "zh": "挑战失败，宝箱锁定了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 569,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7005",
+      "en": "As you have already made a challenge, the energy of the portal has dissipated...",
+      "zh": "你已经挑战过了，这里的传送能量已经消散......",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 570,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7006",
+      "en": "$$name left battle",
+      "zh": "$$name离开了战斗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 571,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7009",
+      "en": "Network is busy. Payment failed.",
+      "zh": "网络繁忙，支付失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 572,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7010",
+      "en": "Not enough Soul Essence",
+      "zh": "精魄不够",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 573,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7011",
+      "en": "Full",
+      "zh": "已满",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 574,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7012|conversation_desc_6094",
+      "en": "Owned",
+      "zh": "已拥有",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 575,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7013",
+      "en": "Battle Stage",
+      "zh": "战斗关",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 576,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7014",
+      "en": "Annihilation",
+      "zh": "歼灭战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 577,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7015|clientsg_button_1125_1",
+      "en": "Normal",
+      "zh": "普通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 578,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7016",
+      "en": "FPS",
+      "zh": "帧率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 579,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7017",
+      "en": "Spend {0} Soul Essence to unlock",
+      "zh": "花费{0}精魄解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 580,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7018",
+      "en": "Level",
+      "zh": "等级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 581,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7019",
+      "en": "Maxed out",
+      "zh": "已满级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 582,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7020",
+      "en": "None",
+      "zh": "无",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 583,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7021",
+      "en": "Base DMG",
+      "zh": "基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 584,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7022",
+      "en": "RoF",
+      "zh": "射击速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 585,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7023",
+      "en": "Magazine",
+      "zh": "弹夹容量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 586,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7024",
+      "en": "Stability",
+      "zh": "稳定性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 587,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7025",
+      "en": "Accuracy",
+      "zh": "精准度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 588,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7026",
+      "en": "Flexibility",
+      "zh": "灵活性",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 589,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7027",
+      "en": "Receiving aid...{0}s...",
+      "zh": "被队友救援中 {0}秒...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 590,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7028",
+      "en": "Watching <color=#ff9b00>{0}</color>",
+      "zh": "观战<color=#ff9b00>{0}</color>中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 591,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7029",
+      "en": "Me",
+      "zh": "我",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 592,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7030",
+      "en": "Invited",
+      "zh": "已邀请",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 593,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7031|emoticon_name_1043",
+      "en": "Reject",
+      "zh": "拒绝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 594,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7032",
+      "en": "Already in the team",
+      "zh": "队伍中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 595,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7033",
+      "en": "Invite has been sent",
+      "zh": "请求已发送",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 596,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7034",
+      "en": "Your friend",
+      "zh": "你的好友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 597,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7035",
+      "en": "Database",
+      "zh": "资料库",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 598,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7036",
+      "en": "Monster Gallery",
+      "zh": "怪物图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 599,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7037",
+      "en": "Occult Scroll Gallery",
+      "zh": "秘卷图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 600,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7038",
+      "en": "EXP reward: {0}",
+      "zh": "经验奖励:{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 601,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7039|c_syschat_name_1012",
+      "en": "Locked",
+      "zh": "未解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 602,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7040",
+      "en": "Required Lv.: {0}",
+      "zh": "需要等级:{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 603,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7041",
+      "en": "Weapon Gallery",
+      "zh": "武器图鉴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 604,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7042",
+      "en": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[Leave]</color></font><space=0.5em>",
+      "zh": "<font=\"NotoSerifSC-Black SDF\"><color=#AD975E>[转身离去]</color></font><space=0.5em>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 605,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7043|shopitem_name_1019",
+      "en": "Golden Goblet",
+      "zh": "金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 606,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7044|coursewindows_name_2001",
+      "en": "Talent",
+      "zh": "天赋",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 607,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7045",
+      "en": "Lv. {0}",
+      "zh": "等级{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 608,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7046",
+      "en": "{0} reward",
+      "zh": "{0}奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 609,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7047",
+      "en": "{0} end time: {1}",
+      "zh": "{0}结束时间:{1}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 610,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7048",
+      "en": "Exit Team",
+      "zh": "退出队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 611,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7049|clientsg_name_1018|conversation_desc_1010|clientsg_name_1088|clientsg_name_1092",
+      "en": "Give Up",
+      "zh": "放弃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 612,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7050",
+      "en": "Giving Aid",
+      "zh": "救助中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 613,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7051",
+      "en": "Aid Interrupted",
+      "zh": "救助打断",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 614,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7052",
+      "en": "Delete {0}",
+      "zh": "删除{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 615,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7053",
+      "en": "Replace with {0}",
+      "zh": "替换为{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 616,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7054",
+      "en": "Elite",
+      "zh": "精英",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 617,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7055",
+      "en": "Nightmare",
+      "zh": "噩梦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 618,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7056|commontag_name_1006|commontag_desc_1006",
+      "en": "Delay",
+      "zh": "延迟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 619,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7057",
+      "en": "Reload Time",
+      "zh": "换弹时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 620,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7058",
+      "en": "Aiming Magnification",
+      "zh": "瞄准倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 621,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7059",
+      "en": "Explosion Range",
+      "zh": "爆炸范围",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 622,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7060|wordtips_name_1007|state_name_39827|s8gemitem_name_2061|s8ability_name_51761",
+      "en": "CritX",
+      "zh": "暴击倍率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 623,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7061",
+      "en": "Ballistic Speed",
+      "zh": "弹道速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 624,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7062",
+      "en": "Elemental Effect Chance",
+      "zh": "元素异常几率",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 625,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7063|wordtips_name_1009",
+      "en": "Projectiles",
+      "zh": "弹道数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 626,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7064",
+      "en": "Online",
+      "zh": "在线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 627,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7065",
+      "en": "In a room",
+      "zh": "房间中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 628,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7066",
+      "en": "In battle",
+      "zh": "战斗中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 629,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7067",
+      "en": "Offline",
+      "zh": "下线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 630,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7068",
+      "en": "Reject Invite",
+      "zh": "拒绝邀请",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 631,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7069",
+      "en": "Searching for a room",
+      "zh": "寻找房间中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 632,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7070",
+      "en": "Random Scroll",
+      "zh": "随机秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 633,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7071",
+      "en": "Random Weapon",
+      "zh": "随机武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 634,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7072",
+      "en": "Range",
+      "zh": "射程",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 635,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7073",
+      "en": "Explosion Lag",
+      "zh": "爆炸延时",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 636,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7074|itemtype_name_1006|advancedmanual_name_1012|commonnotify_desc_1359",
+      "en": "Shield",
+      "zh": "护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 637,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7075",
+      "en": "Charge Speed",
+      "zh": "充能速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 638,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7076",
+      "en": "Charge Interval",
+      "zh": "充能间隔",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 639,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7077",
+      "en": "Private Team",
+      "zh": "私人队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 640,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7078",
+      "en": "Public Team",
+      "zh": "公共队伍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 641,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7079",
+      "en": "Deal {0} damage",
+      "zh": "造成伤害{0}",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 642,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7080",
+      "en": "Ready",
+      "zh": "准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 643,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7081",
+      "en": "Cancel",
+      "zh": "取消准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 644,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_7082|commonnotify_desc_7253",
+      "en": "Start",
+      "zh": "开始挑战",
+      "wrapFont": true
+    }
+  ]
+}

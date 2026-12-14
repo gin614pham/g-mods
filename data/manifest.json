@@ -1,0 +1,537 @@
+{
+  "totalBatches": 76,
+  "batches": [
+    {
+      "batchId": "01_heroes_skills_p01",
+      "phase": "phase1",
+      "category": "01_heroes_skills",
+      "count": 190,
+      "file": "batches/phase1/01_heroes_skills_p01.json"
+    },
+    {
+      "batchId": "02_weapons_inscriptions_p01",
+      "phase": "phase1",
+      "category": "02_weapons_inscriptions",
+      "count": 220,
+      "file": "batches/phase1/02_weapons_inscriptions_p01.json"
+    },
+    {
+      "batchId": "02_weapons_inscriptions_p02",
+      "phase": "phase1",
+      "category": "02_weapons_inscriptions",
+      "count": 220,
+      "file": "batches/phase1/02_weapons_inscriptions_p02.json"
+    },
+    {
+      "batchId": "02_weapons_inscriptions_p03",
+      "phase": "phase1",
+      "category": "02_weapons_inscriptions",
+      "count": 43,
+      "file": "batches/phase1/02_weapons_inscriptions_p03.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p01",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p01.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p02",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p02.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p03",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p03.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p04",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p04.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p05",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p05.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p06",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p06.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p07",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p07.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p08",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p08.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p09",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p09.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p10",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p10.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p11",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p11.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p12",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p12.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p13",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p13.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p14",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p14.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p15",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p15.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p16",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p16.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p17",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p17.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p18",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p18.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p19",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p19.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p20",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p20.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p21",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p21.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p22",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p22.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p23",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 220,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p23.json"
+    },
+    {
+      "batchId": "03_scrolls_ascensions_talents_p24",
+      "phase": "phase1",
+      "category": "03_scrolls_ascensions_talents",
+      "count": 173,
+      "file": "batches/phase1/03_scrolls_ascensions_talents_p24.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p01",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p01.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p02",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p02.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p03",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p03.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p04",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p04.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p05",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p05.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p06",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p06.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p07",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p07.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p08",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p08.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p09",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p09.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p10",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p10.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p11",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p11.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p12",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p12.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p13",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p13.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p14",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p14.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p15",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 220,
+      "file": "batches/phase1/04_seasons_blessings_p15.json"
+    },
+    {
+      "batchId": "04_seasons_blessings_p16",
+      "phase": "phase1",
+      "category": "04_seasons_blessings",
+      "count": 109,
+      "file": "batches/phase1/04_seasons_blessings_p16.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p01",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p01.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p02",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p02.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p03",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p03.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p04",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p04.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p05",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p05.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p06",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p06.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p07",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p07.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p08",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p08.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p09",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 220,
+      "file": "batches/phase2/05_specialtext_ui_p09.json"
+    },
+    {
+      "batchId": "05_specialtext_ui_p10",
+      "phase": "phase2",
+      "category": "05_specialtext_ui",
+      "count": 67,
+      "file": "batches/phase2/05_specialtext_ui_p10.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p01",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p01.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p02",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p02.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p03",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p03.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p04",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p04.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p05",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p05.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p06",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p06.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p07",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p07.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p08",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 220,
+      "file": "batches/phase2/06_notifications_settings_p08.json"
+    },
+    {
+      "batchId": "06_notifications_settings_p09",
+      "phase": "phase2",
+      "category": "06_notifications_settings",
+      "count": 49,
+      "file": "batches/phase2/06_notifications_settings_p09.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p01",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p01.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p02",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p02.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p03",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p03.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p04",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p04.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p05",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p05.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p06",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p06.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p07",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p07.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p08",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p08.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p09",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p09.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p10",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p10.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p11",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p11.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p12",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 220,
+      "file": "batches/phase2/07_achievements_lore_misc_p12.json"
+    },
+    {
+      "batchId": "07_achievements_lore_misc_p13",
+      "phase": "phase2",
+      "category": "07_achievements_lore_misc",
+      "count": 87,
+      "file": "batches/phase2/07_achievements_lore_misc_p13.json"
+    }
+  ]
+}

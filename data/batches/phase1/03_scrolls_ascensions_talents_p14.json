@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p14",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 6111,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2223_3",
+      "en": "After a Leap, +150% weapon and Skill DMG for 10s. Each enemy hit by a shot during this period restores 3 point of Armor (up to 24 HP/s) .",
+      "zh": "跃击结束后的10秒内，武器和技能伤害增加150%。期间每射击命中一个敌人，回复3点护甲值（每秒最多24点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6112,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2224_1",
+      "en": "When your Armor breaks, +30% weapon and Skill DMG, +20% RoF, +10% DMG Resistance and grants immunity to Slows for 6s.",
+      "zh": "护甲破碎时，武器和技能伤害增加30%，射击速度增加20%，伤害抗性+10%，并免疫减速效果，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6113,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2224_2",
+      "en": "When your Armor breaks, +60% weapon and Skill DMG, +35% RoF, +15% DMG Resistance and grants immunity to Slows for 6s.",
+      "zh": "护甲破碎时，武器和技能伤害增加60%，射击速度增加35%，伤害抗性+15%，并免疫减速效果，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6114,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2224_3",
+      "en": "When your Armor breaks, +100% weapon and Skill DMG, +50% RoF, +20% DMG Resistance and grants immunity to Slows for 10s.",
+      "zh": "护甲破碎时，武器和技能伤害增加100%，射击速度增加50%，伤害抗性+20%，并免疫减速效果，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6115,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2225_2",
+      "en": "+40%/80%/120% Weapon DMG for 5s when the number of hits caused by a single shot is greater than or equal to 1/3/6.",
+      "zh": "单次射击造成的伤害次数大于等于1/3/6时，武器伤害增加40%/80%/120%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6116,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2225_3",
+      "en": "+60%/120%/180% Weapon DMG for 10s when the number of hits caused by a single shot is greater than or equal to 1/2/4.",
+      "zh": "单次射击造成的伤害次数大于等于1/2/4时，武器伤害增加60%/120%/180%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6117,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2226_1",
+      "en": "+20% DMG on the enemy for the current and next 4 hits with Cleave. +300 Cleave base DMG for 6s upon defeating this enemy during this period.",
+      "zh": "挥砍命中敌人时，本次和后续4秒内对其造成的伤害增加20%。 期间若击败此敌人，挥砍基础伤害+300，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6118,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2226_2",
+      "en": "+40% DMG on the enemy for the current and next 5 hits with Cleave. +400 Cleave base DMG for 6s upon defeating this enemy during this period.",
+      "zh": "挥砍命中敌人时，本次和后续5秒内对其造成的伤害增加40%。 期间若击败此敌人，挥砍基础伤害+400，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6119,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2226_3",
+      "en": "+60% DMG on the enemy for the current and next 4 hits with Cleave. +600 Cleave base DMG for 10s upon defeating this enemy during this period.",
+      "zh": "挥砍命中敌人时，本次和后续6秒内对其造成的伤害增加60%。 期间若击败此敌人，挥砍基础伤害+500，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6120,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2227_1",
+      "en": "Each hit with Cleave restores 10% Armor and -1s remaining cooldown of Leap.",
+      "zh": "挥砍每命中一个敌人，护甲值回复10%，并使跃击的剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6121,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2227_2",
+      "en": "Each hit with Cleave restores 20% Armor and -1.5s remaining cooldown of Leap.",
+      "zh": "挥砍每命中一个敌人，护甲值回复20%，并使跃击的剩余冷却时间-1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6122,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2227_3",
+      "en": "Each hit with Cleave restores 30% Armor and -2s remaining cooldown of Leap.",
+      "zh": "挥砍每命中一个敌人，护甲值回复30%，并使跃击的剩余冷却时间-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6123,
+      "section": "NormalText",
+      "rawKey": "talent_desc_2228_1|talent_briefdesc_2228_1|talent_intro_2228",
+      "en": "Gain 1 stack of \"Nova Shockwave\" for hitting an enemy with a shot. Each stack +1 max Armor for 9s (Up to 100 stacks). When your Armor breaks, deal DMG to nearby enemies equal to 50 times the max Armor. When \"Nova Shockwave\" reaches the stacks of 100, using Cleave will consume all the stacks of Armor and Shield.",
+      "zh": "射击每有一发弹道命中敌人，获得1层“破盾新星”状态。每有1层状态，护甲上限+1，持续9秒（最多100层）。当护甲破碎时，对周围的敌人造成护甲上限x50的伤害；当“破盾新星”层数等于100时，使用挥砍会消耗所有护甲值和状态层数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6124,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2220_1",
+      "en": "+2m displacement range, +2m AoE.",
+      "zh": "位移距离+2米，伤害范围+2米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6125,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2220_2",
+      "en": "+4m displacement range, +4m AoE.",
+      "zh": "位移距离+4米，伤害范围+4米",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6126,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2220_3",
+      "en": "+6m displacement range, +6m AoE. +20% Leap DMG for each enemy within the range of Leap.",
+      "zh": "位移距离+6米，伤害范围+6米。伤害范围内每存在一个敌人，跃击的伤害增加20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6127,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2221_1",
+      "en": "-20% Cooldown. After using Leap, +30 max Armor for 7s.",
+      "zh": "冷却时间-20%。使用跃击后，护甲上限+30，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6128,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2221_2",
+      "en": "-40% Cooldown. After using Leap, +60 max Armor for 7s.",
+      "zh": "冷却时间-40%。使用跃击后，护甲上限+60，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6129,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2221_3",
+      "en": "-60% Cooldown and have a 30% chance to reset Cooldown. After using Leap, +100 max Armor for 7s.",
+      "zh": "冷却时间-60%，且有30%的几率重置冷却时间。使用跃击后，护甲上限+100，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6130,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2223_1",
+      "en": "+75% Weapon DMG and Skill DMG for 6s. Restore 1 point of Armor (up to 12 HP/s).",
+      "zh": "武器和技能伤害+75%，持续6秒。护甲值回复1点（每秒最多12点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6131,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2223_2",
+      "en": "+100% Weapon DMG and Skill DMG for 6s. Restore 2 point of Armor (up to 18 HP/s).",
+      "zh": "武器和技能伤害+100%，持续6秒。护甲值回复2点（每秒最多18点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6132,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2223_3",
+      "en": "+150% Weapon DMG and Skill DMG for 10s. Restore 3 point of Armor (up to 24HP/s).",
+      "zh": "武器和技能伤害+150%，持续10秒。护甲值回复3点（每秒最多24点）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6133,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2224_1|talent_briefdesc_5425_1",
+      "en": "+30% weapon and Skill DMG, +20% RoF, +10% DMG Resistance and grants immunity to Slows for 6s.",
+      "zh": "武器和技能伤害增加30%，射击速度增加20%，伤害抗性+10%，并免疫减速效果，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6134,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2224_2|talent_briefdesc_5425_2",
+      "en": "+60% weapon and Skill DMG, +35% RoF, +15% DMG Resistance and grants immunity to Slows for 6s.",
+      "zh": "武器和技能伤害增加60%，射击速度增加35%，伤害抗性+15%，并免疫减速效果，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6135,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2224_3|talent_briefdesc_5425_3",
+      "en": "+100% weapon and Skill DMG, +50% RoF, +20% DMG Resistance and grants immunity to Slows for 10s.",
+      "zh": "武器和技能伤害增加100%，射击速度增加50%，伤害抗性+20%，并免疫减速效果，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6136,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2225_1",
+      "en": "+20%/40%/60% Weapon DMG for 5s when the DMG dealt is no less than 1/4/8 times.",
+      "zh": "伤害次数大于等于1/4/8时，武器伤害增加20%/40%/60%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6137,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2225_2",
+      "en": "+40%/80%/120% Weapon DMG for 5s when the DMG dealt is no less than 1/3/6 times.",
+      "zh": "伤害次数大于等于1/3/6时，武器伤害增加40%/80%/120%，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6138,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2225_3",
+      "en": "+60%/120%/180% Weapon DMG for 10s when the DMG dealt is no less than 1/2/4 times.",
+      "zh": "伤害次数大于等于1/2/4时，武器伤害增加60%/120%/180%，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6139,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2226_1",
+      "en": "+20% DMG on enemy for the current and next few hits in the next 4s. +300 base Cleave DMG for 6s.",
+      "zh": "本次和后续4秒内对其造成的伤害增加20%。挥砍的基础伤害+300，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6140,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2226_2",
+      "en": "+40% DMG on enemy for the current and next few hits in the next 5s. +400 base Cleave DMG for 6s.",
+      "zh": "本次和后续5秒内对其造成的伤害增加40%。挥砍的基础伤害+400，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6141,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2226_3",
+      "en": "+60% DMG on enemy for the current and next few hits in the next 6s. +500 base Cleave DMG for 10s.",
+      "zh": "本次和后续6秒内对其造成的伤害增加60%。挥砍的基础伤害+500，持续10秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6142,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2227_1",
+      "en": "Restore 10% Armor and -1s remaining cooldown of Leap.",
+      "zh": "回复10%的护甲值，跃击的剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6143,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2227_2",
+      "en": "Restore 20% Armor and -1.5s remaining cooldown of Leap.",
+      "zh": "回复20%的护甲值，跃击的剩余冷却时间-1.5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6144,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_2227_3",
+      "en": "Restore 30% Armor and -2s remaining cooldown of Leap.",
+      "zh": "回复30%的护甲值，跃击的剩余冷却时间-2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6145,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2220",
+      "en": "Increase the displacement and AoE of Leap",
+      "zh": "增加跃击的位移距离和伤害范围",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6146,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2221",
+      "en": "Reduces Leap Cooldown. Increases Max Armor upon using Leap.",
+      "zh": "减少跃击的冷却时间，使用跃击后，增加护甲上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6147,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2223",
+      "en": "After a Leap, increases Weapon DMG and Skill DMG for a short period. Each enemy hit by a shot during this period restores a certain amount of Armor.",
+      "zh": "跃击结束后，在一段时间内会增加武器和技能伤害，期间射击每有一发弹道命中敌人，回复一定数量的护甲值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6148,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2224",
+      "en": "When your Armor breaks, gain more Weapon and Skill DMG, increase RoF and DMG Resistance and gain immunity to Slows.",
+      "zh": "护甲破碎时，会使武器和技能伤害、射击速度、伤害抗性增加，并免疫减速效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6149,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2225",
+      "en": "Increases Weapon DMG when the number of hits caused by a single shot is no less than a certain number.",
+      "zh": "单次射击造成的伤害次数越多，武器伤害的提升也越多",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6150,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2226",
+      "en": "Deal more DMG for the current and next few hits upon hitting an enemy with Cleave. Increase base DMG of Cleave upon defeating this enemy during this period.",
+      "zh": "挥砍命中敌人时，增加本次和后续几秒内对其造成的伤害。期间若击败此敌人，则增加挥砍的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6151,
+      "section": "NormalText",
+      "rawKey": "talent_intro_2227",
+      "en": "Each hit with Cleave restores a certain amount of Armor and reduces the remaining cooldown of Leap.",
+      "zh": "挥砍每命中一个敌人，都会回复一定的护甲值，并使跃击的剩余冷却时间减少",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6152,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13535",
+      "en": "Consume all of Armor when hitting an enemy with Leap. +4% Leap DMG for each point of consumed Armor. -1s remaining Cooldown of Leap for every 10 points of Armor consumed.",
+      "zh": "跃击命中敌人时消耗所有护甲值，每消耗1点护甲值，跃击的伤害增加4%；每消耗10点护甲值，跃击的剩余冷却时间-1秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6153,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13536",
+      "en": "Upon hitting an enemy with a weapon, deal DMG based on the weapon’s Base DMG and Projectile count, including all bonuses applied to the triggering hit. (CD: 0.3s)",
+      "zh": "使用武器对敌人造成伤害后会额外造成一次等于武器基础伤害的普通伤害，冷却时间0.3秒。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6154,
+      "section": "NormalText",
+      "rawKey": "state_desc_32831_1",
+      "en": "Max armor +(lvl*30)",
+      "zh": "护甲上限+(lvl*30)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6155,
+      "section": "NormalText",
+      "rawKey": "state_desc_32832_1",
+      "en": "Max armor +100",
+      "zh": "护甲上限+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6161,
+      "section": "NormalText",
+      "rawKey": "state_name_1744",
+      "en": "Hidden Transaction (Monster)",
+      "zh": "幕后交易（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6162,
+      "section": "NormalText",
+      "rawKey": "state_desc_1744_1",
+      "en": "Weapon Level -(n*1)",
+      "zh": "武器等级-(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6163,
+      "section": "NormalText",
+      "rawKey": "state_desc_32834_1",
+      "en": "+(lvl*25+50)% Weapon DMG and Skill DMG. Restore (lvl*1) point of Armor when your shot hits an enemy(up to (lvl*6+6) HP/s) .",
+      "zh": "武器伤害和技能伤害+(lvl*25+50)%；每射击命中一个敌人，回复(lvl*1)点护甲值护甲值，每秒最多(lvl*6+6)点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6164,
+      "section": "NormalText",
+      "rawKey": "state_desc_32835_1",
+      "en": "+150% Weapon DMG and Skill DMG. Restore (lvl*1) point of Armor when your shot hits an enemy(up to (lvl*6+6) HP/s) .",
+      "zh": "武器伤害和技能伤害+150%；每射击命中一个敌人，回复(lvl*1)点护甲值护甲值，每秒最多(lvl*6+6)点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6165,
+      "section": "NormalText",
+      "rawKey": "state_desc_32837_1",
+      "en": "Cleave damage +(lvl*100+200)",
+      "zh": "挥砍基础伤害+(lvl*100+200)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6166,
+      "section": "NormalText",
+      "rawKey": "state_desc_32839_1",
+      "en": "+(lvl*30)% weapon DMG, +(lvl*60)% Skill DMG",
+      "zh": "武器伤害+(lvl*30)%，技能伤害+(lvl*60)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6167,
+      "section": "NormalText",
+      "rawKey": "state_desc_32840_1",
+      "en": "+100% weapon DMG, +200% Skill DMG",
+      "zh": "武器伤害+100%，技能伤害+200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6171,
+      "section": "NormalText",
+      "rawKey": "state_name_1673",
+      "en": "Merciless Combo (Monster)",
+      "zh": "无情连击（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6172,
+      "section": "NormalText",
+      "rawKey": "state_name_1762",
+      "en": "Propulsion Device (Monster)",
+      "zh": "推进装置（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6173,
+      "section": "NormalText",
+      "rawKey": "state_desc_1755_1",
+      "en": "+1 Secondary Skill Consumption",
+      "zh": "次要技能消耗+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6174,
+      "section": "NormalText",
+      "rawKey": "state_desc_1762_1",
+      "en": "+100% Dash cooldown.",
+      "zh": "使用的冲刺技能的冷却时间+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6175,
+      "section": "NormalText",
+      "rawKey": "state_desc_32844_1",
+      "en": "Max armor +(n*1)",
+      "zh": "护甲上限+(n*1)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6176,
+      "section": "NormalText",
+      "rawKey": "state_desc_32846_1",
+      "en": "+(lvl*20)% weapon DMG",
+      "zh": "武器伤害+(lvl*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6177,
+      "section": "NormalText",
+      "rawKey": "state_desc_32848_1",
+      "en": "+(lvl*60)% weapon DMG",
+      "zh": "武器伤害+(lvl*60)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6179,
+      "section": "NormalText",
+      "rawKey": "state_desc_1673_1",
+      "en": "Max HP +5.",
+      "zh": "生命上限-(n*4%)",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6180,
+      "section": "NormalText",
+      "rawKey": "state_name_1764",
+      "en": "Arms Trafficker (Monster)",
+      "zh": "军火黑商（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6181,
+      "section": "NormalText",
+      "rawKey": "state_desc_1764_1",
+      "en": "Gain 1 extra level when upgrading the weapon.",
+      "zh": "武器升级时额外提升1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6187,
+      "section": "NormalText",
+      "rawKey": "relic_name_5961|state_name_33368|monsterrelic_name_25961",
+      "en": "Quack Doctor",
+      "zh": "误人庸医",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6188,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5961_1",
+      "en": "+30% revive time while reviving teammates.",
+      "zh": "救助队友的时间增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6200,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3205_2",
+      "en": "There is a chance to obtain 3 times as many [Astroaspects] through [Astroforecast].",
+      "zh": "占星有概率获得3次【星象】。每召唤出9张卡牌，则备用卡牌数量+6。未命中的卡牌有概率计入备用卡牌中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6201,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3205_3",
+      "en": "There is a chance to obtain the maximum number of [Astroaspects] slots through [Astroforecast].",
+      "zh": "占星有概率获得槽位数量的【星象】。每召唤出8张卡牌，则备用卡牌数量+8（备用卡牌数量单次增加上限提升为卡牌持有上限）。未命中的卡牌有概率计入备用卡牌中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6202,
+      "section": "NormalText",
+      "rawKey": "relic_name_5852|suit_item_15086_1|seasonsuit_item_15086_1",
+      "en": "Normal Ammo",
+      "zh": "标准弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6203,
+      "section": "NormalText",
+      "rawKey": "relic_name_5853|suit_item_15086_2|seasonsuit_item_15086_2",
+      "en": "Large Ammo",
+      "zh": "大号弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6204,
+      "section": "NormalText",
+      "rawKey": "relic_name_5854|suit_item_15086_3|seasonsuit_item_15086_3",
+      "en": "Special Ammo",
+      "zh": "特种弹丸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6205,
+      "section": "NormalText",
+      "rawKey": "relic_name_5855|suit_item_15077_2",
+      "en": "Connected Mind",
+      "zh": "心意相通",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6206,
+      "section": "NormalText",
+      "rawKey": "relic_name_5856|suit_item_15077_3|state_name_1794|monsterrelic_name_25856|suit_item_15301_4|seasonsuit_item_15225_4",
+      "en": "Nirvana Force",
+      "zh": "涅槃之力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6207,
+      "section": "NormalText",
+      "rawKey": "relic_name_5857|state_name_1789|state_name_1800|suit_item_15072_5|suit_item_15087_2|seasonsuit_item_15072_5",
+      "en": "Concurrent Cooldown",
+      "zh": "顺水推舟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6208,
+      "section": "NormalText",
+      "rawKey": "relic_name_5858|state_name_1801|state_name_1804|suit_item_15069_2|suit_item_15087_4|seasonsuit_item_15069_2",
+      "en": "Overflowing Waters",
+      "zh": "水满则溢",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6209,
+      "section": "NormalText",
+      "rawKey": "relic_name_5860|suit_item_15083_4|suit_item_15084_1|seasonsuit_item_15083_4|monsterrelic_name_25860",
+      "en": "Lucky Roulette",
+      "zh": "幸运轮盘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6210,
+      "section": "NormalText",
+      "rawKey": "relic_name_5861|suit_item_15071_4|suit_item_15096_4|suit_item_15050_2|seasonsuit_item_15071_4|seasonsuit_item_15096_4|monsterrelic_name_25861",
+      "en": "Intimidating Presence",
+      "zh": "慑敌之威",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6211,
+      "section": "NormalText",
+      "rawKey": "relic_name_5863|suit_item_15072_2|suit_item_15085_3|seasonsuit_item_15072_2|monsterrelic_name_25863",
+      "en": "Explosive Magazine",
+      "zh": "爆破弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6212,
+      "section": "NormalText",
+      "rawKey": "relic_name_5962|state_name_33369",
+      "en": "Stubborn Stance",
+      "zh": "刚愎自用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6213,
+      "section": "NormalText",
+      "rawKey": "relic_name_5963|state_name_33370",
+      "en": "Shared Adversity",
+      "zh": "有难同当",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6214,
+      "section": "NormalText",
+      "rawKey": "relic_name_5964|state_name_1790|state_name_33371|monsterrelic_name_25964",
+      "en": "Burden of Solitude",
+      "zh": "独木难支",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6215,
+      "section": "NormalText",
+      "rawKey": "relic_name_5965|state_name_1787|state_name_33372",
+      "en": "Struggle for Independence",
+      "zh": "孤掌难鸣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6216,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5852_1",
+      "en": "-100% extra ammo of other types when shooting with normal ammo weapons. +30% Weapon DMG for each extra ammo consumed in this shooting.",
+      "zh": "标准弹武器射击时会额外扣除1倍其他类型弹药。本次射击每额外扣除1发子弹，武器伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6217,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5853_1",
+      "en": "-100% extra special ammo when shooting with large ammo weapons. +0.5x CritX for each extra ammo consumed in this shooting.",
+      "zh": "大号弹武器射击时会额外扣除1倍特种弹药。本次射击每额外扣除1发子弹，暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6218,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5854_1",
+      "en": "-400% extra large ammo when shooting with special ammo weapons. +12% Lucky Shot Chance for each extra ammo consumed in this shooting.",
+      "zh": "特种弹武器射击时会额外扣除4倍大号弹药。本次射击每额外扣除1发子弹，幸运一击几率增加12%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6219,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5855_1",
+      "en": "When using the same weapon type with a teammate, +10% Weapon DMG; when using the same weapon with a teammate, +10% additional Weapon DMG.",
+      "zh": "每和一位队友携带相同的武器类型时，武器伤害增加10%；武器一样则再额外增加10%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6220,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5856_1",
+      "en": "While knocked down, deals damage to enemies within an 8m radius per second (damage increases with lower max HP); +15% teammates movement speed and -30% revive time.",
+      "zh": "倒地期间，每秒会对周围8米范围内的敌人造成伤害（自身生命总上限越低，伤害越高），其他队友的移动速度增加15%，救助时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6221,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5857_1",
+      "en": "-10% magazine ammo per second and gains a stack after reloading. Each stack ＋10% weapon damage (up to 100%). Stops consuming when the magazine is ≤50% or has 1 round left. Stacks reset after reloading.",
+      "zh": "换弹后每秒扣除10%的弹夹弹药并获得一层状态，每层状态会使武器伤害增加10%（最多100%）。弹夹小于等于50%或剩余1发时停止扣除，换弹后层数清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6222,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5858_1",
+      "en": "Consume all when secondary skill count reaches the upper limit. ＋10% Weapon DMG for each charge consumed (last for 20s).",
+      "zh": "次要技能次数达到上限时会全部消耗。每消耗一个，武器伤害增加10%，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6223,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5859_1|relic_desc_15710_1",
+      "en": "Ascension options are fixed at 2. You have 3 chances to select both Ascension options. (cannot be discarded)",
+      "zh": "觉醒选项固定为2个。有3次机会可选择全部觉醒选项（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6224,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5860_1",
+      "en": "After picking up Occult Scroll, Copper cap is set to 9876 from next stage. When switching stages, change the highest digit of the copper to 1, and then randomly permute the digits",
+      "zh": "拾取该秘卷后，从下一关开始铜币上限修改为9876。切换关卡时，铜币的各个位数中，将最大的数字变为1，然后随机排列组合",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6225,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5861_1",
+      "en": "Defeating an enhanced monster inflicts Manipulation Effect on all monsters within a 7m radius of the defeated monster.",
+      "zh": "击败强化怪时，会对该怪物周围7米范围内的所有怪物造成一次傀儡异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6226,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5862_1",
+      "en": "After dealing Weapon DMG to an enemy, +40% Skill DMG against that enemy for 5s.",
+      "zh": "对敌人造成武器伤害后，5秒内对该敌人造成的技能伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6227,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5863_1",
+      "en": "Reloading deals current Weapon DMG to enemies within an 8m radius. For every 0.5s spent reloading, an additional DMG is dealt. (CD: 3s)",
+      "zh": "换弹会对周围8米范围内的敌人造成一次主武器伤害，换弹时长每有0.5秒，则额外造成一次伤害（冷却时间3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6228,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5864_1",
+      "en": "Acquired weapons always have 2 Exclusive Inscriptions. The maximum number of Exclusive Inscriptions is fixed at 2, and the total Inscription upper limit is fixed at 4 (cannot be discarded).",
+      "zh": "获得的武器专属铭刻的数量上限固定为2条且必定会有2条，但总铭刻数量不超过4（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6229,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5865_1",
+      "en": "After using a Weapon Skill, +40% Weapon DMG and -25% Skill DMG for 10s. After using the primary skill, +50% Skill DMG and -20% Weapon DMG for 10s. When both effects are active at the same time, the buff effect is doubled, and the debuff effect is removed.",
+      "zh": "使用武器技能后，武器伤害增加40%，技能伤害减少25%，持续10秒；使用主要技能后，技能伤害增加50%，武器伤害减少20%，持续10秒。当两种效果同时存在时，增益效果翻倍，减益效果消失",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6230,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5962_1",
+      "en": "Unable to pick up shared Occult Scrolls from teammates or share Occult Scrolls with teammates.",
+      "zh": "无法拾取队友分享的秘卷，也无法分享秘卷给队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6231,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5963_1",
+      "en": "When a teammate acquires a Cursed Scroll, there is a 50% chance to have the same scroll.",
+      "zh": "队友获得诅咒秘卷时，自身有50%几率获得相同秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6232,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5964_1",
+      "en": "Takes DMG equal to 50% of your max HP every 15s if there are no teammates within a 15m radius. This damage will not knock you down.",
+      "zh": "周围15米范围内没有队友时，自身每15秒会受到一次50%生命上限的伤害，该伤害不会使玩家倒地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6233,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5965_1",
+      "en": "-15% final DMG if there are no teammates within a 15m radius.",
+      "zh": "周围15米范围内没有队友时，最终伤害降低15%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6234,
+      "section": "NormalText",
+      "rawKey": "state_desc_32855_1",
+      "en": "+(n*25)% Attack Speed of Iron Wing.",
+      "zh": "铁翼攻击速度+(n*25)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6235,
+      "section": "NormalText",
+      "rawKey": "state_desc_32856_1",
+      "en": "+(n)% DMG for Iron Wing.",
+      "zh": "铁翼攻击力+(n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6242,
+      "section": "NormalText",
+      "rawKey": "talent_name_5025|state_name_32880",
+      "en": "Evolution",
+      "zh": "自我进化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6243,
+      "section": "NormalText",
+      "rawKey": "state_name_32882|state_name_32883|state_name_32886",
+      "en": "The Third",
+      "zh": "欲扬先抑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6244,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5025_1|talent_intro_5025",
+      "en": "+2 Max HP and +1% Base DMG for each enemy Iron Wing defeated (up to 1000 stacks).",
+      "zh": "铁翼每击败一个敌人，生命值上限+1，基础伤害+1%，最多1000层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6245,
+      "section": "NormalText",
+      "rawKey": "state_name_1806|state_name_1819",
+      "en": "Convergent Paths - Weapon",
+      "zh": "殊途同归·武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6246,
+      "section": "NormalText",
+      "rawKey": "state_name_1807|state_name_1818",
+      "en": "Convergent Paths - Skill",
+      "zh": "殊途同归·技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6247,
+      "section": "NormalText",
+      "rawKey": "state_desc_1806_1",
+      "en": "+80% weapon DMG",
+      "zh": "武器伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6248,
+      "section": "NormalText",
+      "rawKey": "state_desc_1807_1",
+      "en": "+100% Skill DMG",
+      "zh": "技能伤害+100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6250,
+      "section": "NormalText",
+      "rawKey": "state_name_32861|state_name_33922|benediction_name_13541",
+      "en": "Fire Coverage",
+      "zh": "火力覆盖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6252,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13540",
+      "en": "Using [Mecha Drop] Costs 35% of Iron Wing's Max HP, +200% Final DMG. Iron Wing cannot restore HP. Upon lethal DMG, it self-destructs, dealing 300% [Mecha Drop] DMG to enemies within 15m. Iron Wing's assembly time is reduced to 5s, for every 100 Max HP Iron Wing has, assembly time is reduced by 0.2s",
+      "zh": "释放【天降神兵】会消耗铁翼生命上限35%的生命值，最终伤害提高200%。铁翼无法回复生命值，且在受到致命伤害后进行自爆，对15米范围内的敌人造成300%的【天降神兵】伤害。铁翼的组装时间降为5秒，铁翼每拥有100点生命上限，组装时间减少0.2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6253,
+      "section": "NormalText",
+      "rawKey": "module_name_16086",
+      "en": "Component Recovery",
+      "zh": "零件回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6254,
+      "section": "NormalText",
+      "rawKey": "module_name_16087|state_name_32884",
+      "en": "Extra Shield",
+      "zh": "增幅护盾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6255,
+      "section": "NormalText",
+      "rawKey": "module_desc_16086",
+      "en": "Iron Wing regenerates 20% HP after defeating an enemy.",
+      "zh": "铁翼击败敌人后回复20%生命值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6256,
+      "section": "NormalText",
+      "rawKey": "module_desc_16087",
+      "en": "After Nona's shield is fully charged, +5 Max Shield for 10s (up to 10 stacks).",
+      "zh": "小玖的护盾回复满后，护盾上限+5，持续10秒，最多10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6261,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5862_2",
+      "en": "Weapon attacks cause enemies to take 40% increased skill DMG for 5s.",
+      "zh": "对敌人造成武器伤害后，5秒内该敌人受到的技能伤害增加40%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6262,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13543|state_name_32888|suit_item_15074_1|seasonsuit_item_15074_1",
+      "en": "Star Compass",
+      "zh": "星海罗盘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6263,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13544|state_name_32858|suit_item_15073_1|seasonsuit_item_15073_1",
+      "en": "Explosive Hand",
+      "zh": "爆裂手牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6264,
+      "section": "NormalText",
+      "rawKey": "benediction_name_13545|state_name_32766|state_name_32767|state_name_32768|state_name_32868",
+      "en": "Functional Deck",
+      "zh": "万用套牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6265,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13543",
+      "en": "+200% total DMG and +1 use of [Falling Star]. Affected by occult scrolls in the backpack, there is a chance to upgrade [Astrohouse] quality of [Falling Star] by 1 level. [Falling Star] with [Legendary Astrohouse] will obtain extra effect: when [Falling Star] deals continuous DMG to a single enemy for 0.75s, it will deal 2400 DMG to enemies within 3.5m.",
+      "zh": "星落的最终伤害提高200%，使用次数+1。受背包秘卷影响，有概率会使星落的【阵图】品质提升1级。【传说阵图】的星落提升1级将获得额外效果：星落每对单个目标造成0.75秒持续伤害时，对其3.5米范围内的敌人造成2400点伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6266,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13544",
+      "en": "When a card hits an enemy, trigger a 5m Explosion, dealing card DMG once to enemies in range. Obtain the same [Astroaspects] as the previous slot through [Astroforecast]. Clear [Astrohouse] and gain Skill DMG for 7s if slots are full. There is a chance to gain a bonus without clearing [Astrohouse]. <color=#6BDCDC>[Normal Astrohouse]</color>: +80% total DMG. <color=#B56EEA>[Rare Astrohouse]</color>: +160% total DMG. <color=#E4A747>[Legendary Astrohouse]</color>: +320% total DMG.",
+      "zh": "卡牌命中敌人时会触发1次5米范围的爆炸，并对爆炸范围内的敌人造成1次该卡牌的伤害。占星会获得与上一个槽位一样的【星象】，如果槽位已满则会清空【阵图】并获得7秒的技能伤害加成，有概率不清空【阵图】获得加成。<color=#6BDCDC>【普通阵图】</color>：最终伤害提高80%。<color=#B56EEA>【稀有阵图】</color>：最终伤害提高160%。<color=#E4A747>【传说阵图】</color>：最终伤害提高320%。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6267,
+      "section": "NormalText",
+      "rawKey": "benediction_desc_13545",
+      "en": "+50% Weapon DMG for 5s when consuming [Astroaspects], up to 300%. Every 6 [Astroaspects] consumed allows drawing a card with different effects for 10s. Each card effect stacks up to 3. <color=#6BDCDC>Blue Card</color>: +40% Lucky Shot Chance; <color=#B56EEA>Purple Card</color>: +30% RoF; <color=#E4A747>Orange Card</color>: +40% Movement Speed, 40% chance for projectile+1 when shooting; <color=#CC000A>Red Card</color>: Obtain all card effects",
+      "zh": "消耗【星象】时武器伤害增加50%，最高300%，持续5秒。每消耗6个【星象】可抽取一次卡牌并获得不同效果，持续10秒。每种卡牌的效果最多可叠加3层。<color=#6BDCDC>【蓝色卡牌】</color>：幸运一击几率增加40%。<color=#B56EEA>【紫色卡牌】</color>：射击速度提升30%。<color=#E4A747>【橙色卡牌】</color>：移动速度增加50%、射击时有40%的几率使弹道数加1。<color=#CC000A>【红色卡牌】</color>：同时获得所有卡牌效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6273,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5851_2",
+      "en": "+25% DMG Resistance, and +5% additional DMG Resistance for having one teammate. When taking DMG, teammates carrying [Iron Circuit] will share 30% of the total DMG. This damage will not knock the teammates down.(CD: 5s) Reduces the DMG to 0 from [Iron Circit] taken by yours.",
+      "zh": "伤害抗性+25%，每有一位队友，伤害抗性再+5%。受到伤害时，携带【铁索连环】的其他队友会分担30%的最终伤害，该伤害不会使队友倒地（冷却时间5秒）。自身受到【铁索连环】带来的伤害变为0",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6274,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5852_2",
+      "en": "-100% extra ammo of other types when shooting with normal ammo weapons. +30% Weapon DMG for each extra ammo consumed in this shooting, +30% chance of a lucky shot for every large ammo consumed, +0.5x CritX for every special ammo consumed.",
+      "zh": "标准弹武器射击时会额外扣除1倍其他类型弹药。本次射击每消耗1发标准弹，武器伤害增加30%；每扣除1发大号弹，幸运一击几率增加30%；每扣除1发特种弹，暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6275,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5853_2",
+      "en": "-200% extra special ammo when shooting with large ammo weapons.  +30% Lucky Shot Chance for each large ammo consumed in this shooting, +0.5x CritX for every special ammo consumed.",
+      "zh": "大号弹武器射击时会额外扣除2倍特种弹药。本次射击每消耗1发大号弹，幸运一击几率增加30%；每扣除1发特种弹，暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6276,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5854_2",
+      "en": "-400% extra large ammo when shooting with special ammo weapons. +12% Lucky Shot Chance for each large ammo consumed in this shooting, +0.5x CritX for every special ammo consumed.",
+      "zh": "特种弹武器射击时会额外扣除4倍大号弹药。本次射击每扣除1发大号弹，幸运一击几率增加12%；每消耗1发特种弹，暴击倍率+0.5x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6277,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5856_2",
+      "en": "No Down Penalty while knocked down. While knocked down, deals damage to enemies within an 8m radius per second (damage increases with lower max HP); +15% teammates movement speed and -30% revive time.",
+      "zh": "自身不再有倒地惩罚。倒地期间，每秒会对周围8米范围内的敌人造成伤害（自身生命总上限越低，伤害越高），其他队友的移动速度增加15%，救助时间减少30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6278,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5857_2",
+      "en": "After reloading, consume 10% of the magazine ammo to gain a stack. Each stack increases weapon damage by 10% (up to a maximum of 200%). Stacks reset after reloading.",
+      "zh": "换弹后每消耗10%的弹夹弹药可获得一层状态，每层状态会使武器伤害增加10%（最多200%）。换弹后层数清零",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6279,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5858_2",
+      "en": "Using secondary skill will consume all of the secondary skill count. +10% Weapon DMG for each charge consumed (last for 20s).",
+      "zh": "使用次要技能时会消耗全部次数。每消耗一个，武器伤害增加10%，持续20秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6280,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5859_2|relic_desc_15710_2",
+      "en": "Golden goblets only provide 2 ascension choices. You have 5 chances to select both Ascension options. This scroll cannot be discarded.",
+      "zh": "觉醒选项固定为2个。有5次机会可选择全部觉醒选项（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6281,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5860_2",
+      "en": "After picking up Occult Scroll, Copper cap is set to 9876 from next stage. When switching stages, change the smallest digit of the copper to 9, and then randomly permute the digits",
+      "zh": "拾取该秘卷后，从下一关开始铜币上限修改为9876。切换关卡时，铜币的各个位数中，将最小的数字变为9，然后随机排列组合",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6282,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5861_2",
+      "en": "Defeating an enhanced monster inflicts Manipulation Effect on all monsters within a 7m radius of yourself and the defeated monster.",
+      "zh": "击败强化怪时，会对自身和该怪物周围7米范围内的所有怪物造成一次傀儡异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6283,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5863_2",
+      "en": "Reloading deals current Weapon DMG to enemies within an 8m radius. An additional DMG is dealt for every 0.5s spent reloading, and another additional DMG is dealt when reloading is completed. (CD: 3s)",
+      "zh": "换弹会对周围8米范围内的敌人造成一次主武器伤害，换弹时长每有0.5秒，则额外造成一次伤害；换弹结束时也会造成一次伤害（冷却时间3秒）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6284,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5864_2",
+      "en": "Acquired weapons have a minimum of 2 Exclusive Inscriptions (cannot be discarded).",
+      "zh": "获得的武器专属铭刻的数量至少有2条（不可丢弃）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6285,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5865_2",
+      "en": "After using the Weapon Skill, +80% Weapon DMG for 10s. After using the primary skill, +80% Skill DMG for 10s.",
+      "zh": "使用武器技能后，10秒内武器伤害提高80%；使用主要技能后，10秒内技能伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6287,
+      "section": "NormalText",
+      "rawKey": "talent_name_5028|state_name_32871",
+      "en": "No Pain No Gain",
+      "zh": "天道酬勤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6288,
+      "section": "NormalText",
+      "rawKey": "talent_name_5029",
+      "en": "Extreme Decks",
+      "zh": "梭哈牌组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6289,
+      "section": "NormalText",
+      "rawKey": "talent_name_5030",
+      "en": "Final Words",
+      "zh": "我说了算",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6290,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5028_1|talent_intro_5028",
+      "en": "Obtain a <color=#B56EEA>[Rare Astrohouse]</color> when using [Falling Star] after dealing Crit Hits/Lucky Shots 20 times, or a <color=#E4A747>[Legendary Astrohouse]</color> after dealing Crit Hits/Lucky Shots 40 times. Accumulated Crit Hits/Lucky Shots reset after using [Falling Star].",
+      "zh": "累计造成20次暴击或幸运一击后，使用星落时必定是<color=#B56EEA>【稀有阵图】</color>并清空次数。累计造成40次暴击或幸运一击后，使用星落时必定是<color=#E4A747>【传说阵图】</color>并清空次数。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6291,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5029_1|talent_intro_5029",
+      "en": "There is a chance to obtain reserve cards up to the card holding capacity when using [Astroforecast].",
+      "zh": "使用占星时，有概率使备用卡牌增加卡牌持有上限的数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6292,
+      "section": "NormalText",
+      "rawKey": "talent_desc_5030_1|talent_intro_5030",
+      "en": "CritX of all weapons becomes 4x.",
+      "zh": "所有武器的暴击倍率固定为4x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6294,
+      "section": "NormalText",
+      "rawKey": "module_name_16088",
+      "en": "Chip Exchange",
+      "zh": "筹码兑换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6295,
+      "section": "NormalText",
+      "rawKey": "module_name_16089",
+      "en": "Card Master",
+      "zh": "卡牌大师",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6296,
+      "section": "NormalText",
+      "rawKey": "module_desc_16088",
+      "en": "Obtain a [Legendary Astroaspect] for every 40 Normal Ammo/20 Large Ammo/10 Special Ammo consumed.",
+      "zh": "每消耗40发标准弹/20发大号弹/10发特种弹,获得一次【传说星象】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6297,
+      "section": "NormalText",
+      "rawKey": "module_desc_16089",
+      "en": "+20% Weapon and Skill DMG for every slot.",
+      "zh": "每有1个槽位，武器和技能伤害+20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6298,
+      "section": "NormalText",
+      "rawKey": "state_name_1814",
+      "en": "Sabotaged Magazine (Monster)",
+      "zh": "弹夹克星（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6299,
+      "section": "NormalText",
+      "rawKey": "state_desc_1814_1|state_desc_33496_1",
+      "en": "When shooting, there is a 30% chance to recover consumed ammo into the magazine.",
+      "zh": "射击时有30%几率返还消耗的弹药",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6300,
+      "section": "NormalText",
+      "rawKey": "state_desc_1818_1",
+      "en": "-20% weapon DMG, +50% Skill DMG",
+      "zh": "技能伤害+50%，武器伤害-20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6301,
+      "section": "NormalText",
+      "rawKey": "state_desc_1819_1",
+      "en": "+40% weapon DMG, -25% Skill DMG",
+      "zh": "武器伤害+40%，技能伤害-25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6302,
+      "section": "NormalText",
+      "rawKey": "state_desc_32876_1",
+      "en": "Times of causing crit hits when missing the weakness.",
+      "zh": "未命中弱点可造成暴击的次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6303,
+      "section": "NormalText",
+      "rawKey": "relic_desc_5855_2",
+      "en": "When using the same ammo type with a teammate, ＋10% Weapon DMG; when using the same weapon type with a teammate, +10% Lucky Shot Chance; when using the same weapon with a teammate, +0.2x CritX.",
+      "zh": "每和一位队友携带相同耗弹的武器，武器伤害增加10%；携带相同的武器类型，幸运一击增加10%；携带相同的武器，暴击倍率+0.2x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6304,
+      "section": "NormalText",
+      "rawKey": "state_desc_32880_1",
+      "en": "+(n*1) Max HP of Iron Wing, +(n*1)% Base DMG.",
+      "zh": "铁翼生命值上限+(n*1)点，基础伤害+(n*1)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6305,
+      "section": "NormalText",
+      "rawKey": "state_desc_32883_1|state_desc_32886_1",
+      "en": "+100% Chance to Lucky Shot and grant the next shot by pistol a crit hit.",
+      "zh": "下一次手枪射击幸运一击+100%，且必定暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6306,
+      "section": "NormalText",
+      "rawKey": "state_desc_32884_1",
+      "en": "Max Shield +(n*5)",
+      "zh": "护盾上限+(n*5)点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6309,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3203_2|talent_briefdesc_3203_2",
+      "en": "Recover 5 Shield for every [Astroaspect] obtained or consumed.",
+      "zh": "每获得或清空1个【星象】，护盾值回复5点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6310,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3203_3|talent_briefdesc_3203_3",
+      "en": "Recover 7 Shield and start Shield recovery immediately for every [Astroaspect] obtained or consumed.",
+      "zh": "每获得或清空1个【星象】，护盾值回复7点，且护盾立即开始回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6331,
+      "section": "NormalText",
+      "rawKey": "state_desc_1738_1",
+      "en": "+0.75% total Weapon DMG for every stack.",
+      "zh": "每有1层状态，武器最终伤害+0.75%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6332,
+      "section": "NormalText",
+      "rawKey": "state_name_1738|state_name_1867",
+      "en": "Magazines Link",
+      "zh": "弹夹连结",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6333,
+      "section": "NormalText",
+      "rawKey": "state_desc_1809_1",
+      "en": "+(25+n*5)% DMG Resistance.",
+      "zh": "伤害抗性+(25+n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6334,
+      "section": "NormalText",
+      "rawKey": "state_desc_1751_1",
+      "en": "+50% total Weapon DMG for every stack.",
+      "zh": "每有一层状态，武器最终伤害提+50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6335,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3217_2",
+      "en": "+20 Max Shield for every slot. When taking DMG, there is a chance to be immune to it (CD: 12s).",
+      "zh": "每有1个槽位，护盾上限+20。受到伤害时，有概率免疫本次伤害，冷却时间12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6336,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3217_3",
+      "en": "+30 Max Shield for every slot. When taking DMG, there is a chance to be immune to it (CD: 9s).",
+      "zh": "每有1个槽位，护盾上限+30。受到伤害时，有概率免疫本次伤害，冷却时间9秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6337,
+      "section": "NormalText",
+      "rawKey": "state_name_1751",
+      "en": "Shoot Out",
+      "zh": "拔枪一击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6338,
+      "section": "NormalText",
+      "rawKey": "state_name_32895",
+      "en": "Card Practice",
+      "zh": "日臻至善",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6343,
+      "section": "NormalText",
+      "rawKey": "state_desc_1820_1",
+      "en": "+80% weapon DMG, +100% Skill DMG",
+      "zh": "技能伤害+100%，武器伤害+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6344,
+      "section": "NormalText",
+      "rawKey": "state_desc_32858_1",
+      "en": "+(n*10)% total DMG of cards.",
+      "zh": "卡牌的最终伤害+(n*10)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6345,
+      "section": "NormalText",
+      "rawKey": "state_desc_32822_1",
+      "en": "+(15+lvl*15)% Attack Speed",
+      "zh": "攻击速度+(15+lvl*15)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6346,
+      "section": "NormalText",
+      "rawKey": "state_desc_32863_1",
+      "en": "+(n*lvl*50)% DMG of next [Hardwood Missile].",
+      "zh": "下一发硬木飞弹伤害+(n*lvl*50)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6347,
+      "section": "NormalText",
+      "rawKey": "state_name_32812",
+      "en": "Lucky Magazine",
+      "zh": "幸运弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6348,
+      "section": "NormalText",
+      "rawKey": "state_desc_32896_1",
+      "en": "+(n*1)% current Movement Speed, +(lvl*1*n)% Weapon DMG.",
+      "zh": "当前移动速度+(n*1)%，武器伤害+(lvl*1*n)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6349,
+      "section": "NormalText",
+      "rawKey": "state_name_32885",
+      "en": "Stellar Recovery",
+      "zh": "失而复得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6350,
+      "section": "NormalText",
+      "rawKey": "state_desc_32759_1",
+      "en": "+(n*0.5)% weapon DMG",
+      "zh": "武器伤害+(n*0.5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6351,
+      "section": "NormalText",
+      "rawKey": "state_desc_32897_1",
+      "en": "Crit DMG +(lvl*20)%.",
+      "zh": "暴击伤害+(lvl*20)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6352,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3201_1",
+      "en": "+4 Capacity. Summon 2 extra cards. For every [Astroaspect] with Normal or better quality, summon 1 extra card.",
+      "zh": "上限+4。会额外召唤2张卡牌，每拥有1个普通品质以上的【星象】则额外召唤1张卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6353,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3201_2",
+      "en": "+6 Capacity. Summon 4 extra cards. For every [Astroaspect] with Normal or better quality, summon 2 extra cards.",
+      "zh": "上限+6。会额外召唤4张卡牌，每拥有1个普通品质以上的【星象】则额外召唤2张卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6354,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3201_3",
+      "en": "+10 Capacity. Summon 6 extra cards. For every [Astroaspect] , summon 2 extra card. For every <color=#E4A747>[Legendary Astroaspect] </color> or <color=#CC000A>[Wild Astroaspect]</color> Summon 1 extra card again. Cards exceeding the holding capacity will be included in the reserve cards.",
+      "zh": "上限+10。会额外召唤6张卡牌，每拥有1个【星象】则额外召唤2张卡牌，每拥有1个<color=#E4A747>【传说星象】</color>或<color=#CC000A>【幻变星象】</color>则再额外召唤1张卡牌。超过持有上限的卡牌会计入备用卡牌当中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6355,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3204_1",
+      "en": "+<color=#6BDCDC>80%</color>/<color=#B56EEA>120%</color>/<color=#E4A747>160%</color> Base DMG, <color=#CC000A>[Wild Astroaspects]</color>grant a random bonus. If <color=#E4A747>[Legendary Astroaspects]</color> are obtained through [Astroforecast], summoned cards deal elemental DMG.",
+      "zh": "增加<color=#6BDCDC>80%</color>/<color=#B56EEA>120%</color>/<color=#E4A747>160%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成。如果占星获得<color=#E4A747>【传说星象】</color>，则召唤的卡牌会造成元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6356,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3204_2",
+      "en": "+<color=#6BDCDC>160%</color>/<color=#B56EEA>240%</color>/<color=#E4A747>320%</color> Base DMG, <color=#CC000A>[Wild Astroaspects]</color>grant a random bonus. If <color=#B56EEA>[Rare Astroaspects]</color> and <color=#E4A747>[Legendary Astroaspects]</color> are obtained through [Astroforecast], summoned cards deal elemental DMG.",
+      "zh": "增加<color=#6BDCDC>160%</color>/<color=#B56EEA>240%</color>/<color=#E4A747>320%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成。如果占星获得<color=#B56EEA>【稀有星象】</color>和<color=#E4A747>【传说星象】</color>，则召唤的卡牌会造成元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6357,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3204_3",
+      "en": "+<color=#6BDCDC>240%</color>/<color=#B56EEA>360%</color>/<color=#E4A747>480%</color> Base DMG, <color=#CC000A>[Wild Astroaspects]</color>grant a random bonus. If <color=#B56EEA>[Rare Astroaspects]</color>, <color=#E4A747>[Legendary Astroaspects]</color> and <color=#CC000A>[Wild Astroaspects]</color> are obtained through [Astroforecast], summoned cards deal elemental DMG and can pierce infinitely.",
+      "zh": "增加<color=#6BDCDC>240%</color>/<color=#B56EEA>360%</color>/<color=#E4A747>480%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成。如果占星获得<color=#B56EEA>【稀有星象】</color>、<color=#E4A747>【传说星象】</color>和<color=#CC000A>【幻变星象】</color>，则召唤的卡牌会造成元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6358,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3205_1",
+      "en": "2 Astroaspects. Per 10 cards summoned, +5 reserve cards",
+      "zh": "2次【星象】。每召唤出10张卡牌，则备用卡牌数量+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6359,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3205_2",
+      "en": "3 Astroaspects. Per 9 cards summoned, +6 reserve cards. Missed cards have a chance to count as reserve cards",
+      "zh": "3次【星象】。每召唤出9张卡牌，则备用卡牌数量+6。未命中的卡牌有概率计入备用卡牌中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6360,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3205_3",
+      "en": "Maximum number of [Astroaspects] slots. +8 reserve cards per 8 cards summoned (single increase cap raised to Cards Holding Capacity). Missed cards have a chance to count as reserve cards",
+      "zh": "槽位上限数量的【星象】。每召唤出8张卡牌，则备用卡牌数量+8（备用卡牌数量单次增加上限提升为卡牌持有上限）。未命中的卡牌有概率计入备用卡牌中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6361,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3206_1",
+      "en": "+4 capacity. When obtaining [Astroaspects], <color=#6BDCDC>15%</color>/<color=#B56EEA>15%</color>/<color=#E4A747>35%</color>/<color=#CC000A>35%</color> chance to gain 1 Secondary Skill Use.",
+      "zh": "储存上限+4。获得【星象】时，有概率获得1次次要技能使用次数（<color=#6BDCDC>15%</color>/<color=#B56EEA>15%</color>/<color=#E4A747>35%</color>/<color=#CC000A>35%</color>）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6362,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3206_2",
+      "en": "+8 capacity. When obtaining [Astroaspects], <color=#6BDCDC>20%</color>/<color=#B56EEA>20%</color>/<color=#E4A747>45%</color>/<color=#CC000A>45%</color> chance to gain 1 Secondary Skill Use.",
+      "zh": "储存上限+8。获得【星象】时，有概率获得1次次要技能使用次数（<color=#6BDCDC>20%</color>/<color=#B56EEA>20%</color>/<color=#E4A747>45%</color>/<color=#CC000A>45%</color>）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6363,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3206_3",
+      "en": "+12 capacity. When obtaining [Astroaspects], <color=#6BDCDC>25%</color>/<color=#B56EEA>25%</color>/<color=#E4A747>55%</color>/<color=#CC000A>100%</color> chance to gain 1 Secondary Skill Use.",
+      "zh": "储存上限+12。获得【星象】时，有概率获得1次次要技能使用次数（<color=#6BDCDC>25%</color>/<color=#B56EEA>25%</color>/<color=#E4A747>55%</color>/<color=#CC000A>100%</color>）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6364,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3207_1",
+      "en": "+250% Base DMG.",
+      "zh": "基础伤害增加250%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6365,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3207_2",
+      "en": "+400% Base DMG. If there are empty slots, +45% DMG of [Falling Star]",
+      "zh": "基础伤害增加400%。如果有空槽位，则星落增加45%技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6366,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3207_3",
+      "en": "+600% Base DMG. If there are empty slots, +90% DMG of [Falling Star], with a chance to increase to +150%",
+      "zh": "基础伤害增加600%。如果有空槽位，则星落增加90%技能伤害，有概率增加150%技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6367,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3208_1",
+      "en": "Deal extra 100% DMG.",
+      "zh": "额外造成一次100%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6368,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3208_2",
+      "en": "Deal extra 200% DMG.",
+      "zh": "额外造成一次200%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6369,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3208_3",
+      "en": "Deal extra 125% DMG twice ([Legendary Astrohouse]: Continuously move to the nearest enemy).",
+      "zh": "额外造成两次125%的伤害（【传说阵图】：会向距离最近的敌人持续移动）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6370,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3209_1",
+      "en": "+20% DMG. If [Astrohouse] is the same as last time, +30% additional total DMG",
+      "zh": "伤害增加20%。【阵图】与上次相同时，额外提高30%最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6371,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3209_2",
+      "en": "+30% DMG. If [Astrohouse] is the same as last time, +60% additional total DMG",
+      "zh": "伤害增加30%。【阵图】与上次相同时，额外提高60%最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6372,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3209_3",
+      "en": "+40% DMG. If [Astrohouse] is the same as last time, +100% additional total DMG",
+      "zh": "伤害增加40%。【阵图】与上次相同时，额外提高100%最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6373,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3201",
+      "en": "Increase card holding capacity. Summon extra cards when using [Astroforecast].",
+      "zh": "卡牌持有上限增加。主动使用占星时，会额外召唤卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6374,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3203",
+      "en": "[Astroaspect] provide a shield recovery bonus.",
+      "zh": "获得【星象】时，可回复护盾值",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6375,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3204",
+      "en": "Increases Base Card DMG based on [Astroaspects] obtained.",
+      "zh": "卡牌的基础伤害会根据占星获得的【星象】增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6376,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3205",
+      "en": "Using [Astroaspects] has a chance to fill additional slots with [Fortune Calls].",
+      "zh": "占星有概率获得多次【星象】,每召唤一定数量的卡牌，可使用备用卡牌数量增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6377,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3206",
+      "en": "Increases the capacity of [Astroforecast]. There is a chance to obtain Secondary Skill Uses when obtaining [Astroaspects].",
+      "zh": "增加占星的储存上限。获得【星象】时有概率获得次要技能使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6378,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3207",
+      "en": "Increases the Base DMG of [Shooting Star].",
+      "zh": "增加星落的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6379,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3208",
+      "en": "Every hit of [Falling Star] deals extra damage to the enemy with the highest HP within the area.",
+      "zh": "星落每造成1次伤害，会对星落范围内生命值最高的敌人额外造成1次伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6380,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3209",
+      "en": "If the quality of [Astrohouse] for [Falling Star] is not lower than last time, increase DMG for every slot.",
+      "zh": "如果星落的【阵图】品质不低于上次，则每有1个槽位，伤害都会增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6382,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3211_1",
+      "en": "+1 capacity. Replace 1 [Astroaspects] and +45% skill DMG.",
+      "zh": "上限+1。替换1个。技能伤害增加45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6383,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3211_2",
+      "en": "+2 capacity. Replace 2 [Astroaspects] and +90% skill DMG.",
+      "zh": "上限+2。替换2个。技能伤害增加90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6384,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3211_3",
+      "en": "+3 capacity. Replace 3 [Astroaspects] and +150% skill DMG.",
+      "zh": "上限+3。替换3个。技能伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6385,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3217_1",
+      "en": "+10 Max Shield. When taking DMG, there is a chance to be immune to it (CD: 12s).",
+      "zh": "护盾上限+10。受到伤害时，有概率免疫本次伤害，冷却时间12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6386,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3217_2",
+      "en": "+20 Max Shield. When taking DMG, there is a chance to be immune to it (CD: 12s).",
+      "zh": "护盾上限+20。受到伤害时，有概率免疫本次伤害，冷却时间12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6387,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3217_3",
+      "en": "+30 Max Shield. When taking DMG, there is a chance to be immune to it (CD: 9s).",
+      "zh": "护盾上限+30。受到伤害时，有概率免疫本次伤害，冷却时间9秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6388,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3218_1",
+      "en": "Chance to summon 3 cards and obtain 1 [Astroaspect] of current [Astrohouse] quality (CD: 2s). Shoot 1 card when consuming 25% magazine capacity.",
+      "zh": "有概率召唤3张卡牌，并获得1次当前【阵图】品质的【星象】（冷却时间2秒）。射击弹药累计达到弹夹容量的25%后，发射1张持有的卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6389,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3218_2",
+      "en": "Chance to summon multiple cards (up to the number of summonable cards in [Astroforecast]), and obtain 2 [Astroaspects] of current [Astrohouse] quality (CD: 2s). Shoot 1 card when consuming 20% magazine capacity.",
+      "zh": "有概率召唤多张卡牌（数量等于占星可召唤卡牌的数量），并获得2次当前【阵图】品质的【星象】（冷却时间2秒）。射击弹药累计达到弹夹容量的20%后，发射1张持有的卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6390,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3218_3",
+      "en": "Chance to trigger [Astroforecast] once and obtain an extra [Astroaspect] upon hitting a target (CD: 1.2s). When consuming 10% of the magazine capacity as an accumulated quantity, shoot 1 holding card",
+      "zh": "有概率使用1次占星并额外获得1个星象（冷却时间1.2秒）。射击弹药累计达到弹夹容量的10%后，发射1张持有的卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6391,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3211",
+      "en": "Increase the capacity of slots. If [Falling Star] is an <color=#9496AD>[Impure Astrohouse]</color>, replace the lowest quality [Astroaspects] with <color=#CC000A>[Wild Astroaspects]</color>; If [Falling Star] is not <color=#9496AD>[Impure Astrohouse]</color>, increase skill DMG.",
+      "zh": "槽位上限增加。如果星落为<color=#9496AD>【斑驳阵图】</color>，则将一定数量品质最低的【星象】替换为<color=#CC000A>【幻变星象】</color>；如果星落不为<color=#9496AD>【斑驳阵图】</color>，则技能伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6392,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3212",
+      "en": "Reduces cooldown of [Falling Star] when clearing a specific [Astrohouse].",
+      "zh": "清空特定【阵图】时，会减少星落冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6393,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3213",
+      "en": "Weapon damage is increased for each slot and occult scroll you own.",
+      "zh": "每有1个槽位和秘卷，都会使武器伤害增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6394,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3215",
+      "en": "When clearing slots, obtain different weapon bonuses based on the number of slots and [Astroaspects].",
+      "zh": "槽位清空时，会根据槽位数量和【星象】获得不同武器加成效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6395,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3217",
+      "en": "Every [Astrocombo] slot increases maximum shield amount.",
+      "zh": "每有1个槽位，都会使护盾上限增加",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6396,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3218",
+      "en": "After a shot hits an enemy, there is a chance to summon cards and obtain [Astroaspects] (CD: 1s). When consumed ammo accumulates to a certain quantity, shoot 1 holding card and reset the accumulating process.",
+      "zh": "射击每有一发弹道命中敌人时有几率召唤卡牌并获得【星象】。射击消耗的弹药累计达到一定数量后，会发射1张持有的卡牌并清空累计数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6398,
+      "section": "NormalText",
+      "rawKey": "state_desc_32768_1",
+      "en": "CritX +(n*0.5)x.",
+      "zh": "暴击倍率+(n*0.5)x",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6400,
+      "section": "NormalText",
+      "rawKey": "state_desc_32766_1",
+      "en": "RoF +(n*5)%",
+      "zh": "射击速度+(n*5)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6402,
+      "section": "NormalText",
+      "rawKey": "state_desc_32861_1",
+      "en": "+(n*40)% DMG of [Hardwood Missile].",
+      "zh": "硬木飞弹伤害+(n*40)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6448,
+      "section": "NormalText",
+      "rawKey": "state_name_1827|seasonsuit_name_15072|suit_name_15072",
+      "en": "Restart Shot",
+      "zh": "弹无虚发",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6454,
+      "section": "NormalText",
+      "rawKey": "state_desc_1827_1",
+      "en": "Grant next shot by a pristol a crit hit.",
+      "zh": "使用手枪的下一发射击必定暴击",
+      "wrapFont": true
+    }
+  ]
+}

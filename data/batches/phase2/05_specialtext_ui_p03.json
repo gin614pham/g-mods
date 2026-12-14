@@ -1,0 +1,1768 @@
+{
+  "batchId": "05_specialtext_ui_p03",
+  "phase": "phase2",
+  "category": "05_specialtext_ui",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 14291,
+      "section": "SpecialText",
+      "rawKey": "specialtext_440",
+      "en": "Max Total DMG",
+      "zh": "最高总伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14292,
+      "section": "SpecialText",
+      "rawKey": "specialtext_441",
+      "en": "Skill",
+      "zh": "技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14293,
+      "section": "SpecialText",
+      "rawKey": "specialtext_442",
+      "en": "Nightmare",
+      "zh": "噩梦",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14294,
+      "section": "SpecialText",
+      "rawKey": "specialtext_443",
+      "en": "Daily Challenge",
+      "zh": "每日试炼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14295,
+      "section": "SpecialText",
+      "rawKey": "specialtext_444",
+      "en": "Missing resources! Please check the integrity of the client or reinstall the game.",
+      "zh": "检测到资源缺失！建议您检测客户端的完整性或重新安装客户端后进行游戏。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14296,
+      "section": "SpecialText",
+      "rawKey": "specialtext_445",
+      "en": "Extracting Files",
+      "zh": "解压数据中......",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14297,
+      "section": "SpecialText",
+      "rawKey": "specialtext_446",
+      "en": "Offline Mode",
+      "zh": "离线模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14298,
+      "section": "SpecialText",
+      "rawKey": "specialtext_447",
+      "en": "Exploration",
+      "zh": "寻踪探秘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14299,
+      "section": "SpecialText",
+      "rawKey": "specialtext_448",
+      "en": "Gain the ability to break glowing cracks and access the Vault.  Complete dangerous challenges to earn Occult Scrolls and more.",
+      "zh": "拥有击碎发光裂隙的能力，以进入藏宝室探寻遗留世间的宝藏---秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14300,
+      "section": "SpecialText",
+      "rawKey": "specialtext_449",
+      "en": "Spiritual Blessing",
+      "zh": "灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14301,
+      "section": "SpecialText",
+      "rawKey": "specialtext_450",
+      "en": "Spiritual Remnant will appear at the entrance of each act in the reincarnation mode. You can consume soul essence to obtain spiritual blessing.",
+      "zh": "灵佑使会在轮回难度的各个准备室中出现，你可以在此消耗精魄获得灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14302,
+      "section": "SpecialText",
+      "rawKey": "specialtext_451",
+      "en": "Unrefined soul essence will be retained, you can refine soul essences in [Talent] page",
+      "zh": "未被炼化的精魄将会保留，少侠可以随时从客栈的【天赋】入口对精魄进行炼化",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14303,
+      "section": "SpecialText",
+      "rawKey": "specialtext_452",
+      "en": "The detailed attributes of talents will be displayed in the pop-up window",
+      "zh": "天赋的详细属性，会显示在弹出的浮窗内",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14304,
+      "section": "SpecialText",
+      "rawKey": "specialtext_453",
+      "en": "Etch",
+      "zh": "蚀刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14305,
+      "section": "SpecialText",
+      "rawKey": "specialtext_454",
+      "en": "Add inscriptions for weapon",
+      "zh": "增加武器铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14306,
+      "section": "SpecialText",
+      "rawKey": "specialtext_455",
+      "en": "Phantom peddler will randomly appear in stages of reincarnation mode. You can consume soul essence to buy enhanced weapons and occult scrolls",
+      "zh": "奇货商会在轮回难度的关卡中随机出现，你可以在此消耗精魄购买强化的武器和秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14307,
+      "section": "SpecialText",
+      "rawKey": "specialtext_456",
+      "en": "Reroll",
+      "zh": "洗练",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14308,
+      "section": "SpecialText",
+      "rawKey": "specialtext_457",
+      "en": "Reroll all weapon inscriptions",
+      "zh": "刷新武器的所有铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14309,
+      "section": "SpecialText",
+      "rawKey": "specialtext_458",
+      "en": "These talents can be enhanced. Click for more info",
+      "zh": "这些是可强化的天赋，选中后可以查看详细信息",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14310,
+      "section": "SpecialText",
+      "rawKey": "specialtext_459",
+      "en": "Unlock",
+      "zh": "解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14311,
+      "section": "SpecialText",
+      "rawKey": "specialtext_460",
+      "en": "Technique",
+      "zh": "技巧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14312,
+      "section": "SpecialText",
+      "rawKey": "specialtext_461",
+      "en": "Reincarnation Mode Unlocked!",
+      "zh": "轮回难度开放！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14313,
+      "section": "SpecialText",
+      "rawKey": "specialtext_462",
+      "en": "Spiritual Remnant",
+      "zh": "灵佑使",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14314,
+      "section": "SpecialText",
+      "rawKey": "specialtext_463",
+      "en": "Phantom Peddler",
+      "zh": "奇货商",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14315,
+      "section": "SpecialText",
+      "rawKey": "specialtext_464",
+      "en": "Etch successful",
+      "zh": "蚀刻成功",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14316,
+      "section": "SpecialText",
+      "rawKey": "specialtext_465",
+      "en": "Crosshair Preview",
+      "zh": "准星预览",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14317,
+      "section": "SpecialText",
+      "rawKey": "specialtext_466",
+      "en": "Maxed out",
+      "zh": "已满级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14318,
+      "section": "SpecialText",
+      "rawKey": "specialtext_467",
+      "en": "Large",
+      "zh": "大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14319,
+      "section": "SpecialText",
+      "rawKey": "specialtext_468",
+      "en": "Medium",
+      "zh": "中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14320,
+      "section": "SpecialText",
+      "rawKey": "specialtext_469",
+      "en": "Small",
+      "zh": "小",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14321,
+      "section": "SpecialText",
+      "rawKey": "specialtext_470",
+      "en": "Obtain Scroll",
+      "zh": "获得秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14322,
+      "section": "SpecialText",
+      "rawKey": "specialtext_471",
+      "en": "Lei Luo",
+      "zh": "雷落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14323,
+      "section": "SpecialText",
+      "rawKey": "specialtext_472",
+      "en": "Tao",
+      "zh": "桃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14324,
+      "section": "SpecialText",
+      "rawKey": "specialtext_473",
+      "en": "Multiplayer Server Connection Failed",
+      "zh": "组队服务器连接失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14325,
+      "section": "SpecialText",
+      "rawKey": "specialtext_474",
+      "en": "Choose a weapon",
+      "zh": "选择一把武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14326,
+      "section": "SpecialText",
+      "rawKey": "specialtext_475",
+      "en": "Reconnect",
+      "zh": "重新连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14327,
+      "section": "SpecialText",
+      "rawKey": "specialtext_476",
+      "en": "The seal has exploded. Challenge failed.",
+      "zh": "封印已爆炸，挑战失败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14328,
+      "section": "SpecialText",
+      "rawKey": "specialtext_477",
+      "en": "Score:",
+      "zh": "积分：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14329,
+      "section": "SpecialText",
+      "rawKey": "specialtext_478",
+      "en": "Combo!",
+      "zh": "连击！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14330,
+      "section": "SpecialText",
+      "rawKey": "specialtext_479",
+      "en": "You are awake!",
+      "zh": "你醒了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14331,
+      "section": "SpecialText",
+      "rawKey": "specialtext_480",
+      "en": "Where is this place? Did you save me?",
+      "zh": "这是哪里…是你救了我？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14332,
+      "section": "SpecialText",
+      "rawKey": "specialtext_481",
+      "en": "Here is the Tavern. Why did you go there?",
+      "zh": "这里是客栈。你去那个地方做什么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14333,
+      "section": "SpecialText",
+      "rawKey": "specialtext_482",
+      "en": "Ahh... Thank you for saving me! I heard that there were monsters gathering, so I wanted to go there to investigate. I didn't expect...",
+      "zh": "唔…多谢相救！听闻那里妖物聚集，我想去探查一番。没想到…",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14334,
+      "section": "SpecialText",
+      "rawKey": "specialtext_483",
+      "en": "Are you looking for that too?",
+      "zh": "你也在找那个东西？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14335,
+      "section": "SpecialText",
+      "rawKey": "specialtext_484",
+      "en": "Yeah.",
+      "zh": "嗯",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14336,
+      "section": "SpecialText",
+      "rawKey": "specialtext_485",
+      "en": "The Longling Tomb was once a place to seal demonic aura, but now it is perilous because the demonic aura has gone rampant.",
+      "zh": "龙陵墓穴曾是妖气封印之地，如今妖气肆虐，已成极为凶险之地",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14337,
+      "section": "SpecialText",
+      "rawKey": "specialtext_486",
+      "en": "I am totally at odds with the demonic aura! After all the hours of effort to get the clues, I will never give up.",
+      "zh": "我与妖气势不两立，好不容易找到线索，我不会放弃的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14338,
+      "section": "SpecialText",
+      "rawKey": "specialtext_487",
+      "en": "If you insist on going, take this. It may help you.",
+      "zh": "既然你执意前去，我有一物相送，对你应当有些帮助",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14339,
+      "section": "SpecialText",
+      "rawKey": "specialtext_488",
+      "en": "Aren't I already dead?",
+      "zh": "我不是已经…",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14340,
+      "section": "SpecialText",
+      "rawKey": "specialtext_489",
+      "en": "The spiritual aura seems to favour you more, so it saved you from the edge of life and death.",
+      "zh": "灵气似乎更青睐你，把你从生死边缘救了回来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14341,
+      "section": "SpecialText",
+      "rawKey": "specialtext_490",
+      "en": "Do you still remember the <color=yellow>jade pendant</color> I gave you the other day?",
+      "zh": "还记得前些时候给你的<color=yellow>玉佩</color>么？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14342,
+      "section": "SpecialText",
+      "rawKey": "specialtext_491",
+      "en": "That jade pendant can connect with your meridian inside your body and help you refine <color=#FFCA00>Soul Essence</color>, and has the effect of protecting your soul.",
+      "zh": "那玉佩能勾连气脉，助你炼化<color=#FFCA00>精魄</color>，兼具凝神守魄的作用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14343,
+      "section": "SpecialText",
+      "rawKey": "specialtext_492",
+      "en": "Finally, it's done and dusted.",
+      "zh": "终于可以告一段落了",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14344,
+      "section": "SpecialText",
+      "rawKey": "specialtext_493",
+      "en": "After years of disaster plaguing this land caused by YORUHIME-MARU, it deserved to be taken down.",
+      "zh": "夜姬丸兴风作浪，为祸世间这么多年，总算罪有应得",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14345,
+      "section": "SpecialText",
+      "rawKey": "specialtext_494",
+      "en": "Is it finally over?",
+      "zh": "算是结束了吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14346,
+      "section": "SpecialText",
+      "rawKey": "specialtext_495",
+      "en": "Only when the demonic aura is completely extinguished can we stop the monsters corrupted by it.",
+      "zh": "只有妖气彻底消亡，那些被妖气侵蚀的怪物才不会死灰复燃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14347,
+      "section": "SpecialText",
+      "rawKey": "specialtext_496",
+      "en": "Wait... Do you think YORUHIME-MARU is not the real culprit?",
+      "zh": "所以…你觉得夜姬丸不是始作俑者？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14348,
+      "section": "SpecialText",
+      "rawKey": "specialtext_497",
+      "en": "The demonic aura is most likely congregating in the same area instead of dissipating. I am afraid that it will come back.",
+      "zh": "世间的妖气虽在消散，但更像是向同一个地方聚集，怕是还会卷土重来",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14349,
+      "section": "SpecialText",
+      "rawKey": "specialtext_498",
+      "en": "I have to investigate it further.",
+      "zh": "我再去探查一番",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14350,
+      "section": "SpecialText",
+      "rawKey": "specialtext_499",
+      "en": "I can't believe that my partner, who had fought alongside me in the past, is the absolute bane of this tragedy.",
+      "zh": "没想到昔日并肩作战的伙伴，竟是灾祸的源头",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14351,
+      "section": "SpecialText",
+      "rawKey": "specialtext_500",
+      "en": "He had only himself to blame for this disaster—no need to be so chagrined at yourself, Uncle Bao.",
+      "zh": "他这是咎由自取，宝叔不必太过自责",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14352,
+      "section": "SpecialText",
+      "rawKey": "specialtext_501",
+      "en": "This demonic aura is capable of invading the mind of any creature and corrupting their mentality, making them a beast of evil within. It shouldn't exist in the world.",
+      "zh": "这妖气侵人心神，腐人心智，本不应出现在这世间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14353,
+      "section": "SpecialText",
+      "rawKey": "specialtext_502",
+      "en": "Anyway, the world should be at peace now.",
+      "zh": "不管怎样， 现在应该天下太平了吧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14354,
+      "section": "SpecialText",
+      "rawKey": "specialtext_503",
+      "en": "I hope so.",
+      "zh": "但愿如此",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14355,
+      "section": "SpecialText",
+      "rawKey": "specialtext_504",
+      "en": "It's strange that despite the demonic aura causing such chaos, the Spirit Realm did nothing to oppose it.",
+      "zh": "凡间的妖气这么大动静，灵界却无动于衷，十分怪异",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14356,
+      "section": "SpecialText",
+      "rawKey": "specialtext_505",
+      "en": "The Spirit Realm may be facing a more sinister crisis...",
+      "zh": "也许灵界正在面临更大的危机…",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14357,
+      "section": "SpecialText",
+      "rawKey": "specialtext_506",
+      "en": "Concentrate all your fire on the Pole Monarch!",
+      "zh": "全力攻击极地妖王！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14358,
+      "section": "SpecialText",
+      "rawKey": "specialtext_507",
+      "en": "The Road to V1.0",
+      "zh": "更新回顾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14359,
+      "section": "SpecialText",
+      "rawKey": "specialtext_508",
+      "en": "It's recommended to restart Steam.",
+      "zh": "建议重新启动Steam客户端",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14360,
+      "section": "SpecialText",
+      "rawKey": "specialtext_509",
+      "en": "Corrupted Golden Goblet",
+      "zh": "长期被侵蚀的金爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14361,
+      "section": "SpecialText",
+      "rawKey": "specialtext_510",
+      "en": "A goblet corrupted by demonic aura, which only grants a minority of mysterious energy.",
+      "zh": "长期被妖气侵蚀的金爵，其中的力量已所剩无几",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14362,
+      "section": "SpecialText",
+      "rawKey": "specialtext_511",
+      "en": "Auto",
+      "zh": "全自动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14363,
+      "section": "SpecialText",
+      "rawKey": "specialtext_512",
+      "en": "Manual",
+      "zh": "手动",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14364,
+      "section": "SpecialText",
+      "rawKey": "specialtext_513",
+      "en": "Does not apply to dual-wield",
+      "zh": "无法双持",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14365,
+      "section": "SpecialText",
+      "rawKey": "specialtext_514",
+      "en": "Waiting for other players…",
+      "zh": "等待其他玩家...",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14366,
+      "section": "SpecialText",
+      "rawKey": "specialtext_515",
+      "en": "<cspace=0.2em> Demonic Aura Diffusion",
+      "zh": "<cspace=0.2em>妖气惊变",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14367,
+      "section": "SpecialText",
+      "rawKey": "specialtext_516",
+      "en": "<cspace=0.1em> Demonic Aura Diffusion <color=#D68B09>（Hard）",
+      "zh": "<cspace=0.1em>妖气惊变<color=#D68B09>（困难）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14368,
+      "section": "SpecialText",
+      "rawKey": "specialtext_517",
+      "en": "Details",
+      "zh": "已装配符石",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14369,
+      "section": "SpecialText",
+      "rawKey": "specialtext_518",
+      "en": "Multiple Difficulties",
+      "zh": "多难度匹配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14370,
+      "section": "SpecialText",
+      "rawKey": "specialtext_519",
+      "en": "Fake Death",
+      "zh": "起死回生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14371,
+      "section": "SpecialText",
+      "rawKey": "specialtext_520",
+      "en": "Defeat them!",
+      "zh": "击败他们！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14372,
+      "section": "SpecialText",
+      "rawKey": "specialtext_521",
+      "en": "Player ID:",
+      "zh": "玩家编号:",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14373,
+      "section": "SpecialText",
+      "rawKey": "specialtext_522",
+      "en": "Alternative Difficulty",
+      "zh": "备选难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14374,
+      "section": "SpecialText",
+      "rawKey": "specialtext_523",
+      "en": "-  Free Updates  -",
+      "zh": "-  免费更新  -",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14375,
+      "section": "SpecialText",
+      "rawKey": "specialtext_524",
+      "en": "-  Paid DLC  -",
+      "zh": "-  付费DLC  -",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14376,
+      "section": "SpecialText",
+      "rawKey": "specialtext_525",
+      "en": "Future Update Plan",
+      "zh": "未来更新计划",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14377,
+      "section": "SpecialText",
+      "rawKey": "specialtext_526",
+      "en": "+25% Projectiles for [Cudgel].",
+      "zh": "每次【猛击】的武器弹道数+25%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14378,
+      "section": "SpecialText",
+      "rawKey": "specialtext_527",
+      "en": "There is 40% chance that [Cudgel] causes a Crit Hit. +60% Total Crit DMG for [Cudgel].",
+      "zh": "【猛击】有40%的几率造成暴击，造成暴击时最终伤害提高60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14379,
+      "section": "SpecialText",
+      "rawKey": "specialtext_528",
+      "en": "+30% total DMG of [Soul Strike] and deal DMG to enemies within 6m",
+      "zh": "【猛击】对6米范围内的敌人造成伤害，且最终伤害提高30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14380,
+      "section": "SpecialText",
+      "rawKey": "specialtext_529",
+      "en": "+80% Lucky Shot Chance for the first [Cudgel] hit.",
+      "zh": "第一次【猛击】的幸运一击几率+80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14381,
+      "section": "SpecialText",
+      "rawKey": "specialtext_530",
+      "en": "Every [Cudgel] hit triggers an Essence Chain that only deals DMG, +100% DMG for triggered Essence Chain.",
+      "zh": "每次【猛击】触发一次只有伤害效果的镇妖，且该镇妖的伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14382,
+      "section": "SpecialText",
+      "rawKey": "specialtext_531",
+      "en": "+500 Base DMG.",
+      "zh": "基础伤害+500",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14383,
+      "section": "SpecialText",
+      "rawKey": "specialtext_532",
+      "en": "Please set under Reincarnation mode",
+      "zh": "仅在轮回难度开放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14384,
+      "section": "SpecialText",
+      "rawKey": "specialtext_533",
+      "en": "Please unlock under Reincarnation mode",
+      "zh": "请在轮回难度下解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14385,
+      "section": "SpecialText",
+      "rawKey": "specialtext_534",
+      "en": "Essential",
+      "zh": "必选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14386,
+      "section": "SpecialText",
+      "rawKey": "specialtext_535",
+      "en": "Optional",
+      "zh": "非必选",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14387,
+      "section": "SpecialText",
+      "rawKey": "specialtext_536",
+      "en": "[Visitors of Spirit Realm]",
+      "zh": "【灵界来客】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14388,
+      "section": "SpecialText",
+      "rawKey": "specialtext_537",
+      "en": "Customer Service",
+      "zh": "联系客服",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14389,
+      "section": "SpecialText",
+      "rawKey": "specialtext_538",
+      "en": "(Upload up to 8 images)",
+      "zh": "（最多可上传8张图片）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14390,
+      "section": "SpecialText",
+      "rawKey": "specialtext_539",
+      "en": "FAQ",
+      "zh": "常见问题",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14391,
+      "section": "SpecialText",
+      "rawKey": "specialtext_540",
+      "en": "Feedback History",
+      "zh": "反馈记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14392,
+      "section": "SpecialText",
+      "rawKey": "specialtext_541",
+      "en": "Reset array",
+      "zh": "清空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14393,
+      "section": "SpecialText",
+      "rawKey": "specialtext_542",
+      "en": "Waiting for reply",
+      "zh": "暂无回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14394,
+      "section": "SpecialText",
+      "rawKey": "specialtext_543",
+      "en": "Replied",
+      "zh": "客服回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14395,
+      "section": "SpecialText",
+      "rawKey": "specialtext_544",
+      "en": "Problem Solved",
+      "zh": "已解决",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14396,
+      "section": "SpecialText",
+      "rawKey": "specialtext_545",
+      "en": "Problem Unsolved",
+      "zh": "未解决",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14397,
+      "section": "SpecialText",
+      "rawKey": "specialtext_546",
+      "en": "Please kindly describe the issue you have encountered.(Enter up to 500 characters)",
+      "zh": "请客观描述你遇到的问题，文明反馈（最多可输入250字）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14398,
+      "section": "SpecialText",
+      "rawKey": "specialtext_547",
+      "en": "Submitting……",
+      "zh": "提交中……",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14399,
+      "section": "SpecialText",
+      "rawKey": "specialtext_548",
+      "en": "Empty",
+      "zh": "空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14400,
+      "section": "SpecialText",
+      "rawKey": "specialtext_549",
+      "en": "RESET",
+      "zh": "重置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14401,
+      "section": "SpecialText",
+      "rawKey": "specialtext_550",
+      "en": "Bizarre Dream",
+      "zh": "<color=#FFFFFF>怪奇梦境</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14402,
+      "section": "SpecialText",
+      "rawKey": "specialtext_551",
+      "en": "Mysterious Jokul",
+      "zh": "诡谲雪山",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14403,
+      "section": "SpecialText",
+      "rawKey": "specialtext_552",
+      "en": "Spiritual Link",
+      "zh": "灵气连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14404,
+      "section": "SpecialText",
+      "rawKey": "specialtext_553",
+      "en": "[Visitors of Spirit Realm] Exclusive Weapon",
+      "zh": "【灵界来客】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14405,
+      "section": "SpecialText",
+      "rawKey": "specialtext_554",
+      "en": "Choose Mode",
+      "zh": "选择模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14406,
+      "section": "SpecialText",
+      "rawKey": "specialtext_555",
+      "en": "Failed to identify the controller type. Please select the display mode for your controller.",
+      "zh": "因无法识别手柄类型，请选择当前手柄的显示模式",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14407,
+      "section": "SpecialText",
+      "rawKey": "specialtext_556",
+      "en": "Spiritual Blessing Exchange",
+      "zh": "灵佑替换",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14408,
+      "section": "SpecialText",
+      "rawKey": "specialtext_557",
+      "en": "Affected by the Mysterious Jokul, you can replace a Spiritual Blessing here by using Soul Essence. Don't miss the opportunity, think carefully.",
+      "zh": "受诡谲雪山的影响，你可以在此花费精魄替换一个新的灵佑。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14409,
+      "section": "SpecialText",
+      "rawKey": "specialtext_558",
+      "en": "Special Bonus",
+      "zh": "特殊加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14410,
+      "section": "SpecialText",
+      "rawKey": "specialtext_559",
+      "en": "Select a new Spritual Blessing.",
+      "zh": "选择一个新灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14411,
+      "section": "SpecialText",
+      "rawKey": "specialtext_560",
+      "en": "Replace an existing Spiritual Blessing.",
+      "zh": "替换一个已有灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14412,
+      "section": "SpecialText",
+      "rawKey": "specialtext_561",
+      "en": "Calibrate Hotkey Mapping",
+      "zh": "映射校准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14413,
+      "section": "SpecialText",
+      "rawKey": "specialtext_562",
+      "en": "Calibrate All Mappings",
+      "zh": "全部校准",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14414,
+      "section": "SpecialText",
+      "rawKey": "specialtext_563",
+      "en": "Controller Type",
+      "zh": "手柄类型",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14415,
+      "section": "SpecialText",
+      "rawKey": "specialtext_564",
+      "en": "Verify Controller Mapping",
+      "zh": "映射验证",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14416,
+      "section": "SpecialText",
+      "rawKey": "specialtext_565",
+      "en": "Please hold the button to verify.",
+      "zh": "请按住按钮进行验证",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14417,
+      "section": "SpecialText",
+      "rawKey": "specialtext_566",
+      "en": "No feedback record.",
+      "zh": "暂时无反馈记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14418,
+      "section": "SpecialText",
+      "rawKey": "specialtext_567",
+      "en": "Complete nightmare difficulty to unlock",
+      "zh": "通关噩梦难度解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14419,
+      "section": "SpecialText",
+      "rawKey": "specialtext_568",
+      "en": "Back",
+      "zh": "返回",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14420,
+      "section": "SpecialText",
+      "rawKey": "specialtext_569",
+      "en": "Qian Sui",
+      "zh": "千岁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14421,
+      "section": "SpecialText",
+      "rawKey": "specialtext_570",
+      "en": "New",
+      "zh": "新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14422,
+      "section": "SpecialText",
+      "rawKey": "specialtext_571",
+      "en": "Read All",
+      "zh": "一键已读",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14423,
+      "section": "SpecialText",
+      "rawKey": "specialtext_572",
+      "en": "Reforge Unavailable:",
+      "zh": "无法重铸：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14424,
+      "section": "SpecialText",
+      "rawKey": "specialtext_573",
+      "en": "In battle",
+      "zh": "战斗中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14425,
+      "section": "SpecialText",
+      "rawKey": "specialtext_574",
+      "en": "Loading failed. Please try it again.",
+      "zh": "获取失败，请重新打开界面",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14426,
+      "section": "SpecialText",
+      "rawKey": "specialtext_575",
+      "en": "Report",
+      "zh": "举报",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14427,
+      "section": "SpecialText",
+      "rawKey": "specialtext_576",
+      "en": "A shimmering Goblet, emitting Spiritual Aura. Pick up to acquire a powerful bonus.",
+      "zh": "灵气充盈，华光溢彩。拾取后可获得强力效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14428,
+      "section": "SpecialText",
+      "rawKey": "specialtext_577",
+      "en": "Select a Reward",
+      "zh": "选择奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14429,
+      "section": "SpecialText",
+      "rawKey": "specialtext_578",
+      "en": "Cannot be Unlocked",
+      "zh": "无法解锁",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14430,
+      "section": "SpecialText",
+      "rawKey": "specialtext_579",
+      "en": "In [Spiritual Assault], some Hero builds and Occult Scrolls are changed. Weapons, Occult Scrolls, Achievements and Level Frame cannot be unlocked in this mode.",
+      "zh": "【灵界狂潮】模式下的部分英雄成长，秘卷效果做了相应调整，且无法解锁武器、秘卷、成就和头像框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14431,
+      "section": "SpecialText",
+      "rawKey": "specialtext_580",
+      "en": "Effect Adjustment",
+      "zh": "效果调整",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14432,
+      "section": "SpecialText",
+      "rawKey": "specialtext_581",
+      "en": "Removed Occult Scrolls",
+      "zh": "秘卷移除",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14433,
+      "section": "SpecialText",
+      "rawKey": "specialtext_582",
+      "en": "Weapons, Occult Scrolls and Achievements cannot be unlocked in Daily Challenge.",
+      "zh": "每日试炼中无法解锁武器、秘卷和成就。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14434,
+      "section": "SpecialText",
+      "rawKey": "specialtext_583",
+      "en": "Spiritual Assault",
+      "zh": "<color=#FFFFFF>灵界狂潮</color>",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14435,
+      "section": "SpecialText",
+      "rawKey": "specialtext_584",
+      "en": "Spirit Concentrator",
+      "zh": "聚灵阵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14436,
+      "section": "SpecialText",
+      "rawKey": "specialtext_585",
+      "en": "Spiritual Jade",
+      "zh": "灵玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14437,
+      "section": "SpecialText",
+      "rawKey": "specialtext_586",
+      "en": "General Talents are unavailable in this mode. You can add Spiritual Jade to the Spirit Concentrator to get special bonuses.",
+      "zh": "通用天赋不可用，可以在聚灵阵中添加灵玉，获得特殊增益",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14438,
+      "section": "SpecialText",
+      "rawKey": "specialtext_587",
+      "en": "Spiritual Ascension",
+      "zh": "灵界赐福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14439,
+      "section": "SpecialText",
+      "rawKey": "specialtext_588",
+      "en": "Select Spiritual Ascension",
+      "zh": "选择灵界赐福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14440,
+      "section": "SpecialText",
+      "rawKey": "specialtext_589",
+      "en": "Spiritual Goblet",
+      "zh": "灵爵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14441,
+      "section": "SpecialText",
+      "rawKey": "specialtext_590",
+      "en": "Select a Reward:",
+      "zh": "待领取：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14442,
+      "section": "SpecialText",
+      "rawKey": "specialtext_591",
+      "en": "Press C to select a reward",
+      "zh": "长按c查看升级奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14443,
+      "section": "SpecialText",
+      "rawKey": "specialtext_592",
+      "en": "Drag to select a reward",
+      "zh": "移动光标，选择你的奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14444,
+      "section": "SpecialText",
+      "rawKey": "specialtext_593",
+      "en": "Assault starts when you leave the safe area. Get ready.",
+      "zh": "敌人会在你离开安全区后发动进攻！请做好准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14445,
+      "section": "SpecialText",
+      "rawKey": "specialtext_594",
+      "en": "*If the FPS is low in this mode, you could lower [Image Quality] or disable [Teammate VFX] for better performance.",
+      "zh": "*该模式性能消耗较高，如遇到帧数过低情况，可适当降低【画质等级】或关闭【队友特效】，以保证画面表现流畅。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14446,
+      "section": "SpecialText",
+      "rawKey": "specialtext_595",
+      "en": "New Boss",
+      "zh": "新首领",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14447,
+      "section": "SpecialText",
+      "rawKey": "specialtext_596",
+      "en": "Unstuck",
+      "zh": "卡住脱离",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14448,
+      "section": "SpecialText",
+      "rawKey": "specialtext_597",
+      "en": "Hide Overview",
+      "zh": "关闭总览",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14449,
+      "section": "SpecialText",
+      "rawKey": "specialtext_598",
+      "en": "Highest DMG Dealt:",
+      "zh": "最高伤害：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14450,
+      "section": "SpecialText",
+      "rawKey": "specialtext_599",
+      "en": "General Talents are unavailable in this mode. You can add Spiritual Jade to the <b><color=#DBC480>Spirit Concentrator</color></b> to get special bonuses.",
+      "zh": "通用天赋已封印，可在<b><color=#DBC480>聚灵阵</color></b>中装配灵玉，获得特殊能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14451,
+      "section": "SpecialText",
+      "rawKey": "specialtext_600",
+      "en": "In [Spiritual Assault], some Hero builds and Occult Scrolls are changed. Weapons, Occult Scrolls, Achievements and Level Frame cannot be unlocked in this mode. General Talents are unavailable in this mode. You can add Spiritual Jade to the <b><color=#DBC480>Spirit Concentrator</color></b> to get special bonuses.",
+      "zh": "【灵界狂潮】模式下的部分英雄成长，秘卷效果做了相应调整，且无法解锁武器、秘卷、成就和头像框。通用天赋已封印，可在<b><color=#DBC480>聚灵阵</color></b>中装配灵玉，获得特殊能力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14452,
+      "section": "SpecialText",
+      "rawKey": "specialtext_601",
+      "en": "Mode Tips",
+      "zh": "模式说明",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14453,
+      "section": "SpecialText",
+      "rawKey": "specialtext_602",
+      "en": "Equipped",
+      "zh": "已装配",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14454,
+      "section": "SpecialText",
+      "rawKey": "specialtext_603",
+      "en": "Exclusive",
+      "zh": "专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14455,
+      "section": "SpecialText",
+      "rawKey": "specialtext_604",
+      "en": "General",
+      "zh": "通用",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14456,
+      "section": "SpecialText",
+      "rawKey": "specialtext_605",
+      "en": "Your teammates haven't reach level 60. Spiritual Assault is unavailable.",
+      "zh": "队友等级不足60级，无法开始挑战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14457,
+      "section": "SpecialText",
+      "rawKey": "specialtext_606",
+      "en": "Pay attention to avoid!",
+      "zh": "快躲起来！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14458,
+      "section": "SpecialText",
+      "rawKey": "specialtext_607",
+      "en": "Immune to All DMG and negative effects, and deals no DMG to enemies in the current state.",
+      "zh": "当前状态下免疫伤害和控制，且无法造成伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14459,
+      "section": "SpecialText",
+      "rawKey": "specialtext_608",
+      "en": "Incoming assault. Get ready.",
+      "zh": "敌人即将来袭，请做好准备",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14460,
+      "section": "SpecialText",
+      "rawKey": "specialtext_609",
+      "en": "Report Player",
+      "zh": "举报对象",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14461,
+      "section": "SpecialText",
+      "rawKey": "specialtext_610",
+      "en": "Violation",
+      "zh": "违规行为",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14462,
+      "section": "SpecialText",
+      "rawKey": "specialtext_611",
+      "en": "Please select the player you want to report.",
+      "zh": "请选择举报对象",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14463,
+      "section": "SpecialText",
+      "rawKey": "specialtext_612",
+      "en": "Violation Report",
+      "zh": "违规举报",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14464,
+      "section": "SpecialText",
+      "rawKey": "specialtext_613",
+      "en": "Only available in single play. Enemies will be fiercer. You can choose 1 extra general Spiritual Blessing before a run for free.",
+      "zh": "仅限单人冒险，敌人的攻势将变得更加汹涌。由于旅途艰险，英雄可携带一个通用灵佑进入战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14465,
+      "section": "SpecialText",
+      "rawKey": "specialtext_614",
+      "en": "Extra Spiritual Blessing",
+      "zh": "初始灵佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14466,
+      "section": "SpecialText",
+      "rawKey": "specialtext_615",
+      "en": "Chat Log:",
+      "zh": "聊天内容：",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14467,
+      "section": "SpecialText",
+      "rawKey": "specialtext_616",
+      "en": "Exclusive Inscription",
+      "zh": "专属铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14468,
+      "section": "SpecialText",
+      "rawKey": "specialtext_617",
+      "en": "Your ID is blocked for inappropriate content. Please change the ID at the relevant pages.",
+      "zh": "当前昵称已被屏蔽处理，请在平台相关界面进行昵称修改",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14469,
+      "section": "SpecialText",
+      "rawKey": "specialtext_618",
+      "en": "Plan 1",
+      "zh": "方案 1",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14470,
+      "section": "SpecialText",
+      "rawKey": "specialtext_619",
+      "en": "Plan 2",
+      "zh": "方案 2",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14471,
+      "section": "SpecialText",
+      "rawKey": "specialtext_620",
+      "en": "Plan 3",
+      "zh": "方案 3",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14472,
+      "section": "SpecialText",
+      "rawKey": "specialtext_621",
+      "en": "Lone Wolf",
+      "zh": "百里单骑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14473,
+      "section": "SpecialText",
+      "rawKey": "specialtext_622",
+      "en": "Official Site",
+      "zh": "官方网站",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14474,
+      "section": "SpecialText",
+      "rawKey": "specialtext_623",
+      "en": "Join Us",
+      "zh": "加入我们",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 14475,
+      "section": "SpecialText",
+      "rawKey": "specialtext_624",
+      "en": "Challenge Start",
+      "zh": "挑战开始",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14476,
+      "section": "SpecialText",
+      "rawKey": "specialtext_625",
+      "en": "Spiritual Seal",
+      "zh": "灵印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14477,
+      "section": "SpecialText",
+      "rawKey": "specialtext_626",
+      "en": "Use Spiritual Seal",
+      "zh": "使用灵印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14478,
+      "section": "SpecialText",
+      "rawKey": "specialtext_627",
+      "en": "Challenge Finished!",
+      "zh": "<cspace=0.2em>挑战结束",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14479,
+      "section": "SpecialText",
+      "rawKey": "specialtext_628",
+      "en": "Defeated",
+      "zh": "已击败",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14480,
+      "section": "SpecialText",
+      "rawKey": "specialtext_629",
+      "en": "New Plan",
+      "zh": "新方案",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14481,
+      "section": "SpecialText",
+      "rawKey": "specialtext_630",
+      "en": "Update Roadmap 2025",
+      "zh": "2025更新计划",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14482,
+      "section": "SpecialText",
+      "rawKey": "specialtext_631",
+      "en": "Quarter 1",
+      "zh": "第一季度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14483,
+      "section": "SpecialText",
+      "rawKey": "specialtext_632",
+      "en": "Quarter 2",
+      "zh": "第二季度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14484,
+      "section": "SpecialText",
+      "rawKey": "specialtext_633",
+      "en": "Quarter 3 & 4",
+      "zh": "第三、四季度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14485,
+      "section": "SpecialText",
+      "rawKey": "specialtext_634",
+      "en": "New Map",
+      "zh": "新地图",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14486,
+      "section": "SpecialText",
+      "rawKey": "specialtext_635",
+      "en": "New Spiritual Seals & Challenge Events",
+      "zh": "新灵印、挑战事件",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14487,
+      "section": "SpecialText",
+      "rawKey": "specialtext_636",
+      "en": "New Heroes & Weapons (Paid DLC)",
+      "zh": "新英雄、新武器（付费DLC）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14488,
+      "section": "SpecialText",
+      "rawKey": "specialtext_637",
+      "en": "Free Update",
+      "zh": "免费更新",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14489,
+      "section": "SpecialText",
+      "rawKey": "specialtext_638",
+      "en": "Spiritual Assault - New Map",
+      "zh": "灵界狂潮-新地图",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14490,
+      "section": "SpecialText",
+      "rawKey": "specialtext_639",
+      "en": "Bizarre Dream - New Modifier",
+      "zh": "怪奇梦境-新玩法选项",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14491,
+      "section": "SpecialText",
+      "rawKey": "specialtext_640",
+      "en": "More Contents",
+      "zh": "更多内容",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14492,
+      "section": "SpecialText",
+      "rawKey": "specialtext_641",
+      "en": "Stay Tuned!",
+      "zh": "敬请期待",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14493,
+      "section": "SpecialText",
+      "rawKey": "specialtext_642",
+      "en": "New Modifier",
+      "zh": "新玩法选项",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14494,
+      "section": "SpecialText",
+      "rawKey": "specialtext_643",
+      "en": "Report System",
+      "zh": "举报系统",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14495,
+      "section": "SpecialText",
+      "rawKey": "specialtext_644",
+      "en": "Offensive ID",
+      "zh": "昵称违规",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14496,
+      "section": "SpecialText",
+      "rawKey": "specialtext_645",
+      "en": "Offensive Language",
+      "zh": "聊天内容违规",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14497,
+      "section": "SpecialText",
+      "rawKey": "specialtext_646",
+      "en": "It seems that your ID is contaminated for some reasons. Better change another one.",
+      "zh": "当前昵称被墨迹污染，无法正常显示，请及时更换。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14498,
+      "section": "SpecialText",
+      "rawKey": "specialtext_647",
+      "en": "Alternative Battlefield",
+      "zh": "备选战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14499,
+      "section": "SpecialText",
+      "rawKey": "specialtext_648",
+      "en": "Interdependent Fortunes",
+      "zh": "祸福相依",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14500,
+      "section": "SpecialText",
+      "rawKey": "specialtext_649",
+      "en": "Enemy Effect",
+      "zh": "怪物效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14501,
+      "section": "SpecialText",
+      "rawKey": "specialtext_650",
+      "en": "Occult Scroll Selected",
+      "zh": "已选中秘卷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14502,
+      "section": "SpecialText",
+      "rawKey": "specialtext_651",
+      "en": "Desert frontier",
+      "zh": "大漠边陲",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14503,
+      "section": "SpecialText",
+      "rawKey": "specialtext_652",
+      "en": "Priority activattion",
+      "zh": "优先激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14504,
+      "section": "SpecialText",
+      "rawKey": "specialtext_653",
+      "en": "Priority activated",
+      "zh": "已优先激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14505,
+      "section": "SpecialText",
+      "rawKey": "specialtext_654",
+      "en": "(Monster)",
+      "zh": "（怪物）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14506,
+      "section": "SpecialText",
+      "rawKey": "specialtext_655",
+      "en": "Fiercer enemy attack",
+      "zh": "敌人的攻势将更加汹涌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14507,
+      "section": "SpecialText",
+      "rawKey": "specialtext_656",
+      "en": "Only available in <color=yellow> single </color> play.",
+      "zh": "仅限<color=yellow>单人</color>冒险",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14508,
+      "section": "SpecialText",
+      "rawKey": "specialtext_657",
+      "en": "<color=yellow> More enemies </color>.",
+      "zh": "<color=yellow>敌人数量</color>增多",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14509,
+      "section": "SpecialText",
+      "rawKey": "specialtext_658",
+      "en": "You can choose 1 extra <color=yellow> general Spiritual Blessing </color> before a run for free.",
+      "zh": "允许携带一个<color=yellow>通用灵佑</color>进入战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 14510,
+      "section": "SpecialText",
+      "rawKey": "specialtext_659",
+      "en": "Interdependent Fortunes:",
+      "zh": "祸福相依：",
+      "wrapFont": true
+    }
+  ]
+}

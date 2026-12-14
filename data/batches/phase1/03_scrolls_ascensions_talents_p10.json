@@ -1,0 +1,1768 @@
+{
+  "batchId": "03_scrolls_ascensions_talents_p10",
+  "phase": "phase1",
+  "category": "03_scrolls_ascensions_talents",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 4564,
+      "section": "NormalText",
+      "rawKey": "talent_name_3016|state_name_32619|suit_item_15065_3|frame_name_1013|state_name_32622|seasonsuit_item_15065_3|talent_name_5420",
+      "en": "Shifting Stars",
+      "zh": "斗转星移",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4565,
+      "section": "NormalText",
+      "rawKey": "talent_name_3017|suit_item_15042_1|state_name_32617|state_name_32618|talent_name_5421|state_name_32629|state_name_32630|seasonsuit_item_15042_1",
+      "en": "Aura Protection",
+      "zh": "真气护体",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4566,
+      "section": "NormalText",
+      "rawKey": "talent_name_3018|suit_item_15065_4|seasonsuit_item_15065_4",
+      "en": "Total Eradication",
+      "zh": "荡尽八方",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4567,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3001_1",
+      "en": "+1m range, +2 [Cudgel] hits for Soul Strike.",
+      "zh": "破魂范围+1米，【猛击】次数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4568,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3001_2",
+      "en": "+2m range, +4 [Cudgel] hits for Soul Strike.",
+      "zh": "破魂范围+2米，【猛击】次数+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4569,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3001_3",
+      "en": "+3m range, +6 [Cudgel] hits for Soul Strike. After Soul Strike is over, every remaining [Cudgel] hit reduces the cooldown by 5%.",
+      "zh": "破魂范围+3米，【猛击】次数+6。破魂结束后，每剩余1次【猛击】，返还5%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4570,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3001_1",
+      "en": "+1m range, +2 [Cudgel] hits.",
+      "zh": "范围+1米，次数+2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4571,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3001_2",
+      "en": "+2m range, +4 [Cudgel] hits.",
+      "zh": "范围+2米，次数+4",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4572,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3001_3",
+      "en": "+3m range, +6 [Cudgel] hits. After Soul Strike is over, every remaining [Cudgel] hit reduces the cooldown by 5%.",
+      "zh": "范围+3米，次数+6。破魂结束后，每剩余1次【猛击】，返还5%的冷却时间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4573,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3002_1",
+      "en": "+70% Soul Strike DMG.",
+      "zh": "【猛击】的伤害增加70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4574,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3002_2",
+      "en": "+140% Soul Strike DMG.",
+      "zh": "【猛击】的伤害增加140%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4575,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3002_3",
+      "en": "+280% Soul Strike DMG.",
+      "zh": "【猛击】的伤害增加280%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4576,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3003_1",
+      "en": "Enemies can be struck by [Cudgel] up to 2 times in a single Soul Strike.",
+      "zh": "单次破魂内，一个敌人最多被【猛击】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4577,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3003_2",
+      "en": "Enemies can be struck by [Cudgel] up to 3 times in a single Soul Strike.",
+      "zh": "单次破魂内，一个敌人最多被【猛击】3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4578,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3003_3",
+      "en": "Enemies can be struck by [Cudgel] up to 4 times in a single Soul Strike.",
+      "zh": "单次破魂内，一个敌人最多被【猛击】4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4579,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3004_1",
+      "en": "15% Crit Hit chance for [Cudgel].",
+      "zh": "【猛击】有15%的几率造成暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4580,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3004_2",
+      "en": "25% Crit Hit chance for [Cudgel].",
+      "zh": "【猛击】有25%的几率造成暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4581,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3004_3",
+      "en": "35% Crit Hit chance for [Cudgel]. Every level of the held weapon increases Crit Hit chance by 1%.",
+      "zh": "【猛击】有35%的几率造成暴击。主武器等级每有1级，暴击几率额外+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4582,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3005_1",
+      "en": "-2s Soul Strike cooldown.",
+      "zh": "破魂的冷却时间减少2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4583,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3005_2",
+      "en": "-4s Soul Strike cooldown.",
+      "zh": "破魂的冷却时间减少4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4584,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3005_3",
+      "en": "-6s Cooldown for Soul Strike. +1 Capacity of Soul Strike.",
+      "zh": "破魂的冷却时间减少6秒。破魂的使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4585,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3006_1|talent_briefdesc_3006_1|talent_intro_3006",
+      "en": "When performing Soul Strike, the first [Cudgel] hit will deal 200% DMG. If the enemy is defeated by this [Cudgel] hit, the next [Cudgel] will also deal 200% DMG.",
+      "zh": "破魂命中敌人时，第一次【猛击】会造成2倍伤害。如果2倍伤害的【猛击】击败敌人，则下一次【猛击】也会造成2倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4586,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3007_1",
+      "en": "+150% Base DMG of Essence Chain.",
+      "zh": "镇妖的基础伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4587,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3007_2",
+      "en": "+300% Base DMG of Essence Chain.",
+      "zh": "镇妖的基础伤害增加300%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4588,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3007_3",
+      "en": "+450% Base DMG of Essence Chain. 25% chance to increase Total DMG by 100%.",
+      "zh": "镇妖的基础伤害增加450%。有25%的几率使最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4589,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3008_1",
+      "en": "+3 Essence Chain capacity. Recover a use with 5 Essence Chain hits or 30 weapon hits.",
+      "zh": "镇妖的储存上限+3。镇妖造成5次伤害或武器造成30次伤害时，回复1次镇妖的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4590,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3008_2",
+      "en": "+6 Essence Chain capacity. Recover a use with 4 Essence Chain hits or 25 weapon hits.",
+      "zh": "镇妖的储存上限+6。镇妖造成4次伤害或武器造成25次伤害时，回复1次镇妖的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4591,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3008_3",
+      "en": "+10 Essence Chain capacity. Recover a use with 3 Essence Chain hits or 20 weapon hits.",
+      "zh": "镇妖的储存上限+10。镇妖造成3次伤害或武器造成20次伤害时，回复1次镇妖的使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4592,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3009_1",
+      "en": "-30% DMG from enemies affected by Essence Chain for 8s. For every enemy affected, +8% Total Skill DMG and +3 Max Shield up to 10 stacks for 8s.",
+      "zh": "镇妖会使作用目标所造成的伤害减少30%，持续8秒。镇妖每作用于1个敌人，技能伤害增加8%，护盾上限+3，持续8秒，最高10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4593,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3009_2",
+      "en": "-45% DMG from enemies affected by Essence Chain for 8s. For every enemy affected, +12% Total Skill DMG and +4 Max Shield up to 10 stacks for 8s.",
+      "zh": "镇妖会使作用目标所造成的伤害减少45%，持续8秒。镇妖每作用于1个敌人，技能伤害增加12%，护盾上限+4，持续8秒，最高10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4594,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3009_3",
+      "en": "-60% DMG from enemies affected by Essence Chain for 12s. For every enemy affected, +16% Total Skill DMG and +5 Max Shield up to 15 stacks for 12s.",
+      "zh": "镇妖会使作用目标所造成的伤害减少60%，持续12秒。镇妖每作用于1个敌人，技能伤害增加16%，护盾上限+5，持续12秒，最高15层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4595,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3010_1|talent_briefdesc_3010_1|talent_intro_3010",
+      "en": "When Essence Chain deals DMG to the same enemy, +30% DMG for each repeat.",
+      "zh": "镇妖对同一个敌人造成伤害时，伤害每次递增30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4596,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3011_1",
+      "en": "+1 max Essence Chain targets. If the number of enemies hit by Essence Chain is lower than the maximum, +30% DMG for every target below the maximum.",
+      "zh": "镇妖的目标上限+1。若镇妖的实际目标数量低于上限，则每少1个，伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4597,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3011_2",
+      "en": "+2 max Essence Chain targets. If the number of enemies hit by Essence Chain is lower than the maximum, +45% DMG for every target below the maximum.",
+      "zh": "镇妖的目标上限+2。若镇妖的实际目标数量低于上限，则每少1个，伤害增加45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4598,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3011_3",
+      "en": "+3 max Essence Chain targets. If the number of enemies hit by Essence Chain is lower than the maximum, +60% DMG for every target below the maximum.",
+      "zh": "镇妖的目标上限+3。若镇妖的实际目标数量低于上限，则每少1个，伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4599,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3012_1",
+      "en": "Every 5 hits of Essence Chain will trigger a Soul Strike with 1 [Cudgel] hit.",
+      "zh": "镇妖每造成5次伤害，触发1次【猛击】次数为1的破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4600,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3012_2",
+      "en": "Every 5 hits of Essence Chain will trigger a Soul Strike with 2 [Cudgel] hits.",
+      "zh": "镇妖每造成5次伤害，触发1次【猛击】次数为2的破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4601,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3012_3",
+      "en": "Every 3 hits of Essence Chain will trigger a Soul Strike with 3 [Cudgel] hits.",
+      "zh": "镇妖每造成3次伤害，触发1次【猛击】次数为3的破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4602,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3013_1|talent_briefdesc_3013_1|talent_intro_3013",
+      "en": "+1 additional Weapon Level per 2 [Qi] stacks",
+      "zh": "每2层【真气】使武器额外提升1级",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4603,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3014_1",
+      "en": "Weapon obtains 1 extra Normal Inscription, active only with [Qi] stacks",
+      "zh": "武器额外增加1条普通铭刻，该铭刻仅拥有【真气】时生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4604,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3014_2",
+      "en": "Weapon obtains 1 extra Rare Inscription, active only with [Qi] stacks",
+      "zh": "武器额外增加1条稀有铭刻，该铭刻仅拥有【真气】时生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4605,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3014_3",
+      "en": "Weapon obtains 1 extra Legendary Inscription, active only with [Qi] stacks",
+      "zh": "武器额外增加1条传说铭刻，该铭刻仅拥有【真气】时生效",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4606,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3017_1",
+      "en": "After participating in defeating an enemy, +6 Max Shield, +3% DMG Resistance (up to 5 stacks). Lose 2 stacks when Shield breaks.",
+      "zh": "参与击败敌人后，护盾上限+6，伤害抗性+3%。最高5层，护盾破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4607,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3017_2",
+      "en": "After participating in defeating an enemy, +8 Max Shield, +6% DMG Resistance (up to 5 stacks). Lose 2 stacks when Shield breaks.",
+      "zh": "参与击败敌人后，护盾上限+8，伤害抗性+6%。最高5层，护盾破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4608,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3017_3",
+      "en": "After participating in defeating an enemy, +10 Max Shield, +9% DMG Resistance (up to 5 stacks). Lose 1 stack when Shield breaks.",
+      "zh": "参与击败敌人后，护盾上限+10，伤害抗性+9%。最高5层，护盾破碎后层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4609,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3018_1",
+      "en": "The lower the enemy's Total HP, the higher DMG you deal. Up to 80% DMG.",
+      "zh": "敌人的生命总值（生命值+护盾/护甲值）越低，对其造成的伤害越高，最高增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4610,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3018_2",
+      "en": "The lower the enemy's Total HP, the higher DMG you deal. Up to 160% DMG.",
+      "zh": "敌人的生命总值（生命值+护盾/护甲值）越低，对其造成的伤害越高，最高增加160%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4611,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3018_3",
+      "en": "The lower the enemy's Total HP, the higher DMG you deal. Up to 240% DMG, minimum of +120% DMG.",
+      "zh": "敌人的生命总值（生命值+护盾/护甲值）越低，对其造成的伤害越高，最低增加120%，最高增加240%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4612,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3002_1",
+      "en": "+70% DMG.",
+      "zh": "伤害增加70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4613,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3002_2",
+      "en": "+140% DMG.",
+      "zh": "伤害增加140%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4614,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3002_3",
+      "en": "+280% DMG.",
+      "zh": "伤害增加280%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4615,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3003_1",
+      "en": "Up to 2 times.",
+      "zh": "最多2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4616,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3003_2",
+      "en": "Up to 3 times.",
+      "zh": "最多3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4617,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3003_3",
+      "en": "Up to 4 times.",
+      "zh": "最多4次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4618,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3004_1",
+      "en": "15% Crit Hit chance.",
+      "zh": "有15%的几率造成暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4619,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3004_2",
+      "en": "25% Crit Hit chance.",
+      "zh": "有25%的几率造成暴击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4620,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3004_3",
+      "en": "35% Crit Hit chance. Every level of the held weapon increases Crit Hit chance by 1%.",
+      "zh": "有35%的几率造成暴击。主武器等级每有1级，暴击几率额外+1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4621,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3005_1",
+      "en": "-2s Cooldown.",
+      "zh": "冷却时间减少2秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4622,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3005_2",
+      "en": "-4s Cooldown.",
+      "zh": "冷却时间减少4秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4623,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3005_3",
+      "en": "-6s Cooldown. +1 use of Soul Strike.",
+      "zh": "冷却时间减少6秒。破魂的使用次数+1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4624,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3007_1|talent_briefdesc_3913_1",
+      "en": "DMG +150%",
+      "zh": "基础伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4625,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3007_3",
+      "en": "+450% Base DMG. 25% chance to increase Total DMG by 100%.",
+      "zh": "基础伤害增加450%。有25%的几率使最终伤害提高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4626,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3008_1",
+      "en": "+3 capacity. Recover a use with 5 Essence Chain hits or 30 weapon hits.",
+      "zh": "储存上限+3。镇妖造成5次伤害或武器造成30次伤害时回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4627,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3008_2",
+      "en": "+6 capacity. Recover a use with 4 Essence Chain hits or 25 weapon hits.",
+      "zh": "储存上限+6。镇妖造成4次伤害或武器造成25次伤害时回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4628,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3008_3",
+      "en": "+10 capacity. Recover a use with 3 Essence Chain hits or 20 weapon hits.",
+      "zh": "储存上限+10。镇妖造成3次伤害或武器造成20次伤害时回复",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4629,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3009_1",
+      "en": "-30% DMG from enemies affected for 8s. For every enemy affected, +8% Total Skill DMG and +3 Max Shield up to 10 stacks for 8s.",
+      "zh": "作用目标所造成的伤害减少30%，持续8秒。每作用于1个敌人，技能伤害增加8%，护盾上限+3，持续8秒，最高10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4630,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3009_2",
+      "en": "-45% DMG from enemies affected for 8s. For every enemy affected, +12% Total Skill DMG and +4 Max Shield up to 10 stacks for 8s.",
+      "zh": "作用目标所造成的伤害减少45%，持续8秒。每作用于1个敌人，技能伤害增加12%，护盾上限+4，持续8秒，最高10层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4631,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3009_3",
+      "en": "-60% DMG from enemies affected for 12s. For every enemy affected, +16% Total Skill DMG and +5 Max Shield up to 15 stacks for 12s.",
+      "zh": "作用目标所造成的伤害减少60%，持续12秒。每作用于1个敌人，技能伤害增加16%，护盾上限+5，持续12秒，最高15层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4632,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3011_1",
+      "en": "+1 max targets. +30% DMG.",
+      "zh": "目标上限+1。每少1个，伤害增加30%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4633,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3011_2",
+      "en": "+2 max targets. +45% DMG.",
+      "zh": "目标上限+2。每少1个，伤害增加45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4634,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3011_3",
+      "en": "+3 max targets. +60% DMG.",
+      "zh": "目标上限+3。每少1个，伤害增加60%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4635,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3012_1",
+      "en": "Every 5 hits will trigger a Soul Strike with 1 [Cudgel] hit.",
+      "zh": "每造成5次伤害，触发1次【猛击】次数为1的破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4636,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3012_2",
+      "en": "Every 5 hits will trigger a Soul Strike with 2 [Cudgel] hits.",
+      "zh": "每造成5次伤害，触发1次【猛击】次数为2的破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4637,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3012_3",
+      "en": "Every 3 hits will trigger a Soul Strike with 3 [Cudgel] hits.",
+      "zh": "每造成3次伤害，触发1次【猛击】次数为3的破魂",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4638,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3014_1",
+      "en": "Adds a normal inscription.",
+      "zh": "额外增加1条普通铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4639,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3014_2",
+      "en": "Adds a rare inscription.",
+      "zh": "额外增加1条稀有铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4640,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3014_3",
+      "en": "Adds a exclusive inscription.",
+      "zh": "额外增加1条传说铭刻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4641,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3017_1",
+      "en": "+6 Max Shield, +3% DMG Resistance. Lose 2 stacks when Shield breaks.",
+      "zh": "护盾上限+6，伤害抗性+3%。护盾破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4642,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3017_2",
+      "en": "+8 Max Shield, +6% DMG Resistance. Lose 2 stacks when Shield breaks.",
+      "zh": "护盾上限+8，伤害抗性+6%。护盾破碎后层数-2",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4643,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3017_3",
+      "en": "+10 Max Shield, +9% DMG Resistance. Lose 1 stacks when Shield breaks.",
+      "zh": "护盾上限+10，伤害抗性+9%。护盾破碎后层数-1",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4644,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3018_1",
+      "en": "Up to +80% DMG.",
+      "zh": "伤害最高增加80%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4645,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3018_2",
+      "en": "Up to +160% DMG.",
+      "zh": "伤害最高增加160%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4646,
+      "section": "NormalText",
+      "rawKey": "talent_briefdesc_3018_3",
+      "en": "Up to +240% DMG, minimum of +120% DMG.",
+      "zh": "伤害最低增加120%，最高增加240%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4666,
+      "section": "NormalText",
+      "rawKey": "state_desc_1516_1",
+      "en": "-(n*8)% Weapon DMG",
+      "zh": "武器伤害-(n*8)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4667,
+      "section": "NormalText",
+      "rawKey": "state_desc_1518_1",
+      "en": "-(n*8)% Skill DMG",
+      "zh": "技能伤害-(n*8)%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4681,
+      "section": "NormalText",
+      "rawKey": "talent_name_3101|suit_item_15037_1|seasonsuit_item_15037_1",
+      "en": "Spiritual Meteor",
+      "zh": "灵能火陨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4682,
+      "section": "NormalText",
+      "rawKey": "talent_name_3102",
+      "en": "Flame Resonance",
+      "zh": "火焰共鸣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4683,
+      "section": "NormalText",
+      "rawKey": "talent_name_3103",
+      "en": "Blazing Rain",
+      "zh": "火雨流星",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4684,
+      "section": "NormalText",
+      "rawKey": "talent_name_3104|state_name_32706",
+      "en": "Nourishing Fire",
+      "zh": "灵火识主",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4685,
+      "section": "NormalText",
+      "rawKey": "talent_name_3105|talent_name_3119",
+      "en": "Accurate Crush",
+      "zh": "降世之焱",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4686,
+      "section": "NormalText",
+      "rawKey": "talent_name_3106",
+      "en": "Unceasing Blaze",
+      "zh": "天火藏蕴",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4687,
+      "section": "NormalText",
+      "rawKey": "talent_name_3107|suit_item_15039_1|seasonsuit_item_15039_1",
+      "en": "Burning Bullet",
+      "zh": "燃烧子弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4688,
+      "section": "NormalText",
+      "rawKey": "talent_name_3108|suit_item_15064_3|seasonsuit_item_15064_3",
+      "en": "Furious Flame",
+      "zh": "幸运火焰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4689,
+      "section": "NormalText",
+      "rawKey": "talent_name_3109|suit_item_15063_5|state_name_32632|seasonsuit_item_15063_5",
+      "en": "Flare Calling",
+      "zh": "火焰呼唤",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4690,
+      "section": "NormalText",
+      "rawKey": "talent_name_3110|state_name_32660|suit_item_15063_4|state_name_33398|seasonsuit_item_15063_4",
+      "en": "Flame Forged",
+      "zh": "淬火兵刃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4691,
+      "section": "NormalText",
+      "rawKey": "talent_name_3111|state_name_32631|state_name_32634",
+      "en": "Molten Meteor",
+      "zh": "兵火交融",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4692,
+      "section": "NormalText",
+      "rawKey": "talent_name_3112|state_name_32627|suit_item_15063_3|seasonsuit_item_15063_3|state_name_32695",
+      "en": "Flame Talisman",
+      "zh": "浴火护符",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4693,
+      "section": "NormalText",
+      "rawKey": "talent_name_3113|suit_item_15038_1|seasonsuit_item_15038_1",
+      "en": "Conflagration",
+      "zh": "燎原烈火",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4694,
+      "section": "NormalText",
+      "rawKey": "talent_name_3114",
+      "en": "Energetic Spirit",
+      "zh": "火焰解放",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4695,
+      "section": "NormalText",
+      "rawKey": "talent_name_3115|suit_item_15038_2|seasonsuit_item_15038_2",
+      "en": "Firefox Blessing",
+      "zh": "灵狐降临",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4696,
+      "section": "NormalText",
+      "rawKey": "talent_name_3116",
+      "en": "Endless Wildfires",
+      "zh": "野火不尽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4697,
+      "section": "NormalText",
+      "rawKey": "talent_name_3117|state_name_32708|suit_item_15064_4|state_name_33406|seasonsuit_item_15064_4",
+      "en": "Fiery Heart",
+      "zh": "燎原之心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4698,
+      "section": "NormalText",
+      "rawKey": "talent_name_3118|state_name_32658|suit_item_15064_5|seasonsuit_item_15064_5",
+      "en": "Heat Recovery",
+      "zh": "热能回收",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4699,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3101_1",
+      "en": "+100% Base DMG of Blazing Meteor.",
+      "zh": "火陨的基础伤害增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4700,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3101_2",
+      "en": "+200% Base DMG of Blazing Meteor.",
+      "zh": "火陨的基础伤害增加200%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4701,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3101_3",
+      "en": "+300% Base DMG of Blazing Meteor. For every maximum energy you have, +1% Base DMG bonus.",
+      "zh": "火陨的基础伤害增加300%。每拥有1点能量上限，则额外增加1%的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4702,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3102_1",
+      "en": "Each enemy hit by Blazing Meteor or Spiritual Flame will take +10% Fire DMG and deal -10% DMG for 8s (Up to 3 stacks)",
+      "zh": "火陨或炽炎有灵每命中一个敌人，都会使被命中的敌人受到的火焰伤害增加10%，造成的伤害减少10%，持续8秒（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4703,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3102_2",
+      "en": "Each enemy hit by Blazing Meteor or Spiritual Flame will take +20% Fire DMG and deal -15% DMG for 8s (Up to 3 stacks)",
+      "zh": "火陨或炽炎有灵每命中一个敌人，都会使被命中的敌人受到的火焰伤害增加20%，造成的伤害减少15%，持续8秒（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4704,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3102_3",
+      "en": "Each enemy hit by Blazing Meteor or Spiritual Flame will take +30% Fire DMG and deal -20% DMG for 16s (Up to 3 stacks)",
+      "zh": "火陨或炽炎有灵每命中一个敌人，都会使被命中的敌人受到的火焰伤害增加30%，造成的伤害减少20%，持续16秒（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4705,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3103_1|talent_briefdesc_3103_1|talent_intro_3103",
+      "en": "When using Blazing Meteor to hit an enemy affected by Burning Effect, 60% chance to cast an additional Blazing Meteor to the enemy within 7m. The chance will decrease significantly when it is triggered repeatedly.",
+      "zh": "对处于燃烧异常的敌人使用火陨时，有60%的几率对目标周围7米范围内的敌人再次触发火陨。该几率会随着连续触发的次数大幅降低。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4706,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3104_1",
+      "en": "Restore 3 energy when hitting an enemy with Blazing Meteor. If energy is full, every 1 excess energy grants +1% Weapon and Skill DMG for 5s",
+      "zh": "火陨命中敌人时会额外回复3点能量。如果能量已满，则每超出1点就会增加1%的武器和技能伤害，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4707,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3104_2",
+      "en": "Restore 6 energy when hitting an enemy with Blazing Meteor. If energy is full, every 1 excess energy grants +1% Weapon and Skill DMG for 5s",
+      "zh": "火陨命中敌人时会额外回复6点能量。如果能量已满，则每超出1点就会增加1%的武器和技能伤害，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4708,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3104_3",
+      "en": "Restore 10 energy when hitting an enemy with Blazing Meteor. If energy is full, every 1 excess energy grants +1.2% Weapon and Skill DMG for 5s",
+      "zh": "火陨命中敌人时会额外回复10点能量。如果能量已满，则每超出1点就会增加1.2%的武器和技能伤害，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4709,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3105_1",
+      "en": "Deal 200% DMG when Blazing Meteor hit only 1 enemy.",
+      "zh": "火陨仅命中1名敌人时，造成2倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4710,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3106_1",
+      "en": "+4 capacity for Blazing Meteor. 50% chance to Restore 1 use when Blazing Meteor inflicts Burning Effect.",
+      "zh": "火陨的存储上限+4。主动释放的火陨造成燃烧异常时，有50%的几率回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4711,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3106_2",
+      "en": "+8 capacity for Blazing Meteor. Restore 1 use when Blazing Meteor inflicts Burning Effect.",
+      "zh": "火陨的存储上限+8。主动释放的火陨造成燃烧异常时，回复1次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4712,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3106_3",
+      "en": "+12 capacity for Blazing Meteor. Restore 2 uses when Blazing Meteor inflicts Burning Effect.",
+      "zh": "火陨的存储上限+12。主动释放的火陨造成燃烧异常时，回复2次使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4713,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3107_1",
+      "en": "When hitting an enemy, if energy is more than 50%, consume 6 energy for +30% Lucky Shot Chance; or recover 15 energy (CD: 5s)",
+      "zh": "射击命中敌人时，若至少拥有50%能量，则消耗6点能量使本次射击的幸运一击几率+30%；否则回复15点能量（回复能量有5秒的冷却时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4714,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3107_2",
+      "en": "When hitting an enemy, if energy is more than 50%, consume 8 energy for +50% Lucky Shot Chance; or recover 25 energy (CD: 5s)",
+      "zh": "射击命中敌人时，若至少拥有50%能量，则消耗8点能量使本次射击的幸运一击几率+50%；否则回复25点能量（回复能量有5秒的冷却时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4715,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3107_3",
+      "en": "When hitting an enemy, if energy is more than 50%, consume 10 energy for +70% Lucky Shot Chance; or recover 35 energy (CD: 5s)",
+      "zh": "射击命中敌人时，若至少拥有50%能量，则消耗10点能量使本次射击的幸运一击几率+70%；否则回复35点能量（回复能量有5秒的冷却时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4716,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3108_3|talent_briefdesc_3108_3",
+      "en": "+120% Fire DMG and gain +33% DMG bonus on enemies with Shield/ Armor",
+      "zh": "火焰伤害增加120%；火焰伤害对拥有护盾/护甲的敌人造成的最终伤害额外提高33%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4717,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3109_2",
+      "en": "Cast 1 Blazing Meteor when you shoot an enemy on hit (CD: 1s). Each Blazing Meteor casting will accumulate stacks, and each stack will increase the next weapon DMG by 100%, up to 3 stacks. Each hit will consume 1 stack",
+      "zh": "射击命中敌人会释放1次火陨（冷却时间1秒）。释放火陨时会累积层数，每层使下一次武器伤害增加100%，最多3层。武器每次命中都会减少1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4718,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3109_3",
+      "en": "Cast 2 Blazing Meteor when you shoot an enemy on hit, and additionally cast 1 Spiritual Flame based on your main weapon's Elemental Effect chance (CD: 1s). Each Blazing Meteor casting will accumulate stacks, and each stack will increase weapon DMG by 150%, up to 3 stacks. Each hit will consume 1 stack",
+      "zh": "射击命中敌人会释放2次火陨并基于主武器元素异常几率对其释放1次炽炎有灵（冷却时间1秒）。释放火陨时会累积层数，每层使下一次武器伤害增加150%，最多3层。武器每次命中都会减少1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4719,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3110_1|talent_briefdesc_3110_1|talent_intro_3110",
+      "en": "For every 60 energy cap, +50% Elemental Effect Chance of current weapon. For every 1% Elemental Effect Chance, +1.5% current Weapon DMG (Up to 150%); when Elemental Effect Chance >100%, every 10% over the limit grants +5% Lucky Shot Chance",
+      "zh": "每有60点能量上限，主要武器的元素异常几率提高50%。主要武器每有1%元素异常几率，武器伤害增加1.5%（最高150%）；元素异常几率大于100%时，超出部分每有10%则幸运一击几率+5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4720,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3111_1",
+      "en": "When dealing DMG, triggering Burning Effect can gain 5 stacks, otherwise consume 1 stack. For every 15 stacks, recover 15 energy, +20% Fire DMG bonus for 8s (up to 2 stacks)",
+      "zh": "造成伤害时，触发燃烧异常可获得5层层数，反之消耗1层。每获得15层，回复15点能量，并获得持续8秒的20%火焰伤害加成（该加成最多2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4721,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3111_2",
+      "en": "When dealing DMG, triggering Burning Effect can gain 7 stacks, otherwise consume 1 stack. For every 15 stacks, recover 15 energy, +30% Fire DMG bonus for 8s (up to 2 stacks)",
+      "zh": "造成伤害时，触发燃烧异常可获得7层层数，反之消耗1层。每获得15层，回复15点能量，并获得持续8秒的30%火焰伤害加成（该加成最多2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4722,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3111_3",
+      "en": "When dealing DMG, triggering Burning Effect can gain 9 stacks, otherwise consume 1 stack. For every 15 stacks, recover 15 energy, +40% Fire DMG bonus for 8s (up to 2 stacks)",
+      "zh": "造成伤害时，触发燃烧异常可获得9层层数，反之消耗1层。每获得15层，回复15点能量，并获得持续8秒的40%火焰伤害加成（该加成最多2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4723,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3113_1",
+      "en": "+120% Base DMG of Spiritual Flame, +1% DMG bonus to the current attack for every energy consumed.",
+      "zh": "炽炎有灵的基础伤害增加120%，每消耗1点能量都会使本次技能的伤害提高1%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4724,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3113_2",
+      "en": "+240% Base DMG of Spiritual Flame, +2% DMG bonus to the current attack for every energy consumed.",
+      "zh": "炽炎有灵的基础伤害增加240%，每消耗1点能量都会使本次技能的伤害提高2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4725,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3113_3",
+      "en": "Spiritual Flame DMG +360%. DMG +3% per 1 Energy Cost for this skill. This skill's Final DMG increases with flight distance, up to +100%.",
+      "zh": "炽炎有灵的基础伤害增加360%。每消耗1点能量都会使本次技能的伤害提高3%。本次技能造成的最终伤害随飞行距离的增加而提高，最高100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4726,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3114_1",
+      "en": "+60 max energy. +50% energy recovery speed.",
+      "zh": "能量上限+60，能量回复速度增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4727,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3114_2",
+      "en": "+120 max energy. +100% energy recovery speed.",
+      "zh": "能量上限+120，能量回复速度增加100%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4728,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3114_3",
+      "en": "+120 max energy. +200% recovery speed. Spiritual Flame can exceed 60 energy consumption, and for every additional 30 energy consumed, +0.5% DMG bonus to the current Spiritual Flame for all energy points consumed.",
+      "zh": "能量上限+120，能量回复速度增加200%。炽炎有灵单次消耗的火焰能量可以超过60点，每消耗30点能量，每点能量对应的伤害加成增加0.5%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4729,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3115_1",
+      "en": "After Spiritual Flame [Evolves], it deals an additional 50% Fire DMG to hit enemies.",
+      "zh": "炽炎有灵首次【进化】后，对命中的敌人额外造成一次当次技能伤害50%的火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4730,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3115_2",
+      "en": "After Spiritual Flame [Evolves], it deals an additional 75% Fire DMG to hit enemies. When 60 energy is consumed, it can [Evolve] a second time.",
+      "zh": "炽炎有灵首次【进化】后，对命中的敌人额外造成一次当次技能伤害75%的火焰伤害。消耗60点能量时，可第二次【进化】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4731,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3115_3",
+      "en": "After Spiritual Flame [Evolves], it deals an additional 100% Fire DMG to hit enemies. When 60 energy is consumed, it can [Evolve] a second time, and leaves a burning path along the way, dealing 25% Fire DMG every 0.5s for 3s.",
+      "zh": "炽炎有灵首次【进化】后，对命中的敌人额外造成一次当次技能伤害100%的火焰伤害。消耗60点能量时，可第二次【进化】并在沿途留下燃烧路径。燃烧路径每0.5秒可造成本次技能伤害的25%的火焰伤害，持续3秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4732,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3116_1",
+      "en": "Recover 3 energy for defeating enemies with Fire DMG. Use Spiritual Flame has a 20% chance to recover energy consumed",
+      "zh": "火焰伤害击败敌人可额外回复3点能量。使用炽炎有灵有20%几率返还其消耗的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4733,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3117_1|talent_briefdesc_3117_1|talent_intro_3117",
+      "en": "Spiritual Flame will always trigger Burning Effect. Every time Li inflicts Burning Effect, +15% next Spiritual Flame DMG, up to 120%",
+      "zh": "炽炎有灵必定触发燃烧异常。璃每造成1次燃烧异常，都会使下一次炽炎有灵伤害增加15%，最高120%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4734,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3118_1",
+      "en": "When recovering or consuming energy, gain temporary Max Shield equivalent to 50% of energy change for 6s.",
+      "zh": "回复和消耗能量时会增加相当于50%变化量的护盾上限，持续6秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4735,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3118_2",
+      "en": "When recovering or consuming energy, gain temporary Max Shield equivalent to 100% of energy change for 7s.",
+      "zh": "回复和消耗能量时会增加相当于100%变化量的护盾上限，持续7秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4736,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3118_3",
+      "en": "When recovering or consuming energy, gain temporary Max Shield equivalent to 150% of energy change for 8s.",
+      "zh": "回复和消耗能量时会增加相当于150%变化量的护盾上限，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4737,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3101",
+      "en": "Increase the Base DMG of Blazing Meteor.",
+      "zh": "增加火陨的基础伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4738,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3102",
+      "en": "Enemies hit by Blazing Meteor or Spiritual Flame take more Fire DMG and deal less DMG (Up to 3 stacks)",
+      "zh": "被火陨或炽炎有灵命中的敌人，受到的火焰伤害增加，造成的伤害减少（最高3层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4739,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3104",
+      "en": "Restore energy when hitting an enemy with Blazing Meteor. If energy is full, increase Weapon DMG and Skill DMG for 5s.",
+      "zh": "火陨命中敌人时会额外回复能量。如果能量已满，则增加武器和技能伤害，持续5秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4740,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3106",
+      "en": "Increase the capacity of Blazing Meteor. Restore uses when Blazing Meteor inflicts Burning Effect.",
+      "zh": "增加火陨的储存上限。主动释放的火陨造成燃烧异常时，回复使用次数",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4741,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3107",
+      "en": "When hitting an enemy, if energy is more than 50%, consume some energy to increase Lucky Shot Chance; or recover some energy (CD: 5s)",
+      "zh": "射击命中敌人时，若至少拥有50%能量，则消耗一定能量使本次射击的幸运一击几率增加；否则回复一定能量（回复能量有5秒的冷却时间）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4742,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3109",
+      "en": "Cast Blazing Meteor when you shoot an enemy on hit. Each Blazing Meteor casting will accumulate stacks, and each stack will increase weapon DMG, up to 3 stacks. Each hit will consume 1 stack",
+      "zh": "射击命中敌人时触发火陨。使用火陨时会累积层数，每层使下一次武器伤害增加，最多3层。武器每有一发弹道命中都会减少1层",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4743,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3111",
+      "en": "When dealing DMG, triggering Burning Effect can gain stacks, otherwise consume 1 stack. For every 15 stacks, recover 15 energy and obtain 8s Fire DMG bonus (up to 2 stacks)",
+      "zh": "造成伤害时，触发燃烧异常可获得层数，反之消耗1层。每获得15层，回复15点能量，并获得持续8秒的火焰伤害加成（该加成最多2层）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4744,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3113",
+      "en": "Increases Spiritual Flame Base DMG. Energy consumed further increases DMG of the current attack.",
+      "zh": "增加炽炎有灵的基础伤害，消耗的能量会使本次技能的伤害进一步提高",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4745,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3114",
+      "en": "Increases max energy and energy recovery speed.",
+      "zh": "增加能量上限和能量回复速度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4746,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3115",
+      "en": "After Spiritual Flame [Evolves], it deals additional Fire DMG to hit enemies.",
+      "zh": "炽炎有灵【进化】后，会对命中的敌人额外造成火焰伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4747,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3118",
+      "en": "When recovering or consuming energy, gain temporary Max Shield for 6/7/8s.",
+      "zh": "回复和消耗能量时会增加护盾上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4748,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3105_2",
+      "en": "Deal 200% DMG when Blazing Meteor hits only 1 enemy, and there is a 50% chance to deal 300% DMG.",
+      "zh": "火陨仅命中1名敌人时，造成2倍伤害，有50%的几率造成3倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4749,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3105_3",
+      "en": "Deal 300% DMG when Blazing Meteor hits only 1 enemy, and there is a 20% chance to deal 400% DMG.",
+      "zh": "火陨仅命中1名敌人时，造成3倍伤害，有20%的几率造成4倍伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4750,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3116_2",
+      "en": "Recover 6 energy for defeating enemies with Fire DMG. Use Spiritual Flame has a 30% chance to recover energy consumed",
+      "zh": "火焰伤害击败敌人可额外回复6点能量。使用炽炎有灵有30%几率返还其消耗的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4751,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3116_3",
+      "en": "Recover 10 energy for defeating enemies with Fire DMG. Use Spiritual Flame has a 50% chance to recover energy consumed",
+      "zh": "火焰伤害击败敌人可额外回复10点能量。使用炽炎有灵有50%几率返还其消耗的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4752,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3105",
+      "en": "Increases DMG when Blazing Meteor hit only 1 enemy.",
+      "zh": "火陨仅命中1个敌人时，提高所造成的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4753,
+      "section": "NormalText",
+      "rawKey": "talent_intro_3116",
+      "en": "Recover energy for defeating enemies with Fire DMG. Use Spiritual Flame has a chance to recover energy consumed",
+      "zh": "火焰伤害击败敌人可额外回复能量。使用炽炎有灵有几率返还其消耗的能量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4761,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6721",
+      "en": "Practice Makes Perfect",
+      "zh": "璃-熟能生巧",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4762,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6722",
+      "en": "Flame Arsenal",
+      "zh": "璃-灵火神兵",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4763,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6723",
+      "en": "Overheating",
+      "zh": "璃-高能核心",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4764,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6724",
+      "en": "Flaming Cape",
+      "zh": "璃-赤焰法衣",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4765,
+      "section": "NormalText",
+      "rawKey": "sublime_name_6725",
+      "en": "Hunt of Fire",
+      "zh": "璃-炽炎追击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4766,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6722_1|sublime_desc_6722",
+      "en": "Drop an extra Fire DMG weapon after defeating a Boss or an Elite.",
+      "zh": "击败精英怪或首领时会额外掉落一把可以造成火焰伤害的武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4767,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6723_1|sublime_desc_6723",
+      "en": "+100 Blazing Meteor Base DMG.",
+      "zh": "火陨的基础伤害+100",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4768,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6724_1|sublime_desc_6724",
+      "en": "+20 Max Shield. Upon taking DMG, inflict Burning Effect to the enemy.",
+      "zh": "护盾上限+20。受到伤害时，使造成该伤害的敌人触发燃烧异常",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4769,
+      "section": "NormalText",
+      "rawKey": "sublime_lvdesc_6725_1|sublime_desc_6725",
+      "en": "+50% DMG against enemies in Burning Effect.",
+      "zh": "对处于燃烧异常的敌人造成的伤害增加50%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4776,
+      "section": "NormalText",
+      "rawKey": "talent_name_3201|suit_item_15068_1|seasonsuit_item_15068_1",
+      "en": "Under Control",
+      "zh": "意料之中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4777,
+      "section": "NormalText",
+      "rawKey": "talent_name_3202|state_name_32757|suit_item_15073_5|seasonsuit_item_15073_5",
+      "en": "Lucky Day",
+      "zh": "福星高照",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4778,
+      "section": "NormalText",
+      "rawKey": "talent_name_3203",
+      "en": "Star Protection",
+      "zh": "星运庇佑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4779,
+      "section": "NormalText",
+      "rawKey": "talent_name_3204|suit_item_15073_3|seasonsuit_item_15073_3",
+      "en": "Perfect Deck",
+      "zh": "完美牌组",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4780,
+      "section": "NormalText",
+      "rawKey": "talent_name_3205|suit_item_15073_4|seasonsuit_item_15073_4",
+      "en": "Mirror Hand",
+      "zh": "镜像手牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4781,
+      "section": "NormalText",
+      "rawKey": "talent_name_3206",
+      "en": "Card Printer",
+      "zh": "私印卡包",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4782,
+      "section": "NormalText",
+      "rawKey": "talent_name_3207|suit_item_15074_5|seasonsuit_item_15074_5",
+      "en": "Flashing Star",
+      "zh": "贯穿星辰",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4783,
+      "section": "NormalText",
+      "rawKey": "talent_name_3208|suit_item_15067_1|seasonsuit_item_15067_1",
+      "en": "Heaven Strike",
+      "zh": "天降之击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4784,
+      "section": "NormalText",
+      "rawKey": "talent_name_3209",
+      "en": "Endless Stardome",
+      "zh": "无尽星空",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4785,
+      "section": "NormalText",
+      "rawKey": "talent_name_3210|state_name_32753|state_name_32899",
+      "en": "Persistence",
+      "zh": "弃而不舍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4786,
+      "section": "NormalText",
+      "rawKey": "talent_name_3211|suit_item_15074_4|seasonsuit_item_15074_4",
+      "en": "Fate Thread",
+      "zh": "命运之线",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4787,
+      "section": "NormalText",
+      "rawKey": "talent_name_3212|suit_item_15074_3|seasonsuit_item_15074_3",
+      "en": "Mysterious Revelation",
+      "zh": "神秘启示",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4788,
+      "section": "NormalText",
+      "rawKey": "talent_name_3213|state_name_32759|suit_item_15069_1|seasonsuit_item_15069_1",
+      "en": "Arcane Shot",
+      "zh": "秘能枪法",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4789,
+      "section": "NormalText",
+      "rawKey": "talent_name_3214|state_name_33407",
+      "en": "Last Star",
+      "zh": "星月变幻",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4790,
+      "section": "NormalText",
+      "rawKey": "talent_name_3215|state_name_32754|state_name_32892|state_name_32893|state_name_32894",
+      "en": "Bet It All",
+      "zh": "全力一押",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4791,
+      "section": "NormalText",
+      "rawKey": "talent_name_3216",
+      "en": "Astrological Magazine",
+      "zh": "奇妙弹夹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4792,
+      "section": "NormalText",
+      "rawKey": "talent_name_3217|state_name_32811|state_name_32857",
+      "en": "Star Spirit Blessing",
+      "zh": "星灵祝福",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4793,
+      "section": "NormalText",
+      "rawKey": "talent_name_3218",
+      "en": "Card Storm",
+      "zh": "枪林牌雨",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4794,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3201_1",
+      "en": "+4 Card Holding Capacity. Summon 2 extra cards when using [Astroforecast]. For every [Astroaspect] with Normal or better quality, summon 1 extra card.",
+      "zh": "卡牌持有上限+4。使用占星时，会额外召唤2张卡牌，每拥有1个普通品质以上的【星象】则额外召唤1张卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4795,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3201_2",
+      "en": "+6 Card Holding Capacity. Summon 4 extra cards when using [Astroforecast]. For every [Astroaspect] with Normal or better quality, summon 2 extra cards.",
+      "zh": "卡牌持有上限+6。使用占星时，会额外召唤4张卡牌，每拥有1个普通品质以上的【星象】则额外召唤2张卡牌",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4796,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3201_3",
+      "en": "+10 Card Holding Capacity. Summon  6 extra cards when using [Astroforecast]. For every [Astroaspect], summon 2 extra card. For every <color=#E4A747>[Legendary Astroaspect] </color> or <color=#CC000A>[Wild Astroaspect]</color> Summon 1 extra card again. Cards exceeded the holding capacity will be included in the reserve cards.",
+      "zh": "卡牌持有上限+10。使用占星时，会额外召唤6张卡牌，每拥有1个【星象】则额外召唤2张卡牌，每拥有1个<color=#E4A747>【传说星象】</color>或<color=#CC000A>【幻变星象】</color>则再额外召唤1张卡牌。超过持有上限的卡牌会计入备用卡牌当中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4797,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3202_1|talent_briefdesc_3202_1|talent_intro_3202",
+      "en": "+<color=#6BDCDC>10%</color>/<color=#B56EEA>15%</color>/<color=#E4A747>20%</color> Weapon and Skill DMG for every [Astroaspect] obtained. <color=#CC000A>[Wild Astroaspects]</color> grant a random bonus.",
+      "zh": "每拥有1个【星象】会使武器和技能伤害增加<color=#6BDCDC>10%</color>/<color=#B56EEA>15%</color>/<color=#E4A747>20%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4798,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3203_1|talent_briefdesc_3203_1",
+      "en": "Recover 5 Shield for every [Astroaspect] obtained.",
+      "zh": "每获得1个【星象】，护盾值回复5点",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4799,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3204_1",
+      "en": "+<color=#6BDCDC>80%</color>/<color=#B56EEA>120%</color>/<color=#E4A747>160%</color> Base Card DMG according to [Astroaspects] obtained, <color=#CC000A>[Wild Astroaspects]</color> grant a random bonus. If <color=#E4A747>[Legendary Astroaspects]</color> are obtained through [Astroforecast], summoned cards deal elemental DMG.",
+      "zh": "卡牌的基础伤害会根据占星获得的【星象】增加<color=#6BDCDC>80%</color>/<color=#B56EEA>120%</color>/<color=#E4A747>160%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成。如果占星获得<color=#E4A747>【传说星象】</color>，则召唤的卡牌会造成元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4800,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3204_2",
+      "en": "+<color=#6BDCDC>160%</color>/<color=#B56EEA>240%</color>/<color=#E4A747>320%</color> Base Card DMG according to [Astroaspects] obtained, <color=#CC000A>[Wild Astroaspects]</color> grant a random bonus. If <color=#B56EEA>[Rare Astroaspects]</color> and  <color=#E4A747>[Legendary Astroaspects]</color> are obtained through [Astroforecast], summoned cards deal elemental DMG.",
+      "zh": "卡牌的基础伤害会根据占星获得的【星象】增加<color=#6BDCDC>160%</color>/<color=#B56EEA>240%</color>/<color=#E4A747>320%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成。如果占星获得<color=#B56EEA>【稀有星象】</color>和<color=#E4A747>【传说星象】</color>，则召唤的卡牌会造成元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4801,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3204_3",
+      "en": "+<color=#6BDCDC>240%</color>/<color=#B56EEA>360%</color>/<color=#E4A747>480%</color> Base Card DMG according to [Astroaspects] obtained, <color=#CC000A>[Wild Astroaspects]</color> grant a random bonus. If <color=#B56EEA>[Rare Astroaspects]</color>, <color=#E4A747>[Legendary Astroaspects]</color> and <color=#CC000A>[Wild Astroaspects]</color> are obtained through [Astroforecast], summoned cards deal elemental DMG and can pierce infinitely.",
+      "zh": "卡牌的基础伤害会根据占星获得的【星象】增加<color=#6BDCDC>240%</color>/<color=#B56EEA>360%</color>/<color=#E4A747>480%</color>，<color=#CC000A>【幻变星象】</color>会随机获得一项加成。如果占星获得<color=#B56EEA>【稀有星象】</color>、<color=#E4A747>【传说星象】</color>和<color=#CC000A>【幻变星象】</color>，则召唤的卡牌会造成元素伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4802,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3205_1",
+      "en": "There is a chance to obtain 2 times as many [Astroaspects] through [Astroforecast].",
+      "zh": "占星有概率获得2次【星象】。每召唤出10张卡牌，则备用卡牌数量+5",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4803,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3206_1",
+      "en": "+4 capacity of Astroforecast. There is a chance to obtain 1 Secondary Skill Use based on quality when obtaining [Astroaspects]([Normal/Rare/Legendary/Wild Astroaspect]: 15/15/35/35%)",
+      "zh": "占星的储存上限+4。获得【星象】时，根据品质有概率获得一次次要技能次数（<color=#6BDCDC>15%</color>/<color=#B56EEA>15%</color>/<color=#E4A747>35%</color>/<color=#CC000A>35%</color>）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4804,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3206_2",
+      "en": "+8 capacity of Astroforecast. There is a chance to obtain 1 Secondary Skill Use based on quality when obtaining [Astroaspects] ([Normal/Rare/Legendary/Wild Astroaspect]: 20/20/45/45%)",
+      "zh": "占星的储存上限+8。获得【星象】时，根据品质有概率获得一次次要技能次数（<color=#6BDCDC>20%</color>/<color=#B56EEA>20%</color>/<color=#E4A747>45%</color>/<color=#CC000A>45%</color>）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4805,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3206_3",
+      "en": "+12 capacity of Astroforecast. There is a chance to obtain 1 Secondary Skill Use based on quality when obtaining [Astroaspects] ([Normal/Rare/Legendary/Wild Astroaspect]: 25/25/55/100%).",
+      "zh": "占星的储存上限+12。获得【星象】时，根据品质有概率获得一次次要技能次数（<color=#6BDCDC>25%</color>/<color=#B56EEA>25%</color>/<color=#E4A747>55%</color>/<color=#CC000A>100%</color>）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4806,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3207_1",
+      "en": "+250% Base DMG of [Falling Star].",
+      "zh": "星落的基础伤害增加250%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4807,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3207_2",
+      "en": "+400% Base DMG of [Falling Star]. If there are empty slots, +45% DMG of [Falling Star]",
+      "zh": "星落的基础伤害增加400%；释放星落时如果有空槽位，则增加45%技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4808,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3207_3",
+      "en": "+600% Base DMG of [Falling Star]. If there are empty slots, +90% DMG of [Falling Star], with a chance to increase to +150%",
+      "zh": "星落的基础伤害增加600%；释放星落时如果有空槽位，则增加90%技能伤害，有概率增加150%技能伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4809,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3208_1",
+      "en": "Deal extra 100% DMG to the enemy with the highest HP within the area of [Falling Star] for every hit caused by [Falling Star].",
+      "zh": "星落每造成1次伤害，会对星落范围内生命值最高的敌人额外造成1次100%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4810,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3208_2",
+      "en": "Deal extra 200% DMG to the enemy with the highest HP within the area of [Falling Star] for every hit caused by [Falling Star].",
+      "zh": "星落每造成1次伤害，会对星落范围内生命值最高的敌人额外造成1次200%的伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4811,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3208_3",
+      "en": "Deal extra 125% DMG twice to the enemy with the highest HP within the area of [Falling Star] for every hit caused by [Falling Star] ([Legendary Astrohouse]: Continuously move to the nearest enemy).",
+      "zh": "星落每造成1次伤害，会对星落范围内生命值最高的敌人额外造成2次125%的伤害（【传说阵图】：会向距离最近的敌人持续移动）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4812,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3209_1",
+      "en": "If the quality of [Astrohouse] for [Falling Star] is \\nnot lower than last time, +20% DMG for every slot. If [Astrohouse] is the same as last time, +30% additional total DMG",
+      "zh": "如果星落的【阵图】品质不低于上次，则每有1个槽位，伤害增加20%。【阵图】与上次相同时，额外提高30%最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4813,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3209_2",
+      "en": "If the quality of [Astrohouse] for [Falling Star] is \\nnot lower than last time, +30% DMG for every slot. If [Astrohouse] is the same as last time, +60% additional total DMG",
+      "zh": "如果星落的【阵图】品质不低于上次，则每有1个槽位，伤害增加30%。【阵图】与上次相同时，额外提高60%最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4814,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3209_3",
+      "en": "If the quality of [Astrohouse] for [Falling Star] is \\nnot lower than last time, +40% DMG for every slot. If [Astrohouse] is the same as last time, +100% additional total DMG",
+      "zh": "如果星落的【阵图】品质不低于上次，则每有1个槽位，伤害增加40%。【阵图】与上次相同时，额外提高100%最终伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4815,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3210_1|talent_briefdesc_3210_1|talent_intro_3210",
+      "en": "When the probability of [Impure Astrohouse] is 100%, fill all empty slots and clear the [Astrohouse] (CD: 2s). After clearing the [Astrohouse], there is a chance to gain +20% Weapon and Skill DMG from each slot for 8s.",
+      "zh": "【斑驳阵图】的概率为100%时，会立即填满空槽位并清空阵图（冷却时间2秒）。清空阵图后，每个槽位都有概率增加20%武器和技能伤害，持续8秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4816,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3211_1",
+      "en": "+1 capacity. If [Falling Star]is an <color=#9496AD>[Impure Astrohouse]</color>, replace 1 lowest quality [Astroaspects] with <color=#CC000A>[Wild Astroaspects]</color>. +45% skill DMG if [Falling Star] is not [Impure Astrohouse].",
+      "zh": "槽位上限+1。如果星落为<color=#9496AD>【斑驳阵图】</color>，则将1个品质最低的【星象】替换为<color=#CC000A>【幻变星象】</color>。如果星落不为【斑驳阵图】，则技能伤害增加45%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4817,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3211_2",
+      "en": "+2 capacity. If [Falling Star] is an <color=#9496AD>[Impure Astrohouse]</color>, replace 2 lowest quality [Astroaspects] with <color=#CC000A>[Wild Astroaspects]</color>. +90% skill DMG if [Falling Star] is not [Impure Astrohouse].",
+      "zh": "槽位上限+2。如果星落为<color=#9496AD>【斑驳阵图】</color>，则将2个品质最低的【星象】替换为<color=#CC000A>【幻变星象】</color>。如果星落不为【斑驳阵图】，则技能伤害增加90%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4818,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3211_3",
+      "en": "+3 capacity. If [Falling Star] is an <color=#9496AD>[Impure Astrohouse]</color>, replace 3 lowest quality [Astroaspects] with <color=#CC000A>[Wild Astroaspects]</color>. +150% skill DMG if [Falling Star] is not [Impure Astrohouse].",
+      "zh": "槽位上限+3。如果星落为<color=#9496AD>【斑驳阵图】</color>，则将3个品质最低的【星象】替换为<color=#CC000A>【幻变星象】</color>。如果星落不为【斑驳阵图】，则技能伤害增加150%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4819,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3212_1|talent_briefdesc_3212_1",
+      "en": "-30% cooldown when clearing an <color=#9496AD>[Impure Astrohouse]</color>. Otherwise -20% cooldown.",
+      "zh": "清空<color=#9496AD>【斑驳阵图】</color>时，星落冷却时间减少30%，否则减少20%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4820,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3212_2|talent_briefdesc_3212_2",
+      "en": "-50% cooldown when clearing an <color=#9496AD>[Impure Astrohouse]</color> or <color=#6BDCDC>[Normal Astrohouse]</color>. Otherwise -35% cooldown.",
+      "zh": "清空<color=#9496AD>【斑驳阵图】</color>或<color=#6BDCDC>【普通阵图】</color>时，星落冷却时间减少50%，否则减少35%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4821,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3212_3|talent_briefdesc_3212_3",
+      "en": "-50% cooldown when clearing a <color=#E4A747>[Legendary Astrohouse]</color>. Otherwise -70% cooldown.",
+      "zh": "清空<color=#E4A747>【传说阵图】</color>时，星落冷却时间减少50%，否则减少70%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4822,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3213_1|talent_briefdesc_3213_1",
+      "en": "+10% Weapon DMG for every slot. +1/1/1.5% Weapon DMG for every Normal/Rare/Legendary Occult Scroll, Cursed Scrolls grant a random bonus.",
+      "zh": "每有1个槽位，武器伤害增加10%。每有1个普通/稀有/传说秘卷，武器伤害增加1/1/1.5%，诅咒秘卷会随机获得1个加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4823,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3213_2|talent_briefdesc_3213_2",
+      "en": "+15% Weapon DMG for every slot. +1/1.5/2% Weapon DMG for every Normal/Rare/Legendary Occult Scroll, Cursed Scrolls grant a random bonus.",
+      "zh": "每有1个槽位，武器伤害增加15%。每有1个普通/稀有/传说秘卷，武器伤害增加1/1.5/2%，诅咒秘卷会随机获得1个加成",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4824,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3213_3|talent_briefdesc_3213_3",
+      "en": "+20% Weapon DMG for every slot. +2% Weapon DMG for every Occult Scroll.",
+      "zh": "每有1个槽位，武器伤害增加20%。每有1个秘卷，武器伤害增加2%",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4825,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3217_1",
+      "en": "+10 Max Shield for every slot. When taking DMG, there is a chance to be immune to it (CD: 12s).",
+      "zh": "每有1个槽位，护盾上限+10。受到伤害时，有概率免疫本次伤害，冷却时间12秒",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4826,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3218_1",
+      "en": "There is a chance to summon 3 cards and obtain 1 [Astroaspect] of current [Astrohouse] quality after a shot hits an enemy (CD: 2s). When consuming 25% of the magazine capacity as an accumulated quantity, shoot 1 holding card and reset the accumulating process.",
+      "zh": "射击命中后有概率召唤3张卡牌，并获得1次当前【阵图】品质的【星象】（冷却时间2秒）。射击消耗的弹药累计达到弹夹容量的25%后，会发射1张持有的卡牌并清空累计数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4827,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3218_2",
+      "en": "There is a chance to summon some cards (up to the number of summonable cards in [Astroforecast]), and obtain 2 [Astroaspects] of current [Astrohouse] quality after a shot hits an enemy (CD: 2s). When consuming 20% of the magazine capacity as an accumulated quantity, shoot 1 holding card and reset the accumulating process.",
+      "zh": "射击命中后有概率召唤多张卡牌（数量等于占星可召唤卡牌的数量），并获得2次当前【阵图】品质的【星象】（冷却时间2秒）。射击消耗的弹药累计达到弹夹容量的20%后，会发射1张持有的卡牌并清空累计数量",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4828,
+      "section": "NormalText",
+      "rawKey": "talent_desc_3218_3",
+      "en": "Chance to trigger [Astroforecast] once and obtain an extra [Astroaspect] upon hitting a target (CD: 1.2s). When consuming 10% of the magazine capacity as an accumulated quantity, shoot 1 holding card and reset the accumulating process",
+      "zh": "射击命中后有概率使用1次占星并额外获得1个星象（冷却时间1.2秒）。射击消耗的弹药累计达到弹夹容量的10%后，会发射1张持有的卡牌并清空累计数量",
+      "wrapFont": true
+    }
+  ]
+}

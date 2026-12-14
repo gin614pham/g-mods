@@ -56,7 +56,7 @@ export function hasInnerFontTag(inner) {
 }
 
 /**
- * Extract format placeholders such as {0}, {1}, %s, %d, and (n) formula tokens.
+ * Extract format placeholders such as {0}, {1}, %s, %d, $VarName, and (n) formula tokens.
  * @param {string} text
  * @returns {string[]}
  */
@@ -65,6 +65,10 @@ export function extractPlaceholders(text) {
   const matches = [];
   // Positional placeholders: {0}, {1}, etc.
   for (const m of str.matchAll(/\{\d+(?::[^}]+)?\}/g)) {
+    matches.push(m[0]);
+  }
+  // Game variable placeholders: $DamRatio, $Time, $playername, etc.
+  for (const m of str.matchAll(/\$[a-zA-Z][a-zA-Z0-9_]*/g)) {
     matches.push(m[0]);
   }
   // printf-style placeholders: %s, %d, %.1f (avoiding standalone percentages like 50%)
@@ -79,15 +83,18 @@ export function extractPlaceholders(text) {
 }
 
 /**
- * Extract Unity Rich Text & TMP tags (color, bold, italic, size, sprite).
- * Preserves exact tag tokens (e.g. <color=#428dff>, </color=#428dff>, <sprite name=img_weapon>).
+ * Extract Unity Rich Text, TMP, and Gunfire Reborn keybind tags.
+ * Covers all tags observed in the game corpus:
+ * color, b, i, u, s, br, size, space, cspace, link, sprite,
+ * mainskill, grenskill, fastmove, weaponskill.
  * @param {string} text
  * @returns {string[]}
  */
 export function extractRichTags(text) {
   const str = String(text ?? '');
   const tags = [];
-  const regex = /<\/?(?:color(?:=[^>\s]+)?|b|i|u|s|size(?:=[^>\s]+)?|sprite(?:\s+[^>]*)?)>/gi;
+  const regex =
+    /<\/?(?:color(?:=[^>\s]+)?|b|i|u|s|br|size(?:=[^>\s]+)?|space(?:=[^>\s]+)?|cspace(?:=[^>\s]+)?|link(?:=[^>\s]+)?|sprite(?:\s+[^>]*)?|mainskill|grenskill|fastmove|weaponskill)>/gi;
   for (const m of str.matchAll(regex)) {
     tags.push(m[0]);
   }
@@ -195,10 +202,12 @@ export function classifyEntry(entry) {
     return { phase: 'phase1', category: '02_weapons_inscriptions' };
   }
 
-  // Phase 1C: Scrolls, Ascensions, Talents, States, Relics, Modules, Spiritual Blessings
+  // Phase 1C: Scrolls, Ascensions, Talents, States, Relics, Modules, Spiritual Blessings & Links
   if (
     prefix === 'talent' ||
     prefix === 'relic' ||
+    prefix === 'relictalent' ||
+    prefix === 'sublime' ||
     prefix === 'scroll' ||
     prefix === 'state' ||
     prefix === 'buff' ||
@@ -209,15 +218,17 @@ export function classifyEntry(entry) {
     prefix === 'spirit' ||
     prefix === 'soul' ||
     prefix === 'monster' ||
+    prefix === 'monsterrelic' ||
     prefix === 'boss' ||
     prefix === 'npc' ||
     prefix === 'affix' ||
-    prefix === 'enchant'
+    prefix === 'enchant' ||
+    prefix === 'playitem'
   ) {
     return { phase: 'phase1', category: '03_scrolls_ascensions_talents' };
   }
 
-  // Phase 1D: Seasonal Gameplay Mechanics (S1-S9+, Dice, Runes, Talismans, Demon Spirits, Suits)
+  // Phase 1D: Seasonal Gameplay Mechanics (S1-S9+, Dice, Runes, Talismans, Demon Spirits, Suits, Wand/Device)
   if (
     /^s\d+/.test(prefix) ||
     prefix.includes('season') ||
@@ -225,7 +236,10 @@ export function classifyEntry(entry) {
     prefix === 'dice' ||
     prefix === 'rune' ||
     prefix === 'talisman' ||
-    prefix === 'demon'
+    prefix === 'demon' ||
+    prefix === 'petability' ||
+    prefix === 'devicecomp' ||
+    prefix === 'wandcomp'
   ) {
     return { phase: 'phase1', category: '04_seasons_blessings' };
   }

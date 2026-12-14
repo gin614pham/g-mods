@@ -1,0 +1,1768 @@
+{
+  "batchId": "07_achievements_lore_misc_p07",
+  "phase": "phase2",
+  "category": "07_achievements_lore_misc",
+  "count": 220,
+  "items": [
+    {
+      "rowIndex": 4897,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1077|roomchallenge_name_3020_1077",
+      "en": "Demonic Aura Diffusion",
+      "zh": "苦难秘辛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4898,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1078|roomchallenge_name_3001_1130|roomchallenge_name_3020_1078",
+      "en": "Fully Armed",
+      "zh": "全副武装",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4899,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1086|roomchallenge_name_3020_1086",
+      "en": "Demonic Aura Diffusion",
+      "zh": "同生共死",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4900,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1088|roomchallenge_name_3001_1089|roomchallenge_name_3001_1090|roomchallenge_name_3001_1091|roomchallenge_name_3001_1116|roomchallenge_name_3001_1117|roomchallenge_name_3001_1118|roomchallenge_name_3020_1088|roomchallenge_name_3020_1089|roomchallenge_name_3020_1090|roomchallenge_name_3020_1091|roomchallenge_name_3001_1146|roomchallenge_name_3001_1147|roomchallenge_name_3001_1148|roomchallenge_name_3001_1149|roomchallenge_name_3001_1150|roomchallenge_name_3001_1151|roomchallenge_name_3001_1157|roomchallenge_name_3001_1158|roomchallenge_name_3001_1110|roomchallenge_name_3001_1168|roomchallenge_name_3001_1169|roomchallenge_name_3001_1170",
+      "en": "Elite Gathering",
+      "zh": "群英荟萃",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4901,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1099|roomchallenge_name_3020_1099",
+      "en": "Jungle of Thorns",
+      "zh": "荆棘丛林",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4902,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1100|roomchallenge_name_3020_1100",
+      "en": "Stress Response",
+      "zh": "应激反应",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4903,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1101|roomchallenge_name_3001_1128|roomchallenge_name_3020_1101",
+      "en": "Point Blank",
+      "zh": "抵近射击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4904,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1102|roomchallenge_name_3020_1102",
+      "en": "Damage Resistance",
+      "zh": "耐受体质",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4905,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1104|roomchallenge_name_3001_1129|roomchallenge_name_3020_1104",
+      "en": "Back to Origin",
+      "zh": "返璞归真",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4906,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_name_3001_1105|roomchallenge_name_3020_1105",
+      "en": "Ignoring Pain",
+      "zh": "无视苦痛",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4907,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1001|roomchallenge_details_3020_1001|roomchallenge_details_3008_1001",
+      "en": "All enemies transform into the Horned Beetle after being defeated",
+      "zh": "敌人被击败后会化身独角金龟",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4908,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1002|roomchallenge_details_3001_1038|roomchallenge_details_3020_1002|roomchallenge_details_3020_1038|roomchallenge_details_3008_1002|roomchallenge_details_3008_1038",
+      "en": "The Elite Horsehead appears!",
+      "zh": "精英马头锐士出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4909,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1003|roomchallenge_details_3020_1003|roomchallenge_details_3008_1003",
+      "en": "The enemy explodes after being defeated",
+      "zh": "敌人被击败后会发生爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4910,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1004|roomchallenge_details_3020_1004|roomchallenge_details_3008_1004",
+      "en": "All enemies become Bomber!",
+      "zh": "敌人都变成硝石勇士了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4911,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1005|roomchallenge_details_3020_1005|roomchallenge_details_3008_1005",
+      "en": "All enemies transform into the Desert Boar after being defeated",
+      "zh": "敌人被击败后化身大漠幼豚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4912,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1006|roomchallenge_details_3001_1011|roomchallenge_details_3001_1039|roomchallenge_details_3020_1006|roomchallenge_details_3020_1011|roomchallenge_details_3020_1039|roomchallenge_details_3008_1006|roomchallenge_details_3008_1011|roomchallenge_details_3008_1039",
+      "en": "Elite Lizard appears!",
+      "zh": "精英沙蜥出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4913,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1007|roomchallenge_details_3001_1040|roomchallenge_details_3020_1007|roomchallenge_details_3020_1040|roomchallenge_details_3008_1007|roomchallenge_details_3008_1040",
+      "en": "Elite Coyote appears!",
+      "zh": "精英土狼出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4914,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1008|roomchallenge_details_3020_1008|roomchallenge_details_3008_1008",
+      "en": "All enemies become Spearman!",
+      "zh": "敌人都变成右矛兵了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4915,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1009|roomchallenge_details_3020_1009|roomchallenge_details_3008_1009",
+      "en": "All enemies become Lightning Swordsman!",
+      "zh": "敌人都变成流寇电刀手了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4916,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1010|roomchallenge_details_3001_1032|roomchallenge_details_3001_1033|roomchallenge_details_3020_1010|roomchallenge_details_3020_1032|roomchallenge_details_3020_1033|roomchallenge_details_3008_1010|roomchallenge_details_3008_1032|roomchallenge_details_3008_1033",
+      "en": "Complete stage within limited time to obtain additional rewards",
+      "zh": "限时通过获得额外奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4917,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1012|roomchallenge_details_3020_1012|roomchallenge_details_3008_1012",
+      "en": "Escort target to designated destination!",
+      "zh": "限定时间护送目标到达终点!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4918,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1013|roomchallenge_details_3020_1013|roomchallenge_details_3008_1013",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止怪物破坏封印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4919,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1014|roomchallenge_details_3020_1014|roomchallenge_details_3008_1014",
+      "en": "Seal is stabilizing",
+      "zh": "封印稳定中",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4920,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1015|roomchallenge_details_3020_1015|roomchallenge_details_3008_1015",
+      "en": "Increase Crit DMG; decrease all other damage!",
+      "zh": "暴击伤害提高，其他伤害降低！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4921,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1016|roomchallenge_details_3001_1041|roomchallenge_details_3020_1016|roomchallenge_details_3020_1041|roomchallenge_details_3008_1016|roomchallenge_details_3008_1041",
+      "en": "Elite Monk appears!",
+      "zh": "精英虚无僧出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4922,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1017|roomchallenge_details_3001_1042|roomchallenge_details_3020_1017|roomchallenge_details_3020_1042|roomchallenge_details_3008_1017|roomchallenge_details_3008_1042",
+      "en": "Elite Catfish Warrior appears!",
+      "zh": "精英鲶人武士出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4923,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1018|roomchallenge_details_3001_1043|roomchallenge_details_3020_1018|roomchallenge_details_3020_1043|roomchallenge_details_3008_1018|roomchallenge_details_3008_1043",
+      "en": "Elite Henchman appears!",
+      "zh": "精英流寇帮凶出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4924,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1019|roomchallenge_details_3020_1019|roomchallenge_details_3008_1019",
+      "en": "All enemies become Venomous Lizard!",
+      "zh": "敌人都变成剧毒沙蜥了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4925,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1020|roomchallenge_details_3020_1020|roomchallenge_details_3008_1020",
+      "en": "survive within limited time!",
+      "zh": "限时存活!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4926,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1021|roomchallenge_details_3001_1022|roomchallenge_details_3020_1021|roomchallenge_details_3020_1022|roomchallenge_details_3008_1021|roomchallenge_details_3008_1022",
+      "en": "Continue to be injured and defeat enemies to get healing!",
+      "zh": "持续受伤！击败敌人获得治疗",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4927,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1023|roomchallenge_details_3001_1031|roomchallenge_details_3020_1023|roomchallenge_details_3020_1031|roomchallenge_details_3008_1023|roomchallenge_details_3008_1031",
+      "en": "Escort target to the destination within limited time!",
+      "zh": "限定时间护送目标到达目标点!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4928,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1024|roomchallenge_details_3020_1024|roomchallenge_details_3008_1024",
+      "en": "All enemies transform into Exploding Lantern Spirit after being defeated",
+      "zh": "敌人被击败后化身自爆灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4929,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1025|roomchallenge_details_3020_1025|roomchallenge_details_3008_1025",
+      "en": "All enemies transform into Fiddler Crab after being defeated",
+      "zh": "敌人被击败后化身招潮蟹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4930,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1026|roomchallenge_details_3020_1026|roomchallenge_details_3008_1026",
+      "en": "All enemies become Bandit Tacticians",
+      "zh": "敌人都变成马贼军师了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4931,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1027|roomchallenge_details_3020_1027|roomchallenge_details_3008_1027",
+      "en": "All enemies transform into Desert Worm after being defeated",
+      "zh": "敌人被击败后化身大漠沙虫",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4932,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1028|roomchallenge_details_3020_1028|roomchallenge_details_3008_1028",
+      "en": "All enemies become Catfish Warrior",
+      "zh": "敌人都变成鲶人武士了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4933,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1029|roomchallenge_details_3020_1029|roomchallenge_details_3008_1029",
+      "en": "All enemies become Catfish Grunt",
+      "zh": "敌人都变成鲶人蚌兵了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4934,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1030|roomchallenge_details_3020_1030|roomchallenge_details_3008_1030",
+      "en": "The enemy leaves a corrosive area after being defeated",
+      "zh": "敌人被击败后会生成毒雾",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4935,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1034|roomchallenge_details_3001_1044|roomchallenge_details_3020_1034|roomchallenge_details_3020_1044|roomchallenge_details_3008_1034|roomchallenge_details_3008_1044",
+      "en": "Elite Beetle appears!",
+      "zh": "精英独角金龟出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4936,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1035|roomchallenge_details_3001_1045|roomchallenge_details_3020_1035|roomchallenge_details_3020_1045|roomchallenge_details_3008_1035|roomchallenge_details_3008_1045",
+      "en": "Elite Arsonist appears!",
+      "zh": "精英流寇纵毒者出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4937,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1036|roomchallenge_details_3001_1046|roomchallenge_details_3020_1036|roomchallenge_details_3020_1046|roomchallenge_details_3008_1036|roomchallenge_details_3008_1046",
+      "en": "Elite Yaksha appears!",
+      "zh": "精英巡海夜叉出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4938,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1037|roomchallenge_details_3001_1047|roomchallenge_details_3020_1037|roomchallenge_details_3020_1047|roomchallenge_details_3008_1037|roomchallenge_details_3008_1047",
+      "en": "Elite Corrupt Monk appears!",
+      "zh": "精英虚妄僧出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4939,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1048|roomchallenge_details_3020_1048|roomchallenge_details_3008_1048",
+      "en": "All enemies become Yaksha of the Seas!",
+      "zh": "敌人都变成巡海夜叉了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4940,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1049|roomchallenge_details_3020_1049|roomchallenge_details_3008_1049",
+      "en": "All enemies become Bandit Hermit!",
+      "zh": "敌人都变成马贼隐士了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4941,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1050|roomchallenge_details_3001_1080|roomchallenge_details_3020_1050|roomchallenge_details_3020_1080|roomchallenge_details_3008_1050",
+      "en": "Movement speed is decreased for a short time whenever your shield/armor breaks!",
+      "zh": "英雄被破盾或破甲后短暂减速！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4942,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1051|roomchallenge_details_3020_1051|roomchallenge_details_3008_1051",
+      "en": "Delay monster's death time when it is killed!",
+      "zh": "怪物被击杀时，延迟其死亡时间！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4943,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1052|roomchallenge_details_3001_1079|roomchallenge_details_3001_1124|roomchallenge_details_3020_1052|roomchallenge_details_3020_1079|roomchallenge_details_3008_1052",
+      "en": "Monster will heal other monsters around based on lost HP",
+      "zh": "怪物会根据已损失生命值治疗周围的其他怪物！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4944,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1053|roomchallenge_details_3001_1081|roomchallenge_details_3020_1053|roomchallenge_details_3020_1081|roomchallenge_details_3008_1053",
+      "en": "After monsters are injured, 60% of DMG taken to HP will be recovered over 4s",
+      "zh": "怪物受到伤害后，4秒内回复此伤害60%的生命值！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 4945,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1054|roomchallenge_details_3001_1082|roomchallenge_details_3020_1054|roomchallenge_details_3020_1082|roomchallenge_details_3008_1054",
+      "en": "Monsters are shielded and are immune to damage and all other negative effects. Shields break 1s after being hit!",
+      "zh": "怪物首次受伤时，短时间内免疫伤害和控制！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4946,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1055|roomchallenge_details_3001_1092|roomchallenge_details_3020_1055|roomchallenge_details_3020_1092|roomchallenge_details_3008_1055",
+      "en": "Trigger slow-down effect once getting close to the monster",
+      "zh": "贴近怪物时触发减速效果！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4947,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1056|roomchallenge_details_3001_1083|roomchallenge_details_3001_1126|roomchallenge_details_3020_1056|roomchallenge_details_3020_1083|roomchallenge_details_3008_1056",
+      "en": "The fewer enemies remain, the stronger they get.",
+      "zh": "剩余怪物数量越少，怪物属性越强！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4948,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1057|roomchallenge_details_3001_1084|roomchallenge_details_3020_1057|roomchallenge_details_3020_1084|roomchallenge_details_3008_1057",
+      "en": "Traps will be spawned beneath the hero once in a while",
+      "zh": "每隔一段时间会在英雄脚下生成陷阱！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4949,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1058|roomchallenge_details_3001_1071|roomchallenge_details_3001_1072|roomchallenge_details_3020_1058|roomchallenge_details_3020_1071|roomchallenge_details_3020_1072|roomchallenge_details_3008_1058|roomchallenge_details_3008_1071|roomchallenge_details_3008_1072",
+      "en": "Attack Dragon Qian to get rewards!",
+      "zh": "攻击钱龙获得奖励！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4950,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1059|roomchallenge_details_3020_1059|roomchallenge_details_3008_1059",
+      "en": "Prevent enemies from destroying the seal",
+      "zh": "阻止敌人破坏封印",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4951,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1060|roomchallenge_details_3001_1061|roomchallenge_details_3020_1060|roomchallenge_details_3020_1061|roomchallenge_details_3008_1060|roomchallenge_details_3008_1061",
+      "en": "Elite Spearman appears!",
+      "zh": "精英右矛兵出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4952,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1062|roomchallenge_details_3020_1062|roomchallenge_details_3008_1062",
+      "en": "Stone Monsters show up, don't shoot them!",
+      "zh": "小心射击，不要惊醒石化怪物！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4953,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1063|roomchallenge_details_3001_1064|roomchallenge_details_3020_1063|roomchallenge_details_3020_1064|roomchallenge_details_3008_1063|roomchallenge_details_3008_1064",
+      "en": "Elite Lobster appears!",
+      "zh": "精英敖龙出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4954,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1065|roomchallenge_details_3001_1066|roomchallenge_details_3020_1065|roomchallenge_details_3020_1066|roomchallenge_details_3008_1065|roomchallenge_details_3008_1066",
+      "en": "Elite Hermit appears!",
+      "zh": "精英马贼隐士出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4955,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1067|roomchallenge_details_3001_1068|roomchallenge_details_3020_1067|roomchallenge_details_3020_1068|roomchallenge_details_3008_1067|roomchallenge_details_3008_1068",
+      "en": "Elite Kappa appears!",
+      "zh": "精英河童出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4956,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1073|roomchallenge_details_3020_1073",
+      "en": "All enemies transform into Horsehead or Horned Beetle upon being defeated.",
+      "zh": "敌人被击败后化身马头锐士或独角金龟!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4957,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1074|roomchallenge_details_3001_1122|roomchallenge_details_3020_1074",
+      "en": "All enemies transform into Dark-faced Bandit or Desert Boar upon being defeated.",
+      "zh": "敌人被击败后化身黑面流寇或大漠幼豚!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4958,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1075|roomchallenge_details_3001_1123|roomchallenge_details_3020_1075",
+      "en": "All enemies transform into White Shark or Exploding Lantern Spirit upon being defeated.",
+      "zh": "敌人被击败后化身白鲛或自爆灯笼鬼!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4959,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1076|roomchallenge_details_3020_1076",
+      "en": "Weapons won't trigger $text in this area. The limited effect will be changed upon reloading.",
+      "zh": "当前区域武器无法触发$text，换弹后切换随机元素异常类型!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4960,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1077|roomchallenge_details_3020_1077",
+      "en": "Enemy attacks always inflict Elemental Effects. Remove all effects and be immune to them for 1s upon dashing, killing, and using the primary skill.",
+      "zh": "怪物的攻击必定触发元素异常！使用冲刺/主要技能或击败敌人后可解除元素异常，并免疫元素异常，持续1秒!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4961,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1078|roomchallenge_details_3001_1130|roomchallenge_details_3020_1078",
+      "en": "Enemies have become enhanced! Players gain [Copycat] temporarily!",
+      "zh": "敌人都变成强化怪了！玩家获得临时灵佑【狩猎季节】!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4962,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1085|roomchallenge_details_3001_1139|roomchallenge_details_3020_1085",
+      "en": "All enemies become Nihilation Monk!",
+      "zh": "敌人都变成虚无僧了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4963,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1086|roomchallenge_details_3020_1086",
+      "en": "Monsters will rage and be immune to death upon taking lethal DMG. They'll be killed only when all monsters rage.",
+      "zh": "怪物被击败时，免疫死亡并进入狂暴状态，区域内的怪物均进入狂暴状态时才能被消灭!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4964,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1087|roomchallenge_details_3020_1087|roomchallenge_details_3008_1087",
+      "en": "All enemies will transform into Arctic Walrus after being defeated!",
+      "zh": "敌人被击败后化身雪地原住！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4965,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1088|roomchallenge_details_3001_1089|roomchallenge_details_3001_1090|roomchallenge_details_3001_1091|roomchallenge_details_3001_1116|roomchallenge_details_3001_1117|roomchallenge_details_3001_1118|roomchallenge_details_3020_1088|roomchallenge_details_3020_1089|roomchallenge_details_3020_1090|roomchallenge_details_3020_1091|roomchallenge_details_3001_1146|roomchallenge_details_3001_1147|roomchallenge_details_3001_1148|roomchallenge_details_3001_1149|roomchallenge_details_3001_1150|roomchallenge_details_3001_1151|roomchallenge_details_3001_1157|roomchallenge_details_3001_1158|roomchallenge_details_3001_1110|roomchallenge_details_3001_1168|roomchallenge_details_3001_1169|roomchallenge_details_3001_1170",
+      "en": "Innumerable elite monsters are coming!",
+      "zh": "大量精英怪出现！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4966,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1093|roomchallenge_details_3001_1094|roomchallenge_details_3020_1093|roomchallenge_details_3020_1094",
+      "en": "Elite Mandrill Cavalry appears!",
+      "zh": "精英魈骑兵出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4967,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1095|roomchallenge_details_3001_1096|roomchallenge_details_3020_1095|roomchallenge_details_3020_1096",
+      "en": "The Elite Thunderous Stalker appears!",
+      "zh": "精英雷鸣猎手出现了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4968,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1097|roomchallenge_details_3020_1097",
+      "en": "All enemies become Kung Fu Monkey!",
+      "zh": "敌人都变成六耳了！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4969,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1098|roomchallenge_details_3001_1127|roomchallenge_details_3020_1098",
+      "en": "All enemies transform into Mountain Guard or Arctic Walrus upon being defeated.",
+      "zh": "敌人被击败后化身雪山守卫或雪地原住！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4970,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1099|roomchallenge_details_3020_1099",
+      "en": "Increase hero's movement speed, but take DMG equivalent to 10% of your total HP upon using Dash.",
+      "zh": "英雄移动速度增加，但使用冲刺技能会受到当前生命总值10%的伤害！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4971,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1100|roomchallenge_details_3020_1100",
+      "en": "Enemies gain a large movement speed bonus upon taking DMG, but the bonus will decay quickly.",
+      "zh": "敌人受到伤害时会获得大幅移动速度加成，加成会迅速衰减！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4972,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1101",
+      "en": "+50% DMG to enemies within 16m, and only deal 1 DMG to enemies beyond 16m.",
+      "zh": "对16米范围内的敌人造成的伤害提升50%，对16米范围外的敌人仅造成1点伤害！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4973,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1102|roomchallenge_details_3020_1102",
+      "en": "When keep dealing Weapon DMG or Skill DMG, the DMG dealt will decrease gradually. This effect will disappear if the other kind of DMG is dealt.",
+      "zh": "持续造成武器伤害（或技能伤害）时，该种伤害会减少。造成另一种伤害后该效果消失！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4974,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1103|roomchallenge_details_3020_1103",
+      "en": "The more types of Elemental Effects on one enemy, the less DMG it will take.",
+      "zh": "敌人身上的元素异常类型越多，受到的伤害越少！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4975,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1104|roomchallenge_details_3020_1104",
+      "en": "Enemies will be instantly defeated by a Crit Hit with <color=yellow>Foundry</color>. -90% DMG dealt with any other weapon.",
+      "zh": "敌人被<color=yellow>熔炉</color>命中弱点时会被立即击败，非熔炉造成的伤害减少90%！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4976,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1105|roomchallenge_details_3020_1105",
+      "en": "60% of the DMG an enemy takes will take effect in the next 6s instead of immediately. The enemy will be exempted from remaining DMG that hasn't taken effect, once it deals DMG to a player.",
+      "zh": "敌人所受的60%伤害会在6秒内持续扣除，对玩家造成伤害后会减免剩余伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 4977,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1106|roomchallenge_details_3020_1106",
+      "en": "Weapons won't trigger $text in this area. The limited effect will be changed upon using Dash.",
+      "zh": "当前区域武器无法触发$text，使用冲刺技能后切换随机元素异常类型!",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5003,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_2343",
+      "en": "A strange creature that rambles between reality and illusion, collecting valuables of unknown origin.",
+      "zh": "游走在真实与虚幻间的奇妙生物，收藏着大量不知来源的贵重物品。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5013,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1070",
+      "en": "Kill [ABYSSAL SERPENT] 2 times on elite or higher difficulty",
+      "zh": "精英及以上难度中击败【虬蛇】2次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5014,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1071",
+      "en": "Kill [Elite Kappa] 1 time.",
+      "zh": "击败【精英河童】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5015,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1072",
+      "en": "Kill [Umbrella Spirit] 10 times with a Crit.",
+      "zh": "暴击击败【伞妖】10次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5016,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1073",
+      "en": "Kill [Dragon Qian] 1 time on elite or higher difficulty.",
+      "zh": "精英及以上难度击败【钱龙】1次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5022,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6112",
+      "en": "Dedicative",
+      "zh": "奉献的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5023,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6113",
+      "en": "Commander",
+      "zh": "指挥的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5024,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6114",
+      "en": "Cloning",
+      "zh": "分裂的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5025,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6115",
+      "en": "Inherited",
+      "zh": "传承的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5049,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1074",
+      "en": "No controller detected. Please press any button on your controller or connect a new controller.",
+      "zh": "无活动手柄，请按下手柄上的按钮或连接新手柄以激活",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5050,
+      "section": "NormalText",
+      "rawKey": "monsteraf_name_6116",
+      "en": "Split",
+      "zh": "分裂后的",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5057,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1075",
+      "en": "Delete the record.",
+      "zh": "删除记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5058,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1076",
+      "en": "Empty all records.",
+      "zh": "清空记录",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5059,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1075",
+      "en": "This operation will delete this record, do you confirm?",
+      "zh": "该操作会删除该条记录，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5060,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1076",
+      "en": "This operation will wipe out all the records, do you confirm?",
+      "zh": "该操作会清空所有记录，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5081,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1001",
+      "en": "Spiritual Link",
+      "zh": "灵气连接",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5082,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1002",
+      "en": "Mysterious Jokul",
+      "zh": "诡谲雪山",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5083,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1001",
+      "en": "Affected by the Spiritual Aura, Occult Scrolls, Weapons and Ascensions will offer additional buffs in a specific combination.",
+      "zh": "受灵气影响，秘卷、武器、觉醒在特定组合下能为英雄提供额外的增益效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5084,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1002",
+      "en": "The overflowing demonic aura makes creatures on Hyperborean Jokul more powerful.",
+      "zh": "肆溢的妖气让雪山上的生灵更加强大",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5099,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1014",
+      "en": "Bell Supply",
+      "zh": "铃铛补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5100,
+      "section": "NormalText",
+      "rawKey": "shopitem_name_1015",
+      "en": "Bracelet Supply",
+      "zh": "灵镯补给",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5101,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1014",
+      "en": "Refill [Blazing Meteor] to the maximum",
+      "zh": "补充【火陨】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5102,
+      "section": "NormalText",
+      "rawKey": "shopitem_desc_1015",
+      "en": "Refill [Essence Chain] to the maximum",
+      "zh": "补充【镇妖】至储存上限",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5106,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2017|c_syschat_name_1033",
+      "en": "Bizarre Dream",
+      "zh": "怪奇梦境",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5107,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2017",
+      "en": "Bizarre Dream is an extent mode of Reincarnation. Variety of experiences here are waiting to give you a totally different journey.",
+      "zh": "怪奇梦境是轮回难度的一个扩展模式，你可以自由选择想要体验的内容，来一场不一样的轮回之旅。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5162,
+      "section": "NormalText",
+      "rawKey": "frame_name_1010|achievement_name_1205",
+      "en": "Legend of Crimson Fox",
+      "zh": "赤狐传说",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5163,
+      "section": "NormalText",
+      "rawKey": "frame_name_1011|achievement_name_1206",
+      "en": "Soul Taker",
+      "zh": "摄魂夺魄",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5164,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1010",
+      "en": "In single player at Nightmare or above difficulty, defeat any boss with Spiritual Flame only",
+      "zh": "单人游戏下，仅使用炽炎有灵击败任意一个噩梦或以上难度的首领",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5165,
+      "section": "NormalText",
+      "rawKey": "frame_desc_1011",
+      "en": "Defeat 10 or more enemies in one single Soul Strike",
+      "zh": "单次使用破魂击败10个或以上的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5166,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1103",
+      "en": "Temporary Close",
+      "zh": "告一段落",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5167,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1201",
+      "en": "Born of Fire",
+      "zh": "浴火重生",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5168,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1202",
+      "en": "Victory of Xing Zhe",
+      "zh": "行者之胜",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5169,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1203",
+      "en": "Spare No Effort",
+      "zh": "不遗余力",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5170,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1204",
+      "en": "Deadly Strike",
+      "zh": "致命打击",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5171,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1207",
+      "en": "Pragmatist",
+      "zh": "实用套路",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5172,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1208",
+      "en": "Return to the Apex",
+      "zh": "再临绝顶",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5173,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1209",
+      "en": "Hell Hunter",
+      "zh": "地狱猎手",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5174,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1103",
+      "en": "Complete all achivements of Gunfire Reborn base game",
+      "zh": "完成《枪火重生》本体所有成就",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5175,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1201|frame_desc_2016|frame_desc_2043",
+      "en": "Win a game as Li.",
+      "zh": "使用璃通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5176,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1202|frame_desc_2015|frame_desc_2042",
+      "en": "Win a game as Xing Zhe.",
+      "zh": "使用行者通关任意难度",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5177,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1203",
+      "en": "Consume all energy to cast Spiritual Flame for 200 times",
+      "zh": "使用璃，累计消耗全部能量释放炽炎有灵200次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5178,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1204",
+      "en": "Defeat 500 enemies with Soul Strike",
+      "zh": "使用行者，累计使用破魂击败500个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5179,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1205",
+      "en": "Obtain Li's exclusive level frame.",
+      "zh": "获得璃的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5180,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1206",
+      "en": "Obtain Xing Zhe's exclusive level frame.",
+      "zh": "获得行者的专属等级边框",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5181,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1207",
+      "en": "Acquire 15 different effects of Spiritual Link",
+      "zh": "累计获得15种不同的灵气连接效果",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5182,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1208",
+      "en": "Finish Mysterious Jokul",
+      "zh": "通关诡谲雪山",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5183,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1209",
+      "en": "Defeat 30 enhanced Elite monster",
+      "zh": "累计击败30个强化精英怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5197,
+      "section": "NormalText",
+      "rawKey": "model_desc_2344|model_desc_2345|model_desc_2346",
+      "en": "Keep moving and avoid Copper Mine from Dragon Qian's clone.",
+      "zh": "保持移动，及时躲避钱龙分身抛出的铜币手雷！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5255,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1506|unlock_unlockdesc_1507|unlock_unlockdesc_1508|unlock_unlockdesc_1509",
+      "en": "[Visitors of Spirit Realm] Exclusive Weapon",
+      "zh": "【灵界来客】专属武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5260,
+      "section": "NormalText",
+      "rawKey": "wordtips_name_1021",
+      "en": "Spore DMG",
+      "zh": "孢子伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5261,
+      "section": "NormalText",
+      "rawKey": "wordtips_desc_1021",
+      "en": "Spore DMG is equal to the total base DMG divided by the total projectiles of your both weapons. Boosted by Weapon DMG bonuses.",
+      "zh": "伤害数值基于武器1、武器2的总基础伤害除以总弹道数，且受武器伤害加成影响",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5263,
+      "section": "NormalText",
+      "rawKey": "build_name_3001_1134|build_name_3008_1134",
+      "en": "Pillar Explosion",
+      "zh": "石柱爆炸",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5306,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1084",
+      "en": "Discard (Hold)",
+      "zh": "丢弃（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5374,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_desc_3001_1107|roomchallenge_desc_3001_1108|roomchallenge_desc_3001_1109",
+      "en": "Use <color=#C34BDF>Freezing Timer</color> to find out the real Dragon Qian and defeat it.",
+      "zh": "运用<color=#C34BDF>凝时秒表</color>，找到并击败真正的钱龙获得奖励！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5375,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_windesc_3001_1107|roomchallenge_windesc_3001_1108|roomchallenge_windesc_3001_1109",
+      "en": "Use <color=#C34BDF>Freezing Timer</color> to find out the real Dragon Qian and defeat it.",
+      "zh": "运用<color=#C34BDF>凝时秒表</color>，找到并击败真正的钱龙获得奖励！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5376,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_losedesc_3001_1107|roomchallenge_losedesc_3001_1108|roomchallenge_losedesc_3001_1109",
+      "en": "Use <color=#C34BDF>Freezing Timer</color> to find out the real Dragon Qian and defeat it.",
+      "zh": "运用<color=#C34BDF>凝时秒表</color>，找到并击败真正的钱龙获得奖励！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 5377,
+      "section": "NormalText",
+      "rawKey": "roomchallenge_details_3001_1107|roomchallenge_details_3001_1108|roomchallenge_details_3001_1109",
+      "en": "Use <color=#C34BDF>Freezing Timer</color> to find out the real Dragon Qian and defeat it.",
+      "zh": "运用<color=#C34BDF>凝时秒表</color>，找到并击败真正的钱龙获得奖励！",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5385,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6082|clientsg_button_1087_1",
+      "en": "Exit",
+      "zh": "退出",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5387,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1077",
+      "en": "Missing resources! Please check the integrity of the client or reinstall the game.",
+      "zh": "检测到资源缺失！建议您检测客户端的完整性或重新安装客户端后进行游戏。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5397,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1085",
+      "en": "Rotate",
+      "zh": "旋转",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5398,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1078|clientsg_desc_1085|clientsg_desc_1118",
+      "en": "Save the changes?",
+      "zh": "是否保存当前的改动？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5399,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1078_2|clientsg_button_1079_2|clientsg_button_1085_3|clientsg_button_1118_2|clientsg_button_1129_2|clientsg_button_1136_2",
+      "en": "Not Apply",
+      "zh": "不保存",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5400,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1079",
+      "en": "Exiting now. Save the changes?",
+      "zh": "即将退出该界面，是否保存当前改动？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5405,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1080",
+      "en": "It seems that your ID is contaminated for some reasons. Better change another one.",
+      "zh": "当前昵称被墨迹污染，无法正常显示，请及时更换。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5406,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1081",
+      "en": "The battle field seems to be full of ashes right now. Better remain silence for a while.",
+      "zh": "战场硝烟弥漫，喉咙不畅，暂时无法发声",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5407,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1082",
+      "en": "Do you want to report {0}? If the offensive ID is confirmed, the player will be forced to change their ID.",
+      "zh": "你确定举报{0}吗？若检测到玩家昵称存在违规，则执行改名处罚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5408,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1083",
+      "en": "Do you want to report {0}? If the offensive language is confirmed, the player will be suspended for chatting.",
+      "zh": "你确定举报{0}吗？若检测到玩家聊天内容存在违规，则执行禁言处罚",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5502,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6083",
+      "en": "Absorb",
+      "zh": "抓取",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5503,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6084",
+      "en": "Place",
+      "zh": "放置",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5504,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6085",
+      "en": "Pin on Top",
+      "zh": "固定查看详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5510,
+      "section": "NormalText",
+      "rawKey": "coursewindows_name_2018|commonnotify_desc_9343",
+      "en": "Spiritual Assault",
+      "zh": "灵界狂潮",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5511,
+      "section": "NormalText",
+      "rawKey": "coursewindows_desc_2018",
+      "en": "Spiritual Assault is a new game mode. You can add Spiritual Jade to the Spirit Concentrator to make your own combination of bonus effects. By defeating enemies, you can level up and get rewards. Survive to the end, and face the final challenge.",
+      "zh": "灵界狂潮是一个全新的游戏模式。战场外可以在聚灵阵中自由添加灵玉，获得专属效果。战场内击败敌人获得经验，领取升级奖励。努力生存，完成最终挑战。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5512,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_2001",
+      "en": "Quick Teleport",
+      "zh": "快速传送",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5515,
+      "section": "NormalText",
+      "rawKey": "clientsg_name_1084",
+      "en": "Unstuck",
+      "zh": "卡住脱离",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5516,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1084",
+      "en": "About to leave the current spot. Confirm?",
+      "zh": "即将脱离当前位置，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5517,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1084_1",
+      "en": "Confirm",
+      "zh": "确定",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5530,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6086",
+      "en": "Details",
+      "zh": "查看详情",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5539,
+      "section": "NormalText",
+      "rawKey": "levelconfig_name_1301301|commonnotify_desc_9400|levelconfig_name_1301302",
+      "en": "Mid Fjord",
+      "zh": "山海之间",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5545,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1301",
+      "en": "Greater Evil Exorcised",
+      "zh": "幽冥鬼尽",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5546,
+      "section": "NormalText",
+      "rawKey": "achievement_name_1302",
+      "en": "Spiritual Jade",
+      "zh": "灵玉达人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5547,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1301|frame_desc_2018",
+      "en": "Defeat GLUTTONY for the first time.",
+      "zh": "第一次击败吞天",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5548,
+      "section": "NormalText",
+      "rawKey": "achievement_desc_1302",
+      "en": "Unlock 20 Spiritual Jade in [Spiritual Assault].",
+      "zh": "在灵界狂潮中累计解锁20个灵玉",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5549,
+      "section": "NormalText",
+      "rawKey": "monstergallery_desc_3902",
+      "en": "Over the Northern skyline, a purple aura spread all over the sky. It was supposed to be an auspicious sign, but as the sky became dark, the earth became darker, and the Evil Spirit tormented the continent, people started to realize that it was the source of the ominous disasters. The rumors say the unknown visitor from the Spiritual Realm can devour the whole world and overshadow the Sun, so it was named GLUTTONY. More secrets remain to be found by any late-comers.",
+      "zh": "极天之北，紫气横空。初以为祥瑞，须臾天昏地暗，妖气肆意，方知其为祸祟之始。其自成一界，有旅者偶然间进得此地，远观其吞吐万物，遮天蔽日，故名“吞天”。有翻山覆海之威，腐化心神之能。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5672,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16015",
+      "en": "Defeat 300 Lantern Spirits in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计击败300只灯笼鬼",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5673,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16020",
+      "en": "Deal 500 Crit Hits in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计造成500次暴击伤害",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5674,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16021",
+      "en": "Defeat 50 Enhanced monsters in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计击败50只强化怪",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5675,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16025",
+      "en": "Cast Secondary Skills 200 times in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计使用200次次要技能",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5676,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16028",
+      "en": "Clear [Spiritual Assault] once as any Hero.",
+      "zh": "使用任意英雄通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5677,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16030",
+      "en": "Dash 100 times in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计冲刺100次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5678,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16032",
+      "en": "Get revived 5 times in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计被救助5次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5679,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16033",
+      "en": "Revive teammates 10 times in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计救助10次队友",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5680,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16039",
+      "en": "Revive by using Essence 3 times in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计使用精魄复活3次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5681,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16041",
+      "en": "Pick up 100 buns in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】累计拾取100个包子",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5682,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16046",
+      "en": "Purchase 30 weapons from the Peddler in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】的行脚商处累计购买30次武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5683,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16048",
+      "en": "Enhance weapons 30 times at the Craftsman in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】的工匠处累计强化30次武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5684,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16049",
+      "en": "Reforge weapons 30 times at the Craftsman in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】的工匠处累计重铸30次武器",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5685,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16054",
+      "en": "Spend 10,000 copper at the Craftsman in [Spiritual Assault].",
+      "zh": "在【灵界狂潮】的工匠处累计消耗10000铜币",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5686,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16055",
+      "en": "Cast Energy Orb or Smoke Grenade 100 times as [Crown Prince] in [Spiritual Assault].",
+      "zh": "使用【太子】在【灵界狂潮】中累计施放100次源力法球或烟雾手雷",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5687,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16056",
+      "en": "Clear [Spiritual Assault] once as [Crown Prince].",
+      "zh": "使用【太子】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5688,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16057",
+      "en": "Clear [Spiritual Assault] once as [Ao Bai].",
+      "zh": "使用【敖乌】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5689,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16058",
+      "en": "Cast Dual-Wield 10 times at [Ao Bai] in [Spiritual Assault].",
+      "zh": "使用【敖乌】在【灵界狂潮】中累计施放10次精英双持",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5690,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16059",
+      "en": "Clear [Spiritual Assault] once as [Qing Yan].",
+      "zh": "使用【青燕】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5691,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16060",
+      "en": "Cast Leap or Cleave 100 times as [Qing Yan] in [Spiritual Assault].",
+      "zh": "使用【青燕】在【灵界狂潮】中累计施放100次跃击或挥砍",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5692,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16061",
+      "en": "Defeat 100 enemies with Crit Hits as [Lei Luo] in [Spiritual Assault].",
+      "zh": "使用【雷落】在【灵界狂潮】中累计使用暴击击败100个敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5693,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16062",
+      "en": "Clear [Spiritual Assault] once as [Lei Luo].",
+      "zh": "使用【雷落】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5694,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16063",
+      "en": "Cast Swords Out 100 times as [Tao] in [Spiritual Assault].",
+      "zh": "使用【桃】在【灵界狂潮】中累计施放100次出鞘",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5695,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16064",
+      "en": "Clear [Spiritual Assault] once as [Tao].",
+      "zh": "使用【桃】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5696,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16065",
+      "en": "Cast [Striking Punch] 100 times as [Qian Sui] in [Spiritual Assault].",
+      "zh": "使用【千岁】在【灵界狂潮】中累计施放100次冲拳",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5697,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16066",
+      "en": "Clear [Spiritual Assault] once as [Qian Sui].",
+      "zh": "使用【千岁】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5698,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16067",
+      "en": "Clear [Spiritual Assault] once as [Xing Zhe].",
+      "zh": "使用【行者】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5699,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16068",
+      "en": "Cast [Soul Strike] or [Essence Chain] 100 times as [Xing Zhe] in [Spiritual Assault].",
+      "zh": "使用【行者】在【灵界狂潮】中累计施放100次破魂或镇妖",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5700,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16069",
+      "en": "Clear [Spiritual Assault] once as [Li].",
+      "zh": "使用【璃】通关一次【灵界狂潮】",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5701,
+      "section": "NormalText",
+      "rawKey": "newunlock_desc_16070",
+      "en": "Defeat 100 enemies affected by Burning as [Li] in [Spiritual Assault].",
+      "zh": "使用【璃】在【灵界狂潮】中累计击败100个处于燃烧异常的敌人",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5702,
+      "section": "NormalText",
+      "rawKey": "clientsg_button_1085_2",
+      "en": "Apply and Ready",
+      "zh": "保存并出战",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5703,
+      "section": "NormalText",
+      "rawKey": "loadingtipstxt_desc_1110",
+      "en": "The Crystal is Gluttony's weakness. Precise aim can cause huge damage.",
+      "zh": "吞天身上的水晶是其弱点，精准射击可造成可观的伤害。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5704,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1086",
+      "en": "Hero selection will be changed. Do you confirm?",
+      "zh": "即将切换出战英雄，是否确认？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5706,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6087",
+      "en": "Official Site",
+      "zh": "官方网站",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5718,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1261",
+      "en": "Kill [Lightning Swordsman] 15 times.",
+      "zh": "击败【流寇电刀手】15次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5719,
+      "section": "NormalText",
+      "rawKey": "unlock_unlockdesc_1262",
+      "en": "Kill [Venomous Lizard] 20 times.",
+      "zh": "击败【剧毒沙蜥】20次",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5728,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_6089",
+      "en": "Press {0} to select a reward",
+      "zh": "使用{0}选择奖励",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5733,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1086",
+      "en": "Ready (Hold)",
+      "zh": "准备就绪（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5734,
+      "section": "NormalText",
+      "rawKey": "conversation_desc_1087",
+      "en": "Cancel (Hold)",
+      "zh": "取消准备（长按）",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5772,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1087",
+      "en": "Service is unavailable due to maintenance.",
+      "zh": "正在进行维护，无法进入游戏",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5783,
+      "section": "NormalText",
+      "rawKey": "throw_name_1426",
+      "en": "Hardwood Missile",
+      "zh": "硬木飞弹",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5784,
+      "section": "NormalText",
+      "rawKey": "throw_desc_1426|throw_desc_1440",
+      "en": "Fire a missile that explodes upon impact, dealing 500 normal DMG to all enemies within a 4m radius. <color=#E0C480> Hitting on Iron Wing will restore 25% of its HP. </color> (DMG of Iron Wing - Fire Mode is equal to Nona's Hardwood Missile).",
+      "zh": "发射一枚飞弹，命中后将会爆炸，对周围4米范围内的敌人造成500点普通伤害。<color=#E0C480>命中铁翼时会为其回复25%生命值。</color>（铁翼-火力模式的伤害与小玖的硬木飞弹相同）。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5857,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_name_1003",
+      "en": "Lone Wolf",
+      "zh": "百里单骑",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5858,
+      "section": "NormalText",
+      "rawKey": "newpatternconfig_desc_1003",
+      "en": "Only available in single play. Enemies will be fiercer. You can choose 1 extra general Spiritual Blessing before a run for free.",
+      "zh": "仅限单人冒险。敌人的攻势将变得更加汹涌。由于旅途艰险，英雄可携带一个通用灵佑进入战场",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 5912,
+      "section": "NormalText",
+      "rawKey": "clientsg_desc_1088",
+      "en": "Are your sure you want to give up this Occult Scrolls selection?",
+      "zh": "你确定要放弃这次秘卷选择吗？",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6030,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_name_3020_1002|phasechallenge_name_3020_2002",
+      "en": "Dragon Hunt",
+      "zh": "狩猎钱龙",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6031,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_name_3020_1003|phasechallenge_name_3020_2003",
+      "en": "Treasure Hunt",
+      "zh": "限时寻宝",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 6032,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_preparedesc_3020_1001|phasechallenge_preparedesc_3020_1002|phasechallenge_preparedesc_3020_2001|phasechallenge_preparedesc_3020_2002",
+      "en": "Get ready! The challenge is about to begin!",
+      "zh": "挑战即将开始",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6033,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_preparedesc_3020_1003|phasechallenge_preparedesc_3020_2003",
+      "en": "Move to the treasure hunting areas!",
+      "zh": "请尽快前往寻宝区域！",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6034,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_startdesc_3020_1001|phasechallenge_startdesc_3020_2001",
+      "en": "Dragon Treasure",
+      "zh": "钱龙秘藏",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6035,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_startdesc_3020_1002|phasechallenge_startdesc_3020_2002",
+      "en": "Dragon Hunt",
+      "zh": "狩猎钱龙",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6036,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_startdesc_3020_1003|phasechallenge_startdesc_3020_2003",
+      "en": "Treasure Hunt",
+      "zh": "限时寻宝",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6037,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_windesc_3020_1001|phasechallenge_windesc_3020_2001",
+      "en": "Dragon Treasure",
+      "zh": "钱龙秘藏",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6038,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_windesc_3020_1002|phasechallenge_windesc_3020_2002",
+      "en": "Dragon Hunt",
+      "zh": "狩猎钱龙",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6039,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_windesc_3020_1003|phasechallenge_windesc_3020_2003",
+      "en": "Treasure Hunt",
+      "zh": "限时寻宝",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 6040,
+      "section": "NormalText",
+      "rawKey": "phasechallenge_losedesc_3020_1001|phasechallenge_losedesc_3020_2001",
+      "en": "Dragon Treasure",
+      "zh": "钱龙秘藏",
+      "wrapFont": false
+    }
+  ]
+}
