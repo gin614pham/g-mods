@@ -21,11 +21,14 @@ Mỗi game nằm trong một thư mục độc lập tại `games/<ten-game>/` k
 
 ```text
 g-mods/
+├── AGENTS.md                        # Quy chuẩn toàn repo dành cho các AI agent
+├── .agents/skills/                  # Bộ skill hướng dẫn quy trình cho agent
 ├── README.md                        # Trang chủ tổng hợp (Tiếng Anh, bản chính)
 ├── README.vi.md                     # Trang chủ tổng hợp (Tiếng Việt)
 ├── .gitignore                       # Quy tắc ignore dùng chung cho tất cả game
 └── games/
     ├── gunfire-reborn/              # Gunfire Reborn — Gói Việt hóa GVi
+    │   ├── AGENTS.md
     │   ├── README.md
     │   ├── README.vi.md
     │   ├── package.json
