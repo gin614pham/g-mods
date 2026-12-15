@@ -6,6 +6,16 @@ Gói mở rộng ngôn ngữ Tiếng Việt (**Language Extension Pack** — `#G
 
 Toàn bộ **15.898 chuỗi văn bản** (`13.851 NormalText` + `2.047 SpecialText`) được dịch mới hoàn toàn từ **nguồn đối chiếu 2 chiều Tiếng Trung gốc (ZH) + Tiếng Anh (EN)**, đi kèm bảng thuật ngữ khóa cứng, bộ kiểm lỗi tự động và công cụ đóng gói thuần Node.js (không cần thư viện ngoài).
 
+## Phiên bản & Tương thích
+
+| Thông tin | Chi tiết |
+|---|---|
+| **Phiên bản Mod** | `v1.0.0` (2026-12-15) |
+| **Phiên bản Game hỗ trợ** | **Season 9 — Wonder Sigils (Huyền Phù Tạo Hóa)** · Steam Build ID `27305904` (Bản vá 2026-12-11, AppID `1217060`) |
+| **Nền tảng** | Steam PC |
+| **Độ phủ** | **15.898 / 15.898 dòng** (`13.851 NormalText` + `2.047 SpecialText`, đủ 16 Tướng) |
+| **Tên gói trong game** | `GVi` (`#GF_GVi.xlsx`) |
+
 ---
 
 ## Mục lục

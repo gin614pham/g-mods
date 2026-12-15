@@ -6,6 +6,16 @@ A complete Vietnamese **Language Extension Pack** (`#GF_GVi.xlsx`) for **Gunfire
 
 All **15,898 localization entries** (`13,851 NormalText` + `2,047 SpecialText`) are freshly translated using a **2-way reference from original Simplified Chinese (ZH) and English (EN)**, with a locked terminology glossary, automated tag/placeholder validation, and a zero-dependency Node.js build & update pipeline.
 
+## Version & Compatibility
+
+| Field | Value |
+|---|---|
+| **Mod Version** | `v1.0.0` (2026-12-15) |
+| **Supported Game Version** | **Season 9 — Wonder Sigils** · Steam Build ID `27305904` (Patch 2026-12-11, AppID `1217060`) |
+| **Platform** | Steam PC |
+| **Coverage** | **15,898 / 15,898 strings** (`13,851 NormalText` + `2,047 SpecialText`, all 16 Heroes) |
+| **Pack Name In-Game** | `GVi` (`#GF_GVi.xlsx`) |
+
 ---
 
 ## Table of Contents

@@ -8,9 +8,9 @@ A personal collection of game mods — primarily Vietnamese localization packs a
 
 ## Mods Catalog
 
-| Game | Mod | Type | Status | Quick Download | Documentation |
-|---|---|---|---|---|---|
-| **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.xlsx`) | Vietnamese Localization (ZH + EN reference, 15,898 strings) | Complete (100%) | [Download `#GF_GVi.xlsx`](games/gunfire-reborn/dist/%23GF_GVi.xlsx) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
+| Game | Mod | Game Version | Mod Version | Status | Quick Download | Documentation |
+|---|---|---|---|---|---|---|
+| **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.xlsx`) | Season 9 (*Wonder Sigils*) · Steam Build `27305904` (2026-12-11) | `v1.0.0` | Complete (15,898 / 15,898) | [Download `#GF_GVi.xlsx`](games/gunfire-reborn/dist/%23GF_GVi.xlsx) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
 
 ---
 

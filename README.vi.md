@@ -8,9 +8,9 @@ Kho lưu trữ tổng hợp các bản mod game cá nhân — chủ yếu là c�
 
 ## Danh sách Mod
 
-| Game | Bản Mod | Loại | Trạng thái | Tải nhanh | Hướng dẫn |
-|---|---|---|---|---|---|
-| **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.xlsx`) | Việt hóa chuẩn (đối chiếu ZH + EN, 15.898 dòng) | Hoàn thành (100%) | [Tải `#GF_GVi.xlsx`](games/gunfire-reborn/dist/%23GF_GVi.xlsx) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
+| Game | Bản Mod | Phiên bản Game | Phiên bản Mod | Trạng thái | Tải nhanh | Hướng dẫn |
+|---|---|---|---|---|---|---|
+| **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.xlsx`) | Season 9 (*Wonder Sigils*) · Steam Build `27305904` (2026-12-11) | `v1.0.0` | Hoàn thành (15.898 / 15.898) | [Tải `#GF_GVi.xlsx`](games/gunfire-reborn/dist/%23GF_GVi.xlsx) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
 
 ---
 
