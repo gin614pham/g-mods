@@ -1,8 +1,8 @@
 /**
- * Build Gunfire Reborn Language Extension Pack (#GF_ViPro.xlsx & #GF_ViPro.csv).
+ * Build Gunfire Reborn Language Extension Pack (#GF_GVi.xlsx & #GF_GVi.csv).
  *
  * Options:
- *   --name=<PackName>    Output suffix after "#GF_" (default: ViPro -> #GF_ViPro.xlsx)
+ *   --name=<PackName>    Output suffix after "#GF_" (default: GVi -> #GF_GVi.xlsx)
  *   --phase1-preview     Allow missing Phase 2 strings (falls back cleanly to EN)
  *   --skip-validate      Skip automated validation before building (not recommended)
  *   --install            Copy built .xlsx into Gunfire Reborn StreamingAssets/language/
@@ -25,7 +25,7 @@ const DEFAULT_GAME_LANG_DIR =
 
 export function runBuild({
   rootDir = ROOT,
-  packName = 'ViPro',
+  packName = 'GVi',
   phase1Preview = false,
   skipValidate = false,
   install = false,
@@ -126,7 +126,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const gameDirArg = argv.find((a) => a.startsWith('--game-dir='));
 
   const res = runBuild({
-    packName: nameArg ? nameArg.split('=')[1] : 'ViPro',
+    packName: nameArg ? nameArg.split('=')[1] : 'GVi',
     phase1Preview: argv.includes('--phase1-preview'),
     skipValidate: argv.includes('--skip-validate'),
     install: argv.includes('--install'),

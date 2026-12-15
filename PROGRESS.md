@@ -1,6 +1,6 @@
-# Tiến độ dịch — Gunfire Reborn VI Mod
+# Tiến độ dịch — Gunfire Reborn VI Mod (`GVi`)
 
-_Cập nhật: 2026-12-15 08:20 (+07)_
+_Cập nhật: 2026-12-15 (+07)_
 
 ## Tổng quan — HOÀN TẤT 100%
 
@@ -13,4 +13,4 @@ _Cập nhật: 2026-12-15 08:20 (+07)_
 ## Kiểm thử & Đóng gói
 - `npm test`: **5 / 5 PASS**
 - `npm run validate`: **15.898 / 15.898 translated — 0 hard errors**
-- `npm run build:install`: Đã xuất `dist/#GF_ViPro.xlsx`, `dist/#GF_ViPro.csv` và cài vào `E:\SteamLibrary\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\#GF_ViPro.xlsx`.
+- `npm run build:install`: Đã xuất `dist/#GF_GVi.xlsx`, `dist/#GF_GVi.csv` và cài vào `E:\SteamLibrary\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\#GF_GVi.xlsx`.
