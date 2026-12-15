@@ -1,17 +1,22 @@
-# Dependencies
+# Dependencies & virtual environments
 node_modules/
+__pycache__/
+.venv/
+venv/
 
-# Raw game exports (regenerate via in-game "Create translation")
-raw/
+# Raw game dumps & extracted original assets (per-game)
+**/raw/
 
-# Built intermediate files (keep the ready-to-install #GF_GVi.xlsx in GitHub for 1-click download)
-dist/*
-!dist/#GF_GVi.xlsx
+# Generated local QA / diff reports (per-game)
+**/reports/
 
-# Generated local QA / extract reports
-reports/
+# Build outputs (keep small ready-to-install packs explicitly whitelisted)
+games/*/dist/*
+!games/gunfire-reborn/dist/#GF_GVi.xlsx
+bin/
+obj/
 
-# Excel temporary lock files
+# Excel & temporary lock files
 ~$*.xlsx
 *.tmp
 
