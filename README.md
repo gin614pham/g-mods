@@ -29,9 +29,9 @@ Gói ngôn ngữ tùy chỉnh (**Language Extension Pack**) chính thức dành 
 | `npm run extract` | Trích xuất & ghép nguồn 2 chiều từ `raw/vi_template/` + `raw/zh_source/` |
 | `npm run validate` | Kiểm lỗi tự động toàn bộ bản dịch & xuất báo cáo `reports/qa-report.md` |
 | `npm run build` | Biên dịch `dist/#GF_ViPro.xlsx` và `dist/#GF_ViPro.csv` |
-| `npm run build -- --install` | Biên dịch và tự động copy thẳng vào thư mục game trên Steam |
-| `npm run build -- --phase1-preview --install` | Biên dịch bản thử nghiệm Đợt 1 (phần chưa dịch tự fallback sang Tiếng Anh) |
+| `npm run build:install` | Biên dịch và tự động copy thẳng vào thư mục game trên Steam |
+| `npm run build:preview` | Biên dịch bản thử nghiệm (phần chưa dịch tự fallback sang Tiếng Anh) và copy vào game |
 | `npm run update-diff` | Khi game ra Season/DLC mới: giữ nguyên câu cũ, chỉ xuất các lô câu mới/thay đổi |
 
 ### Tự chỉnh sửa câu dịch theo ý thích
-Mở file `data/overrides.json` và thêm cặp `"rawKey": "Câu dịch bạn muốn"` rồi chạy lại `npm run build -- --install`. Mọi nội dung trong `overrides.json` luôn có độ ưu tiên cao nhất và không bao giờ bị ghi đè khi cập nhật.
+Mở file `data/overrides.json` và thêm cặp `"rawKey": "Câu dịch bạn muốn"` rồi chạy lại `npm run build:install`. Mọi nội dung trong `overrides.json` luôn có độ ưu tiên cao nhất và không bao giờ bị ghi đè khi cập nhật.

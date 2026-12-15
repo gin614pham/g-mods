@@ -66,7 +66,7 @@ export function runBuild({
   const builtEntries = template.rows.map((row) => {
     const hit = map.get(row.rawKey);
     let innerText;
-    if (hit && hit.vi !== '') {
+    if (hit && (hit.vi !== '' || row.en === '')) {
       innerText = hit.vi;
       translatedCount++;
     } else if (phase1Preview) {
