@@ -11,7 +11,7 @@ A personal collection of game mods — primarily Vietnamese localization packs a
 | Game | Mod | Game Version | Mod Version | Status | Quick Download | Documentation |
 |---|---|---|---|---|---|---|
 | **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.xlsx`) | Season 9 (*Wonder Sigils*) · Steam Build `27305904` (2026-12-11) | `v1.0.0` | Complete (15,898 / 15,898) | [Download `#GF_GVi.xlsx`](games/gunfire-reborn/dist/%23GF_GVi.xlsx) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
-| **PUKEY GODDESS SHOT TRICK** (Steam PC) | `z_Vietnamese_P` (`~mods`, `es-419` slot) | `v1.0.1` · Steam Build `27263398` (UE 5.6) | `v1.0.0` | Complete (1,447 / 1,447) | [`dist/` (`pak`/`utoc`/`ucas`)](games/pukey-goddess-shot-trick/dist/) | [Guide (EN)](games/pukey-goddess-shot-trick/README.md) · [Hướng dẫn (VI)](games/pukey-goddess-shot-trick/README.vi.md) |
+| **PUKEY GODDESS SHOT TRICK** (Steam PC) | `z_Vietnamese_P` (`~mods`, `es-419` slot) | `v1.0.1` · Steam Build `27263398` (UE 5.6) | `v1.0.1` | Complete (1,447 / 1,447) | [`dist/` (`pak`/`utoc`/`ucas`)](games/pukey-goddess-shot-trick/dist/) | [Guide (EN)](games/pukey-goddess-shot-trick/README.md) · [Hướng dẫn (VI)](games/pukey-goddess-shot-trick/README.vi.md) |
 
 ---
 

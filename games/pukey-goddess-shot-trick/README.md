@@ -10,7 +10,7 @@ All **1,447 localization entries** across all **17 `DA_LocalizeTextData_*.uasset
 
 | Field | Value |
 |---|---|
-| **Mod Version** | `v1.0.0` (2026-12-12) |
+| **Mod Version** | `v1.0.1` (2026-12-15) |
 | **Supported Game Version** | **`v1.0.1`** (`1.0.1.3088`) · Steam Build ID `27263398` · AppID `4150720` (Unreal Engine 5.6 IoStore) |
 | **Platform** | Steam PC |
 | **Coverage** | **1,447 / 1,447 strings** across all 17 localization tables (`UI`, `System`, `Event`, `Battle`, `BarTalk`, `Bar_Femme`, `Bar_Souls`, `SoulsSkill`, `Trick`, `FamRule`, `Item`, `Drink`, `Help`, `Past`, `EndingCall`, `Trophy`, `DEMO`) |
@@ -50,7 +50,7 @@ All **1,447 localization entries** across all **17 `DA_LocalizeTextData_*.uasset
 - **Core gameplay terms**:
   - `酩酊トリック` → **`Mánh Say Xỉn`**
   - `ファムトリック` → **`Mánh của Femme`**
-  - `酔い度` → **`Độ say`**
+  - `酔い度` → **`Tửu lượng`** (`酔い度上限` → **`Giới hạn Tửu lượng`**)
   - `残機` → **`Mạng`**
 
 ---

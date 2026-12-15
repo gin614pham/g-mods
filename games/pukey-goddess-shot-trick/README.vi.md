@@ -10,7 +10,7 @@ Toàn bộ **1.447 dòng text** trong cả **17 file `DA_LocalizeTextData_*.uass
 
 | Mục | Thông tin |
 |---|---|
-| **Phiên bản Mod** | `v1.0.0` (2026-12-12) |
+| **Phiên bản Mod** | `v1.0.1` (2026-12-15) |
 | **Phiên bản Game hỗ trợ** | **`v1.0.1`** (`1.0.1.3088`) · Steam Build ID `27263398` · AppID `4150720` (Unreal Engine 5.6 IoStore) |
 | **Nền tảng** | Steam PC |
 | **Độ phủ** | **1.447 / 1.447 dòng** trên toàn bộ 17 bảng text (`UI`, `System`, `Event`, `Battle`, `BarTalk`, `Bar_Femme`, `Bar_Souls`, `SoulsSkill`, `Trick`, `FamRule`, `Item`, `Drink`, `Help`, `Past`, `EndingCall`, `Trophy`, `DEMO`) |
@@ -50,7 +50,7 @@ Toàn bộ **1.447 dòng text** trong cả **17 file `DA_LocalizeTextData_*.uass
 - **Thuật ngữ gameplay**:
   - `酩酊トリック` → **`Mánh Say Xỉn`**
   - `ファムトリック` → **`Mánh của Femme`**
-  - `酔い度` → **`Độ say`**
+  - `酔い度` → **`Tửu lượng`** (`酔い度上限` → **`Giới hạn Tửu lượng`**)
   - `残機` → **`Mạng`**
 
 ---

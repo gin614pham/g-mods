@@ -85,6 +85,9 @@ for (const [group, map] of Object.entries(translations)) {
     if (/Chiêu Say Xỉn|Chiêu của Femme/i.test(vi)) {
       warnings.push(`Used 'Chiêu' instead of 'Mánh' in ${group}.${key}`);
     }
+    if (/Độ say/i.test(vi)) {
+      warnings.push(`Used legacy term 'Độ say' instead of 'Tửu lượng' in ${group}.${key}`);
+    }
     if (/Femme Sœur/i.test(vi)) {
       warnings.push(`Used 'Femme Sœur' instead of 'Femme Soule' in ${group}.${key}`);
     }
