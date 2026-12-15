@@ -20,6 +20,8 @@ Each game lives in its own self-contained folder under `games/<game-slug>/` with
 
 ```text
 g-mods/
+├── AGENTS.md                  # Repository-wide standards for AI coding agents
+├── .agents/skills/            # Reusable step-by-step agent skills
 ├── README.md                  # Repository catalog (English, primary)
 ├── README.vi.md               # Repository catalog (Vietnamese)
 ├── .gitignore                 # Shared ignore rules across all games
