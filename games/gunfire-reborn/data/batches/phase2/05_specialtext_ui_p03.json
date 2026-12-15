@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 14291,
+      "rowIndex": 14293,
       "section": "SpecialText",
       "rawKey": "specialtext_440",
       "en": "Max Total DMG",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14292,
+      "rowIndex": 14294,
       "section": "SpecialText",
       "rawKey": "specialtext_441",
       "en": "Skill",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14293,
+      "rowIndex": 14295,
       "section": "SpecialText",
       "rawKey": "specialtext_442",
       "en": "Nightmare",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14294,
+      "rowIndex": 14296,
       "section": "SpecialText",
       "rawKey": "specialtext_443",
       "en": "Daily Challenge",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14295,
+      "rowIndex": 14297,
       "section": "SpecialText",
       "rawKey": "specialtext_444",
       "en": "Missing resources! Please check the integrity of the client or reinstall the game.",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14296,
+      "rowIndex": 14298,
       "section": "SpecialText",
       "rawKey": "specialtext_445",
       "en": "Extracting Files",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14297,
+      "rowIndex": 14299,
       "section": "SpecialText",
       "rawKey": "specialtext_446",
       "en": "Offline Mode",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14298,
+      "rowIndex": 14300,
       "section": "SpecialText",
       "rawKey": "specialtext_447",
       "en": "Exploration",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14299,
+      "rowIndex": 14301,
       "section": "SpecialText",
       "rawKey": "specialtext_448",
       "en": "Gain the ability to break glowing cracks and access the Vault.  Complete dangerous challenges to earn Occult Scrolls and more.",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14300,
+      "rowIndex": 14302,
       "section": "SpecialText",
       "rawKey": "specialtext_449",
       "en": "Spiritual Blessing",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14301,
+      "rowIndex": 14303,
       "section": "SpecialText",
       "rawKey": "specialtext_450",
       "en": "Spiritual Remnant will appear at the entrance of each act in the reincarnation mode. You can consume soul essence to obtain spiritual blessing.",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14302,
+      "rowIndex": 14304,
       "section": "SpecialText",
       "rawKey": "specialtext_451",
       "en": "Unrefined soul essence will be retained, you can refine soul essences in [Talent] page",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14303,
+      "rowIndex": 14305,
       "section": "SpecialText",
       "rawKey": "specialtext_452",
       "en": "The detailed attributes of talents will be displayed in the pop-up window",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14304,
+      "rowIndex": 14306,
       "section": "SpecialText",
       "rawKey": "specialtext_453",
       "en": "Etch",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14305,
+      "rowIndex": 14307,
       "section": "SpecialText",
       "rawKey": "specialtext_454",
       "en": "Add inscriptions for weapon",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14306,
+      "rowIndex": 14308,
       "section": "SpecialText",
       "rawKey": "specialtext_455",
       "en": "Phantom peddler will randomly appear in stages of reincarnation mode. You can consume soul essence to buy enhanced weapons and occult scrolls",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14307,
+      "rowIndex": 14309,
       "section": "SpecialText",
       "rawKey": "specialtext_456",
       "en": "Reroll",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14308,
+      "rowIndex": 14310,
       "section": "SpecialText",
       "rawKey": "specialtext_457",
       "en": "Reroll all weapon inscriptions",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14309,
+      "rowIndex": 14311,
       "section": "SpecialText",
       "rawKey": "specialtext_458",
       "en": "These talents can be enhanced. Click for more info",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14310,
+      "rowIndex": 14312,
       "section": "SpecialText",
       "rawKey": "specialtext_459",
       "en": "Unlock",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14311,
+      "rowIndex": 14313,
       "section": "SpecialText",
       "rawKey": "specialtext_460",
       "en": "Technique",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14312,
+      "rowIndex": 14314,
       "section": "SpecialText",
       "rawKey": "specialtext_461",
       "en": "Reincarnation Mode Unlocked!",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14313,
+      "rowIndex": 14315,
       "section": "SpecialText",
       "rawKey": "specialtext_462",
       "en": "Spiritual Remnant",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14314,
+      "rowIndex": 14316,
       "section": "SpecialText",
       "rawKey": "specialtext_463",
       "en": "Phantom Peddler",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14315,
+      "rowIndex": 14317,
       "section": "SpecialText",
       "rawKey": "specialtext_464",
       "en": "Etch successful",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14316,
+      "rowIndex": 14318,
       "section": "SpecialText",
       "rawKey": "specialtext_465",
       "en": "Crosshair Preview",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14317,
+      "rowIndex": 14319,
       "section": "SpecialText",
       "rawKey": "specialtext_466",
       "en": "Maxed out",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14318,
+      "rowIndex": 14320,
       "section": "SpecialText",
       "rawKey": "specialtext_467",
       "en": "Large",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14319,
+      "rowIndex": 14321,
       "section": "SpecialText",
       "rawKey": "specialtext_468",
       "en": "Medium",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14320,
+      "rowIndex": 14322,
       "section": "SpecialText",
       "rawKey": "specialtext_469",
       "en": "Small",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14321,
+      "rowIndex": 14323,
       "section": "SpecialText",
       "rawKey": "specialtext_470",
       "en": "Obtain Scroll",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14322,
+      "rowIndex": 14324,
       "section": "SpecialText",
       "rawKey": "specialtext_471",
       "en": "Lei Luo",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14323,
+      "rowIndex": 14325,
       "section": "SpecialText",
       "rawKey": "specialtext_472",
       "en": "Tao",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14324,
+      "rowIndex": 14326,
       "section": "SpecialText",
       "rawKey": "specialtext_473",
       "en": "Multiplayer Server Connection Failed",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14325,
+      "rowIndex": 14327,
       "section": "SpecialText",
       "rawKey": "specialtext_474",
       "en": "Choose a weapon",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14326,
+      "rowIndex": 14328,
       "section": "SpecialText",
       "rawKey": "specialtext_475",
       "en": "Reconnect",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14327,
+      "rowIndex": 14329,
       "section": "SpecialText",
       "rawKey": "specialtext_476",
       "en": "The seal has exploded. Challenge failed.",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14328,
+      "rowIndex": 14330,
       "section": "SpecialText",
       "rawKey": "specialtext_477",
       "en": "Score:",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14329,
+      "rowIndex": 14331,
       "section": "SpecialText",
       "rawKey": "specialtext_478",
       "en": "Combo!",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14330,
+      "rowIndex": 14332,
       "section": "SpecialText",
       "rawKey": "specialtext_479",
       "en": "You are awake!",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14331,
+      "rowIndex": 14333,
       "section": "SpecialText",
       "rawKey": "specialtext_480",
       "en": "Where is this place? Did you save me?",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14332,
+      "rowIndex": 14334,
       "section": "SpecialText",
       "rawKey": "specialtext_481",
       "en": "Here is the Tavern. Why did you go there?",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14333,
+      "rowIndex": 14335,
       "section": "SpecialText",
       "rawKey": "specialtext_482",
       "en": "Ahh... Thank you for saving me! I heard that there were monsters gathering, so I wanted to go there to investigate. I didn't expect...",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14334,
+      "rowIndex": 14336,
       "section": "SpecialText",
       "rawKey": "specialtext_483",
       "en": "Are you looking for that too?",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14335,
+      "rowIndex": 14337,
       "section": "SpecialText",
       "rawKey": "specialtext_484",
       "en": "Yeah.",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14336,
+      "rowIndex": 14338,
       "section": "SpecialText",
       "rawKey": "specialtext_485",
       "en": "The Longling Tomb was once a place to seal demonic aura, but now it is perilous because the demonic aura has gone rampant.",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14337,
+      "rowIndex": 14339,
       "section": "SpecialText",
       "rawKey": "specialtext_486",
       "en": "I am totally at odds with the demonic aura! After all the hours of effort to get the clues, I will never give up.",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14338,
+      "rowIndex": 14340,
       "section": "SpecialText",
       "rawKey": "specialtext_487",
       "en": "If you insist on going, take this. It may help you.",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14339,
+      "rowIndex": 14341,
       "section": "SpecialText",
       "rawKey": "specialtext_488",
       "en": "Aren't I already dead?",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14340,
+      "rowIndex": 14342,
       "section": "SpecialText",
       "rawKey": "specialtext_489",
       "en": "The spiritual aura seems to favour you more, so it saved you from the edge of life and death.",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14341,
+      "rowIndex": 14343,
       "section": "SpecialText",
       "rawKey": "specialtext_490",
       "en": "Do you still remember the <color=yellow>jade pendant</color> I gave you the other day?",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14342,
+      "rowIndex": 14344,
       "section": "SpecialText",
       "rawKey": "specialtext_491",
       "en": "That jade pendant can connect with your meridian inside your body and help you refine <color=#FFCA00>Soul Essence</color>, and has the effect of protecting your soul.",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14343,
+      "rowIndex": 14345,
       "section": "SpecialText",
       "rawKey": "specialtext_492",
       "en": "Finally, it's done and dusted.",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14344,
+      "rowIndex": 14346,
       "section": "SpecialText",
       "rawKey": "specialtext_493",
       "en": "After years of disaster plaguing this land caused by YORUHIME-MARU, it deserved to be taken down.",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14345,
+      "rowIndex": 14347,
       "section": "SpecialText",
       "rawKey": "specialtext_494",
       "en": "Is it finally over?",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14346,
+      "rowIndex": 14348,
       "section": "SpecialText",
       "rawKey": "specialtext_495",
       "en": "Only when the demonic aura is completely extinguished can we stop the monsters corrupted by it.",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14347,
+      "rowIndex": 14349,
       "section": "SpecialText",
       "rawKey": "specialtext_496",
       "en": "Wait... Do you think YORUHIME-MARU is not the real culprit?",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14348,
+      "rowIndex": 14350,
       "section": "SpecialText",
       "rawKey": "specialtext_497",
       "en": "The demonic aura is most likely congregating in the same area instead of dissipating. I am afraid that it will come back.",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14349,
+      "rowIndex": 14351,
       "section": "SpecialText",
       "rawKey": "specialtext_498",
       "en": "I have to investigate it further.",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14350,
+      "rowIndex": 14352,
       "section": "SpecialText",
       "rawKey": "specialtext_499",
       "en": "I can't believe that my partner, who had fought alongside me in the past, is the absolute bane of this tragedy.",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14351,
+      "rowIndex": 14353,
       "section": "SpecialText",
       "rawKey": "specialtext_500",
       "en": "He had only himself to blame for this disaster—no need to be so chagrined at yourself, Uncle Bao.",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14352,
+      "rowIndex": 14354,
       "section": "SpecialText",
       "rawKey": "specialtext_501",
       "en": "This demonic aura is capable of invading the mind of any creature and corrupting their mentality, making them a beast of evil within. It shouldn't exist in the world.",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14353,
+      "rowIndex": 14355,
       "section": "SpecialText",
       "rawKey": "specialtext_502",
       "en": "Anyway, the world should be at peace now.",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14354,
+      "rowIndex": 14356,
       "section": "SpecialText",
       "rawKey": "specialtext_503",
       "en": "I hope so.",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14355,
+      "rowIndex": 14357,
       "section": "SpecialText",
       "rawKey": "specialtext_504",
       "en": "It's strange that despite the demonic aura causing such chaos, the Spirit Realm did nothing to oppose it.",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14356,
+      "rowIndex": 14358,
       "section": "SpecialText",
       "rawKey": "specialtext_505",
       "en": "The Spirit Realm may be facing a more sinister crisis...",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14357,
+      "rowIndex": 14359,
       "section": "SpecialText",
       "rawKey": "specialtext_506",
       "en": "Concentrate all your fire on the Pole Monarch!",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14358,
+      "rowIndex": 14360,
       "section": "SpecialText",
       "rawKey": "specialtext_507",
       "en": "The Road to V1.0",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14359,
+      "rowIndex": 14361,
       "section": "SpecialText",
       "rawKey": "specialtext_508",
       "en": "It's recommended to restart Steam.",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14360,
+      "rowIndex": 14362,
       "section": "SpecialText",
       "rawKey": "specialtext_509",
       "en": "Corrupted Golden Goblet",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14361,
+      "rowIndex": 14363,
       "section": "SpecialText",
       "rawKey": "specialtext_510",
       "en": "A goblet corrupted by demonic aura, which only grants a minority of mysterious energy.",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14362,
+      "rowIndex": 14364,
       "section": "SpecialText",
       "rawKey": "specialtext_511",
       "en": "Auto",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14363,
+      "rowIndex": 14365,
       "section": "SpecialText",
       "rawKey": "specialtext_512",
       "en": "Manual",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14364,
+      "rowIndex": 14366,
       "section": "SpecialText",
       "rawKey": "specialtext_513",
       "en": "Does not apply to dual-wield",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14365,
+      "rowIndex": 14367,
       "section": "SpecialText",
       "rawKey": "specialtext_514",
       "en": "Waiting for other players…",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14366,
+      "rowIndex": 14368,
       "section": "SpecialText",
       "rawKey": "specialtext_515",
       "en": "<cspace=0.2em> Demonic Aura Diffusion",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14367,
+      "rowIndex": 14369,
       "section": "SpecialText",
       "rawKey": "specialtext_516",
       "en": "<cspace=0.1em> Demonic Aura Diffusion <color=#D68B09>（Hard）",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14368,
+      "rowIndex": 14370,
       "section": "SpecialText",
       "rawKey": "specialtext_517",
       "en": "Details",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14369,
+      "rowIndex": 14371,
       "section": "SpecialText",
       "rawKey": "specialtext_518",
       "en": "Multiple Difficulties",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14370,
+      "rowIndex": 14372,
       "section": "SpecialText",
       "rawKey": "specialtext_519",
       "en": "Fake Death",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14371,
+      "rowIndex": 14373,
       "section": "SpecialText",
       "rawKey": "specialtext_520",
       "en": "Defeat them!",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14372,
+      "rowIndex": 14374,
       "section": "SpecialText",
       "rawKey": "specialtext_521",
       "en": "Player ID:",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14373,
+      "rowIndex": 14375,
       "section": "SpecialText",
       "rawKey": "specialtext_522",
       "en": "Alternative Difficulty",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14374,
+      "rowIndex": 14376,
       "section": "SpecialText",
       "rawKey": "specialtext_523",
       "en": "-  Free Updates  -",
@@ -677,7 +677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14375,
+      "rowIndex": 14377,
       "section": "SpecialText",
       "rawKey": "specialtext_524",
       "en": "-  Paid DLC  -",
@@ -685,7 +685,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14376,
+      "rowIndex": 14378,
       "section": "SpecialText",
       "rawKey": "specialtext_525",
       "en": "Future Update Plan",
@@ -693,7 +693,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14377,
+      "rowIndex": 14379,
       "section": "SpecialText",
       "rawKey": "specialtext_526",
       "en": "+25% Projectiles for [Cudgel].",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14378,
+      "rowIndex": 14380,
       "section": "SpecialText",
       "rawKey": "specialtext_527",
       "en": "There is 40% chance that [Cudgel] causes a Crit Hit. +60% Total Crit DMG for [Cudgel].",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14379,
+      "rowIndex": 14381,
       "section": "SpecialText",
       "rawKey": "specialtext_528",
       "en": "+30% total DMG of [Soul Strike] and deal DMG to enemies within 6m",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14380,
+      "rowIndex": 14382,
       "section": "SpecialText",
       "rawKey": "specialtext_529",
       "en": "+80% Lucky Shot Chance for the first [Cudgel] hit.",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14381,
+      "rowIndex": 14383,
       "section": "SpecialText",
       "rawKey": "specialtext_530",
       "en": "Every [Cudgel] hit triggers an Essence Chain that only deals DMG, +100% DMG for triggered Essence Chain.",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14382,
+      "rowIndex": 14384,
       "section": "SpecialText",
       "rawKey": "specialtext_531",
       "en": "+500 Base DMG.",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14383,
+      "rowIndex": 14385,
       "section": "SpecialText",
       "rawKey": "specialtext_532",
       "en": "Please set under Reincarnation mode",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14384,
+      "rowIndex": 14386,
       "section": "SpecialText",
       "rawKey": "specialtext_533",
       "en": "Please unlock under Reincarnation mode",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14385,
+      "rowIndex": 14387,
       "section": "SpecialText",
       "rawKey": "specialtext_534",
       "en": "Essential",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14386,
+      "rowIndex": 14388,
       "section": "SpecialText",
       "rawKey": "specialtext_535",
       "en": "Optional",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14387,
+      "rowIndex": 14389,
       "section": "SpecialText",
       "rawKey": "specialtext_536",
       "en": "[Visitors of Spirit Realm]",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14388,
+      "rowIndex": 14390,
       "section": "SpecialText",
       "rawKey": "specialtext_537",
       "en": "Customer Service",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14389,
+      "rowIndex": 14391,
       "section": "SpecialText",
       "rawKey": "specialtext_538",
       "en": "(Upload up to 8 images)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14390,
+      "rowIndex": 14392,
       "section": "SpecialText",
       "rawKey": "specialtext_539",
       "en": "FAQ",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14391,
+      "rowIndex": 14393,
       "section": "SpecialText",
       "rawKey": "specialtext_540",
       "en": "Feedback History",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14392,
+      "rowIndex": 14394,
       "section": "SpecialText",
       "rawKey": "specialtext_541",
       "en": "Reset array",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14393,
+      "rowIndex": 14395,
       "section": "SpecialText",
       "rawKey": "specialtext_542",
       "en": "Waiting for reply",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14394,
+      "rowIndex": 14396,
       "section": "SpecialText",
       "rawKey": "specialtext_543",
       "en": "Replied",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14395,
+      "rowIndex": 14397,
       "section": "SpecialText",
       "rawKey": "specialtext_544",
       "en": "Problem Solved",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14396,
+      "rowIndex": 14398,
       "section": "SpecialText",
       "rawKey": "specialtext_545",
       "en": "Problem Unsolved",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14397,
+      "rowIndex": 14399,
       "section": "SpecialText",
       "rawKey": "specialtext_546",
       "en": "Please kindly describe the issue you have encountered.(Enter up to 500 characters)",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14398,
+      "rowIndex": 14400,
       "section": "SpecialText",
       "rawKey": "specialtext_547",
       "en": "Submitting……",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14399,
+      "rowIndex": 14401,
       "section": "SpecialText",
       "rawKey": "specialtext_548",
       "en": "Empty",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14400,
+      "rowIndex": 14402,
       "section": "SpecialText",
       "rawKey": "specialtext_549",
       "en": "RESET",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14401,
+      "rowIndex": 14403,
       "section": "SpecialText",
       "rawKey": "specialtext_550",
       "en": "Bizarre Dream",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14402,
+      "rowIndex": 14404,
       "section": "SpecialText",
       "rawKey": "specialtext_551",
       "en": "Mysterious Jokul",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14403,
+      "rowIndex": 14405,
       "section": "SpecialText",
       "rawKey": "specialtext_552",
       "en": "Spiritual Link",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14404,
+      "rowIndex": 14406,
       "section": "SpecialText",
       "rawKey": "specialtext_553",
       "en": "[Visitors of Spirit Realm] Exclusive Weapon",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14405,
+      "rowIndex": 14407,
       "section": "SpecialText",
       "rawKey": "specialtext_554",
       "en": "Choose Mode",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14406,
+      "rowIndex": 14408,
       "section": "SpecialText",
       "rawKey": "specialtext_555",
       "en": "Failed to identify the controller type. Please select the display mode for your controller.",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14407,
+      "rowIndex": 14409,
       "section": "SpecialText",
       "rawKey": "specialtext_556",
       "en": "Spiritual Blessing Exchange",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14408,
+      "rowIndex": 14410,
       "section": "SpecialText",
       "rawKey": "specialtext_557",
       "en": "Affected by the Mysterious Jokul, you can replace a Spiritual Blessing here by using Soul Essence. Don't miss the opportunity, think carefully.",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14409,
+      "rowIndex": 14411,
       "section": "SpecialText",
       "rawKey": "specialtext_558",
       "en": "Special Bonus",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14410,
+      "rowIndex": 14412,
       "section": "SpecialText",
       "rawKey": "specialtext_559",
       "en": "Select a new Spritual Blessing.",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14411,
+      "rowIndex": 14413,
       "section": "SpecialText",
       "rawKey": "specialtext_560",
       "en": "Replace an existing Spiritual Blessing.",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14412,
+      "rowIndex": 14414,
       "section": "SpecialText",
       "rawKey": "specialtext_561",
       "en": "Calibrate Hotkey Mapping",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14413,
+      "rowIndex": 14415,
       "section": "SpecialText",
       "rawKey": "specialtext_562",
       "en": "Calibrate All Mappings",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14414,
+      "rowIndex": 14416,
       "section": "SpecialText",
       "rawKey": "specialtext_563",
       "en": "Controller Type",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14415,
+      "rowIndex": 14417,
       "section": "SpecialText",
       "rawKey": "specialtext_564",
       "en": "Verify Controller Mapping",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14416,
+      "rowIndex": 14418,
       "section": "SpecialText",
       "rawKey": "specialtext_565",
       "en": "Please hold the button to verify.",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14417,
+      "rowIndex": 14419,
       "section": "SpecialText",
       "rawKey": "specialtext_566",
       "en": "No feedback record.",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14418,
+      "rowIndex": 14420,
       "section": "SpecialText",
       "rawKey": "specialtext_567",
       "en": "Complete nightmare difficulty to unlock",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14419,
+      "rowIndex": 14421,
       "section": "SpecialText",
       "rawKey": "specialtext_568",
       "en": "Back",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14420,
+      "rowIndex": 14422,
       "section": "SpecialText",
       "rawKey": "specialtext_569",
       "en": "Qian Sui",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14421,
+      "rowIndex": 14423,
       "section": "SpecialText",
       "rawKey": "specialtext_570",
       "en": "New",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14422,
+      "rowIndex": 14424,
       "section": "SpecialText",
       "rawKey": "specialtext_571",
       "en": "Read All",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14423,
+      "rowIndex": 14425,
       "section": "SpecialText",
       "rawKey": "specialtext_572",
       "en": "Reforge Unavailable:",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14424,
+      "rowIndex": 14426,
       "section": "SpecialText",
       "rawKey": "specialtext_573",
       "en": "In battle",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14425,
+      "rowIndex": 14427,
       "section": "SpecialText",
       "rawKey": "specialtext_574",
       "en": "Loading failed. Please try it again.",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14426,
+      "rowIndex": 14428,
       "section": "SpecialText",
       "rawKey": "specialtext_575",
       "en": "Report",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14427,
+      "rowIndex": 14429,
       "section": "SpecialText",
       "rawKey": "specialtext_576",
       "en": "A shimmering Goblet, emitting Spiritual Aura. Pick up to acquire a powerful bonus.",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14428,
+      "rowIndex": 14430,
       "section": "SpecialText",
       "rawKey": "specialtext_577",
       "en": "Select a Reward",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14429,
+      "rowIndex": 14431,
       "section": "SpecialText",
       "rawKey": "specialtext_578",
       "en": "Cannot be Unlocked",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14430,
+      "rowIndex": 14432,
       "section": "SpecialText",
       "rawKey": "specialtext_579",
       "en": "In [Spiritual Assault], some Hero builds and Occult Scrolls are changed. Weapons, Occult Scrolls, Achievements and Level Frame cannot be unlocked in this mode.",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14431,
+      "rowIndex": 14433,
       "section": "SpecialText",
       "rawKey": "specialtext_580",
       "en": "Effect Adjustment",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14432,
+      "rowIndex": 14434,
       "section": "SpecialText",
       "rawKey": "specialtext_581",
       "en": "Removed Occult Scrolls",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14433,
+      "rowIndex": 14435,
       "section": "SpecialText",
       "rawKey": "specialtext_582",
       "en": "Weapons, Occult Scrolls and Achievements cannot be unlocked in Daily Challenge.",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14434,
+      "rowIndex": 14436,
       "section": "SpecialText",
       "rawKey": "specialtext_583",
       "en": "Spiritual Assault",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14435,
+      "rowIndex": 14437,
       "section": "SpecialText",
       "rawKey": "specialtext_584",
       "en": "Spirit Concentrator",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14436,
+      "rowIndex": 14438,
       "section": "SpecialText",
       "rawKey": "specialtext_585",
       "en": "Spiritual Jade",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14437,
+      "rowIndex": 14439,
       "section": "SpecialText",
       "rawKey": "specialtext_586",
       "en": "General Talents are unavailable in this mode. You can add Spiritual Jade to the Spirit Concentrator to get special bonuses.",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14438,
+      "rowIndex": 14440,
       "section": "SpecialText",
       "rawKey": "specialtext_587",
       "en": "Spiritual Ascension",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14439,
+      "rowIndex": 14441,
       "section": "SpecialText",
       "rawKey": "specialtext_588",
       "en": "Select Spiritual Ascension",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14440,
+      "rowIndex": 14442,
       "section": "SpecialText",
       "rawKey": "specialtext_589",
       "en": "Spiritual Goblet",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14441,
+      "rowIndex": 14443,
       "section": "SpecialText",
       "rawKey": "specialtext_590",
       "en": "Select a Reward:",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14442,
+      "rowIndex": 14444,
       "section": "SpecialText",
       "rawKey": "specialtext_591",
       "en": "Press C to select a reward",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14443,
+      "rowIndex": 14445,
       "section": "SpecialText",
       "rawKey": "specialtext_592",
       "en": "Drag to select a reward",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14444,
+      "rowIndex": 14446,
       "section": "SpecialText",
       "rawKey": "specialtext_593",
       "en": "Assault starts when you leave the safe area. Get ready.",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14445,
+      "rowIndex": 14447,
       "section": "SpecialText",
       "rawKey": "specialtext_594",
       "en": "*If the FPS is low in this mode, you could lower [Image Quality] or disable [Teammate VFX] for better performance.",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14446,
+      "rowIndex": 14448,
       "section": "SpecialText",
       "rawKey": "specialtext_595",
       "en": "New Boss",
@@ -1253,7 +1253,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14447,
+      "rowIndex": 14449,
       "section": "SpecialText",
       "rawKey": "specialtext_596",
       "en": "Unstuck",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14448,
+      "rowIndex": 14450,
       "section": "SpecialText",
       "rawKey": "specialtext_597",
       "en": "Hide Overview",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14449,
+      "rowIndex": 14451,
       "section": "SpecialText",
       "rawKey": "specialtext_598",
       "en": "Highest DMG Dealt:",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14450,
+      "rowIndex": 14452,
       "section": "SpecialText",
       "rawKey": "specialtext_599",
       "en": "General Talents are unavailable in this mode. You can add Spiritual Jade to the <b><color=#DBC480>Spirit Concentrator</color></b> to get special bonuses.",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14451,
+      "rowIndex": 14453,
       "section": "SpecialText",
       "rawKey": "specialtext_600",
       "en": "In [Spiritual Assault], some Hero builds and Occult Scrolls are changed. Weapons, Occult Scrolls, Achievements and Level Frame cannot be unlocked in this mode. General Talents are unavailable in this mode. You can add Spiritual Jade to the <b><color=#DBC480>Spirit Concentrator</color></b> to get special bonuses.",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14452,
+      "rowIndex": 14454,
       "section": "SpecialText",
       "rawKey": "specialtext_601",
       "en": "Mode Tips",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14453,
+      "rowIndex": 14455,
       "section": "SpecialText",
       "rawKey": "specialtext_602",
       "en": "Equipped",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14454,
+      "rowIndex": 14456,
       "section": "SpecialText",
       "rawKey": "specialtext_603",
       "en": "Exclusive",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14455,
+      "rowIndex": 14457,
       "section": "SpecialText",
       "rawKey": "specialtext_604",
       "en": "General",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14456,
+      "rowIndex": 14458,
       "section": "SpecialText",
       "rawKey": "specialtext_605",
       "en": "Your teammates haven't reach level 60. Spiritual Assault is unavailable.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14457,
+      "rowIndex": 14459,
       "section": "SpecialText",
       "rawKey": "specialtext_606",
       "en": "Pay attention to avoid!",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14458,
+      "rowIndex": 14460,
       "section": "SpecialText",
       "rawKey": "specialtext_607",
       "en": "Immune to All DMG and negative effects, and deals no DMG to enemies in the current state.",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14459,
+      "rowIndex": 14461,
       "section": "SpecialText",
       "rawKey": "specialtext_608",
       "en": "Incoming assault. Get ready.",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14460,
+      "rowIndex": 14462,
       "section": "SpecialText",
       "rawKey": "specialtext_609",
       "en": "Report Player",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14461,
+      "rowIndex": 14463,
       "section": "SpecialText",
       "rawKey": "specialtext_610",
       "en": "Violation",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14462,
+      "rowIndex": 14464,
       "section": "SpecialText",
       "rawKey": "specialtext_611",
       "en": "Please select the player you want to report.",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14463,
+      "rowIndex": 14465,
       "section": "SpecialText",
       "rawKey": "specialtext_612",
       "en": "Violation Report",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14464,
+      "rowIndex": 14466,
       "section": "SpecialText",
       "rawKey": "specialtext_613",
       "en": "Only available in single play. Enemies will be fiercer. You can choose 1 extra general Spiritual Blessing before a run for free.",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14465,
+      "rowIndex": 14467,
       "section": "SpecialText",
       "rawKey": "specialtext_614",
       "en": "Extra Spiritual Blessing",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14466,
+      "rowIndex": 14468,
       "section": "SpecialText",
       "rawKey": "specialtext_615",
       "en": "Chat Log:",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14467,
+      "rowIndex": 14469,
       "section": "SpecialText",
       "rawKey": "specialtext_616",
       "en": "Exclusive Inscription",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14468,
+      "rowIndex": 14470,
       "section": "SpecialText",
       "rawKey": "specialtext_617",
       "en": "Your ID is blocked for inappropriate content. Please change the ID at the relevant pages.",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14469,
+      "rowIndex": 14471,
       "section": "SpecialText",
       "rawKey": "specialtext_618",
       "en": "Plan 1",
@@ -1437,7 +1437,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14470,
+      "rowIndex": 14472,
       "section": "SpecialText",
       "rawKey": "specialtext_619",
       "en": "Plan 2",
@@ -1445,7 +1445,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14471,
+      "rowIndex": 14473,
       "section": "SpecialText",
       "rawKey": "specialtext_620",
       "en": "Plan 3",
@@ -1453,7 +1453,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14472,
+      "rowIndex": 14474,
       "section": "SpecialText",
       "rawKey": "specialtext_621",
       "en": "Lone Wolf",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14473,
+      "rowIndex": 14475,
       "section": "SpecialText",
       "rawKey": "specialtext_622",
       "en": "Official Site",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14474,
+      "rowIndex": 14476,
       "section": "SpecialText",
       "rawKey": "specialtext_623",
       "en": "Join Us",
@@ -1477,7 +1477,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14475,
+      "rowIndex": 14477,
       "section": "SpecialText",
       "rawKey": "specialtext_624",
       "en": "Challenge Start",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14476,
+      "rowIndex": 14478,
       "section": "SpecialText",
       "rawKey": "specialtext_625",
       "en": "Spiritual Seal",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14477,
+      "rowIndex": 14479,
       "section": "SpecialText",
       "rawKey": "specialtext_626",
       "en": "Use Spiritual Seal",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14478,
+      "rowIndex": 14480,
       "section": "SpecialText",
       "rawKey": "specialtext_627",
       "en": "Challenge Finished!",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14479,
+      "rowIndex": 14481,
       "section": "SpecialText",
       "rawKey": "specialtext_628",
       "en": "Defeated",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14480,
+      "rowIndex": 14482,
       "section": "SpecialText",
       "rawKey": "specialtext_629",
       "en": "New Plan",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14481,
+      "rowIndex": 14483,
       "section": "SpecialText",
       "rawKey": "specialtext_630",
       "en": "Update Roadmap 2025",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14482,
+      "rowIndex": 14484,
       "section": "SpecialText",
       "rawKey": "specialtext_631",
       "en": "Quarter 1",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14483,
+      "rowIndex": 14485,
       "section": "SpecialText",
       "rawKey": "specialtext_632",
       "en": "Quarter 2",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14484,
+      "rowIndex": 14486,
       "section": "SpecialText",
       "rawKey": "specialtext_633",
       "en": "Quarter 3 & 4",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14485,
+      "rowIndex": 14487,
       "section": "SpecialText",
       "rawKey": "specialtext_634",
       "en": "New Map",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14486,
+      "rowIndex": 14488,
       "section": "SpecialText",
       "rawKey": "specialtext_635",
       "en": "New Spiritual Seals & Challenge Events",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14487,
+      "rowIndex": 14489,
       "section": "SpecialText",
       "rawKey": "specialtext_636",
       "en": "New Heroes & Weapons (Paid DLC)",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14488,
+      "rowIndex": 14490,
       "section": "SpecialText",
       "rawKey": "specialtext_637",
       "en": "Free Update",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14489,
+      "rowIndex": 14491,
       "section": "SpecialText",
       "rawKey": "specialtext_638",
       "en": "Spiritual Assault - New Map",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14490,
+      "rowIndex": 14492,
       "section": "SpecialText",
       "rawKey": "specialtext_639",
       "en": "Bizarre Dream - New Modifier",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14491,
+      "rowIndex": 14493,
       "section": "SpecialText",
       "rawKey": "specialtext_640",
       "en": "More Contents",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14492,
+      "rowIndex": 14494,
       "section": "SpecialText",
       "rawKey": "specialtext_641",
       "en": "Stay Tuned!",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14493,
+      "rowIndex": 14495,
       "section": "SpecialText",
       "rawKey": "specialtext_642",
       "en": "New Modifier",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14494,
+      "rowIndex": 14496,
       "section": "SpecialText",
       "rawKey": "specialtext_643",
       "en": "Report System",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14495,
+      "rowIndex": 14497,
       "section": "SpecialText",
       "rawKey": "specialtext_644",
       "en": "Offensive ID",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14496,
+      "rowIndex": 14498,
       "section": "SpecialText",
       "rawKey": "specialtext_645",
       "en": "Offensive Language",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14497,
+      "rowIndex": 14499,
       "section": "SpecialText",
       "rawKey": "specialtext_646",
       "en": "It seems that your ID is contaminated for some reasons. Better change another one.",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14498,
+      "rowIndex": 14500,
       "section": "SpecialText",
       "rawKey": "specialtext_647",
       "en": "Alternative Battlefield",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14499,
+      "rowIndex": 14501,
       "section": "SpecialText",
       "rawKey": "specialtext_648",
       "en": "Interdependent Fortunes",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14500,
+      "rowIndex": 14502,
       "section": "SpecialText",
       "rawKey": "specialtext_649",
       "en": "Enemy Effect",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14501,
+      "rowIndex": 14503,
       "section": "SpecialText",
       "rawKey": "specialtext_650",
       "en": "Occult Scroll Selected",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14502,
+      "rowIndex": 14504,
       "section": "SpecialText",
       "rawKey": "specialtext_651",
       "en": "Desert frontier",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14503,
+      "rowIndex": 14505,
       "section": "SpecialText",
       "rawKey": "specialtext_652",
       "en": "Priority activattion",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14504,
+      "rowIndex": 14506,
       "section": "SpecialText",
       "rawKey": "specialtext_653",
       "en": "Priority activated",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14505,
+      "rowIndex": 14507,
       "section": "SpecialText",
       "rawKey": "specialtext_654",
       "en": "(Monster)",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14506,
+      "rowIndex": 14508,
       "section": "SpecialText",
       "rawKey": "specialtext_655",
       "en": "Fiercer enemy attack",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14507,
+      "rowIndex": 14509,
       "section": "SpecialText",
       "rawKey": "specialtext_656",
       "en": "Only available in <color=yellow> single </color> play.",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14508,
+      "rowIndex": 14510,
       "section": "SpecialText",
       "rawKey": "specialtext_657",
       "en": "<color=yellow> More enemies </color>.",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14509,
+      "rowIndex": 14511,
       "section": "SpecialText",
       "rawKey": "specialtext_658",
       "en": "You can choose 1 extra <color=yellow> general Spiritual Blessing </color> before a run for free.",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14510,
+      "rowIndex": 14512,
       "section": "SpecialText",
       "rawKey": "specialtext_659",
       "en": "Interdependent Fortunes:",

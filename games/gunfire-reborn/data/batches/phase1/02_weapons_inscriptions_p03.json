@@ -5,7 +5,7 @@
   "count": 43,
   "items": [
     {
-      "rowIndex": 11698,
+      "rowIndex": 11699,
       "section": "NormalText",
       "rawKey": "inscription_desc_4977",
       "en": "RoF -10%, Explosion DMG +50%",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11699,
+      "rowIndex": 11700,
       "section": "NormalText",
       "rawKey": "inscription_desc_4978",
       "en": "For every 10% change in Explosion Range, Weapon DMG increases by 10% (up to 100%)",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11700,
+      "rowIndex": 11701,
       "section": "NormalText",
       "rawKey": "inscription_desc_4979",
       "en": "Restore 2 Weapon Skill resources per enemy defeated",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11701,
+      "rowIndex": 11702,
       "section": "NormalText",
       "rawKey": "inscription_desc_4980",
       "en": "For every 0.1s of not shooting, next shot CritX +0.1x (up to +1.0x)",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11702,
+      "rowIndex": 11703,
       "section": "NormalText",
       "rawKey": "inscription_desc_4981",
       "en": "+5% Lucky Shot Chance per 10% Weapon Skill resources consumed for 5s",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11703,
+      "rowIndex": 11704,
       "section": "NormalText",
       "rawKey": "inscription_desc_4983",
       "en": "+40% Lucky Shot Chance for this shot per 0.5s charged (up to 200%)",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11704,
+      "rowIndex": 11705,
       "section": "NormalText",
       "rawKey": "inscription_desc_4984",
       "en": "Gain 1 stack per Lucky Shot: next shot charge time -10%, Weapon DMG +20% (up to 3 stacks)",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11705,
+      "rowIndex": 11706,
       "section": "NormalText",
       "rawKey": "inscription_desc_4985",
       "en": "-5% Reload Time per 1m of Explosion Range",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11706,
+      "rowIndex": 11707,
       "section": "NormalText",
       "rawKey": "inscription_desc_4986",
       "en": "Charge time -30%, Accuracy -10%",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11707,
+      "rowIndex": 11708,
       "section": "NormalText",
       "rawKey": "inscription_desc_4987",
       "en": "+100% Ballistic Speed. +25% Final DMG on direct hit",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11708,
+      "rowIndex": 11709,
       "section": "NormalText",
       "rawKey": "inscription_desc_4988",
       "en": "When Explosion hits only 1 enemy, +75% DMG. Next shot Explosion Range +2 meters",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11709,
+      "rowIndex": 11710,
       "section": "NormalText",
       "rawKey": "inscription_desc_4989",
       "en": "Attack Speed +2% (up to 80%) for 5s per Elemental Effect inflicted",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11710,
+      "rowIndex": 11711,
       "section": "NormalText",
       "rawKey": "inscription_desc_4990",
       "en": "Return consumed Ammo on Critical hits",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11711,
+      "rowIndex": 11712,
       "section": "NormalText",
       "rawKey": "inscription_desc_4991",
       "en": "Trigger an explosion when breaking Shield/Armor",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11712,
+      "rowIndex": 11713,
       "section": "NormalText",
       "rawKey": "inscription_desc_13133",
       "en": "When applying a Shield or extending Shield duration, immediately trigger 3 Lightning Chains",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11891,
+      "rowIndex": 11892,
       "section": "NormalText",
       "rawKey": "weapon_name_1416",
       "en": "Dragon Breath",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11894,
+      "rowIndex": 11895,
       "section": "NormalText",
       "rawKey": "weapon_desc_1521",
       "en": "On Critical hit, Floating Cannon's next shot gains extra Projectiles. \\n<sprite name=icon_wpskill>Resources limit: $num. Hits and Critical hits charge Red Prime. When fully charged, merge into Cannon Form: shots prioritize reserve ammo, deal AoE DMG and always Critical hit",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11895,
+      "rowIndex": 11896,
       "section": "NormalText",
       "rawKey": "weapon_desc_1711",
       "en": "Summons General Wolf to assist in battle. General Wolf prioritizes attacking enemies hit by Wolfbrush and applies a Ping. When attacking Pinged enemies, General Wolf unleashes Special attacks, and such enemies take increased DMG.\\n<sprite name=icon_wpskill>Resource cap: $num. Attacks landed trigger Weapon Recharge. Once fully charged, General Wolf deals DMG in a large area. General Wolf is then Enhanced for 10s. During this time, the Ping applies to all summons, and other summons within 25m are also Enhanced",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11901,
+      "rowIndex": 11902,
       "section": "NormalText",
       "rawKey": "inscription_desc_13134",
       "en": "+2 max Sprites. +20% Lucky Shot chance per Sprite present",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11902,
+      "rowIndex": 11903,
       "section": "NormalText",
       "rawKey": "inscription_desc_13136",
       "en": "Enhance stack limit increased to 5. Sawblade inflicts 50% Slow on hit, and restores 1 Enhance stack per enemy hit",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11903,
+      "rowIndex": 11904,
       "section": "NormalText",
       "rawKey": "inscription_desc_13137",
       "en": "+2m base DMG range for Saw Blade. Saw Blade gains 1 stack when hitting 2+ enemies. Extend duration when max stacks reached",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11958,
+      "rowIndex": 11959,
       "section": "NormalText",
       "rawKey": "inscription_desc_13140",
       "en": "Fully restore Weapon Resources when Weapon Skill defeats an enemy or all hits are Critical. +60% Lucky Shot Chance for 5s after using Weapon Skill",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11959,
+      "rowIndex": 11960,
       "section": "NormalText",
       "rawKey": "inscription_desc_13141",
       "en": "+70% Lucky Shot Chance. General Wolf attacks more frequently while Enhanced",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11960,
+      "rowIndex": 11961,
       "section": "NormalText",
       "rawKey": "inscription_desc_13142",
       "en": "While General Wolf is Enhanced, each time a summon within 25m of you hits an enemy, Energy is restored (CD 1s)",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12334,
+      "rowIndex": 12335,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1521_1",
       "en": "Sniper Mode",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12335,
+      "rowIndex": 12336,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1521_2",
       "en": "Cannon Mode",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12430,
+      "rowIndex": 12431,
       "section": "NormalText",
       "rawKey": "inscription_desc_13143",
       "en": "Lightning triggered by Weapon Skill will Ping enemies and trigger 1 lightning bolt dealing 50% DMG",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12431,
+      "rowIndex": 12432,
       "section": "NormalText",
       "rawKey": "inscription_desc_13144",
       "en": "+10% Lucky Shot Chance for 4s per lightning hit on enemy (up to 120%)",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12510,
+      "rowIndex": 12511,
       "section": "NormalText",
       "rawKey": "inscription_desc_13145",
       "en": "Floating Cannon RoF greatly increased. After the Weapon hits an enemy, the Floating Cannon prioritizes that enemy; on Critical hit, Floating Cannon shots always Critical hit, with +1.0x CritX (up to +3.0x), reset when the Weapon hits without a Critical hit",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12511,
+      "rowIndex": 12512,
       "section": "NormalText",
       "rawKey": "inscription_desc_13146",
       "en": "Explosion Range +2m. In Cannon form, if a single shot defeats an enemy or hits 3 or more enemies, restore 1 Cannon Ammo and +10% RoF (up to 50%) for 6s",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12688,
+      "rowIndex": 12689,
       "section": "NormalText",
       "rawKey": "weapon_desc_1110",
       "en": "Shots accumulate paint of different qualities based on hits\\n<sprite name=icon_wpskill>Resources limit: $num. Throws the Magazine to reload; after it explodes, it releases paint projectiles that track enemies. Larger Magazine Capacity means more Projectiles; faster reload means stronger projectile stats",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12689,
+      "rowIndex": 12690,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1110_1",
       "en": "Auto Throw",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12690,
+      "rowIndex": 12691,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1110_2",
       "en": "Manual Throw",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12694,
+      "rowIndex": 12695,
       "section": "NormalText",
       "rawKey": "inscription_desc_13147",
       "en": "During Weapon Skill, gain 2 energy when the last laser hit lands",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12695,
+      "rowIndex": 12696,
       "section": "NormalText",
       "rawKey": "inscription_desc_13148",
       "en": "Summon 1 Sprite when the last laser hit lands. Outside of Weapon Skill, Sprites only attack alongside the last laser hit",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12786,
+      "rowIndex": 12787,
       "section": "NormalText",
       "rawKey": "inscription_desc_13149",
       "en": "+50% Lucky Shot Chance. When paint projectiles defeat an enemy, 50% of the projectiles will reappear and track other enemies",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12867,
+      "rowIndex": 12868,
       "section": "NormalText",
       "rawKey": "inscription_desc_13150",
       "en": "-50% Reload Time. Within 5s after reloading, 30% chance to gain 1 extra gold projectile when accumulating paint projectiles",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13293,
+      "rowIndex": 13294,
       "section": "NormalText",
       "rawKey": "weapon_name_1421",
       "en": "Firefly",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13294,
+      "rowIndex": 13295,
       "section": "NormalText",
       "rawKey": "weapon_name_1521|state_name_1929|state_name_1930|state_name_1935|state_name_1937",
       "en": "Red Prime",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13441,
+      "rowIndex": 13442,
       "section": "NormalText",
       "rawKey": "weapon_name_1110",
       "en": "Meltpaint",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13442,
+      "rowIndex": 13443,
       "section": "NormalText",
       "rawKey": "weapon_name_1711",
       "en": "Wolfbrush",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13629,
+      "rowIndex": 13630,
       "section": "NormalText",
       "rawKey": "bullet_name_4521",
       "en": "Starlight",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13630,
+      "rowIndex": 13631,
       "section": "NormalText",
       "rawKey": "bullet_name_4522",
       "en": "Note",

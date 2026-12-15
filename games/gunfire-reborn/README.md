@@ -2,19 +2,19 @@
 
 [← All Mods (`g-mods`)](../../README.md) | **English** | [Tiếng Việt](README.vi.md)
 
-A complete Vietnamese **Language Extension Pack** (`#GF_GVi.xlsx`) for **Gunfire Reborn (Steam PC)** built on the game's official custom language system (`StreamingAssets/language/`).
+A complete Vietnamese **Language Extension Pack** (`#GF_GVi.csv`) for **Gunfire Reborn (Steam PC)** built on the game's official custom language system (`StreamingAssets/language/`).
 
-All **15,898 localization entries** (`13,851 NormalText` + `2,047 SpecialText`) are freshly translated using a **2-way reference from original Simplified Chinese (ZH) and English (EN)**, with a locked terminology glossary, automated tag/placeholder validation, and a zero-dependency Node.js build & update pipeline.
+All **15,902 localization entries** (`13,853 NormalText` + `2,049 SpecialText`) are freshly translated using a **2-way reference from original Simplified Chinese (ZH) and English (EN)**, with a locked terminology glossary, automated tag/placeholder validation, and a zero-dependency Node.js build & update pipeline.
 
 ## Version & Compatibility
 
 | Field | Value |
 |---|---|
-| **Mod Version** | `v1.0.0` (2026-12-15) |
-| **Supported Game Version** | **Season 9 — Wonder Sigils** · Steam Build ID `27305904` (Patch 2026-12-11, AppID `1217060`) |
+| **Mod Version** | `v1.0.1` (2026-12-16) |
+| **Supported Game Version** | **Season 9 — Wonder Sigils** · Client `1.0.232` · Steam Build ID `27400355` (Patch 2026-12-15, AppID `1217060`) |
 | **Platform** | Steam PC |
-| **Coverage** | **15,898 / 15,898 strings** (`13,851 NormalText` + `2,047 SpecialText`, all 16 Heroes) |
-| **Pack Name In-Game** | `GVi` (`#GF_GVi.xlsx`) |
+| **Coverage** | **15,902 / 15,902 strings** (`13,853 NormalText` + `2,049 SpecialText`, all 16 Heroes) |
+| **Pack Name In-Game** | `GVi` (`#GF_GVi.csv`, UTF-8 BOM — ensures both `NormalText` and `SpecialText` UI apply 100%) |
 
 ---
 
@@ -31,11 +31,11 @@ All **15,898 localization entries** (`13,851 NormalText` + `2,047 SpecialText`) 
 
 ## Installation (For Players)
 
-> No Node.js or build steps required — you only need the **`#GF_GVi.xlsx`** file.
+> No Node.js or build steps required — you only need the **`#GF_GVi.csv`** file.
 
-1. **Close Gunfire Reborn** (do not keep any `.xlsx` files inside the `language` folder open in Excel while the game is running).
-2. Download [`dist/#GF_GVi.xlsx`](dist/%23GF_GVi.xlsx) (click the file → **Download raw file**).
-3. Copy `#GF_GVi.xlsx` into your Steam game's `language` directory:
+1. **Close Gunfire Reborn** (do not keep any `.csv`/`.xlsx` files inside the `language` folder open in Excel while the game is running).
+2. Download [`dist/#GF_GVi.csv`](dist/%23GF_GVi.csv) (click the file → **Download raw file**).
+3. Copy `#GF_GVi.csv` into your Steam game's `language` directory (remove any older `#GF_GVi.xlsx` if present):
    ```text
    <Steam Library>\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\
    ```
@@ -43,7 +43,7 @@ All **15,898 localization entries** (`13,851 NormalText` + `2,047 SpecialText`) 
 4. Launch **Gunfire Reborn** → **Settings** → **Language Extension Pack** → select **`GVi`**.
 5. **Restart the game** to apply the pack completely.
 
-> **To uninstall**: Switch back to a default language in Settings or delete `#GF_GVi.xlsx` from `StreamingAssets\language\`.
+> **To uninstall**: Switch back to a default language in Settings or delete `#GF_GVi.csv` from `StreamingAssets\language\`.
 
 ---
 
@@ -67,16 +67,16 @@ gunfire-reborn-vi-mod/
 ├── data/
 │   ├── glossary.json          # Locked terminology glossary
 │   ├── overrides.json         # User manual overrides (highest priority)
-│   ├── template.json          # 15,898-row layout + per-row wrapFont flags (Language,9)
+│   ├── template.json          # 15,902-row layout + per-row wrapFont flags (Language,9)
 │   ├── manifest.json          # Index of all 76 translation batches (Phase 1 & Phase 2)
 │   ├── batches/               # Extracted 2-way ZH + EN source batches
-│   └── translations/          # 76 Vietnamese translation JSON files (100% coverage)
+│   └── translations/          # Vietnamese translation JSON files (100% coverage)
 ├── dist/
-│   └── #GF_GVi.xlsx           # Ready-to-install Language Extension Pack
+│   └── #GF_GVi.csv            # Ready-to-install Language Extension Pack (UTF-8 BOM)
 ├── scripts/
 │   ├── extract.mjs            # Extract & align 2-way ZH + EN source data
 │   ├── validate.mjs           # Automated QA validator (tags, placeholders, CJK leaks, numbers)
-│   ├── build.mjs              # Build #GF_GVi.xlsx / #GF_GVi.csv & install to Steam
+│   ├── build.mjs              # Build #GF_GVi.csv / #GF_GVi.xlsx & install to Steam
 │   ├── update-diff.mjs        # Generate incremental delta batches after game patches
 │   └── lib/                   # RFC-4180 CSV parser, text utilities, native OpenXML XLSX writer
 ├── tests/
@@ -132,8 +132,8 @@ Entries in `data/overrides.json` always take highest precedence and are preserve
 | `npm test` | Run unit tests (`node --test`) for CSV, validator, and OpenXML `.xlsx` writer |
 | `npm run extract` | Extract & align 2-way ZH + EN data from `raw/vi_template/` and `raw/zh_source/` |
 | `npm run validate` | Run strict full-corpus QA validation and write `reports/qa-report.md` |
-| `npm run build` | Compile `dist/#GF_GVi.xlsx` and `dist/#GF_GVi.csv` |
-| `npm run build:install` | Compile and copy `dist/#GF_GVi.xlsx` directly into Steam's `StreamingAssets\language\` |
+| `npm run build` | Compile `dist/#GF_GVi.csv` (UTF-8 BOM) and `dist/#GF_GVi.xlsx` |
+| `npm run build:install` | Compile and copy `dist/#GF_GVi.csv` directly into Steam's `StreamingAssets\language\` |
 | `npm run update-diff` | Isolate new/modified strings into delta batches after a game patch |
 
 ---

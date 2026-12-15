@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 10205,
+      "rowIndex": 10206,
       "section": "NormalText",
       "rawKey": "achievement_name_1227",
       "en": "Wild Rite",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10206,
+      "rowIndex": 10207,
       "section": "NormalText",
       "rawKey": "achievement_desc_1225",
       "en": "With Yoyo, summon 10,000 Leaf Spirit in total",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10207,
+      "rowIndex": 10208,
       "section": "NormalText",
       "rawKey": "achievement_desc_1227",
       "en": "Obtain Yoyo's exclusive level frame.",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10292,
+      "rowIndex": 10293,
       "section": "NormalText",
       "rawKey": "careerpf_name_1333",
       "en": "Spirit Summon",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10293,
+      "rowIndex": 10294,
       "section": "NormalText",
       "rawKey": "careerpf_desc_1329",
       "en": "When Vigour ≥60, can Cost All Vigour to enter [Fist Stance] and restore All HP. In [Fist Stance]: immune to control, can cast [Strikes]. Can manually exit [Fist Stance], Cost all Vigour and restore All HP",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10294,
+      "rowIndex": 10295,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1329",
       "en": "When Vigour ≥60, <color=#E0C480>can expend all Vigour to enter [Fist Stance]</color> and use [Strikes]. Activate again to manually exit [Fist Stance].",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10309,
+      "rowIndex": 10310,
       "section": "NormalText",
       "rawKey": "throw_name_1436",
       "en": "Verdant Orb",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10310,
+      "rowIndex": 10311,
       "section": "NormalText",
       "rawKey": "throw_desc_1434",
       "en": "Cast a spell seal, explodes immediately upon hitting an enemy, dealing 600 normal DMG to enemies within 3 meters, <color=#E0C480>and applies [Shadowbind] to the first enemy hit</color>, lasts 4s. When Vigour is not less than 120, [Cloudbind Seal] is Enhanced",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10311,
+      "rowIndex": 10312,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1434",
       "en": "Cast a spell seal, causes an area Explosion, <color=#E0C480>applies [Shadowbind] to the first enemy hit.</color> Enhanced when Vigour is not less than 120",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10353,
+      "rowIndex": 10354,
       "section": "NormalText",
       "rawKey": "frame_name_1024|achievement_name_1226",
       "en": "Unrivaled Wrath",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10354,
+      "rowIndex": 10355,
       "section": "NormalText",
       "rawKey": "frame_desc_1023",
       "en": "With Yoyo, trigger max stacks of [Parasite] 2000 times in a single run",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10363,
+      "rowIndex": 10364,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1524|unlock_unlockdesc_1525|unlock_unlockdesc_1526|unlock_unlockdesc_1527",
       "en": "[Echoes from Primal Grove] Exclusive Weapon",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10364,
+      "rowIndex": 10365,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16102",
       "en": "Use Cang Jue to clear [Spiritual Assault] once",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10365,
+      "rowIndex": 10366,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16103",
       "en": "Use Cang Jue in [Spiritual Assault] to cast [Cloudbind Seal] or [Advanced Strike] 100 times total",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10367,
+      "rowIndex": 10368,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1303109|levelconfig_name_1303110|levelconfig_name_1303111|levelconfig_name_1303112|levelconfig_name_1303113|levelconfig_name_1303114|levelconfig_name_1303115|levelconfig_name_1303116",
       "en": "Twilight Grove-Stage 3",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10368,
+      "rowIndex": 10369,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1302110|levelconfig_name_1302111|levelconfig_name_1302112|levelconfig_name_1302113|levelconfig_name_1302114|levelconfig_name_1302115|levelconfig_name_1302116|levelconfig_name_1302117|levelconfig_name_1302163",
       "en": "Twilight Grove-Stage 2",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10564,
+      "rowIndex": 10565,
       "section": "NormalText",
       "rawKey": "standbyaction_name_10006|hallgoods_name_1046",
       "en": "Fortune's Blessing",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10572,
+      "rowIndex": 10573,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16104",
       "en": "Clear [Spiritual Assault] once as [Yoyo].",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10573,
+      "rowIndex": 10574,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16105",
       "en": "In [Spiritual Assault], use Yoyo to cast Verdant Orb or Spirit Summon a total of 100 times",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10702,
+      "rowIndex": 10703,
       "section": "NormalText",
       "rawKey": "emoticon_name_1095",
       "en": "Love",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10703,
+      "rowIndex": 10704,
       "section": "NormalText",
       "rawKey": "emoticon_name_1098",
       "en": "Confused",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10704,
+      "rowIndex": 10705,
       "section": "NormalText",
       "rawKey": "emoticon_name_1099",
       "en": "Scorn",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10705,
+      "rowIndex": 10706,
       "section": "NormalText",
       "rawKey": "emoticon_name_1100",
       "en": "Surprise",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10706,
+      "rowIndex": 10707,
       "section": "NormalText",
       "rawKey": "emoticon_name_1101",
       "en": "Question",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10707,
+      "rowIndex": 10708,
       "section": "NormalText",
       "rawKey": "emoticon_name_1102",
       "en": "Joy",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10708,
+      "rowIndex": 10709,
       "section": "NormalText",
       "rawKey": "emoticon_name_1103",
       "en": "Please",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10709,
+      "rowIndex": 10710,
       "section": "NormalText",
       "rawKey": "emoticon_name_1104|state_name_45055|state_name_45056|state_name_39941|commontag_name_1015",
       "en": "Fury",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10710,
+      "rowIndex": 10711,
       "section": "NormalText",
       "rawKey": "emoticon_name_1105",
       "en": "Fear",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10711,
+      "rowIndex": 10712,
       "section": "NormalText",
       "rawKey": "emoticon_name_1106",
       "en": "Like",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10733,
+      "rowIndex": 10734,
       "section": "NormalText",
       "rawKey": "conversation_desc_1142",
       "en": "Drag to Equip",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10734,
+      "rowIndex": 10735,
       "section": "NormalText",
       "rawKey": "conversation_desc_1143",
       "en": "Spray",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10761,
+      "rowIndex": 10762,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1159",
       "en": "1159",
@@ -261,7 +261,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10762,
+      "rowIndex": 10763,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1159",
       "en": "Shadow Gale Breath",
@@ -269,7 +269,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10763,
+      "rowIndex": 10764,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1159",
       "en": "Shadow Gale Breath",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10766,
+      "rowIndex": 10767,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1159",
       "en": "Every 3.5s, Corrupted Monster summons a Corrupted [Shadow Gale]. For every 4% of its own Total HP, restores 1% Total HP to non-Corrupted Monsters inside the Corrupted [Shadow Gale]",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10767,
+      "rowIndex": 10768,
       "section": "NormalText",
       "rawKey": "wordtips_name_1027|commonnotify_desc_1341",
       "en": "Lightning Blade",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10771,
+      "rowIndex": 10772,
       "section": "NormalText",
       "rawKey": "careerpf_desc_1340",
       "en": "Loong takes Flight through the sky for 20s.<br><br>During Flight, [Moonburst] can be cast: consumes 50 [Moon Radiance], charges for 0.75s, then deals 1200 normal DMG to all enemies within 6m of the impact point",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10780,
+      "rowIndex": 10781,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10012|hallgoods_name_1070",
       "en": "Rainbow Candy",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10781,
+      "rowIndex": 10782,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10013|hallgoods_name_1071",
       "en": "Eye of Horus",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10782,
+      "rowIndex": 10783,
       "section": "NormalText",
       "rawKey": "standbyaction_unlock_10006|standbyaction_desc_10006",
       "en": "Rewards for Season 6. Seasonal Store Purchase",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10783,
+      "rowIndex": 10784,
       "section": "NormalText",
       "rawKey": "emoticon_name_1107|hallgoods_name_1065",
       "en": "Fortune",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10784,
+      "rowIndex": 10785,
       "section": "NormalText",
       "rawKey": "emoticon_name_1108|hallgoods_name_1066",
       "en": "Power",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10785,
+      "rowIndex": 10786,
       "section": "NormalText",
       "rawKey": "emoticon_name_1110|hallgoods_name_1073",
       "en": "Defeated",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10786,
+      "rowIndex": 10787,
       "section": "NormalText",
       "rawKey": "emoticon_name_1111|hallgoods_name_1074",
       "en": "Treasure Here",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10787,
+      "rowIndex": 10788,
       "section": "NormalText",
       "rawKey": "emoticon_name_1112|hallgoods_name_1075",
       "en": "Monsters Appear",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10788,
+      "rowIndex": 10789,
       "section": "NormalText",
       "rawKey": "emoticon_name_1113|hallgoods_name_1076",
       "en": "Cheers",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10789,
+      "rowIndex": 10790,
       "section": "NormalText",
       "rawKey": "emoticon_name_1114|hallgoods_name_1077",
       "en": "Bomb",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10790,
+      "rowIndex": 10791,
       "section": "NormalText",
       "rawKey": "emoticon_name_1115|hallgoods_name_1078",
       "en": "Clown Nose",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10791,
+      "rowIndex": 10792,
       "section": "NormalText",
       "rawKey": "emoticon_name_1116|hallgoods_name_1079",
       "en": "No",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10792,
+      "rowIndex": 10793,
       "section": "NormalText",
       "rawKey": "emoticon_name_1117|hallgoods_name_1080",
       "en": "Lucky Burst",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10793,
+      "rowIndex": 10794,
       "section": "NormalText",
       "rawKey": "emoticon_name_1118|hallgoods_name_1081",
       "en": "God of Wealth Arrives",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10794,
+      "rowIndex": 10795,
       "section": "NormalText",
       "rawKey": "emoticon_name_1119|hallgoods_name_1082",
       "en": "Spring Festival Couplets",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10795,
+      "rowIndex": 10796,
       "section": "NormalText",
       "rawKey": "emoticon_name_1120|hallgoods_name_1083",
       "en": "Set Off Fireworks",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10796,
+      "rowIndex": 10797,
       "section": "NormalText",
       "rawKey": "emoticon_name_1121|hallgoods_name_1084",
       "en": "Fortune Arrives",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10797,
+      "rowIndex": 10798,
       "section": "NormalText",
       "rawKey": "emoticon_name_1122|hallgoods_name_1085",
       "en": "Hand Over the Red Envelope",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10798,
+      "rowIndex": 10799,
       "section": "NormalText",
       "rawKey": "emoticon_name_1123|hallgoods_name_1086",
       "en": "Red Envelope Rain",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10799,
+      "rowIndex": 10800,
       "section": "NormalText",
       "rawKey": "emoticon_name_1124|hallgoods_name_1087",
       "en": "Fortune Cat",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10804,
+      "rowIndex": 10805,
       "section": "NormalText",
       "rawKey": "conversation_desc_1145",
       "en": "Lock/Unlock",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10809,
+      "rowIndex": 10810,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1161",
       "en": "1161",
@@ -477,7 +477,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10810,
+      "rowIndex": 10811,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1162",
       "en": "1162",
@@ -485,7 +485,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10811,
+      "rowIndex": 10812,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1161",
       "en": "1161",
@@ -493,7 +493,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10812,
+      "rowIndex": 10813,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1162",
       "en": "1162",
@@ -501,7 +501,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10813,
+      "rowIndex": 10814,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1160",
       "en": "Lightning Blade Storm",
@@ -509,7 +509,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10814,
+      "rowIndex": 10815,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1161",
       "en": "Sky-Burning Meteor",
@@ -517,7 +517,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10815,
+      "rowIndex": 10816,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1162",
       "en": "Mystic Rune Genesis",
@@ -525,7 +525,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10816,
+      "rowIndex": 10817,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1160",
       "en": "Lightning Blade Storm",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10817,
+      "rowIndex": 10818,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1161",
       "en": "Sky-Burning Meteor",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10818,
+      "rowIndex": 10819,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1162",
       "en": "Mystic Rune Genesis",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10819,
+      "rowIndex": 10820,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1160",
       "en": "Every 3.5s, Corrupted Monster launches a [Lightning Blade] to attack the player",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10820,
+      "rowIndex": 10821,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1161",
       "en": "Every 4s, Corrupted Monster summons a [Meteor] to attack the player",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10821,
+      "rowIndex": 10822,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1162",
       "en": "Periodically, aberrant monsters summon 1 {$monster}. The more aberrant monsters on field, the longer the summon interval",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10911,
+      "rowIndex": 10912,
       "section": "NormalText",
       "rawKey": "model_desc_2134",
       "en": "Lure it to collide with cover to weaken it quickly. Corrosion DMG is more effective at breaking their Armor.",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10912,
+      "rowIndex": 10913,
       "section": "NormalText",
       "rawKey": "model_desc_3134",
       "en": "Lure it to collide with cover to temporarily weaken it, deal damage quickly during its vulnerable state. Corrosion DMG is more effective at breaking their Armor.",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10913,
+      "rowIndex": 10914,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_4019|monstergallery_name_3134",
       "en": "Elite Shadowfire Swordguard",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10914,
+      "rowIndex": 10915,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2091",
       "en": "Heavily armored terracotta warriors once guarded gates alongside Spearman. Awakened by demonic aura, they retain combat skills and unleash rapid deceptive attacks.",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10915,
+      "rowIndex": 10916,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2134",
       "en": "Heavy-armored guards with greatshields and swords. Awakened by demonic aura, they forget complex tactics—only retaining fearless smash instinct: smashing obstacles with shields before delivering lethal sword strikes.",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10916,
+      "rowIndex": 10917,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2225",
       "en": "Wandering dungeon mechanisms wield saltpeter weapons. Corrupted by demonic aura, they patrol instinctively and launch fearless suicide explosions at any living target in sight.",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10917,
+      "rowIndex": 10918,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_3134",
       "en": "Guard most obsessed in life. Severely corrupted by demonic energy, his protective conviction now burns as destructive zeal, unleashing formidable combat power.",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10926,
+      "rowIndex": 10927,
       "section": "NormalText",
       "rawKey": "wordtips_name_1028|commonnotify_desc_1340",
       "en": "Shadow Gale",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10927,
+      "rowIndex": 10928,
       "section": "NormalText",
       "rawKey": "wordtips_name_1030",
       "en": "Gale",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10928,
+      "rowIndex": 10929,
       "section": "NormalText",
       "rawKey": "conversation_desc_1147",
       "en": "Cancel Enhancement",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10929,
+      "rowIndex": 10930,
       "section": "NormalText",
       "rawKey": "conversation_desc_1148",
       "en": "Rune Stone Merchant",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10932,
+      "rowIndex": 10933,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1159",
       "en": "1159",
@@ -669,7 +669,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10933,
+      "rowIndex": 10934,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1160",
       "en": "1160",
@@ -677,7 +677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10934,
+      "rowIndex": 10935,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1160",
       "en": "1160",
@@ -685,7 +685,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11306,
+      "rowIndex": 11307,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1103167|levelconfig_name_1103168|levelconfig_name_1103170|levelconfig_name_1103171|levelconfig_name_1103172|levelconfig_name_1103173|levelconfig_name_1103174|levelconfig_name_1103175|levelconfig_name_1103176",
       "en": "Silent Crypt-Stage 3",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11307,
+      "rowIndex": 11308,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1105109|levelconfig_name_1105110|levelconfig_name_1105111|levelconfig_name_1105112|levelconfig_name_1105113|levelconfig_name_1105114|levelconfig_name_1105115|levelconfig_name_1105116|levelconfig_name_1105117|levelconfig_name_1105118",
       "en": "Silent Crypt-Stage 4",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11308,
+      "rowIndex": 11309,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1163",
       "en": "Elite Shadowflame Swordguard has appeared!",
@@ -709,7 +709,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11309,
+      "rowIndex": 11310,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1163",
       "en": "Elite Shadowflame Swordguard has appeared!",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11330,
+      "rowIndex": 11331,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1267",
       "en": "Defeat [Pikeman] 5 times within 5 meters of self",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11331,
+      "rowIndex": 11332,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1268",
       "en": "Critically defeat [Shadowflame Swordguard] 5 times",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11391,
+      "rowIndex": 11392,
       "section": "NormalText",
       "rawKey": "conversation_desc_1149",
       "en": "Visit Soul Pendant Merchant",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11392,
+      "rowIndex": 11393,
       "section": "NormalText",
       "rawKey": "conversation_desc_6101",
       "en": "Magnet Loot (Hold)",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11504,
+      "rowIndex": 11505,
       "section": "NormalText",
       "rawKey": "conversation_desc_1150",
       "en": "Pick up and equip(long press)",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11549,
+      "rowIndex": 11550,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1340",
       "en": "Loong takes Flight through the skies. During Flight, [Moonburst] can be cast—after charging, it consumes [Moon Radiance] and deals area damage",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11871,
+      "rowIndex": 11872,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1164",
       "en": "1164",
@@ -773,7 +773,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11872,
+      "rowIndex": 11873,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1165",
       "en": "1165",
@@ -781,7 +781,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11873,
+      "rowIndex": 11874,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1166",
       "en": "1166",
@@ -789,7 +789,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11874,
+      "rowIndex": 11875,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1167",
       "en": "1167",
@@ -797,7 +797,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11875,
+      "rowIndex": 11876,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1164",
       "en": "1164",
@@ -805,7 +805,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11876,
+      "rowIndex": 11877,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1165",
       "en": "1165",
@@ -813,7 +813,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11877,
+      "rowIndex": 11878,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1166",
       "en": "1166",
@@ -821,7 +821,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11878,
+      "rowIndex": 11879,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1167",
       "en": "1167",
@@ -829,7 +829,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11879,
+      "rowIndex": 11880,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1164",
       "en": "Wind God Blessing",
@@ -837,7 +837,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11880,
+      "rowIndex": 11881,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1165",
       "en": "Demon King Blessing",
@@ -845,7 +845,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11881,
+      "rowIndex": 11882,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1166",
       "en": "Lu Wu’s Blessing",
@@ -853,7 +853,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11882,
+      "rowIndex": 11883,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1167",
       "en": "Gluttony Blessing",
@@ -861,7 +861,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11883,
+      "rowIndex": 11884,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1164",
       "en": "Wind God Blessing",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11884,
+      "rowIndex": 11885,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1165",
       "en": "Demon King Blessing",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11885,
+      "rowIndex": 11886,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1166",
       "en": "LU WU's Blessing",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11886,
+      "rowIndex": 11887,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1167",
       "en": "Gluttony Blessing",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11887,
+      "rowIndex": 11888,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1164",
       "en": "Blessed Monsters will summon 2 tornadoes around themselves. For every 25% Total HP lost, an additional tornado is summoned (up to 5)",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11888,
+      "rowIndex": 11889,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1165",
       "en": "Blessed Monsters fire 3 orbs every 3 seconds that explode upon landing or hitting the player. For every 15% Total HP lost, an additional orb is fired",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11889,
+      "rowIndex": 11890,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1166",
       "en": "Blessed Monsters take 60% of DMG dealt to other Monsters within 20 meters. When defeated, gain Ashen Blood equal to 100% of Max HP. Ashen Blood depletes by 10% per second",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11890,
+      "rowIndex": 11891,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1167",
       "en": "Blessed Monsters bombard the nearby area every 4 seconds. The lower their Total HP, the shorter the bombard interval",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11893,
+      "rowIndex": 11894,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1138",
       "en": "Exiting this interface will cause you to lose the current gem",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11896,
+      "rowIndex": 11897,
       "section": "NormalText",
       "rawKey": "commondrop_name_5564",
       "en": "Soul Sand",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11926,
+      "rowIndex": 11927,
       "section": "NormalText",
       "rawKey": "model_desc_2135",
       "en": "Keep your distance and attack its head weakness. Control skills can help you escape danger, so seize the opportunity to deal damage during its Attack Interval.",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11927,
+      "rowIndex": 11928,
       "section": "NormalText",
       "rawKey": "model_desc_2386|model_desc_4273",
       "en": "The Bird Knight, possessing both flight and firepower capabilities, is difficult to deal with. Prioritizing eliminating one part can significantly weaken its strength.",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11928,
+      "rowIndex": 11929,
       "section": "NormalText",
       "rawKey": "model_desc_2387",
       "en": "Move promptly or find cover, and attack its head weakness.",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11929,
+      "rowIndex": 11930,
       "section": "NormalText",
       "rawKey": "model_desc_2403",
       "en": "Dodge its Shell bombing and destroy it as soon as possible to prevent it from continuously reinforcing troops and applying Enhancements.",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11930,
+      "rowIndex": 11931,
       "section": "NormalText",
       "rawKey": "model_desc_3386",
       "en": "Keep a certain distance and reserve enough firepower to ensure you can quickly focus fire and kill it when the snowfield bird lands.",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11931,
+      "rowIndex": 11932,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2135",
       "en": "A snowfield macaque that has mastered advanced Battle Skills. Its agile physique gives opponents endless headaches.",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11932,
+      "rowIndex": 11933,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2403",
       "en": "Unlike the Flying Saucer's aircraft. In addition to powerful aerial firepower, it can directly drop other Monsters into the Battle and Enhance them.",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11933,
+      "rowIndex": 11934,
       "section": "NormalText",
       "rawKey": "emoticon_name_1143|hallgoods_name_1088",
       "en": "Hello",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11934,
+      "rowIndex": 11935,
       "section": "NormalText",
       "rawKey": "emoticon_name_1144|hallgoods_name_1089",
       "en": "Burned Out",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11935,
+      "rowIndex": 11936,
       "section": "NormalText",
       "rawKey": "emoticon_name_1154|hallgoods_name_1096",
       "en": "Explosive Barrel (Fire)",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11936,
+      "rowIndex": 11937,
       "section": "NormalText",
       "rawKey": "emoticon_name_1155|hallgoods_name_1097",
       "en": "Explosive Barrel (Lightning)",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11937,
+      "rowIndex": 11938,
       "section": "NormalText",
       "rawKey": "emoticon_name_1156|hallgoods_name_1098",
       "en": "Explosive Barrel (Corrosion)",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11938,
+      "rowIndex": 11939,
       "section": "NormalText",
       "rawKey": "emoticon_name_1158|hallgoods_name_1100",
       "en": "Portal",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11939,
+      "rowIndex": 11940,
       "section": "NormalText",
       "rawKey": "emoticon_name_1159|hallgoods_name_1101",
       "en": "Trap",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11940,
+      "rowIndex": 11941,
       "section": "NormalText",
       "rawKey": "emoticon_name_1160|hallgoods_name_1102",
       "en": "Aim",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11953,
+      "rowIndex": 11954,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1113",
       "en": "Press U to attract unreachable drops to you",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11954,
+      "rowIndex": 11955,
       "section": "NormalText",
       "rawKey": "clientsg_name_1139|relic_name_15904|suit_item_15326_1",
       "en": "Wondrous Chest",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11955,
+      "rowIndex": 11956,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1139",
       "en": "You will lose the selection opportunity after exiting",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11965,
+      "rowIndex": 11966,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10014",
       "en": "Maelstrom",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12002,
+      "rowIndex": 12003,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10015|hallgoods_name_1094",
       "en": "Butterfly Dream",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12003,
+      "rowIndex": 12004,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10016",
       "en": "Thorn Potion",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12004,
+      "rowIndex": 12005,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10017|hallgoods_name_1093",
       "en": "Abyssal Dragon",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12005,
+      "rowIndex": 12006,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2386",
       "en": "The Yellow-Brow Gunner, yearning for aerial bombing, has paired up with a snowfield bird to form another duo on the snowy mountain. Even if one falls, the other can continue fighting.",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12006,
+      "rowIndex": 12007,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2387",
       "en": "The Yellow-Brow Gunner wields a strange weapon capable of firing large-scale lethal Shells. Compared to the Mutant Penguin, it is better at causing trouble with Fire Coverage.",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12007,
+      "rowIndex": 12008,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_3386",
       "en": "A Yellow-Brow Gunner who has tamed a ferocious snowfield bird. Once the Yellow-Brow Gunner's restraint is lost, the snowfield bird will become incredibly violent.",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12021,
+      "rowIndex": 12022,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1402109|levelconfig_name_1402110|levelconfig_name_1402111|levelconfig_name_1402112|levelconfig_name_1402113|levelconfig_name_1402114|levelconfig_name_1402115|levelconfig_name_1402116",
       "en": "Crystal Vale-Stage 2",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12022,
+      "rowIndex": 12023,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1401108|levelconfig_name_1401109|levelconfig_name_1401110|levelconfig_name_1401111|levelconfig_name_1401112|levelconfig_name_1401113|levelconfig_name_1401114|levelconfig_name_1401115|levelconfig_name_1401116",
       "en": "Crystal Vale-Stage 1",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12056,
+      "rowIndex": 12057,
       "section": "NormalText",
       "rawKey": "emoticon_name_1145|s8thirditem_name_1001|hallgoods_name_1103",
       "en": "LU WU Shield",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12057,
+      "rowIndex": 12058,
       "section": "NormalText",
       "rawKey": "emoticon_name_1147|s8thirditem_name_1002|s8thirditem_name_1050|hallgoods_name_1105",
       "en": "WIND GOD Tornado",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12058,
+      "rowIndex": 12059,
       "section": "NormalText",
       "rawKey": "emoticon_name_1149|s8thirditem_name_1005|s8thirditem_name_1051|hallgoods_name_1107",
       "en": "GLUTTONY'S Devour",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12269,
+      "rowIndex": 12270,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1102",
       "en": "Defeat [Shadowfire Swordguard] 15 times",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12270,
+      "rowIndex": 12271,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1103",
       "en": "Defeat [Elite Shadowfire Swordguard] 3 times",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12271,
+      "rowIndex": 12272,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1104",
       "en": "Defeat [Pikeman] 15 times",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12272,
+      "rowIndex": 12273,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1105",
       "en": "Defeat [Shellazer] 5 times",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12273,
+      "rowIndex": 12274,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1106",
       "en": "Defeat [LU WU] 5 times",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12274,
+      "rowIndex": 12275,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1107",
       "en": "Defeat [Saltpeter Bat] 50 times",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12275,
+      "rowIndex": 12276,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1108",
       "en": "Defeat [Bird Knight] 3 times",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12276,
+      "rowIndex": 12277,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1109",
       "en": "Defeat [Bomber] 10 times with Elemental Damage",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12294,
+      "rowIndex": 12295,
       "section": "NormalText",
       "rawKey": "conversation_desc_6103",
       "en": "Click a Soul Jade to lock it, its slot will not be selected",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12295,
+      "rowIndex": 12296,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1110",
       "en": "Defeat [Crab Vanguard] 3 times",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12376,
+      "rowIndex": 12377,
       "section": "NormalText",
       "rawKey": "conversation_desc_1152",
       "en": "Do not trade with them for now (hold)",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12377,
+      "rowIndex": 12378,
       "section": "NormalText",
       "rawKey": "conversation_desc_1153",
       "en": "Request",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12378,
+      "rowIndex": 12379,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1114",
       "en": "If you encounter any issues, you can report them to customer service via the in-game Feedback option",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12427,
+      "rowIndex": 12428,
       "section": "NormalText",
       "rawKey": "conversation_desc_1154",
       "en": "Gift",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12428,
+      "rowIndex": 12429,
       "section": "NormalText",
       "rawKey": "commondrop_name_5567",
       "en": "Cloud Script Pick 1 of 3 (Normal)",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12479,
+      "rowIndex": 12480,
       "section": "NormalText",
       "rawKey": "conversation_desc_1155",
       "en": "Interact",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12480,
+      "rowIndex": 12481,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1140",
       "en": "Enabling this will modify the voice timbre when the player speaks. Enable voice changer?",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12558,
+      "rowIndex": 12559,
       "section": "NormalText",
       "rawKey": "emoticon_name_1091",
       "en": "No Big Deal",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12559,
+      "rowIndex": 12560,
       "section": "NormalText",
       "rawKey": "emoticon_name_1092",
       "en": "Looking Great",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12606,
+      "rowIndex": 12607,
       "section": "NormalText",
       "rawKey": "conversation_desc_1156",
       "en": "Reinforcement Slot",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12607,
+      "rowIndex": 12608,
       "section": "NormalText",
       "rawKey": "conversation_desc_1157",
       "en": "Chase Zhulong",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12608,
+      "rowIndex": 12609,
       "section": "NormalText",
       "rawKey": "clientsg_name_1141",
       "en": "Choose 1 of 3 Inscriptions",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12609,
+      "rowIndex": 12610,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1141",
       "en": "Exiting will forfeit this chance to obtain a Cloud Script",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12610,
+      "rowIndex": 12611,
       "section": "NormalText",
       "rawKey": "achievement_name_1228",
       "en": "Victory of Loong",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12611,
+      "rowIndex": 12612,
       "section": "NormalText",
       "rawKey": "achievement_name_1229",
       "en": "Victory of Lang Yao",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12612,
+      "rowIndex": 12613,
       "section": "NormalText",
       "rawKey": "achievement_name_1231",
       "en": "Myriad Strings",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12613,
+      "rowIndex": 12614,
       "section": "NormalText",
       "rawKey": "achievement_name_1232|frame_name_1027",
       "en": "Moon Incarnate",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12614,
+      "rowIndex": 12615,
       "section": "NormalText",
       "rawKey": "achievement_name_1233|frame_name_1028",
       "en": "Swift String Fire",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12615,
+      "rowIndex": 12616,
       "section": "NormalText",
       "rawKey": "achievement_desc_1231",
       "en": "Use Lang Yao to generate 3000 [Note Bubbles]",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12616,
+      "rowIndex": 12617,
       "section": "NormalText",
       "rawKey": "achievement_desc_1232",
       "en": "Obtain Loong's exclusive Level Frame",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12618,
+      "rowIndex": 12619,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1500001",
       "en": "Ancient Emberreach - Entrance",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12619,
+      "rowIndex": 12620,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1402117",
       "en": "Ancient Emberreach",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12661,
+      "rowIndex": 12662,
       "section": "NormalText",
       "rawKey": "conversation_desc_1158",
       "en": "This Occult Scroll cannot be placed in the Enhance slot",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12691,
+      "rowIndex": 12692,
       "section": "NormalText",
       "rawKey": "careerpf_name_1342|state_name_39794",
       "en": "Ensemble",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12696,
+      "rowIndex": 12697,
       "section": "NormalText",
       "rawKey": "throw_desc_1441",
       "en": "Star Toss: Throws a star, dealing 300 normal DMG to enemies within 4m upon hitting an enemy or obstruction. If it hits a [Star Pivot] area, the Star Pivot will be activated",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12697,
+      "rowIndex": 12698,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1441",
       "en": "Toss a star, dealing DMG to nearby enemies on hit. If it hits a [Star Pivot] area, the [Star Pivot] will be activated",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12750,
+      "rowIndex": 12751,
       "section": "NormalText",
       "rawKey": "emoticon_name_1094",
       "en": "Strike Out",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12751,
+      "rowIndex": 12752,
       "section": "NormalText",
       "rawKey": "emoticon_name_1096",
       "en": "Bad Idea",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12760,
+      "rowIndex": 12761,
       "section": "NormalText",
       "rawKey": "conversation_desc_1159",
       "en": "View Gameplay Details",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12761,
+      "rowIndex": 12762,
       "section": "NormalText",
       "rawKey": "conversation_desc_6104",
       "en": "Draw (Costs 50 [Lucky Points])",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12762,
+      "rowIndex": 12763,
       "section": "NormalText",
       "rawKey": "clientsg_name_1142",
       "en": "Choose 1 of 3 Sigil Arts",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12763,
+      "rowIndex": 12764,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1142",
       "en": "Exiting will forfeit this chance to obtain a Sigil Art",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12813,
+      "rowIndex": 12814,
       "section": "NormalText",
       "rawKey": "commondrop_name_5571",
       "en": "Cloud Script Pick 1 of 3 (Rare)",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12814,
+      "rowIndex": 12815,
       "section": "NormalText",
       "rawKey": "commondrop_name_5572",
       "en": "Cloud Script Pick 1 of 3 (Legendary)",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12815,
+      "rowIndex": 12816,
       "section": "NormalText",
       "rawKey": "commondrop_name_5573",
       "en": "Cloud Script Pick 1 of 3 (Mythic)",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12824,
+      "rowIndex": 12825,
       "section": "NormalText",
       "rawKey": "frame_desc_2061|frame_desc_2062|emoticon_unlockdesc_1161|emoticon_unlockdesc_1162|frame_desc_1029|weaponskin_desc_10014|weaponskin_desc_10016",
       "en": "Season 9 Reward",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12825,
+      "rowIndex": 12826,
       "section": "NormalText",
       "rawKey": "emoticon_name_1161",
       "en": "Silent Watch",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12826,
+      "rowIndex": 12827,
       "section": "NormalText",
       "rawKey": "emoticon_name_1162",
       "en": "Table Slam",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12827,
+      "rowIndex": 12828,
       "section": "NormalText",
       "rawKey": "emoticon_name_1163",
       "en": "Cat Hat",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12828,
+      "rowIndex": 12829,
       "section": "NormalText",
       "rawKey": "emoticon_name_1164",
       "en": "Warm Cloak",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12829,
+      "rowIndex": 12830,
       "section": "NormalText",
       "rawKey": "emoticon_name_1165",
       "en": "Bird Feather",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12830,
+      "rowIndex": 12831,
       "section": "NormalText",
       "rawKey": "emoticon_name_1166",
       "en": "Tiger Hood",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12831,
+      "rowIndex": 12832,
       "section": "NormalText",
       "rawKey": "emoticon_name_1167",
       "en": "Sword in Stone",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12832,
+      "rowIndex": 12833,
       "section": "NormalText",
       "rawKey": "emoticon_name_1168",
       "en": "Diving Goggles",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12833,
+      "rowIndex": 12834,
       "section": "NormalText",
       "rawKey": "emoticon_name_1169",
       "en": "Golden Cudgel",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12834,
+      "rowIndex": 12835,
       "section": "NormalText",
       "rawKey": "emoticon_name_1170",
       "en": "Bell Bowtie",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12835,
+      "rowIndex": 12836,
       "section": "NormalText",
       "rawKey": "emoticon_name_1171",
       "en": "Card Trick",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12836,
+      "rowIndex": 12837,
       "section": "NormalText",
       "rawKey": "emoticon_name_1172",
       "en": "Chicken Box",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12837,
+      "rowIndex": 12838,
       "section": "NormalText",
       "rawKey": "emoticon_name_1173",
       "en": "Fake Horns",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12838,
+      "rowIndex": 12839,
       "section": "NormalText",
       "rawKey": "emoticon_name_1174",
       "en": "Ink Scroll",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12839,
+      "rowIndex": 12840,
       "section": "NormalText",
       "rawKey": "emoticon_name_1175",
       "en": "Qi Gloves",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12840,
+      "rowIndex": 12841,
       "section": "NormalText",
       "rawKey": "emoticon_name_1176",
       "en": "Forest Staff",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12841,
+      "rowIndex": 12842,
       "section": "NormalText",
       "rawKey": "emoticon_name_1177",
       "en": "Phantom Moon",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12842,
+      "rowIndex": 12843,
       "section": "NormalText",
       "rawKey": "emoticon_name_1178",
       "en": "Tidal Shell Chain",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12843,
+      "rowIndex": 12844,
       "section": "NormalText",
       "rawKey": "emoticon_unlockdesc_1163|emoticon_unlockdesc_1164|emoticon_unlockdesc_1165|emoticon_unlockdesc_1166|emoticon_unlockdesc_1167|emoticon_unlockdesc_1168|emoticon_unlockdesc_1169|emoticon_unlockdesc_1170|emoticon_unlockdesc_1171|emoticon_unlockdesc_1172|emoticon_unlockdesc_1173|emoticon_unlockdesc_1174|emoticon_unlockdesc_1175|emoticon_unlockdesc_1176|emoticon_unlockdesc_1177|emoticon_unlockdesc_1178",
       "en": "Season 9 Spray Pack Reward",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12848,
+      "rowIndex": 12849,
       "section": "NormalText",
       "rawKey": "build_name_3001_1212",
       "en": "Lava",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12849,
+      "rowIndex": 12850,
       "section": "NormalText",
       "rawKey": "careerpf_name_1340",
       "en": "Wind Rider",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12868,
+      "rowIndex": 12869,
       "section": "NormalText",
       "rawKey": "throw_name_1441",
       "en": "Star Toss",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12898,
+      "rowIndex": 12899,
       "section": "NormalText",
       "rawKey": "conversation_desc_1160",
       "en": "Continue Endless Journey",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12899,
+      "rowIndex": 12900,
       "section": "NormalText",
       "rawKey": "conversation_desc_1161",
       "en": "Continue Boundless Dream",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12900,
+      "rowIndex": 12901,
       "section": "NormalText",
       "rawKey": "conversation_desc_1162|clientsg_name_1143",
       "en": "Enter the Final Act",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12901,
+      "rowIndex": 12902,
       "section": "NormalText",
       "rawKey": "conversation_desc_1163",
       "en": "Enter the Final Act (ends Endless Journey)",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12902,
+      "rowIndex": 12903,
       "section": "NormalText",
       "rawKey": "conversation_desc_1164",
       "en": "Enter the Final Act (ends Boundless Dream)",

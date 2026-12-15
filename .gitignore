@@ -13,7 +13,7 @@ venv/
 
 # Build outputs (keep small ready-to-install packs explicitly whitelisted)
 games/*/dist/*
-!games/gunfire-reborn/dist/#GF_GVi.xlsx
+!games/gunfire-reborn/dist/#GF_GVi.csv
 !games/pukey-goddess-shot-trick/dist/z_Vietnamese_P.pak
 !games/pukey-goddess-shot-trick/dist/z_Vietnamese_P.utoc
 !games/pukey-goddess-shot-trick/dist/z_Vietnamese_P.ucas

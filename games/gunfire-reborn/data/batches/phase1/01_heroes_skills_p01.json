@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7526,
+      "rowIndex": 7527,
       "section": "NormalText",
       "rawKey": "hero_name_219|frame_name_2025|frame_name_2047",
       "en": "Momo",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7670,
+      "rowIndex": 7671,
       "section": "NormalText",
       "rawKey": "hero_name_218|frame_name_2024|frame_name_2046",
       "en": "Lyn",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7772,
+      "rowIndex": 7773,
       "section": "NormalText",
       "rawKey": "hero_desc_219",
       "en": "Innocent and pure drawing, with the dream come true. Momo is an endlessly inspired youth. His fantasy power manifests as an ink domain around him, allowing him to paint at will. Facing a surge of attacks, he can wield his brush to neutralize threats or transform into an Ink Spirit, using himself as the brush. Additionally, the weapons with special skills in his agile hands will unleash greater power.",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7922,
+      "rowIndex": 7923,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_218_1|hero_talentchoosedesc_218_1",
       "en": "<color=#df761e>Enhance Weak Spot Shooting</color=#df761e>",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7923,
+      "rowIndex": 7924,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_218_2|hero_talentchoosedesc_218_2",
       "en": "<color=#06bcdc>Enhance Freeze Grenade</color=#06bcdc>",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7924,
+      "rowIndex": 7925,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_218_3|hero_talentchoosedesc_218_3",
       "en": "<color=#0049b6>Enhance Frost Burial</color=#0049b6>",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8003,
+      "rowIndex": 8004,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_219_1|hero_talentchoosedesc_219_1",
       "en": "<color=#428dff>Enhance Transformation Ability</color=#428dff>",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8147,
+      "rowIndex": 8148,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6910|sublime_lvdesc_6755_1|sublime_desc_6755",
       "en": "After executing targets, increase AoE DMG based on overflowed proportion of execute DMG, and refund 40% CD of Frost Burial",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8148,
+      "rowIndex": 8149,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6912|sublime_lvdesc_6762_1|sublime_desc_6762",
       "en": "+150 Base DMG of [Ink Splash], restore 3s of transformation duration for each collected Ink Orb during Ink Spirit",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8149,
+      "rowIndex": 8150,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6913|sublime_lvdesc_6763_1|sublime_desc_6763",
       "en": "+20 Shield cap. +30% DMG resistance when the shield is full",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8150,
+      "rowIndex": 8151,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6914|sublime_lvdesc_6764_1|sublime_desc_6764",
       "en": "+60% Chance to occur exclusive inscription when obtaining a weapon with skills",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8151,
+      "rowIndex": 8152,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6915|sublime_lvdesc_6765_1|sublime_desc_6765",
       "en": "Able to increase 1 level of an activated ascension when the total ascension level is not below 6",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8195,
+      "rowIndex": 8196,
       "section": "NormalText",
       "rawKey": "pet_desc_2083|pet_desc_2084|pet_desc_2085",
       "en": "Valiant Spearman",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8196,
+      "rowIndex": 8197,
       "section": "NormalText",
       "rawKey": "pet_desc_2086|pet_desc_2424",
       "en": "Torch-wielding Rogue",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8197,
+      "rowIndex": 8198,
       "section": "NormalText",
       "rawKey": "pet_desc_2089|pet_desc_2425",
       "en": "Agile Monkey",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8198,
+      "rowIndex": 8199,
       "section": "NormalText",
       "rawKey": "pet_desc_2122|pet_desc_2428|pet_desc_2433",
       "en": "Strong Lizard Warrior",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8199,
+      "rowIndex": 8200,
       "section": "NormalText",
       "rawKey": "pet_desc_2123",
       "en": "Shield-bearing Horse Warrior",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8200,
+      "rowIndex": 8201,
       "section": "NormalText",
       "rawKey": "pet_desc_2125",
       "en": "Shield-bearing Lizard Warrior",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8201,
+      "rowIndex": 8202,
       "section": "NormalText",
       "rawKey": "pet_desc_2131",
       "en": "Shield-bearing Ant Warrior",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8202,
+      "rowIndex": 8203,
       "section": "NormalText",
       "rawKey": "pet_desc_2142|pet_desc_2426",
       "en": "Stealthy Fox Gunner",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8203,
+      "rowIndex": 8204,
       "section": "NormalText",
       "rawKey": "pet_desc_2143|pet_desc_2427",
       "en": "Sharpshooting Murloc Archer",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8204,
+      "rowIndex": 8205,
       "section": "NormalText",
       "rawKey": "pet_desc_2161",
       "en": "Proficient Ballista Shooter",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8205,
+      "rowIndex": 8206,
       "section": "NormalText",
       "rawKey": "pet_desc_2162",
       "en": "Strategic Bandit Tactician",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8206,
+      "rowIndex": 8207,
       "section": "NormalText",
       "rawKey": "pet_desc_2164",
       "en": "Flashing Elusive Stalker",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8207,
+      "rowIndex": 8208,
       "section": "NormalText",
       "rawKey": "pet_desc_2181|pet_desc_2429",
       "en": "Dominating Shark Butcher",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8208,
+      "rowIndex": 8209,
       "section": "NormalText",
       "rawKey": "pet_desc_2182",
       "en": "Immovable Zerg Warrior",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8209,
+      "rowIndex": 8210,
       "section": "NormalText",
       "rawKey": "pet_desc_2201",
       "en": "Flame-Throwing Arsonist",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8210,
+      "rowIndex": 8211,
       "section": "NormalText",
       "rawKey": "pet_desc_2202",
       "en": "Gun-Wielding Aquatic Shooter",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8211,
+      "rowIndex": 8212,
       "section": "NormalText",
       "rawKey": "pet_desc_2203",
       "en": "Hard-Shelled Warrior from Ao Clan",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8212,
+      "rowIndex": 8213,
       "section": "NormalText",
       "rawKey": "pet_desc_2221|pet_desc_2423",
       "en": "Fearless Bomber",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8213,
+      "rowIndex": 8214,
       "section": "NormalText",
       "rawKey": "pet_desc_2281",
       "en": "Elemental Master Kappa",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8214,
+      "rowIndex": 8215,
       "section": "NormalText",
       "rawKey": "pet_desc_2283",
       "en": "Mysterious Nihilation Monk",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8215,
+      "rowIndex": 8216,
       "section": "NormalText",
       "rawKey": "pet_desc_2422",
       "en": "Versatile Spider Warrior",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8286,
+      "rowIndex": 8287,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_219_2|hero_talentchoosedesc_219_2",
       "en": "<color=#9b684d>Enhance Ink Ability</color=#9b684d>",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8287,
+      "rowIndex": 8288,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_219_3|hero_talentchoosedesc_219_3",
       "en": "<color=#a97b1a>Enhance Weapon Ability</color=#a97b1a>",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8371,
+      "rowIndex": 8372,
       "section": "NormalText",
       "rawKey": "pet_desc_2001",
       "en": "Clustered Winged Beetles",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8372,
+      "rowIndex": 8373,
       "section": "NormalText",
       "rawKey": "pet_desc_2002",
       "en": "Clustered Desert Boars",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8373,
+      "rowIndex": 8374,
       "section": "NormalText",
       "rawKey": "pet_desc_2065",
       "en": "Fishing expert mastering the power of fire",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8374,
+      "rowIndex": 8375,
       "section": "NormalText",
       "rawKey": "pet_desc_2244",
       "en": "Lizard warlock mastering the power of corrosion",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8375,
+      "rowIndex": 8376,
       "section": "NormalText",
       "rawKey": "pet_desc_2321",
       "en": "Fiddler crab adept at lightning projection",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8376,
+      "rowIndex": 8377,
       "section": "NormalText",
       "rawKey": "pet_desc_2421",
       "en": "Clustered Toxic Spiderlings",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8787,
+      "rowIndex": 8788,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6911|sublime_lvdesc_6761_1|sublime_desc_6761",
       "en": "+20% Movement Speed, +2% Movement Speed for 12s additionally \\n for each 5 \"Ink Point\" changes, up to 15 stacks. In Ink Spirit state, the movement speed bonus doubles",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9443,
+      "rowIndex": 9444,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6921",
       "en": "Drop a Staff every 50 enemies defeated",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9711,
+      "rowIndex": 9712,
       "section": "NormalText",
       "rawKey": "hero_name_220|frame_name_2032|frame_name_2048",
       "en": "Cang Jue",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9712,
+      "rowIndex": 9713,
       "section": "NormalText",
       "rawKey": "hero_name_221|frame_name_2033|frame_name_2049",
       "en": "Yoyo",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9815,
+      "rowIndex": 9816,
       "section": "NormalText",
       "rawKey": "hero_desc_220",
       "en": "Breaks through the gates of heaven, seeking the peak of Dao\\nCang Jue builds his foundation through martial arts, tempers his spirit with dual souls, and ascends from mortal to immortal. When facing enemies, he channels Vigour into his palm, casts spells to bind enemies, and chains attacks with firearms. In crisis, he unleashes his true self, overwhelming all foes with sheer martial power",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9923,
+      "rowIndex": 9924,
       "section": "NormalText",
       "rawKey": "hero_desc_221",
       "en": "Spirit sprout heralds the passing year, bearer of the forest's mandate. Yoyo, bearing the essence of nature within, is the forest-appointed envoy. She unleashes orbs infused with forest incantations, absorbing her enemies' life force and scattering spirit seeds. Through her bond with all living things, she can open a domain brimming with natural Element, transform her spirit seeds, or call forth the ever-renewing Leaf Spirit. Having grown up alongside the Forest Staff, she is attuned to every Staff in the world, sensing their subtle resonance",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10184,
+      "rowIndex": 10185,
       "section": "NormalText",
       "rawKey": "hero_talentname_220_1",
       "en": "<color=#a28d45>Mind Fist",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10185,
+      "rowIndex": 10186,
       "section": "NormalText",
       "rawKey": "hero_talentname_220_2",
       "en": "<color=#b3812c>Arcane Seal",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10186,
+      "rowIndex": 10187,
       "section": "NormalText",
       "rawKey": "hero_talentname_220_3",
       "en": "<color=#718ec5>Shadow Slayer",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10187,
+      "rowIndex": 10188,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_220_1|hero_talentchoosedesc_220_1",
       "en": "<color=#a28d45>Enhance Fist Arts</color=#a28d45>",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10188,
+      "rowIndex": 10189,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_220_2|hero_talentchoosedesc_220_2",
       "en": "<color=#b3812c>Enhance Spellcraft</color=#b3812c>",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10189,
+      "rowIndex": 10190,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_220_3|hero_talentchoosedesc_220_3",
       "en": "<color=#718ec5>Enhance Gun Skill</color=#718ec5>",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10312,
+      "rowIndex": 10313,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6917|sublime_lvdesc_6772_1",
       "en": "Max HP +20; take 50% less DMG when HP <60% during [Rage Morph]",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10313,
+      "rowIndex": 10314,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6918|sublime_lvdesc_6773_1",
       "en": "[Enhanced Cloudbind Seal] does not Cost Secondary Skill Uses. [Shadowbind] applied by [Enhanced Cloudbind Seal] transfers to the enemy nearest to Cang Jue when the target is defeated, with remaining duration +0.5s. If Secondary Skill Uses ≥3, casting [Guard Stance] doesn't Cost Vigour but instead consumes 2 extra Secondary Skill Use ; if Uses <3, casting [Guard Stance] doesn't Cost Secondary Skill Use charge",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10347,
+      "rowIndex": 10348,
       "section": "NormalText",
       "rawKey": "hero_talentname_221_1",
       "en": "<color=#12d471>Hex Bloodline",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10348,
+      "rowIndex": 10349,
       "section": "NormalText",
       "rawKey": "hero_talentname_221_2",
       "en": "<color=#e0da96>Forest Decree",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10349,
+      "rowIndex": 10350,
       "section": "NormalText",
       "rawKey": "hero_talentname_221_3",
       "en": "<color=#2dd7ce>Soul Core",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10350,
+      "rowIndex": 10351,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_221_1|hero_talentchoosedesc_221_1",
       "en": "<color=#12d471>Enhance Verdant Hex</color=#12d471>",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10351,
+      "rowIndex": 10352,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_221_2|hero_talentchoosedesc_221_2",
       "en": "<color=#e0da96>Enhance Spirit Power</color=#e0da96>",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10352,
+      "rowIndex": 10353,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_221_3|hero_talentchoosedesc_221_3",
       "en": "<color=#2dd7ce>Enhance Staff Power</color=#2dd7ce>",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11822,
+      "rowIndex": 11823,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6931",
       "en": "During Flight, [Moonshadow] can pick up nearby drops, and its pick-up range increases by 50%. When Flight ends, enemies within 5 meters of [Moonshadow] will be knocked back",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11823,
+      "rowIndex": 11824,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6933|sublime_desc_6793",
       "en": "Shield limit +20. During [Flight], Loong can instantly revive downed teammates regardless of distance, CD 120s, -1s CD per 20 [Moon Radiance] consumed",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11824,
+      "rowIndex": 11825,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6935",
       "en": "Primary weapon Explosion Range +2m. If the primary weapon has no Explosion attribute, +60% Weapon DMG",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11848,
+      "rowIndex": 11849,
       "section": "NormalText",
       "rawKey": "hero_desc_222",
       "en": "Riding the sea of clouds, embracing stars and moon\\nLoong often appears amid the sea of clouds and the moon, treading the void, drifting through the air. A lifted hand and a soft call summon falling stars to shine as one; at her will, crescent moons attend her, hanging shards of moonlight from the clouds. Every weapon she wields is graced by the moon, the roaring guns most of all. Wherever her moonlit shadow falls, the sky clears and demon haze is purged.",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12432,
+      "rowIndex": 12433,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6941",
       "en": "<color=red>[Rhythm] no longer converts into [Note Bubble]</color>, but converts into [Chord] instead. Charged weapon shots that consumed [Chord] can also inflict [Vulnerable]",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12527,
+      "rowIndex": 12528,
       "section": "NormalText",
       "rawKey": "hero_talentname_223_3",
       "en": "<color=#29d2d6>Tuplet",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12885,
+      "rowIndex": 12886,
       "section": "NormalText",
       "rawKey": "hero_name_222|frame_name_2056|frame_name_2057",
       "en": "Loong",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13308,
+      "rowIndex": 13309,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6939",
       "en": "Select 1 of 3 Enhancements in the Act 2 Ready Room: [<sprite name=img_weapon>Bass], [<sprite name=img_minorskill>Mid Tone], [<sprite name=img_mainskill>Treble] (triggers only once)",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13568,
+      "rowIndex": 13569,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6942",
       "en": "Notes fired by [Chord Strike] can pierce 1 additional enemy. For every 2 notes fired, [Ensemble] CD -0.2s",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13569,
+      "rowIndex": 13570,
       "section": "NormalText",
       "rawKey": "herogradepf_desc_6943|state_desc_34067_1",
       "en": "When a [Note Bubble] deals DMG to other [Note Bubble]s, it deals only 2 DMG per hit",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13573,
+      "rowIndex": 13574,
       "section": "NormalText",
       "rawKey": "hero_name_223|frame_name_2059|frame_name_2060",
       "en": "Lang Yao",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13574,
+      "rowIndex": 13575,
       "section": "NormalText",
       "rawKey": "hero_desc_223",
       "en": "A snap splits the sky; ten thousand notes chase the waves.\\nLang Yao lives by the sea; when the mood takes him, he plucks his strings and roams at will. In battle, a snap of his fingers fires a sharp note that pierces the enemy; his music-tempered fingers also master weapons, keeping time with his heart. Played into the wind, his music becomes bubbles that chase the enemy; wherever they reach, the horde falls silent.",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13687,
+      "rowIndex": 13688,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_223_1|hero_talentchoosedesc_223_1",
       "en": "<color=#3fc479>Enhance String Power</color=#3fc479>",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13688,
+      "rowIndex": 13689,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_223_3|hero_talentchoosedesc_223_3",
       "en": "<color=#29d2d6>Enhance Chord Strike Skill</color=#29d2d6>",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13696,
+      "rowIndex": 13697,
       "section": "NormalText",
       "rawKey": "hero_talentname_223_1",
       "en": "<color=#3fc479>String Shade",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13697,
+      "rowIndex": 13698,
       "section": "NormalText",
       "rawKey": "hero_talentname_223_2",
       "en": "<color=#df992e>Harmony",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13698,
+      "rowIndex": 13699,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_223_2|hero_talentchoosedesc_223_2",
       "en": "<color=#df992e>Enhance Note Rhythm</color=#df992e>",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13727,
+      "rowIndex": 13728,
       "section": "NormalText",
       "rawKey": "hero_talentname_222_1",
       "en": "<color=#b860f5>Star River",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13728,
+      "rowIndex": 13729,
       "section": "NormalText",
       "rawKey": "hero_talentname_222_2",
       "en": "<color=#23b1e8>Sky Radiance",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13729,
+      "rowIndex": 13730,
       "section": "NormalText",
       "rawKey": "hero_talentname_222_3",
       "en": "<color=#debe26>Moon Essence",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13730,
+      "rowIndex": 13731,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_222_1|hero_talentchoosedesc_222_1",
       "en": "<color=#b860f5>Enhance Starlight Radiance</color=#b860f5>",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13731,
+      "rowIndex": 13732,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_222_2|hero_talentchoosedesc_222_2",
       "en": "<color=#23b1e8>Enhance Might of the Moon Blade</color=#23b1e8>",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13732,
+      "rowIndex": 13733,
       "section": "NormalText",
       "rawKey": "hero_talentdesc_222_3|hero_talentchoosedesc_222_3",
       "en": "<color=#debe26>Enhance Power of Cloud Moon</color=#debe26>",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13833,
+      "rowIndex": 13834,
       "section": "NormalText",
       "rawKey": "herogradepf_name_6941",
       "en": "<sprite name=img_weapon>Low Note",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13834,
+      "rowIndex": 13835,
       "section": "NormalText",
       "rawKey": "herogradepf_name_6942",
       "en": "<sprite name=img_minorskill>Mid Note",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13835,
+      "rowIndex": 13836,
       "section": "NormalText",
       "rawKey": "herogradepf_name_6943",
       "en": "<sprite name=img_mainskill>High Note",

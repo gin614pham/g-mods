@@ -7,13 +7,21 @@
     {
       "rowIndex": 7688,
       "section": "NormalText",
+      "rawKey": "commonnotify_desc_2407",
+      "en": "HP not full, unable to summon",
+      "zh": "血量未满，无法出战",
+      "wrapFont": false
+    },
+    {
+      "rowIndex": 7689,
+      "section": "NormalText",
       "rawKey": "commonnotify_desc_9524|commonnotify_desc_9534",
       "en": "All",
       "zh": "全部",
       "wrapFont": true
     },
     {
-      "rowIndex": 7729,
+      "rowIndex": 7730,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9528",
       "en": "•Slightly increased enemies' attributes",
@@ -21,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7730,
+      "rowIndex": 7731,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9529",
       "en": "•Moderately increased enemies' attributes",
@@ -29,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7731,
+      "rowIndex": 7732,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9530",
       "en": "•Greatly increased enemies' attributes",
@@ -37,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7732,
+      "rowIndex": 7733,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9531",
       "en": "•Enemies Skill Enhanced",
@@ -45,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7737,
+      "rowIndex": 7738,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9532",
       "en": "This weapon cannot hit Weak Spot",
@@ -53,7 +61,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7738,
+      "rowIndex": 7739,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9533",
       "en": "-{0}% Soul Essence Cost this run",
@@ -61,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7819,
+      "rowIndex": 7820,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_121",
       "en": "Arachnophobia Safe Mode",
@@ -69,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7820,
+      "rowIndex": 7821,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_121",
       "en": "<b>Arachnophobia Safe Mode:</b>\\nWhen enabled, spiders' appearance will be replaced with other enemies",
@@ -77,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7821,
+      "rowIndex": 7822,
       "section": "NormalText",
       "rawKey": "remapkey_name_552|remapkey_desc_552",
       "en": "Nona's Mechanoid Transformation",
@@ -85,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7822,
+      "rowIndex": 7823,
       "section": "NormalText",
       "rawKey": "remapkey_name_553|remapkey_desc_553",
       "en": "Emotion Wheel",
@@ -93,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7897,
+      "rowIndex": 7898,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9535",
       "en": "Mage",
@@ -101,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7898,
+      "rowIndex": 7899,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9536",
       "en": "Archer",
@@ -109,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7899,
+      "rowIndex": 7900,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9537",
       "en": "Guardian",
@@ -117,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7900,
+      "rowIndex": 7901,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9538",
       "en": "Heavy Armor",
@@ -125,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7901,
+      "rowIndex": 7902,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9539",
       "en": "Light Armor",
@@ -133,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7902,
+      "rowIndex": 7903,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9540",
       "en": "Select Save Location",
@@ -141,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7903,
+      "rowIndex": 7904,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9542",
       "en": "Spirit Egg Auto-picked",
@@ -149,7 +157,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7904,
+      "rowIndex": 7905,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9543",
       "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
@@ -157,7 +165,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7905,
+      "rowIndex": 7906,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9544",
       "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
@@ -165,7 +173,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7906,
+      "rowIndex": 7907,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9545",
       "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
@@ -173,7 +181,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7907,
+      "rowIndex": 7908,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9546",
       "en": "$$playername:I've found a <color=yellow>Spirit Egg</color>",
@@ -181,7 +189,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7908,
+      "rowIndex": 7909,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9547|commonnotify_desc_9552|commondrop_name_5535",
       "en": "Spirit Egg",
@@ -189,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7909,
+      "rowIndex": 7910,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9548",
       "en": "$$playername-has found a <color=yellow>Spirit Egg</color>",
@@ -197,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7928,
+      "rowIndex": 7929,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9549",
       "en": "Custom 1",
@@ -205,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7929,
+      "rowIndex": 7930,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9550",
       "en": "Custom 2",
@@ -213,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7930,
+      "rowIndex": 7931,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9551",
       "en": "Custom 3",
@@ -221,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7931,
+      "rowIndex": 7932,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9553",
       "en": "Demon Spirit Egg (Hatched)",
@@ -229,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7932,
+      "rowIndex": 7933,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9554|clientsg_button_1125_2",
       "en": "Rare",
@@ -237,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7933,
+      "rowIndex": 7934,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9555",
       "en": "Unhatched Demon Spirit Egg",
@@ -245,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7934,
+      "rowIndex": 7935,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9556",
       "en": "Hatched demon spirit egg, click to summon a demon spirit",
@@ -253,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7935,
+      "rowIndex": 7936,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9559",
       "en": "No summoned demon spirit or main spirit set",
@@ -261,7 +269,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7936,
+      "rowIndex": 7937,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9561",
       "en": "Suitable sub spirits filtered",
@@ -269,7 +277,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7937,
+      "rowIndex": 7938,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9562",
       "en": "Copper insufficient, this demon spirit is set to summoned",
@@ -277,7 +285,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7938,
+      "rowIndex": 7939,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9563",
       "en": "Fusion Complete, Auto Set as summoned demon spirit",
@@ -285,7 +293,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7949,
+      "rowIndex": 7950,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9564",
       "en": "Your demon spirit already has all marked affixes",
@@ -293,7 +301,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7950,
+      "rowIndex": 7951,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9565",
       "en": "The demon spirit brought from spirit storage cannot participate in spirit fusion",
@@ -301,7 +309,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7951,
+      "rowIndex": 7952,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9566",
       "en": "·Defensive Demon Spirit\\n·Strength with stronger defense attribute\\n·As an impenetrable shield, make hero freely unleash firepower to strike at the enemy",
@@ -309,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7952,
+      "rowIndex": 7953,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9567",
       "en": "·Melee Spell Demon Spirit\\n·Balanced attributes\\n·Melee bonus traits, ideal for charging with players",
@@ -317,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7953,
+      "rowIndex": 7954,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9568",
       "en": "·Melee Agile Demon Spirit\\n·The more damage taken, the stronger power\\n·Weapon bonus, suitable for weapon builds",
@@ -325,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7954,
+      "rowIndex": 7955,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9569",
       "en": "·Spell Firepower Demon Spirit\\n·Various spells with quick spell casting\\n·Primary Skill bonus, suitable for Primary Skill Build",
@@ -333,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7955,
+      "rowIndex": 7956,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9570",
       "en": "·Weapon Firepower Demon Spirit\\n·Denser firepower, triggers additional effects through attacks\\n·Secondary Skill bonus, suitable for Secondary Skill Build",
@@ -341,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7983,
+      "rowIndex": 7984,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9571",
       "en": "Auto Fusion for the summoned demon spirit or main spirit based on tagged affixes",
@@ -349,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7984,
+      "rowIndex": 7985,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9572",
       "en": "Select suitable sub spirits for the deployed demon spirit or main spirit based on tagged affixes",
@@ -357,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7985,
+      "rowIndex": 7986,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9573",
       "en": "No sellable demon spirit in the backpack",
@@ -365,7 +373,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7986,
+      "rowIndex": 7987,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9574",
       "en": "All sellable demon spirits carry marked affixes",
@@ -373,7 +381,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7995,
+      "rowIndex": 7996,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9575",
       "en": "Awakening completed",
@@ -381,7 +389,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7996,
+      "rowIndex": 7997,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9576",
       "en": "Not enough copper",
@@ -389,7 +397,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7997,
+      "rowIndex": 7998,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9577",
       "en": "All affixes awakened",
@@ -397,7 +405,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7998,
+      "rowIndex": 7999,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9578",
       "en": "Filtered",
@@ -405,7 +413,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7999,
+      "rowIndex": 8000,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9579",
       "en": "No awakenable affixes",
@@ -413,7 +421,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8004,
+      "rowIndex": 8005,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9580",
       "en": "•Traps appeared!",
@@ -421,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8005,
+      "rowIndex": 8006,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9581",
       "en": "•Traps are scattered throughout stages",
@@ -429,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8006,
+      "rowIndex": 8007,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9582",
       "en": "•Random Medium to Hard Challenge Events",
@@ -437,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8007,
+      "rowIndex": 8008,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9583",
       "en": "•Random Hard Challenge Events",
@@ -445,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8008,
+      "rowIndex": 8009,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9584",
       "en": "•Enemies have a chance to carry enhanced affixes",
@@ -453,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8009,
+      "rowIndex": 8010,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9585",
       "en": "• Spiritual Remnant selling spiritual blessing",
@@ -461,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8010,
+      "rowIndex": 8011,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9586",
       "en": "•Phantom Peddler selling enhanced equipment appears",
@@ -469,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8011,
+      "rowIndex": 8012,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9587",
       "en": "• Soul Essence Cost -{0}%",
@@ -477,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8012,
+      "rowIndex": 8013,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9588",
       "en": "Please select a demon spirit first",
@@ -485,7 +493,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8013,
+      "rowIndex": 8014,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9589",
       "en": "Awake success",
@@ -493,7 +501,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8014,
+      "rowIndex": 8015,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9590",
       "en": "•Random Insane Challenge Events",
@@ -501,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8029,
+      "rowIndex": 8030,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9591",
       "en": "Backpack is full, please release some demon spirits first",
@@ -509,7 +517,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8038,
+      "rowIndex": 8039,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_293",
       "en": "Third-Person Sensitivity",
@@ -517,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8039,
+      "rowIndex": 8040,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_293",
       "en": "<b>Third-Person Sensitivity：</b>\\nOnly affect the camera speed in TPS",
@@ -525,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8049,
+      "rowIndex": 8050,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2409",
       "en": "No storage demon spirit alongside ",
@@ -533,7 +541,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8052,
+      "rowIndex": 8053,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_528",
       "en": "Third-Person Horizontal Sensitivity",
@@ -541,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8053,
+      "rowIndex": 8054,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_529",
       "en": "Third-Person Vertical Sensitivity",
@@ -549,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8054,
+      "rowIndex": 8055,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_528",
       "en": "<b>Third-Person Horizontal Sensitivity：</b>\\nOnly affect the speed of horizontal camera movement via controller in TPS",
@@ -557,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8055,
+      "rowIndex": 8056,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_529",
       "en": "<b>Third-Person Vertical Sensitivity：</b>\\nOnly affect the speed of Vertical camera movement via controller in TPS",
@@ -565,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8060,
+      "rowIndex": 8061,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2410",
       "en": "No other demon spirit in the backpack",
@@ -573,7 +581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8061,
+      "rowIndex": 8062,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9557",
       "en": "No tagged affixes, please tag in the Demon Spirit Record first",
@@ -581,7 +589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8062,
+      "rowIndex": 8063,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9558",
       "en": "No Suitable Sub Spirit",
@@ -589,7 +597,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8063,
+      "rowIndex": 8064,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9592",
       "en": "Successfully Saved",
@@ -597,7 +605,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8064,
+      "rowIndex": 8065,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9593",
       "en": "Unable to add BOT, unlock at level 10",
@@ -605,7 +613,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8154,
+      "rowIndex": 8155,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2137",
       "en": " Obtained <color=yellow>$name</color>",
@@ -613,7 +621,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8156,
+      "rowIndex": 8157,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2411",
       "en": "Please select main sprit and sub sprit",
@@ -621,7 +629,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8157,
+      "rowIndex": 8158,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2412",
       "en": "Spirit Fusion unavailable now, please increase season level",
@@ -629,7 +637,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8158,
+      "rowIndex": 8159,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2413",
       "en": "Unawakened affixes have been auto-marked",
@@ -637,7 +645,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8159,
+      "rowIndex": 8160,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2414",
       "en": "Unawakened affixes have been canceled auto-marking",
@@ -645,7 +653,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8162,
+      "rowIndex": 8163,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9594",
       "en": "Enhanced·$reward ！",
@@ -653,7 +661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8167,
+      "rowIndex": 8168,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9595",
       "en": "Abandon reconnection after {0} seconds",
@@ -661,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8182,
+      "rowIndex": 8183,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9596",
       "en": "Abandoning will return to the lobby",
@@ -669,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8183,
+      "rowIndex": 8184,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9597",
       "en": "Abandoning will continue this adventure alone",
@@ -677,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8184,
+      "rowIndex": 8185,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9598",
       "en": "Host connect failed, please check the local network and wait for the host to reconnect…",
@@ -685,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8185,
+      "rowIndex": 8186,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9599",
       "en": "Server connection failed, please check the local network and wait for server to reconnect…",
@@ -693,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8288,
+      "rowIndex": 8289,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2415",
       "en": "Tagged Affixes Has Reached The Limit",
@@ -701,7 +709,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8302,
+      "rowIndex": 8303,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9600",
       "en": "The demon spirit is locked",
@@ -709,7 +717,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8320,
+      "rowIndex": 8321,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9601",
       "en": "Operation too frequent, please try again after one day.",
@@ -717,7 +725,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8322,
+      "rowIndex": 8323,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_122",
       "en": "Non-matching mode only uses P2P connections",
@@ -725,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8323,
+      "rowIndex": 8324,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_122",
       "en": "<b>Non-matching mode only uses P2P connections：</b>\\nChanging the connection method in multiplayer games only takes effect in non-matching mode and ultimately depends on the host's settings.",
@@ -733,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8324,
+      "rowIndex": 8325,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9602",
       "en": "Elementalist",
@@ -741,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8325,
+      "rowIndex": 8326,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9603",
       "en": "Minikins",
@@ -749,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8326,
+      "rowIndex": 8327,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9604",
       "en": "·Element-affined ranged Demon Spirit\\n·Enhances elemental effects through synergy with player's elemental reactions\\n·Affixes focus on functional buffs, optimized for the Elemental Build.",
@@ -757,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8327,
+      "rowIndex": 8328,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9605",
       "en": "·Unique team combat ability\\n·Sacrifice for buffs, continuously engage in battle\\n·Clustered Minikins can exponentially amplify the effect of affixes",
@@ -765,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8338,
+      "rowIndex": 8339,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1231",
       "en": "Insufficient level will lead to insufficient prerequisites for unlocking some talents",
@@ -773,7 +781,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8344,
+      "rowIndex": 8345,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_7268",
       "en": "Monster·{0}",
@@ -781,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8345,
+      "rowIndex": 8346,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9607",
       "en": "You hit the enemy's weak spot!\\nShooting weak spots can deal <color=#DAB340>Crit DMG</color>",
@@ -789,7 +797,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8346,
+      "rowIndex": 8347,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9608",
       "en": "You dealt Lucky Shot!\\nLucky Shot have a chance to deal <color=#FF8500>double</color>, <color=#D900FF>triple</color>, <color=#FF000F>quadruple or more</color>DMG",
@@ -797,7 +805,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8347,
+      "rowIndex": 8348,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9609",
       "en": "You triggered Fusion Effect!\\n<color=#D95800>Burning</color> and <color=#009a02>Decay</color> mix triggers an explosion,\\ndealing massive DMG to the target and surrounding units and knocking them back",
@@ -805,7 +813,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8348,
+      "rowIndex": 8349,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9610",
       "en": "You triggered Fusion Effect!\\n<color=#D95800>Burning</color> and <color=#0bb9f1>Shock</color> mix triggers Manipulation,\\ncausing the target to become confused and attack other nearby enemies",
@@ -813,7 +821,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8349,
+      "rowIndex": 8350,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9611",
       "en": "You triggered Fusion Effect!\\n<color=#0bb9f1>Shock</color> and <color=#009a02>Decay</color> mix triggers miasma,\\ndealing continuous true DMG to the target",
@@ -821,7 +829,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8354,
+      "rowIndex": 8355,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9612",
       "en": "You dealt <color=#0bb9f1>Lightning DMG</color>!\\n<color=#0bb9f1>Lightning DMG</color> is more effective against Shields.",
@@ -829,7 +837,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8355,
+      "rowIndex": 8356,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9613",
       "en": "You dealt <color=#D95800>Fire DMG</color>!\\n<color=#D95800>Fire DMG</color> is more effective against HP.",
@@ -837,7 +845,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8356,
+      "rowIndex": 8357,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9614",
       "en": "You dealt <color=#009a02>Corrosion DMG</color>!\\n<color=#009a02>Corrosion DMG</color> is more effective against Armor.",
@@ -845,7 +853,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8358,
+      "rowIndex": 8359,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9615",
       "en": "Enhance limit reached",
@@ -853,7 +861,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8387,
+      "rowIndex": 8388,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2417",
       "en": "Unfinished adventures exist, cannot reset talents",
@@ -861,7 +869,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8388,
+      "rowIndex": 8389,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2418",
       "en": "<color=yellow>$name has been destroyed",
@@ -869,7 +877,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8389,
+      "rowIndex": 8390,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2419",
       "en": "<color=#DAC383>Select the curse scroll to be Ineffective $times</color>",
@@ -877,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8390,
+      "rowIndex": 8391,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2420",
       "en": "Ineffective",
@@ -885,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8391,
+      "rowIndex": 8392,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2421",
       "en": "Trigger <color=red>[Mistaken Delivery]</color>, Occult Scroll switched to <color=#97875A>$name</color>",
@@ -893,7 +901,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8392,
+      "rowIndex": 8393,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9622",
       "en": "Custom 4",
@@ -901,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8393,
+      "rowIndex": 8394,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9623",
       "en": "Custom 5",
@@ -909,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8394,
+      "rowIndex": 8395,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9624",
       "en": "Remaining times: {0}",
@@ -917,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8395,
+      "rowIndex": 8396,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9626",
       "en": "You dealt Lucky Shot!\\nWeapon shots have a chance to deal multiple DMG when hitting enemies.",
@@ -925,7 +933,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8396,
+      "rowIndex": 8397,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9627",
       "en": "Mutex with {0}",
@@ -933,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8397,
+      "rowIndex": 8398,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9629",
       "en": "Ping set: ({0})",
@@ -941,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8398,
+      "rowIndex": 8399,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9630",
       "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
@@ -949,7 +957,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8399,
+      "rowIndex": 8400,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9631",
       "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
@@ -957,7 +965,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8400,
+      "rowIndex": 8401,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9632",
       "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
@@ -965,7 +973,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8401,
+      "rowIndex": 8402,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9633",
       "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
@@ -973,7 +981,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8402,
+      "rowIndex": 8403,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9634",
       "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
@@ -981,7 +989,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8403,
+      "rowIndex": 8404,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9635",
       "en": "$$playername：<color=yellow>Star Envoy</color> is here",
@@ -989,7 +997,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8404,
+      "rowIndex": 8405,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9636",
       "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
@@ -997,7 +1005,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8405,
+      "rowIndex": 8406,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9637",
       "en": "$$playername：<color=yellow>Star Envoy</color> is here",
@@ -1005,7 +1013,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8406,
+      "rowIndex": 8407,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9638",
       "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
@@ -1013,7 +1021,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8407,
+      "rowIndex": 8408,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9639",
       "en": "$$playername：<color=yellow>Star Envoy</color> is here",
@@ -1021,7 +1029,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8408,
+      "rowIndex": 8409,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9640",
       "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
@@ -1029,7 +1037,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8409,
+      "rowIndex": 8410,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9641",
       "en": "$$playername：<color=yellow>Star Envoy</color> is here",
@@ -1037,7 +1045,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8410,
+      "rowIndex": 8411,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9642",
       "en": "$$playername:I've found a <color=yellow>Star Envoy</color>",
@@ -1045,7 +1053,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8411,
+      "rowIndex": 8412,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9643",
       "en": "$$playername：I found a <color=yellow>Star Envoy</color>",
@@ -1053,7 +1061,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8412,
+      "rowIndex": 8413,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9644",
       "en": "$$playername：<color=yellow>Star Envoy</color> is here",
@@ -1061,7 +1069,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8413,
+      "rowIndex": 8414,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9645",
       "en": "$$playername-has found a <color=yellow>Star Envoy</color>",
@@ -1069,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8414,
+      "rowIndex": 8415,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9646",
       "en": "Star Envoy",
@@ -1077,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8415,
+      "rowIndex": 8416,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9648",
       "en": "Activation conditions met, no need to add more",
@@ -1085,7 +1093,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8416,
+      "rowIndex": 8417,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9649",
       "en": "Insufficient activations!",
@@ -1093,7 +1101,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8417,
+      "rowIndex": 8418,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9651",
       "en": "Fortune leans on misfortune, you obtained ",
@@ -1101,7 +1109,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8418,
+      "rowIndex": 8419,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9652",
       "en": "Link On",
@@ -1109,7 +1117,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8419,
+      "rowIndex": 8420,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9653",
       "en": "Link Off",
@@ -1117,7 +1125,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8480,
+      "rowIndex": 8481,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2422",
       "en": "Temporary Backpack Full",
@@ -1125,7 +1133,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8481,
+      "rowIndex": 8482,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2426",
       "en": "Owned same Occult Scroll or [Enhanced] Occult Scroll",
@@ -1133,7 +1141,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8482,
+      "rowIndex": 8483,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9659",
       "en": "Activated successfully!",
@@ -1141,7 +1149,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8546,
+      "rowIndex": 8547,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2429",
       "en": "<color=red>[$name1]</color> has been destroyed, obtain [$name2] ",
@@ -1149,7 +1157,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8560,
+      "rowIndex": 8561,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9662",
       "en": "Star Envoy did not respond to you...",
@@ -1157,7 +1165,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8567,
+      "rowIndex": 8568,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2430",
       "en": "Select limit reached",
@@ -1165,7 +1173,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8657,
+      "rowIndex": 8658,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9666",
       "en": "Occult Scroll not inserted, unable to connect",
@@ -1173,7 +1181,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8658,
+      "rowIndex": 8659,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9667",
       "en": "Retry Chance: {0}％",
@@ -1181,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8659,
+      "rowIndex": 8660,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9668",
       "en": "Reception probability: {0}%.",
@@ -1189,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8668,
+      "rowIndex": 8669,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9670",
       "en": "Seal",
@@ -1197,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8669,
+      "rowIndex": 8670,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9672",
       "en": "The mysterious power of the Occult Scroll, can only be discovered after collecting all the necessary scrolls",
@@ -1205,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8764,
+      "rowIndex": 8765,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1331",
       "en": "Select quantity exceeded limit",
@@ -1213,7 +1221,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8765,
+      "rowIndex": 8766,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9677",
       "en": "Deposit",
@@ -1221,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8766,
+      "rowIndex": 8767,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9678|commonnotify_desc_9699",
       "en": "Replace",
@@ -1229,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8767,
+      "rowIndex": 8768,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9679",
       "en": "Reset",
@@ -1237,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8769,
+      "rowIndex": 8770,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9680",
       "en": "[Copper Bank]: Withdraw $cash<sprite name=icon_warcash>",
@@ -1245,7 +1253,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8770,
+      "rowIndex": 8771,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9681",
       "en": "Trigger <color=#e3ce9a>[Arcane Conversion]</color>, Occult Scroll $name1 switched to <color=#e3ce9a>$name2</color>",
@@ -1253,7 +1261,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8773,
+      "rowIndex": 8774,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9682",
       "en": "Trigger <color=#e3ce9a>[Sweet After Bitter]</color>, return Occult Scroll <color=#e3ce9a>$name</color>",
@@ -1261,7 +1269,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8774,
+      "rowIndex": 8775,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9683",
       "en": "Probability",
@@ -1269,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8775,
+      "rowIndex": 8776,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2138",
       "en": "Core Link",
@@ -1277,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8776,
+      "rowIndex": 8777,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2139",
       "en": "Extra Link",
@@ -1285,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8777,
+      "rowIndex": 8778,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2141",
       "en": "General Link",
@@ -1293,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8786,
+      "rowIndex": 8787,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1332",
       "en": "Unlock at Season Level 15",
@@ -1301,7 +1309,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8789,
+      "rowIndex": 8790,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_123",
       "en": "Critical Reticle Color",
@@ -1309,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8790,
+      "rowIndex": 8791,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_123",
       "en": "<b>Crit Reticle Color:</b>\\nAdjust Crit Reticle Color",
@@ -1317,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8793,
+      "rowIndex": 8794,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9686",
       "en": "Inserting the selected Occult Scroll will cause <color=#e3ce9a>[Arcane Conversion]</color> to be ineffective, thus cannot be inserted",
@@ -1325,7 +1333,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8795,
+      "rowIndex": 8796,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9687",
       "en": "<color=#00FF4F>$$playername1</color> used [Teleport Rescue] to save <color=#00FF4F>$$playername2",
@@ -1333,7 +1341,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8802,
+      "rowIndex": 8803,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9688",
       "en": "<color=red>$name has been destroyed",
@@ -1341,7 +1349,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8803,
+      "rowIndex": 8804,
       "section": "NormalText",
       "rawKey": "remapkey_name_554|remapkey_desc_554",
       "en": "Link Active Skill",
@@ -1349,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8932,
+      "rowIndex": 8933,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9689",
       "en": "+15% Skill DMG and Weapon DMG per count, currently +{0}%",
@@ -1357,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8933,
+      "rowIndex": 8934,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9690",
       "en": "+15 shield/armor limit per count, currently +{0}",
@@ -1365,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8934,
+      "rowIndex": 8935,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9691",
       "en": "+5% Movement Speed for each count, currently +{0}%",
@@ -1373,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8944,
+      "rowIndex": 8945,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9693",
       "en": "Trigger<color=#e3ce9a>$name</color>, return<color=#e3ce9a>Blank Scrolls</color>",
@@ -1381,7 +1389,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8947,
+      "rowIndex": 8948,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1333",
       "en": "Dual-Core Pack",
@@ -1389,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8948,
+      "rowIndex": 8949,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1334",
       "en": "Non-Core Pack",
@@ -1397,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8949,
+      "rowIndex": 8950,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9694",
       "en": "Weapon Levels are the same, cannot replace",
@@ -1405,7 +1413,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8950,
+      "rowIndex": 8951,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9695",
       "en": "Weapon Level replacement successful",
@@ -1413,7 +1421,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8951,
+      "rowIndex": 8952,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9696",
       "en": "Insufficient Gold, cannot replace",
@@ -1421,7 +1429,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8952,
+      "rowIndex": 8953,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9697",
       "en": "At least two weapons are required to complete Level Replacement",
@@ -1429,7 +1437,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8953,
+      "rowIndex": 8954,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9698",
       "en": "Weapons in Transcendent Arsenal cannot replace Level",
@@ -1437,7 +1445,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8954,
+      "rowIndex": 8955,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9700",
       "en": "Condition {0}",
@@ -1445,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8955,
+      "rowIndex": 8956,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9701",
       "en": "Power Gem {0}",
@@ -1453,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8957,
+      "rowIndex": 8958,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9703",
       "en": "Condition",
@@ -1461,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8958,
+      "rowIndex": 8959,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9704|commonnotify_desc_2442",
       "en": "Power Gem",
@@ -1469,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8959,
+      "rowIndex": 8960,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2431",
       "en": "Added all secondary Links",
@@ -1477,7 +1485,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8980,
+      "rowIndex": 8981,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9706",
       "en": "Select All",
@@ -1485,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8989,
+      "rowIndex": 8990,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2432",
       "en": "$$playername-has found a <color=yellow>Talisman【$name】</color>",
@@ -1493,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8990,
+      "rowIndex": 8991,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2433",
       "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
@@ -1501,7 +1509,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8991,
+      "rowIndex": 8992,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2434",
       "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
@@ -1509,7 +1517,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8992,
+      "rowIndex": 8993,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2435",
       "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
@@ -1517,7 +1525,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8993,
+      "rowIndex": 8994,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2436",
       "en": "$$playername:I've found a <color=yellow>Talisman【$name】</color>",
@@ -1525,7 +1533,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8994,
+      "rowIndex": 8995,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2438",
       "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
@@ -1533,7 +1541,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8995,
+      "rowIndex": 8996,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2439",
       "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
@@ -1541,7 +1549,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8996,
+      "rowIndex": 8997,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2440",
       "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
@@ -1549,7 +1557,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8997,
+      "rowIndex": 8998,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2441",
       "en": "$$playername:I've found a <color=yellow>Power Gem【$name】</color>",
@@ -1557,7 +1565,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8998,
+      "rowIndex": 8999,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2443",
       "en": "$$playername-marked <color=yellow>Power Gem【$name】</color>",
@@ -1565,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9021,
+      "rowIndex": 9022,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2444",
       "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
@@ -1573,7 +1581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9022,
+      "rowIndex": 9023,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2445",
       "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
@@ -1581,7 +1589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9023,
+      "rowIndex": 9024,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2446",
       "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
@@ -1589,7 +1597,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9024,
+      "rowIndex": 9025,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2447",
       "en": "$$playername:I've found a <color=yellow>Talisman Peddler</color>",
@@ -1597,7 +1605,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9025,
+      "rowIndex": 9026,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2448",
       "en": "Talisman Peddler",
@@ -1605,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9026,
+      "rowIndex": 9027,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2449",
       "en": "$$playername-has found a <color=yellow>Talisman Peddler</color>",
@@ -1613,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9027,
+      "rowIndex": 9028,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1232",
       "en": "New Pack Type Unlocked",
@@ -1621,7 +1629,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9066,
+      "rowIndex": 9067,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2452",
       "en": "Not enough Fortune Gem",
@@ -1629,7 +1637,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9097,
+      "rowIndex": 9098,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2453|s6dicespecialitem_name_1019",
       "en": "Store Membership",
@@ -1637,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9098,
+      "rowIndex": 9099,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2454",
       "en": "Limit total purchases to 2 items when interacting with the next 1 Peddlers（{0}/{1}）",
@@ -1645,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9099,
+      "rowIndex": 9100,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2455",
       "en": "<color=#6bdcdc>Normal</color>",
@@ -1653,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9100,
+      "rowIndex": 9101,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2456",
       "en": "<color=#b56eea>Rare</color>",
@@ -1661,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9101,
+      "rowIndex": 9102,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2457",
       "en": "<color=#e4a747>Legendary</color>",
@@ -1669,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9127,
+      "rowIndex": 9128,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2437",
       "en": "Talisman",
@@ -1677,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9171,
+      "rowIndex": 9172,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2142",
       "en": "<color=#00FF4F>$name</color> revives <color=#00FF4F>$$playername</color>",
@@ -1685,7 +1693,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9304,
+      "rowIndex": 9305,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9712",
       "en": "•Added triggerable traps",
@@ -1693,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9305,
+      "rowIndex": 9306,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9713",
       "en": "•Monster skills have been greatly enhanced",
@@ -1701,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9306,
+      "rowIndex": 9307,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9714",
       "en": "•More severe penalty for getting knocked down",
@@ -1709,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9307,
+      "rowIndex": 9308,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9715",
       "en": "•Enemies Skill Enhanced",
@@ -1717,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9332,
+      "rowIndex": 9333,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9711",
       "en": "•Monster attributes have been greatly increased",
@@ -1725,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9338,
+      "rowIndex": 9339,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2459",
       "en": "Unlock at Season Level {0}",
@@ -1733,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9350,
+      "rowIndex": 9351,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2460",
       "en": "Locked",
@@ -1741,7 +1749,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9437,
+      "rowIndex": 9438,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2461",
       "en": "【{0}】【{1}】Exclusive",
@@ -1749,19 +1757,11 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9438,
+      "rowIndex": 9439,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2462",
       "en": "Spiritual Blessing【{0}】Exclusive",
       "zh": "灵佑【{0}】专属",
-      "wrapFont": true
-    },
-    {
-      "rowIndex": 9440,
-      "section": "NormalText",
-      "rawKey": "commonnotify_desc_2458",
-      "en": "【{0}】Exclusive",
-      "zh": "【{0}】专属",
       "wrapFont": true
     }
   ]

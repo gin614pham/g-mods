@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 9018,
+      "rowIndex": 9019,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_unlock_1003",
       "en": "Complete a run using Dual-Core Pack (2+2)",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9019,
+      "rowIndex": 9020,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_unlock_1004",
       "en": "Complete a run using Non-Core Pack (0+12)",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9020,
+      "rowIndex": 9021,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_unlock_1005",
       "en": "Complete a run using Single-Core Pack (1+8)",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9039,
+      "rowIndex": 9040,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1301",
       "en": "Take out a spare gun, <color=#E0C480> wield both weapons at the same time, </color>pump the enemies full of bullets.",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9040,
+      "rowIndex": 9041,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1302",
       "en": "Launch a energy orb that will explode upon hitting enemies, dealing {0} normal DMG and <color=#E0C480> imprisoning enemies in its area",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9041,
+      "rowIndex": 9042,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1304",
       "en": "Leap forward with a hard kick, dealing normal DMG to enemies in the area upon landing, <color=#E0C480>and recover armor when hitting a target.</color>",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9042,
+      "rowIndex": 9043,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1305",
       "en": "Activate the electric current hidden in Lei Luo's tattoos to enhance self. And <color=#E0C480> during this period, each shot that hits an enemy will trigger [Fatal current], increasing the DMG and summoning [Thunderbolt] on the enemy, then the skill ends.",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9043,
+      "rowIndex": 9044,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1312",
       "en": "<color=#E0C480>Based on the stacks of [Blade Heart], </color> unsheathe multiple flying swords forward, each dealing normal DMG.",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9044,
+      "rowIndex": 9045,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1315",
       "en": "Pull out a hair and blow it to an enemy. When it lands on the enemy, summon a clone that performs [Cudgel] on nearby enemies, dealing Weapon DMG, <color=#E0C480> and gain different bonuses based on weapon type. </color>",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9045,
+      "rowIndex": 9046,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1316",
       "en": "Cast a <color=#E0C480> shockwave that can consume energy to charge up with [Evolve]</color>, dealing Fire DMG to enemies along the way. Energy has an Initial cap and restores over time. Additionally, <color=#E0C480> defeating enemies with Fire DMG also restores energy.</color>",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9046,
+      "rowIndex": 9047,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1317",
       "en": "<color=#E0C480> Randomly gain [Astroaspects] until all slots are filled to obtain [Astrohouse]. Based on the [Astrohouse], </color> call down falling stars to deal DMG to enemies within a certain range.",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9047,
+      "rowIndex": 9048,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1321|careerpf_briefdesc_8507|careerpf_briefdesc_1327",
       "en": "<color=#FFFFFF> Iron Wing - Strike Mode charges into the target location, dealing normal DMG to nearby enemies, </color><color=#E0C480>while taunting them.</color>",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9048,
+      "rowIndex": 9049,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1323",
       "en": "Summon a Tidal Aspis to block all attacks from enemies in front. <color=#E0C480> Re-casting the skill will end it and allow you to strike enemies with the Aspis, </color> dealing Weapon DMG and Striking Punch DMG. <br><color=#E0C480>While holding the Aspis, shooting becomes Striking Punch, and Dash is enhanced to [Fierce Charge], </color> which can knock back enemies and dealing DMG.",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9049,
+      "rowIndex": 9050,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1324",
       "en": "Harnesses the power of frost and snow, dealing DMG to the target. <color=#E0C480> If the target's HP is below the [Lethal Line], it will be [executed]. </color>",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9050,
+      "rowIndex": 9051,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1325",
       "en": "Transform into Ink Spirit and generate Ink Orbs, <color=#E0C480> Picking up Ink Orbs increases Ink Point. Fire button can consume Ink Point to release Ink Splash, </color> dealing Ink DMG to all nearby enemies.",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9051,
+      "rowIndex": 9052,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1409",
       "en": "Toss unstable Highly Explosive Grenade, which will explode upon hitting enemies and deal normal DMG.",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9052,
+      "rowIndex": 9053,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1410|throw_briefdesc_1444|throw_briefdesc_1446|throw_briefdesc_1447",
       "en": "Toss a corrosion smoke grenade which will produce a smoke zone upon contacting ground, <color=#E0C480> dealing Corrosion DMG to enemies inside.",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9053,
+      "rowIndex": 9054,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1411",
       "en": "Cleave recklessly and deal normal DMG to the enemies within a fan-shape.",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9054,
+      "rowIndex": 9055,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1412",
       "en": "Launch a <color=#E0C480>bouncing</color> lightning at enemies, dealing Lightning DMG.",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9055,
+      "rowIndex": 9056,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1419",
       "en": "Summon petals to deal normal DMG to enemies in front and mark them. <color=#E0C480> Dealing DMG to marked enemies will additionally trigger Fatal Bloom DMG. </color>",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9056,
+      "rowIndex": 9057,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1422",
       "en": "Draw out Soul Essence from your bracelet, dealing DMG to enemies in front, and extracting their souls <color=#E0C480> to gain temporary level to enhance your own weapon. </color>",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9057,
+      "rowIndex": 9058,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1423",
       "en": "Summon a Blazing Meteor, dealing Fire DMG to enemies and <color=#E0C480>restoring energy.</color>",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9058,
+      "rowIndex": 9059,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1424",
       "en": "<color=#E0C480> Randomly gain [Astroaspects] </color> and summon cards for protection. Cards can track enemies automatically and deal DMG.",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9059,
+      "rowIndex": 9060,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1426|throw_briefdesc_1440",
       "en": "Fire a missile, dealing DMG to nearby enemies. <color=#E0C480> Hitting on Iron Wing will restore 25% of its HP. </color> (DMG of Iron Wing - Fire Mode is equal to Nona's Hardwood Missile).",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9060,
+      "rowIndex": 9061,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1427",
       "en": "Punch ahead with your powerful fist, dealing DMG to enemies within a small area in front. <color=#E0C480> Gain \"Fist Sensation\" with movement distance </color> to increase the next Striking Punch DMG.",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9061,
+      "rowIndex": 9062,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1429",
       "en": "Throw a frost-infused grenade. When it contacts enemies or obstacles, it deals DMG to enemies in the area and <color=#E0C480> causes a slow effect. </color>",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9062,
+      "rowIndex": 9063,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1431",
       "en": "Unleash an Ink Scroll forward that blocks enemy projectiles, dealing DMG and knocking back enemies within range. <color=#E0C480>The Ink Scroll generates [Blank Domain] along its path.</color>",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9069,
+      "rowIndex": 9070,
       "section": "NormalText",
       "rawKey": "conversation_desc_1136",
       "en": "Select/Cancel",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9073,
+      "rowIndex": 9074,
       "section": "NormalText",
       "rawKey": "shopitem_name_1022|shopitem_name_1023",
       "en": "Random item",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9074,
+      "rowIndex": 9075,
       "section": "NormalText",
       "rawKey": "monsteraf_name_6119",
       "en": "Corrosive Slash",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9075,
+      "rowIndex": 9076,
       "section": "NormalText",
       "rawKey": "monsteraf_name_6120",
       "en": "Spiral Arms",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9076,
+      "rowIndex": 9077,
       "section": "NormalText",
       "rawKey": "monsteraf_name_6121",
       "en": "Arc",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9084,
+      "rowIndex": 9085,
       "section": "NormalText",
       "rawKey": "task_desc_1016",
       "en": "Complete the objectives of 1 random common quest:",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9085,
+      "rowIndex": 9086,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10008|hallgoods_name_1039",
       "en": "Magnetic Rotation",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9090,
+      "rowIndex": 9091,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10009|hallgoods_name_1040",
       "en": "Lamune",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9091,
+      "rowIndex": 9092,
       "section": "NormalText",
       "rawKey": "standbyaction_name_10005|hallgoods_name_1038",
       "en": "Gale Sweep",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9092,
+      "rowIndex": 9093,
       "section": "NormalText",
       "rawKey": "emoticon_name_1063|hallgoods_name_1033",
       "en": "Shocked",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9093,
+      "rowIndex": 9094,
       "section": "NormalText",
       "rawKey": "emoticon_name_1064|hallgoods_name_1034",
       "en": "Gaming",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9094,
+      "rowIndex": 9095,
       "section": "NormalText",
       "rawKey": "conversation_desc_6098",
       "en": "Show/Hide Popup Guides",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9102,
+      "rowIndex": 9103,
       "section": "NormalText",
       "rawKey": "commondrop_desc_5546",
       "en": "a rare talisman",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9103,
+      "rowIndex": 9104,
       "section": "NormalText",
       "rawKey": "commondrop_desc_5547",
       "en": "a legendary talisman",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9122,
+      "rowIndex": 9123,
       "section": "NormalText",
       "rawKey": "conversation_desc_1137",
       "en": "Show Details",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9128,
+      "rowIndex": 9129,
       "section": "NormalText",
       "rawKey": "wand_name_1001",
       "en": "Basic Talisman",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9129,
+      "rowIndex": 9130,
       "section": "NormalText",
       "rawKey": "wand_name_1002|state_name_33536",
       "en": "Dragon Qian Talisman",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9130,
+      "rowIndex": 9131,
       "section": "NormalText",
       "rawKey": "wand_name_1003|state_name_33531",
       "en": "Vitality Talisman",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9131,
+      "rowIndex": 9132,
       "section": "NormalText",
       "rawKey": "wand_name_1005|state_name_33527",
       "en": "Arc Talisman",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9132,
+      "rowIndex": 9133,
       "section": "NormalText",
       "rawKey": "wand_name_1006",
       "en": "Galaxy Talisman",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9133,
+      "rowIndex": 9134,
       "section": "NormalText",
       "rawKey": "wand_name_1007",
       "en": "Spirit Talisman",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9134,
+      "rowIndex": 9135,
       "section": "NormalText",
       "rawKey": "wand_name_1008",
       "en": "Dragon Oiam Talisman",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9135,
+      "rowIndex": 9136,
       "section": "NormalText",
       "rawKey": "wand_name_1010|state_name_33634",
       "en": "Unleashed Talisman",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9136,
+      "rowIndex": 9137,
       "section": "NormalText",
       "rawKey": "wand_name_1011",
       "en": "Meteor Talisman",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9137,
+      "rowIndex": 9138,
       "section": "NormalText",
       "rawKey": "wand_name_1012",
       "en": "Shadowfade Talisman",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9138,
+      "rowIndex": 9139,
       "section": "NormalText",
       "rawKey": "wand_name_1013",
       "en": "Wild Talisman",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9139,
+      "rowIndex": 9140,
       "section": "NormalText",
       "rawKey": "wand_name_1015",
       "en": "Eternal Talisman",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9140,
+      "rowIndex": 9141,
       "section": "NormalText",
       "rawKey": "wand_name_1016",
       "en": "Loop Talisman",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9141,
+      "rowIndex": 9142,
       "section": "NormalText",
       "rawKey": "wand_name_1018",
       "en": "Rapidfire Talisman",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9142,
+      "rowIndex": 9143,
       "section": "NormalText",
       "rawKey": "wand_name_1019",
       "en": "Charge Talisman",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9143,
+      "rowIndex": 9144,
       "section": "NormalText",
       "rawKey": "wand_name_1020",
       "en": "Rattler Talisman",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9144,
+      "rowIndex": 9145,
       "section": "NormalText",
       "rawKey": "wand_desc_1001_1",
       "en": "A common Talisman, not special at all",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9145,
+      "rowIndex": 9146,
       "section": "NormalText",
       "rawKey": "wand_desc_1002_1",
       "en": "+1% Skill and Weapon DMG for every 100 Copper spent",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9146,
+      "rowIndex": 9147,
       "section": "NormalText",
       "rawKey": "wand_desc_1002_2",
       "en": "+1.5% Skill and Weapon DMG for every 100 Copper spent",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9147,
+      "rowIndex": 9148,
       "section": "NormalText",
       "rawKey": "wand_desc_1002_3",
       "en": "+2% Skill and Weapon DMG for every 100 Copper spent",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9148,
+      "rowIndex": 9149,
       "section": "NormalText",
       "rawKey": "wand_desc_1003_1",
       "en": "+5% Max HP capacity for each condition triggered (this bonus will decay by 5% per second)",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9149,
+      "rowIndex": 9150,
       "section": "NormalText",
       "rawKey": "wand_desc_1003_2",
       "en": "+10% Max HP capacity for each condition triggered (this bonus will decay by 5% per second)",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9150,
+      "rowIndex": 9151,
       "section": "NormalText",
       "rawKey": "wand_desc_1003_3",
       "en": "+15% Max HP capacity for each condition triggered (this bonus will decay by 5% per second)",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9151,
+      "rowIndex": 9152,
       "section": "NormalText",
       "rawKey": "wand_desc_1006_1",
       "en": "Generate 2 counterclockwise rotate \"Spiral Arms\" around the player. Each \"Spiral Arm\" will deal (800 + Ascension Level*300) skill DMG",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9152,
+      "rowIndex": 9153,
       "section": "NormalText",
       "rawKey": "wand_desc_1006_2",
       "en": "Generate 3 counterclockwise rotate \"Spiral Arms\" around the player. Each \"Spiral Arm\" will deal (1500 + Ascension Level*400) skill DMG",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9153,
+      "rowIndex": 9154,
       "section": "NormalText",
       "rawKey": "wand_desc_1006_3",
       "en": "Generate 4 counterclockwise rotate \"Spiral Arms\" around the player. Each \"Spiral Arm\" will deal (3500 + Ascension Level*600) skill DMG",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9154,
+      "rowIndex": 9155,
       "section": "NormalText",
       "rawKey": "wand_desc_1007_3",
       "en": "Secondary Skill Capacity +6",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9155,
+      "rowIndex": 9156,
       "section": "NormalText",
       "rawKey": "wand_desc_1010_1",
       "en": "Store 60% of overflow DMG in the Talisman. Inherited bonus from [Notch Talisman]: +180% DMG of Weapon and skill, -30% CD Primary Skill, +60 Max HP and Shield/Armor, +30% Movement Speed",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9156,
+      "rowIndex": 9157,
       "section": "NormalText",
       "rawKey": "wand_desc_1010_2",
       "en": "Store 80% of overflow DMG in the Talisman. Inherited bonus from [Notch Talisman]: +180% DMG of Weapon and skill, -30% CD Primary Skill, +60 Max HP and Shield/Armor, +30% Movement Speed",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9157,
+      "rowIndex": 9158,
       "section": "NormalText",
       "rawKey": "wand_desc_1010_3",
       "en": "Store 100% of overflow DMG in the Talisman. Inherited bonus from [Notch Talisman]: +180% DMG of Weapon and skill, -30% CD Primary Skill, +60 Max HP and Shield/Armor, +30% Movement Speed",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9158,
+      "rowIndex": 9159,
       "section": "NormalText",
       "rawKey": "wand_desc_1011_1",
       "en": "+1 Dash capacity. After using Dash, +1 Meteor count released by Power Gem [Meteor] (up to 5 per Power Gem)",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9159,
+      "rowIndex": 9160,
       "section": "NormalText",
       "rawKey": "wand_desc_1011_2",
       "en": "+2 Dash capacity. After using Dash, +1 Meteor count released by Power Gem [Meteor] (up to 10 per Power Gem)",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9160,
+      "rowIndex": 9161,
       "section": "NormalText",
       "rawKey": "wand_desc_1011_3",
       "en": "+3 Dash capacity. After using Dash, +1 Meteor count released by Power Gem [Meteor] (up to 15 per Power Gem)",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9161,
+      "rowIndex": 9162,
       "section": "NormalText",
       "rawKey": "wand_desc_1012_1",
       "en": "Increase Final DMG by 40%+ (20% × number of triggered conditions before casting) if breaking the Shadowfade state, lasting for 2s (up to 300%)",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9162,
+      "rowIndex": 9163,
       "section": "NormalText",
       "rawKey": "wand_desc_1012_2",
       "en": "Increase Final DMG by 60%+ (30% × number of triggered conditions before casting) if breaking the Shadowfade state, lasting for 2s (up to 300%)",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9163,
+      "rowIndex": 9164,
       "section": "NormalText",
       "rawKey": "wand_desc_1012_3",
       "en": "Increase Final DMG by 90%+ (45% × number of triggered conditions before casting) if breaking the Shadowfade state, lasting for 2s (up to 300%)",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9164,
+      "rowIndex": 9165,
       "section": "NormalText",
       "rawKey": "wand_desc_1013_1",
       "en": "Replace your main weapon magazine to a special magazine, which can only reload 4 Ammo (excluding Injector, Staff, Charging Weapons and Melee Weapons).",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9165,
+      "rowIndex": 9166,
       "section": "NormalText",
       "rawKey": "wand_desc_1013_2",
       "en": "Replace your main weapon magazine to a special magazine, which can only reload 6 Ammo (excluding Injector, Staff, Charging Weapons and Melee Weapons).",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9166,
+      "rowIndex": 9167,
       "section": "NormalText",
       "rawKey": "wand_desc_1013_3",
       "en": "Replace your main weapon magazine to a special magazine, which can only reload 8 Ammo (excluding Injector, Staff, Charging Weapons and Melee Weapons).",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9167,
+      "rowIndex": 9168,
       "section": "NormalText",
       "rawKey": "wand_desc_1016_1",
       "en": "+1.5s Talisman CD for each Power Gem inlaid",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9168,
+      "rowIndex": 9169,
       "section": "NormalText",
       "rawKey": "wand_desc_1019_1",
       "en": "+30% Movement Speed and DMG Resistance when you are charging your weapon or skill",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9169,
+      "rowIndex": 9170,
       "section": "NormalText",
       "rawKey": "wand_desc_1019_2",
       "en": "+40% Movement Speed and DMG Resistance when you are charging your weapon or skill",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9170,
+      "rowIndex": 9171,
       "section": "NormalText",
       "rawKey": "wand_desc_1019_3",
       "en": "+50% Movement Speed and DMG Resistance when you are charging your weapon or skill",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9308,
+      "rowIndex": 9309,
       "section": "NormalText",
       "rawKey": "wand_desc_1005_1|wand_desc_1005_2|wand_desc_1005_3",
       "en": "Obtain 1 Arc stack for each Ammo cost (up to 200 stacks)",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9309,
+      "rowIndex": 9310,
       "section": "NormalText",
       "rawKey": "wand_desc_1008_1|wand_desc_1008_2|wand_desc_1008_3",
       "en": "Accumulate spending 2000 Copper to evolve into [Dragon Qian Talisman]",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9310,
+      "rowIndex": 9311,
       "section": "NormalText",
       "rawKey": "wand_desc_1018_1|wand_desc_1018_2|wand_desc_1018_3",
       "en": "Each shot hit grants 1 Heat stack. -1s Talisman CD for every 25 Heat stacks accumulated.",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9328,
+      "rowIndex": 9329,
       "section": "NormalText",
       "rawKey": "wand_name_1009|state_name_33619",
       "en": "Notch Talisman",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9351,
+      "rowIndex": 9352,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1022|shopitem_desc_1023",
       "en": "Purchase to obtain random items or Occult Scroll",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9378,
+      "rowIndex": 9379,
       "section": "NormalText",
       "rawKey": "wand_desc_1016_2|wand_desc_1016_3",
       "en": "+1s Talisman CD for each Power Gem inlaid",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9379,
+      "rowIndex": 9380,
       "section": "NormalText",
       "rawKey": "wand_desc_1020_1|wand_desc_1020_2|wand_desc_1020_3",
       "en": "If conditions triggered twice, the Power Gem in the last slot will be triggered once",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9430,
+      "rowIndex": 9431,
       "section": "NormalText",
       "rawKey": "wand_desc_1015_1|wand_desc_1015_2|wand_desc_1015_3",
       "en": "Reduce remaining Talisman CD by 1s per Condition triggered. (2s minimum)",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9436,
+      "rowIndex": 9437,
       "section": "NormalText",
       "rawKey": "wand_desc_1009_1|wand_desc_1009_2|wand_desc_1009_3",
       "en": "Auto marks a random enemy on the field. Defeating marked enemies will accumulate stacks. For each stack, +3% Weapon/skill DMG, -0.5% Primary Skill CD, +1 Shield/Armor capacity and 1 Max HP, +0.5% Movement Speed. Achieve 60 stacks to evolve into [Unleashed Talisman]",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9445,
+      "rowIndex": 9446,
       "section": "NormalText",
       "rawKey": "standbyaction_unlock_10004|standbyaction_desc_10004",
       "en": "Rewards for Season 4. Seasonal Store Purchase",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9468,
+      "rowIndex": 9469,
       "section": "NormalText",
       "rawKey": "conversation_desc_1138",
       "en": "Roll Dice",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9480,
+      "rowIndex": 9481,
       "section": "NormalText",
       "rawKey": "conversation_desc_1139",
       "en": "Visit Fortune Merchant",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9481,
+      "rowIndex": 9482,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1134",
       "en": "No will overwrite the current Save Game data",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9487,
+      "rowIndex": 9488,
       "section": "NormalText",
       "rawKey": "wandability_desc_51251",
       "en": "-{0}% Talisman CD",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9488,
+      "rowIndex": 9489,
       "section": "NormalText",
       "rawKey": "wandability_desc_51252",
       "en": "Acquire 1 stack for each [Thunder], [Meteor], or [Corrosive Slash] equipped. Each stack increases Total DMG from Talisman and Power Gem by {0}%",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9489,
+      "rowIndex": 9490,
       "section": "NormalText",
       "rawKey": "wandability_desc_51254",
       "en": "-{0}% Trigger condition requirement",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9490,
+      "rowIndex": 9491,
       "section": "NormalText",
       "rawKey": "wandability_desc_51255",
       "en": "+{0}s Duration to all Power Gems",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9491,
+      "rowIndex": 9492,
       "section": "NormalText",
       "rawKey": "wandability_desc_51256",
       "en": "{0}% chance to trigger 1 additional time when activating a Power Gem",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9492,
+      "rowIndex": 9493,
       "section": "NormalText",
       "rawKey": "wandability_desc_51257",
       "en": "Triggers the effect of the Power Gem in the second slot every {0} seconds",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9493,
+      "rowIndex": 9494,
       "section": "NormalText",
       "rawKey": "wandability_desc_51258",
       "en": "[Exclusive] 100% chance to restore 1 stack of [Arc] each time you spend 1 Ammo",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9494,
+      "rowIndex": 9495,
       "section": "NormalText",
       "rawKey": "wandability_desc_51259",
       "en": "[Exclusive] +100% [Spiral Arm] number, -40% final damage",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9495,
+      "rowIndex": 9496,
       "section": "NormalText",
       "rawKey": "wandability_desc_51260",
       "en": "[Exclusive] Release 1 extra [Super Meteor] for every 5 Meteor cast: bigger size, +200% DMG, +100% AoE, guaranteed to inflict Burning Effect",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9496,
+      "rowIndex": 9497,
       "section": "NormalText",
       "rawKey": "wandability_desc_51261",
       "en": "[Exclusive] +2 Secondary Skill capacity. [Spiritual Arcane] can cost 2 additional Secondary Skill Use",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9497,
+      "rowIndex": 9498,
       "section": "NormalText",
       "rawKey": "wandability_desc_51262",
       "en": "[Exclusive] When your HP drops, [Vitality Talisman] grants +7% max HP for 2s (Not stackable)",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9498,
+      "rowIndex": 9499,
       "section": "NormalText",
       "rawKey": "wandability_desc_51263",
       "en": "-10% Talisman CD after triggering Power Gem {0} times (up to -30%). Resets at next stage",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9499,
+      "rowIndex": 9500,
       "section": "NormalText",
       "rawKey": "wandability_desc_51265",
       "en": "[Exclusive] Stores 5% of damage dealt in Talisman. 5% chance to increase [Unleashed Power] triggered damage by 400% when stored damage exceeds 100 million",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9500,
+      "rowIndex": 9501,
       "section": "NormalText",
       "rawKey": "wandability_desc_51266",
       "en": "[Exclusive] -30% Reload Time, +50% Capacity for Special Ammo Magazine",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9501,
+      "rowIndex": 9502,
       "section": "NormalText",
       "rawKey": "wandability_desc_51267",
       "en": "[Exclusive] -0.2s Talisman CD for each Power Gem equipped",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9502,
+      "rowIndex": 9503,
       "section": "NormalText",
       "rawKey": "wandability_desc_51268",
       "en": "[Exclusive] Heat stacks are capped at 300. When exceeding 100 stacks, additional stacks no longer reduce Talisman CD. +8% Weapon DMG for every 20 Heat stacks, +100% Lucky Shot Chance at 300 stacks",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9503,
+      "rowIndex": 9504,
       "section": "NormalText",
       "rawKey": "wandability_desc_51294",
       "en": "[Exclusive] -0.2s Talisman remaining CD for each time the Condition is triggered (minimum 1s)",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9504,
+      "rowIndex": 9505,
       "section": "NormalText",
       "rawKey": "wandability_desc_51270",
       "en": "[Exclusive] When the Power Gem in the last slot is triggered, 33% chance to trigger the Power Gem in the previous slot",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9505,
+      "rowIndex": 9506,
       "section": "NormalText",
       "rawKey": "wandability_desc_51271",
       "en": "[Exclusive] 1. +10% Final DMG; 2. +20% Copper from defeating enemies; 3. +30% Max HP; Randomly obtain 1 effect per 1000 Copper cost (Max 3 stacks per effect)",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9506,
+      "rowIndex": 9507,
       "section": "NormalText",
       "rawKey": "wandability_desc_51272",
       "en": "[Exclusive] +0.15s Talisman duration per Condition met (Max duration: 4s)",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9507,
+      "rowIndex": 9508,
       "section": "NormalText",
       "rawKey": "wandability_desc_51281",
       "en": "20% chance for the last Power Gem not to trigger",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9508,
+      "rowIndex": 9509,
       "section": "NormalText",
       "rawKey": "wandability_desc_51283",
       "en": "While Talisman is ready, your Total DMG is reduced by 30%",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9509,
+      "rowIndex": 9510,
       "section": "NormalText",
       "rawKey": "wandability_desc_51284",
       "en": "+20% Talisman CD",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9510,
+      "rowIndex": 9511,
       "section": "NormalText",
       "rawKey": "wandability_desc_51285",
       "en": "Talisman effects become Rare-tier effects",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9511,
+      "rowIndex": 9512,
       "section": "NormalText",
       "rawKey": "wandability_desc_51286",
       "en": "Your Total DMG is reduced by 2% for each non-Legendary Power Gem equipped",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9541,
+      "rowIndex": 9542,
       "section": "NormalText",
       "rawKey": "wandability_desc_51273",
       "en": "[Exclusive] +80% Talisman effect when [Charged Strike] stacks exceed 5. The next shot or skill is guaranteed to apply 3 types of Elemental Effect when [Charged Strike] stacks exceed 15",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9542,
+      "rowIndex": 9543,
       "section": "NormalText",
       "rawKey": "wandability_desc_51275",
       "en": "RarePower Gem has a 50% chance to trigger {0} additional times",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9543,
+      "rowIndex": 9544,
       "section": "NormalText",
       "rawKey": "wand_name_1021",
       "en": "Resonance Talisman",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9544,
+      "rowIndex": 9545,
       "section": "NormalText",
       "rawKey": "wand_name_1022",
       "en": "Assemble Talisman",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9546,
+      "rowIndex": 9547,
       "section": "NormalText",
       "rawKey": "wandability_desc_51274",
       "en": "[Exclusive] -0.1s Talisman CD per Condition selected. Each time the leftmost Condition triggers, -50% required triggers for other Conditions",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9547,
+      "rowIndex": 9548,
       "section": "NormalText",
       "rawKey": "wandability_desc_51276",
       "en": "Up to 2 empty Power Gem slots are considered as having a second slot's Power Gem inlaid ([Copy Magic], [Copy Power], and [Forbidden Magic] cannot be triggered)",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9548,
+      "rowIndex": 9549,
       "section": "NormalText",
       "rawKey": "wandability_desc_51298",
       "en": "[Exclusive] +50% Talisman effect when [Charged Strike] stacks exceed 5",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9549,
+      "rowIndex": 9550,
       "section": "NormalText",
       "rawKey": "wandability_desc_51296",
       "en": "[Exclusive] 1. +10% Final DMG; 2. +20% Copper from defeating enemies; 3. +30% Max HP; Randomly obtain 1 effect per 2000 Copper cost (Max 3 stacks per effect)",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9550,
+      "rowIndex": 9551,
       "section": "NormalText",
       "rawKey": "wandability_desc_51297",
       "en": "[Exclusive] +0.1s Talisman duration per Condition met (Max duration: 3s)",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9552,
+      "rowIndex": 9553,
       "section": "NormalText",
       "rawKey": "wandability_desc_51269",
       "en": "[Exclusive] -0.4s Talisman remaining CD for each time the Condition is triggered (minimum 1s)",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9553,
+      "rowIndex": 9554,
       "section": "NormalText",
       "rawKey": "wandability_desc_51277",
       "en": "Each Talisman trigger consumes 5% HP, but cannot down you",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9554,
+      "rowIndex": 9555,
       "section": "NormalText",
       "rawKey": "wandability_desc_51278",
       "en": "[Exclusive] 50% chance to restore 1 stack of [Arc] each time you spend 1 Ammo",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9555,
+      "rowIndex": 9556,
       "section": "NormalText",
       "rawKey": "wandability_desc_51279",
       "en": "[Exclusive] +50% [Spiral Arm] number, -25% final damage",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9556,
+      "rowIndex": 9557,
       "section": "NormalText",
       "rawKey": "wandability_desc_51287",
       "en": "[Exclusive] Release 1 extra [Super Meteor] for every 8 Meteor cast: bigger size, +200% DMG, +100% AoE, guaranteed to inflict Burning Effect",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9557,
+      "rowIndex": 9558,
       "section": "NormalText",
       "rawKey": "wandability_desc_51288",
       "en": "[Exclusive] +2 Secondary Skill capacity. [Spiritual Arcane] can cost 1 additional Secondary Skill Use",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9558,
+      "rowIndex": 9559,
       "section": "NormalText",
       "rawKey": "wandability_desc_51289",
       "en": "[Exclusive] When your HP drops, [Vitality Talisman] grants +4% max HP for 2s (Not stackable)",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9559,
+      "rowIndex": 9560,
       "section": "NormalText",
       "rawKey": "wandability_desc_51291",
       "en": "[Exclusive] Heat stacks are capped at 300. When exceeding 100 stacks, additional stacks no longer reduce Talisman CD. +5% Weapon DMG for every 20 Heat stacks",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9560,
+      "rowIndex": 9561,
       "section": "NormalText",
       "rawKey": "wandability_desc_51292",
       "en": "[Exclusive] Stores 5% of damage dealt in Talisman",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9561,
+      "rowIndex": 9562,
       "section": "NormalText",
       "rawKey": "wandability_desc_51293",
       "en": "[Exclusive] -0.1s Talisman CD for each Power Gem equipped",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9562,
+      "rowIndex": 9563,
       "section": "NormalText",
       "rawKey": "wandability_desc_51295",
       "en": "[Exclusive] When the Power Gem in the last slot is triggered, 20% chance to trigger the Power Gem in the previous slot",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9567,
+      "rowIndex": 9568,
       "section": "NormalText",
       "rawKey": "wandability_desc_51290",
       "en": "[Exclusive] -30% Reload Time, +25% Capacity for Special Ammo Magazine",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9592,
+      "rowIndex": 9593,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10010|hallgoods_name_1047",
       "en": "Heart of Lava",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9627,
+      "rowIndex": 9628,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1152",
       "en": "1152",
@@ -1173,7 +1173,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9628,
+      "rowIndex": 9629,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1153",
       "en": "1153",
@@ -1181,7 +1181,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9629,
+      "rowIndex": 9630,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1154",
       "en": "1154",
@@ -1189,7 +1189,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9630,
+      "rowIndex": 9631,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1155",
       "en": "1155",
@@ -1197,7 +1197,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9631,
+      "rowIndex": 9632,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1156",
       "en": "1156",
@@ -1205,7 +1205,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9632,
+      "rowIndex": 9633,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1152",
       "en": "1152",
@@ -1213,7 +1213,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9633,
+      "rowIndex": 9634,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1153",
       "en": "1153",
@@ -1221,7 +1221,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9634,
+      "rowIndex": 9635,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1154",
       "en": "1154",
@@ -1229,7 +1229,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9635,
+      "rowIndex": 9636,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1155",
       "en": "1155",
@@ -1237,7 +1237,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9636,
+      "rowIndex": 9637,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1156",
       "en": "1156",
@@ -1245,7 +1245,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9637,
+      "rowIndex": 9638,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1152",
       "en": "Embers Rise",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9638,
+      "rowIndex": 9639,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1153",
       "en": "Tidal Wall",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9639,
+      "rowIndex": 9640,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1154",
       "en": "Hostile Siege",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9640,
+      "rowIndex": 9641,
       "section": "NormalText",
       "rawKey": "roomchallenge_name_3001_1155",
       "en": "Bean Troop",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9641,
+      "rowIndex": 9642,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1152",
       "en": "When a Monster is attacked, <color=$Color>$Effect%</color> of the damage it takes is converted into \"Ashen Blood\". For Elite monsters, \"Ashen Blood\" is reduced by 80%",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9642,
+      "rowIndex": 9643,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1153",
       "en": "Every <color=$Color>$Effect</color> seconds, a Shield appears in front of the Monster, blocking attacks equal to <color=$Color1>$Minor%</color> of its Total HP. For Elite monsters, the Shield is reduced by 50%",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9643,
+      "rowIndex": 9644,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1154",
       "en": "[Leader] monsters has a <color=$Color>$Effect%</color> chance to appear in the level, and the HP and shield/armor of other monsters will be increased greatly for each living [Leader]",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9644,
+      "rowIndex": 9645,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1155",
       "en": "Each time a Monster attacks, it capacity <color=$Color1>$Minor</color> energy points (CD 2 seconds). For every <color=$Color>$Effect</color> energy points collected, a Monster without challenge effects is summoned",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9645,
+      "rowIndex": 9646,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1156",
       "en": "When a Monster takes damage, <color=$Color>$Effect%</color> of the damage is reduced, and the reduced amount is shared with up to 2 Monster within 10 meters (CD: <color=$Color1>$Minor</color>s)",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9646,
+      "rowIndex": 9647,
       "section": "NormalText",
       "rawKey": "commondrop_name_5550|commondrop_desc_5550",
       "en": "NormalDice Selection Pack",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9647,
+      "rowIndex": 9648,
       "section": "NormalText",
       "rawKey": "commondrop_name_5551|commondrop_desc_5551",
       "en": "RareDice Selection Pack",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9648,
+      "rowIndex": 9649,
       "section": "NormalText",
       "rawKey": "commondrop_name_5552|commondrop_desc_5552",
       "en": "LegendaryDice Selection Pack",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9649,
+      "rowIndex": 9650,
       "section": "NormalText",
       "rawKey": "conversation_desc_6100",
       "en": "Switch Target Box",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9654,
+      "rowIndex": 9655,
       "section": "NormalText",
       "rawKey": "wand_desc_1021_1|wand_desc_1021_2|wand_desc_1021_3",
       "en": "For every 2 identical Power Gem to the left, trigger count +1 (max +2)",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9655,
+      "rowIndex": 9656,
       "section": "NormalText",
       "rawKey": "wand_desc_1022_1|wand_desc_1022_2|wand_desc_1022_3",
       "en": "Selecting only 1 Condition still works. For each Condition selected, -1s CD; For each unique type (by pattern), +1 Power Gem slot",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9694,
+      "rowIndex": 9695,
       "section": "NormalText",
       "rawKey": "wandability_desc_51280",
       "en": "[Exclusive] Treat all Power Gem to the left with the same pattern color as the same Power Gem",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9695,
+      "rowIndex": 9696,
       "section": "NormalText",
       "rawKey": "wandability_desc_51299",
       "en": "[Exclusive] Treat 1 Power Gem to the left with the same pattern color as the same Power Gem",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9696,
+      "rowIndex": 9697,
       "section": "NormalText",
       "rawKey": "wandability_desc_51300",
       "en": "[Exclusive] -0.2s Talisman CD per Condition selected. Each time the leftmost Condition triggers, -33% required triggers for other Conditions",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9697,
+      "rowIndex": 9698,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2006",
       "en": "The Hermit Crab lives in a conch shell, wandering around in search of a safe home. Any creature that comes near its shelter is treated as an enemy.",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9698,
+      "rowIndex": 9699,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2112",
       "en": "A catfish ninja corroded by Corrosion liquid, who abandoned its shell for a fierce Corrosion jellyfish shield. If the shield is shattered by a heavy blow, Toxic Smog erupts, corroding the area around",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9699,
+      "rowIndex": 9700,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2145",
       "en": "Catfish Man's sworn brother; once trained in archery together. Mastered Fire, recruited by YORUHIME-MARU. It was his fire arrow that set the entire village ablaze during the raid",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9700,
+      "rowIndex": 9701,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2183",
       "en": "Rumor has it, the Crab Vanguard is the strongest assault force under ABYSSAL SERPENT. Wielding twin hammers, it's actually the sharpest \"spear\" in ABYSSAL SERPENT's ranks.",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9701,
+      "rowIndex": 9702,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2285",
       "en": "Unlike the Nihilation Monk or Corrupt Monk, the Void Monk specializes in mastering void laws. He can transform plants and was once shunned by the Corrupt Monk for interrupting his meditation with summoned thorn walls.",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9702,
+      "rowIndex": 9703,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_3183",
       "en": "After awakened the bloodline power of fire, the Crab Vanguard was forged by countless battles. Its attacks can be heavy or nimble, keeping opponents on their toes",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9708,
+      "rowIndex": 9709,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10011|hallgoods_name_1048",
       "en": "Heart of Ocean",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9715,
+      "rowIndex": 9716,
       "section": "NormalText",
       "rawKey": "commondrop_name_5554",
       "en": "Fortune Gem",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9750,
+      "rowIndex": 9751,
       "section": "NormalText",
       "rawKey": "shopitem_name_1024",
       "en": "Spirit Seed Supply",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9751,
+      "rowIndex": 9752,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1024",
       "en": "Refill [Verdant Orb] to the maximum",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9752,
+      "rowIndex": 9753,
       "section": "NormalText",
       "rawKey": "careerpf_name_1329|state_name_33605",
       "en": "Rage Morph",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9768,
+      "rowIndex": 9769,
       "section": "NormalText",
       "rawKey": "throw_name_1434",
       "en": "Cloudbind Seal",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9769,
+      "rowIndex": 9770,
       "section": "NormalText",
       "rawKey": "throw_name_1435|state_name_33751",
       "en": "Guard Stance",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9814,
+      "rowIndex": 9815,
       "section": "NormalText",
       "rawKey": "monstergallery_name_2206|monster_name_3001_22061|monstergallerycls_name_3022",
       "en": "Turtleflame",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9816,
+      "rowIndex": 9817,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2133",
       "en": "Wavefin scoffs at White Shark's Battle aesthetics. He is known for the unpredictable attacks, the signature underwater ambush is every enemy's nightmare",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9817,
+      "rowIndex": 9818,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2206",
       "en": "This giant turtle from the deep sea carries a powerful Large laser Weapon on its sturdy shell, firing continuous lasers to devastate any enemy in its way.",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9823,
+      "rowIndex": 9824,
       "section": "NormalText",
       "rawKey": "achievement_name_1222",
       "en": "Victory of Cang Jue",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9824,
+      "rowIndex": 9825,
       "section": "NormalText",
       "rawKey": "achievement_name_1223",
       "en": "Victory of Yoyo",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9825,
+      "rowIndex": 9826,
       "section": "NormalText",
       "rawKey": "achievement_desc_1222|frame_desc_2032|frame_desc_2048",
       "en": "Win a game as Cang Jue.",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9826,
+      "rowIndex": 9827,
       "section": "NormalText",
       "rawKey": "achievement_desc_1223|frame_desc_2033|frame_desc_2049",
       "en": "Win a game as Yoyo.",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9835,
+      "rowIndex": 9836,
       "section": "NormalText",
       "rawKey": "pay_name_2031",
       "en": "Echoes from Primal Grove",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9853,
+      "rowIndex": 9854,
       "section": "NormalText",
       "rawKey": "shopitem_name_1025",
       "en": "Cloud Pattern Supply",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9854,
+      "rowIndex": 9855,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1025",
       "en": "Refill [Cloudbind Seal] to the maximum",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9855,
+      "rowIndex": 9856,
       "section": "NormalText",
       "rawKey": "careerpf_name_1337",
       "en": "Shadowflash",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9856,
+      "rowIndex": 9857,
       "section": "NormalText",
       "rawKey": "careerpf_desc_1333",
       "en": "Create a natural domain: summon 1 [Leaf Spirit] inside, convert 1 seed in field to [Leaf Spirit]",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9857,
+      "rowIndex": 9858,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1333",
       "en": "Create a natural domain, summon [Leaf Spirit] inside, and convert seeds into [Leaf Spirit]. [Leaf Spirit] will automatically attack enemies and deal Corrosion DMG",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9858,
+      "rowIndex": 9859,
       "section": "NormalText",
       "rawKey": "throw_desc_1436",
       "en": "Cast Staff to throw a Verdant Orb; explodes on contact with enemies, applies 3 stacks of [Parasite] to all enemies within 5m, triggers 150% [Parasite] effect once, and leaves 1 seed",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9859,
+      "rowIndex": 9860,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1436",
       "en": "Throw Verdant Orb: explodes on contact, leaves a seed, applies [Parasite] to enemies in range and deals damage. Enemies with [Parasite] take continuous damage",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9863,
+      "rowIndex": 9864,
       "section": "NormalText",
       "rawKey": "frame_name_1023",
       "en": "Forest's Plenitude",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9864,
+      "rowIndex": 9865,
       "section": "NormalText",
       "rawKey": "emoticon_name_1071|hallgoods_name_1041",
       "en": "Quick Peek",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9865,
+      "rowIndex": 9866,
       "section": "NormalText",
       "rawKey": "emoticon_name_1072|hallgoods_name_1042",
       "en": "Bubble Blower",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9867,
+      "rowIndex": 9868,
       "section": "NormalText",
       "rawKey": "conversation_desc_1140",
       "en": "Switch Quality",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9868,
+      "rowIndex": 9869,
       "section": "NormalText",
       "rawKey": "conversation_desc_1141",
       "en": "Throw and Pick up (Hold)",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9874,
+      "rowIndex": 9875,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1157",
       "en": "1157",
@@ -1661,7 +1661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9875,
+      "rowIndex": 9876,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1158",
       "en": "1158",
@@ -1669,7 +1669,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9922,
+      "rowIndex": 9923,
       "section": "NormalText",
       "rawKey": "standbyaction_unlock_10005|standbyaction_desc_10005",
       "en": "Rewards for Season 5. Seasonal Store Purchase",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9929,
+      "rowIndex": 9930,
       "section": "NormalText",
       "rawKey": "achievement_name_1224",
       "en": "Soaring Shadow",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9930,
+      "rowIndex": 9931,
       "section": "NormalText",
       "rawKey": "achievement_desc_1224",
       "en": "With Cang Jue, Use Secondary Skill to keep enemies airborne for a total of 500s",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9931,
+      "rowIndex": 9932,
       "section": "NormalText",
       "rawKey": "achievement_desc_1226",
       "en": "Obtain Cang Jue's exclusive level frame.",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10175,
+      "rowIndex": 10176,
       "section": "NormalText",
       "rawKey": "emoticon_name_1073",
       "en": "Awkward",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10176,
+      "rowIndex": 10177,
       "section": "NormalText",
       "rawKey": "emoticon_name_1074",
       "en": "Cool",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10177,
+      "rowIndex": 10178,
       "section": "NormalText",
       "rawKey": "emoticon_name_1075",
       "en": "Shy",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10178,
+      "rowIndex": 10179,
       "section": "NormalText",
       "rawKey": "emoticon_name_1076",
       "en": "Boring",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10179,
+      "rowIndex": 10180,
       "section": "NormalText",
       "rawKey": "emoticon_unlockdesc_1073|emoticon_unlockdesc_1074|newunlock_desc_16098|newunlock_desc_16099|emoticon_unlockdesc_1100|emoticon_unlockdesc_1101|emoticon_unlockdesc_1102|newunlock_desc_16129|newunlock_desc_16130|newunlock_desc_16131",
       "en": "Unlock Cang Jue",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10180,
+      "rowIndex": 10181,
       "section": "NormalText",
       "rawKey": "emoticon_unlockdesc_1075|emoticon_unlockdesc_1076|newunlock_desc_16100|newunlock_desc_16101|emoticon_unlockdesc_1104|emoticon_unlockdesc_1105|emoticon_unlockdesc_1106|newunlock_desc_16133|newunlock_desc_16134|newunlock_desc_16135",
       "en": "Unlock Yoyo",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10190,
+      "rowIndex": 10191,
       "section": "NormalText",
       "rawKey": "frame_desc_1024",
       "en": "Reach 300 Combo during [Rage Morph]",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10204,
+      "rowIndex": 10205,
       "section": "NormalText",
       "rawKey": "achievement_name_1225",
       "en": "Leaf Lord",

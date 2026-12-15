@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 12565,
+      "rowIndex": 12566,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51953_2",
       "en": "Summon 1 ABYSSAL SERPENT Phantom (up to 4, not a summon). Every 1.8s, when the player’s shot hits, the phantom performs 1 coordinated attack, launching a projectile dealing (850+350Ascension Level) normal DMG. The phantom disappears after 6 coordinated attacks. Restore 5 Energy for every 10 Weapon Skill resources consumed. CD: 2s",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12566,
+      "rowIndex": 12567,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51953_3",
       "en": "Summon 1 ABYSSAL SERPENT Phantom (up to 4, not a summon). Every 1.8s, when the player’s shot hits, the phantom performs 1 coordinated attack, launching a projectile dealing (1000+400Ascension Level) normal DMG. The phantom disappears after 7 coordinated attacks. Restore 5 Energy for every 10 Weapon Skill resources consumed. CD: 2s",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12592,
+      "rowIndex": 12593,
       "section": "NormalText",
       "rawKey": "suit_desc_15314|seasonsuit_intro_15230|seasonsuit_desc_15230_1",
       "en": "Trigger chance of [Clear Shadow Radiance] increased to 30%",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12593,
+      "rowIndex": 12594,
       "section": "NormalText",
       "rawKey": "suit_desc_15316|seasonsuit_intro_15232|seasonsuit_desc_15232_1",
       "en": "Upon entering Flight, immediately accumulate 2 stacks of [Moon Detonation] and increase the stack cap by 2",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12594,
+      "rowIndex": 12595,
       "section": "NormalText",
       "rawKey": "suit_name_15312",
       "en": "Member Vault",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12595,
+      "rowIndex": 12596,
       "section": "NormalText",
       "rawKey": "suit_name_15313",
       "en": "Chest Reliquary",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12596,
+      "rowIndex": 12597,
       "section": "NormalText",
       "rawKey": "suit_name_15325",
       "en": "Scroll Sense",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12597,
+      "rowIndex": 12598,
       "section": "NormalText",
       "rawKey": "suit_name_15326",
       "en": "Golden Array",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12598,
+      "rowIndex": 12599,
       "section": "NormalText",
       "rawKey": "suit_name_15327",
       "en": "Spiritual Ascension",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12617,
+      "rowIndex": 12618,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1057",
       "en": "Unlock Soul Pendants [ABYSSAL SERPENT Phantom] and [Lucky Dragon Qian]. The Soul Pendant Merchant will sell more varieties of Soul Jade. Increased Soul Jade lock count: when 4/6/8/10/12/14 Soul Jades are inlaid, 1/2/3/4/5/6 Soul Jades can be locked",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12620,
+      "rowIndex": 12621,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51808_1",
       "en": "+20 Max HP. When this Soul Jade is switched, permanently gain +8 Max HP",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12621,
+      "rowIndex": 12622,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51808_2",
       "en": "+30 Max HP. When this Soul Jade is switched, permanently gain +12 Max HP",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12622,
+      "rowIndex": 12623,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51809_1",
       "en": "+10% Movement Speed. When this Soul Jade is switched, permanently gain +4% Movement Speed",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12623,
+      "rowIndex": 12624,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51809_2",
       "en": "+15% Movement Speed. When this Soul Jade is switched, permanently gain +6% Movement Speed",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12624,
+      "rowIndex": 12625,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51810_1",
       "en": "For each Soul Jade equipped, summons gain +1% Max HP, +1% size, +1% Attack Range, and +1% final DMG dealt",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12625,
+      "rowIndex": 12626,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51811_2",
       "en": "Per Elemental Effect on an enemy, DMG dealt to it +(3 × Soul Jades selected)%",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12626,
+      "rowIndex": 12627,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51843_1",
       "en": "Corrosion Ring DMG interval -0.05s per 15 max Soul Pendant Energy (up to -0.3s)",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12627,
+      "rowIndex": 12628,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51844_1",
       "en": "<sprite name=img_ThirdskillDMG>On cast, consume all energy (up to 60). For every extra 5 energy consumed, fire 1 additional [Corrosion Orb]. [Corrosion Ring] deals 300% Soul Pendant DMG to enemies. Each [Corrosion Orb] that misses an enemy refunds 1 energy.",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12628,
+      "rowIndex": 12629,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51844_2",
       "en": "<sprite name=img_ThirdskillDMG>On cast, consume all energy (up to 60). For every extra 5 energy consumed, fire 1 additional [Corrosion Orb]. [Corrosion Ring] deals 450% Soul Pendant DMG to enemies. Each [Corrosion Orb] that misses an enemy refunds 1 energy.",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12629,
+      "rowIndex": 12630,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51844_3",
       "en": "<sprite name=img_ThirdskillDMG>On cast, consume all energy (up to 60). For every extra 5 energy consumed, fire 1 additional [Corrosion Orb]. [Corrosion Ring] deals 600% Soul Pendant DMG to enemies. Each [Corrosion Orb] that misses an enemy refunds 1 energy.",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12630,
+      "rowIndex": 12631,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51845_1",
       "en": "<sprite name=img_weapon>No longer launches Corrosion Orbs when casting Soul Pendant skill. Instead, cost 5 Energy to enter a special state: every 0.2s, when the weapon triggers an Elemental Effect, cost 12 Energy and launch 2 [Elemental Orbs] that always trigger other Elemental Effects, leaving [Elemental Rings]; enemies within an [Elemental Ring] are slowed by 40%, and for each [Elemental Ring] they are in, they take an additional Soul Pendant DMG equal to 40% of the Weapon DMG taken (up to 10 times), 0.1s CD. Exit the special state when casting the Soul Pendant skill again or when Energy is depleted",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12631,
+      "rowIndex": 12632,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51845_2",
       "en": "<sprite name=img_weapon>No longer launches Corrosion Orbs when casting Soul Pendant skill. Instead, cost 5 Energy to enter a special state: every 0.2s, when the weapon triggers an Elemental Effect, cost 10 Energy and launch 2 [Elemental Orbs] that always trigger other Elemental Effects, leaving [Elemental Rings]; enemies within an [Elemental Ring] are slowed by 50%, and for each [Elemental Ring] they are in, they take an additional Soul Pendant DMG equal to 60% of the Weapon DMG taken (up to 10 times), 0.1s CD. Exit the special state when casting the Soul Pendant skill again or when Energy is depleted",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12632,
+      "rowIndex": 12633,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51845_3",
       "en": "<sprite name=img_weapon>No longer launches Corrosion Orbs when casting Soul Pendant skill. Instead, cost 5 Energy to enter a special state: every 0.2s, when the weapon triggers an Elemental Effect, cost 8 Energy and launch 2 [Elemental Orbs] that always trigger other Elemental Effects, leaving [Elemental Rings]; enemies within an [Elemental Ring] are slowed by 60%, and for each [Elemental Ring] they are in, they take an additional Soul Pendant DMG equal to 80% of the Weapon DMG taken (up to 10 times), 0.1s CD. Exit the special state when casting the Soul Pendant skill again or when Energy is depleted",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12633,
+      "rowIndex": 12634,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51846_1",
       "en": "<sprite name=img_minorskill>+1m [Corrosion Orb] radius on next cast per Elemental Effect inflicted by Secondary Skill (up to 8m). While standing in [Corrosion Ring], gain 1 stack per Secondary Skill DMG instance: +1% Elemental Effect Chance and +6% Secondary Skill DMG for 5s (up to 15 stacks). Enemies in [Corrosion Ring] trigger 1 extra Secondary Skill effect when taking Secondary Skill DMG, 0.5s CD.",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12634,
+      "rowIndex": 12635,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51846_2",
       "en": "<sprite name=img_minorskill>+1.2m [Corrosion Orb] radius on next cast per Elemental Effect inflicted by Secondary Skill (up to 12m). While standing in [Corrosion Ring], gain 1 stack per Secondary Skill DMG instance: +1.5% Elemental Effect Chance and +6% Secondary Skill DMG for 5s (up to 20 stacks). Enemies in [Corrosion Ring] trigger 2 extra Secondary Skill effects when taking Secondary Skill DMG, 0.5s CD.",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12635,
+      "rowIndex": 12636,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51846_3",
       "en": "<sprite name=img_minorskill>+1.5m [Corrosion Orb] radius on next cast per Elemental Effect inflicted by Secondary Skill (up to 15m). While standing in [Corrosion Ring], gain 1 stack per Secondary Skill DMG instance: +2% Elemental Effect Chance and +6% Secondary Skill DMG for 5s (up to 20 stacks). Enemies in [Corrosion Ring] trigger 3 extra Secondary Skill effects when taking Secondary Skill DMG, 0.5s CD.",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12636,
+      "rowIndex": 12637,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51847_2|s8ability_intro_51847_1",
       "en": "Restore 2 Energy for every 20 hits of Corrosion Ring or Elemental Ring DMG taken by enemies, 1s CD",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12637,
+      "rowIndex": 12638,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51893_1",
       "en": "<sprite name=img_ThirdskillDMG>+10 Energy cost on cast. Only 1 ABYSSAL SERPENT Phantom can exist. Its coordinated attacks fire bubble projectiles dealing 100% Soul Pendant DMG to enemies within 4 m. After consuming 100 Weapon Skill resources in total, coordinated attacks mark hit enemies, causing them to consume the mark and take an extra 300% Soul Pendant DMG from the next Weapon DMG they receive",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12638,
+      "rowIndex": 12639,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51893_2",
       "en": "<sprite name=img_ThirdskillDMG>Cost 10 additional Energy on cast. Only 1 ABYSSAL SERPENT Phantom can exist. Its coordinated attacks launch bubble projectiles, dealing 100% Soul Pendant DMG to enemies within 5m. After consuming 100 Weapon Skill resources in total, the phantom's coordinated attack applies a mark to hit enemies, causing them to consume the mark and take an additional 400% Soul Pendant DMG the next time they take Weapon DMG. After consuming 300 Weapon Skill resources in total, the phantom summon limit +1 (up to +1)",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12639,
+      "rowIndex": 12640,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51893_3",
       "en": "<sprite name=img_ThirdskillDMG>Cost 10 additional Energy on cast. Only 1 ABYSSAL SERPENT Phantom can exist. Its coordinated attacks launch bubble projectiles, dealing 100% Soul Pendant DMG to enemies within 6m. After consuming 100 Weapon Skill resources in total, the phantom's coordinated attack applies a mark to hit enemies, causing them to consume the mark and take an additional 500% Soul Pendant DMG the next time they take Weapon DMG. After consuming 300 Weapon Skill resources in total, the phantom summon limit +1 (up to +1). After consuming 600 Weapon Skill resources in total, the phantom launches 2 projectiles per coordinated attack",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12640,
+      "rowIndex": 12641,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51894_1",
       "en": "<sprite name=img_weapon>Gain 1 stack when the ABYSSAL SERPENT Phantom performs a coordinated attack. When dealing Weapon Skill DMG, consume all stacks (up to 8). Each stack consumed launches 1 additional homing projectile dealing 50% of the Weapon Skill DMG as True DMG",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12641,
+      "rowIndex": 12642,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51894_2",
       "en": "<sprite name=img_weapon>Gain 1 stack when the ABYSSAL SERPENT Phantom performs a coordinated attack. When dealing Weapon Skill DMG, consume all stacks (up to 8). Each stack consumed launches 1 additional homing projectile dealing 75% of the Weapon Skill DMG as True DMG",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12642,
+      "rowIndex": 12643,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51894_3",
       "en": "<sprite name=img_weapon>Gain 1 stack when the ABYSSAL SERPENT Phantom performs a coordinated attack. When dealing Weapon Skill DMG, consume all stacks (up to 8). Each stack consumed launches 1 additional homing projectile dealing 100% of the Weapon Skill DMG as True DMG",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12643,
+      "rowIndex": 12644,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51895_1",
       "en": "<sprite name=img_minorskill>Summon ABYSSAL SERPENT Phantoms multiple times when casting Soul Pendant skill until the cap is reached. The first 2 coordinated attacks of the ABYSSAL SERPENT Phantom have their Attack Interval reduced by 0.8s, apply a Mark on hit, and prioritize enemies without Marks. When 4s elapse or the Soul Pendant skill is re-activated within 4s, trigger 1 Secondary Skill effect dealing 30% of final DMG to enemies with Marks and consume all Marks; +3% Secondary Skill DMG per Mark consumed for 5s",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12644,
+      "rowIndex": 12645,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51895_2",
       "en": "<sprite name=img_minorskill>Multiple summons ABYSSAL SERPENT Phantoms when casting Soul Pendant skill until the cap is reached. The first 2 coordinated attacks of the ABYSSAL SERPENT Phantom have their Attack Interval reduced by 0.8s, apply a Mark on hit, and prioritize enemies without Marks. When 4s elapse or the Soul Pendant skill is re-activated within 4s, trigger 1 Secondary Skill effect of 60% Final DMG on enemies with Marks and consume all Marks, +4% Secondary Skill DMG per Mark consumed for 5s",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12645,
+      "rowIndex": 12646,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51895_3",
       "en": "<sprite name=img_minorskill>Multiple summons ABYSSAL SERPENT Phantoms when casting Soul Pendant skill until the cap is reached. The first 2 coordinated attacks of the ABYSSAL SERPENT Phantom have their Attack Interval reduced by 0.8s, apply a Mark on hit, and prioritize enemies without Marks. When 4s elapse or the Soul Pendant skill is re-activated within 4s, trigger 1 Secondary Skill effect of 90% Final DMG on enemies with Marks and consume all Marks, +6% Secondary Skill DMG per Mark consumed for 5s",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12646,
+      "rowIndex": 12647,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51896_2|s8ability_intro_51896_1",
       "en": "ABYSSAL SERPENT Phantom can perform 3 additional coordinated attacks",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12647,
+      "rowIndex": 12648,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51896_3",
       "en": "ABYSSAL SERPENT Phantom can perform 5 additional coordinated attacks",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12648,
+      "rowIndex": 12649,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51897_1|s8ability_intro_51897_2",
       "en": "ABYSSAL SERPENT Phantom coordinated attacks and Homing Projectiles deal DMG within 4m, but Final DMG -25%",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12649,
+      "rowIndex": 12650,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51898_2|s8ability_intro_51898_1",
       "en": "66% chance for the ABYSSAL SERPENT Phantom to attack 1 extra enemy on coordinated attacks",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12650,
+      "rowIndex": 12651,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51898_3",
       "en": "100% chance for the ABYSSAL SERPENT Phantom to attack 1 extra enemy on coordinated attacks",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12651,
+      "rowIndex": 12652,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51899_1|s8ability_intro_51899_2",
       "en": "ABYSSAL SERPENT Phantoms disappear after performing 2 coordinated attacks. Gain 4 Energy for each ABYSSAL SERPENT Phantom summoned",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12652,
+      "rowIndex": 12653,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51954_1",
       "en": "Launch 3 [Corrosion Orbs], dealing (200+50Ascension Level) Corrosion DMG to enemies within 1m on explosion, leaving a [Corrosion Ring] on the ground that deals 50% Soul Pendant DMG per second for 5s (when an enemy takes DMG from multiple Corrosion Rings simultaneously, the second and subsequent hits deal 10% of the final DMG). Restore 2 Energy for every 10 Elemental Effects triggered. CD: 1s",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12653,
+      "rowIndex": 12654,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51954_2",
       "en": "Launch 3 [Corrosion Orbs], dealing (300+75Ascension Level) Corrosion DMG to enemies within 1m on explosion, leaving a [Corrosion Ring] on the ground that deals 50% Soul Pendant DMG per second for 5s (when an enemy takes DMG from multiple Corrosion Rings simultaneously, the second and subsequent hits deal 10% of the final DMG). Restore 2 Energy for every 10 Elemental Effects triggered. CD: 1s",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12654,
+      "rowIndex": 12655,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51954_3",
       "en": "Launch 3 Corrosion Orbs, dealing (400+100Ascension Level) Corrosion DMG to enemies within 1m on explosion, and leave a Corrosion Ring on the ground that deals 50% Soul Pendant DMG per second for 5s (when an enemy takes DMG from multiple Corrosion Rings simultaneously, the 2nd and subsequent hits deal 10% of the final DMG). Restore 2 Energy for every 10 Elemental Effects triggered, 1s CD",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12659,
+      "rowIndex": 12660,
       "section": "NormalText",
       "rawKey": "suit_item_15324_1",
       "en": "Main weapon is a Staff",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12662,
+      "rowIndex": 12663,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51843_3",
       "en": "Corrosion Ring DMG interval -0.1s per 20 max Soul Pendant Energy (up to -0.5s)",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12663,
+      "rowIndex": 12664,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51847_3",
       "en": "Restore 3 Energy for every 20 hits of Corrosion Ring or Elemental Ring DMG taken by enemies, 1s CD",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12664,
+      "rowIndex": 12665,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51848_2|s8ability_intro_51848_1",
       "en": "When using the Soul Pendant Skill, per 15 Energy cost, +15% Elemental Effect Chance for [Corrosion Orb] and 15% chance to launch 1 extra round",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12665,
+      "rowIndex": 12666,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51848_3",
       "en": "When using the Soul Pendant Skill, per 10 Energy cost, +20% Elemental Effect Chance for [Corrosion Orb] and 20% chance to launch 1 extra round",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12666,
+      "rowIndex": 12667,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51849_2|s8ability_intro_51849_1",
       "en": "After being hit by [Corrosion Orb] or [Elemental Orb], enemy takes +0.7% DMG per 1% Slow effect they have for 5s",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12667,
+      "rowIndex": 12668,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51849_3",
       "en": "After being hit by [Corrosion Orb] or [Elemental Orb], enemy takes +1% DMG per 1% Slow effect they have for 5s",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12668,
+      "rowIndex": 12669,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51850_2|s8ability_intro_51850_1",
       "en": "When launching [Corrosion Orb], +2.5% DMG Resistance and Movement Speed per 1m of its radius for 8s",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12669,
+      "rowIndex": 12670,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51850_3",
       "en": "When launching [Corrosion Orb], +3.5% DMG Resistance and Movement Speed per 1m of its radius for 8s",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12670,
+      "rowIndex": 12671,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51897_3",
       "en": "ABYSSAL SERPENT Phantom coordinated attacks and Homing Projectiles deal DMG within 6m, but Final DMG -25%",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12671,
+      "rowIndex": 12672,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51899_3",
       "en": "ABYSSAL SERPENT Phantoms disappear after performing 2 coordinated attacks. Gain 6 Energy for each ABYSSAL SERPENT Phantom summoned",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12673,
+      "rowIndex": 12674,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51843_2",
       "en": "Corrosion Ring DMG interval -0.05s per 15 max Soul Pendant Energy (up to -0.3s)",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12674,
+      "rowIndex": 12675,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51810_2",
       "en": "For each Soul Jade equipped, summons gain +2% Max HP, +2% size, +2% Attack Range, and +2% final DMG dealt",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12675,
+      "rowIndex": 12676,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51810_3",
       "en": "For each Soul Jade equipped, summons gain +3% Max HP, +3% size, +3% Attack Range, and +3% final DMG dealt",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12676,
+      "rowIndex": 12677,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51811_3",
       "en": "Per Elemental Effect on an enemy, DMG dealt to it +(5 × Soul Jades selected)%",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12677,
+      "rowIndex": 12678,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51836_1",
       "en": "<sprite name=img_relic>After casting the Soul Pendant skill, dealing any DMG to enemies drops 4 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby.\\nAt the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 500) to draw at Dragon Qian:\\n<link=\"1\"><u>[Small Prize]</u> (80%)</link>; <link=\"2\"><u>[Grand Prize]</u> (10%)</link>; <link=\"3\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -1.5/+1/+0.5%",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12678,
+      "rowIndex": 12679,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51836_2",
       "en": "<sprite name=img_relic>After casting the Soul Pendant skill, dealing any DMG to enemies drops 6 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby.\\nAt the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 800) to draw at Dragon Qian:\\n<link=\"1\"><u>[Small Prize]</u> (80%)</link>; <link=\"2\"><u>[Grand Prize]</u> (10%)</link>; <link=\"3\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -2/+1.33/+0.67%",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12679,
+      "rowIndex": 12680,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51836_3",
       "en": "<sprite name=img_relic>After casting the Soul Pendant skill, dealing any DMG to enemies drops 8 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby.\\nAt the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 1000) to draw at Dragon Qian:\\n<link=\"1\"><u>[Small Prize]</u> (80%)</link>; <link=\"2\"><u>[Grand Prize]</u> (10%)</link>; <link=\"3\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -3/+2/+1%",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12680,
+      "rowIndex": 12681,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51838_1",
       "en": "<sprite name=img_weapon>After casting the Soul Pendant skill, +1 temporary Weapon Level; per 100 [Lucky Point], 33% chance to gain an extra +1; when Lucky Point exceeds the cap, extra chance increases by (excess points/300)%, lasting 6s.\\nWhile the Soul Pendant skill is active, when shots hit a Monster, 1 [Copper Bomb] is thrown from that Monster and from Dragon Qian each, dealing 200% main Weapon DMG",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12681,
+      "rowIndex": 12682,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51838_2",
       "en": "<sprite name=img_weapon>After casting the Soul Pendant skill, +2 temporary Weapon Level; per 75 [Lucky Point], 33% chance to gain an extra +1; when Lucky Point exceeds the cap, extra roll chance increases by (excess/300)%, lasting 6s.\\nWhile the Soul Pendant skill is active, when shots hit a Monster, 2 [Copper Bomb] are thrown from that Monster and from Dragon Qian each, dealing 200% main Weapon DMG",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12682,
+      "rowIndex": 12683,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51838_3",
       "en": "<sprite name=img_weapon>After casting the Soul Pendant skill, +3 temporary Weapon Level; per 60 [Lucky Point], 33% chance to gain an extra +1; when Lucky Point exceeds the cap, extra roll chance increases by (excess/300)%, lasting 6s.\\nWhile the Soul Pendant skill is active, when shots hit a Monster, 3 [Copper Bomb] are thrown from that Monster and from Dragon Qian each, dealing 200% main Weapon DMG",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12683,
+      "rowIndex": 12684,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51955_1",
       "en": "Dragon Qian assists in combat. Dragon Qian has 300 HP, can pick up Copper, and cannot be attacked. Dragon Qian throws a [Copper Bomb] every 3s, dealing normal DMG equal to (Dragon Qian's Max HP * (1 + 0.3 * Ascension Level)) to enemies within 3m. When casting the Soul Pendant skill, Dragon Qian throws 3 [Copper Bombs].\\nObtain 2/20/150 [Lucky Points] after defeating or assisting in defeating Normal enemies/Elites/Bosses (up to 1500; [Lucky Points] beyond the cap are recorded as [Excess Lucky Points])",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12684,
+      "rowIndex": 12685,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51955_2",
       "en": "Dragon Qian assists in combat. Dragon Qian has 400 HP, can pick up Copper, and cannot be attacked. Dragon Qian throws a [Copper Bomb] every 3s, dealing normal DMG equal to (Dragon Qian's Max HP * (1.5 + 0.45 * Ascension Level)) to enemies within 3m. When casting the Soul Pendant skill, Dragon Qian throws 3 [Copper Bombs].\\nObtain 2/30/200 [Lucky Points] after defeating or assisting in defeating Normal enemies/Elites/Bosses (up to 1500; [Lucky Points] beyond the cap are recorded as [Excess Lucky Points])",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12685,
+      "rowIndex": 12686,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51955_3",
       "en": "Dragon Qian assists in combat. Dragon Qian has 600 HP, can pick up Copper, and cannot be attacked. Dragon Qian throws a [Copper Bomb] every 3s, dealing normal DMG equal to (Dragon Qian's Max HP * (2 + 0.6 * Ascension Level)) to enemies within 3m. When casting the Soul Pendant skill, Dragon Qian throws 3 [Copper Bombs].\\nObtain 2/50/300 [Lucky Points] after defeating or assisting in defeating Normal enemies/Elites/Bosses (up to 1500; [Lucky Points] beyond the cap are recorded as [Excess Lucky Points])",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12686,
+      "rowIndex": 12687,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51839_2|s8ability_intro_51839_1",
       "en": "After a [Copper Bomb] deals DMG to an enemy, that enemy takes +30% DMG, and defeating it grants an extra 1 [Luck Point]",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12687,
+      "rowIndex": 12688,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51839_3",
       "en": "After a [Copper Bomb] deals DMG to an enemy, that enemy takes 50% increased DMG, and defeating it grants an extra 2 [Luck Points]",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12772,
+      "rowIndex": 12773,
       "section": "NormalText",
       "rawKey": "s8thirditem_name_1055",
       "en": "Lucky Dragon Qian",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12773,
+      "rowIndex": 12774,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51812_1",
       "en": "+12 Shield/Armor cap. When this Soul Jade is switched, permanently +5 Shield/Armor cap",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12774,
+      "rowIndex": 12775,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51812_2",
       "en": "+20 Shield/Armor cap. When this Soul Jade is switched, permanently +8 Shield/Armor cap",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12775,
+      "rowIndex": 12776,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51813_1",
       "en": "+25% Elemental Damage. When this Soul Jade is switched, permanently +15% Elemental Damage",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12776,
+      "rowIndex": 12777,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51813_2",
       "en": "+40% Elemental Damage. When this Soul Jade is switched, permanently +25% Elemental Damage",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12777,
+      "rowIndex": 12778,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51814_2",
       "en": "+ (0.2 * number of Equipped Soul Jades)% DMG per Occult Scroll owned; Enhanced Occult Scrolls provide 3x the effect",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12778,
+      "rowIndex": 12779,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51837_1",
       "en": "<sprite name=img_ThirdskillDMG>Every 6s, Dragon Qian automatically casts 1 random <link=\"4\"><u>spell</u></link>. Per 125 [Lucky Point], cast interval -2% (up to 24%); per 100 [Lucky Point] over the cap, Dragon Qian's random spell effect +1%, attack spell range +2%; when [Lucky Point] is over 500, summons 1 extra Dragon Qian; when [Lucky Point] is over 1000, summons 1 more extra Dragon Qian. When casting the Soul Pendant, All Dragon Qian immediately cast 1 random spell",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12779,
+      "rowIndex": 12780,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51837_2",
       "en": "<sprite name=img_ThirdskillDMG>Every 6s, Dragon Qian automatically casts 1 random <link=\"4\"><u>spell</u></link>. Per 125 [Lucky Point], cast interval -4% (up to 48%); per 100 [Lucky Point] over the cap, Dragon Qian's random spell effect +1%, attack spell range +2%; when [Lucky Point] is over 500, summons 1 extra Dragon Qian; when [Lucky Point] is over 1000, summons 1 more extra Dragon Qian. When casting the Soul Pendant, All Dragon Qian immediately cast 2 random spell",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12780,
+      "rowIndex": 12781,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51837_3",
       "en": "<sprite name=img_ThirdskillDMG>Every 6s, Dragon Qian automatically casts 1 random <link=\"4\"><u>spell</u></link>. Per 125 [Lucky Point], cast interval -6% (up to 72%); per 100 [Lucky Point] over the cap, Dragon Qian's random spell effect +1%, attack spell range +2%; when [Lucky Point] is over 500, summons 1 extra Dragon Qian; when [Lucky Point] is over 1000, summons 1 more extra Dragon Qian. When casting the Soul Pendant, All Dragon Qian immediately cast 3 random spells",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12781,
+      "rowIndex": 12782,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51840_2|s8ability_intro_51840_1",
       "en": "For every 50 [Lucky Points], Dragon Qian gains 6 Max HP and its throwing interval is reduced by 1% (up to 30 stacks)",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12782,
+      "rowIndex": 12783,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51840_3",
       "en": "For every 50 [Lucky Points], Dragon Qian gains 10 Max HP and its throwing interval is reduced by 2% (up to 30 stacks)",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12783,
+      "rowIndex": 12784,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51841_2|s8ability_intro_51841_1",
       "en": "The range for the player and Dragon Qian to pick up Copper is increased by 30%. For every 50 Copper consumed, [Copper Bomb] Explosion Range +0.4% and the player's Final DMG +0.1% (up to 300 stacks)",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12785,
+      "rowIndex": 12786,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1058",
       "en": "Increases the initial chance of unlocking a new slot when inlaying Soul Jade. Unlocks Soul Seal",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12796,
+      "rowIndex": 12797,
       "section": "NormalText",
       "rawKey": "s8specialpassive_desc_52701",
       "en": "An Initial Soul Seal with no Special effect",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12797,
+      "rowIndex": 12798,
       "section": "NormalText",
       "rawKey": "s8specialpassive_desc_52702",
       "en": "No longer gain selection pack points when costing <sprite name=icon_energy_S6> Soul Sand. The first 6 Soul Jades sold by the Soul Pendant Merchant are guaranteed discounted padding Soul Jades. When a filler is switched, Soul Jade selection pack charge points +20. For every 3 padding Soul Jade switches, the bonus provided by padding Soul Jades increases by 10%",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12798,
+      "rowIndex": 12799,
       "section": "NormalText",
       "rawKey": "s8specialpassive_desc_52703",
       "en": "Soul Jade slot limit -1. Obtain 25 <sprite name=icon_energy_S6> Soul Sand. When obtaining Soul Pendant Affixes and the first Soul Jade selection pack in the Act Prep Room, their rarity is upgraded to Legendary",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12799,
+      "rowIndex": 12800,
       "section": "NormalText",
       "rawKey": "s8specialpassive_desc_52704",
       "en": "Soul Jades sold by the Soul Pendant Merchant have lower quality. Except in Act Ready rooms, you can cost <sprite name=icon_energy_S6> Soul Sand at the Soul Pendant Merchant to forge Soul Jades that haven't reached max quality, raising their quality by 1 Level. Normal Soul Jades cost 15 <sprite name=icon_energy_S6>, Rare Soul Jades cost 40 <sprite name=icon_energy_S6>",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12800,
+      "rowIndex": 12801,
       "section": "NormalText",
       "rawKey": "s8specialpassive_desc_52705",
       "en": "Except in stage Ready Rooms, the Soul Pendant Merchant sells 2 fewer Soul Jades. You can refresh the merchant's wares 1 time at the Soul Pendant Merchant, or 2 times at Soul Pendant Merchants in Boss stages. Refreshing the Store randomly makes 1 item free.",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12801,
+      "rowIndex": 12802,
       "section": "NormalText",
       "rawKey": "s8specialpassive_name_52701",
       "en": "Initial Soul Seal",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12802,
+      "rowIndex": 12803,
       "section": "NormalText",
       "rawKey": "s8specialpassive_name_52703",
       "en": "Overdraft Soul Seal",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12803,
+      "rowIndex": 12804,
       "section": "NormalText",
       "rawKey": "s8specialpassive_name_52704",
       "en": "Artisan Soul Seal",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12804,
+      "rowIndex": 12805,
       "section": "NormalText",
       "rawKey": "s8specialpassive_name_52705",
       "en": "Fortune Soul Seal",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12805,
+      "rowIndex": 12806,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51814_3",
       "en": "+ (0.3 * number of Equipped Soul Jades)% DMG per Occult Scroll owned; Enhanced Occult Scrolls provide 3x the effect",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12807,
+      "rowIndex": 12808,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51841_3",
       "en": "Pick up range for Copper increases by 60% for both the player and Dragon Qian. Per 50 Copper spent, [Copper Bomb] Explosion Range +0.8%, and player's Final DMG +0.2% (up to 300 stacks)",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12808,
+      "rowIndex": 12809,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51842_3",
       "en": "Per 30 max Energy, [Copper Bomb] explodes 1 extra time",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12809,
+      "rowIndex": 12810,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51842_1|s8ability_intro_51842_2",
       "en": "Per 45 max Energy, [Copper Bomb] explodes 1 extra time",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12810,
+      "rowIndex": 12811,
       "section": "NormalText",
       "rawKey": "s8specialpassive_unlock_52702",
       "en": "Unlocked after clearing a run using [Artisan Soul Seal]",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12811,
+      "rowIndex": 12812,
       "section": "NormalText",
       "rawKey": "s8specialpassive_unlock_52704",
       "en": "Unlocked after clearing a run using [Fortune Soul Seal] or [Overdraft Soul Seal]",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12845,
+      "rowIndex": 12846,
       "section": "NormalText",
       "rawKey": "seasonpacket_name_1005",
       "en": "Buddy Spray Pack",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12846,
+      "rowIndex": 12847,
       "section": "NormalText",
       "rawKey": "seasonpacket_name_1006",
       "en": "Encounter Spray Pack",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12882,
+      "rowIndex": 12883,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50244|devicecomp_desc_50244_1",
       "en": "After the Note fired by [Chord Strike] passes through the barrier, its Final DMG +50%. Restores 1 Energy when the Note deals DMG",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12883,
+      "rowIndex": 12884,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50245|devicecomp_desc_50245_1",
       "en": "Each time an enemy takes [Note Bubble] DMG 2 times, consume 2 energy to apply 1 stack of Gale to it",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12884,
+      "rowIndex": 12885,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50246|devicecomp_desc_50246_1",
       "en": "When [Chord] stacks are below 6, Hound gains 1 [Chord] stack per attack; when [Chord] stacks exceed 6, Hound attacks 1 extra time, and that attack Costs no energy",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12912,
+      "rowIndex": 12913,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1060",
       "en": "Season 9 Level 0 Talent",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12913,
+      "rowIndex": 12914,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1061",
       "en": "Can refresh Cloud Script options in the selection screen",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12914,
+      "rowIndex": 12915,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1062",
       "en": "Unlock the Spiritual Blessings [Sigil Dojo] and [Midas Sigil]",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12915,
+      "rowIndex": 12916,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1063",
       "en": "Except in Act 1, Cloud Scripts can be reset at Sigil Merchants who sell Cloud Scripts",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12916,
+      "rowIndex": 12917,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1064",
       "en": "Obtain 10 extra Soul Sand from the Sigil Merchant in Normal stages, and 30 extra Soul Sand from the Sigil Merchant in Boss stages",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12917,
+      "rowIndex": 12918,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1069",
       "en": "The Sigil Merchant sells 2 extra random Sigil Arts",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12919,
+      "rowIndex": 12920,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1007",
       "en": "Obtain 10 Weapons in total",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12920,
+      "rowIndex": 12921,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1013",
       "en": "Complete 25 Vaults in total",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12921,
+      "rowIndex": 12922,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1029",
       "en": "Defeat 1000 enemies in [Ancient Emberreach] in total",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12922,
+      "rowIndex": 12923,
       "section": "NormalText",
       "rawKey": "s9monstertalisman_desc_14619",
       "en": "Nearby Monsters gain [Glazed Barrier]. Monsters with [Glazed Barrier] gain +30% Movement Speed",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12923,
+      "rowIndex": 12924,
       "section": "NormalText",
       "rawKey": "s9monstertalisman_desc_14620",
       "en": "Generates a fog near the Mystic Stele that lasts for 8s. The Mystic Stele snipes at the player; after its attack hits, 1 Monster will spawn in the fog",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12924,
+      "rowIndex": 12925,
       "section": "NormalText",
       "rawKey": "s9monstertalisman_desc_14621",
       "en": "Curses the 3 Monsters with the lowest HP ratio, shrouding them in black mist; when defeated, they trigger [Thunder Strike] or [Meteor]",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12925,
+      "rowIndex": 12926,
       "section": "NormalText",
       "rawKey": "s9monstertalisman_desc_14622",
       "en": "Monsters hurl Elemental Orbs to attack",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12926,
+      "rowIndex": 12927,
       "section": "NormalText",
       "rawKey": "s9monstertalisman_desc_14623",
       "en": "Nearby Monsters trigger 1 chain lightning on the nearest Monster, restoring 10% of its Shield/Armor",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12927,
+      "rowIndex": 12928,
       "section": "NormalText",
       "rawKey": "s9monstertalisman_desc_14624",
       "en": "Freeze the Monster for 3s. While frozen, the Monster cannot attack or take damage, and continuously restores 30% of its lost HP",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12928,
+      "rowIndex": 12929,
       "section": "NormalText",
       "rawKey": "s9monsterseal_name_52801",
       "en": "Evil Enhancement",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12929,
+      "rowIndex": 12930,
       "section": "NormalText",
       "rawKey": "s9monsterseal_name_52802",
       "en": "Bizarre Armor",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12930,
+      "rowIndex": 12931,
       "section": "NormalText",
       "rawKey": "s9monsterseal_name_52803",
       "en": "Undead Legion",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12931,
+      "rowIndex": 12932,
       "section": "NormalText",
       "rawKey": "s9monsterseal_name_52804",
       "en": "Comeback",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12932,
+      "rowIndex": 12933,
       "section": "NormalText",
       "rawKey": "s9monsterseal_name_52805",
       "en": "Cowardly Bully",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12933,
+      "rowIndex": 12934,
       "section": "NormalText",
       "rawKey": "s9monsterseal_name_52806",
       "en": "Giant Hex",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12934,
+      "rowIndex": 12935,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52201|s9talisman_name_52256|state_name_40070",
       "en": "Rage Sigil",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12935,
+      "rowIndex": 12936,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52202",
       "en": "Lightning Sigil",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12936,
+      "rowIndex": 12937,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52203|s9talisman_name_52263|state_name_39995",
       "en": "Weapon Sigil",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12937,
+      "rowIndex": 12938,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52204|state_name_39917|state_name_40111|s9talisman_name_52272",
       "en": "Skill Sigil",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12938,
+      "rowIndex": 12939,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52205|state_name_39918",
       "en": "Damage Sigil",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12939,
+      "rowIndex": 12940,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52206|s9talisman_name_52265|state_name_39919",
       "en": "Lucky Sigil",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12940,
+      "rowIndex": 12941,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52207",
       "en": "Impact Sigil",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12941,
+      "rowIndex": 12942,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52211",
       "en": "Glaze Sigil",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12942,
+      "rowIndex": 12943,
       "section": "NormalText",
       "rawKey": "s9seal_name_52441|s9talismansealpreset_desc_1002",
       "en": "Freeze Refund",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12943,
+      "rowIndex": 12944,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52216",
       "en": "Meteor Sigil",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12944,
+      "rowIndex": 12945,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52217",
       "en": "Copy Sigil",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12945,
+      "rowIndex": 12946,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52219",
       "en": "Bullet Rain Sigil",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12946,
+      "rowIndex": 12947,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52220",
       "en": "Spirit Sigil",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12947,
+      "rowIndex": 12948,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52223|s9seal_name_52497",
       "en": "Yin-Yang Refund",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12948,
+      "rowIndex": 12949,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52232|state_name_40035|s9talisman_name_52239",
       "en": "Critical Sigil",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12949,
+      "rowIndex": 12950,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52234",
       "en": "Thaw Sigil",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12950,
+      "rowIndex": 12951,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52235",
       "en": "Freeze Copy",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12951,
+      "rowIndex": 12952,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52240|state_name_40039",
       "en": "Spell Combo",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12952,
+      "rowIndex": 12953,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52242|state_name_40031|state_name_40126|s9talisman_name_52270",
       "en": "Ammo Sigil",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12953,
+      "rowIndex": 12954,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52245",
       "en": "Sigil Combo",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12954,
+      "rowIndex": 12955,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52246|state_name_40027",
       "en": "Copper Sigil",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12955,
+      "rowIndex": 12956,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52249",
       "en": "Void Sigil",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12956,
+      "rowIndex": 12957,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52250|state_name_40055",
       "en": "Occult Scroll Sigil",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12957,
+      "rowIndex": 12958,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52251|state_name_40056",
       "en": "Life Sigil",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12958,
+      "rowIndex": 12959,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52252",
       "en": "Yin-Yang Combo",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12959,
+      "rowIndex": 12960,
       "section": "NormalText",
       "rawKey": "s9seal_name_52501",
       "en": "Yin-Yang Haste",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12960,
+      "rowIndex": 12961,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52254",
       "en": "Rage Refund",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12961,
+      "rowIndex": 12962,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52258|state_name_40084|state_name_40139",
       "en": "Spell Extension",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12962,
+      "rowIndex": 12963,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52259|state_name_40091|state_name_40112|s9talisman_name_52275",
       "en": "Spell Refresh",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12963,
+      "rowIndex": 12964,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52260",
       "en": "Left Refund",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12964,
+      "rowIndex": 12965,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52261|state_name_40089",
       "en": "Spirit Focus",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12965,
+      "rowIndex": 12966,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52262|state_name_40095",
       "en": "Spirit Refund",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12966,
+      "rowIndex": 12967,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52266|state_name_40030|state_name_40077|s9talisman_name_52238",
       "en": "Fire Rate Sigil",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12967,
+      "rowIndex": 12968,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52202_1",
       "en": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (320+96*Ascension Level) Lightning DMG",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12968,
+      "rowIndex": 12969,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52202_2",
       "en": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (480+144*Ascension Level) Lightning DMG",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12969,
+      "rowIndex": 12970,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52202_3",
       "en": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12970,
+      "rowIndex": 12971,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52203_1",
       "en": "+20% Weapon DMG, +0.2x CritX, +12% Lucky Shot Chance for 12s",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12971,
+      "rowIndex": 12972,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52203_2",
       "en": "+30% Weapon DMG, +0.3x CritX, +18% Lucky Shot Chance for 12s",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12972,
+      "rowIndex": 12973,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52203_3",
       "en": "+50% Weapon DMG, +0.5x CritX, +30% Lucky Shot Chance for 12s",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12973,
+      "rowIndex": 12974,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52204_1",
       "en": "+32% Skill DMG for 12s",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12974,
+      "rowIndex": 12975,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52204_2",
       "en": "+48% Skill DMG for 12s",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12975,
+      "rowIndex": 12976,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52204_3",
       "en": "+80% Skill DMG for 12s",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12976,
+      "rowIndex": 12977,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52207_1",
       "en": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (960+288*Ascension Level) normal DMG",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12977,
+      "rowIndex": 12978,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52207_2",
       "en": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (1440+432*Ascension Level) normal DMG",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12978,
+      "rowIndex": 12979,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52207_3",
       "en": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (2400+720*Ascension Level) normal DMG",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12979,
+      "rowIndex": 12980,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52210_1",
       "en": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (360+108*Ascension Level) Corrosion DMG.",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12980,
+      "rowIndex": 12981,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52210_2",
       "en": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (540+162*Ascension Level) Corrosion DMG.",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12981,
+      "rowIndex": 12982,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52210_3",
       "en": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG.",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12982,
+      "rowIndex": 12983,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52211_1",
       "en": "Obtain 1 stack of [Crystal Shield] (capacity up to 1 stack)",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12983,
+      "rowIndex": 12984,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52211_2",
       "en": "Obtain 1 stack of [Crystal Shield] (capacity up to 2 stacks)",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12984,
+      "rowIndex": 12985,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52211_3",
       "en": "Obtain 1 stack of [Crystal Shield] (capacity up to 3 stacks)",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12985,
+      "rowIndex": 12986,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52214_1",
       "en": "Self obtains 9s of [<link=\"10\"><u>Freeze</u></link>], and all Sigil Arts on the left [<link=\"7\"><u>Refund</u></link>] 6% of their CD",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12986,
+      "rowIndex": 12987,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52214_2",
       "en": "Self obtains 9s of [<link=\"10\"><u>Freeze</u></link>], and all Sigil Arts on the left [<link=\"7\"><u>Refund</u></link>] 9% of their CD",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12987,
+      "rowIndex": 12988,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52214_3",
       "en": "Self gains [<link=\"10\"><u>Freeze</u></link>] for 9s, and all Sigil Arts on the left [<link=\"7\"><u>Refund</u></link>] 15% of their CD",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12988,
+      "rowIndex": 12989,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52216_1",
       "en": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (720+216*Ascension Level) Fire DMG to enemies within 4m",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12989,
+      "rowIndex": 12990,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52216_2",
       "en": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1080+324*Ascension Level) Fire DMG to enemies within 4m",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12990,
+      "rowIndex": 12991,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52216_3",
       "en": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1800+540*Ascension Level) Fire DMG to enemies within 4m",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12991,
+      "rowIndex": 12992,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52217_4",
       "en": "Randomly activates 2 equipped non-[Special] Sigil Arts",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12992,
+      "rowIndex": 12993,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52219_1",
       "en": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 80% primary Weapon DMG",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12993,
+      "rowIndex": 12994,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52219_2",
       "en": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 120% primary Weapon DMG",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12994,
+      "rowIndex": 12995,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52219_3",
       "en": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 200% primary Weapon DMG",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12995,
+      "rowIndex": 12996,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52220_1",
       "en": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 32% Final DMG",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12996,
+      "rowIndex": 12997,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52220_2",
       "en": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 48% Final DMG",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12997,
+      "rowIndex": 12998,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52220_3",
       "en": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12998,
+      "rowIndex": 12999,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52221_1",
       "en": "Yin: -16% Primary Skill CD, 40% chance to switch to [Yang] after triggering\\nYang: Obtain 1 temporary use of the Primary Skill (up to 1)",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12999,
+      "rowIndex": 13000,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52221_2",
       "en": "Yin: -24% Primary Skill CD, 60% chance to switch to [Yang] after triggering\\nYang: Obtain 1 temporary use of the Primary Skill (up to 2)",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13000,
+      "rowIndex": 13001,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52221_3",
       "en": "Yin: -40% Primary Skill CD, 100% chance to switch to [Yang] after triggering\\nYang: Obtain 2 temporary uses of the Primary Skill (up to 2)",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13001,
+      "rowIndex": 13002,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52222_1",
       "en": "+8% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13002,
+      "rowIndex": 13003,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52222_2",
       "en": "+12% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13003,
+      "rowIndex": 13004,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52222_3",
       "en": "+20% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13004,
+      "rowIndex": 13005,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52226_1",
       "en": "Recover Hero Skill resources based on current [Yin-Yang] state (applicable Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: recover 8%, with a 40% chance to switch to [Yang] after triggering\\nYang: recover 100%",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13005,
+      "rowIndex": 13006,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52226_2",
       "en": "Restores Hero Skill resources based on the current [<link=\"9\"><u>Yin-Yang</u></link>] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: Restores 12%, with a 60% chance to switch to [Yang] after triggering\\nYang: Restores 100%",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13006,
+      "rowIndex": 13007,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52226_3",
       "en": "Restores Hero Skill resources based on the current [<link=\"9\"><u>Yin-Yang</u></link>] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: Restores 20%, with a 100% chance to switch to [Yang] after triggering\\nYang: Restores 100%",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13007,
+      "rowIndex": 13008,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52228_1",
       "en": "+20% Fire DMG for 12s",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13008,
+      "rowIndex": 13009,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52228_2",
       "en": "+30% Fire DMG for 12s",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13009,
+      "rowIndex": 13010,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52228_3",
       "en": "+50% Fire DMG for 12s",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13010,
+      "rowIndex": 13011,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52229_1",
       "en": "+20% Lightning DMG for 12s",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13011,
+      "rowIndex": 13012,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52229_2",
       "en": "+30% Lightning DMG for 12s",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13012,
+      "rowIndex": 13013,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52229_3",
       "en": "+50% Lightning DMG for 12s",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13013,
+      "rowIndex": 13014,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52230_1",
       "en": "+20% Corrosion DMG for 12s",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13014,
+      "rowIndex": 13015,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52230_2",
       "en": "+30% Corrosion DMG for 12s",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13015,
+      "rowIndex": 13016,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52230_3",
       "en": "+50% Corrosion DMG for 12s",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13016,
+      "rowIndex": 13017,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52231_1",
       "en": "+8% Secondary Skill DMG for 12s. Gain [<link=\"10\"><u>Freeze</u></link>] for 12s",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13017,
+      "rowIndex": 13018,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52231_2",
       "en": "+12% Secondary Skill DMG for 12s. Gains 12s of [<link=\"10\"><u>Freeze</u></link>]",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13018,
+      "rowIndex": 13019,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52231_3",
       "en": "+20% Secondary Skill DMG for 12s. Gain 12s of [<link=\"10\"><u>Freeze</u></link>]",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13019,
+      "rowIndex": 13020,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52234_1",
       "en": "All Sigil Arts under [<link=\"10\"><u>Freeze</u></link>] have their Freeze duration -4s. Each time a Sigil Art enters [<link=\"10\"><u>Freeze</u></link>], this Sigil Art gets a [<link=\"7\"><u>Refund</u></link>] of 1s CD",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13020,
+      "rowIndex": 13021,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52234_2",
       "en": "Reduces the Freeze duration by 6s for all Sigil Arts in [<link=\"10\"><u>Freeze</u></link>]. Each time a Sigil Art enters [<link=\"10\"><u>Freeze</u></link>], this Sigil Art [<link=\"7\"><u>Refunds</u></link>] 1s of its CD",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13021,
+      "rowIndex": 13022,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52234_3",
       "en": "All Sigil Arts under [<link=\"10\"><u>Freeze</u></link>] have their Freeze time reduced by 10s. Each time a Sigil Art enters [<link=\"10\"><u>Freeze</u></link>], this Sigil Art gets a 1s CD [<link=\"7\"><u>Refund</u></link>]",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13022,
+      "rowIndex": 13023,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52235_3",
       "en": "Triggers the Sigil Art on the left 1 time, and self gains [<link=\"10\"><u>Freeze</u></link>] for 10s",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13023,
+      "rowIndex": 13024,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52235_4",
       "en": "Triggers the Sigil Art on the left 2 times, and self gains [<link=\"10\"><u>Freeze</u></link>] for 10s",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13024,
+      "rowIndex": 13025,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52237_1",
       "en": "+1 temporary Weapon Level for 12s",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13025,
+      "rowIndex": 13026,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52237_2",
       "en": "+2 temporary Weapon Level for 12s",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13026,
+      "rowIndex": 13027,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52237_3",
       "en": "+3 temporary Weapon Level for 12s",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13027,
+      "rowIndex": 13028,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52238_1",
       "en": "+6% RoF for 12s",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13028,
+      "rowIndex": 13029,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52238_2",
       "en": "+9% RoF for 12s",

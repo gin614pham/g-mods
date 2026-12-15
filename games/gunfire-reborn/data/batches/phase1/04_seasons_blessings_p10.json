@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 11267,
+      "rowIndex": 11268,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1028",
       "en": "In a single In-game session, launch 500 Lightning Blades",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11268,
+      "rowIndex": 11269,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1031",
       "en": "Use secondary skills 1000 times",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11269,
+      "rowIndex": 11270,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1032",
       "en": "Cumulatively overflow 20 Rune Stone activation points",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11270,
+      "rowIndex": 11271,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1033",
       "en": "Cumulatively summon 100 Meteors",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11271,
+      "rowIndex": 11272,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1034|seasontask_desc_4008_1034|seasontask_desc_4009_1034",
       "en": "Defeat 2 Bosses at full Total HP in a single run",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11272,
+      "rowIndex": 11273,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1035",
       "en": "In a single In-game session, simultaneously fully activate 3 Rune Stones with different required activation energy points",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11273,
+      "rowIndex": 11274,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1036",
       "en": "Cumulatively Obtain 15 different shapes of Runic Energy",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11274,
+      "rowIndex": 11275,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1037",
       "en": "Cumulatively Obtain 20 different Rune Stones",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11275,
+      "rowIndex": 11276,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1039",
       "en": "In a single In-game session, activate 50 effective energy points",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11276,
+      "rowIndex": 11277,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1042",
       "en": "In a single In-game session, simultaneously fully activate 6 Rune Stones",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11277,
+      "rowIndex": 11278,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4007_1045",
       "en": "Cumulatively activate 200 points of effective energy",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11278,
+      "rowIndex": 11279,
       "section": "NormalText",
       "rawKey": "s7module_name_2117",
       "en": "Secondary Skill - Fair Trade",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11279,
+      "rowIndex": 11280,
       "section": "NormalText",
       "rawKey": "s7module_intro_2038_1",
       "en": "+Final DMG per 1% Movement Speed bonus",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11280,
+      "rowIndex": 11281,
       "section": "NormalText",
       "rawKey": "s7module_intro_2063_1",
       "en": "When inflicting an Elemental Effect, restores a certain amount of reserve ammo of the same type as the Primary Weapon's ammo.",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11281,
+      "rowIndex": 11282,
       "section": "NormalText",
       "rawKey": "s7module_intro_2087_1",
       "en": "Gain 1 stack periodically. When shooting, consumes all stacks. For each stack consumed, +30% Weapon DMG for this shot",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11282,
+      "rowIndex": 11283,
       "section": "NormalText",
       "rawKey": "s7module_intro_2091_1",
       "en": "+Weapon DMG for 3s per Ammo restored to the Magazine",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11283,
+      "rowIndex": 11284,
       "section": "NormalText",
       "rawKey": "s7module_intro_2093_1",
       "en": "+30% Skill DMG. Active rune stone points increase primary skill damage.",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11284,
+      "rowIndex": 11285,
       "section": "NormalText",
       "rawKey": "s7module_intro_2095_1",
       "en": "Obtain 15 stacks. For each stack, Primary Skill final DMG is increased. Lose 1 stack after each use of Primary Skill. Stacks are Reset to 15 when switching stages",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11285,
+      "rowIndex": 11286,
       "section": "NormalText",
       "rawKey": "s7module_intro_2096_1",
       "en": "-Primary Skill CD per 5 hits dealt by Primary Skill",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11286,
+      "rowIndex": 11287,
       "section": "NormalText",
       "rawKey": "s7module_intro_2097_1",
       "en": "Primary Skill has a chance to deal extra DMG 1 time when dealing DMG",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11287,
+      "rowIndex": 11288,
       "section": "NormalText",
       "rawKey": "s7module_intro_2098_1",
       "en": "Primary skill damage increases for 2s when it hits enemies within 7m",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11288,
+      "rowIndex": 11289,
       "section": "NormalText",
       "rawKey": "s7module_intro_2105_1",
       "en": "+30% Skill DMG. For every 1 effective point activated across all [Rune Stones], Secondary Skill DMG increases.",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11289,
+      "rowIndex": 11290,
       "section": "NormalText",
       "rawKey": "s7module_intro_2106_1",
       "en": "+Skill DMG for 6s per Secondary Skill DMG dealt",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11290,
+      "rowIndex": 11291,
       "section": "NormalText",
       "rawKey": "s7module_intro_2107_1",
       "en": "Each consumption of a secondary skill charge increases skill damage (up to 10 stacks), lasting for 3 seconds.",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11291,
+      "rowIndex": 11292,
       "section": "NormalText",
       "rawKey": "s7module_intro_2108_1",
       "en": "When Secondary Skill uses reach 50%, consumes 1 use and gains 1 stack at regular intervals. After accumulating a certain number of stacks, consumes all stacks. If an enemy is in front, triggers 1 Secondary Skill effect on the nearest enemy",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11292,
+      "rowIndex": 11293,
       "section": "NormalText",
       "rawKey": "s7module_intro_2109_1",
       "en": "Gain a certain number of stacks each time a Secondary Skill hits an enemy. After accumulating 50 stacks, Cost all stacks and trigger a Secondary Skill against the nearest enemy, dealing 70% final DMG (CD 1s).",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11293,
+      "rowIndex": 11294,
       "section": "NormalText",
       "rawKey": "s7module_intro_2110_1",
       "en": "Restores 1 Secondary Skill use every certain time",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11294,
+      "rowIndex": 11295,
       "section": "NormalText",
       "rawKey": "s7module_intro_2111_1",
       "en": "When using a Secondary Skill, chance to cast Multiple times, dealing 50% Final DMG per cast, and Cost an equal number of additional Secondary Skill uses",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11295,
+      "rowIndex": 11296,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51558_1",
       "en": "10% chance to cast 3 extra times",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11296,
+      "rowIndex": 11297,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51558_2",
       "en": "20% chance to cast 3 extra times",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11297,
+      "rowIndex": 11298,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51558_3",
       "en": "20% chance to cast 5 extra times",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11298,
+      "rowIndex": 11299,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51558_4",
       "en": "30% chance to cast 5 extra times",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11299,
+      "rowIndex": 11300,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51578_2",
       "en": "+0.1% Final DMG",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11300,
+      "rowIndex": 11301,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51578_3",
       "en": "+0.2% Final DMG",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11301,
+      "rowIndex": 11302,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51578_4",
       "en": "+0.3% Final DMG",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11302,
+      "rowIndex": 11303,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51592_3",
       "en": "+180% [Lightning Blade] base DMG, +2s imprison duration",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11303,
+      "rowIndex": 11304,
       "section": "NormalText",
       "rawKey": "suit_item_15076_2",
       "en": "Charged Magazine (Ⅲ)",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11305,
+      "rowIndex": 11306,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1043",
       "en": "+1 Refresh Chance for Rune Stone and Runic Energy self-selection packs at Rune Stone Merchants. Non-Boss stages will sell Runic Energy with higher points.",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11310,
+      "rowIndex": 11311,
       "section": "NormalText",
       "rawKey": "s7module_intro_2090_1",
       "en": "-Reload Time. +Weapon DMG for 3s after reloading",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11321,
+      "rowIndex": 11322,
       "section": "NormalText",
       "rawKey": "s7module_name_2074|state_name_39678",
       "en": "Move Speed - Heavy Charge",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11323,
+      "rowIndex": 11324,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51618_4",
       "en": "-2% DMG Resistance. Max HP +120%, plus an additional 1.5% for every -1% DMG Resistance",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11324,
+      "rowIndex": 11325,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51618_5",
       "en": "-3% DMG Resistance. Max HP +150%, plus an additional 2% for every -1% DMG Resistance",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11332,
+      "rowIndex": 11333,
       "section": "NormalText",
       "rawKey": "s7module_intro_2076_1",
       "en": "For every 1% DMG Resistance obtained, reduces a certain amount of DMG Resistance. Max HP increased.",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11333,
+      "rowIndex": 11334,
       "section": "NormalText",
       "rawKey": "s7module_intro_2088_1",
       "en": "For each Weapon Skill resource point consumed, Weapon DMG increases, lasts 10s (max 16 stacks)",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11334,
+      "rowIndex": 11335,
       "section": "NormalText",
       "rawKey": "s7module_intro_2094_1",
       "en": "For every certain distance moved, the next Primary Skill DMG increases.",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11335,
+      "rowIndex": 11336,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51573_1",
       "en": "Explosion Elemental Effect DMG +10%, Manipulation Elemental Effect causes target to take 10% increased DMG, Miasma Elemental Effect trigger frequency +10%",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11336,
+      "rowIndex": 11337,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51573_2",
       "en": "Explosion Elemental Effect DMG +20%, Manipulation Elemental Effect causes target to take 20% increased DMG, Miasma Elemental Effect trigger frequency +20%",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11337,
+      "rowIndex": 11338,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51573_3",
       "en": "Explosion Elemental Effect DMG +30%, Manipulation Elemental Effect causes target to take 30% increased DMG, Miasma Elemental Effect trigger frequency +30%. For every 3 active points on all [Rune Stone], all bonuses increase by 1% (max 10%)",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11338,
+      "rowIndex": 11339,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51661_1",
       "en": "+5% Movement Speed for 5s after Dash (up to 3 stacks)",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11339,
+      "rowIndex": 11340,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51661_2",
       "en": "+7% Movement Speed for 5s after Dash (up to 3 stacks)",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11340,
+      "rowIndex": 11341,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51661_3",
       "en": "+10% Movement Speed for 5s after Dash (up to 3 stacks). Dash CD -20%",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11341,
+      "rowIndex": 11342,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51662_5",
       "en": "+60% Movement Speed. Shield/Armor max +5. Removes Movement Speed bonus cap for 3s when Shield/Armor is below 50%",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11342,
+      "rowIndex": 11343,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1048",
       "en": "Rune Stone Merchant in act Boss stages sells Runic Energy with higher point values",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11348,
+      "rowIndex": 11349,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51555_1",
       "en": "Obtain 1 stack per 3s. Next shot Costs all stacks, +34% Critical chance per stack consumed (up to 3 stacks)",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11349,
+      "rowIndex": 11350,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51555_3",
       "en": "Obtain 1 stack per 1s. Next shot Costs all stacks, +34% Critical chance per stack consumed (up to 3 stacks)",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11350,
+      "rowIndex": 11351,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51645_2",
       "en": "When Cost Hero Skill resources, per 1 point Cost, +2% Skill DMG for 5s, up to 60 stacks (Compatible Heroes: Li, Momo, Cang Jue)",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11356,
+      "rowIndex": 11357,
       "section": "NormalText",
       "rawKey": "seasonpacket_name_1001",
       "en": "Prank Spray Pack",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11357,
+      "rowIndex": 11358,
       "section": "NormalText",
       "rawKey": "seasonpacket_name_1002",
       "en": "New Year Spray Pack",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11365,
+      "rowIndex": 11366,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51616_3",
       "en": "+4% Movement Speed, up to 40%. Efficiency increased by 40%",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11372,
+      "rowIndex": 11373,
       "section": "NormalText",
       "rawKey": "s7module_name_2118",
       "en": "Survival - Body Guard",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11373,
+      "rowIndex": 11374,
       "section": "NormalText",
       "rawKey": "s7module_name_2119",
       "en": "Primary Skill - Hardened Shell",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11374,
+      "rowIndex": 11375,
       "section": "NormalText",
       "rawKey": "s7module_name_2120",
       "en": "General - Double Mimicry",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11375,
+      "rowIndex": 11376,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51663_1",
       "en": "Max 3 stacks",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11376,
+      "rowIndex": 11377,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51663_2",
       "en": "Max 4 stacks",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11377,
+      "rowIndex": 11378,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51663_3",
       "en": "Max 5 stacks",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11378,
+      "rowIndex": 11379,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51663_4",
       "en": "Max 6 stacks",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11379,
+      "rowIndex": 11380,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51664_1",
       "en": "Obtain 10% DMG Resistance, 30% chance to obtain 1 temporary Primary Skill use (CD: 6s)",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11380,
+      "rowIndex": 11381,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51664_2",
       "en": "Obtain 20% DMG Resistance, 40% chance to obtain 1 temporary Primary Skill use (CD: 5s)",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11381,
+      "rowIndex": 11382,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51664_3",
       "en": "Obtain 30% DMG Resistance, 50% chance to obtain 1 temporary Primary Skill use (CD: 4s)",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11382,
+      "rowIndex": 11383,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51664_4",
       "en": "Obtain 40% DMG Resistance, 60% chance to obtain 1 temporary Primary Skill use (CD: 3s)",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11393,
+      "rowIndex": 11394,
       "section": "NormalText",
       "rawKey": "newseason_name_1008|frame_name_1026|hallgoods_name_1092",
       "en": "Myriad Souls",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11394,
+      "rowIndex": 11395,
       "section": "NormalText",
       "rawKey": "newseason_desc_1008",
       "en": "During the adventure, various Soul Pendants and Soul Jades can be obtained. Combine them strategically to create different buffs. Meanwhile, players must challenge enemies strengthened by demon souls.",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11396,
+      "rowIndex": 11397,
       "section": "NormalText",
       "rawKey": "s7module_name_2124",
       "en": "Weapon - Lucky Seven Stars",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11397,
+      "rowIndex": 11398,
       "section": "NormalText",
       "rawKey": "s7module_name_2125|state_name_39760",
       "en": "Survival - Piercing Aura",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11398,
+      "rowIndex": 11399,
       "section": "NormalText",
       "rawKey": "s7module_name_2126|state_name_39750",
       "en": "Primary Skill - Demon's Pact",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11399,
+      "rowIndex": 11400,
       "section": "NormalText",
       "rawKey": "s7module_name_2127|state_name_39755",
       "en": "Survival - Hibernation Therapy",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11400,
+      "rowIndex": 11401,
       "section": "NormalText",
       "rawKey": "s7module_name_2128|state_name_39757",
       "en": "Primary Skill - Blade Dancer",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11401,
+      "rowIndex": 11402,
       "section": "NormalText",
       "rawKey": "s7module_name_2129",
       "en": "Meteor - Blazing Charge",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11402,
+      "rowIndex": 11403,
       "section": "NormalText",
       "rawKey": "s7module_name_2130",
       "en": "Lightning Blade - Explosive Lightning Blade",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11403,
+      "rowIndex": 11404,
       "section": "NormalText",
       "rawKey": "s7module_name_2131|state_name_39764",
       "en": "Secondary Skill - Bide Time",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11404,
+      "rowIndex": 11405,
       "section": "NormalText",
       "rawKey": "s7module_name_2132",
       "en": "Secondary Skill - Extra Supply",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11405,
+      "rowIndex": 11406,
       "section": "NormalText",
       "rawKey": "s7module_name_2133|state_name_39761",
       "en": "Secondary Skill - Overload",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11406,
+      "rowIndex": 11407,
       "section": "NormalText",
       "rawKey": "s7module_name_2134|state_name_39758",
       "en": "Secondary Skill - Light Equipment",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11407,
+      "rowIndex": 11408,
       "section": "NormalText",
       "rawKey": "s7module_intro_2118_1",
       "en": "Obtain 1 stack per 3s without taking DMG. Each stack blocks up to 100 DMG. Stacks are automatically consumed when taking DMG",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11408,
+      "rowIndex": 11409,
       "section": "NormalText",
       "rawKey": "s7module_intro_2119_1",
       "en": "Obtain DMG Resistance for 4s after taking damage, and have a certain chance to obtain 1 temporary Primary Skill use",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11409,
+      "rowIndex": 11410,
       "section": "NormalText",
       "rawKey": "s7module_intro_2121_1",
       "en": "After performing a Reload, Main Weapon Magazine is Switched to Special Ammo Magazine (except for charge weapons, Melee Weapons, Ejectors, and Staffs). Firing shoots all bullets in the Special Ammo Magazine. Special Ammo Magazine has 3 bullets base, +1 bullet per 4 activated points from all [Rune Stones].",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11410,
+      "rowIndex": 11411,
       "section": "NormalText",
       "rawKey": "s7module_intro_2124_1",
       "en": "When a shot scores a Lucky Shot, applies a certain number of mark stacks to the hit enemy. When an enemy has 7 stacks, consumes all marks to deal a percentage of primary weapon DMG to it, and applies marks to the nearest enemy. After reaching 7 stacks, that enemy cannot gain new marks for 0.3s",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11411,
+      "rowIndex": 11412,
       "section": "NormalText",
       "rawKey": "s7module_intro_2125_1",
       "en": "Skill DMG deals an extra instance of True DMG to Normal enemies/Elites/Boss (5s CD per target). The DMG increases based on Total Max HP.",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11412,
+      "rowIndex": 11413,
       "section": "NormalText",
       "rawKey": "s7module_intro_2126_1",
       "en": "When using Primary Skill, Sacrifice 25% of Total HP, and gain Weapon and Skill DMG Bonus based on amount Sacrificed.",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11413,
+      "rowIndex": 11414,
       "section": "NormalText",
       "rawKey": "s7module_intro_2129_1",
       "en": "Dashing generates [Small Meteor], which deals only 3% of the normal [Meteor]'s Final DMG.",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11414,
+      "rowIndex": 11415,
       "section": "NormalText",
       "rawKey": "s7module_intro_2130_1",
       "en": "When [Lightning Blade] hits, deals extra True DMG to all enemies within 3m.",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11415,
+      "rowIndex": 11416,
       "section": "NormalText",
       "rawKey": "s7module_intro_2132_1",
       "en": "Increases the drop chance of base Rewards when enemies are defeated",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11416,
+      "rowIndex": 11417,
       "section": "NormalText",
       "rawKey": "s7module_intro_2133_1",
       "en": "Gain 1 stack for every 2 Secondary Skill uses consumed or Secondary Skill supply picked up, up to 24 stacks. After having 12 stacks, active use of Secondary Skill consumes 12 stacks and enters Overload: Automatically deal Secondary Skill effects to the nearest enemy ahead periodically, unable to use Secondary Skill during this time",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11417,
+      "rowIndex": 11418,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51666_1",
       "en": "Special Ammo Magazine can hold up to 4 bullets",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11418,
+      "rowIndex": 11419,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51666_2",
       "en": "Special Ammo Magazine can hold up to 5 bullets",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11419,
+      "rowIndex": 11420,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51666_3",
       "en": "Special Ammo Magazine can hold up to 6 bullets, +10% Accuracy and Stability per fully activated [Rune Stones]",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11420,
+      "rowIndex": 11421,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51666_4",
       "en": "Special Ammo Magazine can hold up to 7 bullets, +15% Accuracy and Stability per fully activated [Rune Stones]",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11421,
+      "rowIndex": 11422,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51666_5",
       "en": "Special Ammo Magazine can hold up to 8 bullets, +20% Accuracy and Stability per fully activated [Rune Stones]",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11422,
+      "rowIndex": 11423,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51668_1",
       "en": "+10% Final DMG",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11423,
+      "rowIndex": 11424,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51668_3",
       "en": "Final DMG +30%, +20% on the first hit",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11424,
+      "rowIndex": 11425,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51668_4",
       "en": "Final DMG +40%, +40% on the first hit",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11425,
+      "rowIndex": 11426,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51669_1",
       "en": "Applies 1 mark stack. Deals 60% primary weapon DMG, and applies 2 mark stack to the nearest enemy within 4m",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11426,
+      "rowIndex": 11427,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51669_2",
       "en": "Applies 2 mark stacks. Deals 60% primary weapon DMG, and applies 2 mark stack to the nearest 2 enemies within 5m",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11427,
+      "rowIndex": 11428,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51669_3",
       "en": "Applies 2 mark stacks, applies 1 extra stack when Lucky Shot deals 3x or more DMG. Deals 60% primary weapon DMG, and applies 3 mark stacks to the nearest 3 enemies within 6m",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11428,
+      "rowIndex": 11429,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51669_4",
       "en": "Applies 2 mark stacks, applies 2 extra stack when Lucky Shot deals 3x or more DMG. Deals 60% primary weapon DMG, and applies 4 mark stacks to all enemies within 7m",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11429,
+      "rowIndex": 11430,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51670_1",
       "en": "Deals extra True DMG equal to 2/0.6/0.15% of Total HP. For every 40 points of Total Max HP, this DMG increases by 10% (up to 120%).",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11430,
+      "rowIndex": 11431,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51670_2",
       "en": "Deals extra True DMG equal to 4/1.5/0.3% of Total HP. For every 40 points of Total Max HP, this DMG increases by 10% (up to 120%).",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11431,
+      "rowIndex": 11432,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51670_3",
       "en": "Deals extra True DMG equal to 6/1.8/0.45% of Total HP. For every 30 points of Total Max HP, this DMG increases by 10% (up to 160%).",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11432,
+      "rowIndex": 11433,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51670_4",
       "en": "Deals extra True DMG equal to 8/2.4/0.6% of Total HP. For every 30 points of Total Max HP, this DMG increases by 10% (up to 200%).",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11433,
+      "rowIndex": 11434,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51671_1",
       "en": "Gain DMG Bonus equal to (amount Cost * 0.16)%, lasts 10s (max 50%).",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11434,
+      "rowIndex": 11435,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51671_2",
       "en": "Gain DMG Bonus equal to (amount Cost * 0.2)%, lasts 10s (max 100%).",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11435,
+      "rowIndex": 11436,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51671_3",
       "en": "Gain DMG Bonus equal to (amount Cost * 0.24)%, lasts 15s (max 150%).",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11436,
+      "rowIndex": 11437,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51671_4",
       "en": "Gain DMG Bonus equal to (amount Cost * 0.32)%, lasts 15s (max 250%).",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11437,
+      "rowIndex": 11438,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51672_1",
       "en": "Restores 6% Total Max HP per second. Using Primary Skill, Secondary Skill, or shooting reduces this healing effect by 20% each, lasting 5s",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11438,
+      "rowIndex": 11439,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51672_2",
       "en": "Restores 7% Total Max HP per second. Using Primary Skill, Secondary Skill, or shooting reduces this healing effect by 15% each, lasting 5s",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11439,
+      "rowIndex": 11440,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51672_3",
       "en": "Restores 8% Total Max HP per second, plus 0.2% extra per 6 active points on all [Rune Stones] (max 1%). Using Primary Skill, Secondary Skill, or shooting reduces this healing effect by 10% each, lasting 3s",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11440,
+      "rowIndex": 11441,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51673_1",
       "en": "-8% CD",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11441,
+      "rowIndex": 11442,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51673_2",
       "en": "-16% CD",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11442,
+      "rowIndex": 11443,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51673_3",
       "en": "-24% CD. +60% All DMG when Total HP is below 60%",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11443,
+      "rowIndex": 11444,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51673_4",
       "en": "-32% CD. +120% All DMG when Total HP is below 60%",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11444,
+      "rowIndex": 11445,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51674_1",
       "en": "Generates 1 [Small Meteor]",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11445,
+      "rowIndex": 11446,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51674_2",
       "en": "Generates 2 [Small Meteors]",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11446,
+      "rowIndex": 11447,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51674_3",
       "en": "Generates 3 [Small Meteors]. If the interval since the last Dash is less than 0.7s, generates 2 additional [Small Meteors].",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11447,
+      "rowIndex": 11448,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51674_4",
       "en": "Generates 4 [Small Meteors]. If the interval since the last Dash is less than 0.7s, generates 2 additional [Small Meteors].",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11448,
+      "rowIndex": 11449,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51675_1",
       "en": "Deals True DMG equal to 4% of this instance's DMG",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11449,
+      "rowIndex": 11450,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51675_2",
       "en": "Deals True DMG equal to 8% of this instance's DMG",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11450,
+      "rowIndex": 11451,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51675_3",
       "en": "Deals True DMG equal to 12% of this instance's DMG. If [Lightning Blade] defeats the target enemy, it bounces once within 10m, Final DMG reduced by 40%.",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11451,
+      "rowIndex": 11452,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51675_4",
       "en": "Deals True DMG equal to 16% of this instance's DMG. If [Lightning Blade] defeats the target enemy, it bounces once within 10m.",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11452,
+      "rowIndex": 11453,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51676_1",
       "en": "Secondary Skill final DMG +2% (max 15 stacks)",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11453,
+      "rowIndex": 11454,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51676_2",
       "en": "Secondary Skill final DMG +4% (max 15 stacks)",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11454,
+      "rowIndex": 11455,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51676_3",
       "en": "Secondary Skill final DMG +6%, and its range and target count +6% (max 15 stacks)",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11455,
+      "rowIndex": 11456,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51676_4",
       "en": "Secondary Skill final DMG +8%, and its range and target count +8% (max 15 stacks)",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11456,
+      "rowIndex": 11457,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51677_1",
       "en": "Slightly increases drop chance",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11457,
+      "rowIndex": 11458,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51677_2",
       "en": "Moderately increases drop chance",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11458,
+      "rowIndex": 11459,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51677_3",
       "en": "Moderately increases drop chance, with extra increase for Gold and Secondary Skill supply",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11459,
+      "rowIndex": 11460,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51677_4",
       "en": "Greatly increases drop chance, with extra increase for Gold and Secondary Skill supply",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11460,
+      "rowIndex": 11461,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51678_1",
       "en": "Overload: Every 0.4s, deal 1 instance of Secondary Skill effect with 30% Final DMG to the nearest enemy within 10m ahead, lasting 5s",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11461,
+      "rowIndex": 11462,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51678_2",
       "en": "Overload: Every 0.4s, deal 1 instance of Secondary Skill effect with 60% Final DMG to the nearest enemy within 10m ahead, lasting 5s",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11462,
+      "rowIndex": 11463,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51678_3",
       "en": "Overload: Every 0.4s, deal 1 instance of Secondary Skill effect with 90% Final DMG to the nearest enemy within 12m ahead, lasting 5s. For every fully activated [Rune Stone], duration +0.2s",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11463,
+      "rowIndex": 11464,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51678_4",
       "en": "Overload: Every 0.35s, deal 1 instance of Secondary Skill effect with 120% Final DMG to the nearest enemy within 12m ahead, lasting 5s. For every fully activated [Rune Stone], duration +0.25s",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11464,
+      "rowIndex": 11465,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51678_5",
       "en": "Overload: Every 0.3s, deal 1 instance of Secondary Skill effect with 150% Final DMG to the nearest enemy within 15m ahead, lasting 5s. For every fully activated [Rune Stone], duration +0.3s",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11465,
+      "rowIndex": 11466,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51679_1",
       "en": "Use Secondary Skill Costs 15% reserve ammo of main weapon Ammo Type, +15% Movement Speed for 5s",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11466,
+      "rowIndex": 11467,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51679_2",
       "en": "Use Secondary Skill Costs 15% reserve ammo of main weapon Ammo Type, +30% Movement Speed for 5s",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11467,
+      "rowIndex": 11468,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51679_3",
       "en": "Use Secondary Skill Costs 10% reserve ammo of main weapon Ammo Type, +45% Movement Speed for 5s. +1% Movement Speed per activated point from all [Rune Stones] (max +20%)",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11468,
+      "rowIndex": 11469,
       "section": "NormalText",
       "rawKey": "s7module_name_2122|state_name_39738",
       "en": "Weapon - Dazzling Blast",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11469,
+      "rowIndex": 11470,
       "section": "NormalText",
       "rawKey": "s7module_name_2123",
       "en": "Weapon - Soulbound Bullet",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11470,
+      "rowIndex": 11471,
       "section": "NormalText",
       "rawKey": "s7module_intro_2128_1",
       "en": "When Total HP is below 80%, Primary Skill CD is reduced",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11474,
+      "rowIndex": 11475,
       "section": "NormalText",
       "rawKey": "s7module_intro_2122_1",
       "en": "Secondary Skill +4s CD. Active use of Secondary Skill can imprison enemies, and the next few shots that hit the target will deal DMG to enemies within 4m. For every 2 active points of all [Rune Stone], DMG range +0.3m",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11475,
+      "rowIndex": 11476,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51667_1",
       "en": "Apply 2s imprison, the next 3 shots deal True DMG equal to 5% of the shot's DMG to enemies within 4m",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11476,
+      "rowIndex": 11477,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51667_2",
       "en": "Apply 2.2s imprison, the next 3 shots deal True DMG equal to 10% of the shot's DMG to enemies within 4m",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11477,
+      "rowIndex": 11478,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51667_3",
       "en": "Apply 2.4s imprison, the next 4 shots deal True DMG equal to 15% of the shot's DMG to enemies within 4m. For every fully activated [Rune Stone], imprison duration +0.05s",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11478,
+      "rowIndex": 11479,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51667_4",
       "en": "Apply 2.6s imprison, the next 4 shots deal True DMG equal to 20% of the shot's DMG to enemies within 4m. For every fully activated [Rune Stone], imprison duration +0.1s",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11479,
+      "rowIndex": 11480,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51667_5",
       "en": "Apply 2.8s imprison, the next 4 shots deal True DMG equal to 25% of the shot's DMG to enemies within 4m. For every fully activated [Rune Stone], imprison duration +0.1s",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11480,
+      "rowIndex": 11481,
       "section": "NormalText",
       "rawKey": "s7module_name_2121",
       "en": "Weapon - Burst Shot",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11482,
+      "rowIndex": 11483,
       "section": "NormalText",
       "rawKey": "s7module_name_2135",
       "en": "Shadow Gale - Blade Specter",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11483,
+      "rowIndex": 11484,
       "section": "NormalText",
       "rawKey": "s7module_name_2136",
       "en": "Lotus - Elemental Bloom",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11484,
+      "rowIndex": 11485,
       "section": "NormalText",
       "rawKey": "s7module_intro_2135_1",
       "en": "Every 1s, deals a percentage of main Weapon DMG to targets in [Shadow Gale]. For each stack of [Gale] on the target, this DMG increases by 8%.",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11485,
+      "rowIndex": 11486,
       "section": "NormalText",
       "rawKey": "s7module_intro_2136_1",
       "en": "Lotus gains the same Element as the main Weapon, with 30% Elemental Effect Chance. When Lotus inflicts an Elemental Effect, it triggers an extra bloom on an enemy within a certain range, dealing DMG. This extra bloom cannot trigger this effect.",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11486,
+      "rowIndex": 11487,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51680_2",
       "en": "Deals 10% of main Weapon DMG",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11487,
+      "rowIndex": 11488,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51680_3",
       "en": "Deals 15% of main Weapon DMG. If the target is under Decay Effect, DMG percentage increases to 25%.",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11488,
+      "rowIndex": 11489,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51680_4",
       "en": "Deals 20% of main Weapon DMG. If the target is under Decay Effect, DMG percentage increases to 30%.",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11489,
+      "rowIndex": 11490,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51681_1",
       "en": "Triggers an extra bloom on 1 enemy within 8m, dealing 10% of that Lotus instance's DMG.",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11490,
+      "rowIndex": 11491,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51681_2",
       "en": "Triggers an extra bloom on 1 enemy within 10m, dealing 20% of that Lotus instance's DMG.",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11491,
+      "rowIndex": 11492,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51681_3",
       "en": "Triggers an extra bloom on 2 enemies within 12m, dealing 20% of that Lotus instance's DMG. Each time Lotus blooms, Elemental Effect Chance increases by 1.5%.",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11492,
+      "rowIndex": 11493,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51681_4",
       "en": "Additionally blooms once on 3 enemies within 14m, dealing 20% of that lotus bloom's DMG. Each time the lotus blooms, Elemental Effect Chance +2%",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11495,
+      "rowIndex": 11496,
       "section": "NormalText",
       "rawKey": "s7module_intro_2123_1",
       "en": "Final DMG increased when shooting targets under imprison or taunt.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11496,
+      "rowIndex": 11497,
       "section": "NormalText",
       "rawKey": "s7module_intro_2137_1",
       "en": "For every 0.5x CritX of the main Weapon, Primary Skill Final DMG has a certain chance to increase by 100%",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11497,
+      "rowIndex": 11498,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51682_1",
       "en": "Primary Skill Final DMG has a 1% chance to increase by 100% (Max chance: 10%)",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11498,
+      "rowIndex": 11499,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51682_2",
       "en": "Primary Skill Final DMG has a 2% chance to increase by 100% (Max chance: 20%)",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11499,
+      "rowIndex": 11500,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51682_3",
       "en": "Primary Skill Final DMG has a 3% chance to increase by 100% (Max chance: 36%)",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11500,
+      "rowIndex": 11501,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51682_4",
       "en": "Primary Skill Final DMG has a 4% chance to increase by 100% (Max chance: 52%)",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11507,
+      "rowIndex": 11508,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51668_2",
       "en": "+20% Final DMG",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11509,
+      "rowIndex": 11510,
       "section": "NormalText",
       "rawKey": "s7module_name_2137",
       "en": "Primary Skill - Energy Critical",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11511,
+      "rowIndex": 11512,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1046",
       "en": "The Rune Stone Merchant in Act 1 Boss Room will sell Runic Energy that provides energy to 6 slots. After completing Season Room challenges, there is a chance to drop Rune Stones with built-in energy",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11512,
+      "rowIndex": 11513,
       "section": "NormalText",
       "rawKey": "s7module_intro_2131_1",
       "en": "Each time a Secondary Skill use is restored, Secondary Skill final DMG increases. Actively using a Secondary Skill consumes all stacks",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11518,
+      "rowIndex": 11519,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51680_1",
       "en": "Deals 5% of main Weapon DMG",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11519,
+      "rowIndex": 11520,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51665_1|seasonpassive_desc_4007_51665_2|seasonpassive_desc_4007_51665_3",
       "en": "Mimics the [Rune Stone] with the lowest activation points, up to 6 activation points. Comes with 4 activation points.",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11730,
+      "rowIndex": 11731,
       "section": "NormalText",
       "rawKey": "s7module_name_2138",
       "en": "Elemental Pulses - Elemental Pulses Core",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11731,
+      "rowIndex": 11732,
       "section": "NormalText",
       "rawKey": "s7module_name_2139",
       "en": "Elemental Pulses - Elemental Power",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11732,
+      "rowIndex": 11733,
       "section": "NormalText",
       "rawKey": "s7module_name_2140",
       "en": "Elemental Pulses - Resonance",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11733,
+      "rowIndex": 11734,
       "section": "NormalText",
       "rawKey": "s7module_name_2141",
       "en": "Elemental Pulses - Element Burst",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11734,
+      "rowIndex": 11735,
       "section": "NormalText",
       "rawKey": "s7module_name_2142|state_name_39813",
       "en": "Primary Skill - Strength Taker",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11735,
+      "rowIndex": 11736,
       "section": "NormalText",
       "rawKey": "s7module_name_2143",
       "en": "Primary Skill - Energy Focus",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11736,
+      "rowIndex": 11737,
       "section": "NormalText",
       "rawKey": "s7module_name_2144",
       "en": "General - Charging Bullet",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11737,
+      "rowIndex": 11738,
       "section": "NormalText",
       "rawKey": "s7module_name_2145|state_name_39846",
       "en": "Secondary Skill - Super Bomb",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11738,
+      "rowIndex": 11739,
       "section": "NormalText",
       "rawKey": "s7module_name_2146|state_name_39823",
       "en": "Secondary Skill - Spirit Strike",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11739,
+      "rowIndex": 11740,
       "section": "NormalText",
       "rawKey": "s7module_name_2147|state_name_39819",
       "en": "Weapon - Weakening Bullet",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11740,
+      "rowIndex": 11741,
       "section": "NormalText",
       "rawKey": "s7module_name_2148",
       "en": "Weapon - Silent Edge",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11741,
+      "rowIndex": 11742,
       "section": "NormalText",
       "rawKey": "s7module_name_2149",
       "en": "General - Arcane Box",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11742,
+      "rowIndex": 11743,
       "section": "NormalText",
       "rawKey": "s7module_intro_2138_1",
       "en": "After a Weapon or skill hits an enemy, trigger 1 random [Elemental Pulses] at the target (Element Type matches secondary Weapon, random if none), dealing Elemental Damage and having a 50% chance to trigger Elemental Effect. If [Elemental Pulses] hits other enemies and triggers Elemental Effect, trigger 1 random [Elemental Pulses] at that target (max 1 time per target). All damage cannot trigger Fusion Effect",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11743,
+      "rowIndex": 11744,
       "section": "NormalText",
       "rawKey": "s7module_intro_2140_1",
       "en": "When triggering [Elemental Pulses], has a chance to trigger an additional time",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11744,
+      "rowIndex": 11745,
       "section": "NormalText",
       "rawKey": "s7module_intro_2141_1",
       "en": "Different [Elemental Pulses] types have a 50% chance to cause special effects. Blazing Hoop: Triggers fireballs spreading outwards; Lightning Ring: Triggers homing lightning chaining up to 3 enemies; Corrosive Ring: Triggers sword energy that penetrates enemies",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11745,
+      "rowIndex": 11746,
       "section": "NormalText",
       "rawKey": "s7module_intro_2148_1",
       "en": "Weapon non-Critical Damage increased. When reserve ammo is not less than a certain ratio and enemies exist within 30m, lose 2 reserve ammo of a random type every 1s",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11746,
+      "rowIndex": 11747,
       "section": "NormalText",
       "rawKey": "s7module_intro_2149_1",
       "en": "When defeating or assisting in defeating Normal enemies/Elite/Boss, there is a 0.8/8/100% chance to drop 1 [Curiosity Box]. For every 1 Occult Scroll owned, damage dealt +1%. For every 1 valid point activated, the above effects increase by 20%. After activated points reach 16, it has a 50% chance to become [Enhanced·Curiosity Box]. (Point cap is 99)",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11747,
+      "rowIndex": 11748,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51683_1",
       "en": "Deal (300+60*Ascension Level) Elemental Damage, CD 7s",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11748,
+      "rowIndex": 11749,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51683_2",
       "en": "Deal (600+120*Ascension Level) Elemental Damage, CD 6s",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11749,
+      "rowIndex": 11750,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51683_3",
       "en": "Deal (900+180*Ascension Level) Elemental Damage, CD 5s. For every 1 time an enemy takes damage from [Elemental Pulses], damage taken from [Elemental Pulses] increases by 10% (up to 200%); For every 1 time [Elemental Pulses] deals damage, corresponding Elemental Damage +5% (max 15 stacks), lasts 20s",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11750,
+      "rowIndex": 11751,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51683_4",
       "en": "Deal (1200+240*Ascension Level) Elemental Damage, CD 4s. For every 1 time an enemy takes damage from [Elemental Pulses], damage taken from [Elemental Pulses] increases by 15% (up to 300%); For every 1 time [Elemental Pulses] deals damage, corresponding Elemental Damage +5% (max 30 stacks), lasts 20s",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11751,
+      "rowIndex": 11752,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51683_5",
       "en": "Deal (1500+300*Ascension Level) Elemental Damage, CD 3s. For every 1 time an enemy takes damage from [Elemental Pulses], damage taken from [Elemental Pulses] increases by 25% (up to 500%); For every 1 time [Elemental Pulses] deals damage, corresponding Elemental Damage +10% (max 30 stacks), lasts 20s",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11752,
+      "rowIndex": 11753,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51684_1",
       "en": "[Elemental Pulses] base DMG +100%",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11753,
+      "rowIndex": 11754,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51684_2",
       "en": "[Elemental Pulses] base DMG +150%, Range +1.5m",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11754,
+      "rowIndex": 11755,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51684_3",
       "en": "[Elemental Pulses] base DMG +200%, Range +3m",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11755,
+      "rowIndex": 11756,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51685_1",
       "en": "25% chance to trigger an additional time",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11756,
+      "rowIndex": 11757,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51685_2",
       "en": "50% chance to trigger an additional time",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11757,
+      "rowIndex": 11758,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51685_3",
       "en": "75% chance to trigger 1 additional time. For every 1 Elemental Effect triggered by [Elemental Pulses], CD -0.1s (max 1 time per 0.2s)",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11758,
+      "rowIndex": 11759,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51685_4",
       "en": "100% chance to trigger 1 additional time. For every 1 Elemental Effect triggered by [Elemental Pulses], CD -0.2s (max 1 time per 0.2s)",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11759,
+      "rowIndex": 11760,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51686_1",
       "en": "Blazing Hoop: Triggers 2 fireballs, dealing 10% of [Elemental Pulses] damage; Lightning Ring: Triggers 1 lightning, dealing 5% of [Elemental Pulses] damage; Corrosive Ring: Triggers 1 sword energy, dealing 20% of [Elemental Pulses] damage",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11760,
+      "rowIndex": 11761,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51686_2",
       "en": "Blazing Hoop: Triggers 4 fireballs, dealing 20% of [Elemental Pulses] damage; Lightning Ring: Triggers 2 lightnings, dealing 10% of [Elemental Pulses] damage; Corrosive Ring: Triggers 2 sword energies, dealing 40% of [Elemental Pulses] damage",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11761,
+      "rowIndex": 11762,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51686_3",
       "en": "Blazing Hoop: Triggers 6 fireballs, dealing 30% of [Elemental Pulses] damage; Lightning Ring: Triggers 3 lightnings, dealing 15% of [Elemental Pulses] damage; Corrosive Ring: Triggers 3 sword energies, dealing 60% of [Elemental Pulses] damage",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11762,
+      "rowIndex": 11763,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51686_4",
       "en": "Blazing Hoop: Triggers 8 fireballs, dealing 40% of [Elemental Pulses] damage; Lightning Ring: Triggers 4 lightnings, dealing 20% of [Elemental Pulses] damage; Corrosive Ring: Triggers 4 sword energies, dealing 80% of [Elemental Pulses] damage",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11763,
+      "rowIndex": 11764,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51687_1",
       "en": "CD -10%. For every Primary Skill cast, CD +2%, and Primary Skill damage +3% (up to 5 stacks)",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11764,
+      "rowIndex": 11765,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51687_2",
       "en": "CD -20%. For every Primary Skill cast, CD +4%, and Primary Skill damage +6% (up to 5 stacks)",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11765,
+      "rowIndex": 11766,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51687_3",
       "en": "CD -30%. For every Primary Skill cast, CD +6%, and Primary Skill damage +9% (up to 10 stacks). When reaching 10 stacks, gain 2 temporary Primary Skill uses",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11766,
+      "rowIndex": 11767,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51687_4",
       "en": "CD -40%. For every Primary Skill cast, CD +5%, and Primary Skill damage +12% (up to 15 stacks). When reaching 10 stacks, gain 4 temporary Primary Skill uses",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11767,
+      "rowIndex": 11768,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51687_5",
       "en": "CD -50%. For every Primary Skill cast, CD +5%, and Primary Skill damage +15% (up to 20 stacks). When reaching 10 stacks, gain 6 temporary Primary Skill uses",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11768,
+      "rowIndex": 11769,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51688_1",
       "en": "Charging speed +10%, final damage dealt +5%",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11769,
+      "rowIndex": 11770,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51688_2",
       "en": "Charging speed +20%, final damage dealt +10%",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11770,
+      "rowIndex": 11771,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51688_3",
       "en": "Charging speed +30%, final damage dealt +15%. DMG Resistance +20% while charging",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11771,
+      "rowIndex": 11772,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51688_4",
       "en": "Charging speed +40%, final damage dealt +20%. DMG Resistance +30% while charging",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11772,
+      "rowIndex": 11773,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4007_51689_2",
       "en": "Primary Skill damage +10%",

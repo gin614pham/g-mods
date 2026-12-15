@@ -2,10 +2,10 @@
   "batchId": "05_specialtext_ui_p10",
   "phase": "phase2",
   "category": "05_specialtext_ui",
-  "count": 67,
+  "count": 69,
   "items": [
     {
-      "rowIndex": 15831,
+      "rowIndex": 15833,
       "section": "SpecialText",
       "rawKey": "specialtext_1980",
       "en": "Consume Sigil Arts to Reset Cloud Script",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15832,
+      "rowIndex": 15834,
       "section": "SpecialText",
       "rawKey": "specialtext_1981",
       "en": "Select and Obtain 1 Sigil Art",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15833,
+      "rowIndex": 15835,
       "section": "SpecialText",
       "rawKey": "specialtext_1982",
       "en": "Cloud Script Shop",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15834,
+      "rowIndex": 15836,
       "section": "SpecialText",
       "rawKey": "specialtext_1983",
       "en": "Unlocked when obtaining the Cloud Script [Slot Expansion]",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15835,
+      "rowIndex": 15837,
       "section": "SpecialText",
       "rawKey": "specialtext_1984",
       "en": "<color=#e3ce9a>Mystic Stele Enhance:</color>",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15836,
+      "rowIndex": 15838,
       "section": "SpecialText",
       "rawKey": "specialtext_1985",
       "en": "The Primary Weapon's DMG Type is converted to Fire DMG",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15837,
+      "rowIndex": 15839,
       "section": "SpecialText",
       "rawKey": "specialtext_1986",
       "en": "Core Crystal Pillar",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15838,
+      "rowIndex": 15840,
       "section": "SpecialText",
       "rawKey": "specialtext_1987",
       "en": "Consume Soul Essence to Revival",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15839,
+      "rowIndex": 15841,
       "section": "SpecialText",
       "rawKey": "specialtext_1988",
       "en": "[Rhythm] no longer converts into [Note Bubbles], but into [Chord]. Hits from charge weapon shots that consumed [Chord] can also apply [Vulnerable]",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15840,
+      "rowIndex": 15842,
       "section": "SpecialText",
       "rawKey": "specialtext_1989",
       "en": "During Flight, unlock <color=#BF9DFD>[Phantom Moon] [Moonshadow] [Star Pivot] [Moon Radiance] [Scattered Radiance]</color>",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15841,
+      "rowIndex": 15843,
       "section": "SpecialText",
       "rawKey": "specialtext_1990",
       "en": "Causes 1 Explosion, dealing 500 normal DMG to enemies within 4m",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15842,
+      "rowIndex": 15844,
       "section": "SpecialText",
       "rawKey": "specialtext_1991",
       "en": "Instantly restore 75 <color=#BF9DFD>[Moon Radiance]</color> upon entering Flight. During Flight, when taking lethal DMG, HP will be kept at 1, and Flight time is reduced by 2s",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15843,
+      "rowIndex": 15845,
       "section": "SpecialText",
       "rawKey": "specialtext_1992",
       "en": "Destroy the crystal pillars quickly—delay breeds trouble!",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15844,
+      "rowIndex": 15846,
       "section": "SpecialText",
       "rawKey": "specialtext_1993",
       "en": "• Traps all over the battlefield",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15845,
+      "rowIndex": 15847,
       "section": "SpecialText",
       "rawKey": "specialtext_1994",
       "en": "Gift Recipient",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15846,
+      "rowIndex": 15848,
       "section": "SpecialText",
       "rawKey": "specialtext_1995",
       "en": "Wishes to Obtain",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15847,
+      "rowIndex": 15849,
       "section": "SpecialText",
       "rawKey": "specialtext_1996",
       "en": "Loong",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15848,
+      "rowIndex": 15850,
       "section": "SpecialText",
       "rawKey": "specialtext_1997",
       "en": "Lang Yao",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15849,
+      "rowIndex": 15851,
       "section": "SpecialText",
       "rawKey": "specialtext_1998",
       "en": "Red Prime",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15850,
+      "rowIndex": 15852,
       "section": "SpecialText",
       "rawKey": "specialtext_1999",
       "en": "Wolfbrush",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15851,
+      "rowIndex": 15853,
       "section": "SpecialText",
       "rawKey": "specialtext_2000",
       "en": "Firefly",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15852,
+      "rowIndex": 15854,
       "section": "SpecialText",
       "rawKey": "specialtext_2001",
       "en": "Meltpaint",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15853,
+      "rowIndex": 15855,
       "section": "SpecialText",
       "rawKey": "specialtext_2002",
       "en": "Final Act",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15854,
+      "rowIndex": 15856,
       "section": "SpecialText",
       "rawKey": "specialtext_2003",
       "en": "Give",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15855,
+      "rowIndex": 15857,
       "section": "SpecialText",
       "rawKey": "specialtext_2004",
       "en": "Click to switch the current Season",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15856,
+      "rowIndex": 15858,
       "section": "SpecialText",
       "rawKey": "specialtext_2005",
       "en": "Click to select your starting Sigil Art",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15857,
+      "rowIndex": 15859,
       "section": "SpecialText",
       "rawKey": "specialtext_2006",
       "en": "Click to view the compendium; every Sigil Art and Cloud Script has a unique effect",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15858,
+      "rowIndex": 15860,
       "section": "SpecialText",
       "rawKey": "specialtext_2007",
       "en": "After Flight, <color=#E0C480>immediately restores 75 [Moon Radiance]</color>. After taking fatal damage, HP is kept at 1 and Flight duration is reduced by 2s",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15859,
+      "rowIndex": 15861,
       "section": "SpecialText",
       "rawKey": "specialtext_2008",
       "en": "During Flight, a pair of <color=#E0C480>[Phantom Moon] hovers in front. Each [Phantom Moon] attacks once every 2s, firing 2 moonlight projectiles each, dealing 200 normal DMG</color>",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15860,
+      "rowIndex": 15862,
       "section": "SpecialText",
       "rawKey": "specialtext_2009",
       "en": "Gain 1 stack of [Rhythm] every 3s, up to 3 stacks. <color=#E0C480>When casting [Chord Strike] and [Ensemble], [Rhythm] is converted into [Note Bubble]</color>",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15861,
+      "rowIndex": 15863,
       "section": "SpecialText",
       "rawKey": "specialtext_2010",
       "en": "Lunar Melody",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15862,
+      "rowIndex": 15864,
       "section": "SpecialText",
       "rawKey": "specialtext_2011",
       "en": "[Lunar Melody]",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15863,
+      "rowIndex": 15865,
       "section": "SpecialText",
       "rawKey": "specialtext_2012",
       "en": "Unlock Condition",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15864,
+      "rowIndex": 15866,
       "section": "SpecialText",
       "rawKey": "specialtext_2013",
       "en": "Select Nightmare difficulty or above",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15865,
+      "rowIndex": 15867,
       "section": "SpecialText",
       "rawKey": "specialtext_2014",
       "en": "Initial Sigil Art Unlock",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15866,
+      "rowIndex": 15868,
       "section": "SpecialText",
       "rawKey": "specialtext_2015",
       "en": "Low Note",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15867,
+      "rowIndex": 15869,
       "section": "SpecialText",
       "rawKey": "specialtext_2016",
       "en": "Mid Note",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15868,
+      "rowIndex": 15870,
       "section": "SpecialText",
       "rawKey": "specialtext_2017",
       "en": "High Note",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15869,
+      "rowIndex": 15871,
       "section": "SpecialText",
       "rawKey": "specialtext_2018",
       "en": "Cloud Script quality is unchanged; you must carry the Spiritual Blessing [Mythic Codex] to Reset Mythic-quality Cloud Scripts",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15870,
+      "rowIndex": 15872,
       "section": "SpecialText",
       "rawKey": "specialtext_2019",
       "en": "Reset Cloud Script",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15871,
+      "rowIndex": 15873,
       "section": "SpecialText",
       "rawKey": "specialtext_2020",
       "en": "Season Details",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15872,
+      "rowIndex": 15874,
       "section": "SpecialText",
       "rawKey": "specialtext_2021",
       "en": "Return to the Inn",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15873,
+      "rowIndex": 15875,
       "section": "SpecialText",
       "rawKey": "specialtext_2022",
       "en": "They say you found the ancient land and even defeated Zhulong? What a grand adventure.",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15874,
+      "rowIndex": 15876,
       "section": "SpecialText",
       "rawKey": "specialtext_2023",
       "en": "As long as I can seal off the source of the demonic aura, no hardship will deter me.",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15875,
+      "rowIndex": 15877,
       "section": "SpecialText",
       "rawKey": "specialtext_2024",
       "en": "Bold words. But to eradicate the demonic aura completely, you'll likely have to hunt Zhulong again and again—a campaign that will drag on for a very long time.",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15876,
+      "rowIndex": 15878,
       "section": "SpecialText",
       "rawKey": "specialtext_2025",
       "en": "That is precisely my goal from now on.",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15877,
+      "rowIndex": 15879,
       "section": "SpecialText",
       "rawKey": "specialtext_2026",
       "en": "Close Details",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15878,
+      "rowIndex": 15880,
       "section": "SpecialText",
       "rawKey": "specialtext_2027",
       "en": "Unlocks:",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15879,
+      "rowIndex": 15881,
       "section": "SpecialText",
       "rawKey": "specialtext_2028",
       "en": "Do not trade with them for now (hold)",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15880,
+      "rowIndex": 15882,
       "section": "SpecialText",
       "rawKey": "specialtext_2029",
       "en": "Yin",
@@ -405,7 +405,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 15881,
+      "rowIndex": 15883,
       "section": "SpecialText",
       "rawKey": "specialtext_2030",
       "en": "Yang",
@@ -413,7 +413,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 15882,
+      "rowIndex": 15884,
       "section": "SpecialText",
       "rawKey": "specialtext_2031",
       "en": "Trade Request List",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15883,
+      "rowIndex": 15885,
       "section": "SpecialText",
       "rawKey": "specialtext_2032",
       "en": "Awaiting Response",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15884,
+      "rowIndex": 15886,
       "section": "SpecialText",
       "rawKey": "specialtext_2033",
       "en": "Failed",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15885,
+      "rowIndex": 15887,
       "section": "SpecialText",
       "rawKey": "specialtext_2034",
       "en": "Ancient Emberreach",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15886,
+      "rowIndex": 15888,
       "section": "SpecialText",
       "rawKey": "specialtext_2035",
       "en": "Lava Spiderling",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15887,
+      "rowIndex": 15889,
       "section": "SpecialText",
       "rawKey": "specialtext_2036",
       "en": "Lava Bat",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15888,
+      "rowIndex": 15890,
       "section": "SpecialText",
       "rawKey": "specialtext_2037",
       "en": "Lava Lizard",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15889,
+      "rowIndex": 15891,
       "section": "SpecialText",
       "rawKey": "specialtext_2038",
       "en": "Lava Flyer",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15890,
+      "rowIndex": 15892,
       "section": "SpecialText",
       "rawKey": "specialtext_2039",
       "en": "Lava Arsonist",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15891,
+      "rowIndex": 15893,
       "section": "SpecialText",
       "rawKey": "specialtext_2040",
       "en": "Scorched Octopus",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15892,
+      "rowIndex": 15894,
       "section": "SpecialText",
       "rawKey": "specialtext_2041",
       "en": "Lying Monk",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15893,
+      "rowIndex": 15895,
       "section": "SpecialText",
       "rawKey": "specialtext_2042",
       "en": "Lava Spider Hunter",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15894,
+      "rowIndex": 15896,
       "section": "SpecialText",
       "rawKey": "specialtext_2043",
       "en": "Flame Hound",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15895,
+      "rowIndex": 15897,
       "section": "SpecialText",
       "rawKey": "specialtext_2044",
       "en": "Roll attacks now include a fireball attack",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15896,
+      "rowIndex": 15898,
       "section": "SpecialText",
       "rawKey": "specialtext_2045",
       "en": "Greatly increases Fireball DMG and Explosion Range",
@@ -533,11 +533,27 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15897,
+      "rowIndex": 15899,
       "section": "SpecialText",
       "rawKey": "specialtext_2046",
       "en": "Playable on Reincarnation 9 and above.",
       "zh": "轮回第9层及以上难度可游玩",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15900,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2047",
+      "en": "Sort by Type",
+      "zh": "",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 15901,
+      "section": "SpecialText",
+      "rawKey": "specialtext_2048",
+      "en": "Sort by Quality",
+      "zh": "",
       "wrapFont": true
     }
   ]

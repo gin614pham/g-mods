@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 15171,
+      "rowIndex": 15173,
       "section": "SpecialText",
       "rawKey": "specialtext_1320",
       "en": "<color=#E0C480> A wooden mecha named Iron Wing fights alongside Nona. </color> After Iron Wing is knocked down, there is a 12s rescue time; if not successfully rescued, it requires 20s to reassemble. Iron Wing inherits the Skill DMG bonuses from Nona.",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15172,
+      "rowIndex": 15174,
       "section": "SpecialText",
       "rawKey": "specialtext_1321",
       "en": "<color=#E0C480> Use the \"Interrupt Charging\" key (default is middle mouse button) to switch Iron Wing between Strike Mode and Fire Mode. </color>\\n<color=#E0C480> Strike Mode: </color>Melee attacks.\\n<color=#E0C480>Fire Mode: </color> Remain in place and fire Hardwood Missile for ranged attacks.",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15173,
+      "rowIndex": 15175,
       "section": "SpecialText",
       "rawKey": "specialtext_1322",
       "en": "\"Weak Spots\" appear on the enemies. <color=#E0C480>Hitting the \"Weak Spots\" with weapon guarantees a Crit Hit and may cause unbalance. The unbalanced target will have its [lethal line] increased </color>",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15174,
+      "rowIndex": 15176,
       "section": "SpecialText",
       "rawKey": "specialtext_1323",
       "en": "\"Weak Spots\" shattered after 6 hits, and consecutive hits on the same \"Weak Spot\" will increase the chance of unbalance",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15175,
+      "rowIndex": 15177,
       "section": "SpecialText",
       "rawKey": "specialtext_1324",
       "en": "-60% Total DMG taken. <color=#E0C480> Upon lethal DMG, save as 1 HP and reduce 2s of transformation duration</color>",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15176,
+      "rowIndex": 15178,
       "section": "SpecialText",
       "rawKey": "specialtext_1325",
       "en": "Upon transformation, immediately restore all \"Ink Point\" and unlock its cap. <color=#E0C480>Using Ink Splash will reduce 0.8s per missing \"Ink Point\". </color> Consume all \"Ink Point\" after transformation ends",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15177,
+      "rowIndex": 15179,
       "section": "SpecialText",
       "rawKey": "specialtext_1326",
       "en": "During combat with enemies, generate a ring-shaped area of 8 to 16m around self, <color=#E0C480>dealing 75 Ink-DMG every 0.5s to enemies in the area. </color> During Ink Form, [Ink Domain] will be changed to a 5m solid circle",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15178,
+      "rowIndex": 15180,
       "section": "SpecialText",
       "rawKey": "specialtext_1327",
       "en": "<color=#E0C480>Up to 30 points. -2 \"Ink Point\" per second if Momo is without Ink Spirit status </color>",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15179,
+      "rowIndex": 15181,
       "section": "SpecialText",
       "rawKey": "specialtext_1328",
       "en": "+25% RoF, -25% reload time. <color=#E0C480>If Momo is without Ink Spirit status, when \"Ink Point\" is over 15, gain Ink Shade status </color>",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15180,
+      "rowIndex": 15182,
       "section": "SpecialText",
       "rawKey": "specialtext_1329",
       "en": "<color=#E0C480>While inside, </color> restore 10 shields and 2\"Ink Point\" per second, and \"Ink Point\" will not decrease over time, +30% movement speed",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15181,
+      "rowIndex": 15183,
       "section": "SpecialText",
       "rawKey": "specialtext_1330",
       "en": "Currently Obtained [Astroaspects]",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15182,
+      "rowIndex": 15184,
       "section": "SpecialText",
       "rawKey": "specialtext_1331",
       "en": "Fill [Astroaspects] to obtain corresponding [Astrohouse]",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15183,
+      "rowIndex": 15185,
       "section": "SpecialText",
       "rawKey": "specialtext_1332",
       "en": "[Falling Star] obtain bonus of corresponding [Astrohouse]",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15184,
+      "rowIndex": 15186,
       "section": "SpecialText",
       "rawKey": "specialtext_1333",
       "en": "Probability of obtaining different quality [Astrohouse]",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15185,
+      "rowIndex": 15187,
       "section": "SpecialText",
       "rawKey": "specialtext_1334",
       "en": "Import Links from existing Packs",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15186,
+      "rowIndex": 15188,
       "section": "SpecialText",
       "rawKey": "specialtext_1335",
       "en": "Level Replacement",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15187,
+      "rowIndex": 15189,
       "section": "SpecialText",
       "rawKey": "specialtext_1336",
       "en": "Select the attribute to enhance",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15188,
+      "rowIndex": 15190,
       "section": "SpecialText",
       "rawKey": "specialtext_1337",
       "en": "Enhance attributes can be modified at any time on this page",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15189,
+      "rowIndex": 15191,
       "section": "SpecialText",
       "rawKey": "specialtext_1338",
       "en": "Core Mechanism",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15190,
+      "rowIndex": 15192,
       "section": "SpecialText",
       "rawKey": "specialtext_1339",
       "en": "· Special Bonus",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15191,
+      "rowIndex": 15193,
       "section": "SpecialText",
       "rawKey": "specialtext_1340",
       "en": "Redeployment",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15192,
+      "rowIndex": 15194,
       "section": "SpecialText",
       "rawKey": "specialtext_1341",
       "en": "· Iron Wing",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15193,
+      "rowIndex": 15195,
       "section": "SpecialText",
       "rawKey": "specialtext_1342",
       "en": "· Weak Spots",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15194,
+      "rowIndex": 15196,
       "section": "SpecialText",
       "rawKey": "specialtext_1343",
       "en": "· Ink Spirit",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15195,
+      "rowIndex": 15197,
       "section": "SpecialText",
       "rawKey": "specialtext_1344",
       "en": "· Others",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15196,
+      "rowIndex": 15198,
       "section": "SpecialText",
       "rawKey": "specialtext_1345",
       "en": "HP : 400",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15197,
+      "rowIndex": 15199,
       "section": "SpecialText",
       "rawKey": "specialtext_1346",
       "en": "Attack Power: 500",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15198,
+      "rowIndex": 15200,
       "section": "SpecialText",
       "rawKey": "specialtext_1347",
       "en": "Movement Speed : 700",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15199,
+      "rowIndex": 15201,
       "section": "SpecialText",
       "rawKey": "specialtext_1348",
       "en": "· Astroaspects",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15200,
+      "rowIndex": 15202,
       "section": "SpecialText",
       "rawKey": "specialtext_1349",
       "en": "· [Astrohouse]",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15201,
+      "rowIndex": 15203,
       "section": "SpecialText",
       "rawKey": "specialtext_1350",
       "en": "Click here to select Pack Type",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15202,
+      "rowIndex": 15204,
       "section": "SpecialText",
       "rawKey": "specialtext_1351",
       "en": "Add Occult Scrolls",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15203,
+      "rowIndex": 15205,
       "section": "SpecialText",
       "rawKey": "specialtext_1352",
       "en": "<color=#FFFFFF>Iron Wing - Fire Mode will </color><color=#E0C480> deploy in a defensive position at the target location.</color>",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15204,
+      "rowIndex": 15206,
       "section": "SpecialText",
       "rawKey": "specialtext_1353",
       "en": "Single-Core Pack (1+2)",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15205,
+      "rowIndex": 15207,
       "section": "SpecialText",
       "rawKey": "specialtext_1354",
       "en": "Add Links",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15206,
+      "rowIndex": 15208,
       "section": "SpecialText",
       "rawKey": "specialtext_1355",
       "en": "Each Pack has unique effects",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15207,
+      "rowIndex": 15209,
       "section": "SpecialText",
       "rawKey": "specialtext_1356",
       "en": "You can also check the special effects of Pack here",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15208,
+      "rowIndex": 15210,
       "section": "SpecialText",
       "rawKey": "specialtext_1357",
       "en": "Basic pack type, without special effect",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15209,
+      "rowIndex": 15211,
       "section": "SpecialText",
       "rawKey": "specialtext_1358",
       "en": "Switch skill release mode\\n<color=green>Default Mode:</color> Release skill by charging\\n<color=yellow>Special Mode:</color> Quickly perform one skill action, but without skill damage. Exclusive to Spiritual Blessing 【Inner Force Burning】",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15210,
+      "rowIndex": 15212,
       "section": "SpecialText",
       "rawKey": "specialtext_1359",
       "en": "Special Mode",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15211,
+      "rowIndex": 15213,
       "section": "SpecialText",
       "rawKey": "specialtext_1360",
       "en": "Default Mode",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15212,
+      "rowIndex": 15214,
       "section": "SpecialText",
       "rawKey": "specialtext_1361",
       "en": "Mid-Season Update",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15213,
+      "rowIndex": 15215,
       "section": "SpecialText",
       "rawKey": "specialtext_1362",
       "en": "Weapon Adjustments",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15214,
+      "rowIndex": 15216,
       "section": "SpecialText",
       "rawKey": "specialtext_1363",
       "en": "Hero Adjustments",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15215,
+      "rowIndex": 15217,
       "section": "SpecialText",
       "rawKey": "specialtext_1364",
       "en": "Adjustments",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15216,
+      "rowIndex": 15218,
       "section": "SpecialText",
       "rawKey": "specialtext_1365",
       "en": "Season 5",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15217,
+      "rowIndex": 15219,
       "section": "SpecialText",
       "rawKey": "specialtext_1366",
       "en": "Season 6",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15218,
+      "rowIndex": 15220,
       "section": "SpecialText",
       "rawKey": "specialtext_1367",
       "en": "Season 7",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15219,
+      "rowIndex": 15221,
       "section": "SpecialText",
       "rawKey": "specialtext_1368",
       "en": "New Stage of Act 3",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15220,
+      "rowIndex": 15222,
       "section": "SpecialText",
       "rawKey": "specialtext_1369",
       "en": "New Stage of Act 1",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15221,
+      "rowIndex": 15223,
       "section": "SpecialText",
       "rawKey": "specialtext_1370",
       "en": "Reincarnation LEVEL 10",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15222,
+      "rowIndex": 15224,
       "section": "SpecialText",
       "rawKey": "specialtext_1371",
       "en": "",
@@ -421,7 +421,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 15223,
+      "rowIndex": 15225,
       "section": "SpecialText",
       "rawKey": "specialtext_1372",
       "en": "Talisman",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15224,
+      "rowIndex": 15226,
       "section": "SpecialText",
       "rawKey": "specialtext_1373",
       "en": "Talisman Inlay",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15225,
+      "rowIndex": 15227,
       "section": "SpecialText",
       "rawKey": "specialtext_1374",
       "en": "Power Gem",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15226,
+      "rowIndex": 15228,
       "section": "SpecialText",
       "rawKey": "specialtext_1375",
       "en": "Condition",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15227,
+      "rowIndex": 15229,
       "section": "SpecialText",
       "rawKey": "specialtext_1376",
       "en": "Type",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15228,
+      "rowIndex": 15230,
       "section": "SpecialText",
       "rawKey": "specialtext_1377",
       "en": "Quick Inlay",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15229,
+      "rowIndex": 15231,
       "section": "SpecialText",
       "rawKey": "specialtext_1378",
       "en": "Season 5 - [Arcane Talisman]. Each season has its unique gameplay, bidding players farewell after the season ends.",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15230,
+      "rowIndex": 15232,
       "section": "SpecialText",
       "rawKey": "specialtext_1379",
       "en": "Demonic mists rise, tainting the world. As wind and cloud surges, the spirits of all beings transform into mysterious Talismans and Power Gems, scattered across the land. Legend whispers that when these artifacts unite, they will unleash wonderful spiritual power. Adventurers embark on a new journey to obtain this power, but monsters corrupted by the mists are coveting this power as well...",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15231,
+      "rowIndex": 15233,
       "section": "SpecialText",
       "rawKey": "specialtext_1380",
       "en": "You can collect various Talismans and Power Gems during the adventure. Try to combine them and experience their unique abilities. Meanwhile, enemies will be enhanced by Talismans, so get ready to challenge them.",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15232,
+      "rowIndex": 15234,
       "section": "SpecialText",
       "rawKey": "specialtext_1381",
       "en": "Different Talismans have distinct passive effects and various inlay slots.",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15233,
+      "rowIndex": 15235,
       "section": "SpecialText",
       "rawKey": "specialtext_1382",
       "en": "Power Gems must be inlaid into Talismans to play their role. The Power Gem will be triggered after all the Conditions on the Talisman are triggered, providing an additional boost to players.",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15234,
+      "rowIndex": 15236,
       "section": "SpecialText",
       "rawKey": "specialtext_1383",
       "en": "Fuse the same type of Talismans to obtain the upper-class Talisman",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15235,
+      "rowIndex": 15237,
       "section": "SpecialText",
       "rawKey": "specialtext_1384",
       "en": "Sometimes monsters will carry Talisman affixes, be careful!",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15236,
+      "rowIndex": 15238,
       "section": "SpecialText",
       "rawKey": "specialtext_1385",
       "en": "New NPC: Talisman Peddler will assist you in battle during this season! Talisman Peddler will offer a variety of Talismans and Power Gems. Check out more details in-game!",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15237,
+      "rowIndex": 15239,
       "section": "SpecialText",
       "rawKey": "specialtext_1386",
       "en": "Arcane Talisman",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15238,
+      "rowIndex": 15240,
       "section": "SpecialText",
       "rawKey": "specialtext_1387",
       "en": "· Talismans and Power Gems",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15239,
+      "rowIndex": 15241,
       "section": "SpecialText",
       "rawKey": "specialtext_1388",
       "en": "· Special Monster",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15240,
+      "rowIndex": 15242,
       "section": "SpecialText",
       "rawKey": "specialtext_1389",
       "en": "· Talisman Peddler",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15241,
+      "rowIndex": 15243,
       "section": "SpecialText",
       "rawKey": "specialtext_1390",
       "en": "Click here to browse the Talisman Index",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15242,
+      "rowIndex": 15244,
       "section": "SpecialText",
       "rawKey": "specialtext_1391",
       "en": "Switch tabs to view detailed info about Talisman, Condition, Power Gem, or access Custom function",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15243,
+      "rowIndex": 15245,
       "section": "SpecialText",
       "rawKey": "specialtext_1392",
       "en": "Select Talisman and view details",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15244,
+      "rowIndex": 15246,
       "section": "SpecialText",
       "rawKey": "specialtext_1393",
       "en": "There are Normal, Rare, and Legendary Talisman. 3 Talismans of the same quality will be Automatically fused into a higher-quality Talisman",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15245,
+      "rowIndex": 15247,
       "section": "SpecialText",
       "rawKey": "specialtext_1394",
       "en": "Each Talisman has its unique effect and cooldown",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15246,
+      "rowIndex": 15248,
       "section": "SpecialText",
       "rawKey": "specialtext_1395",
       "en": "You can inlay Conditions and Power Gems on the Talisman. Talisman and Power Gem effects will only be triggered when all Condition slots are filled and all Conditions are satisfied",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15247,
+      "rowIndex": 15249,
       "section": "SpecialText",
       "rawKey": "specialtext_1396",
       "en": "Talisman List",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15248,
+      "rowIndex": 15250,
       "section": "SpecialText",
       "rawKey": "specialtext_1397",
       "en": "Talisman Damage",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15249,
+      "rowIndex": 15251,
       "section": "SpecialText",
       "rawKey": "specialtext_1398",
       "en": "Condition :",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15250,
+      "rowIndex": 15252,
       "section": "SpecialText",
       "rawKey": "specialtext_1399",
       "en": "Power Gem :",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15251,
+      "rowIndex": 15253,
       "section": "SpecialText",
       "rawKey": "specialtext_1400",
       "en": "Trigger the effects of Power Gems when satisfying all conditions",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15252,
+      "rowIndex": 15254,
       "section": "SpecialText",
       "rawKey": "specialtext_1401",
       "en": "Talisman list",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15253,
+      "rowIndex": 15255,
       "section": "SpecialText",
       "rawKey": "specialtext_1402",
       "en": "Add new template",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15254,
+      "rowIndex": 15256,
       "section": "SpecialText",
       "rawKey": "specialtext_1403",
       "en": "Unused",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15255,
+      "rowIndex": 15257,
       "section": "SpecialText",
       "rawKey": "specialtext_1404",
       "en": "Select your Talisman",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15256,
+      "rowIndex": 15258,
       "section": "SpecialText",
       "rawKey": "specialtext_1405",
       "en": "Talisman and Power Gem effects will only be triggered when all slots are filled and conditions are satisfied. Unable to fill multiple same conditions",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15257,
+      "rowIndex": 15259,
       "section": "SpecialText",
       "rawKey": "specialtext_1406",
       "en": "Skill Enhancement (Reincarnation LEVEL 10)",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15258,
+      "rowIndex": 15260,
       "section": "SpecialText",
       "rawKey": "specialtext_1407",
       "en": "Skill Enhancement (Reincarnation LEVEL 9)",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15259,
+      "rowIndex": 15261,
       "section": "SpecialText",
       "rawKey": "specialtext_1408",
       "en": "Elite Horsehead",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15260,
+      "rowIndex": 15262,
       "section": "SpecialText",
       "rawKey": "specialtext_1409",
       "en": "Elite Beetle",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15261,
+      "rowIndex": 15263,
       "section": "SpecialText",
       "rawKey": "specialtext_1410",
       "en": "Elite Lizard",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15262,
+      "rowIndex": 15264,
       "section": "SpecialText",
       "rawKey": "specialtext_1411",
       "en": "Elite Hermit",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15263,
+      "rowIndex": 15265,
       "section": "SpecialText",
       "rawKey": "specialtext_1412",
       "en": "Elite Henchman",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15264,
+      "rowIndex": 15266,
       "section": "SpecialText",
       "rawKey": "specialtext_1413",
       "en": "Elite Arsonist",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15265,
+      "rowIndex": 15267,
       "section": "SpecialText",
       "rawKey": "specialtext_1414",
       "en": "Elite Spider Hunter",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15266,
+      "rowIndex": 15268,
       "section": "SpecialText",
       "rawKey": "specialtext_1415",
       "en": "Elite Catfish Warrior",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15267,
+      "rowIndex": 15269,
       "section": "SpecialText",
       "rawKey": "specialtext_1416",
       "en": "Elite Kappa",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15268,
+      "rowIndex": 15270,
       "section": "SpecialText",
       "rawKey": "specialtext_1417",
       "en": "Elite Corrupt Monk",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15269,
+      "rowIndex": 15271,
       "section": "SpecialText",
       "rawKey": "specialtext_1418",
       "en": "Elite Yaksha",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15270,
+      "rowIndex": 15272,
       "section": "SpecialText",
       "rawKey": "specialtext_1419",
       "en": "Elite Thunderous Stalker",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15271,
+      "rowIndex": 15273,
       "section": "SpecialText",
       "rawKey": "specialtext_1420",
       "en": "Elite Mandrill Cavalry",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15272,
+      "rowIndex": 15274,
       "section": "SpecialText",
       "rawKey": "specialtext_1421",
       "en": "GLUTTONY",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15273,
+      "rowIndex": 15275,
       "section": "SpecialText",
       "rawKey": "specialtext_1422",
       "en": "3 Talismans of the same quality will be Automatically fused into a higher-quality Talisman",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15274,
+      "rowIndex": 15276,
       "section": "SpecialText",
       "rawKey": "specialtext_1423",
       "en": "Talisman Peddler",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15275,
+      "rowIndex": 15277,
       "section": "SpecialText",
       "rawKey": "specialtext_1424",
       "en": "General Talisman Pack",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15276,
+      "rowIndex": 15278,
       "section": "SpecialText",
       "rawKey": "specialtext_1425",
       "en": "Select a Talisman to purchase",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15277,
+      "rowIndex": 15279,
       "section": "SpecialText",
       "rawKey": "specialtext_1426",
       "en": "Season 5 Has Begun",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15278,
+      "rowIndex": 15280,
       "section": "SpecialText",
       "rawKey": "specialtext_1427",
       "en": "DMG Dealt Stats :",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15279,
+      "rowIndex": 15281,
       "section": "SpecialText",
       "rawKey": "specialtext_1428",
       "en": "Try to customize your Talismans and see what's happening",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15280,
+      "rowIndex": 15282,
       "section": "SpecialText",
       "rawKey": "specialtext_1429",
       "en": "(True Damage)",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15281,
+      "rowIndex": 15283,
       "section": "SpecialText",
       "rawKey": "specialtext_1430",
       "en": "No damage data about your Talismans or Power Gems currently",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15282,
+      "rowIndex": 15284,
       "section": "SpecialText",
       "rawKey": "specialtext_1431",
       "en": "When you clean a room, you can press \"<color=yellow>F</color>\" and spend <color=#21E5BF>Soul Essence</color> for revival",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15283,
+      "rowIndex": 15285,
       "section": "SpecialText",
       "rawKey": "specialtext_1432",
       "en": "You teammates can also revive you at <color=yellow>Peddler</color> for spending <color=yellow>Copper</color>",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15284,
+      "rowIndex": 15286,
       "section": "SpecialText",
       "rawKey": "specialtext_1433",
       "en": "Obtain shooting skill: Cause<color=yellow>slow</color> on enemies. Continuous hits will <color=yellow>imprison</color> targets",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15285,
+      "rowIndex": 15287,
       "section": "SpecialText",
       "rawKey": "specialtext_1434",
       "en": "Monsters will grow stronger as you progress through the journey, and the skills of Elite and Boss will be further enhanced",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15286,
+      "rowIndex": 15288,
       "section": "SpecialText",
       "rawKey": "specialtext_1435",
       "en": "New trap type: Lightning Barrel will occur in the stage",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15287,
+      "rowIndex": 15289,
       "section": "SpecialText",
       "rawKey": "specialtext_1436",
       "en": "Your each knocked down will reduce more remaining rescue time",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15288,
+      "rowIndex": 15290,
       "section": "SpecialText",
       "rawKey": "specialtext_1437",
       "en": "Increase the charge times of skill [Charge] to 3 times",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15289,
+      "rowIndex": 15291,
       "section": "SpecialText",
       "rawKey": "specialtext_1438",
       "en": "Summon a group of bombers when using [Shield Recovery]",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15290,
+      "rowIndex": 15292,
       "section": "SpecialText",
       "rawKey": "specialtext_1439",
       "en": "After flying stones are summoned, some flying stones will be fused into giant flying stones.\\nWhen HP is below than a half, reduces the frequency of [Summon Pillar]",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15291,
+      "rowIndex": 15293,
       "section": "SpecialText",
       "rawKey": "specialtext_1440",
       "en": "When HP is below than a half, reduces the frequency of [Summon Pillar]",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15292,
+      "rowIndex": 15294,
       "section": "SpecialText",
       "rawKey": "specialtext_1441",
       "en": "Add 2 breakable energy barriers to the shield's two sides",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15293,
+      "rowIndex": 15295,
       "section": "SpecialText",
       "rawKey": "specialtext_1442",
       "en": "+2 Thrown fireballs, throw 2 different Elements at the same time",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15294,
+      "rowIndex": 15296,
       "section": "SpecialText",
       "rawKey": "specialtext_1443",
       "en": "New skill: [Smoke Bomb], block the enemy's vision",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15295,
+      "rowIndex": 15297,
       "section": "SpecialText",
       "rawKey": "specialtext_1444",
       "en": "Slightly reduce movement speed, [Poison Flame] is shorter but wider",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15296,
+      "rowIndex": 15298,
       "section": "SpecialText",
       "rawKey": "specialtext_1445",
       "en": "Increase the Toxic Spiderling recalling speed, greatly increase the webs thrown",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15297,
+      "rowIndex": 15299,
       "section": "SpecialText",
       "rawKey": "specialtext_1446",
       "en": "Increase [Leap] frequency, [Leap] will create shockwaves now",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15298,
+      "rowIndex": 15300,
       "section": "SpecialText",
       "rawKey": "specialtext_1447",
       "en": "New skill: [Storm Charge], transform into a storm and process triple charges",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15299,
+      "rowIndex": 15301,
       "section": "SpecialText",
       "rawKey": "specialtext_1448",
       "en": "All attacks will unleash sword energy",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15300,
+      "rowIndex": 15302,
       "section": "SpecialText",
       "rawKey": "specialtext_1449",
       "en": "New ability: launch laser with clones together",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15301,
+      "rowIndex": 15303,
       "section": "SpecialText",
       "rawKey": "specialtext_1450",
       "en": "Summon fewer [Summon Orbs], but increase the size of each orb",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15302,
+      "rowIndex": 15304,
       "section": "SpecialText",
       "rawKey": "specialtext_1451",
       "en": "Higher attack desire, and increase the Pufferfish number of [Summon Pufferfish]",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15303,
+      "rowIndex": 15305,
       "section": "SpecialText",
       "rawKey": "specialtext_1452",
       "en": "Increase the main gun fire rate, and the Elite Catfish Warrior will join the fight when all small guns are destroyed",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15304,
+      "rowIndex": 15306,
       "section": "SpecialText",
       "rawKey": "specialtext_1453",
       "en": "Enter [Second Wind] state when clones are defeated, and keep attacking during the duration",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15305,
+      "rowIndex": 15307,
       "section": "SpecialText",
       "rawKey": "specialtext_1454",
       "en": "The Fire path generated by the skill [Charge] will explosive",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15306,
+      "rowIndex": 15308,
       "section": "SpecialText",
       "rawKey": "specialtext_1455",
       "en": "Increase the Demon Energy Phases, obtain more abilities.\\nRelease the skill [Demon Energy Unleashing] during each phase transition",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15307,
+      "rowIndex": 15309,
       "section": "SpecialText",
       "rawKey": "specialtext_1456",
       "en": "Release the skill [Demon Energy Unleashing] during each phase transition",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15308,
+      "rowIndex": 15310,
       "section": "SpecialText",
       "rawKey": "specialtext_1457",
       "en": "The skill [Sweep Attack] will greatly knock up players now",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15309,
+      "rowIndex": 15311,
       "section": "SpecialText",
       "rawKey": "specialtext_1458",
       "en": "Greatly increase the number of summoned bombers while using [Shield Recovery]",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15310,
+      "rowIndex": 15312,
       "section": "SpecialText",
       "rawKey": "specialtext_1459",
       "en": "The main gun can Fire from behind the water curtain, and Elite Catfish Warrior will join in battle.\\nNew skill: [Salvo Fire]—the main gun and map cannon will fire together",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15311,
+      "rowIndex": 15313,
       "section": "SpecialText",
       "rawKey": "specialtext_1460",
       "en": "New skill: [Salvo Fire]—the main gun and map cannon will fire together",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15312,
+      "rowIndex": 15314,
       "section": "SpecialText",
       "rawKey": "specialtext_1461",
       "en": "New skill: [Sweeping Laser], launch a laser to all players in a row",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15313,
+      "rowIndex": 15315,
       "section": "SpecialText",
       "rawKey": "specialtext_1462",
       "en": "The skill [Sweep Attack] will greatly knock up players now.\\nWhen using [Traction], Release [Tracking Laser] to players who have taken DMG",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15314,
+      "rowIndex": 15316,
       "section": "SpecialText",
       "rawKey": "specialtext_1463",
       "en": "After <color=yellow>completing 1 sence</color>, press \"<sprite name=sck102>\" to spend Soul Essence to revive yourself",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15315,
+      "rowIndex": 15317,
       "section": "SpecialText",
       "rawKey": "specialtext_1464",
       "en": "Auto-revive when defeating a Boss",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15316,
+      "rowIndex": 15318,
       "section": "SpecialText",
       "rawKey": "specialtext_1465",
       "en": "Shoot enemies: cause slow to enemies, and continuous hits will <color=yellow>imprison</color> enemies",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15317,
+      "rowIndex": 15319,
       "section": "SpecialText",
       "rawKey": "specialtext_1466",
       "en": "Click to quickly select a Talisman and activate in-game. After achieving Season Level 30, you can also select other Talismans",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15318,
+      "rowIndex": 15320,
       "section": "SpecialText",
       "rawKey": "specialtext_1467",
       "en": "This Season, we introduced a new gameplay—the Arcane Talisman. Upgrade your Talismans and inlay different Power Gems to unlock their hidden power, also we bring some Seasonal Rewards for our folks.",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15319,
+      "rowIndex": 15321,
       "section": "SpecialText",
       "rawKey": "specialtext_1468",
       "en": "Only available in Nightmare and Reincarnation difficulties. The Talisman Peddler will occur during your adventure, selling various Talismans and Power Gems Also, some Monsters obtain Talisman-exclusive enhancements, making them even tougher",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15320,
+      "rowIndex": 15322,
       "section": "SpecialText",
       "rawKey": "specialtext_1469",
       "en": "When using [Traction], Release [Tracking Laser] to players who have taken DMG",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15321,
+      "rowIndex": 15323,
       "section": "SpecialText",
       "rawKey": "specialtext_1470",
       "en": "After <color=yellow>completing 1 room</color> you can spend Soul Essence to revive yourself",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15322,
+      "rowIndex": 15324,
       "section": "SpecialText",
       "rawKey": "specialtext_1471",
       "en": "New Function unlocked! Click to select a default Talisman in the next game",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15323,
+      "rowIndex": 15325,
       "section": "SpecialText",
       "rawKey": "specialtext_1472",
       "en": "Cancel Usage",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15324,
+      "rowIndex": 15326,
       "section": "SpecialText",
       "rawKey": "specialtext_1473",
       "en": "Occult Scroll (Reset)",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15325,
+      "rowIndex": 15327,
       "section": "SpecialText",
       "rawKey": "specialtext_1474",
       "en": "Material",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15326,
+      "rowIndex": 15328,
       "section": "SpecialText",
       "rawKey": "specialtext_1475",
       "en": "Quick Fill",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15327,
+      "rowIndex": 15329,
       "section": "SpecialText",
       "rawKey": "specialtext_1476",
       "en": "Reforge affixes by consuming identical-named Talisman. Higher Talisman quality expands affix choices",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15328,
+      "rowIndex": 15330,
       "section": "SpecialText",
       "rawKey": "specialtext_1477",
       "en": "Talisman Vault",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15329,
+      "rowIndex": 15331,
       "section": "SpecialText",
       "rawKey": "specialtext_1478",
       "en": "Please Select a Talisman to bring into the Talisman Vault",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15330,
+      "rowIndex": 15332,
       "section": "SpecialText",
       "rawKey": "specialtext_1479",
       "en": "Each Talisman can store up to 3 affix sets",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15331,
+      "rowIndex": 15333,
       "section": "SpecialText",
       "rawKey": "specialtext_1480",
       "en": "Affix Set",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15332,
+      "rowIndex": 15334,
       "section": "SpecialText",
       "rawKey": "specialtext_1481",
       "en": "Disable Talisman Visual & Sound Effects",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15333,
+      "rowIndex": 15335,
       "section": "SpecialText",
       "rawKey": "specialtext_1482",
       "en": "Occult Scroll that can be Reset",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15334,
+      "rowIndex": 15336,
       "section": "SpecialText",
       "rawKey": "specialtext_1483",
       "en": "Affix features unlock at Legendary quality",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15335,
+      "rowIndex": 15337,
       "section": "SpecialText",
       "rawKey": "specialtext_1484",
       "en": "Auto-fill compatible Talisman & Material",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15336,
+      "rowIndex": 15338,
       "section": "SpecialText",
       "rawKey": "specialtext_1485",
       "en": "Current controller has not performed Calibrate Hotkey Mapping, Some buttons may malfunction.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15337,
+      "rowIndex": 15339,
       "section": "SpecialText",
       "rawKey": "specialtext_1486",
       "en": "Click to lock affix, excluding it from reforging",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15338,
+      "rowIndex": 15340,
       "section": "SpecialText",
       "rawKey": "specialtext_1487",
       "en": "You can lock up to 2 affixes",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15339,
+      "rowIndex": 15341,
       "section": "SpecialText",
       "rawKey": "specialtext_1488",
       "en": "Original Affix",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15340,
+      "rowIndex": 15342,
       "section": "SpecialText",
       "rawKey": "specialtext_1489",
       "en": "Select Affix Set Save Slot",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15341,
+      "rowIndex": 15343,
       "section": "SpecialText",
       "rawKey": "specialtext_1490",
       "en": "Do not bring in Affix Set",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15342,
+      "rowIndex": 15344,
       "section": "SpecialText",
       "rawKey": "specialtext_1491",
       "en": "Select Affix Set to bring in",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15343,
+      "rowIndex": 15345,
       "section": "SpecialText",
       "rawKey": "specialtext_1492",
       "en": "No Affix Set data available, cannot Select",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15344,
+      "rowIndex": 15346,
       "section": "SpecialText",
       "rawKey": "specialtext_1493",
       "en": "No Hero Core",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15345,
+      "rowIndex": 15347,
       "section": "SpecialText",
       "rawKey": "specialtext_1494",
       "en": "Select Affix Set to bring out",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15346,
+      "rowIndex": 15348,
       "section": "SpecialText",
       "rawKey": "specialtext_1495",
       "en": "New Function Unlock, click to select Talisman Affix to bring into the game",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15347,
+      "rowIndex": 15349,
       "section": "SpecialText",
       "rawKey": "specialtext_1496",
       "en": "Available Affixes",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15348,
+      "rowIndex": 15350,
       "section": "SpecialText",
       "rawKey": "specialtext_1497",
       "en": "Cheating",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15349,
+      "rowIndex": 15351,
       "section": "SpecialText",
       "rawKey": "specialtext_1498",
       "en": "Talisman Damage:",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15350,
+      "rowIndex": 15352,
       "section": "SpecialText",
       "rawKey": "specialtext_1499",
       "en": "The Affix feature is unlocked when a Talisman reaches Legendary quality; the corresponding Affix Set will be lost if the Talisman is discarded",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15351,
+      "rowIndex": 15353,
       "section": "SpecialText",
       "rawKey": "specialtext_1500",
       "en": "slot 1",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15352,
+      "rowIndex": 15354,
       "section": "SpecialText",
       "rawKey": "specialtext_1501",
       "en": "slot 2",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15353,
+      "rowIndex": 15355,
       "section": "SpecialText",
       "rawKey": "specialtext_1502",
       "en": "slot 3",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15354,
+      "rowIndex": 15356,
       "section": "SpecialText",
       "rawKey": "specialtext_1503",
       "en": "slot 4",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15355,
+      "rowIndex": 15357,
       "section": "SpecialText",
       "rawKey": "specialtext_1504",
       "en": "slot 5",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15356,
+      "rowIndex": 15358,
       "section": "SpecialText",
       "rawKey": "specialtext_1505",
       "en": "slot 6",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15357,
+      "rowIndex": 15359,
       "section": "SpecialText",
       "rawKey": "specialtext_1506",
       "en": "Fortune Card",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15358,
+      "rowIndex": 15360,
       "section": "SpecialText",
       "rawKey": "specialtext_1507",
       "en": "Dice Select",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15359,
+      "rowIndex": 15361,
       "section": "SpecialText",
       "rawKey": "specialtext_1508",
       "en": "Dice List",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15360,
+      "rowIndex": 15362,
       "section": "SpecialText",
       "rawKey": "specialtext_1509",
       "en": "Equippable :",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15361,
+      "rowIndex": 15363,
       "section": "SpecialText",
       "rawKey": "specialtext_1510",
       "en": "Combo",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15362,
+      "rowIndex": 15364,
       "section": "SpecialText",
       "rawKey": "specialtext_1511",
       "en": "Absorb",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15363,
+      "rowIndex": 15365,
       "section": "SpecialText",
       "rawKey": "specialtext_1512",
       "en": "Equip After Purchase",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15364,
+      "rowIndex": 15366,
       "section": "SpecialText",
       "rawKey": "specialtext_1513",
       "en": "Cang Jue",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15365,
+      "rowIndex": 15367,
       "section": "SpecialText",
       "rawKey": "specialtext_1514",
       "en": "Yoyo",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15366,
+      "rowIndex": 15368,
       "section": "SpecialText",
       "rawKey": "specialtext_1515",
       "en": "Viper Sight",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15367,
+      "rowIndex": 15369,
       "section": "SpecialText",
       "rawKey": "specialtext_1516",
       "en": "Armillary Sash",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15368,
+      "rowIndex": 15370,
       "section": "SpecialText",
       "rawKey": "specialtext_1517",
       "en": "Drift Shard",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15369,
+      "rowIndex": 15371,
       "section": "SpecialText",
       "rawKey": "specialtext_1518",
       "en": "Jackpot",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15370,
+      "rowIndex": 15372,
       "section": "SpecialText",
       "rawKey": "specialtext_1519",
       "en": "Fortune's Roll",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15371,
+      "rowIndex": 15373,
       "section": "SpecialText",
       "rawKey": "specialtext_1520",
       "en": "Season 6 Has Begun",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15372,
+      "rowIndex": 15374,
       "section": "SpecialText",
       "rawKey": "specialtext_1521",
       "en": "In this Season, we introduce a brand new gameplay: Fortune's Roll. Acquire diverse Dice, roll for the best outcomes, and equip them to harness their immense power. Seasonal rewards await you to acquire as well.",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15373,
+      "rowIndex": 15375,
       "section": "SpecialText",
       "rawKey": "specialtext_1522",
       "en": "Available only in Nightmare and Reincarnation Difficulty. Fortune Merchant will appear during the adventure, selling a variety of Dice. Some Enhanced Monsters have also obtained Dice blessings, making them even stronger.",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15374,
+      "rowIndex": 15376,
       "section": "SpecialText",
       "rawKey": "specialtext_1523",
       "en": "Season 6: Fortune's Roll. Each Season features its own unique Gameplay, and will be temporarily unavailable to players once the Season ends.",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15375,
+      "rowIndex": 15377,
       "section": "SpecialText",
       "rawKey": "specialtext_1524",
       "en": "Fortune cycles, great luck descends. Within the unseen, Dice containing unique powers of the world are born and scattered throughout perilous realms. It is said that those who obtain the dice can use their luck to turn danger into safety, change fate, and even accomplish the impossible. Heroes set out in search of these opportunities. Meanwhile, Monsters blessed by dice luck have become even more difficult to handle...",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15376,
+      "rowIndex": 15378,
       "section": "SpecialText",
       "rawKey": "specialtext_1525",
       "en": "During your adventure, you can obtain various enhanced Dice. By combining them, you gain unique and diverse abilities. At the same time, players must challenge enemies enhanced by Dice.",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15377,
+      "rowIndex": 15379,
       "section": "SpecialText",
       "rawKey": "specialtext_1526",
       "en": "· Dice",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15378,
+      "rowIndex": 15380,
       "section": "SpecialText",
       "rawKey": "specialtext_1527",
       "en": "Different Dice provide various buffs. Equip to receive the buffs. When you obtain a Dice, its number is unknown and must be determined by rolling. The higher the roll, the stronger the buff. To get higher-value Dice, you can use various Fortune Card to influence the roll. You have three Dice slots at first. Each time you defeat a Boss, you can Unlock a new Dice slot.",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15379,
+      "rowIndex": 15381,
       "section": "SpecialText",
       "rawKey": "specialtext_1528",
       "en": "Dice Gallery",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15380,
+      "rowIndex": 15382,
       "section": "SpecialText",
       "rawKey": "specialtext_1529",
       "en": "· Fortune Card",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15381,
+      "rowIndex": 15383,
       "section": "SpecialText",
       "rawKey": "specialtext_1530",
       "en": "When applied to Dice, Fortune Card affects roll outcomes and grants other mysterious effects",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15382,
+      "rowIndex": 15384,
       "section": "SpecialText",
       "rawKey": "specialtext_1531",
       "en": "· Fortune Merchant",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15383,
+      "rowIndex": 15385,
       "section": "SpecialText",
       "rawKey": "specialtext_1532",
       "en": "The new NPC Fortune Merchant will help out in Battle during the Season. It offer all kinds of Dice to assistance players in leveling up quickly. check the in-game Expedition for more details",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15384,
+      "rowIndex": 15386,
       "section": "SpecialText",
       "rawKey": "specialtext_1533",
       "en": "· Season Room Challenge",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15385,
+      "rowIndex": 15387,
       "section": "SpecialText",
       "rawKey": "specialtext_1534",
       "en": "Occasionally, when entering a new room, you may encounter a Season Room Challenge where all Monsters are empowered by Special Dice effects. Handle with care.",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15386,
+      "rowIndex": 15388,
       "section": "SpecialText",
       "rawKey": "specialtext_1535",
       "en": "Leaf Spirit",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15387,
+      "rowIndex": 15389,
       "section": "SpecialText",
       "rawKey": "specialtext_1536",
       "en": "Physical entity, Auto locks onto nearby enemies and fires projectiles that deal Corrosion DMG. Leaf Spirit inherits DMG Bonus from Yoyo's skill and disappears when HP reaches 0",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15388,
+      "rowIndex": 15390,
       "section": "SpecialText",
       "rawKey": "specialtext_1537",
       "en": "Lose 10 HP per second while Leaf Spirit is present",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15389,
+      "rowIndex": 15391,
       "section": "SpecialText",
       "rawKey": "specialtext_1538",
       "en": "+60 Attack Power per Ascension Level",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15390,
+      "rowIndex": 15392,
       "section": "SpecialText",
       "rawKey": "specialtext_1539",
       "en": "Attack Range",

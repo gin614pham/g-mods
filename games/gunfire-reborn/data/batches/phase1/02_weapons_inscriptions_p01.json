@@ -1248,7 +1248,7 @@
       "rowIndex": 318,
       "section": "NormalText",
       "rawKey": "weapon_desc_1509",
-      "en": "Fires darts that pierce enemies and ricochet off obstacles, obtaining resources and applying a tracking Ping on hit. Darts will track Pinged enemies after flying for a period of time.\\n<sprite name=icon_wpskill>Resource limit: $num. Select 1 enemy, summon 3 darts and make all darts on the field deal damage to it simultaneously",
+      "en": "Fires darts that pierce enemies and ricochet off obstacles, obtaining resources and applying a tracking Ping when darts hit enemies before ricocheting. Darts will track Pinged enemies after flying for a period of time.\\n<sprite name=icon_wpskill>Resource limit: $num. Select 1 enemy, summon 3 darts and make all darts on the field deal damage to it simultaneously",
       "zh": "发射可穿透敌人并在阻挡上反弹的飞镖，直接命中敌人时获得资源并施加追踪标记。飞镖飞行一段时间后会追踪标记敌人。\\n<sprite name=icon_wpskill>资源上限：$num。选择1名敌人，召唤3个飞镖并使场上全部飞镖同时对其造成伤害",
       "wrapFont": true
     },

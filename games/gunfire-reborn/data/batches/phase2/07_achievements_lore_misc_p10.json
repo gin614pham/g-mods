@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 7811,
+      "rowIndex": 7812,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1018",
       "en": "•Season Gameplay Available\\n•Moderately increased</color> drop rate of soul essence",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7812,
+      "rowIndex": 7813,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1029",
       "en": "Unavailable in current Season {0}",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7813,
+      "rowIndex": 7814,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1030",
       "en": "Enemies with enhanced affixes and stronger attributes appear",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7814,
+      "rowIndex": 7815,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1031",
       "en": "Various traps will appear in stages. Be Careful",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7815,
+      "rowIndex": 7816,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1032",
       "en": "Special Events will appear in the game, with higher difficulty but better bonus",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7816,
+      "rowIndex": 7817,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1033",
       "en": "Freely choose gameplay options to enrich game experience",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7817,
+      "rowIndex": 7818,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1034",
       "en": "You can spend soul essence in the preparation room to buy spiritual blessings",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7818,
+      "rowIndex": 7819,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1035",
       "en": "Merchants will appear in the game randomly. You can spend soul essence to buy enhanced occult scrolls and enhanced weapons",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7823,
+      "rowIndex": 7824,
       "section": "NormalText",
       "rawKey": "commondrop_desc_5535",
       "en": "Hatch a mysterious demon spirit",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7882,
+      "rowIndex": 7883,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16075",
       "en": "Clear [Spiritual Assault] once as [Momo].",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7883,
+      "rowIndex": 7884,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16076",
       "en": "Use [Momo] to cast [Ink Splash], or [Drawing Come True] 100 times in [Spiritual Assault]",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7895,
+      "rowIndex": 7896,
       "section": "NormalText",
       "rawKey": "model_desc_2043|model_desc_2225|model_desc_2045|model_desc_2226",
       "en": "Find the cover to avoid its aerial attacks",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7896,
+      "rowIndex": 7897,
       "section": "NormalText",
       "rawKey": "model_desc_2131",
       "en": "The weak point on abdominal would be available after breaking the shield. Be catious about its ranged attacks",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7939,
+      "rowIndex": 7940,
       "section": "NormalText",
       "rawKey": "conversation_desc_6095",
       "en": "Long Press {0} to Release",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7940,
+      "rowIndex": 7941,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1037",
       "en": "Teammates will be controlled by BOT if they leave or disconnect",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7941,
+      "rowIndex": 7942,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1205111|levelconfig_name_1205112|levelconfig_name_1205113|levelconfig_name_1205114|levelconfig_name_1205115|levelconfig_name_1205116|levelconfig_name_1205117|levelconfig_name_1205118|levelconfig_name_1205119",
       "en": "Beiting Remnant-Stage 3",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7942,
+      "rowIndex": 7943,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1203148|levelconfig_name_1203149|levelconfig_name_1203150|levelconfig_name_1203151|levelconfig_name_1203152|levelconfig_name_1203153|levelconfig_name_1203154|levelconfig_name_1203155|levelconfig_name_1203156|levelconfig_name_1203157",
       "en": "Beiting Remnant-Stage 2",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7958,
+      "rowIndex": 7959,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1145",
       "en": "1145",
@@ -149,7 +149,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7959,
+      "rowIndex": 7960,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1145",
       "en": "1145",
@@ -157,7 +157,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7960,
+      "rowIndex": 7961,
       "section": "NormalText",
       "rawKey": "achievement_name_1218",
       "en": "The Most Slient Winter",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7961,
+      "rowIndex": 7962,
       "section": "NormalText",
       "rawKey": "achievement_name_1219",
       "en": "Spirit and Shade",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7962,
+      "rowIndex": 7963,
       "section": "NormalText",
       "rawKey": "achievement_name_1220|state_name_33305|frame_name_1018",
       "en": "Frost Strike",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7963,
+      "rowIndex": 7964,
       "section": "NormalText",
       "rawKey": "achievement_name_1221|frame_name_1019",
       "en": "Poised Brush",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7964,
+      "rowIndex": 7965,
       "section": "NormalText",
       "rawKey": "achievement_desc_1218",
       "en": "Use Lyn to [execute] enemies 50 times through Frost Burial",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7965,
+      "rowIndex": 7966,
       "section": "NormalText",
       "rawKey": "achievement_desc_1219",
       "en": "Use Momo in Ink Shade or Ink Spirit status, accumulate duration 2000s",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7966,
+      "rowIndex": 7967,
       "section": "NormalText",
       "rawKey": "achievement_desc_1220",
       "en": "Obtain Lyn's exclusive level frame.",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7967,
+      "rowIndex": 7968,
       "section": "NormalText",
       "rawKey": "achievement_desc_1221",
       "en": "Obtain Momo's exclusive level frame.",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7968,
+      "rowIndex": 7969,
       "section": "NormalText",
       "rawKey": "frame_desc_1018",
       "en": "Use Lyn to execute all bosses in this game, solo finish Nightmare or higher difficulty (must defeat Pole Monarch or Gluttony)",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7969,
+      "rowIndex": 7970,
       "section": "NormalText",
       "rawKey": "frame_desc_1019",
       "en": "Ink Point reaches 180 points",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7989,
+      "rowIndex": 7990,
       "section": "NormalText",
       "rawKey": "pay_name_2021",
       "en": "Realm of Frost and Inkwash",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7990,
+      "rowIndex": 7991,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1519|unlock_unlockdesc_1520|unlock_unlockdesc_1521|unlock_unlockdesc_1522",
       "en": "[Realm of Frost and Inkwash] Exclusive Weapons",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7991,
+      "rowIndex": 7992,
       "section": "NormalText",
       "rawKey": "emoticon_name_1057",
       "en": "Assistance",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7992,
+      "rowIndex": 7993,
       "section": "NormalText",
       "rawKey": "emoticon_name_1058",
       "en": "Look on",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7993,
+      "rowIndex": 7994,
       "section": "NormalText",
       "rawKey": "frame_desc_2024|achievement_desc_1216|frame_desc_2046",
       "en": "Win a game as Lyn.",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7994,
+      "rowIndex": 7995,
       "section": "NormalText",
       "rawKey": "frame_desc_2025|achievement_desc_1217|frame_desc_2047",
       "en": "Win a game as Momo.",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8000,
+      "rowIndex": 8001,
       "section": "NormalText",
       "rawKey": "emoticon_name_1059|hallgoods_name_1017",
       "en": "Surrender",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8001,
+      "rowIndex": 8002,
       "section": "NormalText",
       "rawKey": "emoticon_name_1060|hallgoods_name_1018",
       "en": "Furious",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8002,
+      "rowIndex": 8003,
       "section": "NormalText",
       "rawKey": "frame_name_1017|newseason_name_1003|hallgoods_name_1021",
       "en": "Demon Vanquishment",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8056,
+      "rowIndex": 8057,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16094",
       "en": "Clear [Spiritual Assault] once as [Lyn].",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8057,
+      "rowIndex": 8058,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16095",
       "en": "Use [Lyn] to cast Frozen Grenade or Frost Burial 100 times in [Spiritual Assault]",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8155,
+      "rowIndex": 8156,
       "section": "NormalText",
       "rawKey": "model_desc_4310",
       "en": "Pay attention to avoid traps. You can also use Dash to pass through traps if necessary.",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8160,
+      "rowIndex": 8161,
       "section": "NormalText",
       "rawKey": "conversation_desc_1121",
       "en": "Select",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8168,
+      "rowIndex": 8169,
       "section": "NormalText",
       "rawKey": "clientsg_name_1111|clientsg_name_1113",
       "en": "Abandon",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8169,
+      "rowIndex": 8170,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1111",
       "en": "Are you sure you want to abandon reconnection?\\n<size=18><color=#FF1717>(Abandoning will return to the lobby)</color></size>",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8170,
+      "rowIndex": 8171,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1112",
       "en": "You have an ongoing multiplayer adventure. Would you like to reconnect?",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8171,
+      "rowIndex": 8172,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1113",
       "en": "Are you sure you want to abandon reconnection?\\n<size=18><color=#FF1717>(Abandoning will continue this adventure alone)</color></size>",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8172,
+      "rowIndex": 8173,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1114",
       "en": "The host for this battle has changed. Would you like to join the new host's adventure ?\\n<size=18><color=#FF1717>(Click confirm to attempt joining, but some battle data may be lost)</color></size>",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8173,
+      "rowIndex": 8174,
       "section": "NormalText",
       "rawKey": "clientsg_name_1115|clientsg_name_1116",
       "en": "Save Feedback",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8174,
+      "rowIndex": 8175,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1115",
       "en": "Thank you for your feedback and patience. We will verify and provide a backup save as soon as possible.",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8177,
+      "rowIndex": 8178,
       "section": "NormalText",
       "rawKey": "clientsg_name_1112|clientsg_name_1114",
       "en": "Reconnect",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8178,
+      "rowIndex": 8179,
       "section": "NormalText",
       "rawKey": "clientsg_name_1117",
       "en": "Delete",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8179,
+      "rowIndex": 8180,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1116",
       "en": "Compensation for your reported save loss issue has been sent. Please check save <color=#17a002>{0}</color> in record",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8180,
+      "rowIndex": 8181,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1117",
       "en": "Confirm to delete the current pack?",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8186,
+      "rowIndex": 8187,
       "section": "NormalText",
       "rawKey": "achievement_name_1216",
       "en": "Victory of Lyn",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8187,
+      "rowIndex": 8188,
       "section": "NormalText",
       "rawKey": "achievement_name_1217",
       "en": "Victory of Momo",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8188,
+      "rowIndex": 8189,
       "section": "NormalText",
       "rawKey": "model_desc_2182|model_desc_2183|model_desc_3183",
       "en": "Keep distance and avoid the ground slam from Desert Titan. Use fire DMG to attack its weak point on the abdomen!",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8189,
+      "rowIndex": 8190,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2182",
       "en": "Its enormous stature makes it a special anomaly even among the insect clan. Beneath its slow movements lies immense power which can crush any enemy in its path.",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8190,
+      "rowIndex": 8191,
       "section": "NormalText",
       "rawKey": "coursewindows_name_2015",
       "en": "New Content Unlocked",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8192,
+      "rowIndex": 8193,
       "section": "NormalText",
       "rawKey": "standbyaction_name_10003|hallgoods_name_1022",
       "en": "Unexpected Surprise",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8193,
+      "rowIndex": 8194,
       "section": "NormalText",
       "rawKey": "standbyaction_unlock_10001|standbyaction_desc_10001",
       "en": "Rewards for Season 1. Seasonal Store Purchase",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8194,
+      "rowIndex": 8195,
       "section": "NormalText",
       "rawKey": "standbyaction_unlock_10002|standbyaction_desc_10002",
       "en": "Rewards for Season 2. Seasonal Store Purchase",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8285,
+      "rowIndex": 8286,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16096|newunlock_desc_16097",
       "en": "Unlock 1 staff",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8291,
+      "rowIndex": 8292,
       "section": "NormalText",
       "rawKey": "emoticon_unlockdesc_1052|emoticon_unlockdesc_1056|newunlock_desc_16090|newunlock_desc_16092",
       "en": "Unlock Lyn",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8292,
+      "rowIndex": 8293,
       "section": "NormalText",
       "rawKey": "emoticon_unlockdesc_1057|emoticon_unlockdesc_1058|newunlock_desc_16091|newunlock_desc_16093",
       "en": "Unlock Momo",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8300,
+      "rowIndex": 8301,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1119",
       "en": "Soul essences will exceed the limit after claiming the reward, and the excess will not be counted. Continue to claim?",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8301,
+      "rowIndex": 8302,
       "section": "NormalText",
       "rawKey": "conversation_desc_1122",
       "en": "Lock/Unlock (Demon Spirit)",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8321,
+      "rowIndex": 8322,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1120",
       "en": "Using only P2P connections may lead to combat failure and unstable connections of in-game teammates, <color=red>please proceed with caution</color>. Do you want to change the setting?",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8328,
+      "rowIndex": 8329,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1146",
       "en": "1146",
@@ -549,7 +549,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8329,
+      "rowIndex": 8330,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1146",
       "en": "1146",
@@ -557,7 +557,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8330,
+      "rowIndex": 8331,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1121",
       "en": "You have remaining chance to select Occult Scrolls, quit or not?",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8331,
+      "rowIndex": 8332,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1122",
       "en": "The talent system has been updated, all soul essence has been refunded, please reallocate them.",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8336,
+      "rowIndex": 8337,
       "section": "NormalText",
       "rawKey": "clientsg_name_1123",
       "en": "Talent Reset",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8337,
+      "rowIndex": 8338,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1123",
       "en": "Confirm to reset all talents?\\n<size=18>(After reset, <color=#17a002>Talent Essence</color> will be refunded, can only be used for talent upgrades)</size>",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8339,
+      "rowIndex": 8340,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1124",
       "en": "Some talents will be reset due to insufficient level, confirm to continue?",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8350,
+      "rowIndex": 8351,
       "section": "NormalText",
       "rawKey": "conversation_desc_1123",
       "en": "Back",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8351,
+      "rowIndex": 8352,
       "section": "NormalText",
       "rawKey": "conversation_desc_1124",
       "en": "Next",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8359,
+      "rowIndex": 8360,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1111",
       "en": "\"Golden Touch\" talent will help you to auto-recycle the dropped weapons/Occult Scrolls when you enter the next stage.",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8360,
+      "rowIndex": 8361,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1112",
       "en": "Not all of the weapons used by Lyn can hit the Weak Spot.",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8381,
+      "rowIndex": 8382,
       "section": "NormalText",
       "rawKey": "task_name_1014",
       "en": "Store VIP (Ⅰ)",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8382,
+      "rowIndex": 8383,
       "section": "NormalText",
       "rawKey": "task_desc_1014|task_desc_1214",
       "en": "Limit total purchases to 2 items when interacting with the next 1 Peddlers",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8383,
+      "rowIndex": 8384,
       "section": "NormalText",
       "rawKey": "task_restriction_1014_2|task_restriction_1114_2|task_restriction_1214_2",
       "en": "Trade Done",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8384,
+      "rowIndex": 8385,
       "section": "NormalText",
       "rawKey": "task_debuff_1014_1",
       "en": "5% chance to obtain a Cursed Scroll when buying Weapons or Occult Scrolls from Peddler",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8385,
+      "rowIndex": 8386,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10006|hallgoods_name_1031",
       "en": "Crystal Pecker",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8386,
+      "rowIndex": 8387,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10007|hallgoods_name_1032",
       "en": "Snowy Plum",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8420,
+      "rowIndex": 8421,
       "section": "NormalText",
       "rawKey": "conversation_desc_1125",
       "en": "Switch description",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8421,
+      "rowIndex": 8422,
       "section": "NormalText",
       "rawKey": "conversation_desc_1126",
       "en": "Activate/Ineffective",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8422,
+      "rowIndex": 8423,
       "section": "NormalText",
       "rawKey": "conversation_desc_1127",
       "en": "Ping/Cancel",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8423,
+      "rowIndex": 8424,
       "section": "NormalText",
       "rawKey": "conversation_desc_1128",
       "en": "Visit Star Envoy",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8424,
+      "rowIndex": 8425,
       "section": "NormalText",
       "rawKey": "conversation_desc_1129",
       "en": "Mark as \"unimportant\"",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8425,
+      "rowIndex": 8426,
       "section": "NormalText",
       "rawKey": "conversation_desc_1130",
       "en": "Temporary Backpack (Hold)",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8426,
+      "rowIndex": 8427,
       "section": "NormalText",
       "rawKey": "coursewindows_name_2035",
       "en": "Link Activation",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8427,
+      "rowIndex": 8428,
       "section": "NormalText",
       "rawKey": "coursewindows_desc_2035",
       "en": "Designate 1 Link, cost Occult Scrolls to activate Progression <color=#6BDCDC>+1</color>",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8428,
+      "rowIndex": 8429,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1001_1",
       "en": "1.5x DMG to HP, 0.75x DMG to Armor/Shield. May cause <color=#D95800>Burning</color>Effect",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8429,
+      "rowIndex": 8430,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1001_2",
       "en": "<color=#D95800>Burning</color>Effect: Deals continuous DMG to the enemy for 5s",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8430,
+      "rowIndex": 8431,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1002_1",
       "en": "1.5x DMG to Armor, 0.75x DMG to HP/Shield. May cause <color=#009a02>Decay</color>Effect",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8431,
+      "rowIndex": 8432,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1002_2",
       "en": "<color=#009a02>Decay</color>Effect: Decreases enemy's movement speed for 5s",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8432,
+      "rowIndex": 8433,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1003_1",
       "en": "1.5x DMG to Shield, 0.75x DMG to HP/Armor. May cause <color=#0bb9f1>Shock</color>Effect",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8433,
+      "rowIndex": 8434,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1003_2",
       "en": "<color=#0bb9f1>Shock</color>Effect: Deals more DMG to the target for 5s",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8434,
+      "rowIndex": 8435,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1004_1",
       "en": "<color=#D95800>Burning</color>Effect+<color=#009a02>Decay</color>Effect",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8435,
+      "rowIndex": 8436,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1004_2",
       "en": "Deals additional AoE DMG and knocks back surrounding enemies",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8436,
+      "rowIndex": 8437,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1005_1",
       "en": "<color=#D95800>Burning</color>Effect+<color=#0bb9f1>Shock</color>Effect",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8437,
+      "rowIndex": 8438,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1005_2",
       "en": "Confuses and prevents enemies from attacking the player, and makes them prioritize attacking other nearby allies",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8438,
+      "rowIndex": 8439,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1006_1",
       "en": "<color=#009a02>Decay</color>Effect+<color=#0bb9f1>Shock</color>Effect",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8439,
+      "rowIndex": 8440,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1006_2",
       "en": "Deals stackable true DMG over time on enemies, up to 9 stacks",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8440,
+      "rowIndex": 8441,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1008_1",
       "en": "DMG will not be affected by defense types of enemies or any additional bonuses",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8441,
+      "rowIndex": 8442,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1008_2",
       "en": "Example: The bullet of Bloody Drill can penetrate enemies and cause Bleeding Effect, dealing true DMG to enemies over time",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8442,
+      "rowIndex": 8443,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1009_1",
       "en": "Shoot weak spots will gain weapon DMG bonuses. The bonuses is relevant to CritX.",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8443,
+      "rowIndex": 8444,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1010_1",
       "en": "Weapon-specific DMG type; can deal multiple times DMG based on Lucky Shot chance. The color of the DMG number will be changed according to the DMG multipler, <color=#FF8500>2x</color>, <color=#D900FF>3x</color>, <color=#FF000F>4x and above</color>",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8444,
+      "rowIndex": 8445,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1010_2",
       "en": "Example: 220% Lucky Shot chance, with a 20% chance to deal <color=#FF000F>4x</color> DMG, or deal <color=#D900FF>3x</color> DMG",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8445,
+      "rowIndex": 8446,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1011_1",
       "en": "Launcher-specific DMG type; bonuses from both weapon DMG and skill DMG, but usually cannot trigger Crit Hits by hitting weak spots",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8446,
+      "rowIndex": 8447,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1012_1",
       "en": "Can block DMG, automatically recovers after taking no DMG for a while",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8447,
+      "rowIndex": 8448,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1013_1",
       "en": "Can block DMG, cannot auto-recover, usually recover by hero mechanisms",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8448,
+      "rowIndex": 8449,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1014_1",
       "en": "Cannot auto-recover, down and fail when HP is reduced to 0, usually recover by buns",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8449,
+      "rowIndex": 8450,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1015_1",
       "en": "When DMG taken is more than 0%, reduces DMG received based on current percentage. When DMG taken is less than 0%, increases DMG received based on current percentage",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8450,
+      "rowIndex": 8451,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1015_2",
       "en": "Example: \\nWith 40% DMG Resistance, receiving 100 DMG results in 60 actual DMG\\nWith -40% DMG Resistance, receiving 100 DMG results in 140 actual DMG",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8451,
+      "rowIndex": 8452,
       "section": "NormalText",
       "rawKey": "advancedmanual_desc_1016_1",
       "en": "Some parts of certain monsters are exceptionally hard, can reduce or even immune to DMG",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8454,
+      "rowIndex": 8455,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1147",
       "en": "1147",
@@ -941,7 +941,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8455,
+      "rowIndex": 8456,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1147",
       "en": "1147",
@@ -949,7 +949,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 8472,
+      "rowIndex": 8473,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1004",
       "en": "Combustion",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8473,
+      "rowIndex": 8474,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1005",
       "en": "Manipulation",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8474,
+      "rowIndex": 8475,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1006",
       "en": "Miasma",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8475,
+      "rowIndex": 8476,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1008",
       "en": "True DMG",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8476,
+      "rowIndex": 8477,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1011",
       "en": "Explosion DMG",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8477,
+      "rowIndex": 8478,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1013",
       "en": "Armor",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8478,
+      "rowIndex": 8479,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1015",
       "en": "DMG Resistance",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8479,
+      "rowIndex": 8480,
       "section": "NormalText",
       "rawKey": "advancedmanual_name_1016",
       "en": "DMG Reduction",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8483,
+      "rowIndex": 8484,
       "section": "NormalText",
       "rawKey": "commondrop_name_5540",
       "en": "Blank Scrolls",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8484,
+      "rowIndex": 8485,
       "section": "NormalText",
       "rawKey": "commondrop_desc_5540",
       "en": "No effect: can be used as material at Star Envoy.",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8512,
+      "rowIndex": 8513,
       "section": "NormalText",
       "rawKey": "task_name_1114",
       "en": "Store VIP (Ⅱ)",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8513,
+      "rowIndex": 8514,
       "section": "NormalText",
       "rawKey": "task_name_1214",
       "en": "Store VIP (Ⅲ)",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8514,
+      "rowIndex": 8515,
       "section": "NormalText",
       "rawKey": "task_name_1301",
       "en": "Spiritual Surge",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8515,
+      "rowIndex": 8516,
       "section": "NormalText",
       "rawKey": "task_desc_1114",
       "en": "Limit total purchases to 2 items when interacting with the next 2 Peddlers",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8516,
+      "rowIndex": 8517,
       "section": "NormalText",
       "rawKey": "task_buff_1214_1",
       "en": "Peddler's Item Slot+1, with a small chance of enhanced items appearing.",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8517,
+      "rowIndex": 8518,
       "section": "NormalText",
       "rawKey": "task_debuff_1114_1",
       "en": "10% chance to obtain a Cursed Scroll when buying Weapons or Occult Scrolls from Peddler",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8518,
+      "rowIndex": 8519,
       "section": "NormalText",
       "rawKey": "task_debuff_1214_1",
       "en": "During your next 2 Peddlers visiting, their last 3 items will become random items.",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8519,
+      "rowIndex": 8520,
       "section": "NormalText",
       "rawKey": "conversation_desc_1131",
       "en": "Temporary Backpack",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8520,
+      "rowIndex": 8521,
       "section": "NormalText",
       "rawKey": "conversation_desc_1132",
       "en": "Equip",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8530,
+      "rowIndex": 8531,
       "section": "NormalText",
       "rawKey": "task_buff_1302_1",
       "en": "Obtain 2 enhanced Occult Scrolls with an initial quality of normal after 4 scenes",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8535,
+      "rowIndex": 8536,
       "section": "NormalText",
       "rawKey": "task_name_1016",
       "en": "Daul Chance (Ⅰ)",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8536,
+      "rowIndex": 8537,
       "section": "NormalText",
       "rawKey": "task_name_1116",
       "en": "Daul Chance (Ⅱ)",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8537,
+      "rowIndex": 8538,
       "section": "NormalText",
       "rawKey": "task_name_1216",
       "en": "Daul Chance (Ⅲ)",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8538,
+      "rowIndex": 8539,
       "section": "NormalText",
       "rawKey": "task_buff_1016_1|task_buff_1116_1",
       "en": "After completing the Quest, remove all of your debuffs from all failed Quests",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8539,
+      "rowIndex": 8540,
       "section": "NormalText",
       "rawKey": "task_buff_1216_1",
       "en": "Remove all of your debuffs from all failed Quests immediately",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8541,
+      "rowIndex": 8542,
       "section": "NormalText",
       "rawKey": "task_restriction_1014_1|task_restriction_1114_1|task_restriction_1214_1",
       "en": "Purchase Limit",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8556,
+      "rowIndex": 8557,
       "section": "NormalText",
       "rawKey": "task_name_1017",
       "en": "Random Play (Ⅰ)",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8557,
+      "rowIndex": 8558,
       "section": "NormalText",
       "rawKey": "task_name_1117",
       "en": "Random Play (Ⅱ)",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8558,
+      "rowIndex": 8559,
       "section": "NormalText",
       "rawKey": "task_desc_1017",
       "en": "Complete the task target of a random normal task：",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8559,
+      "rowIndex": 8560,
       "section": "NormalText",
       "rawKey": "task_buff_1017_1",
       "en": "Accept 1 additional task and gain 1 task refresh chances",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8561,
+      "rowIndex": 8562,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1094",
       "en": "Kill [Bomber] 10 times.",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8562,
+      "rowIndex": 8563,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1095",
       "en": "Kill [Desert Fly] 50 times.",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8563,
+      "rowIndex": 8564,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1096",
       "en": "Kill [Spider Hunter] 20 times on elite or higher difficulty",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8564,
+      "rowIndex": 8565,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1099",
       "en": "Kill [Shieldant] 10 times.",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8565,
+      "rowIndex": 8566,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1100",
       "en": "Kill [GOLEM] 3 times on elite or higher difficulty",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8566,
+      "rowIndex": 8567,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1101",
       "en": "Kill [Elite Spider Hunter] 5 times.",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8568,
+      "rowIndex": 8569,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1127",
       "en": "You have remaining Select chances, sure to give up?",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8569,
+      "rowIndex": 8570,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1128",
       "en": "Your options will be applied to the selected set after quitting this interface. Sure to quit?",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8571,
+      "rowIndex": 8572,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1129",
       "en": "Save the changes?\\n(Auto add if links lack)",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8572,
+      "rowIndex": 8573,
       "section": "NormalText",
       "rawKey": "task_name_1217",
       "en": "Random Play (Ⅲ)",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8573,
+      "rowIndex": 8574,
       "section": "NormalText",
       "rawKey": "task_desc_1117",
       "en": "Complete the task target of a random rare task：",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8574,
+      "rowIndex": 8575,
       "section": "NormalText",
       "rawKey": "task_desc_1217",
       "en": "Complete the task target of a random legendary task：",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8575,
+      "rowIndex": 8576,
       "section": "NormalText",
       "rawKey": "task_buff_1117_1",
       "en": "Accept 1 additional task and gain 2 task refresh chances",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8576,
+      "rowIndex": 8577,
       "section": "NormalText",
       "rawKey": "task_buff_1217_1",
       "en": "Accept 1 additional task and gain 3 task refresh chances",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8577,
+      "rowIndex": 8578,
       "section": "NormalText",
       "rawKey": "task_punishment_1017",
       "en": "-1 the number of tasks provided by the next Training Master",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8578,
+      "rowIndex": 8579,
       "section": "NormalText",
       "rawKey": "task_punishment_1117",
       "en": "-1 the number of tasks provided by the next Training Master and the max task quality is rare",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8579,
+      "rowIndex": 8580,
       "section": "NormalText",
       "rawKey": "task_punishment_1217",
       "en": "-1 the number of tasks provided by the next Training Master and the max task quality is normal",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8660,
+      "rowIndex": 8661,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1523",
       "en": "Talent reaches Lv. 30.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8661,
+      "rowIndex": 8662,
       "section": "NormalText",
       "rawKey": "emoticon_name_1061|hallgoods_name_1025",
       "en": "Facepalm",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8662,
+      "rowIndex": 8663,
       "section": "NormalText",
       "rawKey": "emoticon_name_1062|hallgoods_name_1026",
       "en": "Sneer",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8663,
+      "rowIndex": 8664,
       "section": "NormalText",
       "rawKey": "standbyaction_desc_10003|standbyaction_unlock_10003",
       "en": "Rewards for Season 3. Seasonal Store Purchase",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8731,
+      "rowIndex": 8732,
       "section": "NormalText",
       "rawKey": "conversation_desc_1133",
       "en": "Editor",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8781,
+      "rowIndex": 8782,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1130",
       "en": "Do you want to skip the guide?",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8784,
+      "rowIndex": 8785,
       "section": "NormalText",
       "rawKey": "standbyaction_name_10004|hallgoods_name_1030",
       "en": "Lightning Activation",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8785,
+      "rowIndex": 8786,
       "section": "NormalText",
       "rawKey": "conversation_desc_1134",
       "en": "Continue",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8794,
+      "rowIndex": 8795,
       "section": "NormalText",
       "rawKey": "coursewindows_desc_2036",
       "en": "Consume Occult Scroll, summon starlight. Depending on the starlight color, obtain different Occult Scroll rewards.",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8798,
+      "rowIndex": 8799,
       "section": "NormalText",
       "rawKey": "wordtips_name_1026",
       "en": "<sprite name=img_hourglass><space=0.3em>Link cooldown",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8799,
+      "rowIndex": 8800,
       "section": "NormalText",
       "rawKey": "wordtips_desc_1026",
       "en": "Affected by [CD recovery speed], the higher the recovery speed bonus, the shorter the CD",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8800,
+      "rowIndex": 8801,
       "section": "NormalText",
       "rawKey": "coursewindows_name_2036",
       "en": "Starlight Reception",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8804,
+      "rowIndex": 8805,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1266",
       "en": "Kill [Fiddler Crab] 20 times.",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8884,
+      "rowIndex": 8885,
       "section": "NormalText",
       "rawKey": "bossrelic_name_51001",
       "en": "Golem Trial",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8885,
+      "rowIndex": 8886,
       "section": "NormalText",
       "rawKey": "bossrelic_name_51006",
       "en": "Ichthyosaurus Strike Trial",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8886,
+      "rowIndex": 8887,
       "section": "NormalText",
       "rawKey": "bossrelic_name_51007",
       "en": "Lu Wu Trial",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8887,
+      "rowIndex": 8888,
       "section": "NormalText",
       "rawKey": "bossrelic_name_51008",
       "en": "Ichthyosaurus Poison Trial",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8888,
+      "rowIndex": 8889,
       "section": "NormalText",
       "rawKey": "bossrelic_desc_51001_1",
       "en": "When Boss loses a certain percentage of its Total HP, it will summon meteors to attack. The number of meteors summoned will increase gradually",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8889,
+      "rowIndex": 8890,
       "section": "NormalText",
       "rawKey": "bossrelic_desc_51006_1",
       "en": "The Boss's skill release will trigger a Fish Dragon wave",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8890,
+      "rowIndex": 8891,
       "section": "NormalText",
       "rawKey": "bossrelic_desc_51007_1",
       "en": "Boss gains temporary Shield for 12s with certain skills",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8891,
+      "rowIndex": 8892,
       "section": "NormalText",
       "rawKey": "bossrelic_desc_51008_1",
       "en": "When Boss loses a certain percentage of its Total HP, it will summon poison balls to attack. The number of poison balls summoned will increase gradually",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8895,
+      "rowIndex": 8896,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1001",
       "en": "Elemental Codex · Weapon",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8896,
+      "rowIndex": 8897,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1002",
       "en": "Elemental Codex · Primary Skill",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8897,
+      "rowIndex": 8898,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1003",
       "en": "Elemental Codex · Secondary Skill",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8898,
+      "rowIndex": 8899,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1004",
       "en": "Arcane Study · Primary Skill",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8899,
+      "rowIndex": 8900,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1005",
       "en": "Swift Adaption · Secondary Skill",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8900,
+      "rowIndex": 8901,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1006",
       "en": "Streaking Meteor · Link DMG",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8921,
+      "rowIndex": 8922,
       "section": "NormalText",
       "rawKey": "throw_desc_1427",
       "en": "Punch forward and deal {0} normal DMG to enemies within 7 meters.<br><color=#E0C480>Obtain 1 stack of \"Fist Sensation\" for every 1 meter moving (lasting for 2s).</color> +5% DMG of your next Striking Punch for each \"Fist Sensation\" stack.",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8935,
+      "rowIndex": 8936,
       "section": "NormalText",
       "rawKey": "commondrop_desc_5543",
       "en": "a normal talisman",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8943,
+      "rowIndex": 8944,
       "section": "NormalText",
       "rawKey": "model_desc_2133",
       "en": "Watch out for melee attacks and dodge them in time, and use weapons with Lightning DMG to break its Shield more easily",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8945,
+      "rowIndex": 8946,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1007",
       "en": "Echoing Sigil · Weapon",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8967,
+      "rowIndex": 8968,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1008",
       "en": "Critical Eye · Weapon",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8968,
+      "rowIndex": 8969,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1009",
       "en": "Shadow Strike · Weapon",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8969,
+      "rowIndex": 8970,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1010",
       "en": "Shadow Strike · Primary Skill",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8970,
+      "rowIndex": 8971,
       "section": "NormalText",
       "rawKey": "suitpresettemplate_name_1011",
       "en": "Thunderstorm · Link DMG",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8982,
+      "rowIndex": 8983,
       "section": "NormalText",
       "rawKey": "conversation_desc_1135",
       "en": "Visit Talisman Peddler",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8999,
+      "rowIndex": 9000,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1148",
       "en": "1148",
@@ -1621,7 +1621,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9000,
+      "rowIndex": 9001,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1149",
       "en": "1149",
@@ -1629,7 +1629,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9001,
+      "rowIndex": 9002,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1150",
       "en": "1150",
@@ -1637,7 +1637,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9002,
+      "rowIndex": 9003,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1151",
       "en": "1151",
@@ -1645,7 +1645,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9003,
+      "rowIndex": 9004,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1148",
       "en": "1148",
@@ -1653,7 +1653,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9004,
+      "rowIndex": 9005,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1149",
       "en": "1149",
@@ -1661,7 +1661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9005,
+      "rowIndex": 9006,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1150",
       "en": "1150",
@@ -1669,7 +1669,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9006,
+      "rowIndex": 9007,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1151|roomchallenge_windesc_3001_1157|roomchallenge_windesc_3001_1158",
       "en": "1151",
@@ -1677,7 +1677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9007,
+      "rowIndex": 9008,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_name_1001",
       "en": "Single-Core Pack (1+8)",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9008,
+      "rowIndex": 9009,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_name_1002",
       "en": "Single-Core Pack (1+6)",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9009,
+      "rowIndex": 9010,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_name_1003",
       "en": "Non-Core Pack (0+12)",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9010,
+      "rowIndex": 9011,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_name_1004",
       "en": "Single-Core Pack (1+4)",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9011,
+      "rowIndex": 9012,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_name_1005",
       "en": "Dual-Core Pack (2+2)",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9012,
+      "rowIndex": 9013,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_desc_1001",
       "en": "Basic pack type, without special effect",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9013,
+      "rowIndex": 9014,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_desc_1002",
       "en": "The cooldown time of the Links in Pack is halved",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9014,
+      "rowIndex": 9015,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_desc_1003",
       "en": "Dropped Occult Scroll always be [Curiosity Box]",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9015,
+      "rowIndex": 9016,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_desc_1004",
       "en": "1.For each Link activated, you can click the button in the Link Interface and obtain 1 from 3 secondary links\\n2.After activated, Link's activation progression will no longer decrease",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9016,
+      "rowIndex": 9017,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_desc_1005",
       "en": "1.Except in Scene 1 Ready Room, Star Envoy only provides Starlight Reception service\\n2.Blank Scrolls and Normal Scrolls have an increased chance to obtain advanced Starlight during Starlight Reception",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9017,
+      "rowIndex": 9018,
       "section": "NormalText",
       "rawKey": "cardpacktemplate_unlock_1002",
       "en": "Unlock at Season Level 35",

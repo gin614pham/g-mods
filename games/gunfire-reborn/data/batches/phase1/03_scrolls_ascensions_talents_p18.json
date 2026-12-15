@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 8460,
+      "rowIndex": 8461,
       "section": "NormalText",
       "rawKey": "state_desc_33338_1",
       "en": "Lose 1 Exclusive Inscription",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8461,
+      "rowIndex": 8462,
       "section": "NormalText",
       "rawKey": "state_desc_33383_1",
       "en": "+100% Elemental Effect Chance of Demon Spirit",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8462,
+      "rowIndex": 8463,
       "section": "NormalText",
       "rawKey": "state_desc_33385_1",
       "en": "+(30*n)% Skill DMG",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8463,
+      "rowIndex": 8464,
       "section": "NormalText",
       "rawKey": "state_desc_33398_1",
       "en": "+{0}% weapon DMG. Lucky Shot Chance +{1}%",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8464,
+      "rowIndex": 8465,
       "section": "NormalText",
       "rawKey": "state_desc_33406_1",
       "en": "Spiritual Flame damage increases by (n*15)%",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8465,
+      "rowIndex": 8466,
       "section": "NormalText",
       "rawKey": "state_desc_33408_1",
       "en": "Current speed bonus: (n)%",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8466,
+      "rowIndex": 8467,
       "section": "NormalText",
       "rawKey": "state_desc_33408_2",
       "en": "Current speed bonus: (n)%",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8467,
+      "rowIndex": 8468,
       "section": "NormalText",
       "rawKey": "state_desc_33409_1",
       "en": "+(n*50)% weapon DMG",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8468,
+      "rowIndex": 8469,
       "section": "NormalText",
       "rawKey": "state_desc_33411_1",
       "en": "RoF +(n*30)%",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8469,
+      "rowIndex": 8470,
       "section": "NormalText",
       "rawKey": "state_desc_33412_1",
       "en": "+(n*50)% Movement Speed, there is a (n*40)% chance to add 1 projectile when shooting",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8470,
+      "rowIndex": 8471,
       "section": "NormalText",
       "rawKey": "state_desc_33418_1",
       "en": "Max shield +(n*1%)",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8471,
+      "rowIndex": 8472,
       "section": "NormalText",
       "rawKey": "state_desc_32632_1",
       "en": "+((50*lvl)*n)% weapon DMG",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8485,
+      "rowIndex": 8486,
       "section": "NormalText",
       "rawKey": "relic_name_5887|relic_name_5888|relic_name_5889",
       "en": "Mysterious Occult Scrolls",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8486,
+      "rowIndex": 8487,
       "section": "NormalText",
       "rawKey": "relic_desc_5878_1",
       "en": "50% chance to get 1 extra recovery time when the secondary skill use < 50%; +60% secondary skill DMG when secondary skill use ≥ 50%",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8487,
+      "rowIndex": 8488,
       "section": "NormalText",
       "rawKey": "relic_desc_5878_2",
       "en": "50% chance to get 1 extra recovery time when the secondary skill recovers its usage times. +100% secondary skill DMG when the secondary skill use ≥ 50%.",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8488,
+      "rowIndex": 8489,
       "section": "NormalText",
       "rawKey": "relic_desc_5879_1",
       "en": "Peddler always has 1 Occult Scrolls",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8489,
+      "rowIndex": 8490,
       "section": "NormalText",
       "rawKey": "relic_desc_5880_1",
       "en": "+0.5% movement speed for every 100m moved (up to 60 stacks). +10% movement speed when reaching 60 stacks",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8490,
+      "rowIndex": 8491,
       "section": "NormalText",
       "rawKey": "relic_desc_5880_2",
       "en": "+0.5% movement speed for every 50m moved (up to 120 stacks). +20% movement speed when reaching 60 stacks",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8491,
+      "rowIndex": 8492,
       "section": "NormalText",
       "rawKey": "relic_desc_5881_1",
       "en": "Obtain 3 Cursed Scrolls immediately. 50% chance to replace 1 Cursed Scroll with random scroll when completing the stages",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8492,
+      "rowIndex": 8493,
       "section": "NormalText",
       "rawKey": "relic_desc_5881_2",
       "en": "Obtain 3 Cursed Scrolls immediately. Switch 1 Cursed Scroll with random scroll when completing the stages",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8493,
+      "rowIndex": 8494,
       "section": "NormalText",
       "rawKey": "relic_desc_5882_1",
       "en": "Foundry hits can defeat normal enemies directly or deal 8%/4% max HP True DMG to Elites/Bosses (CD: 5s)",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8494,
+      "rowIndex": 8495,
       "section": "NormalText",
       "rawKey": "relic_desc_5882_2",
       "en": "Foundry hits can defeat normal enemies directly or deal 8%/4% max HP True DMG to Elites/Bosses every 5s, , stores up to 3 times",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8495,
+      "rowIndex": 8496,
       "section": "NormalText",
       "rawKey": "relic_desc_5884_1",
       "en": "After entering the stages, -40% Primary Skill cooldown, +40% RoF, lasts 40s",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8496,
+      "rowIndex": 8497,
       "section": "NormalText",
       "rawKey": "relic_desc_5884_2",
       "en": "After entering the stages, -40% Primary Skill cooldown, +40% RoF, +20% movement speed, lasts 40s. +5s duration for each completed scene",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8497,
+      "rowIndex": 8498,
       "section": "NormalText",
       "rawKey": "relic_desc_5885_1",
       "en": "With this Secret Scroll, the chance of [It Takes Two] reappearing increases. Taking [It Takes Two] again destroys both scrolls and increases the level of the last chosen ascension by 1",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8498,
+      "rowIndex": 8499,
       "section": "NormalText",
       "rawKey": "relic_desc_5885_2",
       "en": "Obtain 1 Golden Goblet immediately, and ascension options prioritize the owned ascension",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8499,
+      "rowIndex": 8500,
       "section": "NormalText",
       "rawKey": "relic_desc_5886_1",
       "en": "Can pick up buns when HP is full. The overflowing recovery provided by buns will be converted into an equal amount of excess shield/armor (Max 10% of shield/armor per overflowing recovery)",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8500,
+      "rowIndex": 8501,
       "section": "NormalText",
       "rawKey": "relic_desc_5886_2",
       "en": "Increases chance for monsters to drop buns. Can pick up buns when HP is full. The overflowing recovery provided by buns will be converted into 1.5 times the amount of excess shield/armor (Max 15% of shield/armor per overflowing recovery).",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8501,
+      "rowIndex": 8502,
       "section": "NormalText",
       "rawKey": "relic_desc_5966_1",
       "en": "Picking up an occult scroll might turn it into a different scroll of the same quality.",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8502,
+      "rowIndex": 8503,
       "section": "NormalText",
       "rawKey": "relic_desc_5967_1",
       "en": "-7% copper amount after switching stages",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8503,
+      "rowIndex": 8504,
       "section": "NormalText",
       "rawKey": "relic_desc_5968_1",
       "en": "-10% movement speed. The final bonus to movement speed won't exceed 80%",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8504,
+      "rowIndex": 8505,
       "section": "NormalText",
       "rawKey": "state_desc_1102_1|state_desc_1354_1",
       "en": "Lucky Shot Chance +(n*0.5%)",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8508,
+      "rowIndex": 8509,
       "section": "NormalText",
       "rawKey": "state_name_33433|seasonsuit_name_15129",
       "en": "Thirsty Fighter",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8510,
+      "rowIndex": 8511,
       "section": "NormalText",
       "rawKey": "monsterrelic_desc_25778_1",
       "en": "+30% movement speed, creates a corrosive area along the path",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8511,
+      "rowIndex": 8512,
       "section": "NormalText",
       "rawKey": "monsterrelic_desc_25964_1",
       "en": "Monsters become weaker as their number decreases in a single scene",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8521,
+      "rowIndex": 8522,
       "section": "NormalText",
       "rawKey": "sublime_desc_6732",
       "en": "If [Falling Star] deals no DMG, recover 100% cooldown (CD: 15s). If it is [Impure Astrohouse], increase Astrohouse Level based on [Astroaspects] in slot before casting Falling Star.",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8522,
+      "rowIndex": 8523,
       "section": "NormalText",
       "rawKey": "monster_name_3001_20061|monster_name_3001_20071|monstergallery_name_2006|monstergallerycls_name_3019",
       "en": "Hermit Crab",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8523,
+      "rowIndex": 8524,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21121|monstergallery_name_2112|monstergallerycls_name_3017",
       "en": "Venomous Catfish",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8524,
+      "rowIndex": 8525,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21451|monstergallery_name_2145|monstergallerycls_name_3016",
       "en": "Baboerben",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8525,
+      "rowIndex": 8526,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21831|monstergallery_name_2183|monstergallerycls_name_3020",
       "en": "Crab Vanguard",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8526,
+      "rowIndex": 8527,
       "section": "NormalText",
       "rawKey": "monster_name_3001_31831|monstergallerycls_name_4018|monstergallery_name_3183|monster_name_3001_31832",
       "en": "Elite Crab Vanguard",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8527,
+      "rowIndex": 8528,
       "section": "NormalText",
       "rawKey": "talent_desc_3109_1",
       "en": "Cast 1 Blazing Meteor when you shoot an enemy on hit, dealing 50% DMG (CD: 1.5s). Each Blazing Meteor casting will accumulate stacks, and each stack will increase weapon DMG by 50%, up to 3 stacks. Each hit will consume 1 stack",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8528,
+      "rowIndex": 8529,
       "section": "NormalText",
       "rawKey": "benediction_desc_13725",
       "en": "+5% [Thunderstorm] [Corrosive Thorns] [Elemental Nova] [Streaking Meteor] DMG for each Occult Scroll carried; after reaching max Level for these sets, +30% their DMG for each additional activation condition",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8529,
+      "rowIndex": 8530,
       "section": "NormalText",
       "rawKey": "benediction_desc_13726",
       "en": "Select 3 Links to increase their Activate Progression by 1. Obtain 1 extra Blank Scroll after defeating Boss, and +1 synthesis count at Star Envoy in Boss Stage",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8531,
+      "rowIndex": 8532,
       "section": "NormalText",
       "rawKey": "relic_desc_5890_1",
       "en": "Auto-destroys after being discarded. Can select 2 Cursed Scrolls to be ineffective.",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8532,
+      "rowIndex": 8533,
       "section": "NormalText",
       "rawKey": "state_name_33435|benediction_name_13725",
       "en": "Super Link",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8533,
+      "rowIndex": 8534,
       "section": "NormalText",
       "rawKey": "state_desc_33432_1",
       "en": "+(n*15)% DMG, -(n*1.5)% Dash/Primary Skill/Set skill CD, Shield/Armor max and +(n*3) HP max.",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8534,
+      "rowIndex": 8535,
       "section": "NormalText",
       "rawKey": "state_desc_33434_1",
       "en": "Weapon DMG and skill DMG +(n*1%)",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8540,
+      "rowIndex": 8541,
       "section": "NormalText",
       "rawKey": "state_desc_33433_1",
       "en": "Max Shield/Armor +(n)",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8547,
+      "rowIndex": 8548,
       "section": "NormalText",
       "rawKey": "benediction_name_13726",
       "en": "Prepare Ahead",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8550,
+      "rowIndex": 8551,
       "section": "NormalText",
       "rawKey": "state_name_33414|seasonsuit_name_15134",
       "en": "Elemental Reaction",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8555,
+      "rowIndex": 8556,
       "section": "NormalText",
       "rawKey": "monsterrelic_desc_25961_1",
       "en": "When being defeated, remove 1 stack of [Down Penalty]",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8570,
+      "rowIndex": 8571,
       "section": "NormalText",
       "rawKey": "relic_desc_5890_2",
       "en": "Auto-destroys after being discarded. Can select 3 Cursed Scrolls to be ineffective.",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8580,
+      "rowIndex": 8581,
       "section": "NormalText",
       "rawKey": "monsterrelic_desc_25745_1",
       "en": "Cannot be knocked back",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8582,
+      "rowIndex": 8583,
       "section": "NormalText",
       "rawKey": "relic_desc_5841_2",
       "en": "Peculiar Chests offer multiple options",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8634,
+      "rowIndex": 8635,
       "section": "NormalText",
       "rawKey": "state_desc_33414_1|state_desc_33550_1",
       "en": "Trigger Elemental Effect (n) times",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8637,
+      "rowIndex": 8638,
       "section": "NormalText",
       "rawKey": "state_desc_33457_1",
       "en": "Movement speed +(n*3+dam*5)%",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8639,
+      "rowIndex": 8640,
       "section": "NormalText",
       "rawKey": "state_name_33409",
       "en": "Functional Deck (Weapon)",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8640,
+      "rowIndex": 8641,
       "section": "NormalText",
       "rawKey": "state_name_33410",
       "en": "Functional Deck (Blie)",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8641,
+      "rowIndex": 8642,
       "section": "NormalText",
       "rawKey": "state_name_33411",
       "en": "Functional Deck (Purple)",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8642,
+      "rowIndex": 8643,
       "section": "NormalText",
       "rawKey": "state_name_33412",
       "en": "Functional Deck (Yellow)",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8643,
+      "rowIndex": 8644,
       "section": "NormalText",
       "rawKey": "state_desc_33407_3",
       "en": "+(n*25)% Lucky Shot Chance.",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8644,
+      "rowIndex": 8645,
       "section": "NormalText",
       "rawKey": "state_desc_33462_1",
       "en": "Current damage bonus: (n*9)%",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8645,
+      "rowIndex": 8646,
       "section": "NormalText",
       "rawKey": "state_desc_33462_2",
       "en": "Current damage bonus: (n*15)%",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8646,
+      "rowIndex": 8647,
       "section": "NormalText",
       "rawKey": "state_desc_33463_1",
       "en": "RoF +(1*n)%",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8647,
+      "rowIndex": 8648,
       "section": "NormalText",
       "rawKey": "state_name_33462|seasonsuit_name_15172",
       "en": "Elemental Codex",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8648,
+      "rowIndex": 8649,
       "section": "NormalText",
       "rawKey": "state_desc_33464_1",
       "en": "HP +(n)",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8651,
+      "rowIndex": 8652,
       "section": "NormalText",
       "rawKey": "state_desc_33465_1",
       "en": "-30% Reload Time. +15% RoF.",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8653,
+      "rowIndex": 8654,
       "section": "NormalText",
       "rawKey": "talent_intro_3214",
       "en": "When consuming the last ammo in the magazine, clear 1 random [Astroaspect] and increase Lucky Shot Chance.",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8654,
+      "rowIndex": 8655,
       "section": "NormalText",
       "rawKey": "state_name_1888|seasonsuit_name_15180",
       "en": "Business Genius",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8665,
+      "rowIndex": 8666,
       "section": "NormalText",
       "rawKey": "state_desc_33407_1",
       "en": "+(n*15)% Lucky Shot Chance.",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8666,
+      "rowIndex": 8667,
       "section": "NormalText",
       "rawKey": "state_desc_33407_2",
       "en": "+(n*20)% Lucky Shot Chance.",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8667,
+      "rowIndex": 8668,
       "section": "NormalText",
       "rawKey": "state_desc_33472_1",
       "en": "+(5*n)% Skill DMG",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8670,
+      "rowIndex": 8671,
       "section": "NormalText",
       "rawKey": "state_desc_33474_1",
       "en": "Max Shield/Armor +(n*8)",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8673,
+      "rowIndex": 8674,
       "section": "NormalText",
       "rawKey": "talent_desc_3215_1",
       "en": "When clearing slots, +10% Base Weapon DMG for every slot for 6s, up to 6 stacks.",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8674,
+      "rowIndex": 8675,
       "section": "NormalText",
       "rawKey": "state_desc_32754_1|state_desc_32754_2|state_desc_32892_1|state_desc_32892_2",
       "en": "+(n*10)% Base Weapon DMG.",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8675,
+      "rowIndex": 8676,
       "section": "NormalText",
       "rawKey": "state_desc_32754_3|state_desc_32892_3",
       "en": "+(n*15)% Base Weapon DMG.",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8676,
+      "rowIndex": 8677,
       "section": "NormalText",
       "rawKey": "state_desc_32893_1",
       "en": "Lucky Shot Chance +(n*10)%",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8677,
+      "rowIndex": 8678,
       "section": "NormalText",
       "rawKey": "state_desc_32893_2",
       "en": "Lucky Shot Chance +(n*15)%",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8678,
+      "rowIndex": 8679,
       "section": "NormalText",
       "rawKey": "benediction_desc_13727",
       "en": "Obtain 3 Blank Scrolls immediately. For each activated Link (including Manual Off Link), all damage +20%, Dash/Primary Skill/set cooldown recovery speed +5%, Shield/Armor and HP cap +10 points each",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8680,
+      "rowIndex": 8681,
       "section": "NormalText",
       "rawKey": "state_desc_33478_1",
       "en": "+(n*20)% DMG, -(n*5)% Dash/Primary Skill/Set skill CD, Shield/Armor max and +(n*10) HP max.",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8681,
+      "rowIndex": 8682,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3111_1",
       "en": "Gain 5 stacks; +20% Fire DMG bonus",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8682,
+      "rowIndex": 8683,
       "section": "NormalText",
       "rawKey": "relic_name_5878|suit_item_15302_2|suit_item_15307_5|seasonsuit_item_15221_5|seasonsuit_item_15226_2|suit_item_15318_2|seasonsuit_item_15234_2|suit_item_15324_4",
       "en": "Efficient Firepower",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8683,
+      "rowIndex": 8684,
       "section": "NormalText",
       "rawKey": "relic_name_5879|state_name_32374|suit_item_15312_2",
       "en": "Stable Supply",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8684,
+      "rowIndex": 8685,
       "section": "NormalText",
       "rawKey": "relic_name_5880|state_name_32373|suit_item_15327_5",
       "en": "Speedy Traveler",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8685,
+      "rowIndex": 8686,
       "section": "NormalText",
       "rawKey": "relic_name_5881|suit_item_15326_5",
       "en": "Pain for Gain",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8686,
+      "rowIndex": 8687,
       "section": "NormalText",
       "rawKey": "relic_name_5882|state_name_32383",
       "en": "Foundry Blessing",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8687,
+      "rowIndex": 8688,
       "section": "NormalText",
       "rawKey": "relic_name_5885|suit_item_15317_4|seasonsuit_item_15233_4|suit_item_15327_4",
       "en": "It Takes Two",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8688,
+      "rowIndex": 8689,
       "section": "NormalText",
       "rawKey": "relic_name_5886|state_name_32405|suit_item_15325_3",
       "en": "Big Eater",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8689,
+      "rowIndex": 8690,
       "section": "NormalText",
       "rawKey": "relic_name_5890|suit_item_15325_1",
       "en": "Curse Away",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8690,
+      "rowIndex": 8691,
       "section": "NormalText",
       "rawKey": "relic_name_5966",
       "en": "Mistaken Delivery",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8691,
+      "rowIndex": 8692,
       "section": "NormalText",
       "rawKey": "relic_name_5967",
       "en": "Leaky Pocket",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8692,
+      "rowIndex": 8693,
       "section": "NormalText",
       "rawKey": "relic_name_5968",
       "en": "Shackled Steps",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8695,
+      "rowIndex": 8696,
       "section": "NormalText",
       "rawKey": "state_desc_33393_1|state_desc_39672_1",
       "en": "Current speed bonus {0}%, exceeded by {1}%, Shield/Armor cap +{2}",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8696,
+      "rowIndex": 8697,
       "section": "NormalText",
       "rawKey": "state_desc_33435_1",
       "en": "Carry (n) Occult Scrolls, gain (dam) additional required Occult Scrolls. +(5*n+30*dam)% Link DMG.",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8697,
+      "rowIndex": 8698,
       "section": "NormalText",
       "rawKey": "relic_desc_5887_1|relic_desc_5888_1|relic_desc_5889_1",
       "en": "The Occult Scrolls with unknown effects, can be recycled to gain an Occult Scroll of the same quality. However, they might be useful elsewhere...",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8713,
+      "rowIndex": 8714,
       "section": "NormalText",
       "rawKey": "state_desc_32373_1",
       "en": "Movement speed +(dam*0.1)%",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8714,
+      "rowIndex": 8715,
       "section": "NormalText",
       "rawKey": "state_desc_32374_1",
       "en": "+(n*10)% DMG",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8715,
+      "rowIndex": 8716,
       "section": "NormalText",
       "rawKey": "state_desc_32404_1",
       "en": "-40% Primary Skill cooldown. RoF +40%.",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8719,
+      "rowIndex": 8720,
       "section": "NormalText",
       "rawKey": "state_name_33422",
       "en": "Mana Flux (Primary Skill)",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8720,
+      "rowIndex": 8721,
       "section": "NormalText",
       "rawKey": "state_name_33480",
       "en": "Mana Flux (Secondary Skill)",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8721,
+      "rowIndex": 8722,
       "section": "NormalText",
       "rawKey": "state_desc_33336_1",
       "en": "移動速度-(10*n)%",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8722,
+      "rowIndex": 8723,
       "section": "NormalText",
       "rawKey": "state_desc_33449_1",
       "en": "移動速度-20%",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8725,
+      "rowIndex": 8726,
       "section": "NormalText",
       "rawKey": "state_desc_33390_1",
       "en": "Invincibility",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8726,
+      "rowIndex": 8727,
       "section": "NormalText",
       "rawKey": "state_desc_33391_1|state_desc_40061_1|state_desc_40134_1",
       "en": "Teleport Rescue",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8727,
+      "rowIndex": 8728,
       "section": "NormalText",
       "rawKey": "state_desc_33397_1",
       "en": "Shadowfade",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8728,
+      "rowIndex": 8729,
       "section": "NormalText",
       "rawKey": "state_desc_33422_1",
       "en": "+60% Next Primary Skill DMG when the count equals 3",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8729,
+      "rowIndex": 8730,
       "section": "NormalText",
       "rawKey": "state_desc_33480_1",
       "en": "+60% Next Secondary Skill DMG when the count equals 3",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8730,
+      "rowIndex": 8731,
       "section": "NormalText",
       "rawKey": "benediction_name_13727|state_name_33478",
       "en": "More is Better",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8733,
+      "rowIndex": 8734,
       "section": "NormalText",
       "rawKey": "state_desc_33460_1",
       "en": "+20% DMG for next shot or skill.",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8734,
+      "rowIndex": 8735,
       "section": "NormalText",
       "rawKey": "talent_desc_3214_1",
       "en": "When consuming the last ammo in the magazine, clear 1 random [Astroaspect] and +15% Lucky Shot Chance for 3s.",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8735,
+      "rowIndex": 8736,
       "section": "NormalText",
       "rawKey": "talent_desc_3214_2",
       "en": "When consuming the last ammo in the magazine, clear 1 random [Astroaspect] and +20% Lucky Shot Chance for 4s.",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8736,
+      "rowIndex": 8737,
       "section": "NormalText",
       "rawKey": "talent_desc_3214_3",
       "en": "When consuming the last ammo in the magazine, clear all [Astroaspects], +25% Lucky Shot Chance for 4s for every [Astroaspects]. If it's [Wild Astroaspects], the bonus effect doubles.",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8737,
+      "rowIndex": 8738,
       "section": "NormalText",
       "rawKey": "talent_desc_3215_2",
       "en": "When clearing slots, +10% Base Weapon DMG for every slot for 7s, different [Astroaspects] provide different bonuses, up to 6 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +10% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color> or <color=#E4A747>[Legendary Astroaspect]</color>: +10% Lucky Shot Chance. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8738,
+      "rowIndex": 8739,
       "section": "NormalText",
       "rawKey": "talent_desc_3215_3",
       "en": "When clearing slots, +15% Base Weapon DMG for every slot for 8s, different [Astroaspects] provide different bonuses, up to 8 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +15% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color>: +15% Lucky Shot Chance. <color=#E4A747>[Legendary Astroaspect]</color>: +0.3x Weapon CritX. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus, and there is a chance to obtain all bonuses",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8739,
+      "rowIndex": 8740,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3214_1",
       "en": "+15% Lucky Shot Chance for 3s",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8740,
+      "rowIndex": 8741,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3214_2",
       "en": "+20% Lucky Shot Chance for 4s",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8741,
+      "rowIndex": 8742,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3214_3",
       "en": "Clear all [Astroaspects], +25% Lucky Shot Chance for 4s for every [Astroaspects]. If it's [Wild Astroaspects], the bonus effect doubles.",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8742,
+      "rowIndex": 8743,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3215_1",
       "en": "+10% Base Weapon DMG for every slot for 6s, up to 6 stacks.",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8743,
+      "rowIndex": 8744,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3215_2",
       "en": "+10% Base Weapon DMG for every slot for 7s, different [Astroaspects] provide different bonuses, up to 6 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +10% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color> or <color=#E4A747>[Legendary Astroaspect]</color>: +10% Lucky Shot Chance. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8744,
+      "rowIndex": 8745,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3215_3",
       "en": "+15% Base Weapon DMG for every slot for 8s, different [Astroaspects] provide different bonuses, up to 8 stacks. <color=#6BDCDC>[Normal Astroaspect]</color>: +15% Base DMG. <color=#B56EEA>[Rare Astroaspect]</color>: +15% Lucky Shot Chance. <color=#E4A747>[Legendary Astroaspect]</color>: +0.3x Weapon CritX. <color=#CC000A>[Wild Astroaspect]</color>: Obtain a random bonus, and there is a chance to obtain all bonuses",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8745,
+      "rowIndex": 8746,
       "section": "NormalText",
       "rawKey": "state_name_33464|seasonsuit_name_15165",
       "en": "Mystic Shield",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8746,
+      "rowIndex": 8747,
       "section": "NormalText",
       "rawKey": "state_name_33481|seasonsuit_name_15187",
       "en": "Crippling Strike",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8747,
+      "rowIndex": 8748,
       "section": "NormalText",
       "rawKey": "state_name_33482|seasonsuit_name_15199",
       "en": "Borrowing Power",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8748,
+      "rowIndex": 8749,
       "section": "NormalText",
       "rawKey": "state_name_33483|seasonsuit_name_15192",
       "en": "Leverage",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8749,
+      "rowIndex": 8750,
       "section": "NormalText",
       "rawKey": "state_name_33484|seasonsuit_name_15196",
       "en": "Balance Law",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8750,
+      "rowIndex": 8751,
       "section": "NormalText",
       "rawKey": "state_desc_33468_1",
       "en": "After consuming the Secondary Skill Uses, there's a 100% chance to refund the consumption.",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8751,
+      "rowIndex": 8752,
       "section": "NormalText",
       "rawKey": "state_desc_33482_1",
       "en": "Max Shield/Armor +(n)*15",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8752,
+      "rowIndex": 8753,
       "section": "NormalText",
       "rawKey": "state_desc_33483_1",
       "en": "(n) Corrupted Golden Goblet",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8753,
+      "rowIndex": 8754,
       "section": "NormalText",
       "rawKey": "state_desc_33486_1",
       "en": "+(n*0.6)% cooldown recovery speed of Primary Skill/Link Skill/Dash",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8754,
+      "rowIndex": 8755,
       "section": "NormalText",
       "rawKey": "state_desc_33487_1",
       "en": "+30% cooldown recovery speed of Primary Skill/Link Skill/Dash",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8768,
+      "rowIndex": 8769,
       "section": "NormalText",
       "rawKey": "state_desc_33488_1",
       "en": "Current speed bonus: (n)%",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8772,
+      "rowIndex": 8773,
       "section": "NormalText",
       "rawKey": "state_desc_33495_1",
       "en": "+40% Secondary Skill DMG",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8778,
+      "rowIndex": 8779,
       "section": "NormalText",
       "rawKey": "monsterrelic_desc_25740_1",
       "en": "Release a random Element attack, (CD: 10s). -0.5s CD for each Elemental Effect taken",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8779,
+      "rowIndex": 8780,
       "section": "NormalText",
       "rawKey": "talent_desc_3216_1|talent_briefdesc_3216_1|talent_intro_3216",
       "en": "Without [Astroaspects], obtain 1 [Astroaspect] and have a chance to obtain an extra one (trigger at most once per second)",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8780,
+      "rowIndex": 8781,
       "section": "NormalText",
       "rawKey": "state_desc_32405_1",
       "en": "Overflow healing from buns is converted into extra Shield/Armor",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8783,
+      "rowIndex": 8784,
       "section": "NormalText",
       "rawKey": "relic_desc_5879_2",
       "en": "Peddler always has 2 Occult Scrolls",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8788,
+      "rowIndex": 8789,
       "section": "NormalText",
       "rawKey": "state_desc_33459_1",
       "en": "+60% cooldown recovery speed of Primary Skill/Link Skill/Dash",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8791,
+      "rowIndex": 8792,
       "section": "NormalText",
       "rawKey": "state_name_33497|seasonsuit_name_15201",
       "en": "Spiritual Echo",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8792,
+      "rowIndex": 8793,
       "section": "NormalText",
       "rawKey": "state_desc_33497_1",
       "en": "Max Shield/Armor +(n*10), +(n*6)% cooldown recovery speed of Primary Skill/Link Skill/Dash",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8801,
+      "rowIndex": 8802,
       "section": "NormalText",
       "rawKey": "state_desc_33502_1",
       "en": "Still need (n) Golden Goblet",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8892,
+      "rowIndex": 8893,
       "section": "NormalText",
       "rawKey": "talent_desc_2225_1",
       "en": "+20%/40%/60% Weapon DMG for 5s when the number of hits caused by a single shot is greater than or equal to 1/4/8.",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8914,
+      "rowIndex": 8915,
       "section": "NormalText",
       "rawKey": "talent_desc_3112_1",
       "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 3 stacks when taking DMG from enemies. If have enough stacks, immune to the DMG and be invincible for 2s (CD: 10s)",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8915,
+      "rowIndex": 8916,
       "section": "NormalText",
       "rawKey": "talent_desc_3112_2",
       "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 3 stacks when taking DMG from enemies. If have enough stacks when consuming, be immune to the DMG and be invincible for 2s (CD: 6s)",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8916,
+      "rowIndex": 8917,
       "section": "NormalText",
       "rawKey": "talent_desc_3112_3",
       "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 2 stacks when taking DMG from enemies. If have enough stacks when consuming, be immune to the DMG and be invincible for 2s (CD: 2s)",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8917,
+      "rowIndex": 8918,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3112_2",
       "en": "CD: 6s",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8918,
+      "rowIndex": 8919,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3112_1",
       "en": "CD: 10s",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8919,
+      "rowIndex": 8920,
       "section": "NormalText",
       "rawKey": "talent_intro_3112",
       "en": "When inflicting Burning Effect, gain 1 stack of Mark, up to 5 stacks. Consume 3 stacks when taking DMG from enemies. If have enough stacks, immune to the DMG and be invincible for 2s. The effect has a cooldown",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8922,
+      "rowIndex": 8923,
       "section": "NormalText",
       "rawKey": "state_name_33509|seasonsuit_name_15213",
       "en": "Further Growth",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8923,
+      "rowIndex": 8924,
       "section": "NormalText",
       "rawKey": "state_name_33512|seasonsuit_name_15212",
       "en": "Quick Reaction",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8924,
+      "rowIndex": 8925,
       "section": "NormalText",
       "rawKey": "state_name_33513|seasonsuit_name_15210",
       "en": "Momentum Conversion",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8925,
+      "rowIndex": 8926,
       "section": "NormalText",
       "rawKey": "state_desc_33509_1",
       "en": "Weapon DMG and skill DMG +(n*15)%",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8926,
+      "rowIndex": 8927,
       "section": "NormalText",
       "rawKey": "state_desc_33509_3|state_desc_33511_1|state_desc_33535_1|state_desc_33588_1|state_desc_33539_1",
       "en": "Movement speed +(n*5)%",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8927,
+      "rowIndex": 8928,
       "section": "NormalText",
       "rawKey": "state_desc_33512_1",
       "en": "-20% Movement Speed, +80% DMG dealt",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8936,
+      "rowIndex": 8937,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3109_1",
       "en": "Cast 1 Blazing Meteor when you shoot an enemy on hit, dealing 50% DMG (CD: 1.5s). Each stack will increase weapon DMG by 50%",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8937,
+      "rowIndex": 8938,
       "section": "NormalText",
       "rawKey": "state_desc_33516_1",
       "en": "+(n*1.5)% weapon DMG",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8938,
+      "rowIndex": 8939,
       "section": "NormalText",
       "rawKey": "state_desc_33517_1|state_desc_1520_1",
       "en": "+ (max) Temporary Weapon Level",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8946,
+      "rowIndex": 8947,
       "section": "NormalText",
       "rawKey": "module_desc_16075",
       "en": "The Reward Roulette always contains at least 1 Sniper Rifle",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8956,
+      "rowIndex": 8957,
       "section": "NormalText",
       "rawKey": "state_desc_33518_1",
       "en": "+(2*n)% cooldown recovery speed of Primary Skill/Link Skill/Dash",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8960,
+      "rowIndex": 8961,
       "section": "NormalText",
       "rawKey": "state_desc_33524_1",
       "en": "Your next hit is guaranteed to apply 3 types of Elemental Effect",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8961,
+      "rowIndex": 8962,
       "section": "NormalText",
       "rawKey": "state_desc_33525_1",
       "en": "(n)% chance to deal Critical hit",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8962,
+      "rowIndex": 8963,
       "section": "NormalText",
       "rawKey": "state_desc_33529_1",
       "en": "+(n*80)% Lucky Shot Chance for your next shot",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8963,
+      "rowIndex": 8964,
       "section": "NormalText",
       "rawKey": "state_desc_33530_1",
       "en": "Next damage dealt + (n)%.",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8964,
+      "rowIndex": 8965,
       "section": "NormalText",
       "rawKey": "state_desc_33532_1",
       "en": "Your next hit will deal additional DMG, equaling your current weapon's DMG",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8965,
+      "rowIndex": 8966,
       "section": "NormalText",
       "rawKey": "state_desc_33533_1",
       "en": "Your next hit will deal additional DMG, equaling your current weapon's DMG and consider it a Critical hit",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8966,
+      "rowIndex": 8967,
       "section": "NormalText",
       "rawKey": "state_desc_33537_1",
       "en": "Increase Skill DMG by (n*10)%",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8972,
+      "rowIndex": 8973,
       "section": "NormalText",
       "rawKey": "state_desc_33540_1|state_desc_33826_1",
       "en": "Increase Weapon DMG by (n*10)%.",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8983,
+      "rowIndex": 8984,
       "section": "NormalText",
       "rawKey": "module_desc_16103",
       "en": "Ascension options increased from 3 to 4",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8985,
+      "rowIndex": 8986,
       "section": "NormalText",
       "rawKey": "state_desc_32634_2",
       "en": "+(30*n)% Fire DMG",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8986,
+      "rowIndex": 8987,
       "section": "NormalText",
       "rawKey": "state_desc_32634_3",
       "en": "+(40*n)% Fire DMG",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9064,
+      "rowIndex": 9065,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3112_3",
       "en": "CD: 2s, -2 stacks only when taking DMG from enemies",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9068,
+      "rowIndex": 9069,
       "section": "NormalText",
       "rawKey": "state_desc_33572_1",
       "en": "+(dam*n*10)% Final DMG from Talismans and Power Gems",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9077,
+      "rowIndex": 9078,
       "section": "NormalText",
       "rawKey": "state_desc_33536_1",
       "en": "+(n*(0.5+0.5*lvl))% DMG dealt.",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9078,
+      "rowIndex": 9079,
       "section": "NormalText",
       "rawKey": "state_desc_33573_1",
       "en": "+(n*5)% RoF.",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9079,
+      "rowIndex": 9080,
       "section": "NormalText",
       "rawKey": "state_desc_33574_1|state_desc_39768_1",
       "en": "+(n*10)% Elemental DMG",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9080,
+      "rowIndex": 9081,
       "section": "NormalText",
       "rawKey": "state_desc_33577_1",
       "en": "+(n)% weapon damage",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9081,
+      "rowIndex": 9082,
       "section": "NormalText",
       "rawKey": "state_desc_33582_1",
       "en": "CritX +(0.4*n)x.",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9082,
+      "rowIndex": 9083,
       "section": "NormalText",
       "rawKey": "state_desc_33583_1",
       "en": "+(dam)% Range of secondary skills",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9083,
+      "rowIndex": 9084,
       "section": "NormalText",
       "rawKey": "state_desc_33585_1",
       "en": "weapon's hit will have a (n)% chance to deal DMG one more time",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9086,
+      "rowIndex": 9087,
       "section": "NormalText",
       "rawKey": "state_desc_33581_1",
       "en": "CritX +(0.5*n)x.",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9087,
+      "rowIndex": 9088,
       "section": "NormalText",
       "rawKey": "state_desc_33595_1",
       "en": "+(n*10)% Secondary skill DMG",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9088,
+      "rowIndex": 9089,
       "section": "NormalText",
       "rawKey": "state_desc_33596_1",
       "en": "+(n*10)% Final DMG to enemies within (dam) meters",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9089,
+      "rowIndex": 9090,
       "section": "NormalText",
       "rawKey": "benediction_desc_13728",
       "en": "+100% Final DMG of Talismans and Power Gems. +2 Stacks for participating in every Monster enhanced by Talisman. +3% Final DMG of Talismans and Power Gems for each stack, up to 100 stacks (including the previous defeating)",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9095,
+      "rowIndex": 9096,
       "section": "NormalText",
       "rawKey": "state_desc_33579_1",
       "en": "CritX +(0.3*n)x.",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9096,
+      "rowIndex": 9097,
       "section": "NormalText",
       "rawKey": "benediction_desc_13729",
       "en": "+1 Power Gem Slot of Talisman. Obtain a condition [Cycle]: Auto-trigger condition for every 4/3/2 seconds(based on Talisman quality)",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9104,
+      "rowIndex": 9105,
       "section": "NormalText",
       "rawKey": "talent_intro_3801",
       "en": "Increase [Leaf Spirit] DMG",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9105,
+      "rowIndex": 9106,
       "section": "NormalText",
       "rawKey": "talent_intro_3803",
       "en": "[Leaf Spirit]'s first attack deals increased final damage; Each [Leaf Spirit] hit increases enemies' [Leaf Spirit] DMG taken",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9106,
+      "rowIndex": 9107,
       "section": "NormalText",
       "rawKey": "talent_intro_3804",
       "en": "[Leaf Spirit] max HP and attack range increased",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9107,
+      "rowIndex": 9108,
       "section": "NormalText",
       "rawKey": "talent_intro_3807",
       "en": "Increase [Parasite] DMG",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9108,
+      "rowIndex": 9109,
       "section": "NormalText",
       "rawKey": "talent_intro_3808",
       "en": "When [Seed] spawns, chance to generate 1 [Leaf Spirit] nearby. This [Leaf Spirit] has +50% attack speed, no attack range limit, applies Parasite on hit, and vanishes after a certain number of attacks",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9109,
+      "rowIndex": 9110,
       "section": "NormalText",
       "rawKey": "talent_intro_3809",
       "en": "[Parasite] trigger interval reduced; chance to not reduce stacks on trigger",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9110,
+      "rowIndex": 9111,
       "section": "NormalText",
       "rawKey": "talent_intro_3811",
       "en": "Secondary Skill capacity increased. [Leaf Spirit]'s attacks have a chance to drop Secondary Skill supply",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9111,
+      "rowIndex": 9112,
       "section": "NormalText",
       "rawKey": "state_name_33609",
       "en": "Flame Enchant",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9112,
+      "rowIndex": 9113,
       "section": "NormalText",
       "rawKey": "state_name_33610",
       "en": "Lightning Enchant",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9113,
+      "rowIndex": 9114,
       "section": "NormalText",
       "rawKey": "state_name_33611",
       "en": "Corrosive Enchant",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9114,
+      "rowIndex": 9115,
       "section": "NormalText",
       "rawKey": "state_desc_33601_1",
       "en": "+100% Elemental Effect chance",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9115,
+      "rowIndex": 9116,
       "section": "NormalText",
       "rawKey": "state_desc_33609_1",
       "en": "Convert your non-attribute Primary and Secondary skills to Fire attribute",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9116,
+      "rowIndex": 9117,
       "section": "NormalText",
       "rawKey": "state_desc_33609_2",
       "en": "Convert your non-attribute Primary and Secondary skills to Fire attribute, +25% Fire counter effect",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9117,
+      "rowIndex": 9118,
       "section": "NormalText",
       "rawKey": "state_desc_33610_1",
       "en": "Convert your non-attribute Primary and Secondary skills to Lightning attribute",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9118,
+      "rowIndex": 9119,
       "section": "NormalText",
       "rawKey": "state_desc_33610_2",
       "en": "Convert your non-attribute Primary and Secondary skills to Lightning attribute, +25% Lightning counter effect",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9119,
+      "rowIndex": 9120,
       "section": "NormalText",
       "rawKey": "state_desc_33611_1",
       "en": "Convert your non-attribute Primary and Secondary skills to Corrosive attribute, +25% Corrosive counter-effect",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9120,
+      "rowIndex": 9121,
       "section": "NormalText",
       "rawKey": "state_desc_33611_2",
       "en": "Convert your non-attribute Primary and Secondary skills to Corrosive attribute, +25% Corrosive counter-effect",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9121,
+      "rowIndex": 9122,
       "section": "NormalText",
       "rawKey": "benediction_desc_13730",
       "en": "The first item of the Talisman Peddler in the Boss stage will always be Legendary Power Gem, and there will be a higher chance to occur Legendary Power Gem on other item positions. When you get your first Legendary Talisman, you will obtain a Power Gem [Copy Magic]: Copy the effect of the Power Gem to the right. This Power Gem will be additionally triggered once when triggered",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9172,
+      "rowIndex": 9173,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21331|monstergallery_name_2133|monstergallerycls_name_3021",
       "en": "Wavefin",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9173,
+      "rowIndex": 9174,
       "section": "NormalText",
       "rawKey": "talent_intro_3814",
       "en": "Gain stacks when casting aWeapon Skillor spendingWeapon Skillresources. Upon reaching a certain number of stacks, restore 100%Weapon Skillresourcesand refund 100% resourcecostfor a period. Stacks can be gained again 6s after the effect ends",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9174,
+      "rowIndex": 9175,
       "section": "NormalText",
       "rawKey": "talent_intro_3815",
       "en": "Increase Lucky Shot Chance and the chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9175,
+      "rowIndex": 9176,
       "section": "NormalText",
       "rawKey": "talent_intro_3816",
       "en": "Increase DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9199,
+      "rowIndex": 9200,
       "section": "NormalText",
       "rawKey": "state_name_33522",
       "en": "Coin Vulnerability",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9311,
+      "rowIndex": 9312,
       "section": "NormalText",
       "rawKey": "talent_intro_3805",
       "en": "Per [Leaf Spirit] summoned: Recover Shield and Increase Max Shield",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9316,
+      "rowIndex": 9317,
       "section": "NormalText",
       "rawKey": "state_desc_33520_1",
       "en": "Weapon DMG and skill DMG +(dam/100)%",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9317,
+      "rowIndex": 9318,
       "section": "NormalText",
       "rawKey": "state_desc_33523_1",
       "en": "+(dam/100)% for your next Primary skill, secondary Skill, or next shot",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9318,
+      "rowIndex": 9319,
       "section": "NormalText",
       "rawKey": "state_desc_33552_1",
       "en": "Increase the rotation speed of Spiral Arms",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9319,
+      "rowIndex": 9320,
       "section": "NormalText",
       "rawKey": "state_desc_33556_1|state_desc_33576_1",
       "en": "In Shadowfade state",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9320,
+      "rowIndex": 9321,
       "section": "NormalText",
       "rawKey": "state_desc_33571_1",
       "en": "Final damage dealt directly by Talisman and Power Gem +(100+n*3)%.",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9321,
+      "rowIndex": 9322,
       "section": "NormalText",
       "rawKey": "state_desc_33578_1",
       "en": "Using Secondary skills will not consume its uses",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9322,
+      "rowIndex": 9323,
       "section": "NormalText",
       "rawKey": "state_desc_33580_1",
       "en": "CritX +(0.4*n)x.",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9323,
+      "rowIndex": 9324,
       "section": "NormalText",
       "rawKey": "state_desc_33619_1|state_desc_33634_1",
       "en": "+ (n*3)% DMG of Weapon and skill, -(n*0.5)% Primary Skill CD, + (n) Max HP and Shield/Armor, +(n*0.5)% Movement Speed",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9324,
+      "rowIndex": 9325,
       "section": "NormalText",
       "rawKey": "state_desc_33620_1",
       "en": "Weapon DMG and skill DMG +(n*0.5)%",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9325,
+      "rowIndex": 9326,
       "section": "NormalText",
       "rawKey": "state_desc_33630_1|state_desc_39918_1",
       "en": "+(n)% weapon DMG",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9326,
+      "rowIndex": 9327,
       "section": "NormalText",
       "rawKey": "benediction_name_13729",
       "en": "Extra Slot",

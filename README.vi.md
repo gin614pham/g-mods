@@ -10,7 +10,7 @@ Kho lưu trữ tổng hợp các bản mod game cá nhân — chủ yếu là c�
 
 | Game | Bản Mod | Phiên bản Game | Phiên bản Mod | Trạng thái | Tải nhanh | Hướng dẫn |
 |---|---|---|---|---|---|---|
-| **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.xlsx`) | Season 9 (*Wonder Sigils*) · Steam Build `27305904` (2026-12-11) | `v1.0.0` | Hoàn thành (15.898 / 15.898) | [Tải `#GF_GVi.xlsx`](games/gunfire-reborn/dist/%23GF_GVi.xlsx) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
+| **Gunfire Reborn** (Steam PC) | `GVi` (`#GF_GVi.csv`) | Season 9 (*Wonder Sigils*) · Client `1.0.232` · Steam Build `27400355` (2026-12-15) | `v1.0.1` | Hoàn thành (15.902 / 15.902) | [Tải `#GF_GVi.csv`](games/gunfire-reborn/dist/%23GF_GVi.csv) | [Guide (EN)](games/gunfire-reborn/README.md) · [Hướng dẫn (VI)](games/gunfire-reborn/README.vi.md) |
 | **PUKEY GODDESS SHOT TRICK** (Steam PC) | `z_Vietnamese_P` (`~mods`, slot `es-419`) | `v1.0.1` · Steam Build `27263398` (UE 5.6) | `v1.0.1` | Hoàn thành (1.447 / 1.447) | [`dist/` (`pak`/`utoc`/`ucas`)](games/pukey-goddess-shot-trick/dist/) | [Guide (EN)](games/pukey-goddess-shot-trick/README.md) · [Hướng dẫn (VI)](games/pukey-goddess-shot-trick/README.vi.md) |
 
 ---
@@ -33,7 +33,7 @@ g-mods/
     │   ├── README.vi.md
     │   ├── package.json
     │   ├── data/
-    │   ├── dist/#GF_GVi.xlsx
+    │   ├── dist/#GF_GVi.csv
     │   ├── scripts/
     │   └── tests/
     └── pukey-goddess-shot-trick/    # PUKEY GODDESS SHOT TRICK — Bản Việt hóa IoStore
@@ -50,7 +50,7 @@ g-mods/
 ## Quy ước tổ chức
 
 - **Độc lập theo từng game**: Mỗi thư mục game tự quản lý công cụ & môi trường riêng (Node.js, Python, C#...) để tránh xung đột.
-- **File tải cho người chơi**: Các gói nhẹ (như `#GF_GVi.xlsx`) đặt sẵn trong `games/<slug>/dist/` để tải trực tiếp 1 click; các bản mod dung lượng lớn sẽ phát hành qua GitHub Releases theo tag `<ten-game>/v<phien-ban>`.
+- **File tải cho người chơi**: Các gói nhẹ (như `#GF_GVi.csv`) đặt sẵn trong `games/<slug>/dist/` để tải trực tiếp 1 click; các bản mod dung lượng lớn sẽ phát hành qua GitHub Releases theo tag `<ten-game>/v<phien-ban>`.
 - **Quy ước commit**: Dùng Conventional Commits kèm phạm vi tên game, ví dụ `feat(gunfire-reborn): ...`, `fix(<ten-game>): ...`.
 
 ---

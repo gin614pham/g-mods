@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 14071,
+      "rowIndex": 14073,
       "section": "SpecialText",
       "rawKey": "specialtext_220",
       "en": "Use Smoke Grenade",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14072,
+      "rowIndex": 14074,
       "section": "SpecialText",
       "rawKey": "specialtext_221",
       "en": "Exit",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14073,
+      "rowIndex": 14075,
       "section": "SpecialText",
       "rawKey": "specialtext_222",
       "en": "Use Energy Orb",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14074,
+      "rowIndex": 14076,
       "section": "SpecialText",
       "rawKey": "specialtext_223",
       "en": "Get to the Portal",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14075,
+      "rowIndex": 14077,
       "section": "SpecialText",
       "rawKey": "specialtext_224",
       "en": "Use copper to revive",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14076,
+      "rowIndex": 14078,
       "section": "SpecialText",
       "rawKey": "specialtext_225",
       "en": "Lv.1：",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14077,
+      "rowIndex": 14079,
       "section": "SpecialText",
       "rawKey": "specialtext_226",
       "en": "Lv.2：",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14078,
+      "rowIndex": 14080,
       "section": "SpecialText",
       "rawKey": "specialtext_227",
       "en": "Lv.3：",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14079,
+      "rowIndex": 14081,
       "section": "SpecialText",
       "rawKey": "specialtext_228",
       "en": "Lv.4：",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14080,
+      "rowIndex": 14082,
       "section": "SpecialText",
       "rawKey": "specialtext_229",
       "en": "Lv.5：",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14081,
+      "rowIndex": 14083,
       "section": "SpecialText",
       "rawKey": "specialtext_230",
       "en": "Weapon I",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14082,
+      "rowIndex": 14084,
       "section": "SpecialText",
       "rawKey": "specialtext_231",
       "en": "Weapon II",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14083,
+      "rowIndex": 14085,
       "section": "SpecialText",
       "rawKey": "specialtext_232",
       "en": "Initial Weapon",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14084,
+      "rowIndex": 14086,
       "section": "SpecialText",
       "rawKey": "specialtext_233",
       "en": "An ordinary-looking pistol, but loaded with unlimited ammo.",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14085,
+      "rowIndex": 14087,
       "section": "SpecialText",
       "rawKey": "specialtext_234",
       "en": "In Use",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14086,
+      "rowIndex": 14088,
       "section": "SpecialText",
       "rawKey": "specialtext_235",
       "en": "Press any key to skip",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14087,
+      "rowIndex": 14089,
       "section": "SpecialText",
       "rawKey": "specialtext_236",
       "en": "Elite Mode Unlocked!",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14088,
+      "rowIndex": 14090,
       "section": "SpecialText",
       "rawKey": "specialtext_237",
       "en": "Obtained less than 10 Soul Essence. Unable to learn Talent.",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14089,
+      "rowIndex": 14091,
       "section": "SpecialText",
       "rawKey": "specialtext_238",
       "en": "Obtained copper",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14090,
+      "rowIndex": 14092,
       "section": "SpecialText",
       "rawKey": "specialtext_239",
       "en": "Remaining：",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14091,
+      "rowIndex": 14093,
       "section": "SpecialText",
       "rawKey": "specialtext_240",
       "en": "Cross the canyon and head to the Inn for meeting!",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14092,
+      "rowIndex": 14094,
       "section": "SpecialText",
       "rawKey": "specialtext_241",
       "en": "Use the Portal to get to the Inn",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14093,
+      "rowIndex": 14095,
       "section": "SpecialText",
       "rawKey": "specialtext_242",
       "en": "ID:",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14094,
+      "rowIndex": 14096,
       "section": "SpecialText",
       "rawKey": "specialtext_243",
       "en": "Challenge Event",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14095,
+      "rowIndex": 14097,
       "section": "SpecialText",
       "rawKey": "specialtext_244",
       "en": "Challenge Success",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14096,
+      "rowIndex": 14098,
       "section": "SpecialText",
       "rawKey": "specialtext_245",
       "en": "Challenge Failed",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14097,
+      "rowIndex": 14099,
       "section": "SpecialText",
       "rawKey": "specialtext_246",
       "en": "Email",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14098,
+      "rowIndex": 14100,
       "section": "SpecialText",
       "rawKey": "specialtext_247",
       "en": "Please enter your Email Address",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14099,
+      "rowIndex": 14101,
       "section": "SpecialText",
       "rawKey": "specialtext_248",
       "en": "Game feedback",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14100,
+      "rowIndex": 14102,
       "section": "SpecialText",
       "rawKey": "specialtext_249",
       "en": "Abnormal current location",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14101,
+      "rowIndex": 14103,
       "section": "SpecialText",
       "rawKey": "specialtext_250",
       "en": "Unable to interact with target",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14102,
+      "rowIndex": 14104,
       "section": "SpecialText",
       "rawKey": "specialtext_251",
       "en": "No Monsters appear",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14103,
+      "rowIndex": 14105,
       "section": "SpecialText",
       "rawKey": "specialtext_252",
       "en": "Abnormal monster behavior",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14104,
+      "rowIndex": 14106,
       "section": "SpecialText",
       "rawKey": "specialtext_253",
       "en": "Unable to fire",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14105,
+      "rowIndex": 14107,
       "section": "SpecialText",
       "rawKey": "specialtext_254",
       "en": "Game crashes",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14106,
+      "rowIndex": 14108,
       "section": "SpecialText",
       "rawKey": "specialtext_255",
       "en": "Others",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14107,
+      "rowIndex": 14109,
       "section": "SpecialText",
       "rawKey": "specialtext_256",
       "en": "Enter next stage",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14108,
+      "rowIndex": 14110,
       "section": "SpecialText",
       "rawKey": "specialtext_257",
       "en": "Select Save Data",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14109,
+      "rowIndex": 14111,
       "section": "SpecialText",
       "rawKey": "specialtext_258",
       "en": "Do you want to exit?",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14110,
+      "rowIndex": 14112,
       "section": "SpecialText",
       "rawKey": "specialtext_259",
       "en": "Level Rewards",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14111,
+      "rowIndex": 14113,
       "section": "SpecialText",
       "rawKey": "specialtext_260",
       "en": "Battle",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14112,
+      "rowIndex": 14114,
       "section": "SpecialText",
       "rawKey": "specialtext_261",
       "en": "Survival",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14113,
+      "rowIndex": 14115,
       "section": "SpecialText",
       "rawKey": "specialtext_262",
       "en": "Expedition",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14114,
+      "rowIndex": 14116,
       "section": "SpecialText",
       "rawKey": "specialtext_263",
       "en": "Select Battlefield",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14115,
+      "rowIndex": 14117,
       "section": "SpecialText",
       "rawKey": "specialtext_264",
       "en": "Start",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14116,
+      "rowIndex": 14118,
       "section": "SpecialText",
       "rawKey": "specialtext_265",
       "en": "Click to continue",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14117,
+      "rowIndex": 14119,
       "section": "SpecialText",
       "rawKey": "specialtext_266",
       "en": "Enhanced Monster",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14118,
+      "rowIndex": 14120,
       "section": "SpecialText",
       "rawKey": "specialtext_267",
       "en": "Leave Team",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14119,
+      "rowIndex": 14121,
       "section": "SpecialText",
       "rawKey": "specialtext_268",
       "en": "Observing",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14120,
+      "rowIndex": 14122,
       "section": "SpecialText",
       "rawKey": "specialtext_269",
       "en": "Complete",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14121,
+      "rowIndex": 14123,
       "section": "SpecialText",
       "rawKey": "specialtext_270",
       "en": "Progression",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14122,
+      "rowIndex": 14124,
       "section": "SpecialText",
       "rawKey": "specialtext_271",
       "en": "Remaining Revives:",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14123,
+      "rowIndex": 14125,
       "section": "SpecialText",
       "rawKey": "specialtext_272",
       "en": "<color=#00C6FF>Lightning DMG</color> is more effective against Shields.",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14124,
+      "rowIndex": 14126,
       "section": "SpecialText",
       "rawKey": "specialtext_273",
       "en": "End the Tutorial",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14125,
+      "rowIndex": 14127,
       "section": "SpecialText",
       "rawKey": "specialtext_274",
       "en": "In Elite Mode, monsters are stronger, but the rewards will also be greater. The world of unknown promises awaits you!",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14126,
+      "rowIndex": 14128,
       "section": "SpecialText",
       "rawKey": "specialtext_275",
       "en": "Elite Mode",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14127,
+      "rowIndex": 14129,
       "section": "SpecialText",
       "rawKey": "specialtext_276",
       "en": "Select Difficulty",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14128,
+      "rowIndex": 14130,
       "section": "SpecialText",
       "rawKey": "specialtext_277",
       "en": "Deploy",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14129,
+      "rowIndex": 14131,
       "section": "SpecialText",
       "rawKey": "specialtext_278",
       "en": "Need to learn Previous Talent",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14130,
+      "rowIndex": 14132,
       "section": "SpecialText",
       "rawKey": "specialtext_279",
       "en": "Controller",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14131,
+      "rowIndex": 14133,
       "section": "SpecialText",
       "rawKey": "specialtext_280",
       "en": "Controller Configuration",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14132,
+      "rowIndex": 14134,
       "section": "SpecialText",
       "rawKey": "specialtext_281",
       "en": "Locked Only",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14133,
+      "rowIndex": 14135,
       "section": "SpecialText",
       "rawKey": "specialtext_282",
       "en": "Total damage",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14134,
+      "rowIndex": 14136,
       "section": "SpecialText",
       "rawKey": "specialtext_283",
       "en": "CD",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14135,
+      "rowIndex": 14137,
       "section": "SpecialText",
       "rawKey": "specialtext_284",
       "en": "Push to talk",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14136,
+      "rowIndex": 14138,
       "section": "SpecialText",
       "rawKey": "specialtext_285",
       "en": "Open mic",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14137,
+      "rowIndex": 14139,
       "section": "SpecialText",
       "rawKey": "specialtext_286",
       "en": "Battle Experience",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14138,
+      "rowIndex": 14140,
       "section": "SpecialText",
       "rawKey": "specialtext_287",
       "en": "Monsters Killed",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14139,
+      "rowIndex": 14141,
       "section": "SpecialText",
       "rawKey": "specialtext_288",
       "en": "Bosses Killed",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14140,
+      "rowIndex": 14142,
       "section": "SpecialText",
       "rawKey": "specialtext_289",
       "en": "Highest DMG Dealt",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14141,
+      "rowIndex": 14143,
       "section": "SpecialText",
       "rawKey": "specialtext_290",
       "en": "Unlock Requirement",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14142,
+      "rowIndex": 14144,
       "section": "SpecialText",
       "rawKey": "specialtext_291",
       "en": "Unlock Progress",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14143,
+      "rowIndex": 14145,
       "section": "SpecialText",
       "rawKey": "specialtext_292",
       "en": "Hero Stats",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14144,
+      "rowIndex": 14146,
       "section": "SpecialText",
       "rawKey": "specialtext_293",
       "en": "CD：",
@@ -597,7 +597,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14145,
+      "rowIndex": 14147,
       "section": "SpecialText",
       "rawKey": "specialtext_294",
       "en": "Capacity：",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14146,
+      "rowIndex": 14148,
       "section": "SpecialText",
       "rawKey": "specialtext_295",
       "en": "You can learn talent to gain more power by gaining soul essences through battle!",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14147,
+      "rowIndex": 14149,
       "section": "SpecialText",
       "rawKey": "specialtext_296",
       "en": "Automatically unlock after level up",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14148,
+      "rowIndex": 14150,
       "section": "SpecialText",
       "rawKey": "specialtext_297",
       "en": "Synchronized with Display refresh rate",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14149,
+      "rowIndex": 14151,
       "section": "SpecialText",
       "rawKey": "specialtext_298",
       "en": "Reforge Successfully",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14150,
+      "rowIndex": 14152,
       "section": "SpecialText",
       "rawKey": "specialtext_299",
       "en": "Enhance Successfully",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14151,
+      "rowIndex": 14153,
       "section": "SpecialText",
       "rawKey": "specialtext_300",
       "en": "Enhance Weapon DMG",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14152,
+      "rowIndex": 14154,
       "section": "SpecialText",
       "rawKey": "specialtext_301",
       "en": "Enhance",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14153,
+      "rowIndex": 14155,
       "section": "SpecialText",
       "rawKey": "specialtext_302",
       "en": "Reforge",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14154,
+      "rowIndex": 14156,
       "section": "SpecialText",
       "rawKey": "specialtext_303",
       "en": "Reforge Gemini Inscriptions",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14155,
+      "rowIndex": 14157,
       "section": "SpecialText",
       "rawKey": "specialtext_304",
       "en": "Remaining Enhancements：",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14156,
+      "rowIndex": 14158,
       "section": "SpecialText",
       "rawKey": "specialtext_305",
       "en": "The Gemini Inscriptions have been reforged",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14157,
+      "rowIndex": 14159,
       "section": "SpecialText",
       "rawKey": "specialtext_306",
       "en": "Occult Scroll Obtained",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14158,
+      "rowIndex": 14160,
       "section": "SpecialText",
       "rawKey": "specialtext_307",
       "en": "Elites killed",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14159,
+      "rowIndex": 14161,
       "section": "SpecialText",
       "rawKey": "specialtext_308",
       "en": "More",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14160,
+      "rowIndex": 14162,
       "section": "SpecialText",
       "rawKey": "specialtext_309",
       "en": "Switch hero",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14161,
+      "rowIndex": 14163,
       "section": "SpecialText",
       "rawKey": "specialtext_310",
       "en": "Matching",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14162,
+      "rowIndex": 14164,
       "section": "SpecialText",
       "rawKey": "specialtext_311",
       "en": "Unlocked Weapons",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14163,
+      "rowIndex": 14165,
       "section": "SpecialText",
       "rawKey": "specialtext_312",
       "en": "Unlocked Occult Scrolls",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14164,
+      "rowIndex": 14166,
       "section": "SpecialText",
       "rawKey": "specialtext_313",
       "en": "Adventure Notes",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14165,
+      "rowIndex": 14167,
       "section": "SpecialText",
       "rawKey": "specialtext_314",
       "en": "Game Played",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14166,
+      "rowIndex": 14168,
       "section": "SpecialText",
       "rawKey": "specialtext_315",
       "en": "Recent Plays",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14167,
+      "rowIndex": 14169,
       "section": "SpecialText",
       "rawKey": "specialtext_316",
       "en": "Explored",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14168,
+      "rowIndex": 14170,
       "section": "SpecialText",
       "rawKey": "specialtext_317",
       "en": "Season Store",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14169,
+      "rowIndex": 14171,
       "section": "SpecialText",
       "rawKey": "specialtext_318",
       "en": "Left",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14170,
+      "rowIndex": 14172,
       "section": "SpecialText",
       "rawKey": "specialtext_319",
       "en": "Talent is an important growth mechanism for heroes, Consuming soul essences can permanently strengthen your abilities",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14171,
+      "rowIndex": 14173,
       "section": "SpecialText",
       "rawKey": "specialtext_320",
       "en": "Killing enemies can absorb <color=#FFCA00>Soul Essences</color>\\nRefining soul essences upgrades talents and strengthens heroes' attributes",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14172,
+      "rowIndex": 14174,
       "section": "SpecialText",
       "rawKey": "specialtext_321",
       "en": "Talent Introduction",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14173,
+      "rowIndex": 14175,
       "section": "SpecialText",
       "rawKey": "specialtext_322",
       "en": "The selected attributes will be displayed in the right panel",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14174,
+      "rowIndex": 14176,
       "section": "SpecialText",
       "rawKey": "specialtext_323",
       "en": "Upgrade Talent",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14175,
+      "rowIndex": 14177,
       "section": "SpecialText",
       "rawKey": "specialtext_324",
       "en": "Soul Essence can not be brought back to the inn, Please consume them as much as possible",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14176,
+      "rowIndex": 14178,
       "section": "SpecialText",
       "rawKey": "specialtext_325",
       "en": "Refining",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14177,
+      "rowIndex": 14179,
       "section": "SpecialText",
       "rawKey": "specialtext_326",
       "en": "As highly skilled craftsmen, they can enhance weapons or reforge weapons' gemini inscriptions",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14178,
+      "rowIndex": 14180,
       "section": "SpecialText",
       "rawKey": "specialtext_327",
       "en": "That Jade Pendant is able to connect to your vitality, helping you to refine and enhance your <color=#FFCA00>Soul Essence</color>.",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14179,
+      "rowIndex": 14181,
       "section": "SpecialText",
       "rawKey": "specialtext_328",
       "en": "Confirm",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14180,
+      "rowIndex": 14182,
       "section": "SpecialText",
       "rawKey": "specialtext_329",
       "en": "Click to manage save data",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14181,
+      "rowIndex": 14183,
       "section": "SpecialText",
       "rawKey": "specialtext_330",
       "en": "New!",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14182,
+      "rowIndex": 14184,
       "section": "SpecialText",
       "rawKey": "specialtext_331",
       "en": "Skip the Tutorial",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14183,
+      "rowIndex": 14185,
       "section": "SpecialText",
       "rawKey": "specialtext_332",
       "en": "Check",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14184,
+      "rowIndex": 14186,
       "section": "SpecialText",
       "rawKey": "specialtext_333",
       "en": "Waiting to be ready",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14185,
+      "rowIndex": 14187,
       "section": "SpecialText",
       "rawKey": "specialtext_334",
       "en": "Early Acess Announcement",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14186,
+      "rowIndex": 14188,
       "section": "SpecialText",
       "rawKey": "specialtext_335",
       "en": "Network fluctuations, system reconnecting...",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14187,
+      "rowIndex": 14189,
       "section": "SpecialText",
       "rawKey": "specialtext_336",
       "en": "Ascensions determine the direction of growth of this adventure. Level 3 Ascensions have powerful additonal effects.  Reasonably matching Ascensions, Occult Scrolls and weapons can help you go further.",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14188,
+      "rowIndex": 14190,
       "section": "SpecialText",
       "rawKey": "specialtext_337",
       "en": "These are the Talents you can choose.",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14189,
+      "rowIndex": 14191,
       "section": "SpecialText",
       "rawKey": "specialtext_338",
       "en": "Each weapon has its own attribute, and the <color=#5ADF89>inscription</color> on the weapon also brings more diverse enhancement to the weapon.",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14190,
+      "rowIndex": 14192,
       "section": "SpecialText",
       "rawKey": "specialtext_339",
       "en": "Different weapon consumes different ammo.",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14191,
+      "rowIndex": 14193,
       "section": "SpecialText",
       "rawKey": "specialtext_340",
       "en": "Select",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14192,
+      "rowIndex": 14194,
       "section": "SpecialText",
       "rawKey": "specialtext_341",
       "en": "Hand Over",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14193,
+      "rowIndex": 14195,
       "section": "SpecialText",
       "rawKey": "specialtext_342",
       "en": "Artifice Lift Switch",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14194,
+      "rowIndex": 14196,
       "section": "SpecialText",
       "rawKey": "specialtext_343",
       "en": "Artillery",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14195,
+      "rowIndex": 14197,
       "section": "SpecialText",
       "rawKey": "specialtext_344",
       "en": "Target",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14196,
+      "rowIndex": 14198,
       "section": "SpecialText",
       "rawKey": "specialtext_345",
       "en": "Primary Skill",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14197,
+      "rowIndex": 14199,
       "section": "SpecialText",
       "rawKey": "specialtext_346",
       "en": "Secondary Skill",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14198,
+      "rowIndex": 14200,
       "section": "SpecialText",
       "rawKey": "specialtext_347",
       "en": "Weapon Skill",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14199,
+      "rowIndex": 14201,
       "section": "SpecialText",
       "rawKey": "specialtext_348",
       "en": "Interact/Reload",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14200,
+      "rowIndex": 14202,
       "section": "SpecialText",
       "rawKey": "specialtext_349",
       "en": "Open/Close backpack",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14201,
+      "rowIndex": 14203,
       "section": "SpecialText",
       "rawKey": "specialtext_350",
       "en": "Interrupt Charging/Dual-Wielding",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14202,
+      "rowIndex": 14204,
       "section": "SpecialText",
       "rawKey": "specialtext_351",
       "en": "Switch Fire Mode",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14203,
+      "rowIndex": 14205,
       "section": "SpecialText",
       "rawKey": "specialtext_352",
       "en": "Jump",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14204,
+      "rowIndex": 14206,
       "section": "SpecialText",
       "rawKey": "specialtext_353",
       "en": "Switch between Weapon I & II",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14205,
+      "rowIndex": 14207,
       "section": "SpecialText",
       "rawKey": "specialtext_354",
       "en": "Reset",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14206,
+      "rowIndex": 14208,
       "section": "SpecialText",
       "rawKey": "specialtext_355",
       "en": "Press a new button to rebind",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14207,
+      "rowIndex": 14209,
       "section": "SpecialText",
       "rawKey": "specialtext_356",
       "en": "Weapon and Inscription",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14208,
+      "rowIndex": 14210,
       "section": "SpecialText",
       "rawKey": "specialtext_357",
       "en": "Season Selection",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14209,
+      "rowIndex": 14211,
       "section": "SpecialText",
       "rawKey": "specialtext_358",
       "en": "Ammo",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14210,
+      "rowIndex": 14212,
       "section": "SpecialText",
       "rawKey": "specialtext_359",
       "en": "Nothing appears in your Logbook",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14211,
+      "rowIndex": 14213,
       "section": "SpecialText",
       "rawKey": "specialtext_360",
       "en": "Open/Close Menu",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14212,
+      "rowIndex": 14214,
       "section": "SpecialText",
       "rawKey": "specialtext_361",
       "en": "Use the Artillery to break the barrier!",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14213,
+      "rowIndex": 14215,
       "section": "SpecialText",
       "rawKey": "specialtext_362",
       "en": "An abnormal data appears, please try to team up again!",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14214,
+      "rowIndex": 14216,
       "section": "SpecialText",
       "rawKey": "specialtext_363",
       "en": "Display/hide the cursor",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14215,
+      "rowIndex": 14217,
       "section": "SpecialText",
       "rawKey": "specialtext_364",
       "en": "Exit the voice chat",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14216,
+      "rowIndex": 14218,
       "section": "SpecialText",
       "rawKey": "specialtext_365",
       "en": "Join the voice chat",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14217,
+      "rowIndex": 14219,
       "section": "SpecialText",
       "rawKey": "specialtext_366",
       "en": "Disconnected",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14218,
+      "rowIndex": 14220,
       "section": "SpecialText",
       "rawKey": "specialtext_367",
       "en": "Successfully join the voice chat",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14219,
+      "rowIndex": 14221,
       "section": "SpecialText",
       "rawKey": "specialtext_368",
       "en": "No locked Occult Scroll left",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14220,
+      "rowIndex": 14222,
       "section": "SpecialText",
       "rawKey": "specialtext_369",
       "en": "Insufficient ammo",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14221,
+      "rowIndex": 14223,
       "section": "SpecialText",
       "rawKey": "specialtext_370",
       "en": "Reloading",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14222,
+      "rowIndex": 14224,
       "section": "SpecialText",
       "rawKey": "specialtext_371",
       "en": "Aiding",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14223,
+      "rowIndex": 14225,
       "section": "SpecialText",
       "rawKey": "specialtext_372",
       "en": "Triple Comeback",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14224,
+      "rowIndex": 14226,
       "section": "SpecialText",
       "rawKey": "specialtext_373",
       "en": "Aim Assist",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14225,
+      "rowIndex": 14227,
       "section": "SpecialText",
       "rawKey": "specialtext_374",
       "en": "Revive this player\\n<size=16><color=red>（each player can only be revived once at the same peddler）",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14226,
+      "rowIndex": 14228,
       "section": "SpecialText",
       "rawKey": "specialtext_375",
       "en": "After defeating the boss, you will be revived in next scene.",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14227,
+      "rowIndex": 14229,
       "section": "SpecialText",
       "rawKey": "specialtext_376",
       "en": "Teammates can revive you at a <color=yellow>Peddler</color>.",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14228,
+      "rowIndex": 14230,
       "section": "SpecialText",
       "rawKey": "specialtext_377",
       "en": "Never Give Up！",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14229,
+      "rowIndex": 14231,
       "section": "SpecialText",
       "rawKey": "specialtext_378",
       "en": "Estimated:",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14230,
+      "rowIndex": 14232,
       "section": "SpecialText",
       "rawKey": "specialtext_379",
       "en": "Matching will help you find a room of your region. If there are few rooms in your region, you may expect longer matching time.",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14231,
+      "rowIndex": 14233,
       "section": "SpecialText",
       "rawKey": "specialtext_380",
       "en": "Default",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14232,
+      "rowIndex": 14234,
       "section": "SpecialText",
       "rawKey": "specialtext_381",
       "en": "Inverted",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14233,
+      "rowIndex": 14235,
       "section": "SpecialText",
       "rawKey": "specialtext_382",
       "en": "Some operations miss a hotkey",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14234,
+      "rowIndex": 14236,
       "section": "SpecialText",
       "rawKey": "specialtext_383",
       "en": "Gunfire Reborn currently uses P2P networking, and the game will be linked between the host and other players. Ping represents the connectivity between the host and other players.\\n<size=18><color=#17a002>（We are trying our best to optimize the online matching experience！）</color></size>",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14235,
+      "rowIndex": 14237,
       "section": "SpecialText",
       "rawKey": "specialtext_384",
       "en": "Host",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14236,
+      "rowIndex": 14238,
       "section": "SpecialText",
       "rawKey": "specialtext_385",
       "en": "Not Ready",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14237,
+      "rowIndex": 14239,
       "section": "SpecialText",
       "rawKey": "specialtext_386",
       "en": "Challenge Event<color=#D68B09>（Hard）",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14238,
+      "rowIndex": 14240,
       "section": "SpecialText",
       "rawKey": "specialtext_387",
       "en": "Challenge succeed! The Treasure Chest has been opened!",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14239,
+      "rowIndex": 14241,
       "section": "SpecialText",
       "rawKey": "specialtext_388",
       "en": "Challenge failed! The Treasure Chest is locked!",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14240,
+      "rowIndex": 14242,
       "section": "SpecialText",
       "rawKey": "specialtext_389",
       "en": "Aid Interrupted",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14241,
+      "rowIndex": 14243,
       "section": "SpecialText",
       "rawKey": "specialtext_390",
       "en": "Team Information",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14242,
+      "rowIndex": 14244,
       "section": "SpecialText",
       "rawKey": "specialtext_391",
       "en": "Up to 10 save data can be created.",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14243,
+      "rowIndex": 14245,
       "section": "SpecialText",
       "rawKey": "specialtext_392",
       "en": "Discard the particular item",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14244,
+      "rowIndex": 14246,
       "section": "SpecialText",
       "rawKey": "specialtext_393",
       "en": "Squad ID",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14245,
+      "rowIndex": 14247,
       "section": "SpecialText",
       "rawKey": "specialtext_394",
       "en": "Adventure Squad",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14246,
+      "rowIndex": 14248,
       "section": "SpecialText",
       "rawKey": "specialtext_395",
       "en": "Join the Squad",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14247,
+      "rowIndex": 14249,
       "section": "SpecialText",
       "rawKey": "specialtext_396",
       "en": "Enter Squad ID",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14248,
+      "rowIndex": 14250,
       "section": "SpecialText",
       "rawKey": "specialtext_397",
       "en": "Join",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14249,
+      "rowIndex": 14251,
       "section": "SpecialText",
       "rawKey": "specialtext_398",
       "en": "Copy your Squad ID to clipboard",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14250,
+      "rowIndex": 14252,
       "section": "SpecialText",
       "rawKey": "specialtext_399",
       "en": "Qing Yan",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14251,
+      "rowIndex": 14253,
       "section": "SpecialText",
       "rawKey": "specialtext_400",
       "en": "Nightmare Mode Unlocked!",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14252,
+      "rowIndex": 14254,
       "section": "SpecialText",
       "rawKey": "specialtext_401",
       "en": "Thanks",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14253,
+      "rowIndex": 14255,
       "section": "SpecialText",
       "rawKey": "specialtext_402",
       "en": "Encouragement",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14254,
+      "rowIndex": 14256,
       "section": "SpecialText",
       "rawKey": "specialtext_403",
       "en": "Help",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14255,
+      "rowIndex": 14257,
       "section": "SpecialText",
       "rawKey": "specialtext_404",
       "en": "Ping",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14256,
+      "rowIndex": 14258,
       "section": "SpecialText",
       "rawKey": "specialtext_405",
       "en": "Compare",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14257,
+      "rowIndex": 14259,
       "section": "SpecialText",
       "rawKey": "specialtext_406",
       "en": "The seal is loose. Be careful!",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14258,
+      "rowIndex": 14260,
       "section": "SpecialText",
       "rawKey": "specialtext_407",
       "en": "<cspace=0.2em>Challenge Failed. The seal is about to explode...",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14259,
+      "rowIndex": 14261,
       "section": "SpecialText",
       "rawKey": "specialtext_408",
       "en": "Current Weapon",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14260,
+      "rowIndex": 14262,
       "section": "SpecialText",
       "rawKey": "specialtext_409",
       "en": "Special Effects",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14261,
+      "rowIndex": 14263,
       "section": "SpecialText",
       "rawKey": "specialtext_410",
       "en": "Resurgency",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14262,
+      "rowIndex": 14264,
       "section": "SpecialText",
       "rawKey": "specialtext_411",
       "en": "Unavoidable Confrontation",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14263,
+      "rowIndex": 14265,
       "section": "SpecialText",
       "rawKey": "specialtext_412",
       "en": "Weapons, occult scrolls, achievements, and level frame cannot be unlocked in Daily Challenge.",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14264,
+      "rowIndex": 14266,
       "section": "SpecialText",
       "rawKey": "specialtext_413",
       "en": "Locked",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14265,
+      "rowIndex": 14267,
       "section": "SpecialText",
       "rawKey": "specialtext_414",
       "en": "Owned",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14266,
+      "rowIndex": 14268,
       "section": "SpecialText",
       "rawKey": "specialtext_415",
       "en": "Choose Frame",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14267,
+      "rowIndex": 14269,
       "section": "SpecialText",
       "rawKey": "specialtext_416",
       "en": "Fall 2022",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14268,
+      "rowIndex": 14270,
       "section": "SpecialText",
       "rawKey": "specialtext_417",
       "en": "Winter 2020",
@@ -1589,7 +1589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14269,
+      "rowIndex": 14271,
       "section": "SpecialText",
       "rawKey": "specialtext_418",
       "en": "Spring 2023",
@@ -1597,7 +1597,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14270,
+      "rowIndex": 14272,
       "section": "SpecialText",
       "rawKey": "specialtext_419",
       "en": "Summer 2022",
@@ -1605,7 +1605,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14271,
+      "rowIndex": 14273,
       "section": "SpecialText",
       "rawKey": "specialtext_420",
       "en": "Fall 2021\\n<size=15>(1.0 Launch)",
@@ -1613,7 +1613,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14272,
+      "rowIndex": 14274,
       "section": "SpecialText",
       "rawKey": "specialtext_421",
       "en": "New Heroes",
@@ -1621,7 +1621,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14273,
+      "rowIndex": 14275,
       "section": "SpecialText",
       "rawKey": "specialtext_422",
       "en": "New Weapons",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14274,
+      "rowIndex": 14276,
       "section": "SpecialText",
       "rawKey": "specialtext_423",
       "en": "New Enemies",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14275,
+      "rowIndex": 14277,
       "section": "SpecialText",
       "rawKey": "specialtext_424",
       "en": "New Occult Scrolls",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14276,
+      "rowIndex": 14278,
       "section": "SpecialText",
       "rawKey": "specialtext_425",
       "en": "New Level",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14277,
+      "rowIndex": 14279,
       "section": "SpecialText",
       "rawKey": "specialtext_426",
       "en": "Other Update",
@@ -1661,7 +1661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14278,
+      "rowIndex": 14280,
       "section": "SpecialText",
       "rawKey": "specialtext_427",
       "en": "New Random BOSS",
@@ -1669,7 +1669,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14279,
+      "rowIndex": 14281,
       "section": "SpecialText",
       "rawKey": "specialtext_428",
       "en": "New Mode",
@@ -1677,7 +1677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14280,
+      "rowIndex": 14282,
       "section": "SpecialText",
       "rawKey": "specialtext_429",
       "en": "New Elite Monster",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14281,
+      "rowIndex": 14283,
       "section": "SpecialText",
       "rawKey": "specialtext_430",
       "en": "New Vault",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14282,
+      "rowIndex": 14284,
       "section": "SpecialText",
       "rawKey": "specialtext_431",
       "en": "Final BOSS",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14283,
+      "rowIndex": 14285,
       "section": "SpecialText",
       "rawKey": "specialtext_432",
       "en": "Talent 2.0",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14284,
+      "rowIndex": 14286,
       "section": "SpecialText",
       "rawKey": "specialtext_433",
       "en": "New Main Level",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14285,
+      "rowIndex": 14287,
       "section": "SpecialText",
       "rawKey": "specialtext_434",
       "en": "Main Storyline",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14286,
+      "rowIndex": 14288,
       "section": "SpecialText",
       "rawKey": "specialtext_435",
       "en": "Use <sprite name=sck304> to escape!",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14287,
+      "rowIndex": 14289,
       "section": "SpecialText",
       "rawKey": "specialtext_436",
       "en": "Melee Weapons",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14288,
+      "rowIndex": 14290,
       "section": "SpecialText",
       "rawKey": "specialtext_437",
       "en": "Most Commonly Used Weapon",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14289,
+      "rowIndex": 14291,
       "section": "SpecialText",
       "rawKey": "specialtext_438",
       "en": "Number of Falls",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14290,
+      "rowIndex": 14292,
       "section": "SpecialText",
       "rawKey": "specialtext_439",
       "en": "Revival Times",

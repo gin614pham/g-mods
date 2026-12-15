@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 15611,
+      "rowIndex": 15613,
       "section": "SpecialText",
       "rawKey": "specialtext_1760",
       "en": "This Season, we introduce a new gameplay: Myriad Souls. Obtain Soul Pendants and Soul Jades, and combine them to create unique build effects. We also offer Season Rewards for you to claim.",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15612,
+      "rowIndex": 15614,
       "section": "SpecialText",
       "rawKey": "specialtext_1761",
       "en": "Available only in Nightmare and Reincarnation Difficulty. The Soul Jade Merchant will appear during the adventure, selling various Soul Pendants and Soul Jades. Special challenges will also appear occasionally; defeat enemies empowered by special demon souls as soon as possible",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15613,
+      "rowIndex": 15615,
       "section": "SpecialText",
       "rawKey": "specialtext_1762",
       "en": "You will lose the selection opportunity after exiting",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15614,
+      "rowIndex": 15616,
       "section": "SpecialText",
       "rawKey": "specialtext_1763",
       "en": "Magnet Progression",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15615,
+      "rowIndex": 15617,
       "section": "SpecialText",
       "rawKey": "specialtext_1764",
       "en": "Click to view the Codex. Each Soul Pendant and Soul Jade has unique effects",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15616,
+      "rowIndex": 15618,
       "section": "SpecialText",
       "rawKey": "specialtext_1765",
       "en": "Inlay Soul Jade into selected slot, the original Soul Jade disappears",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15617,
+      "rowIndex": 15619,
       "section": "SpecialText",
       "rawKey": "specialtext_1766",
       "en": "Use to select and obtain any Soul Jade. Soul Jade quality will gradually increase.\\nSpend <sprite name=icon_energy_S6> Soul Sand to accumulate uses",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15618,
+      "rowIndex": 15620,
       "section": "SpecialText",
       "rawKey": "specialtext_1767",
       "en": "Chance to unlock the slot when obtaining a Soul Jade",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15619,
+      "rowIndex": 15621,
       "section": "SpecialText",
       "rawKey": "specialtext_1768",
       "en": "Soul Jade Inlay",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15620,
+      "rowIndex": 15622,
       "section": "SpecialText",
       "rawKey": "specialtext_1769",
       "en": "Unlock new slot:",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15621,
+      "rowIndex": 15623,
       "section": "SpecialText",
       "rawKey": "specialtext_1770",
       "en": "Soul Jade Select",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15622,
+      "rowIndex": 15624,
       "section": "SpecialText",
       "rawKey": "specialtext_1771",
       "en": "Click a Soul Jade to lock it, its slot will not be selected",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15623,
+      "rowIndex": 15625,
       "section": "SpecialText",
       "rawKey": "specialtext_1772",
       "en": "Locked Soul Jade:",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15624,
+      "rowIndex": 15626,
       "section": "SpecialText",
       "rawKey": "specialtext_1773",
       "en": "New slot chance:",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15625,
+      "rowIndex": 15627,
       "section": "SpecialText",
       "rawKey": "specialtext_1774",
       "en": "Select and Obtain 1 Soul Jade",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15626,
+      "rowIndex": 15628,
       "section": "SpecialText",
       "rawKey": "specialtext_1775",
       "en": "Magnet Loot (Hold)",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15627,
+      "rowIndex": 15629,
       "section": "SpecialText",
       "rawKey": "specialtext_1776",
       "en": "Reset Affix",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15628,
+      "rowIndex": 15630,
       "section": "SpecialText",
       "rawKey": "specialtext_1777",
       "en": "Select 1 Affix to replace",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15629,
+      "rowIndex": 15631,
       "section": "SpecialText",
       "rawKey": "specialtext_1778",
       "en": "LU WU Shield",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15630,
+      "rowIndex": 15632,
       "section": "SpecialText",
       "rawKey": "specialtext_1779",
       "en": "WIND GOD Tornado",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15631,
+      "rowIndex": 15633,
       "section": "SpecialText",
       "rawKey": "specialtext_1780",
       "en": "GLUTTONY'S Devour",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15632,
+      "rowIndex": 15634,
       "section": "SpecialText",
       "rawKey": "specialtext_1781",
       "en": "Demon King Orb",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15633,
+      "rowIndex": 15635,
       "section": "SpecialText",
       "rawKey": "specialtext_1782",
       "en": "Update Roadmap 2026",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15634,
+      "rowIndex": 15636,
       "section": "SpecialText",
       "rawKey": "specialtext_1783",
       "en": "Myriad Souls",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15635,
+      "rowIndex": 15637,
       "section": "SpecialText",
       "rawKey": "specialtext_1784",
       "en": "Season 8",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15636,
+      "rowIndex": 15638,
       "section": "SpecialText",
       "rawKey": "specialtext_1785",
       "en": "Season 9",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15637,
+      "rowIndex": 15639,
       "section": "SpecialText",
       "rawKey": "specialtext_1786",
       "en": "Update Roadmap 2024",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15638,
+      "rowIndex": 15640,
       "section": "SpecialText",
       "rawKey": "specialtext_1787",
       "en": "Update Roadmap 2023",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15639,
+      "rowIndex": 15641,
       "section": "SpecialText",
       "rawKey": "specialtext_1788",
       "en": "Update Roadmap 2022",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15640,
+      "rowIndex": 15642,
       "section": "SpecialText",
       "rawKey": "specialtext_1789",
       "en": "Update Roadmap 2021",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15641,
+      "rowIndex": 15643,
       "section": "SpecialText",
       "rawKey": "specialtext_1790",
       "en": "Fall 2020",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15642,
+      "rowIndex": 15644,
       "section": "SpecialText",
       "rawKey": "specialtext_1791",
       "en": "Spring 2021",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15643,
+      "rowIndex": 15645,
       "section": "SpecialText",
       "rawKey": "specialtext_1792",
       "en": "Summer 2021",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15644,
+      "rowIndex": 15646,
       "section": "SpecialText",
       "rawKey": "specialtext_1793",
       "en": "New Stage of Act 4",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15645,
+      "rowIndex": 15647,
       "section": "SpecialText",
       "rawKey": "specialtext_1794",
       "en": "Soul Jade Select Pack",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15646,
+      "rowIndex": 15648,
       "section": "SpecialText",
       "rawKey": "specialtext_1795",
       "en": "Increased Explosion Range for [Grenade Shot], guaranteed to trigger Elemental Effect, increase Movement Speed",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15647,
+      "rowIndex": 15649,
       "section": "SpecialText",
       "rawKey": "specialtext_1796",
       "en": "Non-weakspot parts gain DMG reduction, casting [Dive] will not reduce airborne duration",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15648,
+      "rowIndex": 15650,
       "section": "SpecialText",
       "rawKey": "specialtext_1797",
       "en": "Increase cast frequency of [Leap Slash], non-weakspot parts gain DMG reduction",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15649,
+      "rowIndex": 15651,
       "section": "SpecialText",
       "rawKey": "specialtext_1798",
       "en": "Recommended Build:",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15650,
+      "rowIndex": 15652,
       "section": "SpecialText",
       "rawKey": "specialtext_1799",
       "en": "Add Tag Affixes",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15651,
+      "rowIndex": 15653,
       "section": "SpecialText",
       "rawKey": "specialtext_1800",
       "en": "Available Affixes：",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15652,
+      "rowIndex": 15654,
       "section": "SpecialText",
       "rawKey": "specialtext_1801",
       "en": "Custom List",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15653,
+      "rowIndex": 15655,
       "section": "SpecialText",
       "rawKey": "specialtext_1802",
       "en": "Add Affix Tag",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15654,
+      "rowIndex": 15656,
       "section": "SpecialText",
       "rawKey": "specialtext_1803",
       "en": "Select Preset Soul Pendant",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15655,
+      "rowIndex": 15657,
       "section": "SpecialText",
       "rawKey": "specialtext_1804",
       "en": "Soul Pendant Logbook",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15656,
+      "rowIndex": 15658,
       "section": "SpecialText",
       "rawKey": "specialtext_1805",
       "en": "Visit Soul Pendant Merchant",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15657,
+      "rowIndex": 15659,
       "section": "SpecialText",
       "rawKey": "specialtext_1806",
       "en": "Soul Pendant Inlay",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15658,
+      "rowIndex": 15660,
       "section": "SpecialText",
       "rawKey": "specialtext_1807",
       "en": "Soul Pendant Panel",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15659,
+      "rowIndex": 15661,
       "section": "SpecialText",
       "rawKey": "specialtext_1808",
       "en": "Soul Pendant Affix",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15660,
+      "rowIndex": 15662,
       "section": "SpecialText",
       "rawKey": "specialtext_1809",
       "en": "Soul Pendant DMG",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15661,
+      "rowIndex": 15663,
       "section": "SpecialText",
       "rawKey": "specialtext_1810",
       "en": "Defeat the Boss to gain 1 chance to acquire or switch an Affix",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15662,
+      "rowIndex": 15664,
       "section": "SpecialText",
       "rawKey": "specialtext_1811",
       "en": "When obtaining Soul Jade, multiple slots will be randomly drawn. Select one slot to Inlay Soul Jade",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15663,
+      "rowIndex": 15665,
       "section": "SpecialText",
       "rawKey": "specialtext_1812",
       "en": "Bird Knight",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15664,
+      "rowIndex": 15666,
       "section": "SpecialText",
       "rawKey": "specialtext_1813",
       "en": "Non-weak points take reduced DMG. Restore full HP after switching forms",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15665,
+      "rowIndex": 15667,
       "section": "SpecialText",
       "rawKey": "specialtext_1814",
       "en": "Snow Bird",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15666,
+      "rowIndex": 15668,
       "section": "SpecialText",
       "rawKey": "specialtext_1815",
       "en": "Occasionally encounter Special Challenges when entering a new room. Defeat enemies empowered by soul power as soon as possible, proceed with caution",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15667,
+      "rowIndex": 15669,
       "section": "SpecialText",
       "rawKey": "specialtext_1816",
       "en": "Quantity:",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15668,
+      "rowIndex": 15670,
       "section": "SpecialText",
       "rawKey": "specialtext_1817",
       "en": "New Soul Pendant",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15669,
+      "rowIndex": 15671,
       "section": "SpecialText",
       "rawKey": "specialtext_1818",
       "en": "Projectiles:",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15670,
+      "rowIndex": 15672,
       "section": "SpecialText",
       "rawKey": "specialtext_1819",
       "en": "Soul Pendant Mark",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15671,
+      "rowIndex": 15673,
       "section": "SpecialText",
       "rawKey": "specialtext_1820",
       "en": "+Range:",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15672,
+      "rowIndex": 15674,
       "section": "SpecialText",
       "rawKey": "specialtext_1821",
       "en": "Attack count:",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15673,
+      "rowIndex": 15675,
       "section": "SpecialText",
       "rawKey": "specialtext_1822",
       "en": "Occult Scrolls placed in this slot gain temporary Enhancement. Right-click an Occult Scroll to place it in or remove it from this slot",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15674,
+      "rowIndex": 15676,
       "section": "SpecialText",
       "rawKey": "specialtext_1823",
       "en": "HP: {0}\\nShield: {1}%\\nMovement Speed: {2}%\\nElemental Damage: {3}%\\nSkill DMG: {4}%\\nWeaponDMG: {5}%",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15675,
+      "rowIndex": 15677,
       "section": "SpecialText",
       "rawKey": "specialtext_1824",
       "en": "Soul Seal Select",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15676,
+      "rowIndex": 15678,
       "section": "SpecialText",
       "rawKey": "specialtext_1825",
       "en": "Soul Seal List",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15677,
+      "rowIndex": 15679,
       "section": "SpecialText",
       "rawKey": "specialtext_1826",
       "en": "Soul Seal Details",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15678,
+      "rowIndex": 15680,
       "section": "SpecialText",
       "rawKey": "specialtext_1827",
       "en": "Select Soul Seals to gain unique effects in game",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15679,
+      "rowIndex": 15681,
       "section": "SpecialText",
       "rawKey": "specialtext_1828",
       "en": "Soul Jade Forging",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15680,
+      "rowIndex": 15682,
       "section": "SpecialText",
       "rawKey": "specialtext_1829",
       "en": "Forge",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15681,
+      "rowIndex": 15683,
       "section": "SpecialText",
       "rawKey": "specialtext_1830",
       "en": "Artisan Soul Seal",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15682,
+      "rowIndex": 15684,
       "section": "SpecialText",
       "rawKey": "specialtext_1831",
       "en": "Lucky Points：",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15683,
+      "rowIndex": 15685,
       "section": "SpecialText",
       "rawKey": "specialtext_1832",
       "en": "Excess Lucky Points：",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15684,
+      "rowIndex": 15686,
       "section": "SpecialText",
       "rawKey": "specialtext_1833",
       "en": "Come draw!",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15685,
+      "rowIndex": 15687,
       "section": "SpecialText",
       "rawKey": "specialtext_1834",
       "en": "New Soul Seal",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15686,
+      "rowIndex": 15688,
       "section": "SpecialText",
       "rawKey": "specialtext_1835",
       "en": "Take my sword!",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15687,
+      "rowIndex": 15689,
       "section": "SpecialText",
       "rawKey": "specialtext_1836",
       "en": "Get stronger!",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15688,
+      "rowIndex": 15690,
       "section": "SpecialText",
       "rawKey": "specialtext_1837",
       "en": "Spin around!",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15689,
+      "rowIndex": 15691,
       "section": "SpecialText",
       "rawKey": "specialtext_1838",
       "en": "Select a Soul Jade and spend Soul Sand to upgrade its quality",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15690,
+      "rowIndex": 15692,
       "section": "SpecialText",
       "rawKey": "specialtext_1839",
       "en": "Unlock Level not reached",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15691,
+      "rowIndex": 15693,
       "section": "SpecialText",
       "rawKey": "specialtext_1840",
       "en": "Chain Blast",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15692,
+      "rowIndex": 15694,
       "section": "SpecialText",
       "rawKey": "specialtext_1841",
       "en": "Chord",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15693,
+      "rowIndex": 15695,
       "section": "SpecialText",
       "rawKey": "specialtext_1842",
       "en": "Rhythm",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15694,
+      "rowIndex": 15696,
       "section": "SpecialText",
       "rawKey": "specialtext_1843",
       "en": "Cannon Ammo:",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15695,
+      "rowIndex": 15697,
       "section": "SpecialText",
       "rawKey": "specialtext_1844",
       "en": "Deals 100% extra DMG to all enemies",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15696,
+      "rowIndex": 15698,
       "section": "SpecialText",
       "rawKey": "specialtext_1845",
       "en": "<sprite name=sck325>Cancel",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15697,
+      "rowIndex": 15699,
       "section": "SpecialText",
       "rawKey": "specialtext_1846",
       "en": "Sigil Art",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15698,
+      "rowIndex": 15700,
       "section": "SpecialText",
       "rawKey": "specialtext_1847",
       "en": "Sigil Art Codex",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15699,
+      "rowIndex": 15701,
       "section": "SpecialText",
       "rawKey": "specialtext_1848",
       "en": "Initial Sigil Art",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15700,
+      "rowIndex": 15702,
       "section": "SpecialText",
       "rawKey": "specialtext_1849",
       "en": "Owned:",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15701,
+      "rowIndex": 15703,
       "section": "SpecialText",
       "rawKey": "specialtext_1850",
       "en": "Mythic",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15702,
+      "rowIndex": 15704,
       "section": "SpecialText",
       "rawKey": "specialtext_1851",
       "en": "Cloud Script: Pick 1 of 3",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15703,
+      "rowIndex": 15705,
       "section": "SpecialText",
       "rawKey": "specialtext_1852",
       "en": "Cannot be Discarded in the Act Ready Room",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15704,
+      "rowIndex": 15706,
       "section": "SpecialText",
       "rawKey": "specialtext_1853",
       "en": "New Sigil Arts Unlocked:",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15705,
+      "rowIndex": 15707,
       "section": "SpecialText",
       "rawKey": "specialtext_1854",
       "en": "Ping Function",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15706,
+      "rowIndex": 15708,
       "section": "SpecialText",
       "rawKey": "specialtext_1855",
       "en": "Sigil Art Select",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15707,
+      "rowIndex": 15709,
       "section": "SpecialText",
       "rawKey": "specialtext_1856",
       "en": "Auto-cast when Sigil Art CD ends",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15708,
+      "rowIndex": 15710,
       "section": "SpecialText",
       "rawKey": "specialtext_1857",
       "en": "Sigil Art Backpack",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15709,
+      "rowIndex": 15711,
       "section": "SpecialText",
       "rawKey": "specialtext_1858",
       "en": "CD: {0}s",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15710,
+      "rowIndex": 15712,
       "section": "SpecialText",
       "rawKey": "specialtext_1859",
       "en": "Next time you take lethal DMG, HP is kept at 1",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15711,
+      "rowIndex": 15713,
       "section": "SpecialText",
       "rawKey": "specialtext_1860",
       "en": "Life Guardian",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15712,
+      "rowIndex": 15714,
       "section": "SpecialText",
       "rawKey": "specialtext_1861",
       "en": "Mystic Stele Challenge",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15713,
+      "rowIndex": 15715,
       "section": "SpecialText",
       "rawKey": "specialtext_1862",
       "en": "Progression :",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15714,
+      "rowIndex": 15716,
       "section": "SpecialText",
       "rawKey": "specialtext_1863",
       "en": "Wonder Sigils",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15715,
+      "rowIndex": 15717,
       "section": "SpecialText",
       "rawKey": "specialtext_1864",
       "en": "Each merchant has its own currency amount",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15716,
+      "rowIndex": 15718,
       "section": "SpecialText",
       "rawKey": "specialtext_1865",
       "en": "Sigil Art Shop",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15717,
+      "rowIndex": 15719,
       "section": "SpecialText",
       "rawKey": "specialtext_1866",
       "en": "Extra Effect",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15718,
+      "rowIndex": 15720,
       "section": "SpecialText",
       "rawKey": "specialtext_1867",
       "en": "Unlock <color=#B56EEA>Rare</color> quality:",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15719,
+      "rowIndex": 15721,
       "section": "SpecialText",
       "rawKey": "specialtext_1868",
       "en": "Select Initial Sigil Art",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15720,
+      "rowIndex": 15722,
       "section": "SpecialText",
       "rawKey": "specialtext_1869",
       "en": "Unlimited",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15721,
+      "rowIndex": 15723,
       "section": "SpecialText",
       "rawKey": "specialtext_1870",
       "en": "Defeat [Demonized Left Spearman] ×10 with Corrosion DMG",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15722,
+      "rowIndex": 15724,
       "section": "SpecialText",
       "rawKey": "specialtext_1871",
       "en": "Failed to obtain achievement info, related Function Unavailable. Please try restarting the game or platform",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15723,
+      "rowIndex": 15725,
       "section": "SpecialText",
       "rawKey": "specialtext_1872",
       "en": "Clear this room without taking DMG",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15724,
+      "rowIndex": 15726,
       "section": "SpecialText",
       "rawKey": "specialtext_1873",
       "en": "Level Up to",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15725,
+      "rowIndex": 15727,
       "section": "SpecialText",
       "rawKey": "specialtext_1874",
       "en": "Achievement Name",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15726,
+      "rowIndex": 15728,
       "section": "SpecialText",
       "rawKey": "specialtext_1875",
       "en": "Challenge Starting Soon",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15727,
+      "rowIndex": 15729,
       "section": "SpecialText",
       "rawKey": "specialtext_1876",
       "en": "Challenge General Mechanics",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15728,
+      "rowIndex": 15730,
       "section": "SpecialText",
       "rawKey": "specialtext_1877",
       "en": "Challenge Unique Mechanics",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15729,
+      "rowIndex": 15731,
       "section": "SpecialText",
       "rawKey": "specialtext_1878",
       "en": "This Occult Scroll cannot be placed in the Enhance slot",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15730,
+      "rowIndex": 15732,
       "section": "SpecialText",
       "rawKey": "specialtext_1879",
       "en": "New!!",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15731,
+      "rowIndex": 15733,
       "section": "SpecialText",
       "rawKey": "specialtext_1880",
       "en": "<sprite name=sck323>Selected",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15732,
+      "rowIndex": 15734,
       "section": "SpecialText",
       "rawKey": "specialtext_1881",
       "en": "<sprite name=sck324>Downgrade",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15733,
+      "rowIndex": 15735,
       "section": "SpecialText",
       "rawKey": "specialtext_1882",
       "en": "Each weapon's DMG Type is converted to Fire DMG",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15734,
+      "rowIndex": 15736,
       "section": "SpecialText",
       "rawKey": "specialtext_1883",
       "en": "Fire Conversion",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15735,
+      "rowIndex": 15737,
       "section": "SpecialText",
       "rawKey": "specialtext_1884",
       "en": "During Quest:",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15736,
+      "rowIndex": 15738,
       "section": "SpecialText",
       "rawKey": "specialtext_1885",
       "en": "Spiritual Blessing Name",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15737,
+      "rowIndex": 15739,
       "section": "SpecialText",
       "rawKey": "specialtext_1886",
       "en": "<sprite name=sck323>Enhanced",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15738,
+      "rowIndex": 15740,
       "section": "SpecialText",
       "rawKey": "specialtext_1887",
       "en": "<sprite name=sck324>Unenhanced",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15739,
+      "rowIndex": 15741,
       "section": "SpecialText",
       "rawKey": "specialtext_1888",
       "en": "Invincibility",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15740,
+      "rowIndex": 15742,
       "section": "SpecialText",
       "rawKey": "specialtext_1889",
       "en": "Zhulong",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15741,
+      "rowIndex": 15743,
       "section": "SpecialText",
       "rawKey": "specialtext_1890",
       "en": "Hurry to the floating island above!",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15742,
+      "rowIndex": 15744,
       "section": "SpecialText",
       "rawKey": "specialtext_1891",
       "en": "Go chase Zhulong!",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15743,
+      "rowIndex": 15745,
       "section": "SpecialText",
       "rawKey": "specialtext_1892",
       "en": "Destroy the crystal pillars!",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15744,
+      "rowIndex": 15746,
       "section": "SpecialText",
       "rawKey": "specialtext_1893",
       "en": "Attack the floating crystals!",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15745,
+      "rowIndex": 15747,
       "section": "SpecialText",
       "rawKey": "specialtext_1894",
       "en": "Monsters keep coming, go chase Zhulong!",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15746,
+      "rowIndex": 15748,
       "section": "SpecialText",
       "rawKey": "specialtext_1895",
       "en": "Spectating <color=#ff9b00>Teammate Name</color>",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15747,
+      "rowIndex": 15749,
       "section": "SpecialText",
       "rawKey": "specialtext_1896",
       "en": "Spectate",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15748,
+      "rowIndex": 15750,
       "section": "SpecialText",
       "rawKey": "specialtext_1897",
       "en": "General Azure Wolf",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15749,
+      "rowIndex": 15751,
       "section": "SpecialText",
       "rawKey": "specialtext_1898",
       "en": "Season 9 is now On!",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15750,
+      "rowIndex": 15752,
       "section": "SpecialText",
       "rawKey": "specialtext_1899",
       "en": "Activated",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15751,
+      "rowIndex": 15753,
       "section": "SpecialText",
       "rawKey": "specialtext_1900",
       "en": "During Flight, 1 pair of <color=#BF9DFD>[Phantom Moon]</color> hovers in front; each <color=#BF9DFD>[Phantom Moon]</color> attacks once every 2s, firing 3 moonlight projectiles that deal 100 normal DMG",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15752,
+      "rowIndex": 15754,
       "section": "SpecialText",
       "rawKey": "specialtext_1901",
       "en": "Phantom Moon",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15753,
+      "rowIndex": 15755,
       "section": "SpecialText",
       "rawKey": "specialtext_1902",
       "en": "During Flight, Loong projects 1 <color=#BF9DFD>[Moonshadow]</color> on the ground. The <color=#BF9DFD>[Moonshadow]</color> cannot be defeated, and 50% of the damage it takes is transferred to Loong. When Flight ends, Loong instantly appears at the <color=#BF9DFD>[Moonshadow]</color>'s location.",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15754,
+      "rowIndex": 15756,
       "section": "SpecialText",
       "rawKey": "specialtext_1903",
       "en": "Moonshadow",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15755,
+      "rowIndex": 15757,
       "section": "SpecialText",
       "rawKey": "specialtext_1904",
       "en": "Scattered Radiance",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15756,
+      "rowIndex": 15758,
       "section": "SpecialText",
       "rawKey": "specialtext_1905",
       "en": "During Flight, when enemies are nearby, 2 <color=#BF9DFD>[Star Pivot]</color> are automatically generated every 3s. <color=#BF9DFD>[Star Pivot]</color> immediately pulls enemies within 4m, and when <color=#BF9DFD>[Star Toss]</color> hits this area, <color=#BF9DFD>[Star Pivot]</color> is activated and consumed, dealing 800 normal DMG to enemies within 8m.",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15757,
+      "rowIndex": 15759,
       "section": "SpecialText",
       "rawKey": "specialtext_1906",
       "en": "Star Pivot",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15758,
+      "rowIndex": 15760,
       "section": "SpecialText",
       "rawKey": "specialtext_1907",
       "en": "Moon Radiance",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15759,
+      "rowIndex": 15761,
       "section": "SpecialText",
       "rawKey": "specialtext_1908",
       "en": "Flight",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15760,
+      "rowIndex": 15762,
       "section": "SpecialText",
       "rawKey": "specialtext_1909",
       "en": "Gain 1 stack of <color=#7FE4D9>[Rhythm]</color> every 3s, up to 3 stacks. When casting <color=#7FE4D9>[Chord Strike]</color> and <color=#7FE4D9>[Ensemble]</color>, <color=#7FE4D9>[Rhythm]</color> is converted into <color=#7FE4D9>[Note Bubble]</color>",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15761,
+      "rowIndex": 15763,
       "section": "SpecialText",
       "rawKey": "specialtext_1910",
       "en": "<color=#7FE4D9>[Note Bubble]</color> has 4 durability. Hits from non-charged weapon shots deal 1 damage to it; fully charged weapon shots or <color=#7FE4D9>[Chord Strike]</color> hits deal 4 damage. When <color=#7FE4D9>[Note Bubble]</color>'s durability reaches 0, it triggers an Explosion and disappears, dealing 500 normal DMG to enemies within 4m",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15762,
+      "rowIndex": 15764,
       "section": "SpecialText",
       "rawKey": "specialtext_1911",
       "en": "When a <color=#7FE4D9>[Note Bubble]</color> is popped by a Weapon, if you have <color=#7FE4D9>[Chord]</color>, consume 1 stack, deal 4 DMG to the nearest <color=#7FE4D9>[Note Bubble]</color>, and cause it to immediately trigger 1 Explosion (this Explosion can trigger this effect)",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15763,
+      "rowIndex": 15765,
       "section": "SpecialText",
       "rawKey": "specialtext_1912",
       "en": "Obtained through <color=#7FE4D9>[Chord Strike]</color>, up to 12 stacks. While having <color=#7FE4D9>[Chord]</color>, +30% charge speed, and each completed charge level consumes 1 stack",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15764,
+      "rowIndex": 15766,
       "section": "SpecialText",
       "rawKey": "specialtext_1913",
       "en": "Gain 1 stack of <color=#7FE4D9>[Chain Blast]</color> each time <color=#7FE4D9>[Note Bubble]</color> explodes, increasing its DMG by 0.5% (up to 900%). If <color=#7FE4D9>[Chain Blast]</color> gains no new stacks within 1.5s, it will continuously decay. Per 200 stacks of <color=#7FE4D9>[Chain Blast]</color>, <color=#7FE4D9>[Note Bubble]</color> Explosion Range is increased by 50% (up to 150%) and <color=#7FE4D9>[Chain Blast]</color> gain efficiency is increased by 100%",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15765,
+      "rowIndex": 15767,
       "section": "SpecialText",
       "rawKey": "specialtext_1914",
       "en": "Note Bubble",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15766,
+      "rowIndex": 15768,
       "section": "SpecialText",
       "rawKey": "specialtext_1915",
       "en": "<sprite name=sck511>Next Page",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15767,
+      "rowIndex": 15769,
       "section": "SpecialText",
       "rawKey": "specialtext_1916",
       "en": "<sprite name=sck510>Previous Page",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15768,
+      "rowIndex": 15770,
       "section": "SpecialText",
       "rawKey": "specialtext_1917",
       "en": "Move Model",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15769,
+      "rowIndex": 15771,
       "section": "SpecialText",
       "rawKey": "specialtext_1918",
       "en": "Show Brief",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15770,
+      "rowIndex": 15772,
       "section": "SpecialText",
       "rawKey": "specialtext_1919",
       "en": "· Phantom Moon",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15771,
+      "rowIndex": 15773,
       "section": "SpecialText",
       "rawKey": "specialtext_1920",
       "en": "· Moonshadow",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15772,
+      "rowIndex": 15774,
       "section": "SpecialText",
       "rawKey": "specialtext_1921",
       "en": "· Scattered Radiance",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15773,
+      "rowIndex": 15775,
       "section": "SpecialText",
       "rawKey": "specialtext_1922",
       "en": "· Star Pivot",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15774,
+      "rowIndex": 15776,
       "section": "SpecialText",
       "rawKey": "specialtext_1923",
       "en": "· Moon Radiance",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15775,
+      "rowIndex": 15777,
       "section": "SpecialText",
       "rawKey": "specialtext_1924",
       "en": "· Rhythm",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15776,
+      "rowIndex": 15778,
       "section": "SpecialText",
       "rawKey": "specialtext_1925",
       "en": "· Note Bubble",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15777,
+      "rowIndex": 15779,
       "section": "SpecialText",
       "rawKey": "specialtext_1926",
       "en": "· Chord",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15778,
+      "rowIndex": 15780,
       "section": "SpecialText",
       "rawKey": "specialtext_1927",
       "en": "· Chain Blast",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15779,
+      "rowIndex": 15781,
       "section": "SpecialText",
       "rawKey": "specialtext_1928",
       "en": "Tap anywhere to close the interface",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15780,
+      "rowIndex": 15782,
       "section": "SpecialText",
       "rawKey": "specialtext_1929",
       "en": "This Occult Scroll cannot be Discarded",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15781,
+      "rowIndex": 15783,
       "section": "SpecialText",
       "rawKey": "specialtext_1930",
       "en": "Expand",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15782,
+      "rowIndex": 15784,
       "section": "SpecialText",
       "rawKey": "specialtext_1931",
       "en": "Sigil Art DMG",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15783,
+      "rowIndex": 15785,
       "section": "SpecialText",
       "rawKey": "specialtext_1932",
       "en": "Total Monsters Killed:",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15784,
+      "rowIndex": 15786,
       "section": "SpecialText",
       "rawKey": "specialtext_1933",
       "en": "<sprite name=sck102>Pin View",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15785,
+      "rowIndex": 15787,
       "section": "SpecialText",
       "rawKey": "specialtext_1934",
       "en": "Initial Sigil Art cannot be Discarded",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15786,
+      "rowIndex": 15788,
       "section": "SpecialText",
       "rawKey": "specialtext_1935",
       "en": "Consume Sigil Art",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15787,
+      "rowIndex": 15789,
       "section": "SpecialText",
       "rawKey": "specialtext_1936",
       "en": "<sprite name=sck323>Continue",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15788,
+      "rowIndex": 15790,
       "section": "SpecialText",
       "rawKey": "specialtext_1937",
       "en": "Select the room to enter",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15789,
+      "rowIndex": 15791,
       "section": "SpecialText",
       "rawKey": "specialtext_1938",
       "en": "Teammates Ready (0/3)",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15790,
+      "rowIndex": 15792,
       "section": "SpecialText",
       "rawKey": "specialtext_1939",
       "en": "All Ready (3/3)",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15791,
+      "rowIndex": 15793,
       "section": "SpecialText",
       "rawKey": "specialtext_1940",
       "en": "Teammates Ready (2/3)",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15792,
+      "rowIndex": 15794,
       "section": "SpecialText",
       "rawKey": "specialtext_1941",
       "en": "Teammates Ready (1/3)",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15793,
+      "rowIndex": 15795,
       "section": "SpecialText",
       "rawKey": "specialtext_1942",
       "en": "Wonder Sigils descend upon the world, carrying the power of the Dao. Folk legend holds that when this mystic essence settles onto paper, it becomes a sigil brimming with wonders of its own; and if you find a Cloud Script to pair with it, the two can give rise to extraordinary power. Drawn by this path, adventurers have set out to hunt for sigils. Yet many monsters have been nourished by the same essence, so their road is bound to be full of twists and turns...",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15794,
+      "rowIndex": 15796,
       "section": "SpecialText",
       "rawKey": "specialtext_1943",
       "en": "Obtain various Sigil Arts and Cloud Scripts during your adventure, and combine them wisely to build different buffs. Meanwhile, players must take on Special enemies.",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15795,
+      "rowIndex": 15797,
       "section": "SpecialText",
       "rawKey": "specialtext_1944",
       "en": "Each Sigil Art has its own unique effect, and combining them can unlock all kinds of wonders.",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15796,
+      "rowIndex": 15798,
       "section": "SpecialText",
       "rawKey": "specialtext_1945",
       "en": "Cloud Scripts grant various effects to Sigil Arts. Pair them together, and the possibilities are endless.",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15797,
+      "rowIndex": 15799,
       "section": "SpecialText",
       "rawKey": "specialtext_1946",
       "en": "Sigil Merchant",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15798,
+      "rowIndex": 15800,
       "section": "SpecialText",
       "rawKey": "specialtext_1947",
       "en": "A new merchant—the Sigil Merchant—will appear during your adventure, offering various Sigil Arts and Cloud Scripts to help you grow quickly. Explore in-game to discover their exact effects",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15799,
+      "rowIndex": 15801,
       "section": "SpecialText",
       "rawKey": "specialtext_1948",
       "en": "This Season, we introduce a new gameplay—Wonder Sigils. Obtain Sigil Arts to cast spells and gain buffs, and combine them with Cloud Scripts to create a unique build. We've also prepared some Season Rewards for you to claim",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15800,
+      "rowIndex": 15802,
       "section": "SpecialText",
       "rawKey": "specialtext_1949",
       "en": "Only available on Nightmare and Reincarnation Difficulty. The Sigil Merchant will appear during your adventure, selling a wide variety of Sigil Arts and Cloud Scripts. Special challenges also appear from time to time—defeat the Special enemies as quickly as possible",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15801,
+      "rowIndex": 15803,
       "section": "SpecialText",
       "rawKey": "specialtext_1950",
       "en": "Occasionally encounter Special challenges when entering a new room—defeat the Special enemies as quickly as possible, and proceed with caution",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15802,
+      "rowIndex": 15804,
       "section": "SpecialText",
       "rawKey": "specialtext_1951",
       "en": "Season 9—Wonder Sigils. Each Season features its own unique gameplay, which bids players farewell when the Season ends.",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15803,
+      "rowIndex": 15805,
       "section": "SpecialText",
       "rawKey": "specialtext_1952",
       "en": "New Unlocks:",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15804,
+      "rowIndex": 15806,
       "section": "SpecialText",
       "rawKey": "specialtext_1953",
       "en": "Cloud Script Choice Pack",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15805,
+      "rowIndex": 15807,
       "section": "SpecialText",
       "rawKey": "specialtext_1954",
       "en": "During Flight, every 5 shots fired grants 1 stack of <color=#BF9DFD>[Scattered Radiance]</color>. When firing, can consume 1 stack of <color=#BF9DFD>[Scattered Radiance]</color> to make that shot deal 80% Final DMG and fire 2 extra projectiles, and consumes 2% of primary Weapon reserve ammo (if insufficient, randomly consumes reserve ammo of other Ammo types)",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15806,
+      "rowIndex": 15808,
       "section": "SpecialText",
       "rawKey": "specialtext_1955",
       "en": "During Flight, 1 pair of <color=#BF9DFD>[Phantom Moon]</color> hovers in front of you. Each <color=#BF9DFD>[Phantom Moon]</color> attacks once every 2 seconds, firing 2 moonlight projectiles each, dealing 200 normal DMG",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15807,
+      "rowIndex": 15809,
       "section": "SpecialText",
       "rawKey": "specialtext_1956",
       "en": "During Flight, Loong projects 1 [Moonshadow] onto the ground. <color=#E0C480>The [Moonshadow] cannot be defeated, and 50% of the damage it takes is transferred to Loong. When Flight ends, Loong instantly appears at the [Moonshadow]'s location</color>",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15808,
+      "rowIndex": 15810,
       "section": "SpecialText",
       "rawKey": "specialtext_1957",
       "en": "During Flight, when enemies are nearby, 2 [Star Pivots] are automatically generated every 3s. [Star Pivots] immediately <color=#E0C480>pull enemies within 4m, and when [Star Toss] hits this area, the [Star Pivot] is activated and consumed, dealing 800 normal DMG to enemies within 8m.</color>",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15809,
+      "rowIndex": 15811,
       "section": "SpecialText",
       "rawKey": "specialtext_1958",
       "en": "Chosen Note",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15810,
+      "rowIndex": 15812,
       "section": "SpecialText",
       "rawKey": "specialtext_1959",
       "en": "Initial Sigil Art cannot be Discarded and does not participate in Reset",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15811,
+      "rowIndex": 15813,
       "section": "SpecialText",
       "rawKey": "specialtext_1960",
       "en": "Application Result",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15812,
+      "rowIndex": 15814,
       "section": "SpecialText",
       "rawKey": "specialtext_1961",
       "en": "No Sigil Art DMG data yet",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15813,
+      "rowIndex": 15815,
       "section": "SpecialText",
       "rawKey": "specialtext_1962",
       "en": "Gain 1 stack of [Chain Blast] when a [Note Bubble] explodes, <color=#E0C480>increasing its DMG by 0.5% (up to 900%)</color>; if no new [Chain Blast] stacks are gained within 1.5s, the stacks continuously decay. For every 200 stacks of [Chain Blast], <color=#E0C480>[Note Bubble] explosion range +50% (up to 150%), and the [Chain Blast] bonus effect is increased by 100%</color>",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15814,
+      "rowIndex": 15816,
       "section": "SpecialText",
       "rawKey": "specialtext_1963",
       "en": "During Flight, <color=#E0C480>obtain 1 stack of [Scattered Radiance] for every 5 shots fired.</color> When firing, consume 1 stack of [Scattered Radiance] to make that shot <color=#E0C480>deal 80% Final DMG and fire 2 extra projectiles</color>, and consume 2% of the main Weapon's reserve ammo (if insufficient, randomly consume reserve ammo of other Ammo types instead)",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15815,
+      "rowIndex": 15817,
       "section": "SpecialText",
       "rawKey": "specialtext_1964",
       "en": "<color=#E0C480>Restores 4 points per second</color>, <color=#E0C480>restores 3 points</color> per 15 Normal Ammo/5 Large Ammo/1 Special Ammo consumed, cap of 150 points",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15816,
+      "rowIndex": 15818,
       "section": "SpecialText",
       "rawKey": "specialtext_1965",
       "en": "During Flight, <color=#E0C480>Unlock [Moon Radiance], [Scattered Radiance], [Phantom Moon], [Moonshadow], and [Star Pivot]</color>",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15817,
+      "rowIndex": 15819,
       "section": "SpecialText",
       "rawKey": "specialtext_1966",
       "en": "When a [Note Bubble] is popped by a Weapon, <color=#E0C480>if you have [Chord], consume 1 stack, deal 4 DMG to the nearest [Note Bubble]</color>, and cause it to immediately trigger 1 Explosion (this Explosion can trigger this effect)",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15818,
+      "rowIndex": 15820,
       "section": "SpecialText",
       "rawKey": "specialtext_1967",
       "en": "[Note Bubble] has 4 durability. <color=#E0C480>Hits from non-charged weapon shots deal 1 damage to it; fully charged weapon shots or [Chord Strike] hits deal 4 damage.</color> When [Note Bubble]'s durability reaches 0, it triggers an Explosion and disappears, dealing 500 normal DMG to enemies within 4m\\n",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15819,
+      "rowIndex": 15821,
       "section": "SpecialText",
       "rawKey": "specialtext_1968",
       "en": "Obtained via [Chord Strike], up to 12 stacks. While [Chord] is held, <color=#E0C480>charge speed +30%</color>, consuming 1 stack per charge level completed",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15820,
+      "rowIndex": 15822,
       "section": "SpecialText",
       "rawKey": "specialtext_1969",
       "en": "Restores 4 points per second, restores 3 points per 15 Normal Ammo/5 Large Ammo/1 Special Ammo consumed, cap of 150 points",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15821,
+      "rowIndex": 15823,
       "section": "SpecialText",
       "rawKey": "specialtext_1970",
       "en": "During Flight, unlock <color=#BF9DFD>[Moon Radiance] [Scattered Radiance] [Phantom Moon] [Moonshadow] [Star Pivot]</color>",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15822,
+      "rowIndex": 15824,
       "section": "SpecialText",
       "rawKey": "specialtext_1971",
       "en": "Gain 1 stack of <color=#7FE4D9>[Chain Blast]</color> when a <color=#7FE4D9>[Note Bubble]</color> explodes, increasing its DMG by 0.5% (up to 900%); if no new <color=#7FE4D9>[Chain Blast]</color> stacks are gained within 1.5s, the stacks continuously decay. For every 200 stacks of <color=#7FE4D9>[Chain Blast]</color>, <color=#7FE4D9>[Note Bubble]</color> explosion range +50% (up to 150%), and the <color=#7FE4D9>[Chain Blast]</color> bonus effect is increased by 100%",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15823,
+      "rowIndex": 15825,
       "section": "SpecialText",
       "rawKey": "specialtext_1972",
       "en": "Quests 20/40",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15824,
+      "rowIndex": 15826,
       "section": "SpecialText",
       "rawKey": "specialtext_1973",
       "en": "Season Level:",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15825,
+      "rowIndex": 15827,
       "section": "SpecialText",
       "rawKey": "specialtext_1974",
       "en": "Each Season Task completed grants 1 Season Experience. At 5 Experience, Season Level increases by 1 and unlocks the corresponding Season Reward",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15826,
+      "rowIndex": 15828,
       "section": "SpecialText",
       "rawKey": "specialtext_1975",
       "en": "Cloud Script",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15827,
+      "rowIndex": 15829,
       "section": "SpecialText",
       "rawKey": "specialtext_1976",
       "en": "For each Boss defeated, the Mystic Stele absorbs the Boss's residual demonic aura, <color=#DAC383>obtaining 1 Enhancement</color> in subsequent stages, up to \\n4 in total",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15828,
+      "rowIndex": 15830,
       "section": "SpecialText",
       "rawKey": "specialtext_1977",
       "en": "Select and Obtain 1 Cloud Script",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15829,
+      "rowIndex": 15831,
       "section": "SpecialText",
       "rawKey": "specialtext_1978",
       "en": "1. Inscription quality unchanged after Reset\\n2. Red Inscriptions cannot be Reset before obtaining a Spiritual Blessing",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15830,
+      "rowIndex": 15832,
       "section": "SpecialText",
       "rawKey": "specialtext_1979",
       "en": "Insert Sigil Arts with a total quality Level of 3 (Normal: 1; Rare: 2; Legendary: 3; Mythic: 4)",

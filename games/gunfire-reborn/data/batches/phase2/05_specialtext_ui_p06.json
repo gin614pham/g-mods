@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 14951,
+      "rowIndex": 14953,
       "section": "SpecialText",
       "rawKey": "specialtext_1100",
       "en": "Select Save Location",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14952,
+      "rowIndex": 14954,
       "section": "SpecialText",
       "rawKey": "specialtext_1101",
       "en": "Fire Button",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14953,
+      "rowIndex": 14955,
       "section": "SpecialText",
       "rawKey": "specialtext_1102",
       "en": "Regular play or season tasks can obtain season experience to level up and achieve certain levels to claim season rewards. Players can continue leveling up for higher records if all unique season rewards are unlocked. Season avatar frame will record the highest level for commemoration.",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14954,
+      "rowIndex": 14956,
       "section": "SpecialText",
       "rawKey": "specialtext_1103",
       "en": "Lost Save Details",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14955,
+      "rowIndex": 14957,
       "section": "SpecialText",
       "rawKey": "specialtext_1104",
       "en": "Please objectively and honestly describe your issue about save loss. We will provide a backup save based on verification results",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14956,
+      "rowIndex": 14958,
       "section": "SpecialText",
       "rawKey": "specialtext_1105",
       "en": "Save loss",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14957,
+      "rowIndex": 14959,
       "section": "SpecialText",
       "rawKey": "specialtext_1106",
       "en": "Difficulty Details",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14958,
+      "rowIndex": 14960,
       "section": "SpecialText",
       "rawKey": "specialtext_1107",
       "en": "Gameplay Expansion",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14959,
+      "rowIndex": 14961,
       "section": "SpecialText",
       "rawKey": "specialtext_1108",
       "en": "More Challenge",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14960,
+      "rowIndex": 14962,
       "section": "SpecialText",
       "rawKey": "specialtext_1109",
       "en": "Battle Support",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14961,
+      "rowIndex": 14963,
       "section": "SpecialText",
       "rawKey": "specialtext_1110",
       "en": "Select all demon spirits without tagged affixes",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14962,
+      "rowIndex": 14964,
       "section": "SpecialText",
       "rawKey": "specialtext_1111",
       "en": "Refresh All",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14963,
+      "rowIndex": 14965,
       "section": "SpecialText",
       "rawKey": "specialtext_1112",
       "en": "Connection lost",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14964,
+      "rowIndex": 14966,
       "section": "SpecialText",
       "rawKey": "specialtext_1113",
       "en": "Auto add/remove BOT",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14965,
+      "rowIndex": 14967,
       "section": "SpecialText",
       "rawKey": "specialtext_1114",
       "en": "Teammates will be controlled by BOT if they leave or disconnect",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14966,
+      "rowIndex": 14968,
       "section": "SpecialText",
       "rawKey": "specialtext_1115",
       "en": "Demon Spirit DMG:",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14967,
+      "rowIndex": 14969,
       "section": "SpecialText",
       "rawKey": "specialtext_1116",
       "en": "•Enemies have a chance to carry enhanced affixes",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14968,
+      "rowIndex": 14970,
       "section": "SpecialText",
       "rawKey": "specialtext_1117",
       "en": "•Enemies Skill Enhanced",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14969,
+      "rowIndex": 14971,
       "section": "SpecialText",
       "rawKey": "specialtext_1118",
       "en": "• Spiritual Remnant selling spiritual blessing",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14970,
+      "rowIndex": 14972,
       "section": "SpecialText",
       "rawKey": "specialtext_1119",
       "en": "•Phantom Peddler selling enhanced equipment appears",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14971,
+      "rowIndex": 14973,
       "section": "SpecialText",
       "rawKey": "specialtext_1120",
       "en": "Cycle count:",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14972,
+      "rowIndex": 14974,
       "section": "SpecialText",
       "rawKey": "specialtext_1121",
       "en": "Reincarnation",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14973,
+      "rowIndex": 14975,
       "section": "SpecialText",
       "rawKey": "specialtext_1122",
       "en": "Player Information",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14974,
+      "rowIndex": 14976,
       "section": "SpecialText",
       "rawKey": "specialtext_1123",
       "en": "Unable to hit 'Weak Spot'",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14975,
+      "rowIndex": 14977,
       "section": "SpecialText",
       "rawKey": "specialtext_1124",
       "en": "Staff",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14976,
+      "rowIndex": 14978,
       "section": "SpecialText",
       "rawKey": "specialtext_1125",
       "en": "Bizarre Dream:",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14977,
+      "rowIndex": 14979,
       "section": "SpecialText",
       "rawKey": "specialtext_1126",
       "en": "All affixes awakened",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14978,
+      "rowIndex": 14980,
       "section": "SpecialText",
       "rawKey": "specialtext_1127",
       "en": "Mark unawakened affixes",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14979,
+      "rowIndex": 14981,
       "section": "SpecialText",
       "rawKey": "specialtext_1128",
       "en": "Demon Spirit Merchant",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14980,
+      "rowIndex": 14982,
       "section": "SpecialText",
       "rawKey": "specialtext_1129",
       "en": "Tag Affixes",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14981,
+      "rowIndex": 14983,
       "section": "SpecialText",
       "rawKey": "specialtext_1130",
       "en": "Awake All",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14982,
+      "rowIndex": 14984,
       "section": "SpecialText",
       "rawKey": "specialtext_1131",
       "en": "Select two demon spirits to fusion, the type of new demon spirit will inherit the main spirit. Able to filter and mark affixes in Affix Guide",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14983,
+      "rowIndex": 14985,
       "section": "SpecialText",
       "rawKey": "specialtext_1132",
       "en": "Mage",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14984,
+      "rowIndex": 14986,
       "section": "SpecialText",
       "rawKey": "specialtext_1133",
       "en": "Archer",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14985,
+      "rowIndex": 14987,
       "section": "SpecialText",
       "rawKey": "specialtext_1134",
       "en": "Light Armor",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14986,
+      "rowIndex": 14988,
       "section": "SpecialText",
       "rawKey": "specialtext_1135",
       "en": "Heavy Armor",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14987,
+      "rowIndex": 14989,
       "section": "SpecialText",
       "rawKey": "specialtext_1136",
       "en": "Guardian",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14988,
+      "rowIndex": 14990,
       "section": "SpecialText",
       "rawKey": "specialtext_1137",
       "en": "Reincarnation Difficulty",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14989,
+      "rowIndex": 14991,
       "section": "SpecialText",
       "rawKey": "specialtext_1138",
       "en": "Save",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14990,
+      "rowIndex": 14992,
       "section": "SpecialText",
       "rawKey": "specialtext_1139",
       "en": "Custom 1",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14991,
+      "rowIndex": 14993,
       "section": "SpecialText",
       "rawKey": "specialtext_1140",
       "en": "Custom 2",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14992,
+      "rowIndex": 14994,
       "section": "SpecialText",
       "rawKey": "specialtext_1141",
       "en": "Custom 3",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14993,
+      "rowIndex": 14995,
       "section": "SpecialText",
       "rawKey": "specialtext_1142",
       "en": "Season Experience",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14994,
+      "rowIndex": 14996,
       "section": "SpecialText",
       "rawKey": "specialtext_1143",
       "en": "[Realm of Frost and Inkwash]",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14995,
+      "rowIndex": 14997,
       "section": "SpecialText",
       "rawKey": "specialtext_1144",
       "en": "+25% RoF, -25% reload time. If Momo is without Ink Spirit status, gain Ink Shade status when \"Ink Point\" is over 15",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14996,
+      "rowIndex": 14998,
       "section": "SpecialText",
       "rawKey": "specialtext_1145",
       "en": "Non-seasonal",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14997,
+      "rowIndex": 14999,
       "section": "SpecialText",
       "rawKey": "specialtext_1146",
       "en": "Weapon Skill:",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14998,
+      "rowIndex": 15000,
       "section": "SpecialText",
       "rawKey": "specialtext_1147",
       "en": "Reviving",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14999,
+      "rowIndex": 15001,
       "section": "SpecialText",
       "rawKey": "specialtext_1148",
       "en": "(Please try restoring the cloud save on the gaming platform first. If the issue persists, you can provide feedback on this interface.)",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15000,
+      "rowIndex": 15002,
       "section": "SpecialText",
       "rawKey": "specialtext_1149",
       "en": "Please provide detailed information and fill in your account level and current season level.\\n·The new save is a general save and is not equivalent to the lost save.",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15001,
+      "rowIndex": 15003,
       "section": "SpecialText",
       "rawKey": "specialtext_1150",
       "en": "Affixes are sealed by default and need to be awakened in the interface of Spirit Awake",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15002,
+      "rowIndex": 15004,
       "section": "SpecialText",
       "rawKey": "specialtext_1151",
       "en": "Affixes of Demon spirit that is brought into the game from the storage, are sealed by default and need to be awakened in the interface of Spirit Awake",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15003,
+      "rowIndex": 15005,
       "section": "SpecialText",
       "rawKey": "specialtext_1152",
       "en": "Sealed exclusive spell affixes can be awakened using other exclusive spell affixes with the same quality.",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15004,
+      "rowIndex": 15006,
       "section": "SpecialText",
       "rawKey": "specialtext_1153",
       "en": "Account Level",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15005,
+      "rowIndex": 15007,
       "section": "SpecialText",
       "rawKey": "specialtext_1154",
       "en": "Click here to enable/disable the screen shake of Frost Burial",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15006,
+      "rowIndex": 15008,
       "section": "SpecialText",
       "rawKey": "specialtext_1155",
       "en": ":",
@@ -453,7 +453,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 15007,
+      "rowIndex": 15009,
       "section": "SpecialText",
       "rawKey": "specialtext_1156",
       "en": "Custom 4",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15008,
+      "rowIndex": 15010,
       "section": "SpecialText",
       "rawKey": "specialtext_1157",
       "en": "Custom 5",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15009,
+      "rowIndex": 15011,
       "section": "SpecialText",
       "rawKey": "specialtext_1158",
       "en": "True DMG",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15010,
+      "rowIndex": 15012,
       "section": "SpecialText",
       "rawKey": "specialtext_1159",
       "en": "Gemini Inscription",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15011,
+      "rowIndex": 15013,
       "section": "SpecialText",
       "rawKey": "specialtext_1160",
       "en": "Enhanced Occult Scroll",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15012,
+      "rowIndex": 15014,
       "section": "SpecialText",
       "rawKey": "specialtext_1161",
       "en": "Monster Scroll",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15013,
+      "rowIndex": 15015,
       "section": "SpecialText",
       "rawKey": "specialtext_1162",
       "en": "(Reincarnation - Bizarre Dream)",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15014,
+      "rowIndex": 15016,
       "section": "SpecialText",
       "rawKey": "specialtext_1163",
       "en": "Talent Essence",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15015,
+      "rowIndex": 15017,
       "section": "SpecialText",
       "rawKey": "specialtext_1164",
       "en": "Obtained by resetting unlocked Talents, can only be used for Talent upgrades",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15016,
+      "rowIndex": 15018,
       "section": "SpecialText",
       "rawKey": "specialtext_1165",
       "en": "Reset All",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15017,
+      "rowIndex": 15019,
       "section": "SpecialText",
       "rawKey": "specialtext_1166",
       "en": "Adjust Levels to:",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15018,
+      "rowIndex": 15020,
       "section": "SpecialText",
       "rawKey": "specialtext_1167",
       "en": "This occult scroll has no effect of this type",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15019,
+      "rowIndex": 15021,
       "section": "SpecialText",
       "rawKey": "specialtext_1168",
       "en": "DMG mechanism",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15020,
+      "rowIndex": 15022,
       "section": "SpecialText",
       "rawKey": "specialtext_1169",
       "en": "Critical DMG",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15021,
+      "rowIndex": 15023,
       "section": "SpecialText",
       "rawKey": "specialtext_1170",
       "en": "Lucky Shot",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15022,
+      "rowIndex": 15024,
       "section": "SpecialText",
       "rawKey": "specialtext_1171",
       "en": "Explosion DMG",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15023,
+      "rowIndex": 15025,
       "section": "SpecialText",
       "rawKey": "specialtext_1172",
       "en": "Combat Attributes",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15024,
+      "rowIndex": 15026,
       "section": "SpecialText",
       "rawKey": "specialtext_1173",
       "en": "Shield",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15025,
+      "rowIndex": 15027,
       "section": "SpecialText",
       "rawKey": "specialtext_1174",
       "en": "Armor",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15026,
+      "rowIndex": 15028,
       "section": "SpecialText",
       "rawKey": "specialtext_1175",
       "en": "HP",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15027,
+      "rowIndex": 15029,
       "section": "SpecialText",
       "rawKey": "specialtext_1176",
       "en": "DMG Reduction",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15028,
+      "rowIndex": 15030,
       "section": "SpecialText",
       "rawKey": "specialtext_1177",
       "en": "Elemental Mechanism",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15029,
+      "rowIndex": 15031,
       "section": "SpecialText",
       "rawKey": "specialtext_1178",
       "en": "Basic Element",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15030,
+      "rowIndex": 15032,
       "section": "SpecialText",
       "rawKey": "specialtext_1179",
       "en": "Fire DMG",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15031,
+      "rowIndex": 15033,
       "section": "SpecialText",
       "rawKey": "specialtext_1180",
       "en": "Corrosion DMG",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15032,
+      "rowIndex": 15034,
       "section": "SpecialText",
       "rawKey": "specialtext_1181",
       "en": "Lightning DMG",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15033,
+      "rowIndex": 15035,
       "section": "SpecialText",
       "rawKey": "specialtext_1182",
       "en": "Fusion Effect",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15034,
+      "rowIndex": 15036,
       "section": "SpecialText",
       "rawKey": "specialtext_1183",
       "en": "Combustion",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15035,
+      "rowIndex": 15037,
       "section": "SpecialText",
       "rawKey": "specialtext_1184",
       "en": "Manipulation",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15036,
+      "rowIndex": 15038,
       "section": "SpecialText",
       "rawKey": "specialtext_1185",
       "en": "Miasma",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15037,
+      "rowIndex": 15039,
       "section": "SpecialText",
       "rawKey": "specialtext_1186",
       "en": "Elementalist",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15038,
+      "rowIndex": 15040,
       "section": "SpecialText",
       "rawKey": "specialtext_1187",
       "en": "Minikins",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15039,
+      "rowIndex": 15041,
       "section": "SpecialText",
       "rawKey": "specialtext_1188",
       "en": "Critical",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15040,
+      "rowIndex": 15042,
       "section": "SpecialText",
       "rawKey": "specialtext_1189",
       "en": "Unfinished adventures exist, cannot reset talents",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15041,
+      "rowIndex": 15043,
       "section": "SpecialText",
       "rawKey": "specialtext_1190",
       "en": "Ping color:",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15042,
+      "rowIndex": 15044,
       "section": "SpecialText",
       "rawKey": "specialtext_1191",
       "en": "Cannot be fused into the main spirit.",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15043,
+      "rowIndex": 15045,
       "section": "SpecialText",
       "rawKey": "specialtext_1192",
       "en": "Please approach and subdue the demonize enemy quickly!",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15044,
+      "rowIndex": 15046,
       "section": "SpecialText",
       "rawKey": "specialtext_1193",
       "en": "Starlight shines, fate reverses, Boss Trial On! To counter the growing demon aura, heroes harness astral power to further activate the potential and resonance of Occult Scrolls, elevating Spiritual Link to Star Link. Zi Xiao's junior also becomes a Star Envoy, aiding players in their adventure.",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15045,
+      "rowIndex": 15047,
       "section": "SpecialText",
       "rawKey": "specialtext_1194",
       "en": "Richer and stronger Link effects will be available in game. Players select a Star Link Template before the game begins to activate powerful Star Link effects during the game.",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15046,
+      "rowIndex": 15048,
       "section": "SpecialText",
       "rawKey": "specialtext_1195",
       "en": "· Boss Trial",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15047,
+      "rowIndex": 15049,
       "section": "SpecialText",
       "rawKey": "specialtext_1196",
       "en": "Powers from other Bosses will transcend time and space in BOSS Stage, be cautious!",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15048,
+      "rowIndex": 15050,
       "section": "SpecialText",
       "rawKey": "specialtext_1197",
       "en": "· Other Content",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15049,
+      "rowIndex": 15051,
       "section": "SpecialText",
       "rawKey": "specialtext_1198",
       "en": "Temporary Backpack: Players have 3 Temporary Backpacks for storing Occult Scrolls temporarily . Occult Scrolls in the Temporary Backpack will not be activated and will not conflict with those in the backpack.",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15050,
+      "rowIndex": 15052,
       "section": "SpecialText",
       "rawKey": "specialtext_1199",
       "en": "Blank Scrolls: Obtain a certain number of Blank Scrolls during the match. They have no effect themselves, mainly used as cost material at Star Envoy.",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15051,
+      "rowIndex": 15053,
       "section": "SpecialText",
       "rawKey": "specialtext_1200",
       "en": "Mysterious Occult Scrolls: Rarely obtained during matches. Recall to obtain an Occult Scroll of the same quality. Might have unexpected uses?",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15052,
+      "rowIndex": 15054,
       "section": "SpecialText",
       "rawKey": "specialtext_1201",
       "en": "· Star Envoy",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15053,
+      "rowIndex": 15055,
       "section": "SpecialText",
       "rawKey": "specialtext_1202",
       "en": "New NPC—Star Envoy will assist in battle during the Season. It offers functions like Link Activation and Starlight Reception to help activate Links. Check in-game for details.",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15054,
+      "rowIndex": 15056,
       "section": "SpecialText",
       "rawKey": "specialtext_1203",
       "en": "As the Season grade levels up, talents are auto-unlocked. (During season selection, Season talents will be all unlock)",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15055,
+      "rowIndex": 15057,
       "section": "SpecialText",
       "rawKey": "specialtext_1204",
       "en": "Unlock new Spiritual Blessings through season talents, enhancing player abilities related to season gameplay.",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15056,
+      "rowIndex": 15058,
       "section": "SpecialText",
       "rawKey": "specialtext_1205",
       "en": "Orange Starlight",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15057,
+      "rowIndex": 15059,
       "section": "SpecialText",
       "rawKey": "specialtext_1206",
       "en": "Choose from 3 required Random Scrolls",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15058,
+      "rowIndex": 15060,
       "section": "SpecialText",
       "rawKey": "specialtext_1207",
       "en": "which include at least 1 Core Link Occult Scroll.",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15059,
+      "rowIndex": 15061,
       "section": "SpecialText",
       "rawKey": "specialtext_1208",
       "en": "Purple Starlight",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15060,
+      "rowIndex": 15062,
       "section": "SpecialText",
       "rawKey": "specialtext_1209",
       "en": "Required Random Scroll for Link, choose one of two.",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15061,
+      "rowIndex": 15063,
       "section": "SpecialText",
       "rawKey": "specialtext_1210",
       "en": "Blue Starlight",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15062,
+      "rowIndex": 15064,
       "section": "SpecialText",
       "rawKey": "specialtext_1211",
       "en": "A Random Scroll",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15063,
+      "rowIndex": 15065,
       "section": "SpecialText",
       "rawKey": "specialtext_1212",
       "en": "Insert Occult Scroll, Recept starlight",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15064,
+      "rowIndex": 15066,
       "section": "SpecialText",
       "rawKey": "specialtext_1213",
       "en": "Starlight temporarily dim, please come back later.",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15065,
+      "rowIndex": 15067,
       "section": "SpecialText",
       "rawKey": "specialtext_1214",
       "en": "Core Link",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15066,
+      "rowIndex": 15068,
       "section": "SpecialText",
       "rawKey": "specialtext_1215",
       "en": "Extra Link",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15067,
+      "rowIndex": 15069,
       "section": "SpecialText",
       "rawKey": "specialtext_1216",
       "en": "General Link",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15068,
+      "rowIndex": 15070,
       "section": "SpecialText",
       "rawKey": "specialtext_1217",
       "en": "Preset Pack",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15069,
+      "rowIndex": 15071,
       "section": "SpecialText",
       "rawKey": "specialtext_1218",
       "en": "Custom Pack",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15070,
+      "rowIndex": 15072,
       "section": "SpecialText",
       "rawKey": "specialtext_1219",
       "en": "Pack",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15071,
+      "rowIndex": 15073,
       "section": "SpecialText",
       "rawKey": "specialtext_1220",
       "en": "Hero：",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15072,
+      "rowIndex": 15074,
       "section": "SpecialText",
       "rawKey": "specialtext_1221",
       "en": "Please select the Link to activate",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15073,
+      "rowIndex": 15075,
       "section": "SpecialText",
       "rawKey": "specialtext_1222",
       "en": "Link Damage:",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15074,
+      "rowIndex": 15076,
       "section": "SpecialText",
       "rawKey": "specialtext_1223",
       "en": "Defense",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15075,
+      "rowIndex": 15077,
       "section": "SpecialText",
       "rawKey": "specialtext_1224",
       "en": "Element",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15076,
+      "rowIndex": 15078,
       "section": "SpecialText",
       "rawKey": "specialtext_1225",
       "en": "Function",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15077,
+      "rowIndex": 15079,
       "section": "SpecialText",
       "rawKey": "specialtext_1226",
       "en": "Link Damage",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15078,
+      "rowIndex": 15080,
       "section": "SpecialText",
       "rawKey": "specialtext_1227",
       "en": "Copy current pack",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15079,
+      "rowIndex": 15081,
       "section": "SpecialText",
       "rawKey": "specialtext_1228",
       "en": "Import copied pack",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15080,
+      "rowIndex": 15082,
       "section": "SpecialText",
       "rawKey": "specialtext_1229",
       "en": "Shadowfade",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15081,
+      "rowIndex": 15083,
       "section": "SpecialText",
       "rawKey": "specialtext_1230",
       "en": "Select Ascension to RESET",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15082,
+      "rowIndex": 15084,
       "section": "SpecialText",
       "rawKey": "specialtext_1231",
       "en": "Remaining Reset Times:",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15083,
+      "rowIndex": 15085,
       "section": "SpecialText",
       "rawKey": "specialtext_1232",
       "en": "Type :",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15084,
+      "rowIndex": 15086,
       "section": "SpecialText",
       "rawKey": "specialtext_1233",
       "en": "This Season introduces new gameplay - Star Link. Manage the Occult Scroll backpack at Star Envoy, activate Star Link, and unleash the powerful set effects. We also offer some Season Rewards for you",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15085,
+      "rowIndex": 15087,
       "section": "SpecialText",
       "rawKey": "specialtext_1234",
       "en": "Season 4 Has Begun",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15086,
+      "rowIndex": 15088,
       "section": "SpecialText",
       "rawKey": "specialtext_1235",
       "en": "Star Link",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15087,
+      "rowIndex": 15089,
       "section": "SpecialText",
       "rawKey": "specialtext_1236",
       "en": "Select Occult Scroll bonuses for monsters in the ready room. Defeat enemies carrying Monster Scrolls during the adventure for a chance to drop corresponding Occult Scrolls",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15088,
+      "rowIndex": 15090,
       "section": "SpecialText",
       "rawKey": "specialtext_1237",
       "en": "[Season Exclusive Gameplay]",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15089,
+      "rowIndex": 15091,
       "section": "SpecialText",
       "rawKey": "specialtext_1238",
       "en": "Cannot be selected at current difficulty",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15090,
+      "rowIndex": 15092,
       "section": "SpecialText",
       "rawKey": "specialtext_1239",
       "en": "Set CD",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15091,
+      "rowIndex": 15093,
       "section": "SpecialText",
       "rawKey": "specialtext_1240",
       "en": "No damage data for 'Set damage' type sets",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15092,
+      "rowIndex": 15094,
       "section": "SpecialText",
       "rawKey": "specialtext_1241",
       "en": "Extra points after activation will convert to",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15093,
+      "rowIndex": 15095,
       "section": "SpecialText",
       "rawKey": "specialtext_1242",
       "en": "Designate 1 Link and consume Occult Scroll to increase Activate Progression by 1",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15094,
+      "rowIndex": 15096,
       "section": "SpecialText",
       "rawKey": "specialtext_1243",
       "en": "Include 1 core Occult Scroll option",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15095,
+      "rowIndex": 15097,
       "section": "SpecialText",
       "rawKey": "specialtext_1244",
       "en": "The pack determines the sets available for use in-game. Select the appropriate pack based on the genre, then click the button to use.",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15096,
+      "rowIndex": 15098,
       "section": "SpecialText",
       "rawKey": "specialtext_1245",
       "en": "Please select a pack to import",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15097,
+      "rowIndex": 15099,
       "section": "SpecialText",
       "rawKey": "specialtext_1246",
       "en": "The set is fully activated",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15098,
+      "rowIndex": 15100,
       "section": "SpecialText",
       "rawKey": "specialtext_1247",
       "en": "Pinned to Top Already",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15099,
+      "rowIndex": 15101,
       "section": "SpecialText",
       "rawKey": "specialtext_1248",
       "en": "Only available in Nightmare and Reincarnation difficulty. Select the combination before the adventure. Acquiring Occult Scrolls can activate powerful set effects during the journey. Star Envoy will appear during the adventure to assist players. Meanwhile, Monster Scrolls will make the adventure more challenging, and the Boss Trial even more difficult.",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15100,
+      "rowIndex": 15102,
       "section": "SpecialText",
       "rawKey": "specialtext_1249",
       "en": "· Star Link",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15101,
+      "rowIndex": 15103,
       "section": "SpecialText",
       "rawKey": "specialtext_1250",
       "en": "· Interdependent Fortunes",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15102,
+      "rowIndex": 15104,
       "section": "SpecialText",
       "rawKey": "specialtext_1251",
       "en": "Player Effects",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15103,
+      "rowIndex": 15105,
       "section": "SpecialText",
       "rawKey": "specialtext_1252",
       "en": "In Season 4, some Bizarre Dream gameplay will change, and can be experienced in Nightmare difficulty at least",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15104,
+      "rowIndex": 15106,
       "section": "SpecialText",
       "rawKey": "specialtext_1253",
       "en": "(Season 4 exclusive)",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15105,
+      "rowIndex": 15107,
       "section": "SpecialText",
       "rawKey": "specialtext_1254",
       "en": "Occult Scrolls can form even more powerful set effects! Players can Select different combination packs before battle based on different playstyles.",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15106,
+      "rowIndex": 15108,
       "section": "SpecialText",
       "rawKey": "specialtext_1255",
       "en": "Click here to Select a set combination pack.",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15107,
+      "rowIndex": 15109,
       "section": "SpecialText",
       "rawKey": "specialtext_1256",
       "en": "Click here to Select a preset combination pack to bring into the battlefield.",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15108,
+      "rowIndex": 15110,
       "section": "SpecialText",
       "rawKey": "specialtext_1257",
       "en": "Here you can view the set Details within the combination pack (General Sets are shared across all combination packs).",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15109,
+      "rowIndex": 15111,
       "section": "SpecialText",
       "rawKey": "specialtext_1258",
       "en": "Click \"Use\" to bring the combination pack into the battlefield.",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15110,
+      "rowIndex": 15112,
       "section": "SpecialText",
       "rawKey": "specialtext_1259",
       "en": "You've unlocked the Custom Function, go try it out now!",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15111,
+      "rowIndex": 15113,
       "section": "SpecialText",
       "rawKey": "specialtext_1260",
       "en": "Click here to enter the Custom interface",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15112,
+      "rowIndex": 15114,
       "section": "SpecialText",
       "rawKey": "specialtext_1261",
       "en": "Click here to add a new blank bundle",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15113,
+      "rowIndex": 15115,
       "section": "SpecialText",
       "rawKey": "specialtext_1262",
       "en": "You can include a fixed number of Core Sets and Normal Sets in the bundle",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15114,
+      "rowIndex": 15116,
       "section": "SpecialText",
       "rawKey": "specialtext_1263",
       "en": "Select the core set for the bundle here; core sets are powerful but you can only select one",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15115,
+      "rowIndex": 15117,
       "section": "SpecialText",
       "rawKey": "specialtext_1264",
       "en": "Select the secondary sets for the bundle here; you can select up to 8",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15116,
+      "rowIndex": 15118,
       "section": "SpecialText",
       "rawKey": "specialtext_1265",
       "en": "Finish editing and click to apply",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15117,
+      "rowIndex": 15119,
       "section": "SpecialText",
       "rawKey": "specialtext_1266",
       "en": "Season 4 - Bizarre Dream",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15118,
+      "rowIndex": 15120,
       "section": "SpecialText",
       "rawKey": "specialtext_1267",
       "en": "Season 4 - Interdependent Fortunes",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15119,
+      "rowIndex": 15121,
       "section": "SpecialText",
       "rawKey": "specialtext_1268",
       "en": "Season 4 - Star Link",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15120,
+      "rowIndex": 15122,
       "section": "SpecialText",
       "rawKey": "specialtext_1269",
       "en": "Elemental Codex · Weapon",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15121,
+      "rowIndex": 15123,
       "section": "SpecialText",
       "rawKey": "specialtext_1270",
       "en": "Core Link :",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15122,
+      "rowIndex": 15124,
       "section": "SpecialText",
       "rawKey": "specialtext_1271",
       "en": "Season 4 - [Star Link]. Each season has its unique gameplay, bidding players farewell after the season ends.",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15123,
+      "rowIndex": 15125,
       "section": "SpecialText",
       "rawKey": "specialtext_1272",
       "en": "Fire Arcana",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15124,
+      "rowIndex": 15126,
       "section": "SpecialText",
       "rawKey": "specialtext_1273",
       "en": "Corrosion Arcana",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15125,
+      "rowIndex": 15127,
       "section": "SpecialText",
       "rawKey": "specialtext_1274",
       "en": "Lightning Arcana",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15126,
+      "rowIndex": 15128,
       "section": "SpecialText",
       "rawKey": "specialtext_1275",
       "en": "Custom",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15127,
+      "rowIndex": 15129,
       "section": "SpecialText",
       "rawKey": "specialtext_1276",
       "en": "CD and Link DMG",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15128,
+      "rowIndex": 15130,
       "section": "SpecialText",
       "rawKey": "specialtext_1277",
       "en": "Composition Requirement",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15129,
+      "rowIndex": 15131,
       "section": "SpecialText",
       "rawKey": "specialtext_1278",
       "en": "Extra Link :",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15130,
+      "rowIndex": 15132,
       "section": "SpecialText",
       "rawKey": "specialtext_1279",
       "en": "Delete",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15131,
+      "rowIndex": 15133,
       "section": "SpecialText",
       "rawKey": "specialtext_1280",
       "en": "Core",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15132,
+      "rowIndex": 15134,
       "section": "SpecialText",
       "rawKey": "specialtext_1281",
       "en": "Under starlight, Occult Scrolls, Weapons, and Ascensions form sets in specific combinations, providing bonus effects",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15133,
+      "rowIndex": 15135,
       "section": "SpecialText",
       "rawKey": "specialtext_1282",
       "en": "Star Envoy",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15134,
+      "rowIndex": 15136,
       "section": "SpecialText",
       "rawKey": "specialtext_1283",
       "en": "Enter Search information...",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15135,
+      "rowIndex": 15137,
       "section": "SpecialText",
       "rawKey": "specialtext_1284",
       "en": "Temporary Backpack",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15136,
+      "rowIndex": 15138,
       "section": "SpecialText",
       "rawKey": "specialtext_1285",
       "en": "Store Occult Scrolls temporarily. Stored Occult Scrolls won't activate effects or conflict with those in the backpack",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15137,
+      "rowIndex": 15139,
       "section": "SpecialText",
       "rawKey": "specialtext_1286",
       "en": "Link Activation",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15138,
+      "rowIndex": 15140,
       "section": "SpecialText",
       "rawKey": "specialtext_1287",
       "en": "Starlight Reception",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15139,
+      "rowIndex": 15141,
       "section": "SpecialText",
       "rawKey": "specialtext_1288",
       "en": "Replace Pack",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15140,
+      "rowIndex": 15142,
       "section": "SpecialText",
       "rawKey": "specialtext_1289",
       "en": "Replace",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15141,
+      "rowIndex": 15143,
       "section": "SpecialText",
       "rawKey": "specialtext_1290",
       "en": "Channel",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15142,
+      "rowIndex": 15144,
       "section": "SpecialText",
       "rawKey": "specialtext_1291",
       "en": "Select and gain an Occult Scroll",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15143,
+      "rowIndex": 15145,
       "section": "SpecialText",
       "rawKey": "specialtext_1292",
       "en": "Summon chance :",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15144,
+      "rowIndex": 15146,
       "section": "SpecialText",
       "rawKey": "specialtext_1293",
       "en": "Ping Link",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15145,
+      "rowIndex": 15147,
       "section": "SpecialText",
       "rawKey": "specialtext_1294",
       "en": "Activate/Ineffective",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15146,
+      "rowIndex": 15148,
       "section": "SpecialText",
       "rawKey": "specialtext_1295",
       "en": "Choose a enhanced scroll",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15147,
+      "rowIndex": 15149,
       "section": "SpecialText",
       "rawKey": "specialtext_1296",
       "en": "Mysterious Link",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15148,
+      "rowIndex": 15150,
       "section": "SpecialText",
       "rawKey": "specialtext_1297",
       "en": "Select Ascension to reduce",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15149,
+      "rowIndex": 15151,
       "section": "SpecialText",
       "rawKey": "specialtext_1298",
       "en": "Select Occult Scroll to reroll",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15150,
+      "rowIndex": 15152,
       "section": "SpecialText",
       "rawKey": "specialtext_1299",
       "en": "Sealed Ascension",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15151,
+      "rowIndex": 15153,
       "section": "SpecialText",
       "rawKey": "specialtext_1300",
       "en": "Ascension effect sealed, can be unlocked in the Seal Interface",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15152,
+      "rowIndex": 15154,
       "section": "SpecialText",
       "rawKey": "specialtext_1301",
       "en": "DMG Bonus:",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15153,
+      "rowIndex": 15155,
       "section": "SpecialText",
       "rawKey": "specialtext_1302",
       "en": "Link Active Skill",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15154,
+      "rowIndex": 15156,
       "section": "SpecialText",
       "rawKey": "specialtext_1303",
       "en": "Select Button Response Type",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15155,
+      "rowIndex": 15157,
       "section": "SpecialText",
       "rawKey": "specialtext_1304",
       "en": "Non-Combo Key",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15156,
+      "rowIndex": 15158,
       "section": "SpecialText",
       "rawKey": "specialtext_1305",
       "en": "No Settings Available",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15157,
+      "rowIndex": 15159,
       "section": "SpecialText",
       "rawKey": "specialtext_1306",
       "en": "Editing..",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15158,
+      "rowIndex": 15160,
       "section": "SpecialText",
       "rawKey": "specialtext_1307",
       "en": "Select Hero..",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15159,
+      "rowIndex": 15161,
       "section": "SpecialText",
       "rawKey": "specialtext_1308",
       "en": "Extra points will be converted into [Blank Scroll]",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15160,
+      "rowIndex": 15162,
       "section": "SpecialText",
       "rawKey": "specialtext_1309",
       "en": "Repeated pickups will no longer increase link progress",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15161,
+      "rowIndex": 15163,
       "section": "SpecialText",
       "rawKey": "specialtext_1310",
       "en": "Lifesaver",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15162,
+      "rowIndex": 15164,
       "section": "SpecialText",
       "rawKey": "specialtext_1311",
       "en": "Elemental Effect Chance :",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15163,
+      "rowIndex": 15165,
       "section": "SpecialText",
       "rawKey": "specialtext_1312",
       "en": "Single-Core Pack (1+4)",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15164,
+      "rowIndex": 15166,
       "section": "SpecialText",
       "rawKey": "specialtext_1313",
       "en": "Single-Core Pack (1+6)",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15165,
+      "rowIndex": 15167,
       "section": "SpecialText",
       "rawKey": "specialtext_1314",
       "en": "Single-Core Pack (1+8)",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15166,
+      "rowIndex": 15168,
       "section": "SpecialText",
       "rawKey": "specialtext_1315",
       "en": "Dual-Core Pack (2+2)",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15167,
+      "rowIndex": 15169,
       "section": "SpecialText",
       "rawKey": "specialtext_1316",
       "en": "Non-Core Pack (0+12)",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15168,
+      "rowIndex": 15170,
       "section": "SpecialText",
       "rawKey": "specialtext_1317",
       "en": "DMG",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15169,
+      "rowIndex": 15171,
       "section": "SpecialText",
       "rawKey": "specialtext_1318",
       "en": "<color=#E0C480>Randomly obtain 【Astrology】 based on initial probability and backpack Secret Scroll quality</color>, <color=#6BDCDC>Common</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Cursed</color> Secret Scrolls correspond to <color=#6BDCDC>Common</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Morph Astrology</color> respectively. <color=#CC000A>Morph Astrology</color> can be treated as any 1 other type of 【Astrology】, <color=#CC000A>Morph Array</color> is treated as <color=#E4A747>Legendary Array</color>",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15170,
+      "rowIndex": 15172,
       "section": "SpecialText",
       "rawKey": "specialtext_1319",
       "en": "<color=#E0C480>Form [Astrohouse] when slots are filled with [Astroaspects]. If [Astroaspects] are same, </color>they form a <color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>Astrohouse; if [Astroaspects] are different, they form an <color=#9496AD>Impure Astrohouse</color>.",
