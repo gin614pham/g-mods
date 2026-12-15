@@ -1,120 +1,113 @@
-# Gunfire Reborn — Bản Mod Việt Hóa Chuẩn (`GVi`)
+# Gunfire Reborn — Vietnamese Language Extension Pack (`GVi`)
 
-Bản mod **Tiếng Việt chuẩn hóa** cho tựa game **Gunfire Reborn (Steam PC)**, được xây dựng theo cơ chế **Gói mở rộng ngôn ngữ chính thức (Language Extension Pack)** của nhà phát hành Duoyi.
+**English** | [Tiếng Việt](README.vi.md)
 
-Toàn bộ **15.898 chuỗi văn bản** trong game (từ 16 Tướng, Vũ khí, Dòng Khắc, Cuộn Bí Thuật, Thức Tỉnh, Thiên Phú, Mùa giải cho đến giao diện, thông báo, thành tựu và cốt truyện) đều được dịch lại mới hoàn toàn từ **nguồn đối chiếu 2 chiều Tiếng Trung gốc (ZH) + Tiếng Anh (EN)**, nhằm khắc phục triệt để các lỗi khó hiểu của bản Tiếng Việt mặc định trong game.
+A complete Vietnamese **Language Extension Pack** (`#GF_GVi.xlsx`) for **Gunfire Reborn (Steam PC)** built on the game's official custom language system (`StreamingAssets/language/`).
 
----
-
-## Mục lục
-- [Tại sao nên dùng bản mod GVi?](#tại-sao-nên-dùng-bản-mod-gvi)
-- [Hướng dẫn cài đặt nhanh (Cho người chơi)](#hướng-dẫn-cài-đặt-nhanh-cho-người-chơi)
-- [Quy chuẩn thuật ngữ (Glossary)](#quy-chuẩn-thuật-ngữ-glossary)
-- [Cấu trúc dự án](#cấu-trúc-dự-án)
-- [Tùy chỉnh câu dịch theo ý riêng](#tùy-chỉnh-câu-dịch-theo-ý-riêng)
-- [Cập nhật bản dịch khi game ra Season / DLC mới](#cập-nhật-bản-dịch-khi-game-ra-season--dlc-mới)
-- [Lệnh phát triển & Kiểm thử](#lệnh-phát-triển--kiểm-thử)
+All **15,898 localization entries** (`13,851 NormalText` + `2,047 SpecialText`) are freshly translated using a **2-way reference from original Simplified Chinese (ZH) and English (EN)**, with a locked terminology glossary, automated tag/placeholder validation, and a zero-dependency Node.js build & update pipeline.
 
 ---
 
-## Tại sao nên dùng bản mod GVi?
-
-- **An toàn 100% — Không cần BepInEx hay can thiệp file game**: Sử dụng cơ chế `#GF_XXX.xlsx` chính thức của Gunfire Reborn. Chơi thoải mái cả Solo, Co-op với bạn bè lẫn ghép trận công khai mà **không lo anti-cheat** hay lỗi sau bản vá.
-- **Chính xác cơ chế game tuyệt đối (Đối chiếu 2 chiều ZH + EN)**: Nhiều lỗi dịch sai cơ chế, nhầm chỉ số, lọt chữ Hán hay dịch tối nghĩa ở bản Tiếng Việt gốc (và thậm chí một số chỗ lỗi của bản Tiếng Anh) đã được rà soát và sửa chuẩn theo bản Tiếng Trung gốc của Duoyi.
-- **Thuật ngữ nhất quán toàn cục**: Khóa cứng bảng thuật ngữ tại [`data/glossary.json`](data/glossary.json), giữ gọn 1 dạng duy nhất dễ đọc khi build đồ trong trận.
-- **Hiển thị Tiếng Việt sắc nét, không lỗi thẻ**: Tự động gắn thẻ font `<font="Sarabun-Regular SDF">` đúng từng dòng cần dấu Tiếng Việt, giữ nguyên 100% biến động (`{0}`, `$Var`, `(n)`), thẻ màu `<color>`, icon `<sprite>` và tooltip `<link>`.
-- **Bộ công cụ thuần Node.js (0 thư viện ngoài)**: Không cần `npm install` nặng nề, chỉ cần Node.js >= 20 là chạy kiểm lỗi và build `.xlsx` trong chưa tới 1 giây.
+## Table of Contents
+- [Installation (For Players)](#installation-for-players)
+- [Terminology Standard (Glossary)](#terminology-standard-glossary)
+- [Project Structure](#project-structure)
+- [Customizing Translations](#customizing-translations)
+- [Updating for New Seasons / DLCs](#updating-for-new-seasons--dlcs)
+- [Development & Verification Scripts](#development--verification-scripts)
+- [Disclaimer](#disclaimer)
 
 ---
 
-## Hướng dẫn cài đặt nhanh (Cho người chơi)
+## Installation (For Players)
 
-> Bạn **không cần** cài Node.js hay tải cả mã nguồn — chỉ cần đúng 1 file **`#GF_GVi.xlsx`**!
+> No Node.js or build steps required — you only need the **`#GF_GVi.xlsx`** file.
 
-1. **Đóng game Gunfire Reborn** (lưu ý: không mở bất kỳ file `.xlsx` nào trong thư mục ngôn ngữ khi game đang chạy).
-2. Tải file **`dist/#GF_GVi.xlsx`** từ repository này (nhấn vào file [`dist/#GF_GVi.xlsx`](dist/%23GF_GVi.xlsx) → chọn **Download raw file**).
-3. Chép file `#GF_GVi.xlsx` vào thư mục ngôn ngữ của game trên Steam:
+1. **Close Gunfire Reborn** (do not keep any `.xlsx` files inside the `language` folder open in Excel while the game is running).
+2. Download [`dist/#GF_GVi.xlsx`](dist/%23GF_GVi.xlsx) (click the file → **Download raw file**).
+3. Copy `#GF_GVi.xlsx` into your Steam game's `language` directory:
    ```text
-   <Thư mục Steam>\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\
+   <Steam Library>\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\
    ```
-   *(Mẹo: Trong Steam, chuột phải vào **Gunfire Reborn** → **Manage** → **Browse local files** để mở nhanh thư mục game, rồi vào `Gunfire Reborn_Data\StreamingAssets\language\`.)*
-4. Mở game **Gunfire Reborn** → vào **Settings (Cài đặt)** → **Language Extension Pack (Gói mở rộng ngôn ngữ)** → chọn **`GVi`**.
-5. **Khởi động lại game** để bản dịch Tiếng Việt `GVi` có hiệu lực toàn bộ.
+   *(Tip: In Steam, right-click **Gunfire Reborn** → **Manage** → **Browse local files**, then open `Gunfire Reborn_Data\StreamingAssets\language\`.)*
+4. Launch **Gunfire Reborn** → **Settings** → **Language Extension Pack** → select **`GVi`**.
+5. **Restart the game** to apply the pack completely.
 
-> **Gỡ mod bất cứ lúc nào**: Chỉ cần chọn lại ngôn ngữ mặc định trong Settings hoặc xóa file `#GF_GVi.xlsx` khỏi thư mục `StreamingAssets\language\`.
+> **To uninstall**: Switch back to a default language in Settings or delete `#GF_GVi.xlsx` from `StreamingAssets\language\`.
 
 ---
 
-## Quy chuẩn thuật ngữ (Glossary)
+## Terminology Standard (Glossary)
 
-Toàn bộ bản dịch tuân thủ bảng thuật ngữ khóa cứng tại [`data/glossary.json`](data/glossary.json):
+All translations adhere to the locked glossary in [`data/glossary.json`](data/glossary.json):
 
-| Nhóm | Quy chuẩn áp dụng |
+| Category | Standard |
 |---|---|
-| **16 Tướng (Hán-Việt chuẩn ZH)** | Thái Tử, Ngao Ô, Thanh Yến, Lôi Lạc, Đào, Thiên Tuế, Hành Giả, Ly, Tử Hào, Tiểu Cửu, Mặc Hưu, Lẫm, Thương Giác, Du Du, Lũng, Lãng Dao |
-| **Chỉ số & Chiến đấu** | Bạo kích (`Crit`), Bội số Crit (`CritX`), Lucky Shot, Tốc độ bắn (`RoF`), Đạn (`Projectile`), Xuyên thấu (`Piercing`), Sát thương cơ bản (`Base DMG`), Sát thương cuối (`Final/Total DMG`), Sát thương chuẩn (`True DMG`), Tầng (`Stack`), Hồi chiêu (`Cooldown`) |
-| **Nguyên tố & Phản ứng** | Lửa / Thiêu Đốt (`Burning`), Ăn Mòn (`Corrosion/Decay`), Sét / Giật Điện (`Shock`), Bùng Nổ (`Combustion`), Thao Túng (`Manipulation`), Chướng Khí (`Miasma`) |
-| **Hệ thống cốt lõi** | Cuộn Bí Thuật (`Occult Scroll`), Cuộn Nguyền Rủa (`Cursed Scroll`), Thức Tỉnh (`Ascension`), Chén Vàng (`Golden Goblet`), Thiên Phú (`Talent`), Chúc Phúc Linh Hồn (`Spiritual Blessing`), Liên Kết Linh Hồn (`Spiritual Link`), Dòng Khắc (`Inscription`), Song Tử (`Gemini`), Tinh Hồn (`Soul Essence`), Xu Đồng (`Copper`) |
+| **16 Heroes (Sino-Vietnamese from ZH)** | Thái Tử (Crown Prince), Ngao Ô (Ao Bai), Thanh Yến (Qing Yan), Lôi Lạc (Lei Luo), Đào (Tao), Thiên Tuế (Qian Sui), Hành Giả (Xing Zhe), Ly (Li), Tử Hào (Zi Xiao), Tiểu Cửu (Nona), Mặc Hưu (Momo), Lẫm (Lyn), Thương Giác (Cang Jue), Du Du (Yoyo), Lũng (Loong), Lãng Dao (Lang Yao) |
+| **Combat & Stats** | Bạo kích (`Crit`), Bội số Crit (`CritX`), Lucky Shot, Tốc độ bắn (`RoF`), Đạn (`Projectile`), Xuyên thấu (`Piercing`), Sát thương cơ bản (`Base DMG`), Sát thương cuối (`Final/Total DMG`), Sát thương chuẩn (`True DMG`), Tầng (`Stack`), Hồi chiêu (`Cooldown`) |
+| **Elements & Fusions** | Lửa / Thiêu Đốt (`Fire / Burning`), Ăn Mòn (`Corrosion / Decay`), Sét / Giật Điện (`Lightning / Shock`), Bùng Nổ (`Combustion`), Thao Túng (`Manipulation`), Chướng Khí (`Miasma`) |
+| **Core Systems** | Cuộn Bí Thuật (`Occult Scroll`), Cuộn Nguyền Rủa (`Cursed Scroll`), Thức Tỉnh (`Ascension`), Chén Vàng (`Golden Goblet`), Thiên Phú (`Talent`), Chúc Phúc Linh Hồn (`Spiritual Blessing`), Liên Kết Linh Hồn (`Spiritual Link`), Dòng Khắc (`Inscription`), Song Tử (`Gemini`), Tinh Hồn (`Soul Essence`), Xu Đồng (`Copper`) |
 
 ---
 
-## Cấu trúc dự án
+## Project Structure
 
 ```text
 gunfire-reborn-vi-mod/
 ├── data/
-│   ├── glossary.json          # Bảng thuật ngữ khóa cứng
-│   ├── overrides.json         # Các câu chỉnh tay cá nhân (ưu tiên cao nhất)
-│   ├── template.json          # Khung 15.898 dòng + cờ wrapFont (Language,9)
-│   ├── manifest.json          # Danh mục 76 lô dịch (Đợt 1 & Đợt 2)
-│   ├── batches/               # Các lô nguồn đối chiếu 2 chiều ZH + EN
-│   └── translations/          # 76 file JSON bản dịch Tiếng Việt (100% game)
+│   ├── glossary.json          # Locked terminology glossary
+│   ├── overrides.json         # User manual overrides (highest priority)
+│   ├── template.json          # 15,898-row layout + per-row wrapFont flags (Language,9)
+│   ├── manifest.json          # Index of all 76 translation batches (Phase 1 & Phase 2)
+│   ├── batches/               # Extracted 2-way ZH + EN source batches
+│   └── translations/          # 76 Vietnamese translation JSON files (100% coverage)
 ├── dist/
-│   └── #GF_GVi.xlsx           # File bản dịch hoàn chỉnh sẵn sàng cài vào game
+│   └── #GF_GVi.xlsx           # Ready-to-install Language Extension Pack
 ├── scripts/
-│   ├── extract.mjs            # Trích xuất & ghép nguồn 2 chiều ZH + EN
-│   ├── validate.mjs           # Bộ kiểm lỗi tự động (thẻ, biến, số, sót chữ Hán)
-│   ├── build.mjs              # Đóng gói #GF_GVi.xlsx / #GF_GVi.csv & cài vào Steam
-│   ├── update-diff.mjs        # So sánh bản cập nhật game mới, chỉ tách các câu mới/sửa
-│   └── lib/                   # Parser CSV RFC-4180, text-utils, OpenXML XLSX writer
+│   ├── extract.mjs            # Extract & align 2-way ZH + EN source data
+│   ├── validate.mjs           # Automated QA validator (tags, placeholders, CJK leaks, numbers)
+│   ├── build.mjs              # Build #GF_GVi.xlsx / #GF_GVi.csv & install to Steam
+│   ├── update-diff.mjs        # Generate incremental delta batches after game patches
+│   └── lib/                   # RFC-4180 CSV parser, text utilities, native OpenXML XLSX writer
 ├── tests/
-│   └── pipeline.test.mjs      # Bộ unit test tự động (node --test)
-└── README.md
+│   └── pipeline.test.mjs      # Automated unit tests (node --test)
+├── README.md                  # English documentation (primary)
+└── README.vi.md               # Vietnamese documentation
 ```
 
 ---
 
-## Tùy chỉnh câu dịch theo ý riêng
+## Customizing Translations
 
-Nếu có bất kỳ tên kỹ năng hoặc mô tả nào bạn muốn đổi lại theo gu cá nhân (yêu cầu **Node.js >= 20**):
+Requires **Node.js >= 20** (zero external npm dependencies needed):
 
-1. Tìm `rawKey` của câu đó trong thư mục `data/translations/`.
-2. Mở [`data/overrides.json`](data/overrides.json) và thêm dòng:
+1. Locate the target `rawKey` in `data/translations/`.
+2. Add your custom entry to [`data/overrides.json`](data/overrides.json):
    ```json
    {
      "inscription_desc_4801|s6diceability_desc_51301_1": "Bội số Crit +0.4x"
    }
    ```
-3. Chạy lệnh biên dịch và cài thẳng vào game:
+3. Rebuild and install into the game directory:
    ```powershell
    npm run build:install
    ```
-   *(Hoặc `node scripts/build.mjs --install --game-dir="Đường\dẫn\tới\StreamingAssets\language"` nếu game cài ở ổ đĩa khác.)*
+   *(Or specify a custom game path with `node scripts/build.mjs --install --game-dir="Path\to\StreamingAssets\language"`.)*
 
-Mọi chỉnh sửa trong `data/overrides.json` luôn có độ ưu tiên cao nhất và **không bao giờ bị ghi đè** khi cập nhật bản vá game mới.
+Entries in `data/overrides.json` always take highest precedence and are preserved across future game updates.
 
 ---
 
-## Cập nhật bản dịch khi game ra Season / DLC mới
+## Updating for New Seasons / DLCs
 
-1. Vào game → chuyển ngôn ngữ sang **Tiếng Việt** → **Settings → Gameplay → Create translation** → copy `#GF_defaultcsv.csv` & `#GF_default.xlsx` vào `raw/vi_template/`.
-2. Chuyển game sang **简体中文 (Tiếng Trung Giản Thể)** → bấm **Create translation** → copy `#GF_defaultcsv.csv` vào `raw/zh_source/`.
-3. Chạy lệnh tách phần thay đổi:
+1. In-game, switch language to **Vietnamese** → **Settings → Gameplay → Create translation** → copy `#GF_defaultcsv.csv` and `#GF_default.xlsx` into `raw/vi_template/`.
+2. Switch language to **Simplified Chinese (简体中文)** → click **Create translation** → copy `#GF_defaultcsv.csv` into `raw/zh_source/`.
+3. Run the diff generator:
    ```powershell
    npm run update-diff
    ```
-   Script sẽ giữ nguyên 100% các câu không đổi + `overrides.json`, và chỉ xuất các câu mới hoặc đổi chỉ số vào `data/batches/delta/` kèm báo cáo `reports/diff-report.md`.
-4. Dịch các lô trong `data/batches/delta/`, lưu vào `data/translations/`, sau đó chạy:
+   Unchanged translations and `overrides.json` are kept intact; only new or modified strings are exported to `data/batches/delta/` along with `reports/diff-report.md`.
+4. Translate the delta batches into `data/translations/`, then validate and build:
    ```powershell
    npm run validate
    npm run build:install
@@ -122,20 +115,20 @@ Mọi chỉnh sửa trong `data/overrides.json` luôn có độ ưu tiên cao nh
 
 ---
 
-## Lệnh phát triển & Kiểm thử
+## Development & Verification Scripts
 
-| Lệnh | Chức năng |
+| Command | Description |
 |---|---|
-| `npm test` | Chạy bộ unit test tự động (`node --test`) cho CSV, validator và OpenXML `.xlsx` |
-| `npm run extract` | Trích xuất & ghép nguồn 2 chiều từ `raw/vi_template/` và `raw/zh_source/` |
-| `npm run validate` | Kiểm lỗi toàn cục 100% bản dịch và xuất báo cáo `reports/qa-report.md` |
-| `npm run build` | Biên dịch `dist/#GF_GVi.xlsx` và `dist/#GF_GVi.csv` |
-| `npm run build:install` | Biên dịch và tự động chép `dist/#GF_GVi.xlsx` vào thư mục game trên Steam |
-| `npm run update-diff` | Tạo lô dịch tăng cường (`delta`) khi game ra bản cập nhật mới |
+| `npm test` | Run unit tests (`node --test`) for CSV, validator, and OpenXML `.xlsx` writer |
+| `npm run extract` | Extract & align 2-way ZH + EN data from `raw/vi_template/` and `raw/zh_source/` |
+| `npm run validate` | Run strict full-corpus QA validation and write `reports/qa-report.md` |
+| `npm run build` | Compile `dist/#GF_GVi.xlsx` and `dist/#GF_GVi.csv` |
+| `npm run build:install` | Compile and copy `dist/#GF_GVi.xlsx` directly into Steam's `StreamingAssets\language\` |
+| `npm run update-diff` | Isolate new/modified strings into delta batches after a game patch |
 
 ---
 
-## Ghi chú & Miễn trừ trách nhiệm
+## Disclaimer
 
-- Dự án này là bản dịch phi thương mại do người chơi xây dựng bằng tính năng **Language Extension Pack** chính thức của game **Gunfire Reborn** (bản quyền thuộc về Duoyi Network).
-- File dump gốc (`raw/`) không được lưu trong repository.
+- This is a non-commercial, fan-made localization pack using the official **Language Extension Pack** feature of **Gunfire Reborn** (all game rights belong to Duoyi Network).
+- Raw game dumps (`raw/`) are excluded from this repository.
