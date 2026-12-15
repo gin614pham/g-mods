@@ -4,8 +4,9 @@ __pycache__/
 .venv/
 venv/
 
-# Raw game dumps & extracted original assets (per-game)
+# Raw game dumps, extracted original assets & third-party CLI tools (per-game)
 **/raw/
+**/tools/
 
 # Generated local QA / diff reports (per-game)
 **/reports/
@@ -13,6 +14,9 @@ venv/
 # Build outputs (keep small ready-to-install packs explicitly whitelisted)
 games/*/dist/*
 !games/gunfire-reborn/dist/#GF_GVi.xlsx
+!games/pukey-goddess-shot-trick/dist/z_Vietnamese_P.pak
+!games/pukey-goddess-shot-trick/dist/z_Vietnamese_P.utoc
+!games/pukey-goddess-shot-trick/dist/z_Vietnamese_P.ucas
 bin/
 obj/
 
