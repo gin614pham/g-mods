@@ -376,7 +376,7 @@
       "batchId": "05_specialtext_ui_p10",
       "phase": "phase2",
       "category": "05_specialtext_ui",
-      "count": 67,
+      "count": 69,
       "file": "batches/phase2/05_specialtext_ui_p10.json"
     },
     {
@@ -439,7 +439,7 @@
       "batchId": "06_notifications_settings_p09",
       "phase": "phase2",
       "category": "06_notifications_settings",
-      "count": 49,
+      "count": 50,
       "file": "batches/phase2/06_notifications_settings_p09.json"
     },
     {
@@ -530,7 +530,7 @@
       "batchId": "07_achievements_lore_misc_p13",
       "phase": "phase2",
       "category": "07_achievements_lore_misc",
-      "count": 87,
+      "count": 88,
       "file": "batches/phase2/07_achievements_lore_misc_p13.json"
     }
   ]

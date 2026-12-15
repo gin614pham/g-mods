@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 9178,
+      "rowIndex": 9179,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1005",
       "en": "Movement",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9179,
+      "rowIndex": 9180,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1006",
       "en": "Skill DMG",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9180,
+      "rowIndex": 9181,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1009",
       "en": "Copper Change",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9181,
+      "rowIndex": 9182,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1010|wandcomp_name_1018",
       "en": "Ammo Consuming",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9182,
+      "rowIndex": 9183,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1011",
       "en": "Hunting Mark",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9183,
+      "rowIndex": 9184,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1012",
       "en": "Reload",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9184,
+      "rowIndex": 9185,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1015",
       "en": "Weapon Skill Resource",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9185,
+      "rowIndex": 9186,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1016",
       "en": "Hits",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9186,
+      "rowIndex": 9187,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1020",
       "en": "Charge",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9187,
+      "rowIndex": 9188,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1021|wandcomp_name_1017",
       "en": "Auto Charge",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9188,
+      "rowIndex": 9189,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2002|state_name_33539",
       "en": "Agility",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9189,
+      "rowIndex": 9190,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2003|state_name_33525",
       "en": "Critical Conversion",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9190,
+      "rowIndex": 9191,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2004|state_name_33523",
       "en": "Power Strike",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9191,
+      "rowIndex": 9192,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2006",
       "en": "Cooldown Reduction",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9192,
+      "rowIndex": 9193,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2009|state_name_33524",
       "en": "Element Enchant",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9193,
+      "rowIndex": 9194,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2011|state_name_33529",
       "en": "Lucky Bullet",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9194,
+      "rowIndex": 9195,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2012|state_name_33530",
       "en": "Coin Boost",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9195,
+      "rowIndex": 9196,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2013",
       "en": "Coin Cow",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9196,
+      "rowIndex": 9197,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2014|state_name_33520",
       "en": "Emergency Recovery",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9197,
+      "rowIndex": 9198,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2017|state_name_33532",
       "en": "Strike Combo",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9198,
+      "rowIndex": 9199,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2018|state_name_33767|s6diceability_name_51339|s8gemitem_name_2022|s9talisman_name_52243|state_name_40032|s9talisman_name_52271|state_name_40127",
       "en": "Weapon Recharge",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9200,
+      "rowIndex": 9201,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2022|state_name_33526",
       "en": "Charged Arc",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9201,
+      "rowIndex": 9202,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2023|state_name_33552",
       "en": "Galaxy Spin",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9202,
+      "rowIndex": 9203,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2024|state_name_33553",
       "en": "Spiritual Arcane",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9203,
+      "rowIndex": 9204,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2026|state_name_32524",
       "en": "Unleashed Power",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9204,
+      "rowIndex": 9205,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2027|monsteraf_name_6117|wordtips_name_1029|commonnotify_desc_1339",
       "en": "Meteor",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9205,
+      "rowIndex": 9206,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2028|state_name_33556",
       "en": "Shadowfade",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9206,
+      "rowIndex": 9207,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2029|state_name_33562|s6diceability_name_51322|state_name_33566|state_name_33686",
       "en": "Burst Shot",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9207,
+      "rowIndex": 9208,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2030|state_name_33568",
       "en": "Weapon Enhance",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9208,
+      "rowIndex": 9209,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2031|state_name_33569|s6diceability_name_51328|state_name_33702|s8gemitem_name_2033",
       "en": "Crystal Shield",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9209,
+      "rowIndex": 9210,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2032|state_name_33572",
       "en": "Power Boost",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9210,
+      "rowIndex": 9211,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2033|monsteraf_name_6118",
       "en": "Thunder",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9211,
+      "rowIndex": 9212,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2034",
       "en": "Bullet Reload",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9212,
+      "rowIndex": 9213,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2035|state_name_33577",
       "en": "Ammo Compression",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9213,
+      "rowIndex": 9214,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2036|state_name_33573",
       "en": "Fire Rate Boost",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9214,
+      "rowIndex": 9215,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2038|state_name_33578",
       "en": "Infinite Spirit",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9215,
+      "rowIndex": 9216,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2039|state_name_33583|s9talisman_name_52236|state_name_40021|state_name_40122|s9talisman_name_52284",
       "en": "Spirit Expansion",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9216,
+      "rowIndex": 9217,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2041|state_name_33579|state_name_33580|state_name_33581",
       "en": "Critical Boost",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9217,
+      "rowIndex": 9218,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2042",
       "en": "Ammo Regen",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9218,
+      "rowIndex": 9219,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2044|state_name_33585",
       "en": "Extra Projectile",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9219,
+      "rowIndex": 9220,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2045|state_name_33595",
       "en": "Spirit Surge",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9220,
+      "rowIndex": 9221,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2048|state_name_33596",
       "en": "Close-range Boost",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9221,
+      "rowIndex": 9222,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2050|state_name_33603",
       "en": "Charged Strike",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9222,
+      "rowIndex": 9223,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2115|state_name_33601",
       "en": "Elemental Power",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9223,
+      "rowIndex": 9224,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2116|state_name_33612",
       "en": "Flesh Conversion",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9224,
+      "rowIndex": 9225,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2117",
       "en": "Corrosive Slash",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9225,
+      "rowIndex": 9226,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1001_1",
       "en": "Use secondary skill 3/3/2 times (Based on Talisman Quality)",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9226,
+      "rowIndex": 9227,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1002_1",
       "en": "Shoot 30/26/22 times (Based on Talisman Quality)",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9227,
+      "rowIndex": 9228,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1003_1",
       "en": "Deal critical hits 20/17/14 times (Based on Talisman Quality)",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9228,
+      "rowIndex": 9229,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1004_1",
       "en": "Participate in defeating 3/2/1 enemies (Based on Talisman Quality)",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9229,
+      "rowIndex": 9230,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1005_1",
       "en": "Move 35/30/25 meters (Based on Talisman Quality)",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9230,
+      "rowIndex": 9231,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1006_1",
       "en": "Deal skill DMG 30/25/20 times (Based on Talisman Quality. Damage directly dealt by Talisman and Power Gem will be calculated as 5x progress)",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9231,
+      "rowIndex": 9232,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1007_1",
       "en": "Dash 4/3/2 times (Based on Talisman Quality)",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9232,
+      "rowIndex": 9233,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1008_1",
       "en": "Use Primary Skill 2/2/1 times (Based on Talisman Quality)",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9233,
+      "rowIndex": 9234,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1014_1",
       "en": "Cause Elemental Effect 12/10/8 times (depending on Talisman quality)",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9234,
+      "rowIndex": 9235,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1015_1",
       "en": "Consume 14/12/10 weapon skill resources (Based on Talisman Quality)",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9235,
+      "rowIndex": 9236,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1016_1",
       "en": "Hit with your weapon 40/32/24 times (Based on Talisman Quality)",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9236,
+      "rowIndex": 9237,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1018_1",
       "en": "Consume 400%/300%/200% ammo of your current weapon's magazine (Based on Talisman Quality)",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9237,
+      "rowIndex": 9238,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2001_1",
       "en": "+30% Skill DMG, lasting for 5s",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9238,
+      "rowIndex": 9239,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2001_2",
       "en": "+60% Skill DMG, lasting for 5s",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9239,
+      "rowIndex": 9240,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2001_3",
       "en": "+100% Skill DMG, lasting for 5s",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9240,
+      "rowIndex": 9241,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2002_1",
       "en": "+25% Movement Speed, lasting for 3s",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9241,
+      "rowIndex": 9242,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2002_2",
       "en": "+50% Movement Speed, lasting for 3s",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9242,
+      "rowIndex": 9243,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2002_3",
       "en": "+80% Movement Speed, lasting for 3s",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9243,
+      "rowIndex": 9244,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2003_2",
       "en": "Weapon DMG will have a 60% chance to trigger Critical, lasting for 2s (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9244,
+      "rowIndex": 9245,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2004_1",
       "en": "+40% Final DMG for your next Primary Skill/Secondary Skill or weapon's shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9245,
+      "rowIndex": 9246,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2004_2",
       "en": "+80% Final DMG for your next Primary Skill/Secondary Skill or weapon's shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9246,
+      "rowIndex": 9247,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2004_3",
       "en": "+120% Final DMG for your next Primary Skill/Secondary Skill or weapon's shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9247,
+      "rowIndex": 9248,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2005_1",
       "en": "+30% Weapon DMG, lasting for 5s",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9248,
+      "rowIndex": 9249,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2005_2",
       "en": "+60% Weapon DMG, lasting for 5s",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9249,
+      "rowIndex": 9250,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2005_3",
       "en": "+100% Weapon DMG, lasting for 5s",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9250,
+      "rowIndex": 9251,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2006_1",
       "en": "-15% Remaining cooldown of your Primary Skill",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9251,
+      "rowIndex": 9252,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2006_2",
       "en": "-25% Remaining cooldown of your Primary Skill",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9252,
+      "rowIndex": 9253,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2006_3",
       "en": "-40% Remaining cooldown of your Primary Skill",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9253,
+      "rowIndex": 9254,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2007_1",
       "en": "Resume 1 Secondary skill use",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9254,
+      "rowIndex": 9255,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2009_1",
       "en": "Your next DMG dealt will have a 50% chance to apply 3 types of Elemental Effect (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9255,
+      "rowIndex": 9256,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2009_2",
       "en": "Your next DMG dealt will apply 3 types of Elemental Effect (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9256,
+      "rowIndex": 9257,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2011_1",
       "en": "+80% Lucky Shot chance for your next shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9257,
+      "rowIndex": 9258,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2011_2",
       "en": "+160% Lucky Shot chance for your next shot (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9258,
+      "rowIndex": 9259,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2013_1",
       "en": "Obtain 2 Copper. This effect will be increased to 20 Copper during combat",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9259,
+      "rowIndex": 9260,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2013_2",
       "en": "Obtain 4 Copper. This effect will be increased to 40 Copper during combat",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9260,
+      "rowIndex": 9261,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2014_1",
       "en": "Restore 20% Total HP. Weapon and skill DMG will be increased by (0.2×Restored HP)%, lasting for 5s",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9261,
+      "rowIndex": 9262,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2014_2",
       "en": "Restore 40% Total HP. Weapon and skill DMG will be increased by (0.2×Restored HP)%, lasting for 5s",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9262,
+      "rowIndex": 9263,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2018_2",
       "en": "Resume 40% weapon skill resources",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9263,
+      "rowIndex": 9264,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2022_1",
       "en": "Your next hit will consume all \"Arc\" stacks to release a pulse, dealing (200 + Main Weapon Level*60 + Ascension Level*30) Lightning DMG. For each extra Arc stack consumed, There would be a 5% chance to release an additional pulse once",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9264,
+      "rowIndex": 9265,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2022_2",
       "en": "Your next hit will consume all \"Arc\" stacks to release a pulse, dealing (400 + Main Weapon Level*120 + Ascension Level*60) Lightning DMG. For each extra Arc stack consumed, There would be a 7% chance to release an additional pulse once",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9265,
+      "rowIndex": 9266,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2022_3",
       "en": "Your next hit will consume all \"Arc\" stacks to release a pulse, dealing (600 + Main Weapon Level*180 + Ascension Level*90) Lightning DMG. For each extra Arc stack consumed, There would be a 10% chance to release an additional pulse once",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9266,
+      "rowIndex": 9267,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2023_1",
       "en": "Greatly increase the rotation speed of spiral arms, lasting for 4s",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9267,
+      "rowIndex": 9268,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2023_2",
       "en": "Greatly increase the rotation speed of spiral arms, lasting for 6s",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9268,
+      "rowIndex": 9269,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2023_3",
       "en": "Greatly increase the rotation speed of spiral arms, lasting for 8s",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9269,
+      "rowIndex": 9270,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2024_1",
       "en": "Consume 1 secondary skill uses, and cast them to random enemies in front",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9270,
+      "rowIndex": 9271,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2024_3",
       "en": "Consume 3 secondary skill uses, and cast them to random enemies in front",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9271,
+      "rowIndex": 9272,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2027_1",
       "en": "Release 3 meteors to attack enemies within 25 meters, dealing (400+Ascension level*100) Fire DMG",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9272,
+      "rowIndex": 9273,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2027_2",
       "en": "Release 3 meteors to attack enemies within 25 meters, dealing (800+Ascension level*200) Fire DMG",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9273,
+      "rowIndex": 9274,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2027_3",
       "en": "Release 5 meteors to attack enemies within 25 meters, dealing (1200+Ascension level*300) Fire DMG",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9274,
+      "rowIndex": 9275,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2030_1",
       "en": "+2 Weapon temporarily level, lasting for 6s",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9275,
+      "rowIndex": 9276,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2030_2",
       "en": "+2 Weapon temporarily level, lasting for 8s",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9276,
+      "rowIndex": 9277,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2030_3",
       "en": "+2 Weapon temporarily level, lasting for 10s",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9277,
+      "rowIndex": 9278,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2031_1",
       "en": "Gain 1 Crystal Shield stack. Each stack will block DMG once, and be immune to damage for 0.2s after blocking (up to 1 stack for each Power Gem)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9278,
+      "rowIndex": 9279,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2032_1",
       "en": "Gain 1 Power Boost stack. Each stack will increase the Final DMG from Talisman or Power Gem by 20%, lasting for 5s (up to 5 stacks for each Power Gem)",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9279,
+      "rowIndex": 9280,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2032_2",
       "en": "Gain 1 Power Boost stack. Each stack will increase the Final DMG from Talisman or Power Gem by 30%, lasting for 5s (up to 5 stacks for each Power Gem)",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9280,
+      "rowIndex": 9281,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2033_2",
       "en": "Release a Thunder, imprison and deal (1600+600*Ascension Level) Lightning DMG to enemies, and increase their DMG taken by 20%, lasting for 1.5 s",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9281,
+      "rowIndex": 9282,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2034_1",
       "en": "Restore 100% of your magazine ammo",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9282,
+      "rowIndex": 9283,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2036_2",
       "en": "+10% RoF, lasting for 3s",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9283,
+      "rowIndex": 9284,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2039_2",
       "en": "Your next 3 secondary skills will increase the AoE size or the number of affected targets by 50% (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9284,
+      "rowIndex": 9285,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2041_2",
       "en": "+0.3x Weapon's Crit multiplier, lasting for 5s",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9285,
+      "rowIndex": 9286,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2042_1",
       "en": "Resume 15% main weapon reserve ammo",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9286,
+      "rowIndex": 9287,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2042_2",
       "en": "Resume 30% main weapon reserve ammo",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9287,
+      "rowIndex": 9288,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2043_1",
       "en": "+30% Element DMG, lasting for 5s",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9288,
+      "rowIndex": 9289,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2043_2",
       "en": "+60% Element DMG, lasting for 5s",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9289,
+      "rowIndex": 9290,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2043_3",
       "en": "+100% Element DMG, lasting for 5s",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9290,
+      "rowIndex": 9291,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2044_1",
       "en": "Your weapon's hit will increase the chance to deal DMG one more time by 10%(up to 100%), lasting for 5s",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9291,
+      "rowIndex": 9292,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2044_2",
       "en": "Your weapon's hit will increase the chance to deal DMG one more time by 15%(up to 100%), lasting for 5s",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9292,
+      "rowIndex": 9293,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2044_3",
       "en": "Your weapon's hit will increase the chance to deal DMG one more time by 20%(up to 100%), lasting for 5s",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9293,
+      "rowIndex": 9294,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2045_1",
       "en": "+90% Secondary skill damage (up to 1500% for each Power Gem), this boost effect will be decreased by 30% per second",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9294,
+      "rowIndex": 9295,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2045_2",
       "en": "+180% Secondary skill damage (up to 1500% for each Power Gem), this boost effect will be decreased by 60% per second",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9295,
+      "rowIndex": 9296,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2045_3",
       "en": "+300% Secondary skill damage (up to 1500% for each Power Gem), this boost effect will be decreased by 100% per second",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9296,
+      "rowIndex": 9297,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2048_2",
       "en": "+40% Final DMG when attacking enemies within 5 meters, lasting for 4s (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9297,
+      "rowIndex": 9298,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2050_3",
       "en": "Increase the final DMG of the charged Skill/Shot by 60%",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9298,
+      "rowIndex": 9299,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2117_1",
       "en": "Launch a 3-meter-wide \"Corrosive Slash\" towards the crosshair, dealing (800 + Total Max HP*6 + 100*Ascension Level) Corrosion DMG. +50% Sword size for every 33% HP lost",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9299,
+      "rowIndex": 9300,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2117_2",
       "en": "Launch a 4-meter-wide \"Corrosive Slash\" towards the crosshair, dealing (1600 + Total Max HP*12 + 200*Ascension Level) Corrosion DMG. +50% Sword size for every 33% HP lost",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9300,
+      "rowIndex": 9301,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2117_3",
       "en": "Launch a 5-meter-wide \"Corrosive Slash\" towards the crosshair, dealing (2400 + Total Max HP*18 + 300*Ascension Level) Corrosion DMG. +50% Sword size for every 33% HP lost",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9301,
+      "rowIndex": 9302,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2118_2",
       "en": "Convert your non-attribute DMG of Primary and Secondary skills to Fire DMG type, lasting for 3s",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9302,
+      "rowIndex": 9303,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2119_2",
       "en": "Convert your non-attribute DMG of Primary and Secondary skills to Lightning DMG type, lasting for 3s",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9303,
+      "rowIndex": 9304,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2120_2",
       "en": "Convert your non-attribute DMG of Primary and Secondary skills to Corrosive DMG type, lasting for 3s",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9330,
+      "rowIndex": 9331,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2047",
       "en": "Copy Power",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9331,
+      "rowIndex": 9332,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2109",
       "en": "Copy Magic",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9333,
+      "rowIndex": 9334,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2050_1",
       "en": "Increase the final DMG of the charged Skill/Shot by 20%",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9334,
+      "rowIndex": 9335,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2050_2",
       "en": "Increase the final DMG of the charged Skill/Shot by 40%",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9335,
+      "rowIndex": 9336,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1013_3",
       "en": "Shoot 18 times",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9336,
+      "rowIndex": 9337,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2116_1",
       "en": "Consume 30% Total HP, and convert 20% of the consumed HP into Shield/Armor capacity, lasting for 5s (up to 500 for each Power Gem)",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9337,
+      "rowIndex": 9338,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2116_2",
       "en": "Consume 40% Total HP, and convert 30% of the consumed HP into Shield/Armor capacity, lasting for 5s (up to 500 for each Power Gem)",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9339,
+      "rowIndex": 9340,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1020",
       "en": "Goods from Talisman Peddlers can be refreshed once",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9340,
+      "rowIndex": 9341,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1021",
       "en": "Spiritual Blessing [Power Hunter] unlocked, [Galaxy Talisman][Arc Talisman][Meteor Talisman] unlocked, initial [Condition] and [Power Gem] increased",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9341,
+      "rowIndex": 9342,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1022",
       "en": "Talisman Peddlers will sell more types of [Power Gem], all Talisman Merchants sell [Universal Talisman Pack]",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9342,
+      "rowIndex": 9343,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1024",
       "en": "[Rattler Talisman][Vitality Talisman] unlocked, Talisman Peddlers will additionally sell 1 random Talisman and 2 random Power Gems",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9343,
+      "rowIndex": 9344,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1025",
       "en": "Unlock [Resonance Talisman] [Assemble Talisman], Talisman Peddlers will sell more types of Power Gem, enable the [Talisman Carry-in] function",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9344,
+      "rowIndex": 9345,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1026",
       "en": "+1 Refresh count for Talisman Peddlers' goods",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9345,
+      "rowIndex": 9346,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1027",
       "en": "[Eternal Talisman][Notch Talisman][Dragon Oiam Talisman] unlocked, initial [Condition], [Power Gem] increased",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9346,
+      "rowIndex": 9347,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2007_2",
       "en": "Resume 2 Secondary skill use",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9347,
+      "rowIndex": 9348,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2032_3",
       "en": "Gain 1 Power Boost stack. Each stack will increase the Final DMG from Talisman or Power Gem by 40%, lasting for 5s (up to 5 stacks for each Power Gem)",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9349,
+      "rowIndex": 9350,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1023",
       "en": "Spiritual Blessing [Extra Slot][Gems Collector] unlocked",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9352,
+      "rowIndex": 9353,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1009_2",
       "en": "Gain or lose 30 Copper",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9353,
+      "rowIndex": 9354,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1010_2",
       "en": "Consume 100% ammo of your current weapon's magazine",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9354,
+      "rowIndex": 9355,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1011_2",
       "en": "Participate in defeating marked targets",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9355,
+      "rowIndex": 9356,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1012_2",
       "en": "Reload once",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9356,
+      "rowIndex": 9357,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1017_3",
       "en": "Automatically triggered for every 1 second",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9357,
+      "rowIndex": 9358,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1020_2",
       "en": "Charge weapon or hero skills",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9358,
+      "rowIndex": 9359,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_1021_2",
       "en": "Automatically triggered for every 4/3/2 seconds (Based on Talisman Quality)",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9359,
+      "rowIndex": 9360,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2003_3",
       "en": "Weapon DMG will have a 100% chance to trigger Critical, lasting for 3s",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9360,
+      "rowIndex": 9361,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2012_2",
       "en": "Your next damage dealt will cost 0.5% of the current Copper and increase the DMG by (60 + cost Copper)% (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9361,
+      "rowIndex": 9362,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2017_2",
       "en": "Your next hit will deal additional DMG, equaling your current weapon's DMG (up to 5 stacks for each Power Gem)",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9362,
+      "rowIndex": 9363,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2018_3",
       "en": "Resume 60% weapon skill resources",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9363,
+      "rowIndex": 9364,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2026_3",
       "en": "Your next hit will consume 20% stored DMG of the Talisman. and deal True DMG equaling to your consumed DMG (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9364,
+      "rowIndex": 9365,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2028_2",
       "en": "Enter Shadowfade state",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9365,
+      "rowIndex": 9366,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2029_2",
       "en": "You will shoot all ammo in the Special Magazine in your next shot",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9366,
+      "rowIndex": 9367,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2033_3",
       "en": "Release a Thunder, imprison and deal (3200+1200*Ascension Level) Lightning DMG to enemies, and increase their DMG taken by 30%, lasting for 1.5 s",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9367,
+      "rowIndex": 9368,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2035_2",
       "en": "Consume ammo in the magazine, until 1 ammo remains. +10 % Final DMG of next shot for each ammo consumed (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9368,
+      "rowIndex": 9369,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2038_2",
       "en": "Secondary skills cost 0 uses, lasting for 1.5s",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9369,
+      "rowIndex": 9370,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2039_3",
       "en": "Your next 3 secondary skills will increase the AoE size or the number of affected targets by 50% (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9370,
+      "rowIndex": 9371,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2041_3",
       "en": "+0.5x Weapon's Crit multiplier, lasting for 5s",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9371,
+      "rowIndex": 9372,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2047_3",
       "en": "Copy the effect of the Power Gem to the right.",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9372,
+      "rowIndex": 9373,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2048_3",
       "en": "+80% Final DMG when attacking enemies within 8 meters, lasting for 4s (the effect will not be stacked if the same Power Gem is repeatedly triggered)",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9373,
+      "rowIndex": 9374,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2109_3",
       "en": "Copy the effect of the Power Gem to the right. Additionally triggered once when this Power Gem is triggered",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9374,
+      "rowIndex": 9375,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2115_2",
       "en": "+100% Elemental Effect Chance, lasting for 3s (unstackable)",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9375,
+      "rowIndex": 9376,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2118_3",
       "en": "Convert your non-attribute DMG of Primary and Secondary skills to Fire DMG type, and +25% counter effect of Fire DMG, lasting for 5s (unstackable)",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9376,
+      "rowIndex": 9377,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2119_3",
       "en": "Convert your non-attribute DMG of Primary and Secondary skills to Lightning DMG type, and +25% counter effect of Lightning DMG, lasting for 5s (unstackable)",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9377,
+      "rowIndex": 9378,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2120_3",
       "en": "Convert your non-attribute DMG of Primary and Secondary skills to Corrosive DMG type, and +25% counter effect of Corrosive DMG, lasting for 5s (unstackable)",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9382,
+      "rowIndex": 9383,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1002|seasontask_desc_4006_1002|seasontask_desc_4007_1002|seasontask_desc_4008_1002|seasontask_desc_4009_1002",
       "en": "Destroy 30 objects in total",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9383,
+      "rowIndex": 9384,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1003",
       "en": "Triggered Fusion Effects 30 times",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9384,
+      "rowIndex": 9385,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1006",
       "en": "Hit enemy's weak point 150 times",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9385,
+      "rowIndex": 9386,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1007",
       "en": "Break enemy's 200,000 Shield/Armor points",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9386,
+      "rowIndex": 9387,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1008",
       "en": "In one game, trigger traps and deal damage to enemies 10 times",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9387,
+      "rowIndex": 9388,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1009|seasontask_desc_4006_1009",
       "en": "Spent 1000 Soul Essence",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9388,
+      "rowIndex": 9389,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1010|seasontask_desc_4006_1010|seasontask_desc_4007_1010|seasontask_desc_4008_1010|seasontask_desc_4009_1010",
       "en": "Obtain 2 Level 3 Ascensions in a single run",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9389,
+      "rowIndex": 9390,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1011",
       "en": "Trigger Power Gems 1,000 times",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9390,
+      "rowIndex": 9391,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1012",
       "en": "In one game, defeat 2 Bosses with 1 Power Gem only",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9391,
+      "rowIndex": 9392,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1013",
       "en": "Defeat 5 elites in the Vault",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9392,
+      "rowIndex": 9393,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1015",
       "en": "In one game, achieve a 300% Movement Speed bonus",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9393,
+      "rowIndex": 9394,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1016",
       "en": "Dash 1,000 times",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9394,
+      "rowIndex": 9395,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1017",
       "en": "Hit 10 enemies with the secondary skill simultaneously",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9395,
+      "rowIndex": 9396,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1018",
       "en": "Spent 1000000 copper",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9396,
+      "rowIndex": 9397,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1019|seasontask_desc_4006_1024",
       "en": "In one game, carry 2 seasonal exclusive spiritual blessings",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9397,
+      "rowIndex": 9398,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1020",
       "en": "Trigger conditions 1,000 times while the Talisman cooldown",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9398,
+      "rowIndex": 9399,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1021",
       "en": "In one game, deal Weapon explosion DMG to at least 5 enemies simultaneously 10 times",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9399,
+      "rowIndex": 9400,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1022",
       "en": "Enhanced weapons 80 times",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9400,
+      "rowIndex": 9401,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1023",
       "en": "Consume 100,000 normal ammo",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9401,
+      "rowIndex": 9402,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1024",
       "en": "In one game, buy out the Talisman Peddlers' stock 2 times",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9402,
+      "rowIndex": 9403,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1025",
       "en": "Use secondary skills 1000 times",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9403,
+      "rowIndex": 9404,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1026",
       "en": "Purchase 50 Talismans",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9404,
+      "rowIndex": 9405,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1027",
       "en": "Recycle 50 weapons with Gemini Inscriptions",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9405,
+      "rowIndex": 9406,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1028",
       "en": "Hold at least 50,000 Copper",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9406,
+      "rowIndex": 9407,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1029",
       "en": "Trigger Talisman conditions within 5 meters of enemies 1,000 times",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9407,
+      "rowIndex": 9408,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1030",
       "en": "Collect every Talisman in total",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9408,
+      "rowIndex": 9409,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1031",
       "en": "In one game, reforge your weapons at the Craftsman 10 times",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9409,
+      "rowIndex": 9410,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1033",
       "en": "Upgrade all Talismans to the Legendary quality in total",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9410,
+      "rowIndex": 9411,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1034",
       "en": "Slide 300 meters while using ziplines",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9411,
+      "rowIndex": 9412,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1035",
       "en": "In one game, hold at least 4 Legendary Power Gems in your backpack",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9412,
+      "rowIndex": 9413,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1036",
       "en": "Recycle Power Gems 100 times",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9413,
+      "rowIndex": 9414,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1037",
       "en": "Defeat 2,000 enemies by using Talisman or Power Gem",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9414,
+      "rowIndex": 9415,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1038",
       "en": "Complete the hidden challenge events in the Vaults 7 times",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9415,
+      "rowIndex": 9416,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1039",
       "en": "In one game, fulfill your Talisman with Legendary Power Gems",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9416,
+      "rowIndex": 9417,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1040|seasontask_desc_4006_1040|seasontask_desc_4007_1040|seasontask_desc_4008_1040|seasontask_desc_4009_1040",
       "en": "Play 1 run of a previous Season Gameplay",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9417,
+      "rowIndex": 9418,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1041",
       "en": "Deal 10,000,000 DMG in the air",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9418,
+      "rowIndex": 9419,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1042",
       "en": "Deal 100,000,000 DMG by using Power Gems",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9419,
+      "rowIndex": 9420,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1043",
       "en": "In one game, have at least 5 Enhanced Occult Scrolls in your backpack",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9420,
+      "rowIndex": 9421,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1044",
       "en": "Purchase 100 Occult Scrolls",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9421,
+      "rowIndex": 9422,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1045",
       "en": "Trigger Legendary Power Gem 5,000 times",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9422,
+      "rowIndex": 9423,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1046",
       "en": "Deal 100,000,000 DMG by using weapon skills",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9423,
+      "rowIndex": 9424,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1047",
       "en": "Deal 2,000 enemies within 10 meters under the Reincarnation difficulties",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9424,
+      "rowIndex": 9425,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1048",
       "en": "In one game, achieve 1,000 Total HP",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9425,
+      "rowIndex": 9426,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1049",
       "en": "Defeat Boss without Shield or Armor 10 times",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9426,
+      "rowIndex": 9427,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4005_1050",
       "en": "Increase Ascension Level 15 times, but not by picking Golden Goblet",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9427,
+      "rowIndex": 9428,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2024_2",
       "en": "Consume 2 secondary skill uses, and cast them to random enemies in front",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9428,
+      "rowIndex": 9429,
       "section": "NormalText",
       "rawKey": "s5cardpack_name_1999",
       "en": "General Talisman Pack",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9429,
+      "rowIndex": 9430,
       "section": "NormalText",
       "rawKey": "s5cardpack_desc_1999_1|s5cardpack_desc_1999_2|s5cardpack_desc_1999_3",
       "en": "Select any Talisman",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9433,
+      "rowIndex": 9434,
       "section": "NormalText",
       "rawKey": "wandcomp_name_2121",
       "en": "Forbidden Power",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9434,
+      "rowIndex": 9435,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2121_2",
       "en": "Lock the current slot and all slots to the right. Each locked slot will reduce Talisman's CD by 0.4s (cannot be Copied)",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9435,
+      "rowIndex": 9436,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2122_2",
       "en": "No CDs on Dash, lasting for 1s",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9439,
+      "rowIndex": 9440,
       "section": "NormalText",
       "rawKey": "wandcomp_desc_2036_3",
       "en": "+20% RoF, lasting for 3s",

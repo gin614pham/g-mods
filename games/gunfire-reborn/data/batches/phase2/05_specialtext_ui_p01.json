@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 13851,
+      "rowIndex": 13853,
       "section": "SpecialText",
       "rawKey": "specialtext_0",
       "en": "Player level required",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13852,
+      "rowIndex": 13854,
       "section": "SpecialText",
       "rawKey": "specialtext_1",
       "en": "Unlock and Level Up your Hero to make it stronger!",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13853,
+      "rowIndex": 13855,
       "section": "SpecialText",
       "rawKey": "specialtext_2",
       "en": "Insufficient Gold",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13854,
+      "rowIndex": 13856,
       "section": "SpecialText",
       "rawKey": "specialtext_3",
       "en": "Kills:",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13855,
+      "rowIndex": 13857,
       "section": "SpecialText",
       "rawKey": "specialtext_4",
       "en": "Usage Rate:",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13856,
+      "rowIndex": 13858,
       "section": "SpecialText",
       "rawKey": "specialtext_5",
       "en": "Hit Rate:",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13857,
+      "rowIndex": 13859,
       "section": "SpecialText",
       "rawKey": "specialtext_6",
       "en": "Weak Spot Hit Rate:",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13858,
+      "rowIndex": 13860,
       "section": "SpecialText",
       "rawKey": "specialtext_7",
       "en": "Enter New Name",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13859,
+      "rowIndex": 13861,
       "section": "SpecialText",
       "rawKey": "specialtext_8",
       "en": "In-game",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13860,
+      "rowIndex": 13862,
       "section": "SpecialText",
       "rawKey": "specialtext_9",
       "en": "Online",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13861,
+      "rowIndex": 13863,
       "section": "SpecialText",
       "rawKey": "specialtext_10",
       "en": "Me",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13862,
+      "rowIndex": 13864,
       "section": "SpecialText",
       "rawKey": "specialtext_11",
       "en": "Friends",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13863,
+      "rowIndex": 13865,
       "section": "SpecialText",
       "rawKey": "specialtext_12",
       "en": "My ID",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13864,
+      "rowIndex": 13866,
       "section": "SpecialText",
       "rawKey": "specialtext_13",
       "en": "Enter an ID or Name...",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13865,
+      "rowIndex": 13867,
       "section": "SpecialText",
       "rawKey": "specialtext_14",
       "en": "Search",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13866,
+      "rowIndex": 13868,
       "section": "SpecialText",
       "rawKey": "specialtext_15",
       "en": "Delete friends",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13867,
+      "rowIndex": 13869,
       "section": "SpecialText",
       "rawKey": "specialtext_16",
       "en": "All",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13868,
+      "rowIndex": 13870,
       "section": "SpecialText",
       "rawKey": "specialtext_17",
       "en": "Hero",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13869,
+      "rowIndex": 13871,
       "section": "SpecialText",
       "rawKey": "specialtext_18",
       "en": "Occult Scroll",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13870,
+      "rowIndex": 13872,
       "section": "SpecialText",
       "rawKey": "specialtext_19",
       "en": "View Activated",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13871,
+      "rowIndex": 13873,
       "section": "SpecialText",
       "rawKey": "specialtext_20",
       "en": "Weapon",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13872,
+      "rowIndex": 13874,
       "section": "SpecialText",
       "rawKey": "specialtext_21",
       "en": "Activation Cost:",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13873,
+      "rowIndex": 13875,
       "section": "SpecialText",
       "rawKey": "specialtext_22",
       "en": "Activate",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13874,
+      "rowIndex": 13876,
       "section": "SpecialText",
       "rawKey": "specialtext_23",
       "en": "Level Up Rewards",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13875,
+      "rowIndex": 13877,
       "section": "SpecialText",
       "rawKey": "specialtext_24",
       "en": "Click on empty space to return",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13876,
+      "rowIndex": 13878,
       "section": "SpecialText",
       "rawKey": "specialtext_25",
       "en": "Reconnecting. Please hold on...",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13877,
+      "rowIndex": 13879,
       "section": "SpecialText",
       "rawKey": "specialtext_26",
       "en": "You have logged into another device.",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13878,
+      "rowIndex": 13880,
       "section": "SpecialText",
       "rawKey": "specialtext_27",
       "en": "Yes",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13879,
+      "rowIndex": 13881,
       "section": "SpecialText",
       "rawKey": "specialtext_28",
       "en": "Small caliber ammo. Able to carry a large amount, but it deals low damage.",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13880,
+      "rowIndex": 13882,
       "section": "SpecialText",
       "rawKey": "specialtext_29",
       "en": "Normal Ammo",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13881,
+      "rowIndex": 13883,
       "section": "SpecialText",
       "rawKey": "specialtext_30",
       "en": "Average caliber ammo. Able to carry a moderate amount, and it deals average damage.",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13882,
+      "rowIndex": 13884,
       "section": "SpecialText",
       "rawKey": "specialtext_31",
       "en": "Large Ammo",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13883,
+      "rowIndex": 13885,
       "section": "SpecialText",
       "rawKey": "specialtext_32",
       "en": "Special Ammo",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13884,
+      "rowIndex": 13886,
       "section": "SpecialText",
       "rawKey": "specialtext_33",
       "en": "Large caliber ammo. Able to carry a small amount, but it deals high damage.",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13885,
+      "rowIndex": 13887,
       "section": "SpecialText",
       "rawKey": "specialtext_34",
       "en": "Golden Goblet",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13886,
+      "rowIndex": 13888,
       "section": "SpecialText",
       "rawKey": "specialtext_35",
       "en": "A goblet overflowing with mysterious energy. Pick up to enhance power.",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13887,
+      "rowIndex": 13889,
       "section": "SpecialText",
       "rawKey": "specialtext_36",
       "en": "Obtain:",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13888,
+      "rowIndex": 13890,
       "section": "SpecialText",
       "rawKey": "specialtext_37",
       "en": "Ascensions",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13889,
+      "rowIndex": 13891,
       "section": "SpecialText",
       "rawKey": "specialtext_38",
       "en": "Owned Occult Scroll",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13890,
+      "rowIndex": 13892,
       "section": "SpecialText",
       "rawKey": "specialtext_39",
       "en": "Teammate Stats",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13891,
+      "rowIndex": 13893,
       "section": "SpecialText",
       "rawKey": "specialtext_40",
       "en": "ID",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13892,
+      "rowIndex": 13894,
       "section": "SpecialText",
       "rawKey": "specialtext_41",
       "en": "Copy",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13893,
+      "rowIndex": 13895,
       "section": "SpecialText",
       "rawKey": "specialtext_42",
       "en": "Overall Play Stats",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13894,
+      "rowIndex": 13896,
       "section": "SpecialText",
       "rawKey": "specialtext_43",
       "en": "Total Plays",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13895,
+      "rowIndex": 13897,
       "section": "SpecialText",
       "rawKey": "specialtext_44",
       "en": "Total Game Played",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13896,
+      "rowIndex": 13898,
       "section": "SpecialText",
       "rawKey": "specialtext_45",
       "en": "Stage Clearance Stats",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13897,
+      "rowIndex": 13899,
       "section": "SpecialText",
       "rawKey": "specialtext_46",
       "en": "Total Stage Clearances",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13898,
+      "rowIndex": 13900,
       "section": "SpecialText",
       "rawKey": "specialtext_47",
       "en": "Shortest Clearance Time",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13899,
+      "rowIndex": 13901,
       "section": "SpecialText",
       "rawKey": "specialtext_48",
       "en": "Avg. Clearance Time",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13900,
+      "rowIndex": 13902,
       "section": "SpecialText",
       "rawKey": "specialtext_49",
       "en": "Avg. Gold Obtained",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13901,
+      "rowIndex": 13903,
       "section": "SpecialText",
       "rawKey": "specialtext_50",
       "en": "Avg. DMG Dealt",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13902,
+      "rowIndex": 13904,
       "section": "SpecialText",
       "rawKey": "specialtext_51",
       "en": "Avg. Monsters Killed",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13903,
+      "rowIndex": 13905,
       "section": "SpecialText",
       "rawKey": "specialtext_52",
       "en": "DMG Dealt Stats",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13904,
+      "rowIndex": 13906,
       "section": "SpecialText",
       "rawKey": "specialtext_53",
       "en": "Hightest DMG Dealt",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13905,
+      "rowIndex": 13907,
       "section": "SpecialText",
       "rawKey": "specialtext_54",
       "en": "Challenge Log",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13906,
+      "rowIndex": 13908,
       "section": "SpecialText",
       "rawKey": "specialtext_55",
       "en": "No matches recorded",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13907,
+      "rowIndex": 13909,
       "section": "SpecialText",
       "rawKey": "specialtext_56",
       "en": "Overview",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13908,
+      "rowIndex": 13910,
       "section": "SpecialText",
       "rawKey": "specialtext_57",
       "en": "Total Challenges",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13909,
+      "rowIndex": 13911,
       "section": "SpecialText",
       "rawKey": "specialtext_58",
       "en": "Overall Stats",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13910,
+      "rowIndex": 13912,
       "section": "SpecialText",
       "rawKey": "specialtext_59",
       "en": "You have a Team Invite",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13911,
+      "rowIndex": 13913,
       "section": "SpecialText",
       "rawKey": "specialtext_60",
       "en": "You have a Friend Request",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13912,
+      "rowIndex": 13914,
       "section": "SpecialText",
       "rawKey": "specialtext_61",
       "en": "Accept",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13913,
+      "rowIndex": 13915,
       "section": "SpecialText",
       "rawKey": "specialtext_62",
       "en": "Reject",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13914,
+      "rowIndex": 13916,
       "section": "SpecialText",
       "rawKey": "specialtext_63",
       "en": "Invitation Expired",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13915,
+      "rowIndex": 13917,
       "section": "SpecialText",
       "rawKey": "specialtext_64",
       "en": "Allow Teammates to Invite",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13916,
+      "rowIndex": 13918,
       "section": "SpecialText",
       "rawKey": "specialtext_65",
       "en": "Level:",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13917,
+      "rowIndex": 13919,
       "section": "SpecialText",
       "rawKey": "specialtext_66",
       "en": "Invite",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13918,
+      "rowIndex": 13920,
       "section": "SpecialText",
       "rawKey": "specialtext_67",
       "en": "Add Friend",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13919,
+      "rowIndex": 13921,
       "section": "SpecialText",
       "rawKey": "specialtext_68",
       "en": "Cancel",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13920,
+      "rowIndex": 13922,
       "section": "SpecialText",
       "rawKey": "specialtext_69",
       "en": "Appoint Captain",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13921,
+      "rowIndex": 13923,
       "section": "SpecialText",
       "rawKey": "specialtext_70",
       "en": "Kick Out",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13922,
+      "rowIndex": 13924,
       "section": "SpecialText",
       "rawKey": "specialtext_71",
       "en": "Restore to default",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13923,
+      "rowIndex": 13925,
       "section": "SpecialText",
       "rawKey": "specialtext_72",
       "en": "Apply",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13924,
+      "rowIndex": 13926,
       "section": "SpecialText",
       "rawKey": "specialtext_73",
       "en": "Account Settings",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13925,
+      "rowIndex": 13927,
       "section": "SpecialText",
       "rawKey": "specialtext_74",
       "en": "Enter Text",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13926,
+      "rowIndex": 13928,
       "section": "SpecialText",
       "rawKey": "specialtext_75",
       "en": "Press Enter to open Chat.",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13927,
+      "rowIndex": 13929,
       "section": "SpecialText",
       "rawKey": "specialtext_76",
       "en": "Full",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13928,
+      "rowIndex": 13930,
       "section": "SpecialText",
       "rawKey": "specialtext_77",
       "en": "Reload Ammo",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13929,
+      "rowIndex": 13931,
       "section": "SpecialText",
       "rawKey": "specialtext_78",
       "en": "Open Store",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13930,
+      "rowIndex": 13932,
       "section": "SpecialText",
       "rawKey": "specialtext_79",
       "en": "Reload",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13931,
+      "rowIndex": 13933,
       "section": "SpecialText",
       "rawKey": "specialtext_80",
       "en": "Offline",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13932,
+      "rowIndex": 13934,
       "section": "SpecialText",
       "rawKey": "specialtext_81",
       "en": "Sniper Rifle",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13933,
+      "rowIndex": 13935,
       "section": "SpecialText",
       "rawKey": "specialtext_82",
       "en": "Switch",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13934,
+      "rowIndex": 13936,
       "section": "SpecialText",
       "rawKey": "specialtext_83",
       "en": "Rescued by Teammate in  6 seconds...",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13935,
+      "rowIndex": 13937,
       "section": "SpecialText",
       "rawKey": "specialtext_84",
       "en": "Use Soul Essence to revive?",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13936,
+      "rowIndex": 13938,
       "section": "SpecialText",
       "rawKey": "specialtext_85",
       "en": "You have been knocked down. Awaiting rescue…",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13937,
+      "rowIndex": 13939,
       "section": "SpecialText",
       "rawKey": "specialtext_86",
       "en": "Revival",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13938,
+      "rowIndex": 13940,
       "section": "SpecialText",
       "rawKey": "specialtext_87",
       "en": "Give Up",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13939,
+      "rowIndex": 13941,
       "section": "SpecialText",
       "rawKey": "specialtext_88",
       "en": "Knocked down",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13940,
+      "rowIndex": 13942,
       "section": "SpecialText",
       "rawKey": "specialtext_89",
       "en": "Base DMG",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13941,
+      "rowIndex": 13943,
       "section": "SpecialText",
       "rawKey": "specialtext_90",
       "en": "CritX",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13942,
+      "rowIndex": 13944,
       "section": "SpecialText",
       "rawKey": "specialtext_91",
       "en": "Rounds/100s",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13943,
+      "rowIndex": 13945,
       "section": "SpecialText",
       "rawKey": "specialtext_92",
       "en": "Elemental Effect Chance",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13944,
+      "rowIndex": 13946,
       "section": "SpecialText",
       "rawKey": "specialtext_93",
       "en": "Magazine",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13945,
+      "rowIndex": 13947,
       "section": "SpecialText",
       "rawKey": "specialtext_94",
       "en": "Add a random Inscription",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13946,
+      "rowIndex": 13948,
       "section": "SpecialText",
       "rawKey": "specialtext_95",
       "en": "Reforge all Inscriptions",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13947,
+      "rowIndex": 13949,
       "section": "SpecialText",
       "rawKey": "specialtext_96",
       "en": "Gold",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13948,
+      "rowIndex": 13950,
       "section": "SpecialText",
       "rawKey": "specialtext_97",
       "en": "Mystic Gold can be exchanged with Merchants for mystical items, but it cannot be brought out.",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13949,
+      "rowIndex": 13951,
       "section": "SpecialText",
       "rawKey": "specialtext_98",
       "en": "Mystic Store",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13950,
+      "rowIndex": 13952,
       "section": "SpecialText",
       "rawKey": "specialtext_99",
       "en": "Right-click to purchase items",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13951,
+      "rowIndex": 13953,
       "section": "SpecialText",
       "rawKey": "specialtext_100",
       "en": "Refresh",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13952,
+      "rowIndex": 13954,
       "section": "SpecialText",
       "rawKey": "specialtext_101",
       "en": "My",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13953,
+      "rowIndex": 13955,
       "section": "SpecialText",
       "rawKey": "specialtext_102",
       "en": "Cost",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13954,
+      "rowIndex": 13956,
       "section": "SpecialText",
       "rawKey": "specialtext_103",
       "en": "Purchase",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13955,
+      "rowIndex": 13957,
       "section": "SpecialText",
       "rawKey": "specialtext_104",
       "en": "Choose an Ascension",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13956,
+      "rowIndex": 13958,
       "section": "SpecialText",
       "rawKey": "specialtext_105",
       "en": "Press Tab to check Ascension",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13957,
+      "rowIndex": 13959,
       "section": "SpecialText",
       "rawKey": "specialtext_106",
       "en": "Available scroll upgrades:",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13958,
+      "rowIndex": 13960,
       "section": "SpecialText",
       "rawKey": "specialtext_107",
       "en": "Challenge higher level to receive better rewards",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13959,
+      "rowIndex": 13961,
       "section": "SpecialText",
       "rawKey": "specialtext_108",
       "en": "Time",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13960,
+      "rowIndex": 13962,
       "section": "SpecialText",
       "rawKey": "specialtext_109",
       "en": "Defeat Enemies",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13961,
+      "rowIndex": 13963,
       "section": "SpecialText",
       "rawKey": "specialtext_110",
       "en": "Total Damage",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13962,
+      "rowIndex": 13964,
       "section": "SpecialText",
       "rawKey": "specialtext_111",
       "en": "Remaining Coins",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13963,
+      "rowIndex": 13965,
       "section": "SpecialText",
       "rawKey": "specialtext_112",
       "en": "Challenge Again",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13964,
+      "rowIndex": 13966,
       "section": "SpecialText",
       "rawKey": "specialtext_113",
       "en": "Continue",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13965,
+      "rowIndex": 13967,
       "section": "SpecialText",
       "rawKey": "specialtext_114",
       "en": "PEDDLER",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13966,
+      "rowIndex": 13968,
       "section": "SpecialText",
       "rawKey": "specialtext_115",
       "en": "CRAFTSMAN",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13967,
+      "rowIndex": 13969,
       "section": "SpecialText",
       "rawKey": "specialtext_116",
       "en": "Mysterious Person",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13968,
+      "rowIndex": 13970,
       "section": "SpecialText",
       "rawKey": "specialtext_117",
       "en": "Rest",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13969,
+      "rowIndex": 13971,
       "section": "SpecialText",
       "rawKey": "specialtext_118",
       "en": "Ao Bai",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13970,
+      "rowIndex": 13972,
       "section": "SpecialText",
       "rawKey": "specialtext_119",
       "en": "None",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13971,
+      "rowIndex": 13973,
       "section": "SpecialText",
       "rawKey": "specialtext_120",
       "en": "All Weapons",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13972,
+      "rowIndex": 13974,
       "section": "SpecialText",
       "rawKey": "specialtext_121",
       "en": "Sniper",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13973,
+      "rowIndex": 13975,
       "section": "SpecialText",
       "rawKey": "specialtext_122",
       "en": "Shotgun",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13974,
+      "rowIndex": 13976,
       "section": "SpecialText",
       "rawKey": "specialtext_123",
       "en": "Rifle",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13975,
+      "rowIndex": 13977,
       "section": "SpecialText",
       "rawKey": "specialtext_124",
       "en": "Submachine gun",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13976,
+      "rowIndex": 13978,
       "section": "SpecialText",
       "rawKey": "specialtext_125",
       "en": "Pistol",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13977,
+      "rowIndex": 13979,
       "section": "SpecialText",
       "rawKey": "specialtext_126",
       "en": "Launcher",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13978,
+      "rowIndex": 13980,
       "section": "SpecialText",
       "rawKey": "specialtext_127",
       "en": "Injector",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13979,
+      "rowIndex": 13981,
       "section": "SpecialText",
       "rawKey": "specialtext_128",
       "en": "Unlocked",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13980,
+      "rowIndex": 13982,
       "section": "SpecialText",
       "rawKey": "specialtext_129",
       "en": "Create Save Data",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13981,
+      "rowIndex": 13983,
       "section": "SpecialText",
       "rawKey": "specialtext_130",
       "en": "SAVE DATA",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13982,
+      "rowIndex": 13984,
       "section": "SpecialText",
       "rawKey": "specialtext_131",
       "en": "Game Settings",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13983,
+      "rowIndex": 13985,
       "section": "SpecialText",
       "rawKey": "specialtext_132",
       "en": "Mouse/Keyboard",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13984,
+      "rowIndex": 13986,
       "section": "SpecialText",
       "rawKey": "specialtext_133",
       "en": "Video",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13985,
+      "rowIndex": 13987,
       "section": "SpecialText",
       "rawKey": "specialtext_134",
       "en": "Audio",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13986,
+      "rowIndex": 13988,
       "section": "SpecialText",
       "rawKey": "specialtext_135",
       "en": "On",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13987,
+      "rowIndex": 13989,
       "section": "SpecialText",
       "rawKey": "specialtext_136",
       "en": "Off",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13988,
+      "rowIndex": 13990,
       "section": "SpecialText",
       "rawKey": "specialtext_137",
       "en": "Toggle",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13989,
+      "rowIndex": 13991,
       "section": "SpecialText",
       "rawKey": "specialtext_138",
       "en": "Hold",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13990,
+      "rowIndex": 13992,
       "section": "SpecialText",
       "rawKey": "specialtext_139",
       "en": "Normal",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13991,
+      "rowIndex": 13993,
       "section": "SpecialText",
       "rawKey": "specialtext_140",
       "en": "Elite",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13992,
+      "rowIndex": 13994,
       "section": "SpecialText",
       "rawKey": "specialtext_141",
       "en": "Boss",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13993,
+      "rowIndex": 13995,
       "section": "SpecialText",
       "rawKey": "specialtext_142",
       "en": "Monster",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13994,
+      "rowIndex": 13996,
       "section": "SpecialText",
       "rawKey": "specialtext_143",
       "en": "Found",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13995,
+      "rowIndex": 13997,
       "section": "SpecialText",
       "rawKey": "specialtext_144",
       "en": "Rare",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13996,
+      "rowIndex": 13998,
       "section": "SpecialText",
       "rawKey": "specialtext_145",
       "en": "Legendary",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13997,
+      "rowIndex": 13999,
       "section": "SpecialText",
       "rawKey": "specialtext_146",
       "en": "Cursed",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13998,
+      "rowIndex": 14000,
       "section": "SpecialText",
       "rawKey": "specialtext_147",
       "en": "Solo Stats",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13999,
+      "rowIndex": 14001,
       "section": "SpecialText",
       "rawKey": "specialtext_148",
       "en": "Team Stats",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14000,
+      "rowIndex": 14002,
       "section": "SpecialText",
       "rawKey": "specialtext_149",
       "en": "All Heroes",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14001,
+      "rowIndex": 14003,
       "section": "SpecialText",
       "rawKey": "specialtext_150",
       "en": "Refine",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14002,
+      "rowIndex": 14004,
       "section": "SpecialText",
       "rawKey": "specialtext_151",
       "en": "Talent Level",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14003,
+      "rowIndex": 14005,
       "section": "SpecialText",
       "rawKey": "specialtext_152",
       "en": "Hero Skills",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14004,
+      "rowIndex": 14006,
       "section": "SpecialText",
       "rawKey": "specialtext_153",
       "en": "Lv.",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14005,
+      "rowIndex": 14007,
       "section": "SpecialText",
       "rawKey": "specialtext_154",
       "en": "Connecting",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14006,
+      "rowIndex": 14008,
       "section": "SpecialText",
       "rawKey": "specialtext_155",
       "en": "Ready",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14007,
+      "rowIndex": 14009,
       "section": "SpecialText",
       "rawKey": "specialtext_156",
       "en": "Cancel Preparation",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14008,
+      "rowIndex": 14010,
       "section": "SpecialText",
       "rawKey": "specialtext_157",
       "en": "Continue Game",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14009,
+      "rowIndex": 14011,
       "section": "SpecialText",
       "rawKey": "specialtext_158",
       "en": "Settings",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14010,
+      "rowIndex": 14012,
       "section": "SpecialText",
       "rawKey": "specialtext_159",
       "en": "Feedback",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14011,
+      "rowIndex": 14013,
       "section": "SpecialText",
       "rawKey": "specialtext_160",
       "en": "Quit",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14012,
+      "rowIndex": 14014,
       "section": "SpecialText",
       "rawKey": "specialtext_161",
       "en": "Report Issue",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14013,
+      "rowIndex": 14015,
       "section": "SpecialText",
       "rawKey": "specialtext_162",
       "en": "Type of Issues",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14014,
+      "rowIndex": 14016,
       "section": "SpecialText",
       "rawKey": "specialtext_163",
       "en": "Issue Description",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14015,
+      "rowIndex": 14017,
       "section": "SpecialText",
       "rawKey": "specialtext_164",
       "en": "Please kindly describe the issue you have encountered.",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14016,
+      "rowIndex": 14018,
       "section": "SpecialText",
       "rawKey": "specialtext_165",
       "en": "Submit",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14017,
+      "rowIndex": 14019,
       "section": "SpecialText",
       "rawKey": "specialtext_166",
       "en": "Hotkey",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14018,
+      "rowIndex": 14020,
       "section": "SpecialText",
       "rawKey": "specialtext_167",
       "en": "Login",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14019,
+      "rowIndex": 14021,
       "section": "SpecialText",
       "rawKey": "specialtext_168",
       "en": "Exit Game",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14020,
+      "rowIndex": 14022,
       "section": "SpecialText",
       "rawKey": "specialtext_169",
       "en": "Paused",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14021,
+      "rowIndex": 14023,
       "section": "SpecialText",
       "rawKey": "specialtext_170",
       "en": "Saving...",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14022,
+      "rowIndex": 14024,
       "section": "SpecialText",
       "rawKey": "specialtext_171",
       "en": "Talent",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14023,
+      "rowIndex": 14025,
       "section": "SpecialText",
       "rawKey": "specialtext_172",
       "en": "Level Up",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14024,
+      "rowIndex": 14026,
       "section": "SpecialText",
       "rawKey": "specialtext_173",
       "en": "When the animation appears, the game is being saved, so please do not exit the game.",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14025,
+      "rowIndex": 14027,
       "section": "SpecialText",
       "rawKey": "specialtext_174",
       "en": "Matchmaking",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14026,
+      "rowIndex": 14028,
       "section": "SpecialText",
       "rawKey": "specialtext_175",
       "en": "Game Played:",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14027,
+      "rowIndex": 14029,
       "section": "SpecialText",
       "rawKey": "specialtext_176",
       "en": "Recent Play Time:",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14028,
+      "rowIndex": 14030,
       "section": "SpecialText",
       "rawKey": "specialtext_177",
       "en": "Last Played",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14029,
+      "rowIndex": 14031,
       "section": "SpecialText",
       "rawKey": "specialtext_178",
       "en": "My ID:",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14030,
+      "rowIndex": 14032,
       "section": "SpecialText",
       "rawKey": "specialtext_179",
       "en": "Ascension",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14031,
+      "rowIndex": 14033,
       "section": "SpecialText",
       "rawKey": "specialtext_180",
       "en": "Soul Essence",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14032,
+      "rowIndex": 14034,
       "section": "SpecialText",
       "rawKey": "specialtext_181",
       "en": "What is the mission this time?",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14033,
+      "rowIndex": 14035,
       "section": "SpecialText",
       "rawKey": "specialtext_182",
       "en": "It is said that demonic aura has appeared at the Longling Tomb in Dragon's Peak.",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14034,
+      "rowIndex": 14036,
       "section": "SpecialText",
       "rawKey": "specialtext_183",
       "en": "(The chaos is spreading uncontrollably...)",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14035,
+      "rowIndex": 14037,
       "section": "SpecialText",
       "rawKey": "specialtext_184",
       "en": "What?",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14036,
+      "rowIndex": 14038,
       "section": "SpecialText",
       "rawKey": "specialtext_185",
       "en": "It's nothing. If that's all, I'll leave.",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14037,
+      "rowIndex": 14039,
       "section": "SpecialText",
       "rawKey": "specialtext_186",
       "en": "Take this <color=yellow>Jade Pendant</color>. It should be useful for you.",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14038,
+      "rowIndex": 14040,
       "section": "SpecialText",
       "rawKey": "specialtext_187",
       "en": "Click here to set out and enter the battlefield.",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14039,
+      "rowIndex": 14041,
       "section": "SpecialText",
       "rawKey": "specialtext_188",
       "en": "Hahaha! It looks like we have a newcomer!",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14040,
+      "rowIndex": 14042,
       "section": "SpecialText",
       "rawKey": "specialtext_189",
       "en": "You can switch between Characters in the Hero tab.",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14041,
+      "rowIndex": 14043,
       "section": "SpecialText",
       "rawKey": "specialtext_190",
       "en": "Wake up!",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14042,
+      "rowIndex": 14044,
       "section": "SpecialText",
       "rawKey": "specialtext_191",
       "en": "What happened……",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14043,
+      "rowIndex": 14045,
       "section": "SpecialText",
       "rawKey": "specialtext_192",
       "en": "It's just the art of soul regeneration.",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14044,
+      "rowIndex": 14046,
       "section": "SpecialText",
       "rawKey": "specialtext_193",
       "en": "Refine Soul Essence you've earned to unlock more talents that will be kept forever in the current save data.",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14045,
+      "rowIndex": 14047,
       "section": "SpecialText",
       "rawKey": "specialtext_194",
       "en": "Unused Soul Essence cannot be brought back to the Inn. Please try your best to consume them before leaving.",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14046,
+      "rowIndex": 14048,
       "section": "SpecialText",
       "rawKey": "specialtext_195",
       "en": "(*Unlock the Dimension Pouch to make the Jade Pendant bring some of the Soul Essence back to the Inn*)",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14047,
+      "rowIndex": 14049,
       "section": "SpecialText",
       "rawKey": "specialtext_196",
       "en": "Since the source of demonic aura was found, the Yoruhime-Maru was eliminated, and the Coastal Rogue were chased away, you can finally take a break.",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14048,
+      "rowIndex": 14050,
       "section": "SpecialText",
       "rawKey": "specialtext_197",
       "en": "The human heart is an abyss that's filled with greed. Therefore, evil will always exist. Besides, I've always thought there was something strange about the Yoruhime-Maru.",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14049,
+      "rowIndex": 14051,
       "section": "SpecialText",
       "rawKey": "specialtext_198",
       "en": "Although there will always be someone who summons the demonic aura for personal gain, whenever demonic aura is mentioned, you overreact. Demonic aura have already been wiped out, so why are you still so paranoid?",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14050,
+      "rowIndex": 14052,
       "section": "SpecialText",
       "rawKey": "specialtext_199",
       "en": "Hmm……By the way, have you ever heard of the Invincible Army?",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14051,
+      "rowIndex": 14053,
       "section": "SpecialText",
       "rawKey": "specialtext_200",
       "en": "That's just a thousand-year-old legend.",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14052,
+      "rowIndex": 14054,
       "section": "SpecialText",
       "rawKey": "specialtext_201",
       "en": "What? Are you suspecting that this has something to do with the Invincible Army?",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14053,
+      "rowIndex": 14055,
       "section": "SpecialText",
       "rawKey": "specialtext_202",
       "en": "Even so, the Longling Tomb bears traces that it was searched, and the Yoruhime-Maru certainly has something to do with the escape to place overseas. Over the years, there's been suspicion that“he”brought thousands of people to Ryukyu.",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14054,
+      "rowIndex": 14056,
       "section": "SpecialText",
       "rawKey": "specialtext_203",
       "en": "Over the years, there's been suspicion that“he”brought thousands of people to Ryukyu.",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14055,
+      "rowIndex": 14057,
       "section": "SpecialText",
       "rawKey": "specialtext_204",
       "en": "There had been no word from the Spirit Realm for years, and even with the chaos happening all around, things remain silent. Besides the people of the Spirit Realm, there may be only one who has the power to summon demonic aura. Could it be?",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14056,
+      "rowIndex": 14058,
       "section": "SpecialText",
       "rawKey": "specialtext_205",
       "en": "It should be",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14057,
+      "rowIndex": 14059,
       "section": "SpecialText",
       "rawKey": "specialtext_206",
       "en": "Crown Prince",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14058,
+      "rowIndex": 14060,
       "section": "SpecialText",
       "rawKey": "specialtext_207",
       "en": "Uncle Bao",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14059,
+      "rowIndex": 14061,
       "section": "SpecialText",
       "rawKey": "specialtext_208",
       "en": "Hint",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14060,
+      "rowIndex": 14062,
       "section": "SpecialText",
       "rawKey": "specialtext_209",
       "en": "Foundry",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14061,
+      "rowIndex": 14063,
       "section": "SpecialText",
       "rawKey": "specialtext_210",
       "en": "Use",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14062,
+      "rowIndex": 14064,
       "section": "SpecialText",
       "rawKey": "specialtext_211",
       "en": "Keep going",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14063,
+      "rowIndex": 14065,
       "section": "SpecialText",
       "rawKey": "specialtext_212",
       "en": "Kill the remaining monsters",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14064,
+      "rowIndex": 14066,
       "section": "SpecialText",
       "rawKey": "specialtext_213",
       "en": "Get to the weapon",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14065,
+      "rowIndex": 14067,
       "section": "SpecialText",
       "rawKey": "specialtext_214",
       "en": "Forward",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14066,
+      "rowIndex": 14068,
       "section": "SpecialText",
       "rawKey": "specialtext_215",
       "en": "Overcome obstacles",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14067,
+      "rowIndex": 14069,
       "section": "SpecialText",
       "rawKey": "specialtext_216",
       "en": "Fire",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14068,
+      "rowIndex": 14070,
       "section": "SpecialText",
       "rawKey": "specialtext_217",
       "en": "Dash",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14069,
+      "rowIndex": 14071,
       "section": "SpecialText",
       "rawKey": "specialtext_218",
       "en": "Pick up",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14070,
+      "rowIndex": 14072,
       "section": "SpecialText",
       "rawKey": "specialtext_219",
       "en": "More effective against Shields",

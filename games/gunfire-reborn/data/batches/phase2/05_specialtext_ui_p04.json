@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 14511,
+      "rowIndex": 14513,
       "section": "SpecialText",
       "rawKey": "specialtext_660",
       "en": "Players can select <color=yellow> additional occult scrolls </color> in the starting stage. <color=yellow> (Start from Anxi Desert)</color>.",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14512,
+      "rowIndex": 14514,
       "section": "SpecialText",
       "rawKey": "specialtext_661",
       "en": "The enemy will also randomly get corresponding <color=yellow> abilities of occult scrolls </color>.",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14513,
+      "rowIndex": 14515,
       "section": "SpecialText",
       "rawKey": "specialtext_662",
       "en": "Select Map",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14514,
+      "rowIndex": 14516,
       "section": "SpecialText",
       "rawKey": "specialtext_663",
       "en": "Li",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14515,
+      "rowIndex": 14517,
       "section": "SpecialText",
       "rawKey": "specialtext_664",
       "en": "Xing Zhe",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14516,
+      "rowIndex": 14518,
       "section": "SpecialText",
       "rawKey": "specialtext_665",
       "en": "Choose another hero's ascensions.",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14517,
+      "rowIndex": 14519,
       "section": "SpecialText",
       "rawKey": "specialtext_666",
       "en": "Transcendent Arsenal",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14518,
+      "rowIndex": 14520,
       "section": "SpecialText",
       "rawKey": "specialtext_667",
       "en": "Ascension Fusion",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14519,
+      "rowIndex": 14521,
       "section": "SpecialText",
       "rawKey": "specialtext_668",
       "en": "Nona",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14520,
+      "rowIndex": 14522,
       "section": "SpecialText",
       "rawKey": "specialtext_669",
       "en": "Zi Xiao",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14521,
+      "rowIndex": 14523,
       "section": "SpecialText",
       "rawKey": "specialtext_670",
       "en": "Deal 800 DMG to nearby enemies within a 3.5m radius of the target.",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14522,
+      "rowIndex": 14524,
       "section": "SpecialText",
       "rawKey": "specialtext_671",
       "en": "Deal 800 DMG twice to nearby enemies within a 3.5m radius of the target.",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14523,
+      "rowIndex": 14525,
       "section": "SpecialText",
       "rawKey": "specialtext_672",
       "en": "Deal 800 DMG twice to nearby enemies within a 3.5m radius of the target, then deal 1600 DMG within 7m.",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14524,
+      "rowIndex": 14526,
       "section": "SpecialText",
       "rawKey": "specialtext_673",
       "en": "Deal 800 DMG twice to nearby enemies within a 3.5m radius of the target, then deal 1600 DMG within 7m. Finally deal 1000 DMG per second and reduce Movement Speed by 50%.",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14525,
+      "rowIndex": 14527,
       "section": "SpecialText",
       "rawKey": "specialtext_674",
       "en": "Iron Wing fights alongside Nona. After Iron Wing is knocked down, there is a 12s revive time. If it is not successfully revived within the time, it requires 20s for reassembly. Iron Wing inherits the Skill DMG bonuses from Nona.",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14526,
+      "rowIndex": 14528,
       "section": "SpecialText",
       "rawKey": "specialtext_675",
       "en": "Use the 'Interrupt Charging' key (assigned to the middle mouse button by default) to switch Iron Wing between Strike Mode and Fire Mode. Strike Mode: Melee attacks. Fire Mode: Remain in place and shoot [Hardwood Missile] to perform ranged attacks.",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14527,
+      "rowIndex": 14529,
       "section": "SpecialText",
       "rawKey": "specialtext_676",
       "en": "+40 points for every Ascension obtained.",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14528,
+      "rowIndex": 14530,
       "section": "SpecialText",
       "rawKey": "specialtext_677",
       "en": "Affect the DMG of Iron Wing - Strike Mode (DMG of Iron Wing - Fire Mode is equal to Nona's [Hardwood Missile]).",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14529,
+      "rowIndex": 14531,
       "section": "SpecialText",
       "rawKey": "specialtext_678",
       "en": "Inherit Movement Speed bonuses from Nona.",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14530,
+      "rowIndex": 14532,
       "section": "SpecialText",
       "rawKey": "specialtext_679",
       "en": "Attack Power",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14531,
+      "rowIndex": 14533,
       "section": "SpecialText",
       "rawKey": "specialtext_680",
       "en": "Movement Speed",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14532,
+      "rowIndex": 14534,
       "section": "SpecialText",
       "rawKey": "specialtext_681",
       "en": "Iron Wing",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14533,
+      "rowIndex": 14535,
       "section": "SpecialText",
       "rawKey": "specialtext_682",
       "en": "Backup Weapon",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14534,
+      "rowIndex": 14536,
       "section": "SpecialText",
       "rawKey": "specialtext_683",
       "en": "[Astrohouse] Quality",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14535,
+      "rowIndex": 14537,
       "section": "SpecialText",
       "rawKey": "specialtext_684",
       "en": "Upgrade Times :",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14536,
+      "rowIndex": 14538,
       "section": "SpecialText",
       "rawKey": "specialtext_685",
       "en": "Reset Times :",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14537,
+      "rowIndex": 14539,
       "section": "SpecialText",
       "rawKey": "specialtext_686",
       "en": "[Astroaspects] drawing probability",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14538,
+      "rowIndex": 14540,
       "section": "SpecialText",
       "rawKey": "specialtext_687",
       "en": "Upgrade Strategy:",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14539,
+      "rowIndex": 14541,
       "section": "SpecialText",
       "rawKey": "specialtext_688",
       "en": "Normal Least",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14540,
+      "rowIndex": 14542,
       "section": "SpecialText",
       "rawKey": "specialtext_689",
       "en": "Rare Most",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14541,
+      "rowIndex": 14543,
       "section": "SpecialText",
       "rawKey": "specialtext_690",
       "en": "Legendary Most",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14542,
+      "rowIndex": 14544,
       "section": "SpecialText",
       "rawKey": "specialtext_691",
       "en": "Effect occurence chance:",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14543,
+      "rowIndex": 14545,
       "section": "SpecialText",
       "rawKey": "specialtext_692",
       "en": "Effect occurence chance depends on the number of owned occult scrolls.",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14544,
+      "rowIndex": 14546,
       "section": "SpecialText",
       "rawKey": "specialtext_693",
       "en": "Select All",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14545,
+      "rowIndex": 14547,
       "section": "SpecialText",
       "rawKey": "specialtext_694",
       "en": "Base Probability:",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14546,
+      "rowIndex": 14548,
       "section": "SpecialText",
       "rawKey": "specialtext_695",
       "en": "Assembling",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14547,
+      "rowIndex": 14549,
       "section": "SpecialText",
       "rawKey": "specialtext_696",
       "en": "Arsenal guard",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14548,
+      "rowIndex": 14550,
       "section": "SpecialText",
       "rawKey": "specialtext_697",
       "en": "The arsenal guard protect the arsenal of mighty weapons all the year round. You can hand over your weapon to them for next use with no worries.",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14549,
+      "rowIndex": 14551,
       "section": "SpecialText",
       "rawKey": "specialtext_698",
       "en": "[Artisan and Magician]",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14550,
+      "rowIndex": 14552,
       "section": "SpecialText",
       "rawKey": "specialtext_699",
       "en": "[Artisan and Magician] Exclusive Weapon",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14551,
+      "rowIndex": 14553,
       "section": "SpecialText",
       "rawKey": "specialtext_700",
       "en": "Astroaspects",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14552,
+      "rowIndex": 14554,
       "section": "SpecialText",
       "rawKey": "specialtext_701",
       "en": "Obtain [Astroaspects] randomly according to initial chance and quality of occult scrolls，<color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Cursed</color>occult scrolls correspond to<color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color>/<color=#CC000A>Wild</color> [Astroaspects]. <color=#CC000A>[Wild Astroaspects]</color>are regarded as any kind of [Astroaspect], <color=#CC000A>[Wild Astrohouse]</color>is regarded as a<color=#E4A747>[Legendary Astrohouse]</color>.",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14553,
+      "rowIndex": 14555,
       "section": "SpecialText",
       "rawKey": "specialtext_702",
       "en": "[Astrohouse]",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14554,
+      "rowIndex": 14556,
       "section": "SpecialText",
       "rawKey": "specialtext_703",
       "en": "forms by filling slots with [Astroaspects]. if [Astroaspects] are same, they form a <color=#6BDCDC>Normal</color>/<color=#B56EEA>Rare</color>/<color=#E4A747>Legendary</color> [Astrohouse]；If [Astroaspects] are different, they form an <color=#9496AD>[Impure Astrohouse]</color>.",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14555,
+      "rowIndex": 14557,
       "section": "SpecialText",
       "rawKey": "specialtext_704",
       "en": "Cards Holding Capacity",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14556,
+      "rowIndex": 14558,
       "section": "SpecialText",
       "rawKey": "specialtext_705",
       "en": "Duration of reserve cards",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14557,
+      "rowIndex": 14559,
       "section": "SpecialText",
       "rawKey": "specialtext_706",
       "en": "30s",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14558,
+      "rowIndex": 14560,
       "section": "SpecialText",
       "rawKey": "specialtext_707",
       "en": "Astroforecast",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14559,
+      "rowIndex": 14561,
       "section": "SpecialText",
       "rawKey": "specialtext_708",
       "en": "Reincarnation LEVEL 9",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14560,
+      "rowIndex": 14562,
       "section": "SpecialText",
       "rawKey": "specialtext_709",
       "en": "DMG Type",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14561,
+      "rowIndex": 14563,
       "section": "SpecialText",
       "rawKey": "specialtext_710",
       "en": "Battle Skill",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14562,
+      "rowIndex": 14564,
       "section": "SpecialText",
       "rawKey": "specialtext_711",
       "en": "Elemental Effect",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14563,
+      "rowIndex": 14565,
       "section": "SpecialText",
       "rawKey": "specialtext_712",
       "en": "Basic Property",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14564,
+      "rowIndex": 14566,
       "section": "SpecialText",
       "rawKey": "specialtext_713",
       "en": "Monsters Weak Spot",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14565,
+      "rowIndex": 14567,
       "section": "SpecialText",
       "rawKey": "specialtext_714",
       "en": "Adventure Handbook",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14566,
+      "rowIndex": 14568,
       "section": "SpecialText",
       "rawKey": "specialtext_715",
       "en": "Withdraw",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14567,
+      "rowIndex": 14569,
       "section": "SpecialText",
       "rawKey": "specialtext_716",
       "en": "Store",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14568,
+      "rowIndex": 14570,
       "section": "SpecialText",
       "rawKey": "specialtext_717",
       "en": "Exchange",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14569,
+      "rowIndex": 14571,
       "section": "SpecialText",
       "rawKey": "specialtext_718",
       "en": "Task success :",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14570,
+      "rowIndex": 14572,
       "section": "SpecialText",
       "rawKey": "specialtext_719",
       "en": "Task failure :",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14571,
+      "rowIndex": 14573,
       "section": "SpecialText",
       "rawKey": "specialtext_720",
       "en": "Longling Tomb",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14572,
+      "rowIndex": 14574,
       "section": "SpecialText",
       "rawKey": "specialtext_721",
       "en": "Anxi Desert",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14573,
+      "rowIndex": 14575,
       "section": "SpecialText",
       "rawKey": "specialtext_722",
       "en": "Duo Fjord",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14574,
+      "rowIndex": 14576,
       "section": "SpecialText",
       "rawKey": "specialtext_723",
       "en": "Hyperborean Jokul",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14575,
+      "rowIndex": 14577,
       "section": "SpecialText",
       "rawKey": "specialtext_724",
       "en": "Training Master",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14576,
+      "rowIndex": 14578,
       "section": "SpecialText",
       "rawKey": "specialtext_725",
       "en": "Horned Beetle",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14577,
+      "rowIndex": 14579,
       "section": "SpecialText",
       "rawKey": "specialtext_726",
       "en": "Grenadier",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14578,
+      "rowIndex": 14580,
       "section": "SpecialText",
       "rawKey": "specialtext_727",
       "en": "Foot Soldier",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14579,
+      "rowIndex": 14581,
       "section": "SpecialText",
       "rawKey": "specialtext_728",
       "en": "Spearman",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14580,
+      "rowIndex": 14582,
       "section": "SpecialText",
       "rawKey": "specialtext_729",
       "en": "Crossbowman",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14581,
+      "rowIndex": 14583,
       "section": "SpecialText",
       "rawKey": "specialtext_730",
       "en": "Shielded Crossbowman",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14582,
+      "rowIndex": 14584,
       "section": "SpecialText",
       "rawKey": "specialtext_731",
       "en": "Horsehead",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14583,
+      "rowIndex": 14585,
       "section": "SpecialText",
       "rawKey": "specialtext_732",
       "en": "Heavy Crossbowman",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14584,
+      "rowIndex": 14586,
       "section": "SpecialText",
       "rawKey": "specialtext_733",
       "en": "Longbowman",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14585,
+      "rowIndex": 14587,
       "section": "SpecialText",
       "rawKey": "specialtext_734",
       "en": "Bomber",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14586,
+      "rowIndex": 14588,
       "section": "SpecialText",
       "rawKey": "specialtext_735",
       "en": "Spear-Thrower",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14587,
+      "rowIndex": 14589,
       "section": "SpecialText",
       "rawKey": "specialtext_736",
       "en": "LU WU",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14588,
+      "rowIndex": 14590,
       "section": "SpecialText",
       "rawKey": "specialtext_737",
       "en": "GOLEM",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14589,
+      "rowIndex": 14591,
       "section": "SpecialText",
       "rawKey": "specialtext_738",
       "en": "Desert Boar",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14590,
+      "rowIndex": 14592,
       "section": "SpecialText",
       "rawKey": "specialtext_739",
       "en": "Desert Coyote",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14591,
+      "rowIndex": 14593,
       "section": "SpecialText",
       "rawKey": "specialtext_740",
       "en": "Desert Worm",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14592,
+      "rowIndex": 14594,
       "section": "SpecialText",
       "rawKey": "specialtext_741",
       "en": "Lightning Swordsman",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14593,
+      "rowIndex": 14595,
       "section": "SpecialText",
       "rawKey": "specialtext_742",
       "en": "Dark-faced Bandit",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14594,
+      "rowIndex": 14596,
       "section": "SpecialText",
       "rawKey": "specialtext_743",
       "en": "Rogue Villain",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14595,
+      "rowIndex": 14597,
       "section": "SpecialText",
       "rawKey": "specialtext_744",
       "en": "Rogue Henchman",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14596,
+      "rowIndex": 14598,
       "section": "SpecialText",
       "rawKey": "specialtext_745",
       "en": "Rogue Arsonist",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14597,
+      "rowIndex": 14599,
       "section": "SpecialText",
       "rawKey": "specialtext_746",
       "en": "Bandit Gunner",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14598,
+      "rowIndex": 14600,
       "section": "SpecialText",
       "rawKey": "specialtext_747",
       "en": "Bandit Hermit",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14599,
+      "rowIndex": 14601,
       "section": "SpecialText",
       "rawKey": "specialtext_748",
       "en": "Bandit Tactician",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14600,
+      "rowIndex": 14602,
       "section": "SpecialText",
       "rawKey": "specialtext_749",
       "en": "Bandit Retainer",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14601,
+      "rowIndex": 14603,
       "section": "SpecialText",
       "rawKey": "specialtext_750",
       "en": "Fire Lizard",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14602,
+      "rowIndex": 14604,
       "section": "SpecialText",
       "rawKey": "specialtext_751",
       "en": "WIND GOD",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14603,
+      "rowIndex": 14605,
       "section": "SpecialText",
       "rawKey": "specialtext_752",
       "en": "ICHTHYOSAURUS OFFSPRING",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14604,
+      "rowIndex": 14606,
       "section": "SpecialText",
       "rawKey": "specialtext_753",
       "en": "Catfish Warrior",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14605,
+      "rowIndex": 14607,
       "section": "SpecialText",
       "rawKey": "specialtext_754",
       "en": "Catfish Gunner",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14606,
+      "rowIndex": 14608,
       "section": "SpecialText",
       "rawKey": "specialtext_755",
       "en": "Catfish Grunt",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14607,
+      "rowIndex": 14609,
       "section": "SpecialText",
       "rawKey": "specialtext_756",
       "en": "Lantern Spirit",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14608,
+      "rowIndex": 14610,
       "section": "SpecialText",
       "rawKey": "specialtext_757",
       "en": "White Shark",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14609,
+      "rowIndex": 14611,
       "section": "SpecialText",
       "rawKey": "specialtext_758",
       "en": "Octopus",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14610,
+      "rowIndex": 14612,
       "section": "SpecialText",
       "rawKey": "specialtext_759",
       "en": "Arrogant Lobster",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14611,
+      "rowIndex": 14613,
       "section": "SpecialText",
       "rawKey": "specialtext_760",
       "en": "Yaksha of the Seas",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14612,
+      "rowIndex": 14614,
       "section": "SpecialText",
       "rawKey": "specialtext_761",
       "en": "Catfish Man",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14613,
+      "rowIndex": 14615,
       "section": "SpecialText",
       "rawKey": "specialtext_762",
       "en": "Kappa",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14614,
+      "rowIndex": 14616,
       "section": "SpecialText",
       "rawKey": "specialtext_763",
       "en": "Corrupt Monk",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14615,
+      "rowIndex": 14617,
       "section": "SpecialText",
       "rawKey": "specialtext_764",
       "en": "Nihilation Monk",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14616,
+      "rowIndex": 14618,
       "section": "SpecialText",
       "rawKey": "specialtext_765",
       "en": "Umbrella Spirit",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14617,
+      "rowIndex": 14619,
       "section": "SpecialText",
       "rawKey": "specialtext_766",
       "en": "Fiddler Crab",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14618,
+      "rowIndex": 14620,
       "section": "SpecialText",
       "rawKey": "specialtext_767",
       "en": "YORUHIME-MARU",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14619,
+      "rowIndex": 14621,
       "section": "SpecialText",
       "rawKey": "specialtext_768",
       "en": "ABYSSAL SERPENT",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14620,
+      "rowIndex": 14622,
       "section": "SpecialText",
       "rawKey": "specialtext_769",
       "en": "Mission from Above",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14621,
+      "rowIndex": 14623,
       "section": "SpecialText",
       "rawKey": "specialtext_770",
       "en": "Claim 1 mission at a time, up to 3 missions simultaneously. Vault and boss stages do not count in mission progress",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14622,
+      "rowIndex": 14624,
       "section": "SpecialText",
       "rawKey": "specialtext_771",
       "en": "Increase movement speed",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14623,
+      "rowIndex": 14625,
       "section": "SpecialText",
       "rawKey": "specialtext_772",
       "en": "Increase the frequency of [Dash Strike], increase movement speed",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14624,
+      "rowIndex": 14626,
       "section": "SpecialText",
       "rawKey": "specialtext_773",
       "en": "Increase shooting accuracy",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14625,
+      "rowIndex": 14627,
       "section": "SpecialText",
       "rawKey": "specialtext_774",
       "en": "Increase shooting accuracy, reduce shield recovery interval time",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14626,
+      "rowIndex": 14628,
       "section": "SpecialText",
       "rawKey": "specialtext_775",
       "en": "Increase the bullet speed",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14627,
+      "rowIndex": 14629,
       "section": "SpecialText",
       "rawKey": "specialtext_776",
       "en": "Post-Grenade Explosion: Spawns 3 Additional Grenades at Random in Explosion Range",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14628,
+      "rowIndex": 14630,
       "section": "SpecialText",
       "rawKey": "specialtext_777",
       "en": "When the player hits a shield, the DMG will bounce back",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14629,
+      "rowIndex": 14631,
       "section": "SpecialText",
       "rawKey": "specialtext_778",
       "en": "Shield can block all DMG",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14630,
+      "rowIndex": 14632,
       "section": "SpecialText",
       "rawKey": "specialtext_779",
       "en": "Upon defeat, bombs will move toward players",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14631,
+      "rowIndex": 14633,
       "section": "SpecialText",
       "rawKey": "specialtext_780",
       "en": "+2 throwing spears",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14632,
+      "rowIndex": 14634,
       "section": "SpecialText",
       "rawKey": "specialtext_781",
       "en": "Continuously summon Bombers in battle, gain DMG reduction while shield recharging",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14633,
+      "rowIndex": 14635,
       "section": "SpecialText",
       "rawKey": "specialtext_782",
       "en": "Reduce laser aiming time, increase the number of flying stones, and their HP",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14634,
+      "rowIndex": 14636,
       "section": "SpecialText",
       "rawKey": "specialtext_783",
       "en": "Increase movement speed, attacks trigger elemental effect",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14635,
+      "rowIndex": 14637,
       "section": "SpecialText",
       "rawKey": "specialtext_784",
       "en": "Attack frequency substantially increased",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14636,
+      "rowIndex": 14638,
       "section": "SpecialText",
       "rawKey": "specialtext_785",
       "en": "Increase the number of consecutive shots and attack all targets in front",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14637,
+      "rowIndex": 14639,
       "section": "SpecialText",
       "rawKey": "specialtext_786",
       "en": "Increase attack speed",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14638,
+      "rowIndex": 14640,
       "section": "SpecialText",
       "rawKey": "specialtext_787",
       "en": "Increase the frequency of the skill [Dash Bite]",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14639,
+      "rowIndex": 14641,
       "section": "SpecialText",
       "rawKey": "specialtext_788",
       "en": "Substantially reduce charging time",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14640,
+      "rowIndex": 14642,
       "section": "SpecialText",
       "rawKey": "specialtext_789",
       "en": "Gain DMG reduction, greatly extending flamethrowing duration",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14641,
+      "rowIndex": 14643,
       "section": "SpecialText",
       "rawKey": "specialtext_790",
       "en": "Can do Minor Steering during charge",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14642,
+      "rowIndex": 14644,
       "section": "SpecialText",
       "rawKey": "specialtext_791",
       "en": "Attacks inflict slowing effect",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14643,
+      "rowIndex": 14645,
       "section": "SpecialText",
       "rawKey": "specialtext_792",
       "en": "Increase movement speed, remain invisible with shield, reduce shield recovery interval time",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14644,
+      "rowIndex": 14646,
       "section": "SpecialText",
       "rawKey": "specialtext_793",
       "en": "+2 fireball projectile count, increase the evasion ability",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14645,
+      "rowIndex": 14647,
       "section": "SpecialText",
       "rawKey": "specialtext_794",
       "en": "Increase the turning rate during jetting, enlarge the DMG radius of the skill [Fish Leap], and make the corrosion ball indestructible",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14646,
+      "rowIndex": 14648,
       "section": "SpecialText",
       "rawKey": "specialtext_795",
       "en": "Transforms into a storm more frequently.",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14647,
+      "rowIndex": 14649,
       "section": "SpecialText",
       "rawKey": "specialtext_796",
       "en": "Promote to Pyro Lantern Spirit",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14648,
+      "rowIndex": 14650,
       "section": "SpecialText",
       "rawKey": "specialtext_797",
       "en": "Increase the frequency of the skill [Jump Chop], attacks will 100% inflict elemental effect, immune to all DMG during roll",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14649,
+      "rowIndex": 14651,
       "section": "SpecialText",
       "rawKey": "specialtext_798",
       "en": "Increase firing accuracy and consecutive shots count, attack all targets up-front",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14650,
+      "rowIndex": 14652,
       "section": "SpecialText",
       "rawKey": "specialtext_799",
       "en": "Summon Pyro Lantern Spirits, +3 summon count",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14651,
+      "rowIndex": 14653,
       "section": "SpecialText",
       "rawKey": "specialtext_800",
       "en": "Increase the consecutive shots count, frequency and speed",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14652,
+      "rowIndex": 14654,
       "section": "SpecialText",
       "rawKey": "specialtext_801",
       "en": "Gain DMG reduction while in the air",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14653,
+      "rowIndex": 14655,
       "section": "SpecialText",
       "rawKey": "specialtext_802",
       "en": "Increase skill release frequency",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14654,
+      "rowIndex": 14656,
       "section": "SpecialText",
       "rawKey": "specialtext_803",
       "en": "Gain DMG reduction on non-weak points",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14655,
+      "rowIndex": 14657,
       "section": "SpecialText",
       "rawKey": "specialtext_804",
       "en": "Increase attack frequency, +2 projectiles of launched water ball",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14656,
+      "rowIndex": 14658,
       "section": "SpecialText",
       "rawKey": "specialtext_805",
       "en": "Gain DMG reduction when receiving non-corrosion DMG, +2 shockwave count, increase movement speed",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14657,
+      "rowIndex": 14659,
       "section": "SpecialText",
       "rawKey": "specialtext_806",
       "en": "Gain DMG reduction on receiving non-fire DMG, increase movement speed",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14658,
+      "rowIndex": 14660,
       "section": "SpecialText",
       "rawKey": "specialtext_807",
       "en": "Random hit point for the [Heavenly Artillery], greatly increase Octopus count",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14659,
+      "rowIndex": 14661,
       "section": "SpecialText",
       "rawKey": "specialtext_808",
       "en": "Increase the Frequency of [Triple Water Cannon] and [Sweep], the attacks become more agile",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14660,
+      "rowIndex": 14662,
       "section": "SpecialText",
       "rawKey": "specialtext_809",
       "en": "Increase frequency of [Charge], recover to max HP after transformation, and obtain 5s DMG reduction",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14661,
+      "rowIndex": 14663,
       "section": "SpecialText",
       "rawKey": "specialtext_810",
       "en": "Attacks Inflict slowing effect, increase movement speed",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14662,
+      "rowIndex": 14664,
       "section": "SpecialText",
       "rawKey": "specialtext_811",
       "en": "Non-weak points obtain DMG reduction, increase movement speed",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14663,
+      "rowIndex": 14665,
       "section": "SpecialText",
       "rawKey": "specialtext_812",
       "en": "Increase the frequency of skill [Charge]",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14664,
+      "rowIndex": 14666,
       "section": "SpecialText",
       "rawKey": "specialtext_813",
       "en": "While healing enemies, split DMG taken with the healing enemies",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14665,
+      "rowIndex": 14667,
       "section": "SpecialText",
       "rawKey": "specialtext_814",
       "en": "Shorten bomb detonation time and inflict 1s of slowing effect",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14666,
+      "rowIndex": 14668,
       "section": "SpecialText",
       "rawKey": "specialtext_815",
       "en": "Enter Berserk stage faster",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14667,
+      "rowIndex": 14669,
       "section": "SpecialText",
       "rawKey": "specialtext_816",
       "en": "Increase recovery rate of skill [Devour] and decrease the CD",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14668,
+      "rowIndex": 14670,
       "section": "SpecialText",
       "rawKey": "specialtext_817",
       "en": "Skill Enhancement",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14669,
+      "rowIndex": 14671,
       "section": "SpecialText",
       "rawKey": "specialtext_818",
       "en": "Fisherman",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14670,
+      "rowIndex": 14672,
       "section": "SpecialText",
       "rawKey": "specialtext_819",
       "en": "Kung Fu Monkey",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14671,
+      "rowIndex": 14673,
       "section": "SpecialText",
       "rawKey": "specialtext_820",
       "en": "Fire Jade Gunner",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14672,
+      "rowIndex": 14674,
       "section": "SpecialText",
       "rawKey": "specialtext_821",
       "en": "Mountain Guard",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14673,
+      "rowIndex": 14675,
       "section": "SpecialText",
       "rawKey": "specialtext_822",
       "en": "Elusive Stalker",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14674,
+      "rowIndex": 14676,
       "section": "SpecialText",
       "rawKey": "specialtext_823",
       "en": "Arctic Walrus",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14675,
+      "rowIndex": 14677,
       "section": "SpecialText",
       "rawKey": "specialtext_824",
       "en": "Mandrill Cavalry",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14676,
+      "rowIndex": 14678,
       "section": "SpecialText",
       "rawKey": "specialtext_825",
       "en": "Mutant Penguin",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14677,
+      "rowIndex": 14679,
       "section": "SpecialText",
       "rawKey": "specialtext_826",
       "en": "Snowy Mandrill",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14678,
+      "rowIndex": 14680,
       "section": "SpecialText",
       "rawKey": "specialtext_827",
       "en": "Flying Saucer",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14679,
+      "rowIndex": 14681,
       "section": "SpecialText",
       "rawKey": "specialtext_828",
       "en": "POLE MONARCH",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14680,
+      "rowIndex": 14682,
       "section": "SpecialText",
       "rawKey": "specialtext_829",
       "en": "Increase the Evasion ability",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14681,
+      "rowIndex": 14683,
       "section": "SpecialText",
       "rawKey": "specialtext_830",
       "en": "Upgrade Strategy",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14682,
+      "rowIndex": 14684,
       "section": "SpecialText",
       "rawKey": "specialtext_831",
       "en": "Upgrade Times",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14683,
+      "rowIndex": 14685,
       "section": "SpecialText",
       "rawKey": "specialtext_832",
       "en": "Weapons imprinting with spirits will return to the Transcendent Arsenal after the game ends. Each Arsenal Guardian can imprint a maximum of one weapon, and you can have a maximum of two imprinted weapons in a single game.",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14684,
+      "rowIndex": 14686,
       "section": "SpecialText",
       "rawKey": "specialtext_833",
       "en": "DMG Resistance",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14685,
+      "rowIndex": 14687,
       "section": "SpecialText",
       "rawKey": "specialtext_834",
       "en": "Affects the DMG you take",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14686,
+      "rowIndex": 14688,
       "section": "SpecialText",
       "rawKey": "specialtext_835",
       "en": "Imprinting",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14687,
+      "rowIndex": 14689,
       "section": "SpecialText",
       "rawKey": "specialtext_836",
       "en": "Remove Imprinting",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14688,
+      "rowIndex": 14690,
       "section": "SpecialText",
       "rawKey": "specialtext_837",
       "en": "This weapon has been Imprinted",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14689,
+      "rowIndex": 14691,
       "section": "SpecialText",
       "rawKey": "specialtext_838",
       "en": "Imprinted weapons will be sent back to the arsenal after the game ends. You can have up to 2 weapons inspected",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14690,
+      "rowIndex": 14692,
       "section": "SpecialText",
       "rawKey": "specialtext_839",
       "en": "Imprint successfully",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14691,
+      "rowIndex": 14693,
       "section": "SpecialText",
       "rawKey": "specialtext_840",
       "en": "Imprint removed successfully",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14692,
+      "rowIndex": 14694,
       "section": "SpecialText",
       "rawKey": "specialtext_841",
       "en": "The number of imprinting has reached its maximum",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14693,
+      "rowIndex": 14695,
       "section": "SpecialText",
       "rawKey": "specialtext_842",
       "en": "Replace all <color=#5ADF89>normal inscriptions</color=#5ADF89> of the selected weapon with <color=#7DCAF7>rare inscriptions</color=#7DCAF7>.",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14694,
+      "rowIndex": 14696,
       "section": "SpecialText",
       "rawKey": "specialtext_843",
       "en": "Choose One Enhancement！",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14695,
+      "rowIndex": 14697,
       "section": "SpecialText",
       "rawKey": "specialtext_844",
       "en": "Rooms Passed:",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14696,
+      "rowIndex": 14698,
       "section": "SpecialText",
       "rawKey": "specialtext_845",
       "en": "Bosses Defeated:",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14697,
+      "rowIndex": 14699,
       "section": "SpecialText",
       "rawKey": "specialtext_846",
       "en": "DMG Resistance of the enemy:",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14698,
+      "rowIndex": 14700,
       "section": "SpecialText",
       "rawKey": "specialtext_847",
       "en": "The portal to the next act is about to close",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14699,
+      "rowIndex": 14701,
       "section": "SpecialText",
       "rawKey": "specialtext_848",
       "en": "The portal to the next act has closed",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14700,
+      "rowIndex": 14702,
       "section": "SpecialText",
       "rawKey": "specialtext_849",
       "en": "Haven't started the journey yet.",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14701,
+      "rowIndex": 14703,
       "section": "SpecialText",
       "rawKey": "specialtext_850",
       "en": "Teammate Offline Hosting.",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14702,
+      "rowIndex": 14704,
       "section": "SpecialText",
       "rawKey": "specialtext_851",
       "en": "If a teammate leaves the game midway, it will not reduce the game difficulty but will automatically replenish robot teammates.",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14703,
+      "rowIndex": 14705,
       "section": "SpecialText",
       "rawKey": "specialtext_852",
       "en": "Bot Ally",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14704,
+      "rowIndex": 14706,
       "section": "SpecialText",
       "rawKey": "specialtext_853",
       "en": "Endless Journey",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14705,
+      "rowIndex": 14707,
       "section": "SpecialText",
       "rawKey": "specialtext_854",
       "en": "You are about to begin the Endless Journey. Please note:",
@@ -1565,7 +1565,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14706,
+      "rowIndex": 14708,
       "section": "SpecialText",
       "rawKey": "specialtext_855",
       "en": "- Enemies will become <color=#F15626>increasingly powerful</color> as the journey progresses!",
@@ -1573,7 +1573,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14707,
+      "rowIndex": 14709,
       "section": "SpecialText",
       "rawKey": "specialtext_856",
       "en": "- After clearing the Endless Journey, obtained Ascensions can only replace existing ones.",
@@ -1581,7 +1581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14708,
+      "rowIndex": 14710,
       "section": "SpecialText",
       "rawKey": "specialtext_857",
       "en": "- Scrolls will have a carrying limit.",
@@ -1589,7 +1589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14709,
+      "rowIndex": 14711,
       "section": "SpecialText",
       "rawKey": "specialtext_858",
       "en": "- Recycling scrolls can provide <color=#4FD8F1>permanent benefits</color>, and after clearing the Endless Journey, Golden Goblet can also be recycled for benefits.",
@@ -1597,7 +1597,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14710,
+      "rowIndex": 14712,
       "section": "SpecialText",
       "rawKey": "specialtext_859",
       "en": "<cspace=0.1em>Endless Journey",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14711,
+      "rowIndex": 14713,
       "section": "SpecialText",
       "rawKey": "specialtext_860",
       "en": "Recycle",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14712,
+      "rowIndex": 14714,
       "section": "SpecialText",
       "rawKey": "specialtext_861",
       "en": "Boundless Dream",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14713,
+      "rowIndex": 14715,
       "section": "SpecialText",
       "rawKey": "specialtext_862",
       "en": "Select <color=#4FD8F1>New</color> Ascension",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14714,
+      "rowIndex": 14716,
       "section": "SpecialText",
       "rawKey": "specialtext_863",
       "en": "<color=#F15626>Replace</color> an existing Ascension",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14715,
+      "rowIndex": 14717,
       "section": "SpecialText",
       "rawKey": "specialtext_864",
       "en": "Replace the Ascension",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14716,
+      "rowIndex": 14718,
       "section": "SpecialText",
       "rawKey": "specialtext_865",
       "en": "In [Boundless Dream], golden goblets <color=#F15626> dropped by non-boss enemies </color> are corrupted by demonic energy, and can only be used to replace existing ascensions with new ones.",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14717,
+      "rowIndex": 14719,
       "section": "SpecialText",
       "rawKey": "specialtext_866",
       "en": "In [Boundless Dream]:",
@@ -1661,7 +1661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14718,
+      "rowIndex": 14720,
       "section": "SpecialText",
       "rawKey": "specialtext_867",
       "en": "- Enemies will become <color=#F15626> stronger increasingly! </color>",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14719,
+      "rowIndex": 14721,
       "section": "SpecialText",
       "rawKey": "specialtext_868",
       "en": "- After [Hyperborean Jokul], golden goblets <color=#F15626> dropped by non-boss enemies </color> are corrupted by demonic energy, and can only be used to replace existing ascensions with new ones.",
@@ -1677,7 +1677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14720,
+      "rowIndex": 14722,
       "section": "SpecialText",
       "rawKey": "specialtext_869",
       "en": "- The frequency of Spiritual Remnant will decrease, and The Training Master will no longer appear.",
@@ -1685,7 +1685,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 14721,
+      "rowIndex": 14723,
       "section": "SpecialText",
       "rawKey": "specialtext_870",
       "en": "Long Press <color=#FFCA00> Ping </color> button in game to access the emotes wheel",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14722,
+      "rowIndex": 14724,
       "section": "SpecialText",
       "rawKey": "specialtext_871",
       "en": "Equip",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14723,
+      "rowIndex": 14725,
       "section": "SpecialText",
       "rawKey": "specialtext_872",
       "en": "Avatar",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14724,
+      "rowIndex": 14726,
       "section": "SpecialText",
       "rawKey": "specialtext_873",
       "en": "Avatar frame",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14725,
+      "rowIndex": 14727,
       "section": "SpecialText",
       "rawKey": "specialtext_874",
       "en": "Emoticon",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14726,
+      "rowIndex": 14728,
       "section": "SpecialText",
       "rawKey": "specialtext_875",
       "en": "Only playable on Reincarnation 9.",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14727,
+      "rowIndex": 14729,
       "section": "SpecialText",
       "rawKey": "specialtext_876",
       "en": "Idle Animation",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14728,
+      "rowIndex": 14730,
       "section": "SpecialText",
       "rawKey": "specialtext_877",
       "en": "Weapon Skin",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14729,
+      "rowIndex": 14731,
       "section": "SpecialText",
       "rawKey": "specialtext_878",
       "en": "Season I Has Begun",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14730,
+      "rowIndex": 14732,
       "section": "SpecialText",
       "rawKey": "specialtext_879",
       "en": "This season, we have introduced a brand new mechanism - Arcane Ascension, which enhances occult scrolls to provide assistance in battles. Meanwhile, we have prepared some season rewards for you to obtain.",

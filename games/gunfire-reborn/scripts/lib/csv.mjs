@@ -135,7 +135,7 @@ export function quoteCsvCell(value) {
 
 /**
  * Serialize structured Gunfire Reborn rows back to #GF_*.csv format.
- * Matches the game's exact header, blank separators, and quoted data rows.
+ * Matches the game's exact UTF-8 BOM, header, blank separators, and quoted data rows.
  * @param {{ languageId: string, entries: Array<{ section: string, rawKey: string, en: string, local: string }> }} data
  * @returns {string}
  */
@@ -156,5 +156,5 @@ export function serializeGunfireCsv({ languageId, entries }) {
     lines.push(`${quoteCsvCell(row.rawKey)},${quoteCsvCell(row.en)},${quoteCsvCell(row.local)}`);
   }
 
-  return lines.join('\r\n') + '\r\n';
+  return '\uFEFF' + lines.join('\r\n') + '\r\n';
 }

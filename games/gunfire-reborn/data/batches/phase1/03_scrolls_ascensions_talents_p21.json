@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 10579,
+      "rowIndex": 10580,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21341|monstergallerycls_name_1012|monstergallery_name_2134|frame_name_2055|hallgoods_name_1091",
       "en": "Shadowfire Swordguard",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10580,
+      "rowIndex": 10581,
       "section": "NormalText",
       "rawKey": "talent_desc_5037_1|talent_briefdesc_5037_1|talent_intro_5037",
       "en": "[Leaf Spirit] evolves into [Forest Spirit] after 3 attacks; each attack by [Forest Spirit] increases damage by 30% and attack speed by 12% (max 10 stacks). [Forest Spirit] has 250% of [Leaf Spirit]'s Attack Power and max HP, gains all [Leaf Spirit] effects, Normal attacks deal AoE damage, and gains a new melee skill that deals Attack Power*200% damage",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10585,
+      "rowIndex": 10586,
       "section": "NormalText",
       "rawKey": "talent_desc_2908_1|talent_briefdesc_2908_1|talent_intro_2908",
       "en": "When using Striking Punch, every 8 stacks of \"Fist Sensation\" will deal an extra 50% DMG Striking Punch (up to 5 extra Punch)",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10586,
+      "rowIndex": 10587,
       "section": "NormalText",
       "rawKey": "talent_desc_3511_1|talent_briefdesc_3511_1|talent_intro_3511",
       "en": "After throwing Frozen Grenades, enter a 7.5s enhanced state: +50% RoF. Rifle bullets auto-target 'Weak Spots', 30s CD. -1s CD when breaking \"Weak Spots\"",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10587,
+      "rowIndex": 10588,
       "section": "NormalText",
       "rawKey": "talent_desc_3813_3|talent_briefdesc_3813_3",
       "en": "+120% Corrosion DMG; Decay Effect slow effect +30%",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10588,
+      "rowIndex": 10589,
       "section": "NormalText",
       "rawKey": "talent_desc_3317_1|talent_briefdesc_3317_1",
       "en": "Each Pistol Critical grants 1 stack (max 10). Next non-weakspot hit becomes Critical. +20% Critical DMG when stacks reach 5",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10589,
+      "rowIndex": 10590,
       "section": "NormalText",
       "rawKey": "talent_desc_5039_1|talent_briefdesc_5039_1|talent_intro_5039",
       "en": "Per 10 enemies defeated: Nature Domain of [Spirit Summon] range +0.1m, Weapon DMG +10% (up to 100 stacks). Enemies inside the domain take (500+500*AscensionLevel) Corrosion DMG every 0.5s. Primary Skill becomes Special Mode: Creates natural zone at feet and summons Leaf Spirit (toggle in Hero menu)",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10590,
+      "rowIndex": 10591,
       "section": "NormalText",
       "rawKey": "state_name_33905|s6diceability_name_51394",
       "en": "Death Whisper",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10591,
+      "rowIndex": 10592,
       "section": "NormalText",
       "rawKey": "state_name_33910|s6diceability_name_51399",
       "en": "Spirit Flow",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10592,
+      "rowIndex": 10593,
       "section": "NormalText",
       "rawKey": "state_name_33913|s6diceability_name_51398|state_name_33965|state_name_39858|s8ability_name_51760",
       "en": "Level Boost",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10593,
+      "rowIndex": 10594,
       "section": "NormalText",
       "rawKey": "state_name_33921|s6diceability_name_51404",
       "en": "Weapon Mastery",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10594,
+      "rowIndex": 10595,
       "section": "NormalText",
       "rawKey": "state_desc_32769_1",
       "en": "Lucky Shot Chance +60%",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10595,
+      "rowIndex": 10596,
       "section": "NormalText",
       "rawKey": "state_desc_33888_1",
       "en": "Obtain (dam/100)% extra HP",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10596,
+      "rowIndex": 10597,
       "section": "NormalText",
       "rawKey": "state_desc_33891_1",
       "en": "Can cause Critical Hits even when missing weak points.",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10597,
+      "rowIndex": 10598,
       "section": "NormalText",
       "rawKey": "state_desc_33893_1",
       "en": "Stores Weapon DMG as (dam)",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10598,
+      "rowIndex": 10599,
       "section": "NormalText",
       "rawKey": "state_desc_33905_1",
       "en": "+ (dam/100)% final DMG dealt by summons, + (lvl/100)% Movement Speed",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10599,
+      "rowIndex": 10600,
       "section": "NormalText",
       "rawKey": "state_desc_33910_1",
       "en": "+ (dam/100)% Primary Skill DMG",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10600,
+      "rowIndex": 10601,
       "section": "NormalText",
       "rawKey": "state_desc_33910_2",
       "en": "- (lvl/100)% Primary Skill CD",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10601,
+      "rowIndex": 10602,
       "section": "NormalText",
       "rawKey": "state_desc_33913_1|state_desc_33965_1",
       "en": "Temp Weapon Level +(dam*n)",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10602,
+      "rowIndex": 10603,
       "section": "NormalText",
       "rawKey": "state_desc_33920_1",
       "en": "+ (n*dam/100)% basic Weapon Final DMG, + (n*lvl/100)% Total Max HP, + (n*lvl/5/100)% DMG Resistance",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10603,
+      "rowIndex": 10604,
       "section": "NormalText",
       "rawKey": "state_desc_33921_1",
       "en": "+(dam*n/100)% weapon DMG",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10604,
+      "rowIndex": 10605,
       "section": "NormalText",
       "rawKey": "state_desc_33922_1",
       "en": "Missile Final DMG +(n*4)%",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10605,
+      "rowIndex": 10606,
       "section": "NormalText",
       "rawKey": "benediction_desc_13541",
       "en": "Each missile hit by Nona or Iron Wing increases missile DMG by 4% for 5s (max 40 stacks). Using Primary Skill grants 4 stacks. Every 15 missile hits calls a 300% DMG missile with doubled AoE",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10606,
+      "rowIndex": 10607,
       "section": "NormalText",
       "rawKey": "benediction_desc_13542",
       "en": "30% of the DMG taken by Nona is shared to Iron Wing. Iron Wing marks enemies on hit. Nona: +3x CritX, +250% Weapon DMG, +50% Lucky Shot Chance when hit marked enemies by weapon. Iron Wing heals 10%/5% HP when attacking same enemy as Nona in Strike Mode/ Fire Mode",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10735,
+      "rowIndex": 10736,
       "section": "NormalText",
       "rawKey": "sublime_desc_6633",
       "en": "Restore 1 point of Armor whenever your shot hits an enemy (up to 12 Armor/s)",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10736,
+      "rowIndex": 10737,
       "section": "NormalText",
       "rawKey": "sublime_desc_6704",
       "en": "When not shielding, for every 1 use of striking punch, the Tidal Aspis's remaining cooldown reduces by 1s. If the punch hits, +50% DMG for the next [Fierce Charge], up to 3 stacks",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10737,
+      "rowIndex": 10738,
       "section": "NormalText",
       "rawKey": "sublime_desc_6705",
       "en": "+ 200 base DMG of [Fierce Charge]. Using striking punch while shielding reduces Dash cooldown by 0.5s",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10738,
+      "rowIndex": 10739,
       "section": "NormalText",
       "rawKey": "monster_name_3001_22251|monstergallerycls_name_1014|monstergallery_name_2225|frame_name_2054|hallgoods_name_1090",
       "en": "Saltpeter Bat",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10739,
+      "rowIndex": 10740,
       "section": "NormalText",
       "rawKey": "monster_name_3001_31341|monster_name_3001_31342",
       "en": "Elite Shadowfire Swordguard",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10740,
+      "rowIndex": 10741,
       "section": "NormalText",
       "rawKey": "state_desc_33925_1",
       "en": "+ (n/100)% cooldown rate",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10746,
+      "rowIndex": 10747,
       "section": "NormalText",
       "rawKey": "state_name_33918|state_name_33938",
       "en": "New Dawn stack count",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10747,
+      "rowIndex": 10748,
       "section": "NormalText",
       "rawKey": "state_name_33919|state_name_33939",
       "en": "New Dawn bonus",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10748,
+      "rowIndex": 10749,
       "section": "NormalText",
       "rawKey": "talent_desc_3814_1",
       "en": "Gain 1 stack per Weapon Skill cast or per 16% Weapon Skill resource cost. At 60 stacks, fully restore Weapon Skill resource and refund 100% resource cost for 1.6s. Stacks can be gained again 6s after effect ends",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10749,
+      "rowIndex": 10750,
       "section": "NormalText",
       "rawKey": "talent_desc_3814_2",
       "en": "Gain 1 stack per Weapon Skill cast or per 12% Weapon Skill resource cost. At 60 stacks, fully restore Weapon Skill resource and refund 100% resource cost for 2.4s. Stacks can be gained again 6s after effect ends",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10750,
+      "rowIndex": 10751,
       "section": "NormalText",
       "rawKey": "talent_desc_3814_3",
       "en": "Gain 1 stack per Weapon Skill cast or per 10% Weapon Skill resource cost. At 60 stacks, fully restore Weapon Skill resource and refund 100% resource cost for 2.8s; duration is extended by 0.4s per Weapon Skill cast, up to 1.2s. Stacks can be gained again 6s after effect ends",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10751,
+      "rowIndex": 10752,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3814_1",
       "en": "Gain 1 stack per Weapon Skill cast or per 16% Weapon Skill resource cost. At 60 stacks, refund resource cost for 1.6s. Stacks can be gained again 6s after effect ends",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10752,
+      "rowIndex": 10753,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3814_2",
       "en": "Gain 1 stack per Weapon Skill cast or per 12% Weapon Skill resource cost. At 60 stacks, refund resource cost for 2.4s. Stacks can be gained again 6s after effect ends",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10753,
+      "rowIndex": 10754,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3814_3",
       "en": "Gain 1 stack per Weapon Skill cast or per 10% Weapon Skill resource cost. At 60 stacks, refund resource cost for 2.8s; duration is extended by 0.4s per Weapon Skill cast, up to 1.2s. Stacks can be gained again 6s after effect ends",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10754,
+      "rowIndex": 10755,
       "section": "NormalText",
       "rawKey": "state_desc_33919_1|state_desc_33939_1",
       "en": "Refund 100% Weapon Skill resources when casting Weapon Skill",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10755,
+      "rowIndex": 10756,
       "section": "NormalText",
       "rawKey": "talent_desc_3309_1",
       "en": "+40% Attack Speed for Iron Wing - Fire Mode. After Nona or Iron Wing launches a missile, +120% DMG of the next missile fired by the other one. (Up to 3 stacks)",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10756,
+      "rowIndex": 10757,
       "section": "NormalText",
       "rawKey": "talent_desc_3309_2",
       "en": "+80% Attack Speed for Iron Wing - Fire Mode. After Nona or Iron Wing launch a missile, +240% DMG of the next missile fired by the other one. (Up to 3 stacks)",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10757,
+      "rowIndex": 10758,
       "section": "NormalText",
       "rawKey": "talent_desc_3309_3",
       "en": "+120% Attack Speed for Iron Wing - Fire Mode. After Nona or Iron Wing launch a missile, +360% DMG of next missile fired by the other one. (Up to 5 stacks)",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10758,
+      "rowIndex": 10759,
       "section": "NormalText",
       "rawKey": "state_desc_33927_1",
       "en": "RoF +(n*8)%",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10759,
+      "rowIndex": 10760,
       "section": "NormalText",
       "rawKey": "state_desc_33930_1",
       "en": "+(n*lvl*120)% DMG of next [Hardwood Missile].",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10760,
+      "rowIndex": 10761,
       "section": "NormalText",
       "rawKey": "state_name_33931|state_name_33940",
       "en": "New Dawn CD",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10768,
+      "rowIndex": 10769,
       "section": "NormalText",
       "rawKey": "benediction_desc_13731",
       "en": "+100% Final DMG from Rune Stone effects. Obtain 1 stack per active point on Rune Stones, and 4 stacks per Rune Stone at max activation. Each stack increases Final DMG from Rune Stone effects by 8% (up to 50 stacks).",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10769,
+      "rowIndex": 10770,
       "section": "NormalText",
       "rawKey": "benediction_desc_13734",
       "en": "When first Obtaining this Spiritual Blessing, immediately Obtain 3 General Runic Energy. When a Rune Stone's energy points exceed activation limit, each overflow point increases player's final DMG dealt. The 1st point: +20% final DMG, each subsequent point: +5% less, min +5% (calculated independently per Rune Stone)",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10772,
+      "rowIndex": 10773,
       "section": "NormalText",
       "rawKey": "talent_intro_3312",
       "en": "Iron Wing gains DMG increase or DMG reduction based on its HP",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10773,
+      "rowIndex": 10774,
       "section": "NormalText",
       "rawKey": "state_name_33961|s7module_name_2015|state_name_39728",
       "en": "Weapon - Low-Frequency Critical",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10774,
+      "rowIndex": 10775,
       "section": "NormalText",
       "rawKey": "state_desc_33946_1",
       "en": "Iron Wing Assembly Time (n/100)s",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10775,
+      "rowIndex": 10776,
       "section": "NormalText",
       "rawKey": "state_desc_33952_1",
       "en": "Movement Speed +(n/100)%",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10776,
+      "rowIndex": 10777,
       "section": "NormalText",
       "rawKey": "state_desc_33954_1",
       "en": "Current bonus stacks: (n), +(n*dam/100)% Final DMG",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10777,
+      "rowIndex": 10778,
       "section": "NormalText",
       "rawKey": "state_desc_33962_1",
       "en": "Stack number (n), +((lvl+dam*n)/100)% Weapon Skill DMG",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10778,
+      "rowIndex": 10779,
       "section": "NormalText",
       "rawKey": "state_desc_39666_1|state_desc_39696_1|state_desc_39702_1",
       "en": "+(dam)% Skill DMG",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10805,
+      "rowIndex": 10806,
       "section": "NormalText",
       "rawKey": "sublime_lvdesc_6721_1|sublime_desc_6721",
       "en": "When Spiritual Flame hits an enemy, energy consumed will be accumulated. For every 1200 energy accumulated, +30% charging speed of Spiritual Flame, up to 3 stacks.",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10822,
+      "rowIndex": 10823,
       "section": "NormalText",
       "rawKey": "talent_intro_3319",
       "en": "Hold Secondary Skill for rapid fire. +5 Heat per shot, -4 Heat per 0.2s stop. Max Heat: 100. No cost when Heat <100. +50% fire rate at max Heat",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10823,
+      "rowIndex": 10824,
       "section": "NormalText",
       "rawKey": "talent_desc_3308_1",
       "en": "+200% Base DMG for [Hardwood Missile].",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10824,
+      "rowIndex": 10825,
       "section": "NormalText",
       "rawKey": "talent_desc_3308_2",
       "en": "+400% Base DMG for [Hardwood Missile].",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10825,
+      "rowIndex": 10826,
       "section": "NormalText",
       "rawKey": "talent_desc_3308_3",
       "en": "+600% Base DMG for [Hardwood Missile], +2m Explosion AoE.",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10826,
+      "rowIndex": 10827,
       "section": "NormalText",
       "rawKey": "talent_desc_3311_1",
       "en": "+4 [Hardwood Missile] capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 5 missiles.",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10827,
+      "rowIndex": 10828,
       "section": "NormalText",
       "rawKey": "talent_desc_3311_2",
       "en": "+8 [Hardwood Missile] capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 4 missiles.",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10828,
+      "rowIndex": 10829,
       "section": "NormalText",
       "rawKey": "talent_desc_3311_3",
       "en": "+12 [Hardwood Missile] capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 3 missiles. When the number of uses is full, the next missile by Iron Wing will consume 1 use and increase total DMG by 60%.",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10829,
+      "rowIndex": 10830,
       "section": "NormalText",
       "rawKey": "talent_desc_3316_1",
       "en": "+1% Weapon DMG for every 1% increase in Movement Speed. +20% Movement Speed when use a pistol.",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10830,
+      "rowIndex": 10831,
       "section": "NormalText",
       "rawKey": "talent_desc_3316_2",
       "en": "+2% Weapon DMG for every 1% increase in Movement Speed. +20% Movement Speed when use a pistol.",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10831,
+      "rowIndex": 10832,
       "section": "NormalText",
       "rawKey": "talent_desc_3316_3",
       "en": "+3% Weapon DMG for every 1% increase in Movement Speed. +40% Movement Speed when use a pistol.",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10832,
+      "rowIndex": 10833,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3308_3",
       "en": "DMG +600%, Explosion Range +2m",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10833,
+      "rowIndex": 10834,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3311_1",
       "en": "+4 Capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 5 missiles.",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10834,
+      "rowIndex": 10835,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3311_2",
       "en": "+8 Capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 4 missiles.",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10835,
+      "rowIndex": 10836,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3311_3",
       "en": "+12 Capacity. Restore 1 use of [Hardwood Missile] after Iron Wing launches 3 missiles. When the number of uses is full, the next missile by Iron Wing will consume 1 use and increase total DMG by 60%.",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10836,
+      "rowIndex": 10837,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3316_1",
       "en": "+1% Weapon DMG, +20% Movement Speed.",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10837,
+      "rowIndex": 10838,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3316_2",
       "en": "+2% Weapon DMG, +20% Movement Speed.",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10838,
+      "rowIndex": 10839,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3316_3",
       "en": "+3% Weapon DMG, +40% Movement Speed.",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10839,
+      "rowIndex": 10840,
       "section": "NormalText",
       "rawKey": "talent_intro_3314",
       "en": "Auto release [Mecha Drop] on Critical every interval. Pistol hits reduce interval. Store a portion of weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10840,
+      "rowIndex": 10841,
       "section": "NormalText",
       "rawKey": "talent_intro_3318",
       "en": "Increased Shield capacity. Shield begins regenerating immediately after breaking and cannot be interrupted. Regeneration effect has a cooldown",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10842,
+      "rowIndex": 10843,
       "section": "NormalText",
       "rawKey": "talent_name_3307|talent_name_3319",
       "en": "Heavy Modification",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10843,
+      "rowIndex": 10844,
       "section": "NormalText",
       "rawKey": "talent_name_3310",
       "en": "Shoulder Cannon Upgrade",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10844,
+      "rowIndex": 10845,
       "section": "NormalText",
       "rawKey": "talent_name_3311",
       "en": "Force Recovery",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10845,
+      "rowIndex": 10846,
       "section": "NormalText",
       "rawKey": "talent_name_3312",
       "en": "Adaptive Armor",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10846,
+      "rowIndex": 10847,
       "section": "NormalText",
       "rawKey": "talent_name_3314|state_name_33893",
       "en": "Charged Magazine",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10847,
+      "rowIndex": 10848,
       "section": "NormalText",
       "rawKey": "talent_name_5026",
       "en": "High-Explosive Powder",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10848,
+      "rowIndex": 10849,
       "section": "NormalText",
       "rawKey": "talent_name_5027|state_name_33956",
       "en": "Combined Arms",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10849,
+      "rowIndex": 10850,
       "section": "NormalText",
       "rawKey": "talent_desc_3307_1|talent_briefdesc_3307_1|talent_intro_3307",
       "en": "Hold the Secondary Skill button to rapidly fire the Secondary Skill. There is a 50% chance to consume no uses.",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10850,
+      "rowIndex": 10851,
       "section": "NormalText",
       "rawKey": "talent_desc_3310_1",
       "en": "Iron Wing - Fire Mode can launch 8 missiles consecutively from its shoulder cannon to attack enemies (numbers would be affected by attack speed). CD: 20s. -1s cooldown for every 1 missile launched by Nona or Iron Wing. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10851,
+      "rowIndex": 10852,
       "section": "NormalText",
       "rawKey": "talent_desc_3310_2",
       "en": "Iron Wing - Fire Mode can launch 12 missiles consecutively from its shoulder cannon to attack enemies (numbers would be affected by attack speed). CD: 15s. -1s cooldown for every 1 missile launched by Nona or Iron Wing. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10852,
+      "rowIndex": 10853,
       "section": "NormalText",
       "rawKey": "talent_desc_3310_3",
       "en": "Iron Wing - Fire Mode can launch 16 missiles consecutively from its shoulder cannon to attack enemies (numbers would be affected by attack speed). CD: 10s. -1s cooldown for every 1 missile launched by Nona or Iron Wing. Obtain 1 temporary shoulder cannon use after using [Redeployment].",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10853,
+      "rowIndex": 10854,
       "section": "NormalText",
       "rawKey": "talent_desc_3312_1|talent_briefdesc_3312_1",
       "en": "+100% DMG dealt when HP >50%. 20% DMG reduction when HP ≤50%",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10854,
+      "rowIndex": 10855,
       "section": "NormalText",
       "rawKey": "talent_desc_3312_2|talent_briefdesc_3312_2",
       "en": "+200% DMG dealt when HP >50%. 30% DMG reduction when HP ≤50%",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10855,
+      "rowIndex": 10856,
       "section": "NormalText",
       "rawKey": "talent_desc_3312_3|talent_briefdesc_3312_3",
       "en": "+150% DMG dealt, 20% DMG reduction. DMG increase effect doubles when HP >50%. DMG reduction effect doubles when HP ≤50%",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10856,
+      "rowIndex": 10857,
       "section": "NormalText",
       "rawKey": "talent_desc_3314_1",
       "en": "Auto release [Mecha Drop] on Critical every 15s. Each Pistol hit reduces interval by 0.2s. Store 10% Weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10857,
+      "rowIndex": 10858,
       "section": "NormalText",
       "rawKey": "talent_desc_3314_2",
       "en": "Auto release [Mecha Drop] on Critical every 13s. Each Pistol hit reduces interval by 0.3s. Store 15% Weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10858,
+      "rowIndex": 10859,
       "section": "NormalText",
       "rawKey": "talent_desc_3314_3",
       "en": "Auto release [Mecha Drop] on Critical every 10s. Each Pistol hit reduces interval by 0.5s. Store 20% Weapon DMG. On release, Cost all stored DMG to deal equal True DMG to hit enemies. Refund 30% stored DMG if hitting fewer than 3 enemies",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10859,
+      "rowIndex": 10860,
       "section": "NormalText",
       "rawKey": "talent_desc_3315_1",
       "en": "+20% Lucky Shot Chance on Pistol Critical. Triggering Lucky Shot causes bullets to ricochet, dealing 8% DMG per hit. Max 2/4 ricochets for 2x/3x CritX",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10860,
+      "rowIndex": 10861,
       "section": "NormalText",
       "rawKey": "talent_desc_3315_2",
       "en": "+40% Lucky Shot Chance on Pistol Critical. Triggering Lucky Shot causes bullets to ricochet, dealing 10% DMG per hit. Max 3/5 ricochets for 2x/3x CritX",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10861,
+      "rowIndex": 10862,
       "section": "NormalText",
       "rawKey": "talent_desc_3315_3",
       "en": "When Pistol lands a Critical, +60% Lucky Shot Chance for 3s. When a Lucky Shot is triggered, the bullet ricochets, dealing 12% DMG per hit. If the Lucky Shot deals 2x/3x/4x DMG, it ricochets up to 4/6/9 times.",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10862,
+      "rowIndex": 10863,
       "section": "NormalText",
       "rawKey": "talent_desc_3318_1",
       "en": "+10 Shield capacity. Shield regenerates for 3s immediately after breaking, cannot be interrupted. CD: 20s",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10863,
+      "rowIndex": 10864,
       "section": "NormalText",
       "rawKey": "talent_desc_3318_2",
       "en": "+20 Shield capacity. Shield regenerates for 5s immediately after breaking, cannot be interrupted. CD: 15s",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10864,
+      "rowIndex": 10865,
       "section": "NormalText",
       "rawKey": "talent_desc_3318_3|talent_briefdesc_3318_3",
       "en": "+30 Shield capacity. Shield fully restores immediately after breaking. Regeneration lasts 5s. CD: 10s",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10865,
+      "rowIndex": 10866,
       "section": "NormalText",
       "rawKey": "talent_desc_5026_1|talent_intro_5026",
       "en": "Iron Wing switches to Cannon Mode when above 20% HP in Fire Mode. Cannon Mode: Each shot Costs 8% max HP, attacks become lobbed dealing 300% DMG. Shoulder Cannon Upgrade fires half missiles. Attack Speed bonuses become Ineffective. Per 1% Ineffective Attack Speed, Hardwood Missile final DMG +1%. Per 50% Ineffective Attack Speed, Explosion Range +1m",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10866,
+      "rowIndex": 10867,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3309_1",
       "en": "+40% Attack Speed, +120% DMG of the next missile fired by the other one. (Up to 3 stacks)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10867,
+      "rowIndex": 10868,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3309_2",
       "en": "+80% Attack Speed, +240% DMG of the next missile fired by the other one. (Up to 3 stacks)",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10868,
+      "rowIndex": 10869,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3309_3",
       "en": "+120% Attack Speed, +360% DMG of the next missile fired by the other one. (Up to 5 stacks)",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10869,
+      "rowIndex": 10870,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3310_1",
       "en": "Shoulder cannon can launch 8 missiles consecutively (numbers would be affected by attack speed). CD: 20s. -1s cooldown for every 1 missile launched by Nona or Iron Wing.",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10870,
+      "rowIndex": 10871,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3310_2",
       "en": "Shoulder cannon can launch 12 missiles consecutively (numbers would be affected by attack speed). CD 15s. -1s cooldown for every 1 missile launched by Nona or Iron Wing.",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10871,
+      "rowIndex": 10872,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3310_3",
       "en": "Shoulder cannon can launch 16 missiles consecutively (numbers would be affected by attack speed). CD 10s. -1s cooldown for every 1 missile launched by Nona or Iron Wing.",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10872,
+      "rowIndex": 10873,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3314_1",
       "en": "Auto release [Mecha Drop] on Critical every 15s. Each Pistol hit reduces interval by 0.2s. Store 10% Weapon DMG",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10873,
+      "rowIndex": 10874,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3314_2",
       "en": "Auto release [Mecha Drop] on Critical every 13s. Each Pistol hit reduces interval by 0.3s. Store 15% Weapon DMG",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10874,
+      "rowIndex": 10875,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3314_3",
       "en": "Auto release [Mecha Drop] on Critical every 10s. Each Pistol hit reduces interval by 0.5s. Store 20% Weapon DMG",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10875,
+      "rowIndex": 10876,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3315_1",
       "en": "+20% Lucky Shot Chance. Triggering Lucky Shot causes bullets to ricochet, dealing 8% DMG per hit. Max 2/4 ricochets for 2x/3x CritX",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10876,
+      "rowIndex": 10877,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3315_2",
       "en": "+40% Lucky Shot Chance. Triggering Lucky Shot causes bullets to ricochet, dealing 10% DMG per hit. Max 3/5 ricochets for 2x/3x CritX",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10877,
+      "rowIndex": 10878,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3315_3",
       "en": "+60% Lucky Shot Chance for 3s, and when Lucky Shot triggers, bullets ricochet, each dealing 12% DMG. Lucky Shot deals 2x/3x/4x or more DMG, ricochets up to 4/6/9 times",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10878,
+      "rowIndex": 10879,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3318_1",
       "en": "+10 Shield capacity. Regeneration lasts 3s. CD: 20s",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10879,
+      "rowIndex": 10880,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3318_2",
       "en": "+20 Shield capacity. Regeneration lasts 5s. CD: 15s",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10880,
+      "rowIndex": 10881,
       "section": "NormalText",
       "rawKey": "talent_intro_3315",
       "en": "On Pistol Critical, gain Lucky Shot Chance. Triggering Lucky Shot causes bullets to ricochet. Ricochet count scales with Lucky Shot CritX",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10881,
+      "rowIndex": 10882,
       "section": "NormalText",
       "rawKey": "talent_intro_3317",
       "en": "Each Pistol Critical grants 1 stack (max 10). Next non-weakspot hit becomes Critical. +20% Critical DMG when stacks reach 5",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10891,
+      "rowIndex": 10892,
       "section": "NormalText",
       "rawKey": "state_name_33928|s7module_name_2044",
       "en": "Meteor - Meteor Core",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10892,
+      "rowIndex": 10893,
       "section": "NormalText",
       "rawKey": "state_name_33946|benediction_name_13540",
       "en": "Suicide Device",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10893,
+      "rowIndex": 10894,
       "section": "NormalText",
       "rawKey": "state_name_33962|s7module_name_2088|state_name_39701|state_name_39703",
       "en": "Weapon - Weapon Skill",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10894,
+      "rowIndex": 10895,
       "section": "NormalText",
       "rawKey": "state_desc_1015_1",
       "en": "Lucky Shot Chance +(n*5)%",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10895,
+      "rowIndex": 10896,
       "section": "NormalText",
       "rawKey": "state_desc_1909_1",
       "en": "CritX +(n*0.4)x. RoF +(n*8)%",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10896,
+      "rowIndex": 10897,
       "section": "NormalText",
       "rawKey": "state_desc_39667_1|state_desc_39720_1",
       "en": "+40% Fire DMG",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10897,
+      "rowIndex": 10898,
       "section": "NormalText",
       "rawKey": "state_desc_39668_1|state_desc_39721_1",
       "en": "+40% Lightning DMG",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10898,
+      "rowIndex": 10899,
       "section": "NormalText",
       "rawKey": "state_desc_39669_1|state_desc_39722_1",
       "en": "+40% Corrosion DMG",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10899,
+      "rowIndex": 10900,
       "section": "NormalText",
       "rawKey": "state_desc_39670_1",
       "en": "+(n*Dam)% Skill DMG",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10900,
+      "rowIndex": 10901,
       "section": "NormalText",
       "rawKey": "state_desc_39671_1",
       "en": "RoF +(dam*n)%",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10901,
+      "rowIndex": 10902,
       "section": "NormalText",
       "rawKey": "state_desc_39674_1",
       "en": "Deals additional True DMG equal to (dam)% of Secondary Skill DMG",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10902,
+      "rowIndex": 10903,
       "section": "NormalText",
       "rawKey": "state_desc_39678_1",
       "en": "Movement speed +(dam)%",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10903,
+      "rowIndex": 10904,
       "section": "NormalText",
       "rawKey": "state_desc_39679_1",
       "en": "CritX +(0.1*n)x.",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10904,
+      "rowIndex": 10905,
       "section": "NormalText",
       "rawKey": "state_desc_39681_1",
       "en": "+(dam)% DMG dealt by Iron Wing, +(cdrate)% Attack Speed, Movement Speed, and Attack Range",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10905,
+      "rowIndex": 10906,
       "section": "NormalText",
       "rawKey": "state_desc_39685_1",
       "en": "+(30*n)% DMG for next shot",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10906,
+      "rowIndex": 10907,
       "section": "NormalText",
       "rawKey": "state_desc_39686_1",
       "en": "Next shot's final DMG increased by (n/100)%",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10907,
+      "rowIndex": 10908,
       "section": "NormalText",
       "rawKey": "benediction_name_13731|state_name_33954",
       "en": "Runic Echo",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10908,
+      "rowIndex": 10909,
       "section": "NormalText",
       "rawKey": "benediction_name_13734",
       "en": "Charge Overload",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10909,
+      "rowIndex": 10910,
       "section": "NormalText",
       "rawKey": "benediction_name_13735",
       "en": "Runic Energy Surge",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10910,
+      "rowIndex": 10911,
       "section": "NormalText",
       "rawKey": "benediction_desc_13735",
       "en": "+1 total point for Runic Energy sold in Store. When first obtaining this Spiritual Blessing, +1 total point to All existing Runic Energy (each direction's points do not exceed 5). Points gained this way are lost if this Spiritual Blessing is lost.",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11123,
+      "rowIndex": 11124,
       "section": "NormalText",
       "rawKey": "state_desc_39687_1",
       "en": "Element DMG +(dam)%",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11124,
+      "rowIndex": 11125,
       "section": "NormalText",
       "rawKey": "state_desc_39688_1",
       "en": "Lucky Shot Chance increased by (n*dam)%",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11125,
+      "rowIndex": 11126,
       "section": "NormalText",
       "rawKey": "state_desc_39689_1",
       "en": "+(dam+n*lvl)% Elemental Effect Chance",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11126,
+      "rowIndex": 11127,
       "section": "NormalText",
       "rawKey": "state_desc_39690_1",
       "en": "RoF increased by (n*dam)%",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11127,
+      "rowIndex": 11128,
       "section": "NormalText",
       "rawKey": "state_desc_39691_1",
       "en": "Weapon DMG increased by (dam)%, RoF increased by (cdrate)%",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11128,
+      "rowIndex": 11129,
       "section": "NormalText",
       "rawKey": "state_desc_39692_1",
       "en": "CritX additionally increased by (n*dam/10000)x",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11129,
+      "rowIndex": 11130,
       "section": "NormalText",
       "rawKey": "state_desc_39694_1",
       "en": "Next Primary Skill final DMG +(n)%",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11130,
+      "rowIndex": 11131,
       "section": "NormalText",
       "rawKey": "state_desc_39695_1",
       "en": "Next Primary Skill final DMG +(dam)%",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11131,
+      "rowIndex": 11132,
       "section": "NormalText",
       "rawKey": "state_desc_39698_1",
       "en": "+ (n*dam)% Primary Skill DMG",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11132,
+      "rowIndex": 11133,
       "section": "NormalText",
       "rawKey": "state_desc_39703_1",
       "en": "Weapon final DMG increased by (n*lvl)%",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11133,
+      "rowIndex": 11134,
       "section": "NormalText",
       "rawKey": "state_desc_39704_1",
       "en": "-(cdrate)% Primary Skill CD",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11225,
+      "rowIndex": 11226,
       "section": "NormalText",
       "rawKey": "state_desc_39700_1",
       "en": "+(n*dam/100)% Skill DMG",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11226,
+      "rowIndex": 11227,
       "section": "NormalText",
       "rawKey": "state_desc_39702_2|state_desc_39702_3",
       "en": "+(dam)% Skill DMG, +(cdrate)% Movement Speed",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11228,
+      "rowIndex": 11229,
       "section": "NormalText",
       "rawKey": "state_name_39710|settinginfopc_name_126",
       "en": "Brisk Steps",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11229,
+      "rowIndex": 11230,
       "section": "NormalText",
       "rawKey": "state_desc_39699_1",
       "en": "Dealing Primary Skill DMG to an enemy increases its Primary Skill DMG taken by (dam/100+n*lvl/100)%",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11240,
+      "rowIndex": 11241,
       "section": "NormalText",
       "rawKey": "state_desc_33947_1",
       "en": "+(n*8)% Total DMG",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11241,
+      "rowIndex": 11242,
       "section": "NormalText",
       "rawKey": "state_desc_39707_1",
       "en": "+(n*dam)% Secondary Skill Final DMG",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11245,
+      "rowIndex": 11246,
       "section": "NormalText",
       "rawKey": "talent_desc_5419_3",
       "en": "+4%/8%/12% DMG Resistance for every normal enemy/elite/ boss within 10 meters.",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11246,
+      "rowIndex": 11247,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_5419_3",
       "en": "+4%/8%/12% DMG Resistance.",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11247,
+      "rowIndex": 11248,
       "section": "NormalText",
       "rawKey": "talent_intro_5426",
       "en": "Decrease Reload Time and increase Attack Speed when reloading an empty magazine.",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11248,
+      "rowIndex": 11249,
       "section": "NormalText",
       "rawKey": "state_desc_33928_1",
       "en": "[Meteor] Final DMG +(n*dam)%",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11249,
+      "rowIndex": 11250,
       "section": "NormalText",
       "rawKey": "state_desc_33948_1",
       "en": "Next [Meteor] [Fire Ring] final DMG increased by (n*dam/100)%",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11250,
+      "rowIndex": 11251,
       "section": "NormalText",
       "rawKey": "state_desc_39667_3",
       "en": "Fire DMG +160%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11251,
+      "rowIndex": 11252,
       "section": "NormalText",
       "rawKey": "state_desc_39668_3|seasonpassive_desc_4007_51608_4|state_desc_39721_4",
       "en": "+160% Lightning DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Lightning DMG",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11252,
+      "rowIndex": 11253,
       "section": "NormalText",
       "rawKey": "state_desc_39669_3|seasonpassive_desc_4007_51609_4|state_desc_39722_4",
       "en": "+160% Corrosion DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Corrosion DMG",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11253,
+      "rowIndex": 11254,
       "section": "NormalText",
       "rawKey": "state_desc_39713_1",
       "en": "+(n*lvl/100)% Weapon DMG",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11254,
+      "rowIndex": 11255,
       "section": "NormalText",
       "rawKey": "state_desc_39714_1",
       "en": "+(dam/100)% skill DMG",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11255,
+      "rowIndex": 11256,
       "section": "NormalText",
       "rawKey": "state_desc_39715_1",
       "en": "+(dam*n/100)% skill DMG",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11256,
+      "rowIndex": 11257,
       "section": "NormalText",
       "rawKey": "state_desc_39716_1",
       "en": "After dealing Secondary Skill DMG (cdrate) times, the next Secondary Skill's Final DMG +(dam/100)%",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11304,
+      "rowIndex": 11305,
       "section": "NormalText",
       "rawKey": "talent_desc_3319_1|talent_briefdesc_3319_1",
       "en": "Hold Secondary Skill for rapid fire. +5 Heat per shot, -4 Heat per 0.2s stop. Max Heat: 100. No cost when Heat <100. +50% fire rate at max Heat",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11311,
+      "rowIndex": 11312,
       "section": "NormalText",
       "rawKey": "state_desc_8160_1",
       "en": "-50% Reload Time",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11312,
+      "rowIndex": 11313,
       "section": "NormalText",
       "rawKey": "talent_desc_5426_1",
       "en": "-30% Reload Time, +30% Attack Speed of for 4s when reloading an empty magazine.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11313,
+      "rowIndex": 11314,
       "section": "NormalText",
       "rawKey": "talent_desc_5426_2",
       "en": "-40% Reload Time, +45% Attack Speed of for 4s when reloading an empty magazine.",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11314,
+      "rowIndex": 11315,
       "section": "NormalText",
       "rawKey": "talent_desc_5426_3",
       "en": "-60% Reload Time, +60% Attack Speed of for 6s when reloading an empty magazine.",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11318,
+      "rowIndex": 11319,
       "section": "NormalText",
       "rawKey": "state_desc_39667_4|seasonpassive_desc_4007_51607_5|state_desc_39720_5",
       "en": "+200% Fire DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG, and Fire DMG counter effect +25%",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11319,
+      "rowIndex": 11320,
       "section": "NormalText",
       "rawKey": "state_desc_39668_4|seasonpassive_desc_4007_51608_5|state_desc_39721_5",
       "en": "+200% Lightning DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Lightning DMG, and Lightning DMG counter effect +25%",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11320,
+      "rowIndex": 11321,
       "section": "NormalText",
       "rawKey": "state_desc_39669_4|seasonpassive_desc_4007_51609_5|state_desc_39722_5",
       "en": "+200% Corrosion DMG. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Corrosion DMG, and Corrosion DMG counter effect +25%",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11322,
+      "rowIndex": 11323,
       "section": "NormalText",
       "rawKey": "state_desc_33956_1",
       "en": "Can remotely rescue Iron Wing.",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11326,
+      "rowIndex": 11327,
       "section": "NormalText",
       "rawKey": "state_desc_33934_1",
       "en": "Current Lightning Blade count: (n)",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11327,
+      "rowIndex": 11328,
       "section": "NormalText",
       "rawKey": "state_desc_39701_1",
       "en": "+(n*lvl)% Weapon DMG",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11328,
+      "rowIndex": 11329,
       "section": "NormalText",
       "rawKey": "state_desc_39708_1",
       "en": "Celestial Broken stacks: (n)",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11343,
+      "rowIndex": 11344,
       "section": "NormalText",
       "rawKey": "state_desc_39723_1",
       "en": "Stored overflow damage (dam)",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11344,
+      "rowIndex": 11345,
       "section": "NormalText",
       "rawKey": "state_desc_39711_3|state_desc_39711_4|state_desc_39711_5",
       "en": "+(cdrate/100)% Primary Skill final DMG, (dam/100)% chance for Primary Skill to deal 1 extra instance of damage",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11345,
+      "rowIndex": 11346,
       "section": "NormalText",
       "rawKey": "state_desc_39712_1|state_desc_39712_2",
       "en": "+(cdrate/100)% Secondary Skill DMG",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11346,
+      "rowIndex": 11347,
       "section": "NormalText",
       "rawKey": "state_desc_39712_3|state_desc_39712_4|state_desc_39712_5",
       "en": "+(cdrate/100+dam/100)% Secondary Skill DMG",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11347,
+      "rowIndex": 11348,
       "section": "NormalText",
       "rawKey": "state_desc_39728_1",
       "en": "+(n*34)% chance to Critical on next shot",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11351,
+      "rowIndex": 11352,
       "section": "NormalText",
       "rawKey": "state_desc_39729_1",
       "en": "+(dam/100+n*lvl/100)% DMG from Explosion Effect, Manipulation Effect increase DMG taken by target by (dam/100+n*lvl/100)%, +(dam/100+n*lvl/100)% trigger frequency for Miasma Effect",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11352,
+      "rowIndex": 11353,
       "section": "NormalText",
       "rawKey": "state_desc_39730_1",
       "en": "(n)% chance to Obtain an additional point when gaining Weapon Skill resources",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11353,
+      "rowIndex": 11354,
       "section": "NormalText",
       "rawKey": "talent_desc_5027_1|talent_intro_5027",
       "en": "Mecha Drop taunts enemies within 10m of Nona. Enemies within 10m of Iron Wing and taunted enemies are Pinged exposing weak points. Nona deals +200% Weapon DMG and +100% Lucky Shot Chance to Pinged enemies. Nona can remotely revive Iron Wing instantly with 60s CD. CD -1s per Lucky Shot triggered",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11354,
+      "rowIndex": 11355,
       "section": "NormalText",
       "rawKey": "state_desc_33941_1",
       "en": "[Gale] Total Damage Instances: (n)",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11355,
+      "rowIndex": 11356,
       "section": "NormalText",
       "rawKey": "state_desc_33951_1",
       "en": "Ammo Consumption Stacks: (n)",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11358,
+      "rowIndex": 11359,
       "section": "NormalText",
       "rawKey": "state_desc_39667_2|state_desc_39720_3",
       "en": "Fire DMG +120%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11359,
+      "rowIndex": 11360,
       "section": "NormalText",
       "rawKey": "state_desc_39709_1",
       "en": "Current stack number: (n)",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11360,
+      "rowIndex": 11361,
       "section": "NormalText",
       "rawKey": "state_desc_39711_1|state_desc_39711_2",
       "en": "+(cdrate/100)% Primary Skill DMG",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11361,
+      "rowIndex": 11362,
       "section": "NormalText",
       "rawKey": "state_desc_39720_4|seasonpassive_desc_4007_51607_4",
       "en": "Fire DMG +160%. Converts non-attribute Primary Skill and Secondary Skill DMG Type to Fire DMG",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11366,
+      "rowIndex": 11367,
       "section": "NormalText",
       "rawKey": "state_name_39679",
       "en": "Purgator Exclusive Inscription",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11368,
+      "rowIndex": 11369,
       "section": "NormalText",
       "rawKey": "state_desc_32658_1",
       "en": "Max Shield +(dam)",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11369,
+      "rowIndex": 11370,
       "section": "NormalText",
       "rawKey": "monster_name_3001_23861|summon_name_3001_1054|monstergallerycls_name_6011|monstergallery_name_2386",
       "en": "Bird Knight",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11370,
+      "rowIndex": 11371,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3805_2",
       "en": "+15 Shield, +15 Max Shield for 2s. [Leaf Spirit] taunts enemies within 5m on spawn.",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11371,
+      "rowIndex": 11372,
       "section": "NormalText",
       "rawKey": "state_desc_39710_1",
       "en": "Minimum Movement Speed temporarily increased, disappears after switching stages",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11387,
+      "rowIndex": 11388,
       "section": "NormalText",
       "rawKey": "state_desc_39738_1",
       "en": "The next (n) shots deal AOE DMG",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11388,
+      "rowIndex": 11389,
       "section": "NormalText",
       "rawKey": "state_desc_39755_1",
       "en": "Restores (dam/100)% of Total Max HP per second.",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11389,
+      "rowIndex": 11390,
       "section": "NormalText",
       "rawKey": "state_desc_39757_1",
       "en": "Primary Skill CD -(cdrate)%, DMG +(dam)%",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11390,
+      "rowIndex": 11391,
       "section": "NormalText",
       "rawKey": "state_desc_39760_1",
       "en": "Piercing Aura DMG +(n)%",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11395,
+      "rowIndex": 11396,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21351|monstergallerycls_name_6010|monstergallery_name_2135",
       "en": "Silverhook Ape",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11471,
+      "rowIndex": 11472,
       "section": "NormalText",
       "rawKey": "state_desc_39758_1",
       "en": "Movement Speed +(dam)%",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11472,
+      "rowIndex": 11473,
       "section": "NormalText",
       "rawKey": "state_desc_39770_1",
       "en": "Total consumed (n)",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11473,
+      "rowIndex": 11474,
       "section": "NormalText",
       "rawKey": "state_desc_39772_1",
       "en": "Secondary range +(n/100)%",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11481,
+      "rowIndex": 11482,
       "section": "NormalText",
       "rawKey": "monster_name_3001_23871|monster_name_3001_23862|monstergallery_name_2387",
       "en": "Yellow-Brow Gunner",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11501,
+      "rowIndex": 11502,
       "section": "NormalText",
       "rawKey": "state_desc_39761_1",
       "en": "Overload Stacks: (n)",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11502,
+      "rowIndex": 11503,
       "section": "NormalText",
       "rawKey": "state_desc_39764_1|state_desc_39764_2",
       "en": "Secondary Skill Final DMG +(n*dam)%",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11503,
+      "rowIndex": 11504,
       "section": "NormalText",
       "rawKey": "state_desc_39764_3|state_desc_39764_4",
       "en": "Secondary Skill Final DMG +(n*dam)%, Secondary Skill range and target count +(n*cdrate)%",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11506,
+      "rowIndex": 11507,
       "section": "NormalText",
       "rawKey": "monster_name_3001_23881|monster_name_3001_23863",
       "en": "Snow Bird",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11508,
+      "rowIndex": 11509,
       "section": "NormalText",
       "rawKey": "state_desc_33945_1",
       "en": "Lightning Blade Enhancement Chance +(n)%",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11510,
+      "rowIndex": 11511,
       "section": "NormalText",
       "rawKey": "talent_intro_3901",
       "en": "Gain [Scattered Radiance] upon entering Flight. When [Moon Radiance] is above a certain value, shooting consumes [Moon Radiance] and grants [Scattered Radiance]",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11513,
+      "rowIndex": 11514,
       "section": "NormalText",
       "rawKey": "talent_desc_3907_1",
       "en": "[Star Toss] and [<link=\"18\"><u>Star Pivot</u></link>] Base DMG +200%",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11514,
+      "rowIndex": 11515,
       "section": "NormalText",
       "rawKey": "talent_desc_3907_2",
       "en": "[Star Toss] and [<link=\"18\"><u>Star Pivot</u></link>] Base DMG +400%, DMG range +1m",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11515,
+      "rowIndex": 11516,
       "section": "NormalText",
       "rawKey": "talent_desc_3907_3",
       "en": "[Star Toss] and [<link=\"18\"><u>Star Pivot</u></link>] Base DMG +600%, DMG range +2m",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11516,
+      "rowIndex": 11517,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3907_3",
       "en": "+600% Base DMG, +2m DMG range",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11517,
+      "rowIndex": 11518,
       "section": "NormalText",
       "rawKey": "talent_intro_3907",
       "en": "[Star Toss] and [Star Pivot] Base DMG increased",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11528,
+      "rowIndex": 11529,
       "section": "NormalText",
       "rawKey": "monster_name_3001_24031|monstergallerycls_name_6009|monstergallery_name_2403",
       "en": "Sun-Eclipse Ship",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11529,
+      "rowIndex": 11530,
       "section": "NormalText",
       "rawKey": "talent_desc_3901_1",
       "en": "Obtain 2 [<link=\"19\"><u>Scattered Radiance</u></link>] stacks when entering Flight. When [Moon Radiance] is above 100, firing consumes 100 [Moon Radiance] and grants 2 [Scattered Radiance] stacks",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11530,
+      "rowIndex": 11531,
       "section": "NormalText",
       "rawKey": "talent_desc_3901_2",
       "en": "Gain 3 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>] upon entering Flight. When [Moon Radiance] is over 100, firing consumes 100 [Moon Radiance] and grants 3 stacks of [Scattered Radiance]",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11531,
+      "rowIndex": 11532,
       "section": "NormalText",
       "rawKey": "talent_desc_3901_3",
       "en": "Gain 4 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>] when entering Flight. When [Moon Radiance] is greater than 90, firing will cost 90 [Moon Radiance] and gain 4 stacks of [Scattered Radiance]",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11532,
+      "rowIndex": 11533,
       "section": "NormalText",
       "rawKey": "talent_desc_3902_2",
       "en": "Shot Counts required to obtain [<link=\"19\"><u>Scattered Radiance</u></link>] -1. When consuming [Scattered Radiance], that shot deals +150% DMG, Projectiles +1",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11533,
+      "rowIndex": 11534,
       "section": "NormalText",
       "rawKey": "talent_desc_3902_3",
       "en": "Shot Counts required to obtain [<link=\"19\"><u>Scattered Radiance</u></link>] -1. When consuming [Scattered Radiance], that shot deals +200% DMG, Projectiles +2",

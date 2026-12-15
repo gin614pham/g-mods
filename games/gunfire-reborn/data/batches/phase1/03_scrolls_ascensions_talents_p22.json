@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 11534,
+      "rowIndex": 11535,
       "section": "NormalText",
       "rawKey": "talent_desc_3903_1",
       "en": "During Flight, gain 1 stack per second (up to 15 stacks), +5% Lucky Shot Chance, lasting 10s",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11535,
+      "rowIndex": 11536,
       "section": "NormalText",
       "rawKey": "talent_desc_3903_2",
       "en": "During Flight, gain 1 stack per second (up to 15 stacks), +7.5% Lucky Shot Chance, lasting 10s",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11536,
+      "rowIndex": 11537,
       "section": "NormalText",
       "rawKey": "talent_desc_3903_3",
       "en": "During Flight, gain 1 stack per second (up to 15 stacks), +10% Lucky Shot Chance, lasting 15s. At max stacks, Movement Speed +30%",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11537,
+      "rowIndex": 11538,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3901_1",
       "en": "Obtain 2 stacks of [Scattered Radiance]. When above 100, firing will consume 100 [Moon Radiance] and obtain 2 stacks of [Scattered Radiance]",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11538,
+      "rowIndex": 11539,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3901_2",
       "en": "Gain 3 stacks of [Scattered Radiance]. When over 100, firing will Cost 100 [Moon Radiance] and gain 3 stacks of [Scattered Radiance]",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11539,
+      "rowIndex": 11540,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3901_3",
       "en": "Gain 4 stacks of [Scattered Radiance]. When over 90, firing consumes 90 [Moon Radiance] and gains 4 stacks of [Scattered Radiance]",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11540,
+      "rowIndex": 11541,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3902_2",
       "en": "+150% DMG, +1 Projectile",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11541,
+      "rowIndex": 11542,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3902_3",
       "en": "+200% DMG, +2 Projectiles",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11542,
+      "rowIndex": 11543,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3903_1",
       "en": "Each stack grants +5% Lucky Shot Chance for 10s",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11543,
+      "rowIndex": 11544,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3903_2",
       "en": "Each stack grants +7.5% Lucky Shot Chance for 10s",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11544,
+      "rowIndex": 11545,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3903_3",
       "en": "Each stack grants +10% Lucky Shot Chance for 15s. At max stacks, +30% Movement Speed",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11545,
+      "rowIndex": 11546,
       "section": "NormalText",
       "rawKey": "talent_intro_3902",
       "en": "-1 to the Shot Counts required to Obtain [Scattered Radiance]. When [Scattered Radiance] is consumed, the DMG of that shot is increased",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11546,
+      "rowIndex": 11547,
       "section": "NormalText",
       "rawKey": "talent_intro_3903",
       "en": "During Flight, gain 1 stack per second (up to 15 stacks), increasing Lucky Shot Chance",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11547,
+      "rowIndex": 11548,
       "section": "NormalText",
       "rawKey": "talent_intro_3904",
       "en": "Gaining [Scattered Radiance] grants counts. Weapons can consume counts to continue firing when the Magazine is empty. Each count consumed extends Flight duration by 1s",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11550,
+      "rowIndex": 11551,
       "section": "NormalText",
       "rawKey": "talent_desc_2601_1",
       "en": "[Note Bubble]'s Base DMG +200%",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11551,
+      "rowIndex": 11552,
       "section": "NormalText",
       "rawKey": "talent_desc_2601_2",
       "en": "+400% [Note Bubble] Base DMG",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11552,
+      "rowIndex": 11553,
       "section": "NormalText",
       "rawKey": "talent_desc_2601_3",
       "en": "+600% [Note Bubble] Base DMG, +50% Explosion Range",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11553,
+      "rowIndex": 11554,
       "section": "NormalText",
       "rawKey": "talent_desc_2602_1",
       "en": "-20% [Rhythm] generation interval, [Ensemble] duration +1s",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11554,
+      "rowIndex": 11555,
       "section": "NormalText",
       "rawKey": "talent_desc_2602_2",
       "en": "-40% [Rhythm] generation interval, +2s [Ensemble] duration",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11555,
+      "rowIndex": 11556,
       "section": "NormalText",
       "rawKey": "talent_desc_2602_3",
       "en": "[Rhythm] generation interval reduced by 60%, [Ensemble] duration +3s. During [Ensemble], each [Note Bubble] generated increases [Note Bubble] DMG by 20% (up to 200%)",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11556,
+      "rowIndex": 11557,
       "section": "NormalText",
       "rawKey": "talent_desc_2603_1",
       "en": "+20% DMG per 1 stack of [Rhythm] stack limit",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11557,
+      "rowIndex": 11558,
       "section": "NormalText",
       "rawKey": "talent_desc_2603_2",
       "en": "+40% DMG dealt per 1 stack in [Rhythm]'s stack limit",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11558,
+      "rowIndex": 11559,
       "section": "NormalText",
       "rawKey": "talent_desc_2603_3",
       "en": "+60% DMG per stack of [Rhythm] stack limit. After turning [Ensemble] On, immediately Obtain [Rhythm] stacks equal to the stack limit",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11559,
+      "rowIndex": 11560,
       "section": "NormalText",
       "rawKey": "talent_desc_2604_1",
       "en": "During [Ensemble], every 2 [Note Bubbles] spawned grants 1 extra [Note Bubble]. +1 max stack of [Rhythm]",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11560,
+      "rowIndex": 11561,
       "section": "NormalText",
       "rawKey": "talent_desc_2604_2",
       "en": "During [Ensemble], each time a [Note Bubble] is generated, gain 1 additional [Note Bubble]. [Rhythm] stack limit +2",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11561,
+      "rowIndex": 11562,
       "section": "NormalText",
       "rawKey": "talent_desc_2604_3",
       "en": "During [Ensemble], each time a [Note Bubble] is generated, gain 2 extra [Note Bubbles]. +3 max [Rhythm] stacks. Outside of [Ensemble], gaining 1 [Rhythm] stack generates 1 [Note Bubble]",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11562,
+      "rowIndex": 11563,
       "section": "NormalText",
       "rawKey": "talent_desc_2605_1",
       "en": "Each time a [Note Bubble] is spawned or popped, restores 5 Shield; during [Ensemble], an extra +5 Shield and gains 1 Overshield",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11563,
+      "rowIndex": 11564,
       "section": "NormalText",
       "rawKey": "talent_desc_2605_2",
       "en": "Each time a [Note Bubble] is created or destroyed, restore 10 Shield; +5 additional during [Ensemble], and Obtain 2 Overshield",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11564,
+      "rowIndex": 11565,
       "section": "NormalText",
       "rawKey": "talent_desc_2605_3",
       "en": "Each time a [Note Bubble] is created or destroyed, restore 15 Shield; +5 additional during [Ensemble], and Obtain 3 Overshield",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11565,
+      "rowIndex": 11566,
       "section": "NormalText",
       "rawKey": "talent_desc_2607_1",
       "en": "When [Chord] stacks are 8 or more, -30% weapon charge time, +1 max charge Level. For each charge Level completed, Fire 1 extra shot",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11566,
+      "rowIndex": 11567,
       "section": "NormalText",
       "rawKey": "talent_desc_2607_2",
       "en": "When [Chord] has at least 6 stacks, Weapon charge time is reduced by 40% and max charge Level is increased by 2. For each charge Level completed, Fire 1 extra shot",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11567,
+      "rowIndex": 11568,
       "section": "NormalText",
       "rawKey": "talent_desc_2607_3",
       "en": "When [Chord] has at least 4 stacks, Weapon charge time is reduced by 50% and max charge Level is increased by 3. For each charge Level completed, Fire 1 extra shot",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11568,
+      "rowIndex": 11569,
       "section": "NormalText",
       "rawKey": "talent_desc_2608_1",
       "en": "[Chord] stacks consumed when firing a charge Weapon have a 20% chance to be Refunded; on a successful Refund, the next shot's Final DMG +20%",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11569,
+      "rowIndex": 11570,
       "section": "NormalText",
       "rawKey": "talent_desc_2608_2",
       "en": "[Chord] stacks consumed when firing a charged weapon have a 40% chance to be Refunded. On a successful Refund, the next shot deals 40% increased Final DMG",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11570,
+      "rowIndex": 11571,
       "section": "NormalText",
       "rawKey": "talent_desc_2608_3",
       "en": "[Chord] stacks consumed when firing a charged weapon have a 60% chance to be Refunded. On a successful Refund, the next shot deals 60% increased Final DMG",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11571,
+      "rowIndex": 11572,
       "section": "NormalText",
       "rawKey": "talent_desc_2609_1",
       "en": "While having [Chord], charge speed additionally increases by 15%, and Lucky Shot Chance increases by 20%",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11572,
+      "rowIndex": 11573,
       "section": "NormalText",
       "rawKey": "talent_desc_2609_2",
       "en": "While having [Chord], charge speed additionally increases by 30%, and Lucky Shot Chance increases by 40%",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11573,
+      "rowIndex": 11574,
       "section": "NormalText",
       "rawKey": "talent_desc_2609_3",
       "en": "When having [Chord], +45% additional charge speed and +60% Lucky Shot Chance",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11574,
+      "rowIndex": 11575,
       "section": "NormalText",
       "rawKey": "talent_desc_2610_1",
       "en": "For each [Chord] stack consumed, Weapon DMG dealt +10% (up to 60%), lasting 5s",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11575,
+      "rowIndex": 11576,
       "section": "NormalText",
       "rawKey": "talent_desc_2610_2",
       "en": "For each [Chord] stack consumed, Weapon DMG dealt increases by 15% (up to 120%) for 5s",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11576,
+      "rowIndex": 11577,
       "section": "NormalText",
       "rawKey": "talent_desc_2610_3",
       "en": "Each [Chord] stack consumed grants +20% Weapon DMG (up to 240%) for 5s",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11577,
+      "rowIndex": 11578,
       "section": "NormalText",
       "rawKey": "talent_desc_2611_1",
       "en": "While charging, 20% chance to become immune to the incoming damage; the chance doubles after the charged shot is released, lasting 0.5s",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11578,
+      "rowIndex": 11579,
       "section": "NormalText",
       "rawKey": "talent_desc_2611_2",
       "en": "While charging, 30% chance to become immune to the incoming damage; the chance doubles after the charged shot is released, lasting 0.75s",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11579,
+      "rowIndex": 11580,
       "section": "NormalText",
       "rawKey": "talent_desc_2611_3",
       "en": "While charging, 35% chance to become immune to incoming DMG; after fully charged and released, the chance doubles for 1s",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11580,
+      "rowIndex": 11581,
       "section": "NormalText",
       "rawKey": "talent_desc_2613_1",
       "en": "[Chord Strike] Base DMG +200%",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11581,
+      "rowIndex": 11582,
       "section": "NormalText",
       "rawKey": "talent_desc_2613_2",
       "en": "[Chord Strike] Base DMG +400%",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11582,
+      "rowIndex": 11583,
       "section": "NormalText",
       "rawKey": "talent_desc_2613_3",
       "en": "[Chord Strike] Base DMG +600%. When the notes fired by [Chord Strike] hit the same enemy 4 times, deal 1 additional hit of DMG to it.",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11583,
+      "rowIndex": 11584,
       "section": "NormalText",
       "rawKey": "talent_desc_2614_1",
       "en": "During [Ensemble], when [Chord] stacks are no less than 6, casting [Chord Strike] loses 6 [Chord] stacks instead of gaining them. Additionally, [Chord Strike]'s charge time is reduced by 90%, its Final DMG and note radius are increased by 20%, and it releases 1 extra wave of notes",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11584,
+      "rowIndex": 11585,
       "section": "NormalText",
       "rawKey": "talent_desc_2614_2",
       "en": "During [Ensemble], when [Chord] stacks are no less than 4, casting [Chord Strike] loses 4 [Chord] stacks instead of gaining them; [Chord Strike] charge time -90%, Final DMG and note radius +40%, and 1 extra wave of notes is cast",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11585,
+      "rowIndex": 11586,
       "section": "NormalText",
       "rawKey": "talent_desc_2614_3",
       "en": "During [Ensemble], when [Chord] stacks are no less than 2, casting [Chord Strike] loses 2 [Chord] stacks instead of gaining them; [Chord Strike] charge time -90%, Final DMG and note radius +60%, and 2 extra waves of notes are cast",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11586,
+      "rowIndex": 11587,
       "section": "NormalText",
       "rawKey": "talent_desc_2615_1",
       "en": "[Chord Strike]: +1 note fired, +1 enemy pierced",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11587,
+      "rowIndex": 11588,
       "section": "NormalText",
       "rawKey": "talent_desc_2615_2",
       "en": "[Chord Strike]: +2 notes fired, +2 enemies pierced",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11588,
+      "rowIndex": 11589,
       "section": "NormalText",
       "rawKey": "talent_desc_2615_3",
       "en": "[Chord Strike] +3 notes fired, +3 enemies pierced, +50% Note Range",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11589,
+      "rowIndex": 11590,
       "section": "NormalText",
       "rawKey": "talent_desc_2616_2",
       "en": "For each [Chord] stack obtained, skill DMG increases by 20% (up to 240%) for 6s",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11590,
+      "rowIndex": 11591,
       "section": "NormalText",
       "rawKey": "talent_desc_2616_3",
       "en": "For each stack of [Chord] obtained, Skill DMG +30% (up to 360%) for 6s",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11591,
+      "rowIndex": 11592,
       "section": "NormalText",
       "rawKey": "talent_desc_2617_1",
       "en": "Secondary Skill capacity +3. For every 6 stacks of [Chord] change, restore 1 Secondary Skill use",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11592,
+      "rowIndex": 11593,
       "section": "NormalText",
       "rawKey": "talent_desc_2617_2",
       "en": "+6 Secondary Skill capacity. Every 4 stacks of [Chord] change, restores 1 use of Secondary Skill",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11593,
+      "rowIndex": 11594,
       "section": "NormalText",
       "rawKey": "talent_desc_2617_3",
       "en": "Secondary Skill capacity +9. For every 2 stacks of [Chord] change, restore 1 Secondary Skill use",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11594,
+      "rowIndex": 11595,
       "section": "NormalText",
       "rawKey": "talent_desc_3909_1",
       "en": "When a [<link=\"18\"><u>Star Pivot</u></link>] is activated, it consumes 20 [Moon Radiance], making all [Star Pivot] on the field deal 1 instance of 100% Final DMG",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11595,
+      "rowIndex": 11596,
       "section": "NormalText",
       "rawKey": "talent_desc_3909_2",
       "en": "When a [ <link=\"18\"><u>Star Pivot</u></link> ] is activated, it consumes 20 [Moon Radiance], making all [Star Pivot]s on the field deal 1 hit of 150% final DMG",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11596,
+      "rowIndex": 11597,
       "section": "NormalText",
       "rawKey": "talent_desc_3909_3",
       "en": "When a [<link=\"18\"><u>Star Pivot</u></link>] is activated, it Costs 20 [Moon Radiance], making all [Star Pivots] on the field deal 1 instance of 200% Final DMG. +1 [Star Pivot] count cap",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11597,
+      "rowIndex": 11598,
       "section": "NormalText",
       "rawKey": "talent_desc_3912_1",
       "en": "[<link=\"18\"><u>Star Pivot</u></link>] damage range and travel speed +25%. When its damage hits an enemy, applies 1 Ping stack (up to 5 stacks); each stack makes [Star Pivot] deal 10% more Final DMG to that enemy",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11598,
+      "rowIndex": 11599,
       "section": "NormalText",
       "rawKey": "talent_desc_3912_2",
       "en": "[ <link=\"18\"><u>Star Pivot</u></link>] DMG range and travel speed +50%. When DMG hits an enemy, applies 1 stack of Ping (up to 5 stacks); each stack increases Final DMG dealt to it by [Star Pivot] by 20%",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11599,
+      "rowIndex": 11600,
       "section": "NormalText",
       "rawKey": "talent_desc_3912_3",
       "en": "[<link=\"18\"><u>Star Pivot</u></link>]'s DMG range and spread speed +100%. When its DMG hits an enemy, it applies 1 stack of Ping (up to 5 stacks), each stack increasing the Final DMG [Star Pivot] deals to that enemy by 40%",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11600,
+      "rowIndex": 11601,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2601_3",
       "en": "+600% Base DMG, +50% Explosion Range",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11601,
+      "rowIndex": 11602,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2602_3",
       "en": "-60% spawn interval, +3s duration. During [Ensemble], each [Note Bubble] spawned increases [Note Bubble] DMG by 20% (up to 200%)",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11602,
+      "rowIndex": 11603,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2603_1",
       "en": "+20% DMG dealt",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11603,
+      "rowIndex": 11604,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2603_2",
       "en": "+40% DMG dealt",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11604,
+      "rowIndex": 11605,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2603_3",
       "en": "+60% DMG. After [Ensemble] is On, immediately gain [Rhythm] stacks equal to the stack limit",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11605,
+      "rowIndex": 11606,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2604_1",
       "en": "Every 2 times [Note Bubble] is generated, additionally Obtain 1 [Note Bubble]. Stack limit +1",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11606,
+      "rowIndex": 11607,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2604_2",
       "en": "Each time a [Note Bubble] is generated, gain 1 additional [Note Bubble]. Stack limit +2",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11607,
+      "rowIndex": 11608,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2604_3",
       "en": "Each time a [Note Bubble] is generated, additionally Obtain 2 [Note Bubbles]. Stack limit +3. Outside of [Ensemble], each stack of [Rhythm] gained generates 1 [Note Bubble]",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11608,
+      "rowIndex": 11609,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2605_1",
       "en": "Restores 5 Shield per hit; can gain 1 Overshield",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11609,
+      "rowIndex": 11610,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2605_2",
       "en": "Restores 10 Shield per hit; can gain 2 Overshield",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11610,
+      "rowIndex": 11611,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2605_3",
       "en": "Restores 15 Shield per hit; can gain 3 Overshield",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11611,
+      "rowIndex": 11612,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2607_1",
       "en": "When [Chord] is at 8 stacks or more, -30% weapon charge time, +1 charge Level cap",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11612,
+      "rowIndex": 11613,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2607_2",
       "en": "When [Chord] is at 6 stacks or more, -40% Weapon charge time and +2 max charge Level",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11613,
+      "rowIndex": 11614,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2607_3",
       "en": "When [Chord] stacks are 4 or more, -50% Weapon charge time and +3 max charge Level",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11614,
+      "rowIndex": 11615,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2608_1",
       "en": "20% chance to Refund; +20% Final DMG",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11615,
+      "rowIndex": 11616,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2608_2",
       "en": "40% chance to Refund; +40% Final DMG",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11616,
+      "rowIndex": 11617,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2608_3",
       "en": "60% chance to Refund; +60% Final DMG",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11617,
+      "rowIndex": 11618,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2609_1",
       "en": "+15% charge speed, +20% Lucky Shot Chance",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11618,
+      "rowIndex": 11619,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2609_2",
       "en": "+30% charge speed, +40% Lucky Shot Chance",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11619,
+      "rowIndex": 11620,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2609_3",
       "en": "+45% charge speed, +60% Lucky Shot Chance",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11620,
+      "rowIndex": 11621,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2610_1",
       "en": "+10% Weapon DMG dealt (up to 60%)",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11621,
+      "rowIndex": 11622,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2610_2",
       "en": "+15% Weapon DMG dealt (up to 120%)",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11622,
+      "rowIndex": 11623,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2610_3",
       "en": "+20% Weapon DMG dealt (up to 240%)",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11623,
+      "rowIndex": 11624,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2611_1",
       "en": "20% chance to become immune to damage; after the charged shot is released, lasting 0.5s",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11624,
+      "rowIndex": 11625,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2611_2",
       "en": "30% chance to become immune to damage; after the charged shot is released, lasting 0.75s",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11625,
+      "rowIndex": 11626,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2611_3",
       "en": "35% chance to become immune to DMG; lasts 1s after a fully charged shot is released",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11626,
+      "rowIndex": 11627,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2613_3",
       "en": "+600% Base DMG. When notes fired by [Chord Strike] hit the same enemy 4 times, deal 1 extra hit of DMG to it.",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11627,
+      "rowIndex": 11628,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2614_1",
       "en": "When [Chord] stacks are at least 6, casting [Chord Strike] consumes 6 [Chord] stacks, +20% Final DMG and note radius of [Chord Strike], and releases an extra wave of notes",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11628,
+      "rowIndex": 11629,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2614_2",
       "en": "When [Chord] has at least 4 stacks, casting [Chord Strike] will consume 4 stacks of [Chord], increasing [Chord Strike]'s Final DMG and note radius by 40%, and casting 1 extra wave of notes",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11629,
+      "rowIndex": 11630,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2614_3",
       "en": "When holding at least 2 [Chord] stacks, casting [Chord Strike] costs 2 [Chord] stacks; [Chord Strike] Final DMG and note radius +60%, and casts 2 extra waves of notes",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11630,
+      "rowIndex": 11631,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2615_1",
       "en": "+1 Note count and Pierce count",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11631,
+      "rowIndex": 11632,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2615_2",
       "en": "+2 Note count and Pierce count",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11632,
+      "rowIndex": 11633,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2615_3",
       "en": "+3 Note count and Pierce count, +50% Note Range",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11633,
+      "rowIndex": 11634,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2616_2",
       "en": "+20% skill DMG (up to 240%)",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11634,
+      "rowIndex": 11635,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2616_3",
       "en": "+30% skill DMG (up to 360%)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11635,
+      "rowIndex": 11636,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2617_1",
       "en": "Limit +3. Restores Secondary Skill use every time [Chord] changes by 6 stacks",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11636,
+      "rowIndex": 11637,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2617_2",
       "en": "+6 cap. Restore 1 Secondary Skill Use for every 4 stacks of [Chord] change",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11637,
+      "rowIndex": 11638,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2617_3",
       "en": "Limit +9. Restores Secondary Skill use every time [Chord] changes by 2 stacks",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11638,
+      "rowIndex": 11639,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3909_1",
       "en": "Deals 1 hit of 100% final DMG",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11639,
+      "rowIndex": 11640,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3909_2",
       "en": "Deals 1 hit of 150% final DMG",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11640,
+      "rowIndex": 11641,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3909_3",
       "en": "Deals 1 hit of 200% final DMG. [Star Pivot] max count +1",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11641,
+      "rowIndex": 11642,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3912_1",
       "en": "+25% range and spread speed, +10% final DMG to them",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11642,
+      "rowIndex": 11643,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3912_2",
       "en": "+50% range and spread speed, +20% final DMG to them",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11643,
+      "rowIndex": 11644,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3912_3",
       "en": "+100% range and spread speed, +40% final DMG to them",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11644,
+      "rowIndex": 11645,
       "section": "NormalText",
       "rawKey": "talent_intro_2601",
       "en": "[Note Bubble] Base DMG increased",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11645,
+      "rowIndex": 11646,
       "section": "NormalText",
       "rawKey": "talent_intro_2602",
       "en": "[Rhythm] generation interval reduced, [Ensemble] duration extended",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11646,
+      "rowIndex": 11647,
       "section": "NormalText",
       "rawKey": "talent_intro_2603",
       "en": "DMG increases per 1 stack of [Rhythm] stack limit",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11647,
+      "rowIndex": 11648,
       "section": "NormalText",
       "rawKey": "talent_intro_2604",
       "en": "During [Ensemble], additionally obtain [Note Bubble] when generating [Note Bubble]. Increases the stack limit of [Rhythm]",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11648,
+      "rowIndex": 11649,
       "section": "NormalText",
       "rawKey": "talent_intro_2605",
       "en": "Each time a [Note Bubble] is generated or popped, Shield is restored. During [Ensemble], the amount restored is increased by 5, and Overshield can be gained",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11649,
+      "rowIndex": 11650,
       "section": "NormalText",
       "rawKey": "talent_intro_2607",
       "en": "When [Chord] stacks reach a certain amount, the weapon's charge time is reduced and its max charge Level is increased. For each Level of charge completed, Fire 1 extra shot when firing",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11650,
+      "rowIndex": 11651,
       "section": "NormalText",
       "rawKey": "talent_intro_2608",
       "en": "[Chord] stacks consumed when firing a charge Weapon have a chance to be Refunded; on a successful Refund, the next shot's Final DMG is increased",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11651,
+      "rowIndex": 11652,
       "section": "NormalText",
       "rawKey": "talent_intro_2609",
       "en": "When holding [Chord], charge speed additionally increased, Lucky Shot Chance increased",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11652,
+      "rowIndex": 11653,
       "section": "NormalText",
       "rawKey": "talent_intro_2610",
       "en": "Per 1 [Chord] stack consumed, Weapon DMG increases, lasting 5s",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11653,
+      "rowIndex": 11654,
       "section": "NormalText",
       "rawKey": "talent_intro_2611",
       "en": "While charging, chance to become immune to the incoming damage; the chance doubles after the charged shot is released",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11654,
+      "rowIndex": 11655,
       "section": "NormalText",
       "rawKey": "talent_intro_2613",
       "en": "Increase [Chord Strike] Base DMG",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11655,
+      "rowIndex": 11656,
       "section": "NormalText",
       "rawKey": "talent_intro_2614",
       "en": "During [Ensemble], when [Chord] stacks are no less than a certain amount, casting [Chord Strike] loses a certain number of [Chord] stacks instead of gaining them. Additionally, [Chord Strike]'s charge time is reduced by 90%, its Final DMG and note radius are increased, and it releases extra notes",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11656,
+      "rowIndex": 11657,
       "section": "NormalText",
       "rawKey": "talent_intro_2615",
       "en": "Increases the number of notes fired by [Chord Strike] and the number of enemies each note can pierce",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11657,
+      "rowIndex": 11658,
       "section": "NormalText",
       "rawKey": "talent_intro_2616",
       "en": "Each time 1 stack of [Chord] is obtained, Skill DMG increases, lasting 6s",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11658,
+      "rowIndex": 11659,
       "section": "NormalText",
       "rawKey": "talent_intro_2617",
       "en": "Secondary Skill capacity increased. Every time [Chord] stacks change by a certain amount, restore 1 use of Secondary Skill",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11659,
+      "rowIndex": 11660,
       "section": "NormalText",
       "rawKey": "talent_intro_3909",
       "en": "When a [Star Pivot] is activated, it costs 20 [Moon Radiance], making All [Star Pivot]s on the field deal DMG 1 time",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11660,
+      "rowIndex": 11661,
       "section": "NormalText",
       "rawKey": "talent_intro_3912",
       "en": "[Star Pivot]'s impact range and propagation speed are increased. When DMG hits an enemy, applies 1 stack of Ping (up to 5 stacks), each stack increasing the Final DMG dealt to it by the impact",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11664,
+      "rowIndex": 11665,
       "section": "NormalText",
       "rawKey": "talent_desc_3913_2",
       "en": "[<link=\"20\"><u>Phantom Moon</u></link>] and [Moonburst] deal +300% Base DMG",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11665,
+      "rowIndex": 11666,
       "section": "NormalText",
       "rawKey": "talent_desc_3913_3",
       "en": "[<link=\"20\"><u>Phantom Moon</u></link>] and [Moonburst] deal +450% Base DMG, with an extra +10% per 10 [Moon Radiance] obtained, lasting 8s",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11666,
+      "rowIndex": 11667,
       "section": "NormalText",
       "rawKey": "talent_desc_3914_1",
       "en": "Flight duration +10s. Each projectile fired by [<link=\"20\"><u>Phantom Moon</u></link>] restores 1 Shield",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11667,
+      "rowIndex": 11668,
       "section": "NormalText",
       "rawKey": "talent_desc_3914_2",
       "en": "Flight duration +15s; each Projectile fired by [<link=\"20\"><u>Phantom Moon</u></link>] restores 2 Shield",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11668,
+      "rowIndex": 11669,
       "section": "NormalText",
       "rawKey": "talent_desc_3914_3",
       "en": "Flight duration +20s. Each projectile fired by [<link=\"20\"><u>Phantom Moon</u></link>] restores 3 Shield and +3 Shield cap for 6s",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11669,
+      "rowIndex": 11670,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3915_1",
       "en": "Level Up by 1 after accumulating 100 [Moon Radiance]",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11670,
+      "rowIndex": 11671,
       "section": "NormalText",
       "rawKey": "talent_desc_3915_2",
       "en": "During Flight, after accumulating 100/150 [Moon Radiance], Level Up by 1/2; upgrades are reset when Flight ends\\nLevel 2 upgrade: [<link=\"20\"><u>Phantom Moon</u></link>] fires 2 extra projectiles per attack, [Moonburst]'s Explosion Range +2m and Final DMG increased by 25%",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11671,
+      "rowIndex": 11672,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3915_3",
       "en": "Upon entering Flight, immediately obtain 50 [Moon Radiance] and Level Up by 1. Level Up by 2/3 after accumulating 150/200 [Moon Radiance]",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11672,
+      "rowIndex": 11673,
       "section": "NormalText",
       "rawKey": "talent_desc_3916_1",
       "en": "[<link=\"20\"><u>Phantom Moon</u></link>] restores 1 [Moon Radiance] when attacking. After 50 [Moon Radiance] consumed cumulatively, [Phantom Moon] will immediately perform 1 attack, with +25% Projectiles for that attack",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11673,
+      "rowIndex": 11674,
       "section": "NormalText",
       "rawKey": "talent_desc_3916_2",
       "en": "[<link=\"20\"><u>Phantom Moon</u></link>] restores 2 [Moon Radiance] when attacking. After consuming 50 [Moon Radiance] cumulatively, [Phantom Moon] immediately performs 1 attack with +50% Projectiles",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11674,
+      "rowIndex": 11675,
       "section": "NormalText",
       "rawKey": "talent_desc_3916_3",
       "en": "[<link=\"20\"><u>Phantom Moon</u></link>] restores 3 [Moon Radiance] when attacking, and additionally restores 4 for every 20 projectiles fired by [Phantom Moon]. After a total of 50 [Moon Radiance] is consumed, [Phantom Moon] immediately performs 1 attack with +100% Projectiles",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11675,
+      "rowIndex": 11676,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3913_3",
       "en": "+450% Base DMG, with an extra +10% per 10 [Moon Radiance] obtained, lasting 8s",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11676,
+      "rowIndex": 11677,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3914_1",
       "en": "Duration +10s, restore 1 Shield per projectile fired",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11677,
+      "rowIndex": 11678,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3914_2",
       "en": "Duration +15s, restore 2 Shield per projectile fired",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11678,
+      "rowIndex": 11679,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3914_3",
       "en": "Duration +20s, restore 3 Shield per projectile fired, and Shield limit +3 for 6s",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11679,
+      "rowIndex": 11680,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3915_2",
       "en": "After accumulating 100/150 [Moon Radiance], Level Up to Lv.1/Lv.2",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11680,
+      "rowIndex": 11681,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3916_1",
       "en": "Restores 1 point. +25% Projectiles",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11681,
+      "rowIndex": 11682,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3916_2",
       "en": "Restores 2 points. +50% Projectiles",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11682,
+      "rowIndex": 11683,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3916_3",
       "en": "Restores 3, and [Phantom Moon] additionally restores 4 for every 20 Projectiles fired. Projectiles +100%",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11683,
+      "rowIndex": 11684,
       "section": "NormalText",
       "rawKey": "talent_intro_3913",
       "en": "[Phantom Moon] and [Moonburst] Base DMG increased",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11684,
+      "rowIndex": 11685,
       "section": "NormalText",
       "rawKey": "talent_intro_3914",
       "en": "Flight duration increased. Each projectile fired by [Phantom Moon] restores Shield",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11685,
+      "rowIndex": 11686,
       "section": "NormalText",
       "rawKey": "talent_intro_3915",
       "en": "During Flight, Level Up after accumulating a certain amount of [Moon Radiance]. Reset when Flight ends\\nLv.1: [Phantom Moon] attack speed +25%, [Moonburst] additionally causes 1 Explosion dealing 50% Final DMG\\nLv.2: [Phantom Moon] fires 2 extra Projectiles per attack, [Moonburst] Explosion Range +2m and Final DMG +25%\\nLv.3: Doubles the effects of Lv.1 and Lv.2",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11686,
+      "rowIndex": 11687,
       "section": "NormalText",
       "rawKey": "talent_intro_3916",
       "en": "[Phantom Moon] restores [Moon Radiance] when attacking. After a cumulative 50 [Moon Radiance] consumed, [Phantom Moon] immediately performs 1 attack with increased Projectiles",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11687,
+      "rowIndex": 11688,
       "section": "NormalText",
       "rawKey": "talent_intro_3917",
       "en": "During Flight, a portion of DMG dealt is stored. Each projectile fired by [Phantom Moon] additionally deals 1% of the stored DMG. When Flight ends, stored DMG is reduced",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11688,
+      "rowIndex": 11689,
       "section": "NormalText",
       "rawKey": "relic_desc_5893_1",
       "en": "Gain 2 stacks of Lightless Shield after switching stages. Each stack blocks 1 DMG instance and disappears after blocking",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11689,
+      "rowIndex": 11690,
       "section": "NormalText",
       "rawKey": "relic_desc_5893_2",
       "en": "Gain 4 stacks of Lightless Shield after switching stages. Each stack blocks 1 DMG instance and disappears after blocking",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11690,
+      "rowIndex": 11691,
       "section": "NormalText",
       "rawKey": "relic_desc_5894_1",
       "en": "Gain 1 Golden Goblet refresh count per act, store up to 2 (Cannot discard)",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11691,
+      "rowIndex": 11692,
       "section": "NormalText",
       "rawKey": "relic_desc_5894_2",
       "en": "Gain 2 Golden Goblet refresh counts per act, store up to 4 (Cannot discard)",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11713,
+      "rowIndex": 11714,
       "section": "NormalText",
       "rawKey": "state_desc_1913_1",
       "en": "+(n) Golden Goblet refresh counts",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11714,
+      "rowIndex": 11715,
       "section": "NormalText",
       "rawKey": "state_desc_39813_1",
       "en": "Primary Skill CD +((n*lvl)/100)%, Primary Skill DMG +(n*dam/100)%",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11715,
+      "rowIndex": 11716,
       "section": "NormalText",
       "rawKey": "state_desc_39814_1",
       "en": "Fire DMG +(dam)%",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11716,
+      "rowIndex": 11717,
       "section": "NormalText",
       "rawKey": "state_desc_39815_1",
       "en": "Lightning DMG +(dam)%",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11717,
+      "rowIndex": 11718,
       "section": "NormalText",
       "rawKey": "state_desc_39816_1",
       "en": "Corrosion DMG +(dam)%",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11718,
+      "rowIndex": 11719,
       "section": "NormalText",
       "rawKey": "state_desc_39825_1",
       "en": "(n)% chance to not consume usage when using Secondary Skill",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11719,
+      "rowIndex": 11720,
       "section": "NormalText",
       "rawKey": "state_desc_39827_1",
       "en": "CritX +((n+dam)/100)x",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11720,
+      "rowIndex": 11721,
       "section": "NormalText",
       "rawKey": "state_desc_39829_1",
       "en": "+(dam)% Weapon DMG",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11721,
+      "rowIndex": 11722,
       "section": "NormalText",
       "rawKey": "state_desc_39830_1",
       "en": "Stored stacks: (n)",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11722,
+      "rowIndex": 11723,
       "section": "NormalText",
       "rawKey": "state_desc_39832_1",
       "en": "Secondary Skill Final DMG +(dam/100)%, range and targets +(cdrate/100)%",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11723,
+      "rowIndex": 11724,
       "section": "NormalText",
       "rawKey": "state_desc_39833_1",
       "en": "+(n)% Lucky Shot Chance",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11724,
+      "rowIndex": 11725,
       "section": "NormalText",
       "rawKey": "state_desc_39837_1",
       "en": "+((dam+n*lvl)/100)% Skill DMG",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11729,
+      "rowIndex": 11730,
       "section": "NormalText",
       "rawKey": "monster_name_3001_33861|monster_name_3001_33863|monstergallerycls_name_4020|monstergallery_name_3386",
       "en": "Elite Bird Knight",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11792,
+      "rowIndex": 11793,
       "section": "NormalText",
       "rawKey": "state_desc_39859_1",
       "en": "Regenerate (cdrate) Energy every (dam/100)s",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11812,
+      "rowIndex": 11813,
       "section": "NormalText",
       "rawKey": "talent_desc_3911_1",
       "en": "For every 20 [Moon Radiance] consumed or restored, [<link=\"18\"><u>Star Pivot</u></link>] CD is reduced by 0.5s, and Weapon and Skill DMG dealt is increased by 20% for 6s",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11813,
+      "rowIndex": 11814,
       "section": "NormalText",
       "rawKey": "talent_desc_3911_2",
       "en": "Per 20 [Moon Radiance] consumed or restored, [<link=\"18\"><u>Star Pivot</u></link>] CD is reduced by 1s, and Weapon and Skill DMG dealt is increased by 30% for 6s",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11814,
+      "rowIndex": 11815,
       "section": "NormalText",
       "rawKey": "talent_desc_3911_3",
       "en": "For every 20 [Moon Radiance] consumed or restored, [<link=\"18\"><u>Star Pivot</u></link>]'s CD is reduced by 1.5s, and Weapon and Skill DMG dealt +40% for 6s",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11815,
+      "rowIndex": 11816,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3911_1",
       "en": "-0.5s CD, +20% DMG",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11816,
+      "rowIndex": 11817,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3911_2",
       "en": "-1s CD, +30% DMG",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11817,
+      "rowIndex": 11818,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3911_3",
       "en": "-1.5s CD, +40% DMG",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11818,
+      "rowIndex": 11819,
       "section": "NormalText",
       "rawKey": "talent_intro_3906",
       "en": "Primary weapon Explosion Range increases. If an enemy is within a certain distance of the explosion center, DMG dealt to it increases",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11819,
+      "rowIndex": 11820,
       "section": "NormalText",
       "rawKey": "talent_intro_3911",
       "en": "Every 20 [Moon Radiance] consumed or restored reduces [Star Pivot]'s CD and increases weapon and skill DMG dealt, lasting 6s",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11820,
+      "rowIndex": 11821,
       "section": "NormalText",
       "rawKey": "relic_desc_5896_1",
       "en": "Gain 1 temporary Dash charge every 2s when HP takes no DMG (Max 1 stored)",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11821,
+      "rowIndex": 11822,
       "section": "NormalText",
       "rawKey": "relic_desc_5896_2",
       "en": "Gain 1 temporary Dash charge every 2s when HP takes no DMG (Max 2 stored)",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11825,
+      "rowIndex": 11826,
       "section": "NormalText",
       "rawKey": "state_name_39814",
       "en": "Elemental Pulses - Fire",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11826,
+      "rowIndex": 11827,
       "section": "NormalText",
       "rawKey": "state_name_39815",
       "en": "Elemental Pulses - Lightning",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11827,
+      "rowIndex": 11828,
       "section": "NormalText",
       "rawKey": "state_name_39816",
       "en": "Elemental Pulses - Corrosive",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11828,
+      "rowIndex": 11829,
       "section": "NormalText",
       "rawKey": "state_desc_39819_1",
       "en": "Ready",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11829,
+      "rowIndex": 11830,
       "section": "NormalText",
       "rawKey": "state_desc_39850_1",
       "en": "Restore (n*dam) Energy on next Primary Skill use, then consume all stacks",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11830,
+      "rowIndex": 11831,
       "section": "NormalText",
       "rawKey": "state_desc_39851_1",
       "en": "Current stacks: (n). Consume all stacks to gain (lvl) Energy after accumulating (dam) stacks",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11831,
+      "rowIndex": 11832,
       "section": "NormalText",
       "rawKey": "state_desc_39852_1",
       "en": "Gain (n) energy when shooting, then consume 1 stack",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11836,
+      "rowIndex": 11837,
       "section": "NormalText",
       "rawKey": "state_desc_39857_1",
       "en": "+((n+dam)/100)% RoF",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11837,
+      "rowIndex": 11838,
       "section": "NormalText",
       "rawKey": "state_desc_39853_1",
       "en": "Critical DMG +(dam/100)%",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11838,
+      "rowIndex": 11839,
       "section": "NormalText",
       "rawKey": "benediction_name_13736|state_name_39862",
       "en": "Demon Soul Surge",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11839,
+      "rowIndex": 11840,
       "section": "NormalText",
       "rawKey": "state_desc_39864_1",
       "en": "+(n/100)% Final DMG",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11844,
+      "rowIndex": 11845,
       "section": "NormalText",
       "rawKey": "state_desc_39856_1",
       "en": "+(dam/100)% Final DMG for next (n) shots",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11845,
+      "rowIndex": 11846,
       "section": "NormalText",
       "rawKey": "benediction_desc_13736",
       "en": "+100% Final DMG for Soul Pendant skills. +16%/24%/32% Final DMG per Normal/Rare/Legendary Soul Jade Inlaid (Max +300%)",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11846,
+      "rowIndex": 11847,
       "section": "NormalText",
       "rawKey": "benediction_desc_13568",
       "en": "During Flight, when consuming [<link=\"19\"><u>Scattered Radiance</u></link>], that shot deals +100% Final DMG, with a 20% chance to increase Projectiles by 50%. If there is no [Scattered Radiance] when firing, there is a 20% chance to obtain 1 stack of [Scattered Radiance]",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11847,
+      "rowIndex": 11848,
       "section": "NormalText",
       "rawKey": "benediction_desc_13570",
       "en": "Flight duration +50%, [Moonburst] and [<link=\"20\"><u>Phantom Moon</u></link>] deal +150% Final DMG. Casting [Moonburst] once grants 1 stack; each stack increases [Moonburst]'s Explosion Range by an extra 10% (up to 5 stacks). At 5 stacks, [Moonburst] explosions leave a Burn zone lasting 3s, dealing 20% of that hit's DMG to enemies inside every 0.5s. 3s after Flight ends, lose 1 stack per second",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11851,
+      "rowIndex": 11852,
       "section": "NormalText",
       "rawKey": "relic_desc_5895_1",
       "en": "All Chests except Golden Goblet Chests become Mystery Chests, discard after interacting with 3 transformed Mystery Chests (cannot be discarded)",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11852,
+      "rowIndex": 11853,
       "section": "NormalText",
       "rawKey": "relic_desc_5895_2",
       "en": "Except Golden Goblet Chests, all Chests become Mystery Chests. Each converted Mystery Chest gains 1 refresh chance. Discard after interacting with 3 converted Mystery Chests (Cannot discard)",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11853,
+      "rowIndex": 11854,
       "section": "NormalText",
       "rawKey": "relic_desc_5897_1",
       "en": "+50% Movement Speed when moving towards the teammate with the highest Movement Speed",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11854,
+      "rowIndex": 11855,
       "section": "NormalText",
       "rawKey": "relic_desc_5897_2",
       "en": "+60% Movement Speed when moving towards the teammate with the highest Movement Speed, +2% per meter away from them (Max additional +40%)",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11855,
+      "rowIndex": 11856,
       "section": "NormalText",
       "rawKey": "relic_desc_5898_1",
       "en": "When causing an Elemental Effect, gain 1 stack of the corresponding Element status (Max 15 stacks per Element) for 5s. +3% Elemental Damage per stack",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11856,
+      "rowIndex": 11857,
       "section": "NormalText",
       "rawKey": "relic_desc_5898_2",
       "en": "When causing an Elemental Effect, gain 1 stack of the corresponding Element status (Max 15 stacks per Element) for 5s. +3% Elemental Damage per stack. +33% total bonus for every Element status at max stacks",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11857,
+      "rowIndex": 11858,
       "section": "NormalText",
       "rawKey": "relic_desc_5899_1",
       "en": "Enhance Occult Scroll dropped by Boss after defeating or participating in defeating it. Discard after taking effect once (Cannot discard)",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11858,
+      "rowIndex": 11859,
       "section": "NormalText",
       "rawKey": "relic_desc_5899_2",
       "en": "After defeating or participating in defeating a Boss, Enhance the dropped Occult Scroll (Cannot Discard)",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11859,
+      "rowIndex": 11860,
       "section": "NormalText",
       "rawKey": "relic_desc_15901_1",
       "en": "Cast Rally Aura every 6s. Enhance friendly units within 15m: +20% Movement Speed, +20% DMG Resistance for 6s. Reapplying to enhanced units increases effect by 25%",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11860,
+      "rowIndex": 11861,
       "section": "NormalText",
       "rawKey": "relic_desc_15901_2",
       "en": "Cast Rally Aura every 3s. Enhance friendly units within 15m: +20% Movement Speed, +20% DMG Resistance for 6s. Reapplying to enhanced units increases effect by 25%",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11861,
+      "rowIndex": 11862,
       "section": "NormalText",
       "rawKey": "relic_desc_15902_1",
       "en": "-80% Final DMG taken when Dashing, imprison the enemy that caused this DMG for 2s",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11862,
+      "rowIndex": 11863,
       "section": "NormalText",
       "rawKey": "relic_desc_15902_2",
       "en": "-90% Final DMG taken when Dashing, imprison the enemy that caused this DMG for 2s, +30% DMG taken by them",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11863,
+      "rowIndex": 11864,
       "section": "NormalText",
       "rawKey": "state_desc_1924_1|state_desc_1924_2|state_desc_1924_3|state_desc_1924_4|state_desc_1925_1|state_desc_1925_2|state_desc_1925_3|state_desc_1925_4|state_desc_1926_1|state_desc_1926_2|state_desc_1926_3|state_desc_1926_4",
       "en": "+(n*dam/100)% Elemental Damage",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11864,
+      "rowIndex": 11865,
       "section": "NormalText",
       "rawKey": "relic_desc_15903_1",
       "en": "When opening an Occult Scroll Chest, you can Reset the Occult Scroll reward once (Cannot Discard)",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11865,
+      "rowIndex": 11866,
       "section": "NormalText",
       "rawKey": "relic_desc_15903_2",
       "en": "When opening an Occult Scroll Chest, you can Reset the Occult Scroll reward twice (Cannot Discard)",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11866,
+      "rowIndex": 11867,
       "section": "NormalText",
       "rawKey": "relic_desc_15904_1",
       "en": "Automatically discard this Occult Scroll, and choose 2 to Obtain from 6 Random Scrolls",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11867,
+      "rowIndex": 11868,
       "section": "NormalText",
       "rawKey": "relic_desc_15904_2",
       "en": "Automatically discard this Occult Scroll, and choose 2 to Obtain from 10 Random Scrolls",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11897,
+      "rowIndex": 11898,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2602_1",
       "en": "-20% spawn interval, +1s duration",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11898,
+      "rowIndex": 11899,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2602_2",
       "en": "-40% spawn interval, +2s duration",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11899,
+      "rowIndex": 11900,
       "section": "NormalText",
       "rawKey": "relic_desc_15906_1",
       "en": "Increased chance of Rare and Legendary Occult Scrolls in Peddler's shop, +25% price (Cannot discard)",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11900,
+      "rowIndex": 11901,
       "section": "NormalText",
       "rawKey": "relic_desc_15906_2",
       "en": "Significantly increased chance of Rare and Legendary Occult Scrolls in Peddler's shop, +25% price (Cannot discard)",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11904,
+      "rowIndex": 11905,
       "section": "NormalText",
       "rawKey": "state_desc_33980_1",
       "en": "Charge Speed +(ST33980_ChargeSpeed*ST33980_ChargeSpeedMul/100)%",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11905,
+      "rowIndex": 11906,
       "section": "NormalText",
       "rawKey": "state_desc_33986_1",
       "en": "During [Ensemble], the spawn interval of [Note Bubbles] is reduced by (dam/100)%",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11906,
+      "rowIndex": 11907,
       "section": "NormalText",
       "rawKey": "state_desc_33987_1",
       "en": "The bonus effect obtained by [Chain Blast] is increased by 50%",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11907,
+      "rowIndex": 11908,
       "section": "NormalText",
       "rawKey": "state_desc_33988_1",
       "en": "Outside [Ensemble], [Note] spawn interval reduced by (dam/100)%; during [Ensemble], [Note] spawn interval reduced by (cdrate/100)%",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11908,
+      "rowIndex": 11909,
       "section": "NormalText",
       "rawKey": "state_desc_39875_1",
       "en": "+(dam*n)% Secondary Skill DMG",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11909,
+      "rowIndex": 11910,
       "section": "NormalText",
       "rawKey": "state_desc_39876_1|state_desc_39908_1",
       "en": "+(n) Energy cost per second",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11910,
+      "rowIndex": 11911,
       "section": "NormalText",
       "rawKey": "state_desc_39877_1|state_desc_39909_1",
       "en": "-(n) Energy cost per second",

@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 13250,
+      "rowIndex": 13251,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52487_1",
       "en": "Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. High chance of Obtaining high-quality [Cloud Scripts]",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13251,
+      "rowIndex": 13252,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52488_1",
       "en": "Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. Low chance of Obtaining high-quality [Cloud Scripts]",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13252,
+      "rowIndex": 13253,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52489_1",
       "en": "For each Normal/Rare/Legendary Occult Scroll owned, all DMG dealt increases by <color=#7aca52>$ComHarmRaido*0.01%</color>/<color=#7aca52>$RareHarmRaido*0.01%</color>/<color=#7aca52>$TaleHarmRaido*0.01%</color>\\n<color=#7aca52>$Gallery(all DMG dealt additionally +0.5%/1%/2% for each [Cloud Script])</color>",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13253,
+      "rowIndex": 13254,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52490_1",
       "en": "For each 1 point of HP owned, all DMG dealt increases by <color=#7aca52>$HarmRaido*0.01%</color>\\n<color=#7aca52>$Gallery(all DMG dealt +0.3% for each [Cloud Script])</color>",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13254,
+      "rowIndex": 13255,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52491_1",
       "en": "When a Sigil Art gains [<link=\"10\"><u>Freeze</u></link>], there is a <color=#7aca52>$UnColdRaido%</color> chance to unfreeze immediately\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], unfreeze chance +10%)</color>",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13255,
+      "rowIndex": 13256,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52493_1",
       "en": "After a Sigil Art unfreezes, gain [<link=\"6\"><u>Haste</u></link>] for <color=#7aca52>$Time*0.01</color>s\\n<color=#7aca52>$Gallery(for each identical [Cloud Script], the [<link=\"6\"><u>Haste</u></link>] duration increases by 3s)</color>",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13256,
+      "rowIndex": 13257,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52495_1",
       "en": "Sigil Arts gain 1/3 points of count on trigger/unfreeze respectively. After reaching 10 points of count, the next Sigil Art to trigger gains $TriggerTimes stacks of temporary [<link=\"5\"><u>Multiple Release</u></link>]",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13257,
+      "rowIndex": 13258,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52496_1",
       "en": "When a Sigil Art enters [Yin], there is a <color=#7aca52>$Prob%</color> chance to [<link=\"7\"><u>Refund</u></link>] $Ratio*0.01% of its own CD\\n<color=#7aca52>$Gallery(For each of this [Cloud Script], additionally gain a 30% chance)</color>",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13258,
+      "rowIndex": 13259,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52498_1",
       "en": "When a Sigil Art is in [Yang], it has a <color=#7aca52>$Rate*0.01%</color> chance to Obtain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered\\n<color=#7aca52>$Gallery(chance of obtaining temporary [<link=\"5\"><u>Multiple Release</u></link>] +50% per 1 of this [Cloud Script])</color>",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13259,
+      "rowIndex": 13260,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52499_1",
       "en": "[Spell] Sigil Art gains an additional enhancement effect",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13260,
+      "rowIndex": 13261,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52500_1",
       "en": "[Boon] Sigil Arts' base values +<color=#7aca52>$BaseAttMul*0.01%</color>, and additionally +<color=#7aca52>$AttMul*0.01%</color> during [<link=\"8\"><u>Fury</u></link>]\\n<color=#7aca52>$Gallery(per copy of this [Cloud Script], base values +10%/10% additionally)</color>",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13261,
+      "rowIndex": 13262,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52501_1",
       "en": "When a Sigil Art enters [Yin], gain <color=#7aca52>$YangTime*0.01</color>s of [<link=\"6\"><u>Haste</u></link>]; when a Sigil Art enters [Yang], gain <color=#7aca52>$YinTime*0.01</color>s of [<link=\"6\"><u>Haste</u></link>]\\n<color=#7aca52>$Gallery(additionally gain 1/3s of [<link=\"6\"><u>Haste</u></link>] when entering [Yin]/[Yang] per copy of this [Cloud Script] owned)</color>",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13262,
+      "rowIndex": 13263,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52502_1",
       "en": "Per 1 Sigil Art in [Yang], all DMG dealt +<color=#7aca52>$PerDamRatio%</color>\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], DMG dealt +20%)</color>",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13263,
+      "rowIndex": 13264,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52503_1",
       "en": "All Sigil Arts are granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after taking effect\\nYang: 40% chance to gain 1 temporary [<link=\"5\"><u>Multiple Release</u></link>] stack when triggered",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13264,
+      "rowIndex": 13265,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52504_1",
       "en": "If the Sigil Art is triggered while [<link=\"10\"><u>Freeze</u></link>], it immediately thaws",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13265,
+      "rowIndex": 13266,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52505_1",
       "en": "+50% [<link=\"6\"><u>Haste</u></link>] effect. For every 5s of [<link=\"6\"><u>Haste</u></link>] a Sigil Art has, additionally lose 1s of [<link=\"6\"><u>Haste</u></link>] per second, while the [<link=\"6\"><u>Haste</u></link>] effect is additionally increased by 10%",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13266,
+      "rowIndex": 13267,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52506_1",
       "en": "When a [Boon] Sigil Art's state stacks are below <color=#7aca52>$StateCount</color>, Obtain <color=#7aca52>$TriggerAdd</color> stacks of [<link=\"5\"><u>Multiple Release</u></link>]\\n<color=#7aca52>$Gallery(For each of this [Cloud Script], stack cap +5, and additionally Obtain 1 stack of [<link=\"5\"><u>Multiple Release</u></link>])</color>",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13267,
+      "rowIndex": 13268,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52507_1",
       "en": "[Spell] Sigil Arts are granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: switches to [Yang] after taking effect\\nYang: [Spell] Sigil Arts' projectile count +<color=#7aca52>$AddCount*0.01%</color>\\n<color=#7aca52>$Gallery(+25% projectile count per copy of this [Cloud Script] owned)</color>",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13268,
+      "rowIndex": 13269,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52508_1",
       "en": "Per 1 [<link=\"8\"><u>Fury</u></link>] Cloud Script (up to 8 counted), during [<link=\"8\"><u>Fury</u></link>], Final DMG dealt additionally increased by <color=#7aca52>$ResDamAdd*0.01%</color> and Movement Speed additionally increased by <color=#7aca52>$ResSpeedAdd*0.01%</color>\\n<color=#7aca52>$Gallery(+2.5% Final DMG and +2% Movement Speed per 1 of this [Cloud Script])</color>",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13269,
+      "rowIndex": 13270,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52509_1",
       "en": "[Spell] Sigil Arts' base DMG +<color=#7aca52>$BaseAttMul*0.01%</color>; during [<link=\"8\"><u>Fury</u></link>], base DMG additionally +<color=#7aca52>$AttMul*0.01%</color>\\n<color=#7aca52>$Gallery(For each of this [Cloud Script], base DMG additionally +10%/10%)</color>",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13270,
+      "rowIndex": 13271,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52510_1",
       "en": "When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13271,
+      "rowIndex": 13272,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52511_1",
       "en": "When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13272,
+      "rowIndex": 13273,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52512_1",
       "en": "When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13273,
+      "rowIndex": 13274,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52513_1",
       "en": "When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [<link=\"7\"><u>Refund</u></link>]s 50% of its CD",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13274,
+      "rowIndex": 13275,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52514_1",
       "en": "+<color=#7aca52>$Time%</color> to [<link=\"6\"><u>Haste</u></link>] effect\\n<color=#7aca52>$Gallery(+50% additional [<link=\"6\"><u>Haste</u></link>] effect for each identical [Cloud Script])</color>",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13275,
+      "rowIndex": 13276,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52515_1",
       "en": "[Boon] Sigil Arts' base value increases by <color=#7aca52>$BaseAttMul*0.01%</color>. For every 10 [Rage] consumed, the base value additionally increases by <color=#7aca52>$AttMul*0.01%</color> for 1s\\n<color=#7aca52>$Gallery(for each of this [Cloud Script], the base value additionally increases by 10%/5%)</color>",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13276,
+      "rowIndex": 13277,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52516_1",
       "en": "[<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 1 increased by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(each copy of this [Cloud Script] additionally increases [<link=\"6\"><u>Haste</u></link>] effect by 100%)</color>",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13277,
+      "rowIndex": 13278,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52517_1",
       "en": "The [<link=\"6\"><u>Haste</u></link>] effect gained by the slot 2 Sigil Art is increased by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(Per this [Cloud Script], [<link=\"6\"><u>Haste</u></link>] effect is additionally increased by 100%)</color>",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13278,
+      "rowIndex": 13279,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52518_1",
       "en": "The [<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 3 is increased by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(for each copy of this [Cloud Script], the [<link=\"6\"><u>Haste</u></link>] effect is additionally increased by 100%)</color>",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13279,
+      "rowIndex": 13280,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52519_1",
       "en": "The [<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 4 increases by <color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(for each of this [Cloud Script], the [<link=\"6\"><u>Haste</u></link>] effect additionally increases by 100%)</color>",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13280,
+      "rowIndex": 13281,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52520_1",
       "en": "[<link=\"6\"><u>Haste</u></link>] effect obtained by the Sigil Art in slot 5 +<color=#7aca52>$Time%</color>\\n<color=#7aca52>$Gallery(for each of this [Cloud Script], [<link=\"6\"><u>Haste</u></link>] effect additionally +100%)</color>",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13281,
+      "rowIndex": 13282,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52521_1",
       "en": "The slot 1 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13282,
+      "rowIndex": 13283,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52522_1",
       "en": "The slot 2 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13283,
+      "rowIndex": 13284,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52523_1",
       "en": "The slot 3 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13284,
+      "rowIndex": 13285,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52524_1",
       "en": "The slot 4 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13285,
+      "rowIndex": 13286,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52525_1",
       "en": "The slot 5 Sigil Art gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, gain [<link=\"10\"><u>Freeze</u></link>] lasting 80% of its own CD",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13286,
+      "rowIndex": 13287,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52526_1",
       "en": "The slot 1 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13287,
+      "rowIndex": 13288,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52527_1",
       "en": "The slot 2 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13288,
+      "rowIndex": 13289,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52528_1",
       "en": "The slot 3 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13289,
+      "rowIndex": 13290,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52529_1",
       "en": "The slot 4 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13290,
+      "rowIndex": 13291,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52530_1",
       "en": "The slot 5 Sigil Art is granted [<link=\"9\"><u>Yin-Yang</u></link>]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13291,
+      "rowIndex": 13292,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52531_1",
       "en": "[Boon] Sigil Art's base value +<color=#7aca52>$BaseAddProb*0.01%</color>, but this bonus is reduced by 2% per stack on itself (down to a minimum of <color=#7aca52>$MinAddProb*0.01%</color>)\\n<color=#7aca52>$Gallery(For each of this [Cloud Script] owned, base value additionally +70%, minimum value +10%)</color>",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13292,
+      "rowIndex": 13293,
       "section": "NormalText",
       "rawKey": "s9carrytalisman_desc_1001|s9carrytalisman_desc_1003|s9carrytalisman_desc_1004|s9carrytalisman_desc_1005|s9carrytalisman_desc_1006|s9carrytalisman_desc_1008|s9carrytalisman_desc_1009|s9carrytalisman_desc_1011|s9carrytalisman_desc_1012|s9carrytalisman_desc_1013|s9carrytalisman_desc_1014|s9carrytalisman_desc_1015|s9carrytalisman_desc_1017|s9carrytalisman_desc_1021|s9carrytalisman_desc_1022|s9carrytalisman_desc_1023|s9carrytalisman_desc_1024|s9carrytalisman_desc_1025|s9carrytalisman_desc_1026|s9carrytalisman_desc_1027|s9carrytalisman_desc_1028|s9carrytalisman_desc_1029|s9carrytalisman_desc_1030|s9carrytalisman_desc_1031|s9carrytalisman_desc_1032|s9carrytalisman_desc_1034|s9carrytalisman_desc_1035|s9carrytalisman_desc_1036|s9carrytalisman_desc_1037|s9carrytalisman_desc_1038|s9carrytalisman_desc_1039|s9carrytalisman_desc_1040|s9carrytalisman_desc_1041|s9carrytalisman_desc_1042|s9carrytalisman_desc_1043|s9carrytalisman_desc_1044|s9carrytalisman_desc_1045|s9carrytalisman_desc_1047|s9carrytalisman_desc_1048|s9carrytalisman_desc_1049|s9carrytalisman_desc_1052|s9carrytalisman_desc_1053|s9carrytalisman_desc_1054|s9carrytalisman_desc_1055|s9carrytalisman_desc_1056|s9carrytalisman_desc_1057|s9carrytalisman_desc_1058|s9carrytalisman_desc_1059|s9carrytalisman_desc_1060|s9carrytalisman_desc_1061|s9carrytalisman_desc_1062|s9carrytalisman_desc_1063|s9carrytalisman_desc_1064|s9carrytalisman_desc_1065|s9carrytalisman_desc_1066|s9carrytalisman_desc_1067|s9carrytalisman_desc_1068|s9carrytalisman_desc_1069|s9carrytalisman_desc_1070|s9carrytalisman_desc_1071|s9carrytalisman_desc_1072|s9carrytalisman_desc_1073|s9carrytalisman_desc_1074|s9carrytalisman_desc_1075|s9carrytalisman_desc_1076|s9carrytalisman_desc_1077|s9carrytalisman_desc_1078|s9carrytalisman_desc_1079|s9carrytalisman_desc_1080|s9carrytalisman_desc_1081|s9carrytalisman_desc_1082|s9carrytalisman_desc_1084|s9carrytalisman_desc_1085|s9carrytalisman_desc_1086|s9carrytalisman_desc_1087",
       "en": "Carry this Sigil Art and trigger it a certain number of times",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13339,
+      "rowIndex": 13340,
       "section": "NormalText",
       "rawKey": "suit_desc_15315|seasonsuit_intro_15231|seasonsuit_desc_15231_1",
       "en": "+8% Lucky Shot chance per 1m of primary Weapon Explosion Range",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13340,
+      "rowIndex": 13341,
       "section": "NormalText",
       "rawKey": "suit_desc_15317|seasonsuit_intro_15233|seasonsuit_desc_15233_1",
       "en": "[Phantom Moon] and [Moonburst] deal +60% base DMG",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13341,
+      "rowIndex": 13342,
       "section": "NormalText",
       "rawKey": "suit_name_15315|seasonsuit_name_15231",
       "en": "Spirit Moon Blessing",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13342,
+      "rowIndex": 13343,
       "section": "NormalText",
       "rawKey": "suit_name_15316|seasonsuit_name_15232",
       "en": "Gathered Moonlight",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13343,
+      "rowIndex": 13344,
       "section": "NormalText",
       "rawKey": "suit_name_15317|seasonsuit_name_15233",
       "en": "Zenith Moon",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13344,
+      "rowIndex": 13345,
       "section": "NormalText",
       "rawKey": "suit_name_15318|seasonsuit_name_15234",
       "en": "Nebula Convergence",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13345,
+      "rowIndex": 13346,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50241|devicecomp_desc_50241_1",
       "en": "When [Star Pivot] dissipates, it releases Datura smoke covering the same area as [Star Pivot]'s area of effect, lasting 2s",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13347,
+      "rowIndex": 13348,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1015",
       "en": "Defeat Mystic Stele 30 times",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13348,
+      "rowIndex": 13349,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1016",
       "en": "Obtain Cursed/Mythic quality Sigil Arts/Cloud Scripts 10 times in total",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13349,
+      "rowIndex": 13350,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1017",
       "en": "Complete [Realm of Zhulong]",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13350,
+      "rowIndex": 13351,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1032",
       "en": "Shield/Armor or HP changed by 160,000 points in total",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13351,
+      "rowIndex": 13352,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1033",
       "en": "Cumulative [Haste] Sigil Art duration: 27000s",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13352,
+      "rowIndex": 13353,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52210|clientstate_name_1014",
       "en": "Spike Sigil",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13353,
+      "rowIndex": 13354,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52214",
       "en": "Full Refund",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13354,
+      "rowIndex": 13355,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52269|state_name_40131|state_name_40133",
       "en": "Forged Fortune",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13355,
+      "rowIndex": 13356,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52253_1",
       "en": "Grants all Sigil Arts [<link=\"9\"><u>Yin-Yang</u></link>].\\nYin: adjacent Sigil Arts gain [<link=\"6\"><u>Haste</u></link>] for 1s, and itself and adjacent Sigil Arts switch to [Yang];\\nYang: all other Sigil Arts switch to [Yang] and gain [<link=\"6\"><u>Haste</u></link>] for 2s",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13356,
+      "rowIndex": 13357,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52253_3",
       "en": "Grants all Sigil Arts [ <link=\"9\"><u>Yin-Yang</u></link> ].\\nYin: Adjacent Sigil Arts gain [ <link=\"6\"><u>Haste</u></link> ] for 4s, and itself and adjacent Sigil Arts switch to [Yang];\\nYang: All other Sigil Arts switch to [Yang] and gain [ <link=\"6\"><u>Haste</u></link> ] for 8s",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13357,
+      "rowIndex": 13358,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52266_1",
       "en": "+1% RoF (up to 30 stacks) for 12s. Every 5 overflow stacks grant a fixed +0.02 Projectiles (up to +2)",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13358,
+      "rowIndex": 13359,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52266_2",
       "en": "+2% RoF (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.02 Projectiles (up to +2)",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13359,
+      "rowIndex": 13360,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52266_3",
       "en": "+3% RoF (up to 30 stacks) for 12s. Every 1 overflow stack grants a fixed +0.01 Projectiles (up to +2)",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13360,
+      "rowIndex": 13361,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52267_1",
       "en": "+1 temporary Weapon Level (up to 30 stacks) for 12s. Each overflow stack grants a fixed +1% Weapon DMG",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13361,
+      "rowIndex": 13362,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52267_2",
       "en": "+2 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +3% Weapon DMG",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13362,
+      "rowIndex": 13363,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52267_3",
       "en": "+3 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +5% Weapon DMG",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13363,
+      "rowIndex": 13364,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52270_1",
       "en": "Restore 1.2% Magazine Ammo per second (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed +1% Magazine Capacity",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13364,
+      "rowIndex": 13365,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52270_2",
       "en": "Restore 1.8% Magazine Ammo per second (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed +1% Magazine Capacity",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13365,
+      "rowIndex": 13366,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52270_3",
       "en": "Restore 3% Magazine Ammo per second (up to 30 stacks) for 8s. Every 2 overflow stacks grant a fixed +1% Magazine Capacity",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13366,
+      "rowIndex": 13367,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52271_1",
       "en": "Restore 1% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +0.8% Weapon Skill DMG",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13367,
+      "rowIndex": 13368,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52271_2",
       "en": "Restore 2% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +1.2% Weapon Skill DMG",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13368,
+      "rowIndex": 13369,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52271_3",
       "en": "Restore 3% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +2% Weapon Skill DMG",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13369,
+      "rowIndex": 13370,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52272_1",
       "en": "+20% Skill DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +1% Spell Combo chance",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13370,
+      "rowIndex": 13371,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52272_2",
       "en": "+30% skill DMG (up to 30 stacks), lasting 12s. Every 2 overflow stacks grant a fixed +1% Spell Combo chance",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13371,
+      "rowIndex": 13372,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52272_3",
       "en": "+50% Skill DMG (up to 30 stacks) for 12s. Every 1 overflow stack grants a fixed +1% Spell Combo chance",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13372,
+      "rowIndex": 13373,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52273_1",
       "en": "Secondary Skill DMG +4.8% (up to 30 stacks) for 12s. Every 8 overflow stacks grants a fixed 1% chance to Refund the Cost when casting the Secondary Skill (up to 70%)",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13373,
+      "rowIndex": 13374,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52273_2",
       "en": "+7.2% Secondary Skill DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13374,
+      "rowIndex": 13375,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52273_3",
       "en": "Secondary Skill DMG +12% (up to 30 stacks), lasting 12s. Every 3 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13375,
+      "rowIndex": 13376,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52274_1",
       "en": "+4.8% Primary Skill DMG (up to 30 stacks) for 8s. Every 8 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13376,
+      "rowIndex": 13377,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52274_2",
       "en": "+7.2% Primary Skill DMG (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13377,
+      "rowIndex": 13378,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52274_3",
       "en": "+12% Primary Skill DMG (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13378,
+      "rowIndex": 13379,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52275_1",
       "en": "1.2% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 8 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 1)",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13379,
+      "rowIndex": 13380,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52275_2",
       "en": "1.8% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 2)",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13380,
+      "rowIndex": 13381,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52275_3",
       "en": "3% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 3)",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13381,
+      "rowIndex": 13382,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52276_1",
       "en": "+20% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.2% Fire Element counter effect",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13382,
+      "rowIndex": 13383,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52276_2",
       "en": "+30% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.3% Fire Element counter effect",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13383,
+      "rowIndex": 13384,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52276_3",
       "en": "+50% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Fire Element counter effect",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13384,
+      "rowIndex": 13385,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52277_1",
       "en": "+20% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.2% Lightning Element counter effect",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13385,
+      "rowIndex": 13386,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52277_2",
       "en": "+30% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Lightning Element counter effect",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13386,
+      "rowIndex": 13387,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52277_3",
       "en": "+50% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Lightning Element counter effect",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13387,
+      "rowIndex": 13388,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52278_1",
       "en": "+20% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.2% Corrosive Element counter effect",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13388,
+      "rowIndex": 13389,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52278_2",
       "en": "+30% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Corrosive Element counter effect",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13389,
+      "rowIndex": 13390,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52278_3",
       "en": "+50% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Corrosive Element counter effect",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13390,
+      "rowIndex": 13391,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52279_1",
       "en": "Restores 1% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +3.2% skill DMG",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13391,
+      "rowIndex": 13392,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52279_2",
       "en": "Restores 2% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +4.8% skill DMG",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13392,
+      "rowIndex": 13393,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52279_3",
       "en": "Restores 3% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +8% skill DMG",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13393,
+      "rowIndex": 13394,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52280_1",
       "en": "+8% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13394,
+      "rowIndex": 13395,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52280_2",
       "en": "+12% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13395,
+      "rowIndex": 13396,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52280_3",
       "en": "+20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13396,
+      "rowIndex": 13397,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52281_1",
       "en": "+16% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13397,
+      "rowIndex": 13398,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52281_2",
       "en": "+24% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13398,
+      "rowIndex": 13399,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52281_3",
       "en": "+40% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13399,
+      "rowIndex": 13400,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52282_1",
       "en": "+0.8% Movement Speed (up to 30 stacks) for 12s. Every 8 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13400,
+      "rowIndex": 13401,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52282_2",
       "en": "+1.2% Movement Speed (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13401,
+      "rowIndex": 13402,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52282_3",
       "en": "+2% Movement Speed (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 2)",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13402,
+      "rowIndex": 13403,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52283_1",
       "en": "Discarded after being triggered 60 times in total. Upon discard, Obtain Cloud Script [<link=\"16\"><u>Speed Firepower</u></link>]",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13403,
+      "rowIndex": 13404,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52284_1",
       "en": "+1.2% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13404,
+      "rowIndex": 13405,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52284_2",
       "en": "+1.8% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13405,
+      "rowIndex": 13406,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52284_3",
       "en": "+3% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13406,
+      "rowIndex": 13407,
       "section": "NormalText",
       "rawKey": "s9seal_name_52426|state_name_39952",
       "en": "Primary Enhancement",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13407,
+      "rowIndex": 13408,
       "section": "NormalText",
       "rawKey": "s9seal_name_52532",
       "en": "Discard Ritual",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13408,
+      "rowIndex": 13409,
       "section": "NormalText",
       "rawKey": "s9seal_name_52533",
       "en": "Multiple Arcana",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13409,
+      "rowIndex": 13410,
       "section": "NormalText",
       "rawKey": "s9seal_name_52534",
       "en": "Rare Transmutation",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13410,
+      "rowIndex": 13411,
       "section": "NormalText",
       "rawKey": "s9seal_name_52535",
       "en": "Legendary Transmutation",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13411,
+      "rowIndex": 13412,
       "section": "NormalText",
       "rawKey": "s9seal_name_52536",
       "en": "Mythic Transmutation",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13412,
+      "rowIndex": 13413,
       "section": "NormalText",
       "rawKey": "s9seal_name_52540",
       "en": "Combo Rhythm I",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13413,
+      "rowIndex": 13414,
       "section": "NormalText",
       "rawKey": "s9seal_name_52541",
       "en": "Combo Rhythm II",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13414,
+      "rowIndex": 13415,
       "section": "NormalText",
       "rawKey": "s9seal_name_52542",
       "en": "Combo Rhythm III",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13415,
+      "rowIndex": 13416,
       "section": "NormalText",
       "rawKey": "s9seal_name_52543",
       "en": "Combo Rhythm IV",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13416,
+      "rowIndex": 13417,
       "section": "NormalText",
       "rawKey": "s9seal_name_52544",
       "en": "Combo Rhythm V",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13417,
+      "rowIndex": 13418,
       "section": "NormalText",
       "rawKey": "s9seal_name_52546",
       "en": "Dash Arcana I",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13418,
+      "rowIndex": 13419,
       "section": "NormalText",
       "rawKey": "s9seal_name_52547",
       "en": "Dash Arcana II",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13419,
+      "rowIndex": 13420,
       "section": "NormalText",
       "rawKey": "s9seal_name_52548",
       "en": "Dash Arcana III",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13420,
+      "rowIndex": 13421,
       "section": "NormalText",
       "rawKey": "s9seal_name_52549",
       "en": "Dash Arcana IV",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13421,
+      "rowIndex": 13422,
       "section": "NormalText",
       "rawKey": "s9seal_name_52550",
       "en": "Dash Arcana V",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13422,
+      "rowIndex": 13423,
       "section": "NormalText",
       "rawKey": "s9seal_name_52551",
       "en": "Speed Firepower",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13423,
+      "rowIndex": 13424,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52532_1",
       "en": "Obtain 5 random [Discard] Sigil Arts, and gain 5 stacks of [<link=\"17\"><u>One More Time</u></link>]. When the stacks are exhausted, discard this Cloud Script",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13424,
+      "rowIndex": 13425,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52533_1",
       "en": "All Sigil Arts lose all sources of CD reduction effects. For every 1% lost by each Sigil Art, there is a <color=#7aca52>$Prob%</color> chance to Obtain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] when triggered\\n<color=#7aca52>$Gallery(Per 1 of this [Cloud Script], chance +2%)</color>",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13425,
+      "rowIndex": 13426,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52534_1",
       "en": "Discarded immediately after obtaining, then obtain 1 random Rare [Cloud Script]",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13426,
+      "rowIndex": 13427,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52535_1",
       "en": "Discarded immediately after obtaining, then obtain 1 random Legendary [Cloud Script]",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13427,
+      "rowIndex": 13428,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52536_1",
       "en": "Discarded immediately after obtaining, then obtain 1 random Mythic [Cloud Script]",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13428,
+      "rowIndex": 13429,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52540_1",
       "en": "When participating in defeating an enemy, the Sigil Art in slot 1 [<link=\"7\"><u>Refund</u></link>]s 100% of its CD (CD 1s)",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13429,
+      "rowIndex": 13430,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52541_1",
       "en": "When participating in defeating an enemy, the Sigil Art in slot 2 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13430,
+      "rowIndex": 13431,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52542_1",
       "en": "When participating in defeating an enemy, the Sigil Art in slot 3 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13431,
+      "rowIndex": 13432,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52543_1",
       "en": "When participating in defeating an enemy, the Sigil Art in slot 4 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13432,
+      "rowIndex": 13433,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52544_1",
       "en": "When participating in defeating an enemy, the Sigil Art in slot 5 [ <link=\"7\"><u>Refund</u></link> ]s 100% of its CD (1s cooldown)",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13433,
+      "rowIndex": 13434,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52545_1",
       "en": "Sigil Art slots -1; all Sigil Arts have a 50% chance to Obtain 1 stack of temporary [<link=\"5\"><u>Multiple Release</u></link>] on trigger",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13434,
+      "rowIndex": 13435,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52546_1",
       "en": "On every 3rd Dash, the Sigil Art in slot 1 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13435,
+      "rowIndex": 13436,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52547_1",
       "en": "On every 3rd Dash, the Sigil Art in slot 2 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13436,
+      "rowIndex": 13437,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52548_1",
       "en": "On every 3rd Dash, the Sigil Art in slot 3 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13437,
+      "rowIndex": 13438,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52549_1",
       "en": "On every 3rd Dash, the Sigil Art in slot 4 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13438,
+      "rowIndex": 13439,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52550_1",
       "en": "On every 3rd Dash, the Sigil Art in slot 5 [<link=\"7\"><u>Refunds</u></link>] 100% of its CD",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13439,
+      "rowIndex": 13440,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52551_1",
       "en": "For each 1% Movement Speed bonus, Final DMG increases by <color=#7aca52>$AddValue*0.01%</color>\\n<color=#7aca52>$Gallery(Final DMG additionally +0.1% for each [Cloud Script])</color>",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13454,
+      "rowIndex": 13455,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1011",
       "en": "Trigger Legendary or higher quality Sigil Arts 200 times in total",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13455,
+      "rowIndex": 13456,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1030",
       "en": "Trigger 5 different Mythic/Cursed quality Sigil Arts in total",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13456,
+      "rowIndex": 13457,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1037",
       "en": "[Thaw] Sigil Arts 3000 times in total",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13457,
+      "rowIndex": 13458,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52285_1",
       "en": "Movement Speed -1% (up to 20 stacks), lasts 12s",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13458,
+      "rowIndex": 13459,
       "section": "NormalText",
       "rawKey": "s9talisman_intro_52287_1",
       "en": "-1% Final DMG dealt (up to 20 stacks) for 12s",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13459,
+      "rowIndex": 13460,
       "section": "NormalText",
       "rawKey": "s9seal_name_52651",
       "en": "Chain Release · X",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13460,
+      "rowIndex": 13461,
       "section": "NormalText",
       "rawKey": "s9seal_name_52652",
       "en": "Slot Activation · X",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13461,
+      "rowIndex": 13462,
       "section": "NormalText",
       "rawKey": "s9seal_name_52653",
       "en": "Dash Arcana · X",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13462,
+      "rowIndex": 13463,
       "section": "NormalText",
       "rawKey": "s9seal_name_52654",
       "en": "Double Echo · X",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13463,
+      "rowIndex": 13464,
       "section": "NormalText",
       "rawKey": "s9seal_name_52655",
       "en": "Linked Engine · X",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13464,
+      "rowIndex": 13465,
       "section": "NormalText",
       "rawKey": "s9seal_name_52656",
       "en": "Chain Refund · X",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13465,
+      "rowIndex": 13466,
       "section": "NormalText",
       "rawKey": "s9seal_name_52657",
       "en": "Combo Rhythm · X",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13466,
+      "rowIndex": 13467,
       "section": "NormalText",
       "rawKey": "s9seal_name_52658",
       "en": "Haste Engine · X",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13467,
+      "rowIndex": 13468,
       "section": "NormalText",
       "rawKey": "s9seal_name_52659",
       "en": "Dual-Shot Freeze · X",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13468,
+      "rowIndex": 13469,
       "section": "NormalText",
       "rawKey": "s9seal_name_52660",
       "en": "Dual Yin-Yang · X",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13469,
+      "rowIndex": 13470,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52651_1",
       "en": "When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [<link=\"7\"><u>Refund</u></link>] of 100% Cooldown (X=2/3/4/5)",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13470,
+      "rowIndex": 13471,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52652_1",
       "en": "The Sigil Art in slot X gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>] (X=1/2/3/4/5)",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13471,
+      "rowIndex": 13472,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52653_1",
       "en": "Every 3rd dash, the Sigil Art in slot X gains a [<link=\"7\"><u>Refund</u></link>] of 100% Cooldown (X=1/2/3/4/5)",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13472,
+      "rowIndex": 13473,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52654_1",
       "en": "When the Sigil Art in slot X triggers, there is a <color=#7aca52>$Prob%</color> chance to temporarily gain 1 stack of [<link=\"5\"><u>Multiple Release</u></link>] (X=1/2/3/4/5)\\n<color=#7aca52>$Gallery(chance +50% for each duplicate [Cloud Script])</color>",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13473,
+      "rowIndex": 13474,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52655_1",
       "en": "When the Sigil Art in slot X triggers, other Sigil Arts gain a [<link=\"7\"><u>Refund</u></link>] of <color=#7aca52>$ReduceCDRatio*0.01%</color> Cooldown (X=1/2/3/4/5)\\n<color=#7aca52>$Gallery(additionally [<link=\"7\"><u>Refund</u></link>] 10% Cooldown for each duplicate [Cloud Script])</color>",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13474,
+      "rowIndex": 13475,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52656_1",
       "en": "When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [<link=\"7\"><u>Refund</u></link>] of 50% Cooldown (X=2/3/4/5)",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13475,
+      "rowIndex": 13476,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52657_1",
       "en": "When participating in defeating an enemy, the Sigil Art in slot X gains a [<link=\"7\"><u>Refund</u></link>] of 100% Cooldown (Cooldown 1s, X=1/2/3/4/5)",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13476,
+      "rowIndex": 13477,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52658_1",
       "en": "The [<link=\"6\"><u>Haste</u></link>] effect gained by the Sigil Art in slot X increases by <color=#7aca52>$Time%</color> (X=1/2/3/4/5)\\n<color=#7aca52>$Gallery([<link=\"6\"><u>Haste</u></link>] effect additionally +100% for each duplicate [Cloud Script])</color>",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13477,
+      "rowIndex": 13478,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52659_1",
       "en": "The Sigil Art in slot X gains 1 stack of [<link=\"5\"><u>Multiple Release</u></link>]. After the Sigil Art triggers, it gains [<link=\"10\"><u>Freeze</u></link>] for 120% of its own Cooldown (X=1/2/3/4/5)",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13478,
+      "rowIndex": 13479,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52660_1",
       "en": "The Sigil Art in slot X is granted [<link=\"9\"><u>Yin-Yang</u></link>]: (X=1/2/3/4/5)\\nYin: switches to [Yang] after taking effect\\nYang: 40% chance to gain 1 temporary stack of [<link=\"5\"><u>Multiple Release</u></link>] when triggered",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13490,
+      "rowIndex": 13491,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1012",
       "en": "Equip 5 Legendary or higher quality Sigil Arts in a single run",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13491,
+      "rowIndex": 13492,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1019",
       "en": "Buy Sigil Art Packs and Cloud Script Packs 16 times in total in a single run",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13492,
+      "rowIndex": 13493,
       "section": "NormalText",
       "rawKey": "s9talisman_name_52264|state_name_40067",
       "en": "Crit Damage Sigil",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13506,
+      "rowIndex": 13507,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1035",
       "en": "In a single run, simultaneously select 3 Mythic Cloud Scripts and 1 Mythic/Cursed Sigil Art",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13507,
+      "rowIndex": 13508,
       "section": "NormalText",
       "rawKey": "s9good_desc_1034",
       "en": "Obtain 1 from Sigil Art options containing <color=#E0C480>Fury</color>, <color=#E0C480>Yin-Yang</color>, or <color=#E0C480>Freeze</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13508,
+      "rowIndex": 13509,
       "section": "NormalText",
       "rawKey": "s9good_desc_1035",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, <color=#E0C480>Yin-Yang</color>, or <color=#E0C480>Freeze</color>; Sigil Art quality is <color=#B56EEA>Rare</color>",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13509,
+      "rowIndex": 13510,
       "section": "NormalText",
       "rawKey": "s9good_desc_1036",
       "en": "Select 1 from Sigil Art options including <color=#E0C480>Fury</color>, <color=#E0C480>Yin-Yang</color>, <color=#E0C480>Freeze</color>. Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13510,
+      "rowIndex": 13511,
       "section": "NormalText",
       "rawKey": "s9good_desc_1037",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>General</color> and <color=#E0C480>Element</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13511,
+      "rowIndex": 13512,
       "section": "NormalText",
       "rawKey": "s9good_desc_1038",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>General</color>, <color=#E0C480>Element</color>, and <color=#E0C480>Discard</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13512,
+      "rowIndex": 13513,
       "section": "NormalText",
       "rawKey": "s9good_desc_1039",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>General</color> and <color=#E0C480>Element</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13513,
+      "rowIndex": 13514,
       "section": "NormalText",
       "rawKey": "s9good_desc_1042|s9good_name_1001",
       "en": "Select 1 from Cloud Script options containing <color=#E0C480>Yin-Yang</color>; there is a small chance for a <color=#E4A747>Legendary</color> quality Cloud Script to appear",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13514,
+      "rowIndex": 13515,
       "section": "NormalText",
       "rawKey": "s9good_desc_1043",
       "en": "Select 1 from Cloud Script options containing <color=#E0C480>Freeze</color>, with a small chance for a <color=#E4A747>Legendary</color> Cloud Script to appear",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13515,
+      "rowIndex": 13516,
       "section": "NormalText",
       "rawKey": "s9good_desc_1044",
       "en": "Select 1 from Cloud Script options containing <color=#E0C480>Fury</color>; there is a small chance for a <color=#E4A747>Legendary</color> Cloud Script to appear",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13516,
+      "rowIndex": 13517,
       "section": "NormalText",
       "rawKey": "s9good_desc_1045",
       "en": "Select 1 from Cloud Script options containing <color=#E0C480>Spell</color>, with a small chance of <color=#E4A747>Legendary</color> Cloud Scripts appearing",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13517,
+      "rowIndex": 13518,
       "section": "NormalText",
       "rawKey": "s9good_desc_1046",
       "en": "Select 1 from Cloud Script options containing <color=#E0C480>Buff</color>, with a small chance of <color=#E4A747>Legendary</color> Cloud Scripts appearing",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13518,
+      "rowIndex": 13519,
       "section": "NormalText",
       "rawKey": "s9good_desc_1047",
       "en": "Obtain 1 Cloud Script option with <color=#E0C480>General</color> or <color=#E0C480>Element</color>, with a small chance of a <color=#E4A747>Legendary</color> Cloud Script appearing",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13519,
+      "rowIndex": 13520,
       "section": "NormalText",
       "rawKey": "s9good_desc_1048",
       "en": "Select 1 from Cloud Script options containing all tags, with a small chance of <color=#E4A747>Legendary</color> Cloud Scripts appearing",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13520,
+      "rowIndex": 13521,
       "section": "NormalText",
       "rawKey": "s9good_desc_1051",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Spell</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13521,
+      "rowIndex": 13522,
       "section": "NormalText",
       "rawKey": "s9good_desc_1052",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Spells</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13522,
+      "rowIndex": 13523,
       "section": "NormalText",
       "rawKey": "s9good_desc_1053",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Spells</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13523,
+      "rowIndex": 13524,
       "section": "NormalText",
       "rawKey": "s9good_desc_1054",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Weapons</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13524,
+      "rowIndex": 13525,
       "section": "NormalText",
       "rawKey": "s9good_desc_1055",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Weapons</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13525,
+      "rowIndex": 13526,
       "section": "NormalText",
       "rawKey": "s9good_desc_1056",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Weapons</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13526,
+      "rowIndex": 13527,
       "section": "NormalText",
       "rawKey": "s9good_desc_1057",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Major</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13527,
+      "rowIndex": 13528,
       "section": "NormalText",
       "rawKey": "s9good_desc_1058",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Major</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13528,
+      "rowIndex": 13529,
       "section": "NormalText",
       "rawKey": "s9good_desc_1059",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Major</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13529,
+      "rowIndex": 13530,
       "section": "NormalText",
       "rawKey": "s9good_desc_1060",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Minor</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13530,
+      "rowIndex": 13531,
       "section": "NormalText",
       "rawKey": "s9good_desc_1061",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Minor</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13531,
+      "rowIndex": 13532,
       "section": "NormalText",
       "rawKey": "s9good_desc_1062",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Minor</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13532,
+      "rowIndex": 13533,
       "section": "NormalText",
       "rawKey": "s9good_desc_1063",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, Sigil Art rarity is <color=#6BDCDC>Normal</color>",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13533,
+      "rowIndex": 13534,
       "section": "NormalText",
       "rawKey": "s9good_desc_1064",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13534,
+      "rowIndex": 13535,
       "section": "NormalText",
       "rawKey": "s9good_desc_1065",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Fury</color>, with Sigil Art quality of <color=#E4A747>Legendary</color>",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13535,
+      "rowIndex": 13536,
       "section": "NormalText",
       "rawKey": "s9good_desc_1066",
       "en": "Select 1 from the Sigil Art options containing <color=#E0C480>Yin-Yang</color>, with Sigil Art rarity of <color=#6BDCDC>Normal</color>",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13536,
+      "rowIndex": 13537,
       "section": "NormalText",
       "rawKey": "s9good_desc_1067",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Yin-Yang</color>, Sigil Art rarity is <color=#B56EEA>Rare</color>",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13537,
+      "rowIndex": 13538,
       "section": "NormalText",
       "rawKey": "s9good_desc_1068",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Yin-Yang</color>, Sigil Art rarity is <color=#E4A747>Legendary</color>",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13538,
+      "rowIndex": 13539,
       "section": "NormalText",
       "rawKey": "s9good_desc_1069",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Freeze</color>; the Sigil Art's rarity is <color=#6BDCDC>Normal</color>",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13539,
+      "rowIndex": 13540,
       "section": "NormalText",
       "rawKey": "s9good_desc_1070",
       "en": "Select 1 from Sigil Art options containing <color=#E0C480>Freeze</color>, with Sigil Art quality of <color=#B56EEA>Rare</color>",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13540,
+      "rowIndex": 13541,
       "section": "NormalText",
       "rawKey": "s9good_desc_1071",
       "en": "Select 1 from Sigil Art options that include <color=#E0C480>Freeze</color>, Sigil Art quality is <color=#E4A747>Legendary</color>",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13541,
+      "rowIndex": 13542,
       "section": "NormalText",
       "rawKey": "s9talismansealpreset_desc_1004",
       "en": "Synergy Drive",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13542,
+      "rowIndex": 13543,
       "section": "NormalText",
       "rawKey": "s9talismansealpreset_desc_1005",
       "en": "Spell Output",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13587,
+      "rowIndex": 13588,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1070",
       "en": "Season room challenges have a small chance to drop Cloud Scripts",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13588,
+      "rowIndex": 13589,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1066",
       "en": "Unlock the Spiritual Blessing [Mythic Codex]",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13590,
+      "rowIndex": 13591,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1024",
       "en": "In a single run, cumulatively Obtain 2000 [Rage]",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13591,
+      "rowIndex": 13592,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1026",
       "en": "Defeat 800 enemies in total during [Fury]",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13592,
+      "rowIndex": 13593,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4009_1036",
       "en": "Discard a total of 20 Sigil Arts",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13593,
+      "rowIndex": 13594,
       "section": "NormalText",
       "rawKey": "s9seal_name_52552",
       "en": "Focus Refund I",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13594,
+      "rowIndex": 13595,
       "section": "NormalText",
       "rawKey": "s9seal_name_52553",
       "en": "Focus Refund II",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13595,
+      "rowIndex": 13596,
       "section": "NormalText",
       "rawKey": "s9seal_name_52554",
       "en": "Focus Refund III",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13596,
+      "rowIndex": 13597,
       "section": "NormalText",
       "rawKey": "s9seal_name_52555",
       "en": "Focus Refund IV",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13597,
+      "rowIndex": 13598,
       "section": "NormalText",
       "rawKey": "s9seal_name_52556",
       "en": "Focus Refund V",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13598,
+      "rowIndex": 13599,
       "section": "NormalText",
       "rawKey": "s9seal_name_52661",
       "en": "Focus Refund X",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13599,
+      "rowIndex": 13600,
       "section": "NormalText",
       "rawKey": "s9seal_intro_52552_1",
       "en": "When Sigil Arts other than the slot 1 Sigil Art are triggered, the slot 1 Sigil Art [<link=\"7\"><u>Refund</u></link>]s 10% of its CD",

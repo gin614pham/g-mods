@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 9849,
+      "rowIndex": 9850,
       "section": "NormalText",
       "rawKey": "state_desc_33806_1|state_desc_33895_1",
       "en": "Weapon Skill DMG +((lvl+dam*n)/100)%",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9850,
+      "rowIndex": 9851,
       "section": "NormalText",
       "rawKey": "state_desc_33808_1",
       "en": "Cloudbind Seal DMG +(lvl*n)",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9851,
+      "rowIndex": 9852,
       "section": "NormalText",
       "rawKey": "state_desc_33810_1",
       "en": "+(n)% Skill DMG",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9852,
+      "rowIndex": 9853,
       "section": "NormalText",
       "rawKey": "state_desc_33825_1",
       "en": "Free triggers: (n)",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9860,
+      "rowIndex": 9861,
       "section": "NormalText",
       "rawKey": "state_desc_33818_1",
       "en": "Restore (n) HP per sec, can exceed Max HP",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9861,
+      "rowIndex": 9862,
       "section": "NormalText",
       "rawKey": "state_desc_33835_1",
       "en": "All DMG dealt +(n/100)%",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9870,
+      "rowIndex": 9871,
       "section": "NormalText",
       "rawKey": "module_name_16104",
       "en": "Leaf Pact",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9871,
+      "rowIndex": 9872,
       "section": "NormalText",
       "rawKey": "module_name_16105",
       "en": "Vital Seizure",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9872,
+      "rowIndex": 9873,
       "section": "NormalText",
       "rawKey": "module_desc_16104",
       "en": "[Leaf Spirit] attack range doubles. Every 3s, spawns a [Leaf Spirit] (prioritizes converting seeds in the natural domain). While using Verdant Orb Select [Leaf Spirit], spawns a seed underfoot every 1s",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9873,
+      "rowIndex": 9874,
       "section": "NormalText",
       "rawKey": "module_desc_16105",
       "en": "Normal enemies affected by Corrosion can be directly targeted as Absorb. Throwing an absorbed Monster instantly defeats the target and triggers an extra [Verdant Orb] effect on the same Monster within skill range. Corrosion DMG +40%",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9877,
+      "rowIndex": 9878,
       "section": "NormalText",
       "rawKey": "state_desc_33795_1",
       "en": "Weapon DMG +(n*lvl/100)%",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9878,
+      "rowIndex": 9879,
       "section": "NormalText",
       "rawKey": "state_desc_33798_1",
       "en": "Element DMG +(lvl/100)%",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9879,
+      "rowIndex": 9880,
       "section": "NormalText",
       "rawKey": "state_desc_33838_1",
       "en": "During [Rage Morph], enter [Unrivaled] when you reach 6 stacks",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9880,
+      "rowIndex": 9881,
       "section": "NormalText",
       "rawKey": "state_desc_33839_1",
       "en": "+(lvl)m Explosion radius.+300% Projectile speed",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9881,
+      "rowIndex": 9882,
       "section": "NormalText",
       "rawKey": "state_desc_33841_1",
       "en": "DMG taken decreased by (lvl)%",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9882,
+      "rowIndex": 9883,
       "section": "NormalText",
       "rawKey": "talent_name_3707",
       "en": "Shattering Strike",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9883,
+      "rowIndex": 9884,
       "section": "NormalText",
       "rawKey": "talent_name_3708|suit_item_15301_1|seasonsuit_item_15225_1",
       "en": "Star Tempest",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9884,
+      "rowIndex": 9885,
       "section": "NormalText",
       "rawKey": "talent_name_3709",
       "en": "Final Verdict",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9885,
+      "rowIndex": 9886,
       "section": "NormalText",
       "rawKey": "talent_name_3711|state_name_33760",
       "en": "Mountain Guard",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9886,
+      "rowIndex": 9887,
       "section": "NormalText",
       "rawKey": "state_desc_33770_1",
       "en": "+(2*n)% Skill DMG",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9888,
+      "rowIndex": 9889,
       "section": "NormalText",
       "rawKey": "talent_name_3801|suit_item_15309_3|seasonsuit_item_15223_3",
       "en": "Spirit Enhancement",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9889,
+      "rowIndex": 9890,
       "section": "NormalText",
       "rawKey": "talent_name_3802|suit_item_15306_1|seasonsuit_item_15220_1",
       "en": "Vernal Emergence",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9890,
+      "rowIndex": 9891,
       "section": "NormalText",
       "rawKey": "talent_name_3803|suit_item_15309_5|seasonsuit_item_15223_5",
       "en": "Vitality Surge",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9891,
+      "rowIndex": 9892,
       "section": "NormalText",
       "rawKey": "talent_name_3804",
       "en": "Lush Foliage",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9892,
+      "rowIndex": 9893,
       "section": "NormalText",
       "rawKey": "talent_name_3805|state_name_33784",
       "en": "Guardian Spirit",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9893,
+      "rowIndex": 9894,
       "section": "NormalText",
       "rawKey": "talent_name_3806|suit_item_15309_4|seasonsuit_item_15223_4",
       "en": "Forest Domain",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9894,
+      "rowIndex": 9895,
       "section": "NormalText",
       "rawKey": "talent_name_3807|suit_item_15310_3|seasonsuit_item_15224_3",
       "en": "Parasite Mastery",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9895,
+      "rowIndex": 9896,
       "section": "NormalText",
       "rawKey": "talent_name_3809|suit_item_15307_1|seasonsuit_item_15221_1",
       "en": "Rapid Decay",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9896,
+      "rowIndex": 9897,
       "section": "NormalText",
       "rawKey": "talent_name_3810|state_name_33756|suit_item_15310_4|seasonsuit_item_15224_4",
       "en": "Nature Reincarnation",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9897,
+      "rowIndex": 9898,
       "section": "NormalText",
       "rawKey": "talent_name_3811",
       "en": "Forest Boon",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9898,
+      "rowIndex": 9899,
       "section": "NormalText",
       "rawKey": "talent_name_3812|suit_item_15310_5|seasonsuit_item_15224_5",
       "en": "Spore Spread",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9899,
+      "rowIndex": 9900,
       "section": "NormalText",
       "rawKey": "talent_name_3813",
       "en": "Deep Corrosion",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9900,
+      "rowIndex": 9901,
       "section": "NormalText",
       "rawKey": "talent_name_3815|state_name_33623|state_name_33937",
       "en": "Energy Recall",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9901,
+      "rowIndex": 9902,
       "section": "NormalText",
       "rawKey": "talent_name_3816",
       "en": "Thornfield",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9902,
+      "rowIndex": 9903,
       "section": "NormalText",
       "rawKey": "talent_name_3817",
       "en": "Natural Shield",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9903,
+      "rowIndex": 9904,
       "section": "NormalText",
       "rawKey": "talent_name_3818|suit_item_15308_1|seasonsuit_item_15222_1",
       "en": "Mana Convert",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9904,
+      "rowIndex": 9905,
       "section": "NormalText",
       "rawKey": "talent_desc_3815_1",
       "en": "+2% Weapon Skill Lucky Shot Chance and 1% chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9905,
+      "rowIndex": 9906,
       "section": "NormalText",
       "rawKey": "talent_desc_3815_2",
       "en": "+4% Weapon Skill Lucky Shot Chance and 2% chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9906,
+      "rowIndex": 9907,
       "section": "NormalText",
       "rawKey": "talent_desc_3815_3",
       "en": "+8% Weapon Skill Lucky Shot Chance and 3% chance to deal 1 extra hit per 1 Weapon Skill resource max on main Weapon",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9907,
+      "rowIndex": 9908,
       "section": "NormalText",
       "rawKey": "talent_desc_3817_3",
       "en": "Activate a barrier in the natural zone. The barrier blocks projectiles or absorbs damage for Yoyo within the zone, 6 total uses. Gains Invincibility for 0.3s after each block or absorb. Restore 1 use for every 16 Weapon Skill resources spent or casting Weapon Skill with Staff 3 times",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9908,
+      "rowIndex": 9909,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3815_1",
       "en": "+2% Lucky Shot Chance, 1% chance to deal 1 extra hit",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9909,
+      "rowIndex": 9910,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3815_2",
       "en": "+4% Lucky Shot Chance, 2% chance to deal 1 extra hit",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9910,
+      "rowIndex": 9911,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3815_3",
       "en": "+8% Lucky Shot Chance, 3% chance to deal 1 extra hit",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9911,
+      "rowIndex": 9912,
       "section": "NormalText",
       "rawKey": "talent_intro_3712",
       "en": "Increase DMG after Dash; after [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9912,
+      "rowIndex": 9913,
       "section": "NormalText",
       "rawKey": "talent_intro_3817",
       "en": "Activate a barrier in the natural zone. The barrier blocks projectiles or absorbs damage for Yoyo within the zone, sharing a limited number of uses. Gains Invincibility for 0.3s after each block or absorb",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9913,
+      "rowIndex": 9914,
       "section": "NormalText",
       "rawKey": "state_name_33770",
       "en": "Verdant Heart",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9914,
+      "rowIndex": 9915,
       "section": "NormalText",
       "rawKey": "state_name_33838|benediction_name_13563",
       "en": "Unrivaled Swiftness",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9915,
+      "rowIndex": 9916,
       "section": "NormalText",
       "rawKey": "state_name_33841",
       "en": "Stone Guard",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9916,
+      "rowIndex": 9917,
       "section": "NormalText",
       "rawKey": "state_desc_33837_1|state_desc_39919_1|state_desc_34023_1",
       "en": "Lucky Shot Chance +(n)%",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9917,
+      "rowIndex": 9918,
       "section": "NormalText",
       "rawKey": "state_desc_33852_1",
       "en": "Gain extra Vigour per second equal to 2% of Vigour Max",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9918,
+      "rowIndex": 9919,
       "section": "NormalText",
       "rawKey": "benediction_name_13560|suit_item_15309_1",
       "en": "Forest Infusion",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9919,
+      "rowIndex": 9920,
       "section": "NormalText",
       "rawKey": "talent_name_3808",
       "en": "Allies Summon",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9920,
+      "rowIndex": 9921,
       "section": "NormalText",
       "rawKey": "benediction_name_13566|state_name_33852",
       "en": "Vigour Surge",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9921,
+      "rowIndex": 9922,
       "section": "NormalText",
       "rawKey": "benediction_desc_13566",
       "en": "[Vigour Surge]: +60 Max Vigour. Gain 3% of max Vigour per second. For 20 seconds after entering or exiting [Fist Stance], gain an extra 2% of max Vigour per second.",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9925,
+      "rowIndex": 9926,
       "section": "NormalText",
       "rawKey": "sublime_desc_6782",
       "en": "Every 2 casts of [Spirit Summon]: +1 [Leaf Spirit] summons next cast",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9926,
+      "rowIndex": 9927,
       "section": "NormalText",
       "rawKey": "sublime_desc_6783",
       "en": "Gain 4 Weapon skill resources when using [Spirit Summon]. Gain 2 Weapon skill resources when a seed is converted into a [Leaf Spirit]",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9927,
+      "rowIndex": 9928,
       "section": "NormalText",
       "rawKey": "sublime_desc_6784",
       "en": "+2% skill DMG per [Leaf Spirit] or seed on field",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9928,
+      "rowIndex": 9929,
       "section": "NormalText",
       "rawKey": "sublime_desc_6785",
       "en": "+50% chance to inflict Corrosive abnormal status",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10174,
+      "rowIndex": 10175,
       "section": "NormalText",
       "rawKey": "state_desc_33851_1|state_desc_39717_1",
       "en": "+ (dam/100)% Final DMG",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10181,
+      "rowIndex": 10182,
       "section": "NormalText",
       "rawKey": "state_desc_33824_1",
       "en": "+(n*dam/100)% Total DMG from Parasite",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10182,
+      "rowIndex": 10183,
       "section": "NormalText",
       "rawKey": "state_desc_33849_1",
       "en": "Judgment points +(n)",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10196,
+      "rowIndex": 10197,
       "section": "NormalText",
       "rawKey": "talent_desc_5041_1|talent_briefdesc_5041_1|talent_intro_5041",
       "en": "[Shadowbind] duration reduced to 2s. For every 0.4s reduced from base duration, [Cloudbind Seal] final DMG +20%",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10197,
+      "rowIndex": 10198,
       "section": "NormalText",
       "rawKey": "talent_desc_5042_1|talent_briefdesc_5042_1|talent_intro_5042",
       "en": "When [Enhanced Cloudbind Seal] hits an enemy, it also applies Enhanced [Shadowbind] to the nearest enemy within 12m (if no valid enemy, Obtain 60 Vigour). Hitting a target affected by Enhanced [Shadowbind] also deals 100% DMG to all other enemies affected by Enhanced [Shadowbind]",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10198,
+      "rowIndex": 10199,
       "section": "NormalText",
       "rawKey": "state_desc_33857_1",
       "en": "Next Primary Skill DMG +(n*dam/100)%",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10199,
+      "rowIndex": 10200,
       "section": "NormalText",
       "rawKey": "state_desc_33858_1",
       "en": "Movement Speed +(dam/100)%",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10200,
+      "rowIndex": 10201,
       "section": "NormalText",
       "rawKey": "state_desc_33864_1",
       "en": "Allied projectiles final damage +(n)%",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10201,
+      "rowIndex": 10202,
       "section": "NormalText",
       "rawKey": "state_desc_33866_1|state_desc_39896_1",
       "en": "Skill DMG +(n*dam/100)%",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10208,
+      "rowIndex": 10209,
       "section": "NormalText",
       "rawKey": "module_desc_16106",
       "en": "+1% DMG per 4 HP; restore 2% max HP on enemy defeat",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10295,
+      "rowIndex": 10296,
       "section": "NormalText",
       "rawKey": "talent_name_5037",
       "en": "Wild Growth",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10296,
+      "rowIndex": 10297,
       "section": "NormalText",
       "rawKey": "talent_name_5038",
       "en": "Blooming Field",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10297,
+      "rowIndex": 10298,
       "section": "NormalText",
       "rawKey": "talent_name_5039|state_name_33826",
       "en": "Domain Expansion",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10298,
+      "rowIndex": 10299,
       "section": "NormalText",
       "rawKey": "talent_name_5040|state_name_33868",
       "en": "Shadow Fist",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10299,
+      "rowIndex": 10300,
       "section": "NormalText",
       "rawKey": "talent_name_5041",
       "en": "Ephemeral Seal",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10300,
+      "rowIndex": 10301,
       "section": "NormalText",
       "rawKey": "talent_name_5042",
       "en": "Cloud Prison",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10301,
+      "rowIndex": 10302,
       "section": "NormalText",
       "rawKey": "talent_desc_3806_1|talent_briefdesc_3806_1|talent_intro_3806",
       "en": "Enemies in the domain: +100% chance to be affected by Elemental Effect; +20% final damage taken",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10302,
+      "rowIndex": 10303,
       "section": "NormalText",
       "rawKey": "talent_desc_3812_1|talent_briefdesc_3812_1|talent_intro_3812",
       "en": "When an enemy with at least 5 stacks of [Parasite] is defeated, its stacks spread to 1 enemy within 10m. If max stacks are reached, any excess stacks spread to the next enemy (CD 2s). When an enemy's [Parasite] reaches max stacks, it can be absorbed by [Verdant Orb]",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10303,
+      "rowIndex": 10304,
       "section": "NormalText",
       "rawKey": "talent_desc_3816_1",
       "en": "+0.4% DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10304,
+      "rowIndex": 10305,
       "section": "NormalText",
       "rawKey": "talent_desc_3816_2",
       "en": "+0.8% DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10305,
+      "rowIndex": 10306,
       "section": "NormalText",
       "rawKey": "talent_desc_3816_3",
       "en": "+1.2% DMG from Yoyo and [Leaf Spirit] per 1% slow on enemy. When weapon skill hits, inflicts 30% slow for 5s",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10306,
+      "rowIndex": 10307,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3816_1",
       "en": "+0.4%",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10307,
+      "rowIndex": 10308,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3816_2",
       "en": "+0.8%",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10308,
+      "rowIndex": 10309,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3816_3",
       "en": "+1.2%; Weapon Skill inflicts 30% slow on hit, lasts 5s",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10314,
+      "rowIndex": 10315,
       "section": "NormalText",
       "rawKey": "state_name_33697|state_name_39837|s8gemitem_name_2059|s8ability_name_51759",
       "en": "Spirit Boost",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10315,
+      "rowIndex": 10316,
       "section": "NormalText",
       "rawKey": "state_name_33698",
       "en": "Agility Boost",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10316,
+      "rowIndex": 10317,
       "section": "NormalText",
       "rawKey": "state_name_33750|benediction_name_13562",
       "en": "Spiritual Domain",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10317,
+      "rowIndex": 10318,
       "section": "NormalText",
       "rawKey": "state_name_33824|benediction_name_13561|suit_item_15310_1|seasonsuit_item_15224_1",
       "en": "Leaf Essence",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10318,
+      "rowIndex": 10319,
       "section": "NormalText",
       "rawKey": "state_name_33830",
       "en": "Bounce Dagger",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10319,
+      "rowIndex": 10320,
       "section": "NormalText",
       "rawKey": "state_name_33831",
       "en": "Bounce Dagger",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10320,
+      "rowIndex": 10321,
       "section": "NormalText",
       "rawKey": "state_name_33848",
       "en": "Hero Core",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10321,
+      "rowIndex": 10322,
       "section": "NormalText",
       "rawKey": "state_name_33864|state_name_33866",
       "en": "Hero Core",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10322,
+      "rowIndex": 10323,
       "section": "NormalText",
       "rawKey": "state_desc_33735_3",
       "en": "+120% Fire DMG; Primary Skill and Secondary Skill（non-attribute）damage becomes Fire DMG; +50% Fire Element counter effect",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10323,
+      "rowIndex": 10324,
       "section": "NormalText",
       "rawKey": "state_desc_33736_3",
       "en": "+120% Lightning DMG; Primary Skill and Secondary Skill（non-attribute）damage becomes Lightning DMG; +50% Lightning Element counter effect",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10324,
+      "rowIndex": 10325,
       "section": "NormalText",
       "rawKey": "state_desc_33737_3",
       "en": "+120% Corrosion DMG; Primary Skill and Secondary Skill（non-attribute）damage becomes Corrosion DMG; +50% Corrosive Element counter",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10325,
+      "rowIndex": 10326,
       "section": "NormalText",
       "rawKey": "state_desc_33789_1",
       "en": "The next shot consumes (25*n)% HP, damage +[consumed HP*(dam/100)]%",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10326,
+      "rowIndex": 10327,
       "section": "NormalText",
       "rawKey": "state_desc_33834_1",
       "en": "Secondary SkillDMG +(n*dam)",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10327,
+      "rowIndex": 10328,
       "section": "NormalText",
       "rawKey": "state_desc_33846_1",
       "en": "Secondary SkillDMG +(n*dam/100)%",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10328,
+      "rowIndex": 10329,
       "section": "NormalText",
       "rawKey": "state_desc_33863_1|state_desc_39750_1|state_desc_39989_1|state_desc_40018_1",
       "en": "+(n)% DMG dealt",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10329,
+      "rowIndex": 10330,
       "section": "NormalText",
       "rawKey": "state_desc_33868_1",
       "en": "Skill final damage +(25*n)%",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10330,
+      "rowIndex": 10331,
       "section": "NormalText",
       "rawKey": "state_desc_33870_1",
       "en": "+(dam/100)% Total DMG",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10331,
+      "rowIndex": 10332,
       "section": "NormalText",
       "rawKey": "benediction_name_13567|state_name_33878|state_name_33879|state_name_33880|state_name_33881",
       "en": "Corrosive Wither",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10332,
+      "rowIndex": 10333,
       "section": "NormalText",
       "rawKey": "benediction_desc_13567",
       "en": "+20% Corrosion DMG for 10s per Decay Effect triggered (max 200%). Every 4 triggers, deal imprison lasting 1s to enemy and gain 50% Movement Speed for 2s. Every 9 triggers, +1% final Corrosion DMG (max 80%, includes triggers before Spiritual Blessing)",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10358,
+      "rowIndex": 10359,
       "section": "NormalText",
       "rawKey": "sublime_name_6781",
       "en": "Forest Vault",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10359,
+      "rowIndex": 10360,
       "section": "NormalText",
       "rawKey": "sublime_name_6782",
       "en": "Mana Overflow",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10360,
+      "rowIndex": 10361,
       "section": "NormalText",
       "rawKey": "sublime_name_6783",
       "en": "Photosynthesis",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10361,
+      "rowIndex": 10362,
       "section": "NormalText",
       "rawKey": "sublime_name_6784",
       "en": "Verdant Heart",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10362,
+      "rowIndex": 10363,
       "section": "NormalText",
       "rawKey": "sublime_name_6785",
       "en": "Corrosion Affinity",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10369,
+      "rowIndex": 10370,
       "section": "NormalText",
       "rawKey": "module_name_16107",
       "en": "Vigour Absorb",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10370,
+      "rowIndex": 10371,
       "section": "NormalText",
       "rawKey": "module_desc_16107",
       "en": "Per Normal/Elite enemy defeated within 25m: Obtain 1/30 Vigour",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10371,
+      "rowIndex": 10372,
       "section": "NormalText",
       "rawKey": "talent_desc_3701_1",
       "en": "+180% [Cloudbind Seal] DMG",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10372,
+      "rowIndex": 10373,
       "section": "NormalText",
       "rawKey": "talent_desc_3701_2",
       "en": "+360% [Cloudbind Seal] DMG, +1m damage range",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10373,
+      "rowIndex": 10374,
       "section": "NormalText",
       "rawKey": "talent_desc_3701_3",
       "en": "+540% [Cloudbind Seal] DMG, +2m damage range. +100% final damage if only 1 enemy is hit",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10374,
+      "rowIndex": 10375,
       "section": "NormalText",
       "rawKey": "talent_desc_3702_1",
       "en": "[Shadowbind] explodes after taking 4 Explosion DMG or when expiring, dealing 200% [Cloudbind Seal] DMG to enemies within 5m",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10375,
+      "rowIndex": 10376,
       "section": "NormalText",
       "rawKey": "talent_desc_3702_2",
       "en": "[Shadowbind] explodes after 4 Explosion DMG or when expiring, dealing 2x 150% [Cloudbind Seal] damage to enemies within 6m, 20% chance to apply [Shadowbind] to hit enemies",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10376,
+      "rowIndex": 10377,
       "section": "NormalText",
       "rawKey": "talent_desc_3702_3",
       "en": "[Shadowbind] explodes after 4 Explosion DMG or when expiring, dealing 2x 200% [Cloudbind Seal] damage to enemies within 7m, 30% chance to apply [Shadowbind] to those hit",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10377,
+      "rowIndex": 10378,
       "section": "NormalText",
       "rawKey": "talent_desc_3703_1",
       "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 30 Vigour to cast [Cloudbind Seal] on the nearest enemy, +300 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10378,
+      "rowIndex": 10379,
       "section": "NormalText",
       "rawKey": "talent_desc_3703_2",
       "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 30 Vigour to cast [Cloudbind Seal] on the nearest 2 enemy, +450 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10379,
+      "rowIndex": 10380,
       "section": "NormalText",
       "rawKey": "talent_desc_3703_3",
       "en": "When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 20 Vigour to cast [Cloudbind Seal] on the nearest 2 enemy, +600 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 6 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10380,
+      "rowIndex": 10381,
       "section": "NormalText",
       "rawKey": "talent_desc_3704_1",
       "en": "[Shadowbind] duration and size +20%. Affected enemies deal 30% less damage",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10381,
+      "rowIndex": 10382,
       "section": "NormalText",
       "rawKey": "talent_desc_3704_2",
       "en": "[Shadowbind] duration and size +40%. Affected enemies deal 45% less damage",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10382,
+      "rowIndex": 10383,
       "section": "NormalText",
       "rawKey": "talent_desc_3704_3",
       "en": "[Shadowbind] duration and size +60%. Enemies affected deal -60% DMG",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10383,
+      "rowIndex": 10384,
       "section": "NormalText",
       "rawKey": "talent_desc_3705_1",
       "en": "Secondary Skill max charges +3. Recover 1 Secondary Skill use for every 35% max HP lost or per Obtain 40 Vigour",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10384,
+      "rowIndex": 10385,
       "section": "NormalText",
       "rawKey": "talent_desc_3705_2",
       "en": "Secondary Skill max charges +6. Recover 1 Secondary Skill use for every 25% max HP lost or per Obtain 30 Vigour",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10385,
+      "rowIndex": 10386,
       "section": "NormalText",
       "rawKey": "talent_desc_3705_3",
       "en": "Secondary Skill max charges +9. Recover 1 Secondary Skill use for every 15% max HP lost or per Obtain 20 Vigour",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10386,
+      "rowIndex": 10387,
       "section": "NormalText",
       "rawKey": "talent_desc_3706_1|talent_briefdesc_3706_1|talent_intro_3706",
       "en": "+1 Vigour recovery per second; recovery effect +100/200% after generating 40/200 [Shadowbind]",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10387,
+      "rowIndex": 10388,
       "section": "NormalText",
       "rawKey": "talent_desc_3707_1",
       "en": "+100% base Attack Power for [Strikes]",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10388,
+      "rowIndex": 10389,
       "section": "NormalText",
       "rawKey": "talent_desc_3707_2",
       "en": "+200% base Attack Power for [Strikes]",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10389,
+      "rowIndex": 10390,
       "section": "NormalText",
       "rawKey": "talent_desc_3707_3",
       "en": "+300% base Attack Power for [Strikes], +50% final DMG to Elite/Boss enemies",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10390,
+      "rowIndex": 10391,
       "section": "NormalText",
       "rawKey": "talent_desc_3708_1",
       "en": "[Basic Strike III]: Restores +5 Vigour on hit. Unlock [Basic Strike IV - Flash Star]: Rapid punches, up to 2s; each hit deals Attack Power*80% DMG and restores +2 Vigour",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10391,
+      "rowIndex": 10392,
       "section": "NormalText",
       "rawKey": "talent_desc_3708_2",
       "en": "[Basic Strike III]: Restores +10 Vigour on hit. Unlock [Basic Strike IV - Flash Star]: Rapid punches, up to 4s; each hit deals Attack Power*120% DMG and restores +3 Vigour",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10392,
+      "rowIndex": 10393,
       "section": "NormalText",
       "rawKey": "talent_desc_3708_3",
       "en": "[Basic Strike III]: Restores +20 Vigour on hit. Unlock [Basic Strike IV - Flash Star]: Rapid punche; each hit deals Attack Power*200% DMG and restores +4 Vigour",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10393,
+      "rowIndex": 10394,
       "section": "NormalText",
       "rawKey": "talent_desc_3709_1",
       "en": "[Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*1200%/1800%; Unlock [Advanced Strike III - Verdict]: Cost 30 Vigour, deals Attack Power*2400% DMG. If Combo count ≥30, no Vigour cost",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10394,
+      "rowIndex": 10395,
       "section": "NormalText",
       "rawKey": "talent_desc_3709_2",
       "en": "[Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*1500%/2400%; Unlock [Advanced Strike III - Verdict]: no Vigour cost, deals Attack Power*3200% DMG; If Combo ≥30, deal extra DMG to Normal/Elite/Boss enemies equal to 20/4/1% of their Total Max HP",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10395,
+      "rowIndex": 10396,
       "section": "NormalText",
       "rawKey": "talent_desc_3709_3",
       "en": "[Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*2000%/3600%; Unlock [Advanced Strike III - Verdict]: no Vigour cost, deals Attack Power*4800% DMG, range increases to 20m; If Combo count ≥30, deals extra DMG to Normal/Elite/Boss enemies equal to 30/6/1.5% of their Total Max HP",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10396,
+      "rowIndex": 10397,
       "section": "NormalText",
       "rawKey": "talent_desc_3710_1|talent_briefdesc_3710_1|talent_intro_3710",
       "en": "+10s [Combo] duration; +25% attack speed for [Basic Strike] and [Advanced Strike] when Combo ≥20 or Vigour ≥30",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10397,
+      "rowIndex": 10398,
       "section": "NormalText",
       "rawKey": "talent_desc_3711_1",
       "en": "+20 max HP. +100 max HP additionally during [Rage Morph]. For every 120 Vigour Cost, next [Guard Stance] has no Secondary Skill Use or Vigour cost (max 2 stacks)",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10398,
+      "rowIndex": 10399,
       "section": "NormalText",
       "rawKey": "talent_desc_3711_2",
       "en": "+40 max HP. +250 max HP additionally during [Rage Morph]. For every 90 Vigour Cost, next [Guard Stance] has no Secondary Skill Use or Vigour cost (max 2 stacks)",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10399,
+      "rowIndex": 10400,
       "section": "NormalText",
       "rawKey": "talent_desc_3711_3",
       "en": "+60 max HP. +400 max HP additionally during [Rage Morph]. For every 90 Vigour Cost, next [Guard Stance] has no Secondary Skill Use or Vigour cost, and +100% HP recovered (max 3 stacks)",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10400,
+      "rowIndex": 10401,
       "section": "NormalText",
       "rawKey": "talent_desc_3712_1",
       "en": "After Dash: +40% DMG for 4s. After [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]: +50% Vigour recovery from [Basic Strike], +30% final DMG from [Advanced Strike]",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10401,
+      "rowIndex": 10402,
       "section": "NormalText",
       "rawKey": "talent_desc_3712_2",
       "en": "After Dash: +60% DMG for 6s. After [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]: +50% Vigour recovery from [Basic Strike], +30% final DMG from [Advanced Strike]; [Quick Step] CD -33% per 10 [Combo] stack",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10402,
+      "rowIndex": 10403,
       "section": "NormalText",
       "rawKey": "talent_desc_3712_3",
       "en": "After Dash: +80% DMG for 8s. After [Quick Step], Enhance next [Basic Strike] or [Advanced Strike]: +100% Vigour recovery from [Basic Strike], +60% final DMG from [Advanced Strike]; [Quick Step] CD -66% per 10 [Combo] stack",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10403,
+      "rowIndex": 10404,
       "section": "NormalText",
       "rawKey": "talent_desc_3713_1",
       "en": "+20% Lucky Shot Chance when hitting Shadowbind; +10% extra per 1s Shadowbind lasts (max +40%)",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10404,
+      "rowIndex": 10405,
       "section": "NormalText",
       "rawKey": "talent_desc_3713_2",
       "en": "+40% Lucky Shot Chance when hitting Shadowbind; +20% extra per 1s Shadowbind lasts (max +60%)",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10405,
+      "rowIndex": 10406,
       "section": "NormalText",
       "rawKey": "talent_desc_3713_3",
       "en": "+60% Lucky Shot Chance when shooting [Shadowbind]. +40% per 1s [Shadowbind] lasts (max +80%)",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10406,
+      "rowIndex": 10407,
       "section": "NormalText",
       "rawKey": "talent_desc_3714_1|talent_briefdesc_3714_1",
       "en": "Gain 10 Vigour for every 75% Magazine Capacity worth of Ammo that hits enemies, max once every 5s",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10407,
+      "rowIndex": 10408,
       "section": "NormalText",
       "rawKey": "talent_desc_3714_2|talent_briefdesc_3714_2",
       "en": "Gain 20 Vigour per 75% Magazine Ammo hit on enemies, triggers at most once every 5s",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10408,
+      "rowIndex": 10409,
       "section": "NormalText",
       "rawKey": "talent_desc_3714_3|talent_briefdesc_3714_3",
       "en": "Gain 20 Vigour per 50% Magazine Ammo hit on enemies, triggers at most once every 3s. Consecutive hits grant +1 extra Vigour",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10409,
+      "rowIndex": 10410,
       "section": "NormalText",
       "rawKey": "talent_desc_3715_1",
       "en": "+20% DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal], instantly defeat Normal enemies with HP below 10%",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10410,
+      "rowIndex": 10411,
       "section": "NormalText",
       "rawKey": "talent_desc_3715_2",
       "en": "+40% DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal], instantly defeat Normal enemies with HP below 15%",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10411,
+      "rowIndex": 10412,
       "section": "NormalText",
       "rawKey": "talent_desc_3715_3",
       "en": "+60% DMG to enemies affected by [Shadowbind] from [Enhanced Cloudbind Seal]; instantly defeat Normal enemies with HP below 20% or Elite enemies with Total HP below 5%",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10412,
+      "rowIndex": 10413,
       "section": "NormalText",
       "rawKey": "talent_desc_3716_1",
       "en": "+20% RoF for 3s when hitting enemies on high ground (not stackable). -25% damage taken from non-high-ground enemies",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10413,
+      "rowIndex": 10414,
       "section": "NormalText",
       "rawKey": "talent_desc_3716_2",
       "en": "+40% RoF for 3s when hitting enemies on high ground (not stackable). -35% damage taken from non-high-ground enemies",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10414,
+      "rowIndex": 10415,
       "section": "NormalText",
       "rawKey": "talent_desc_3716_3",
       "en": "+60% RoF for 3s when hitting enemies on high ground (not stackable) -45% damage taken from non-high-ground enemies",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10415,
+      "rowIndex": 10416,
       "section": "NormalText",
       "rawKey": "talent_desc_3717_1",
       "en": "+12% all DMG every 10 Vigour Cost, lasts 6s",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10416,
+      "rowIndex": 10417,
       "section": "NormalText",
       "rawKey": "talent_desc_3717_2",
       "en": "+18% all DMG every 10 Vigour Cost, lasts 8s",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10417,
+      "rowIndex": 10418,
       "section": "NormalText",
       "rawKey": "talent_desc_3717_3",
       "en": "+24% all DMG every 10 Vigour Cost, lasts 10s",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10418,
+      "rowIndex": 10419,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3701_1",
       "en": "+180% DMG",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10419,
+      "rowIndex": 10420,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3701_2",
       "en": "+360% DMG, +1m damage range",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10420,
+      "rowIndex": 10421,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3701_3",
       "en": "+540% DMG, +2m damage range; DMG doubles if only 1 enemy is hit",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10421,
+      "rowIndex": 10422,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3702_1",
       "en": "After taking 4 instances of Explosion DMG or when expiring, detonates to deal 200% [Cloudbind Seal] DMG once to enemies within 5m",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10422,
+      "rowIndex": 10423,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3702_2",
       "en": "After taking 4 instances of Explosion DMG or when expiring, detonates to deal 150% [Cloudbind Seal] DMG twice to enemies within 6m, 20% chance to inflict [Shadowbind] on hit enemies",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10423,
+      "rowIndex": 10424,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3702_3",
       "en": "After taking 4 instances of Explosion DMG or when expiring, detonates to deal 200% [Cloudbind Seal] DMG twice to enemies within 7m, 30% chance to inflict [Shadowbind] on hit enemies",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10424,
+      "rowIndex": 10425,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3703_1",
       "en": "Cost 30 Vigour, cast [Cloudbind Seal] on 1 extra enemy and +300 DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] have no Vigour requirement or Cost for this effect",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10425,
+      "rowIndex": 10426,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3703_2",
       "en": "Cost 30 Vigour: Cast [Cloudbind Seal] on 2 extra enemies and +450 DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] have no Vigour requirement or Cost for this effect",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10426,
+      "rowIndex": 10427,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3703_3",
       "en": "Cost 20 Vigour: Cast Cloudbind Seal on 2 extra enemies and +600 DMG for 6s. After casting Enhanced Cloudbind Seal, next 6 [Cloudbind Seal] have no Vigour requirement or Cost for this effect",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10427,
+      "rowIndex": 10428,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3704_1",
       "en": "+20%; enemies deal -30% DMG",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10428,
+      "rowIndex": 10429,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3704_2",
       "en": "+40%; enemies deal -45% DMG",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10429,
+      "rowIndex": 10430,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3704_3",
       "en": "+60%; enemies deal -60% DMG",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10430,
+      "rowIndex": 10431,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3705_1",
       "en": "+3 max charges, lose 35% HP or Obtain 40 Vigour to restore 1 charge",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10431,
+      "rowIndex": 10432,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3705_2",
       "en": "+6 max charges, lose 25% HP or Obtain 30 Vigour to restore 1 charge",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10432,
+      "rowIndex": 10433,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3705_3",
       "en": "+9 max charges, lose 15% HP or Obtain 20 Vigour to restore 1 charge",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10433,
+      "rowIndex": 10434,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3707_1",
       "en": "+100%",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10434,
+      "rowIndex": 10435,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3707_2",
       "en": "+200%",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10435,
+      "rowIndex": 10436,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3707_3",
       "en": "+300%, +50% final DMG to Elite/Boss enemies",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10436,
+      "rowIndex": 10437,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3708_1",
       "en": "+5 Vigour restored. [Swift Star]: Rapid punches for up to 2s. Each punch deals Attack Power *80% DMG and restores 2 Vigour",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10437,
+      "rowIndex": 10438,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3708_2",
       "en": "+10 Vigour restored. [Swift Star]: Rapid punches for up to 4s. Each punch deals Attack Power *120% DMG and restores 3 Vigour",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10438,
+      "rowIndex": 10439,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3708_3",
       "en": "+20 Vigour restored. [Swift Star]: Rapid punches; each punch deals Attack Power*200% DMG and restores 4 Vigour",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10439,
+      "rowIndex": 10440,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3709_1",
       "en": "DMG becomes Attack Power*1200%/1800%; [Verdict]: Attack Power*2400% DMG",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10440,
+      "rowIndex": 10441,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3709_2",
       "en": "DMG becomes Attack Power*1500%/2400%. [Verdict]: no Vigour cost, Attack Power*3200% DMG; when Combo ≥30, deal extra DMG to Normal/Elite/Boss enemies equal to 20/4/1% of their Total Max HP",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10441,
+      "rowIndex": 10442,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3709_3",
       "en": "DMG becomes Attack Power*2000%/3600%. [Verdict]: no Vigour cost, Attack Power*4800% DMG, range increases to 20m; when Combo ≥30, deal extra DMG to Normal/Elite/Boss enemies equal to 30/6/1.5% of their Total Max HP",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10442,
+      "rowIndex": 10443,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3711_1",
       "en": "+20. Extra +100. For every 120 Vigour Cost, next [Guard Stance] costs nothing (max 2 stacks)",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10443,
+      "rowIndex": 10444,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3711_2",
       "en": "+40. Extra +250. For every 90 Vigour Cost, next [Guard Stance] costs nothing (max 2 stacks)",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10444,
+      "rowIndex": 10445,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3711_3",
       "en": "+60. Extra +450. For every 90 Vigour Cost, next [Guard Stance] costs nothing and +100% HP recovered (max 3 stacks)",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10445,
+      "rowIndex": 10446,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3712_1",
       "en": "+40% for 4s. [Basic Strike]: Vigour recovery +50%. [Advanced Strike]: final DMG +30%",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10446,
+      "rowIndex": 10447,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3712_2",
       "en": "+60% for 6s. [Basic Strike]: Vigour recovery +50%. [Advanced Strike]: final DMG +30%; [Quick Step] CD -33% per 10 [Combo] stack",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10447,
+      "rowIndex": 10448,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3712_3",
       "en": "+80% for 8s. [Basic Strike]: Vigour recovery +100%. [Advanced Strike]: final DMG +60%; [Quick Step] CD -66% per 10 [Combo] stack",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10448,
+      "rowIndex": 10449,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3713_1",
       "en": "+20% Lucky Shot Chance; additional +10% (up to +40% total)",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10449,
+      "rowIndex": 10450,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3713_2",
       "en": "+40% Lucky Shot Chance; additional +20% (up to +60% total)",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10450,
+      "rowIndex": 10451,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3713_3",
       "en": "+60% Lucky Shot Chance; additional +40% (up to +80% total)",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10451,
+      "rowIndex": 10452,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3715_1",
       "en": "+20% DMG; instantly defeats Normal enemies with total HP below 10%",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10452,
+      "rowIndex": 10453,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3715_2",
       "en": "+40% DMG; instantly defeats Normal enemies with total HP below 15%",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10453,
+      "rowIndex": 10454,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3715_3",
       "en": "+60% DMG; instantly defeats Normal enemies with total HP below 20% or Elite enemies with Total HP below 5%",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10454,
+      "rowIndex": 10455,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3716_1",
       "en": "+20% RoF for 3s (not stackable) -25% damage taken",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10455,
+      "rowIndex": 10456,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3716_2",
       "en": "+40% RoF for 3s (not stackable) -35% damage taken",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10456,
+      "rowIndex": 10457,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3716_3",
       "en": "+60% fire rate for 3s (cannot stack); -45% DMG taken",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10457,
+      "rowIndex": 10458,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3717_1",
       "en": "+12% all damage for 6s",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10458,
+      "rowIndex": 10459,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3717_2",
       "en": "+18% all damage for 8s",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10459,
+      "rowIndex": 10460,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3717_3",
       "en": "+24% all damage for 10s",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10460,
+      "rowIndex": 10461,
       "section": "NormalText",
       "rawKey": "state_name_33876",
       "en": "Forest Infusion - the number of Leaf Spirit",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10461,
+      "rowIndex": 10462,
       "section": "NormalText",
       "rawKey": "state_desc_33784_1",
       "en": "Max shield +(10*n)",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10462,
+      "rowIndex": 10463,
       "section": "NormalText",
       "rawKey": "state_desc_33784_2",
       "en": "Max shield +(15*n)",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10463,
+      "rowIndex": 10464,
       "section": "NormalText",
       "rawKey": "state_desc_33784_3",
       "en": "Max shield +(20*n)",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10464,
+      "rowIndex": 10465,
       "section": "NormalText",
       "rawKey": "state_desc_33803_1",
       "en": "Element DMG +(n*lvl/100)%",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10465,
+      "rowIndex": 10466,
       "section": "NormalText",
       "rawKey": "state_desc_33878_1",
       "en": "+(n*dam/100)% Corrosion DMG",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10466,
+      "rowIndex": 10467,
       "section": "NormalText",
       "rawKey": "state_desc_33881_1",
       "en": "+(n)% Corrosion DMG",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10481,
+      "rowIndex": 10482,
       "section": "NormalText",
       "rawKey": "sublime_desc_6771",
       "en": "Dash capacity +1; +1 more during [Rage Morph]. Vigour cost halved when activating [Rage Morph]",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10482,
+      "rowIndex": 10483,
       "section": "NormalText",
       "rawKey": "sublime_desc_6772",
       "en": "Max HP +20; take 50% less DMG when HP <60% during [Rage Morph]",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10483,
+      "rowIndex": 10484,
       "section": "NormalText",
       "rawKey": "sublime_desc_6773",
       "en": "[Enhanced Cloudbind Seal] does not Cost Secondary Skill Uses. [Shadowbind] applied by [Enhanced Cloudbind Seal] transfers to the enemy nearest to Cang Jue when the target is defeated, with remaining duration +0.5s. If Secondary Skill Uses ≥3, casting [Guard Stance] doesn't Cost Vigour but instead consumes 2 extra Secondary Skill Use ; if Uses <3, casting [Guard Stance] doesn't Cost Secondary Skill Use charge",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10484,
+      "rowIndex": 10485,
       "section": "NormalText",
       "rawKey": "sublime_desc_6774",
       "en": "Weapon DMG to [Shadowbind] +50%. During [Rage Morph], [Strikes] base Attack Power +100",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10485,
+      "rowIndex": 10486,
       "section": "NormalText",
       "rawKey": "sublime_desc_6775",
       "en": "When total Ascension Level ≥6, you can Select 1 unactivated Ascension to level up by 1 in the Hero interface",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10486,
+      "rowIndex": 10487,
       "section": "NormalText",
       "rawKey": "talent_desc_5040_1|talent_briefdesc_5040_1|talent_intro_5040",
       "en": "Cast [Advanced Strike I]/[Advanced Strike II]/[Advanced Strike III] to gain 1/2/3 stacks for 15s. Each stack: +25% final skill DMG. At 6+ stacks: [Basic Strike] attack speed +75%, [Flash Star] range greatly increased but no longer obtain Vigour",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10491,
+      "rowIndex": 10492,
       "section": "NormalText",
       "rawKey": "state_desc_33856_2|state_desc_33856_3|state_desc_33856_4",
       "en": "Movement Speed +(n*dam/100)%, +(n*lvl*3)% DMG dealt",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10492,
+      "rowIndex": 10493,
       "section": "NormalText",
       "rawKey": "state_name_33793",
       "en": "Faster Dice cooldown",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10560,
+      "rowIndex": 10561,
       "section": "NormalText",
       "rawKey": "sublime_desc_6781",
       "en": "Drop a Staff per 50 enemies defeated; 50% chance for Corrosive Element Type, Inscriptions +1",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10563,
+      "rowIndex": 10564,
       "section": "NormalText",
       "rawKey": "talent_desc_5038_1|talent_briefdesc_5038_1|talent_intro_5038",
       "en": "Seeds on the field Explosion every 5s, triggering the effect of [Verdant Orb]. Parasite DMG from [Verdant Orb] +200%",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10565,
+      "rowIndex": 10566,
       "section": "NormalText",
       "rawKey": "talent_desc_3718_1|talent_intro_3718|talent_briefdesc_3718_1",
       "en": "+60 Max Vigour. +30% Movement Speed when Vigour ≤60, effect persists for 6s after Vigour >60",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10566,
+      "rowIndex": 10567,
       "section": "NormalText",
       "rawKey": "state_name_33766",
       "en": "Unrivaled",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10567,
+      "rowIndex": 10568,
       "section": "NormalText",
       "rawKey": "talent_desc_3818_1|talent_briefdesc_3818_1|talent_intro_3818",
       "en": "All Skill DMG bonuses are 50% more effective on Staff weapons, and an additional 50% more effective on its Weapon Skill.",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10568,
+      "rowIndex": 10569,
       "section": "NormalText",
       "rawKey": "state_name_33882",
       "en": "[Wild Rite] Achievement",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10569,
+      "rowIndex": 10570,
       "section": "NormalText",
       "rawKey": "state_desc_33882_1",
       "en": "Full stack [Parasite] effect triggered (n) times in total",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10574,
+      "rowIndex": 10575,
       "section": "NormalText",
       "rawKey": "monster_name_3001_20911|monstergallerycls_name_1013|monstergallery_name_2091",
       "en": "Pikeman",

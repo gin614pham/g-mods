@@ -15,7 +15,7 @@ import fs from 'node:fs';
 import zlib from 'node:zlib';
 
 const CONTENT_TYPES_XML =
-  '<?xml version="1.0" encoding="utf-8"?>' +
+  '\uFEFF<?xml version="1.0" encoding="utf-8"?>' +
   '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
   '<Default Extension="xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml" />' +
   '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml" />' +
@@ -24,7 +24,7 @@ const CONTENT_TYPES_XML =
   '</Types>';
 
 const ROOT_RELS_XML =
-  '<?xml version="1.0" encoding="utf-8"?>' +
+  '\uFEFF<?xml version="1.0" encoding="utf-8"?>' +
   '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
   '<Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="/xl/workbook.xml" Id="R63402aa4160f48dc" />' +
   '</Relationships>';
@@ -38,7 +38,7 @@ const WORKBOOK_XML =
   '</x:workbook>';
 
 const WORKBOOK_RELS_XML =
-  '<?xml version="1.0" encoding="utf-8"?>' +
+  '\uFEFF<?xml version="1.0" encoding="utf-8"?>' +
   '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
   '<Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="/xl/worksheets/sheet1.xml" Id="R2153bc9c459848e8" />' +
   '<Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/sharedStrings" Target="/xl/sharedStrings.xml" Id="R480e15ca341a4e91" />' +

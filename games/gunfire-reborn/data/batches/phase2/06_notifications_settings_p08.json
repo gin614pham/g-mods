@@ -5,7 +5,15 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 9454,
+      "rowIndex": 9441,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2458",
+      "en": "【{0}】Exclusive",
+      "zh": "【{0}】专属",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 9455,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2463",
       "en": "Not identical name, cannot be placed",
@@ -13,7 +21,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9455,
+      "rowIndex": 9456,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2464",
       "en": "Not legendary quality, cannot reforge",
@@ -21,7 +29,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9459,
+      "rowIndex": 9460,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2465",
       "en": "unrolled, cannot Select",
@@ -29,7 +37,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9460,
+      "rowIndex": 9461,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2489",
       "en": "Dice",
@@ -37,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9466,
+      "rowIndex": 9467,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2466",
       "en": "No suitable Talisman available now",
@@ -45,7 +53,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9467,
+      "rowIndex": 9468,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2467",
       "en": "No suitable Material available now",
@@ -53,7 +61,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9469,
+      "rowIndex": 9470,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2469",
       "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
@@ -61,7 +69,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9470,
+      "rowIndex": 9471,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2470",
       "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
@@ -69,7 +77,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9471,
+      "rowIndex": 9472,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2471",
       "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
@@ -77,7 +85,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9472,
+      "rowIndex": 9473,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2472",
       "en": "$$playername:I've found a <color=yellow>Fortune Merchant</color>",
@@ -85,7 +93,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9473,
+      "rowIndex": 9474,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2473",
       "en": "Fortune Merchant",
@@ -93,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9474,
+      "rowIndex": 9475,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2474",
       "en": "$$playername-has found a <color=yellow>Fortune Merchant</color>",
@@ -101,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9475,
+      "rowIndex": 9476,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2475",
       "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
@@ -109,7 +117,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9476,
+      "rowIndex": 9477,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2476",
       "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
@@ -117,7 +125,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9477,
+      "rowIndex": 9478,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2477",
       "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
@@ -125,7 +133,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9478,
+      "rowIndex": 9479,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2478",
       "en": "$$playername:I've found a <color=yellow>Dice【$name】</color>",
@@ -133,7 +141,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9479,
+      "rowIndex": 9480,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2479",
       "en": "$$playername-has found a <color=yellow>Dice【$name】</color>",
@@ -141,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9482,
+      "rowIndex": 9483,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2480",
       "en": "A maximum of 2 affixes can be locked",
@@ -149,7 +157,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9525,
+      "rowIndex": 9526,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2481",
       "en": "No Affix Set data available, cannot Select",
@@ -157,7 +165,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9531,
+      "rowIndex": 9532,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2483",
       "en": "Reset points: $num",
@@ -165,7 +173,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9532,
+      "rowIndex": 9533,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2484",
       "en": "Reset points: $num, Dice discard",
@@ -173,7 +181,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9533,
+      "rowIndex": 9534,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2486",
       "en": "Copy successful",
@@ -181,7 +189,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9534,
+      "rowIndex": 9535,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2487",
       "en": "<color=yellow>$name</color> is active",
@@ -189,7 +197,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9563,
+      "rowIndex": 9564,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2490",
       "en": "Details",
@@ -197,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9564,
+      "rowIndex": 9565,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2491",
       "en": "Reforge Result ({0})",
@@ -205,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9569,
+      "rowIndex": 9570,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2492",
       "en": "Rolled <color=yellow>[$point]</color>, can reroll",
@@ -213,7 +221,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9570,
+      "rowIndex": 9571,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2493",
       "en": "Roll <color=yellow>【$point】</color>Point, Obtain a <color=yellow>Dice 【$name】</color>",
@@ -221,7 +229,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9590,
+      "rowIndex": 9591,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2496",
       "en": "Fuse succeeded, ObtainDice<color=#E4A747>[$name]</color>",
@@ -229,7 +237,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9614,
+      "rowIndex": 9615,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9716",
       "en": "Bind to <color=#9F885A>[{0}]</color> twice to clear the key binding",
@@ -237,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9650,
+      "rowIndex": 9651,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2498",
       "en": "Target Box - Large",
@@ -245,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9651,
+      "rowIndex": 9652,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2499",
       "en": "Target Box - Small",
@@ -253,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9703,
+      "rowIndex": 9704,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9720",
       "en": "Dice Panel",
@@ -261,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9736,
+      "rowIndex": 9737,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2500",
       "en": "Not enough Use times for item[$name]",
@@ -269,7 +277,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9737,
+      "rowIndex": 9738,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2501",
       "en": "Dice Points +$num",
@@ -277,7 +285,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9738,
+      "rowIndex": 9739,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2502",
       "en": "Dice Points +$num. Exceeds max points, recalculate",
@@ -285,7 +293,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9739,
+      "rowIndex": 9740,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2503",
       "en": "Up to $num Select",
@@ -293,7 +301,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9740,
+      "rowIndex": 9741,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9721",
       "en": "Trigger [Data Blackhole], this roll won't show $point",
@@ -301,7 +309,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9741,
+      "rowIndex": 9742,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2504",
       "en": "<sprite name=icon_4520>Spirit SeedFull",
@@ -309,7 +317,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9742,
+      "rowIndex": 9743,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2505",
       "en": "<sprite name=icon_4520>Spirit Seed Low",
@@ -317,7 +325,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9743,
+      "rowIndex": 9744,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9722",
       "en": "slotFull",
@@ -325,7 +333,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9836,
+      "rowIndex": 9837,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2508",
       "en": "<sprite name=icon_4519>Cloud Pattern Full",
@@ -333,7 +341,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9837,
+      "rowIndex": 9838,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2509",
       "en": "<sprite name=icon_4519>Not enough Cloud Pattern",
@@ -341,7 +349,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9838,
+      "rowIndex": 9839,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2510",
       "en": "<color=yellow>$name</color> effect triggered",
@@ -349,7 +357,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9839,
+      "rowIndex": 9840,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9733",
       "en": "<color=#E0C480>Reward: </color>>$Num<sprite name=icon_DiceCoin>, a $Quality Dice",
@@ -357,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9840,
+      "rowIndex": 9841,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_124",
       "en": "Language Expansion Pack",
@@ -365,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9841,
+      "rowIndex": 9842,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_124",
       "en": "<b>Language Expansion Pack:</b>\\nSets the main game language, overriding in-game selected Language settings.",
@@ -373,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9866,
+      "rowIndex": 9867,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2512",
       "en": "Obtain <color=yellow>$count</color> points of Dice <color=yellow>[$name]</color>",
@@ -381,7 +389,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 9869,
+      "rowIndex": 9870,
       "section": "NormalText",
       "rawKey": "settinginfopc_muldesc_124_1",
       "en": "Disabled",
@@ -389,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9876,
+      "rowIndex": 9877,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2513",
       "en": "Target Box - Hidden",
@@ -397,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9924,
+      "rowIndex": 9925,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2514",
       "en": "$num1 Throw Points. Trigger Fortune Relic: +$num2",
@@ -405,7 +413,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10355,
+      "rowIndex": 10356,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9734",
       "en": "Not enough Vigour",
@@ -413,7 +421,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10356,
+      "rowIndex": 10357,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_125",
       "en": "Text Validation Mode",
@@ -421,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10357,
+      "rowIndex": 10358,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_125",
       "en": "<b>Text Validation Mode:</b>\\nAfter turning on, players can check the current interface text anytime using hotkey \"F11\"",
@@ -429,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10480,
+      "rowIndex": 10481,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2517",
       "en": "Unlock at Season Level $level",
@@ -437,7 +445,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10570,
+      "rowIndex": 10571,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2518",
       "en": "Custom {0}",
@@ -445,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10571,
+      "rowIndex": 10572,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2519",
       "en": "Plan Limit Reached",
@@ -453,7 +461,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10712,
+      "rowIndex": 10713,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2523",
       "en": "Selection Limit Reached",
@@ -461,7 +469,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10713,
+      "rowIndex": 10714,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2524",
       "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
@@ -469,7 +477,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10714,
+      "rowIndex": 10715,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2525",
       "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
@@ -477,7 +485,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10715,
+      "rowIndex": 10716,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2526",
       "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
@@ -485,7 +493,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10716,
+      "rowIndex": 10717,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2527",
       "en": "$$playername:I've found a <color=yellow>Rune Stone Merchant</color>",
@@ -493,7 +501,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10717,
+      "rowIndex": 10718,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2528",
       "en": "Rune Stone Merchant",
@@ -501,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10718,
+      "rowIndex": 10719,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2529",
       "en": "$$playername-has found a <color=yellow>Rune Stone Merchant</color>",
@@ -509,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10719,
+      "rowIndex": 10720,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2530",
       "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
@@ -517,7 +525,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10720,
+      "rowIndex": 10721,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2531",
       "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
@@ -525,7 +533,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10721,
+      "rowIndex": 10722,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2532",
       "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
@@ -533,7 +541,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10722,
+      "rowIndex": 10723,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2533",
       "en": "$$playername:I've found a <color=yellow>Rune Stone</color>",
@@ -541,7 +549,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10723,
+      "rowIndex": 10724,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2534",
       "en": "$$playername-has found a <color=yellow>Rune Stone [$name]</color>",
@@ -549,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10724,
+      "rowIndex": 10725,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2535",
       "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
@@ -557,7 +565,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10725,
+      "rowIndex": 10726,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2536",
       "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
@@ -565,7 +573,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10726,
+      "rowIndex": 10727,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2537",
       "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
@@ -573,7 +581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10727,
+      "rowIndex": 10728,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2538",
       "en": "$$playername:I've found a <color=yellow>Runic Energy</color>",
@@ -581,7 +589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10728,
+      "rowIndex": 10729,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2539",
       "en": "$$playername-has found a <color=yellow>Runic Energy</color>",
@@ -589,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10729,
+      "rowIndex": 10730,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2540",
       "en": "Runic Energy",
@@ -597,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10730,
+      "rowIndex": 10731,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2541",
       "en": "Rune Stone",
@@ -605,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10731,
+      "rowIndex": 10732,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9735",
       "en": "The next roll will not result in {0} or lower",
@@ -613,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10732,
+      "rowIndex": 10733,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9736",
       "en": "The next roll will not result in $point or lower",
@@ -621,7 +629,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10764,
+      "rowIndex": 10765,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9737",
       "en": "Corrupted Monster: $count/{$max}",
@@ -629,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10765,
+      "rowIndex": 10766,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9738",
       "en": "Mutated [Shadow Gale] area of effect expanded.",
@@ -637,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10800,
+      "rowIndex": 10801,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9739",
       "en": "Spray Pack",
@@ -645,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10801,
+      "rowIndex": 10802,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9740",
       "en": "[Lightning Blade] launch and flight speed increased.",
@@ -653,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10802,
+      "rowIndex": 10803,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9741",
       "en": "[Meteor] summon quantity increased",
@@ -661,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10803,
+      "rowIndex": 10804,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9742",
       "en": "Restores 20% Total HP when Total HP falls below 50% (each Corrupted Monster up to 2 times)",
@@ -669,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10918,
+      "rowIndex": 10919,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2542",
       "en": "Insufficient General Runic Energy",
@@ -677,7 +685,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10919,
+      "rowIndex": 10920,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2543",
       "en": "All Enhancements Canceled",
@@ -685,7 +693,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10920,
+      "rowIndex": 10921,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2544",
       "en": "General Runic Energy allocation completed",
@@ -693,7 +701,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 10921,
+      "rowIndex": 10922,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2546",
       "en": "Rune Stone Selection Pack",
@@ -701,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10922,
+      "rowIndex": 10923,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2547",
       "en": "Runic Energy Selection Pack",
@@ -709,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10923,
+      "rowIndex": 10924,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2548",
       "en": "General Runic Energy",
@@ -717,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10924,
+      "rowIndex": 10925,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9743",
       "en": "Corruption assimilates other Monsters into Corrupted Monsters. When Corrupted Monster count reaches <color=#E0C480>$limit</color>:",
@@ -725,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10925,
+      "rowIndex": 10926,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9744",
       "en": "Rune Stone Details",
@@ -733,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11315,
+      "rowIndex": 11316,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1338",
       "en": "Move Speed",
@@ -741,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11316,
+      "rowIndex": 11317,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1342",
       "en": "Lotus",
@@ -749,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11317,
+      "rowIndex": 11318,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1343",
       "en": "Survival",
@@ -757,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11329,
+      "rowIndex": 11330,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1344",
       "en": "$iconpath",
@@ -765,7 +773,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11493,
+      "rowIndex": 11494,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2552",
       "en": "Select Success",
@@ -773,7 +781,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11494,
+      "rowIndex": 11495,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2553",
       "en": "Select Failed, Rune Stone panel is Full",
@@ -781,7 +789,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11505,
+      "rowIndex": 11506,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1346",
       "en": "Save data is abnormal, unable to enter the game",
@@ -789,7 +797,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11520,
+      "rowIndex": 11521,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1347",
       "en": "Soul Pendant DMG",
@@ -797,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11521,
+      "rowIndex": 11522,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1348",
       "en": "Energy",
@@ -805,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11522,
+      "rowIndex": 11523,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1349",
       "en": "Energy Cost",
@@ -813,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11523,
+      "rowIndex": 11524,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1350",
       "en": "Energy Restore:",
@@ -821,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11524,
+      "rowIndex": 11525,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1351",
       "en": "Duration",
@@ -829,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11525,
+      "rowIndex": 11526,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1353|commontag_name_1002|commontag_desc_1002",
       "en": "AoE",
@@ -837,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11526,
+      "rowIndex": 11527,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1354",
       "en": "Defense",
@@ -845,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11527,
+      "rowIndex": 11528,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1357",
       "en": "Others",
@@ -853,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11661,
+      "rowIndex": 11662,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1355",
       "en": "Summon",
@@ -861,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11662,
+      "rowIndex": 11663,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1360",
       "en": "Gather",
@@ -869,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11663,
+      "rowIndex": 11664,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1361",
       "en": "Melee",
@@ -877,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11725,
+      "rowIndex": 11726,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1362",
       "en": "Language Expansion Pack is abnormal, please close the excel document in the \"language\" folder in the game directory and restart the game",
@@ -885,7 +893,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11726,
+      "rowIndex": 11727,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9748",
       "en": "The next {0} purchased Rune Stones will gain 3 Initial activation points, but points required to trigger the highest level effect +2",
@@ -893,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11727,
+      "rowIndex": 11728,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9749",
       "en": "When too far from [Moonshadow], Flight energy consumption increases",
@@ -901,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11728,
+      "rowIndex": 11729,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9750",
       "en": "When the distance from [Moonshadow] reaches its maximum, Flight will end",
@@ -909,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11832,
+      "rowIndex": 11833,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2555",
       "en": "Max limit reached for this type of Soul Jade",
@@ -917,7 +925,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11833,
+      "rowIndex": 11834,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2556",
       "en": "Same type Soul Jade has reached Select limit and is locked, please unlock Soul Jade first",
@@ -925,7 +933,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11834,
+      "rowIndex": 11835,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2558",
       "en": "Unlock {0} new slots to gain lock chances",
@@ -933,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11840,
+      "rowIndex": 11841,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2559|commonnotify_desc_2633",
       "en": "Not enough Soul Sand to Buy",
@@ -941,7 +949,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11849,
+      "rowIndex": 11850,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_126",
       "en": "<b>Brisk Steps:</b>Min Movement Speed temporarily increases after opening portal until switching stages.",
@@ -949,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11850,
+      "rowIndex": 11851,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2021",
       "en": "Portal has been opened",
@@ -957,7 +965,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11868,
+      "rowIndex": 11869,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2560",
       "en": "Empty",
@@ -965,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11869,
+      "rowIndex": 11870,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9754",
       "en": "<color=#E0C480>reward:</color>$reward<sprite name=icon_energy_S6>",
@@ -973,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11870,
+      "rowIndex": 11871,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_220|remapkey_name_555|remapkey_desc_555",
       "en": "Magnet Loot",
@@ -981,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11892,
+      "rowIndex": 11893,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2561",
       "en": "Soul Jade Select Pack",
@@ -989,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11941,
+      "rowIndex": 11942,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1367",
       "en": "Please Select Occult Scroll: ({0}/{1})",
@@ -997,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11942,
+      "rowIndex": 11943,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1369",
       "en": "Reforge (Hold)",
@@ -1005,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11943,
+      "rowIndex": 11944,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2563",
       "en": "Not enough Soul Jade Select Pack uses",
@@ -1013,7 +1021,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11944,
+      "rowIndex": 11945,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2564",
       "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
@@ -1021,7 +1029,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11945,
+      "rowIndex": 11946,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2565",
       "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
@@ -1029,7 +1037,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11946,
+      "rowIndex": 11947,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2566",
       "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
@@ -1037,7 +1045,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11947,
+      "rowIndex": 11948,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2567",
       "en": "$$playername：There is a <color=yellow>Soul Pendant Peddler</color>",
@@ -1045,7 +1053,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11948,
+      "rowIndex": 11949,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2568",
       "en": "Soul Pendant Merchant",
@@ -1053,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11949,
+      "rowIndex": 11950,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2569",
       "en": "$$playername-has found a <color=yellow>Soul Pendant Merchant</color>",
@@ -1061,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11950,
+      "rowIndex": 11951,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2570",
       "en": "Slot {0}",
@@ -1069,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11951,
+      "rowIndex": 11952,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2571",
       "en": "Boss defeated, Soul Pendant quality upgraded, +1 Affix retrieval chance, 1 slot unlocked",
@@ -1077,7 +1085,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11952,
+      "rowIndex": 11953,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9755",
       "en": "No target available to Select",
@@ -1085,7 +1093,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11966,
+      "rowIndex": 11967,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2572",
       "en": "Boss defeated, +1 Affix retrieval chance, 1 slot unlocked",
@@ -1093,7 +1101,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 11967,
+      "rowIndex": 11968,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2573",
       "en": "Boss defeated, +1 Affix replacement chance",
@@ -1101,7 +1109,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12008,
+      "rowIndex": 12009,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2574",
       "en": "Retrieve Affix",
@@ -1109,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12009,
+      "rowIndex": 12010,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2575",
       "en": "Retrieve Affix",
@@ -1117,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12010,
+      "rowIndex": 12011,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2576",
       "en": "Replace Affix",
@@ -1125,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12011,
+      "rowIndex": 12012,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2577",
       "en": "Replace existing Affix",
@@ -1133,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12012,
+      "rowIndex": 12013,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2578",
       "en": "New slot Unlocked",
@@ -1141,7 +1149,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12013,
+      "rowIndex": 12014,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9756",
       "en": "Currently gained {0} extra Golden Goblet refresh counts, deducted first when refreshing",
@@ -1149,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12014,
+      "rowIndex": 12015,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9757",
       "en": "Soul Pendant Panel",
@@ -1157,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12268,
+      "rowIndex": 12269,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9758",
       "en": "Sealed Object",
@@ -1165,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12289,
+      "rowIndex": 12290,
       "section": "NormalText",
       "rawKey": "remapkey_name_556|remapkey_desc_556",
       "en": "Soul Pendant",
@@ -1173,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12299,
+      "rowIndex": 12300,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2579",
       "en": "Soul Pendant: Unlocks at Season Level {0}",
@@ -1181,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12300,
+      "rowIndex": 12301,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2580",
       "en": "Affix: Unlocks at Season Level {0}",
@@ -1189,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12326,
+      "rowIndex": 12327,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9759",
       "en": "Affixes Count: {0}/3",
@@ -1197,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12351,
+      "rowIndex": 12352,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2581",
       "en": "Max Sigil Art Select limit reached for this Sigil Art",
@@ -1205,7 +1213,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12352,
+      "rowIndex": 12353,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2582",
       "en": "Max Sigil Art Select limit reached",
@@ -1213,7 +1221,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12353,
+      "rowIndex": 12354,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9760",
       "en": "Wants to obtain <color=yellow>$name</color>",
@@ -1221,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12354,
+      "rowIndex": 12355,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9761",
       "en": "Request rejected",
@@ -1229,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12355,
+      "rowIndex": 12356,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9762",
       "en": "<color=yellow>$name</color> gifted to you",
@@ -1237,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12356,
+      "rowIndex": 12357,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9763",
       "en": "$playername wants to Obtain your <color=yellow>$name</color>",
@@ -1245,7 +1253,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12357,
+      "rowIndex": 12358,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9764",
       "en": "$playername's request accepted",
@@ -1253,7 +1261,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12358,
+      "rowIndex": 12359,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9765",
       "en": "$playername's request rejected",
@@ -1261,7 +1269,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12359,
+      "rowIndex": 12360,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9766",
       "en": "$playername gifted you <color=yellow>$name</color>",
@@ -1269,7 +1277,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12360,
+      "rowIndex": 12361,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9767",
       "en": "$playername rejected your request",
@@ -1277,7 +1285,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12361,
+      "rowIndex": 12362,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9768",
       "en": "Unable to trade with $playername right now",
@@ -1285,7 +1293,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12362,
+      "rowIndex": 12363,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9769",
       "en": "Request sent, awaiting teammate's response",
@@ -1293,7 +1301,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12363,
+      "rowIndex": 12364,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9770",
       "en": "$playername1 wants to obtain $playername2's <color=yellow>$name</color>",
@@ -1301,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12364,
+      "rowIndex": 12365,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9771",
       "en": "Request Cooling down",
@@ -1309,7 +1317,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12365,
+      "rowIndex": 12366,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9772",
       "en": "This Occult Scroll cannot be Discarded and cannot be requested",
@@ -1317,7 +1325,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12366,
+      "rowIndex": 12367,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9773",
       "en": "Trade request is no longer effective",
@@ -1325,7 +1333,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12367,
+      "rowIndex": 12368,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9774",
       "en": "$$playername: <color=yellow>$name</color> gifted to you",
@@ -1333,7 +1341,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12368,
+      "rowIndex": 12369,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9775",
       "en": "$$playername: <color=yellow>$name</color> gifted to you",
@@ -1341,7 +1349,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12369,
+      "rowIndex": 12370,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9776",
       "en": "$$playername: <color=yellow>$name</color> gifted to you",
@@ -1349,7 +1357,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12370,
+      "rowIndex": 12371,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9777",
       "en": "$$playername: Request rejected",
@@ -1357,7 +1365,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12371,
+      "rowIndex": 12372,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9778",
       "en": "$$playername: Request rejected",
@@ -1365,7 +1373,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12372,
+      "rowIndex": 12373,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9779",
       "en": "$$playername: Request rejected",
@@ -1373,7 +1381,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12373,
+      "rowIndex": 12374,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9780",
       "en": "$$playername: Wants to Obtain <color=yellow>$name</color>",
@@ -1381,7 +1389,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12374,
+      "rowIndex": 12375,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9781",
       "en": "$$playername: Wants to obtain <color=yellow>$name</color>",
@@ -1389,7 +1397,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12375,
+      "rowIndex": 12376,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9782",
       "en": "$$playername: Wants to obtain <color=yellow>$name</color>",
@@ -1397,7 +1405,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12379,
+      "rowIndex": 12380,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_415|clientsg_name_1140",
       "en": "Microphone Voice Changer",
@@ -1405,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12452,
+      "rowIndex": 12453,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2583",
       "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
@@ -1413,7 +1421,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12453,
+      "rowIndex": 12454,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2584",
       "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
@@ -1421,7 +1429,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12454,
+      "rowIndex": 12455,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2585",
       "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
@@ -1429,7 +1437,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12455,
+      "rowIndex": 12456,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2586",
       "en": "$$playername: There's a <color=yellow>Sigil Merchant</color> here",
@@ -1437,7 +1445,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12456,
+      "rowIndex": 12457,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2587",
       "en": "Sigil Merchant",
@@ -1445,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12457,
+      "rowIndex": 12458,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2588",
       "en": "$$playername pinged a <color=yellow>Sigil Merchant</color>",
@@ -1453,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12458,
+      "rowIndex": 12459,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2589",
       "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
@@ -1461,7 +1469,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12459,
+      "rowIndex": 12460,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2590",
       "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
@@ -1469,7 +1477,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12460,
+      "rowIndex": 12461,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2591",
       "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
@@ -1477,7 +1485,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12461,
+      "rowIndex": 12462,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2592",
       "en": "$$playername: There's the Sigil Art <color=yellow>[$name]</color> here",
@@ -1485,7 +1493,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12462,
+      "rowIndex": 12463,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2593",
       "en": "Sigil Art",
@@ -1493,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12463,
+      "rowIndex": 12464,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2594",
       "en": "$$playername pinged the Sigil Art <color=yellow>[$name]</color>",
@@ -1501,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12464,
+      "rowIndex": 12465,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2595",
       "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
@@ -1509,7 +1517,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12465,
+      "rowIndex": 12466,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2596",
       "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
@@ -1517,7 +1525,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12466,
+      "rowIndex": 12467,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2597",
       "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
@@ -1525,7 +1533,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12467,
+      "rowIndex": 12468,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2598",
       "en": "$$playername: There's the Cloud Script <color=yellow>[$name]</color> here",
@@ -1533,7 +1541,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12468,
+      "rowIndex": 12469,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2599",
       "en": "Cloud Script",
@@ -1541,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12469,
+      "rowIndex": 12470,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2600",
       "en": "$$playername pinged the Cloud Script <color=yellow>[$name]</color>",
@@ -1549,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12470,
+      "rowIndex": 12471,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2601",
       "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
@@ -1557,7 +1565,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12471,
+      "rowIndex": 12472,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2602",
       "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
@@ -1565,7 +1573,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12472,
+      "rowIndex": 12473,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2603",
       "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
@@ -1573,7 +1581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12473,
+      "rowIndex": 12474,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2604",
       "en": "$$playername: There's a <color=yellow>Cloud Script Choice Pack</color> here",
@@ -1581,7 +1589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12474,
+      "rowIndex": 12475,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2605",
       "en": "Cloud Script Choice Pack",
@@ -1589,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12475,
+      "rowIndex": 12476,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2606",
       "en": "$$playername pinged a <color=yellow>Cloud Script Choice Pack</color>",
@@ -1597,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12476,
+      "rowIndex": 12477,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9783",
       "en": "Request failed, trade request limit reached",
@@ -1605,7 +1613,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12477,
+      "rowIndex": 12478,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9784",
       "en": "$playername1 initiated a gifting request for <color=yellow>$name</color>, awaiting $playername2's confirmation",
@@ -1613,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12478,
+      "rowIndex": 12479,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9785",
       "en": "Gift request sent, waiting for teammate's response",
@@ -1621,7 +1629,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12560,
+      "rowIndex": 12561,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2032",
       "en": "You obtained the Exquisite Chest!",
@@ -1629,7 +1637,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12599,
+      "rowIndex": 12600,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2607",
       "en": "Defeat the Boss to unlock 1 Sigil Art slot",
@@ -1637,7 +1645,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12600,
+      "rowIndex": 12601,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2608",
       "en": "Sigil Art unlock progression requirement met",
@@ -1645,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12601,
+      "rowIndex": 12602,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9786",
       "en": "$ChallengeName",
@@ -1653,7 +1661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12602,
+      "rowIndex": 12603,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9787",
       "en": "$ChallengeName",
@@ -1661,7 +1669,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12603,
+      "rowIndex": 12604,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9788",
       "en": "$$playername: Thanks for gifting <color=yellow>$name</color>",
@@ -1669,7 +1677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12604,
+      "rowIndex": 12605,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9789",
       "en": "$$playername: Thanks for gifting <color=yellow>$name</color>",
@@ -1677,7 +1685,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12605,
+      "rowIndex": 12606,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9790",
       "en": "$$playername: Thanks for gifting <color=yellow>$name</color>",
@@ -1685,7 +1693,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12660,
+      "rowIndex": 12661,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9791",
       "en": "\"$suitname\" activated. Check the Backpack - Occult Scrolls interface for details",
@@ -1693,7 +1701,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12752,
+      "rowIndex": 12753,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2610",
       "en": "Won the <color=#00FF36>[Small Prize]</color>, +5 Max HP, +10% DMG dealt!",
@@ -1701,7 +1709,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12753,
+      "rowIndex": 12754,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2611",
       "en": "Won the <color=#00FF36>[Grand Prize]</color>, drops a [Curiosity Box]!",
@@ -1709,7 +1717,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12754,
+      "rowIndex": 12755,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2612",
       "en": "Won the <color=#00FF36>[Jackpot]</color>! Drops [Enhanced Curiosity Box]!",
@@ -1717,7 +1725,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12755,
+      "rowIndex": 12756,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2613",
       "en": "Not enough [Lucky Points]!",
@@ -1725,7 +1733,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12756,
+      "rowIndex": 12757,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2614",
       "en": "Dragon Qian's magic resonates with good luck, raising the temporary Level by an extra <color=#00FF36> $grades Level(s)</color>!",
@@ -1733,7 +1741,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12757,
+      "rowIndex": 12758,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2615",
       "en": "Not enough Artisan Soul Seal uses",
@@ -1741,7 +1749,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12758,
+      "rowIndex": 12759,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2616",
       "en": "Sigil Art <color=yellow>[$name1]</color> discarded, obtained Cloud Script <color=yellow>[$name2]</color>",
@@ -1749,19 +1757,11 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 12759,
+      "rowIndex": 12760,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2617",
       "en": "HP: {0}\\nShield: {1}%\\nMovement Speed: {2}%\\nElemental Damage: {3}%\\nSkill DMG: {4}%\\nWeaponDMG: {5}%",
       "zh": "生命值：{0}\\n护盾值：{1}\\n移动速度：{2}%\\n元素伤害：{3}%\\n技能伤害：{4}%\\n武器伤害：{5}%",
-      "wrapFont": true
-    },
-    {
-      "rowIndex": 12790,
-      "section": "NormalText",
-      "rawKey": "commonnotify_desc_2618",
-      "en": "Gain +5 Max HP, +10% DMG dealt",
-      "zh": "玩家获得5点生命上限，造成的伤害增加10%",
       "wrapFont": true
     }
   ]

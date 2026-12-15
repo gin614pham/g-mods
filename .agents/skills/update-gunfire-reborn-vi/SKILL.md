@@ -42,7 +42,7 @@ npm run update-diff
    npm run validate
    npm run build:install
    ```
-3. Verify the installed `#GF_GVi.xlsx` XML integrity (all 6 XML parts well-formed via .NET `XmlDocument`, row count = `totalRows + 5`).
+3. Verify the installed `#GF_GVi.csv` starts with UTF-8 BOM (`EF BB BF`) and parses back with exact row parity (`totalRows`), and confirm no legacy `#GF_GVi.xlsx` remains in `StreamingAssets\language\`.
 
 ### 6. Update Version Tables & Push
 1. Bump Mod Version (`package.json`, `PROGRESS.md`) and update **Supported Game Version** (Season + Steam Build ID + Patch Date) in all 4 files:

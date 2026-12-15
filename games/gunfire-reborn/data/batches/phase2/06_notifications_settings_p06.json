@@ -1261,7 +1261,15 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7195,
+      "rowIndex": 7193,
+      "section": "NormalText",
+      "rawKey": "commonnotify_desc_2387|commonnotify_desc_2659",
+      "en": "Sort by Type",
+      "zh": "",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 7196,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9480",
       "en": "+1 Recycle Bonus after Almighty Core is recycled",
@@ -1269,7 +1277,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7199,
+      "rowIndex": 7200,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9481",
       "en": "Energy depleted, Mechanism Recalled",
@@ -1277,7 +1285,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7205,
+      "rowIndex": 7206,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_120",
       "en": "Defeat Reticle Color",
@@ -1285,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7206,
+      "rowIndex": 7207,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_120",
       "en": "<b>Defeat Reticle Color:</b>\\nAdjust Defeat Reticle Color",
@@ -1293,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7208,
+      "rowIndex": 7209,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9482",
       "en": "Energy depleted, Mechanism Shutdowned",
@@ -1301,7 +1309,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7209,
+      "rowIndex": 7210,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2390",
       "en": "Mechanism DMG :{0}",
@@ -1309,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7212,
+      "rowIndex": 7213,
       "section": "NormalText",
       "rawKey": "remapkey_name_549",
       "en": "Mechanism deploy (button combom)",
@@ -1317,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7213,
+      "rowIndex": 7214,
       "section": "NormalText",
       "rawKey": "remapkey_name_550",
       "en": "Mechanism recall (button combom)",
@@ -1325,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7214,
+      "rowIndex": 7215,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_291|settinginfopc_desc_291|remapkey_desc_549",
       "en": "Mechanism deploy",
@@ -1333,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7215,
+      "rowIndex": 7216,
       "section": "NormalText",
       "rawKey": "remapkey_desc_550",
       "en": "Mechanism recall",
@@ -1341,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7216,
+      "rowIndex": 7217,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9483",
       "en": "+1 Almighty Core Slot",
@@ -1349,7 +1357,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7217,
+      "rowIndex": 7218,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9486",
       "en": "Activate",
@@ -1357,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7218,
+      "rowIndex": 7219,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9488|commonnotify_desc_1352",
       "en": "Release",
@@ -1365,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7219,
+      "rowIndex": 7220,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9490",
       "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
@@ -1373,7 +1381,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7220,
+      "rowIndex": 7221,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9491",
       "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
@@ -1381,7 +1389,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7221,
+      "rowIndex": 7222,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9492",
       "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
@@ -1389,7 +1397,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7222,
+      "rowIndex": 7223,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9493",
       "en": "$$playername:I've found a <color=yellow>Almighty Core</color>",
@@ -1397,7 +1405,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7223,
+      "rowIndex": 7224,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9494",
       "en": "Almighty Core",
@@ -1405,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7224,
+      "rowIndex": 7225,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9495",
       "en": "$$playername-has found a <color=yellow>Almighty Core</color>",
@@ -1413,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7225,
+      "rowIndex": 7226,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9496",
       "en": "Energy less than $text, unable to deploy.",
@@ -1421,7 +1429,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7237,
+      "rowIndex": 7238,
       "section": "NormalText",
       "rawKey": "remapkey_name_551|remapkey_desc_551",
       "en": "Talk",
@@ -1429,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7244,
+      "rowIndex": 7245,
       "section": "NormalText",
       "rawKey": "settinginfopc_name_292",
       "en": "Bind Mechanism recall to middle mouse button",
@@ -1437,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7245,
+      "rowIndex": 7246,
       "section": "NormalText",
       "rawKey": "settinginfopc_desc_292",
       "en": "<b>Turn-on: </b>\\nKey'X' deploy Mechanism， middle mouse button recall\\n<b>Turn-off：</b>\\nKey 'X' deploy mechanism, Key 'G' recall mechanism",
@@ -1445,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7246,
+      "rowIndex": 7247,
       "section": "NormalText",
       "rawKey": "settinginfopc_muldesc_292_1|clientsg_button_1106_1|clientsg_button_1108_1|clientsg_button_1119_1|clientsg_button_1120_1|clientsg_button_1121_1|clientsg_button_1134_1",
       "en": "Yes",
@@ -1453,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7247,
+      "rowIndex": 7248,
       "section": "NormalText",
       "rawKey": "settinginfopc_muldesc_292_2|clientsg_button_1106_2|clientsg_button_1108_2|clientsg_button_1119_2|clientsg_button_1120_2|clientsg_button_1121_2|clientsg_button_1134_2",
       "en": "No",
@@ -1461,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7425,
+      "rowIndex": 7426,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9497",
       "en": "You cannot discard a level 1 General Almighty Core.",
@@ -1469,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7477,
+      "rowIndex": 7478,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9498",
       "en": "Almighty Cores have been picked up",
@@ -1477,7 +1485,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7484,
+      "rowIndex": 7485,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2391",
       "en": "<sprite name=icon_4517>Insufficient Frozen Grenades.",
@@ -1485,7 +1493,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7485,
+      "rowIndex": 7486,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2392",
       "en": "<sprite name=icon_4517>Frozen Grenades are maxed.",
@@ -1493,7 +1501,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7497,
+      "rowIndex": 7498,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1327",
       "en": "Spiritual Puppet Ⅰ",
@@ -1501,7 +1509,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7498,
+      "rowIndex": 7499,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1328",
       "en": "Spiritual Puppet Ⅱ",
@@ -1509,7 +1517,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7499,
+      "rowIndex": 7500,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1329",
       "en": "Spiritual Puppet Ⅲ",
@@ -1517,7 +1525,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7500,
+      "rowIndex": 7501,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2393",
       "en": "[Blessing of Curse] was triggered , obtained <color=#97875A>$name</color>",
@@ -1525,7 +1533,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7505,
+      "rowIndex": 7506,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9525|commonnotify_desc_2651",
       "en": "Season 3",
@@ -1533,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7507,
+      "rowIndex": 7508,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9499|commonnotify_desc_1345|commontag_name_1007|commontag_desc_1007",
       "en": "General",
@@ -1541,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7513,
+      "rowIndex": 7514,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2399",
       "en": "Incubator Full",
@@ -1549,7 +1557,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7520,
+      "rowIndex": 7521,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9500",
       "en": "No enemies detected within range",
@@ -1557,7 +1565,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7536,
+      "rowIndex": 7537,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2400",
       "en": "Insufficient stacks, unable to cast",
@@ -1565,7 +1573,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7629,
+      "rowIndex": 7630,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2020",
       "en": "<size=38><sprite name=icon_pet></size>Spirit Egg Hatched",
@@ -1573,7 +1581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7640,
+      "rowIndex": 7641,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9501",
       "en": "Demon Spirit summoned, unable to sold",
@@ -1581,7 +1589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7641,
+      "rowIndex": 7642,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9503",
       "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1589,7 +1597,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7642,
+      "rowIndex": 7643,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9504",
       "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1597,7 +1605,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7643,
+      "rowIndex": 7644,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9505",
       "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1605,7 +1613,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7644,
+      "rowIndex": 7645,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9506",
       "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1613,7 +1621,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7645,
+      "rowIndex": 7646,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9507",
       "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1621,7 +1629,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7646,
+      "rowIndex": 7647,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9508",
       "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
@@ -1629,7 +1637,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7647,
+      "rowIndex": 7648,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9509",
       "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1637,7 +1645,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7648,
+      "rowIndex": 7649,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9510",
       "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
@@ -1645,7 +1653,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7649,
+      "rowIndex": 7650,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9511",
       "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1653,7 +1661,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7650,
+      "rowIndex": 7651,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9512",
       "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
@@ -1661,7 +1669,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7651,
+      "rowIndex": 7652,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9513",
       "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1669,7 +1677,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7652,
+      "rowIndex": 7653,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9514",
       "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
@@ -1677,7 +1685,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7653,
+      "rowIndex": 7654,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9515",
       "en": "$$playername:I've found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1685,7 +1693,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7654,
+      "rowIndex": 7655,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9516",
       "en": "$$playername：I found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1693,7 +1701,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7655,
+      "rowIndex": 7656,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9517",
       "en": "$$playername：<color=yellow>Demon Spirit Merchant</color> is here",
@@ -1701,7 +1709,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7656,
+      "rowIndex": 7657,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9518",
       "en": "$text",
@@ -1709,7 +1717,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7657,
+      "rowIndex": 7658,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9519",
       "en": "$$playername-has found a <color=yellow>Demon Spirit Merchant</color>",
@@ -1717,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7658,
+      "rowIndex": 7659,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9520",
       "en": "Demon Spirit Merchant",
@@ -1725,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7659,
+      "rowIndex": 7660,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2403",
       "en": "<sprite name=icon_4518>Insufficient Scroll.",
@@ -1733,7 +1741,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7660,
+      "rowIndex": 7661,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_2404",
       "en": "<sprite name=icon_4518>Scroll are maxed.",
@@ -1741,7 +1749,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7661,
+      "rowIndex": 7662,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_9521",
       "en": "Summoned Demon Spirit has updated",
@@ -1749,19 +1757,11 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7677,
+      "rowIndex": 7678,
       "section": "NormalText",
       "rawKey": "commonnotify_desc_1230",
       "en": "Unavailable in current Season$name",
       "zh": "当前赛季无法使用$name",
-      "wrapFont": false
-    },
-    {
-      "rowIndex": 7687,
-      "section": "NormalText",
-      "rawKey": "commonnotify_desc_2407",
-      "en": "HP not full, unable to summon",
-      "zh": "血量未满，无法出战",
       "wrapFont": false
     }
   ]

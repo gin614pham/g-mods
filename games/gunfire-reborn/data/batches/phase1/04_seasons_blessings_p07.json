@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 10119,
+      "rowIndex": 10120,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51364_2",
       "en": "+15% DMG to target per 25% Total HP lost",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10120,
+      "rowIndex": 10121,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51364_3",
       "en": "+30% DMG to target per 25% Total HP lost",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10121,
+      "rowIndex": 10122,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51364_4",
       "en": "+10% final DMG to target per 25% Total HP lost",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10122,
+      "rowIndex": 10123,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51364_5",
       "en": "+15% final DMG to target per 25% Total HP lost",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10123,
+      "rowIndex": 10124,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51366_2",
       "en": "20% chance to cast Secondary Skill 2 extra times at 50% final DMG on Secondary Skill use; costs 2 extra uses",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10124,
+      "rowIndex": 10125,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51367_1",
       "en": "Consuming Hero Skill Resource grants a 10%-20% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10125,
+      "rowIndex": 10126,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51367_2",
       "en": "Consuming Hero Skill Resource grants a 12%-24% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10126,
+      "rowIndex": 10127,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51367_3",
       "en": "Consuming Hero Skill Resource grants a 15%-30% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10127,
+      "rowIndex": 10128,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51367_4",
       "en": "Consuming Hero Skill Resource grants a 20%-40% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10128,
+      "rowIndex": 10129,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51367_5",
       "en": "Consuming Hero Skill Resource grants a 35%-60% chance to refund the cost. Chance increases with consumption, peaking when 90 is spent. (for Hero: Li, Momo, Cang Jue)",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10129,
+      "rowIndex": 10130,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51368_2",
       "en": "On Primary Skill Use: Cost 20% max HP, +15% DMG; After Primary Skill Use: restore 40 HP per 3s, lasting 12s",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10130,
+      "rowIndex": 10131,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51369_2",
       "en": "+1 stack per enemy hit by Primary Skill (max 1 stack per enemy per second), lasts 5s; +6% Primary Skill DMG per stack when casting Primary Skill",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10131,
+      "rowIndex": 10132,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51370_1",
       "en": "+10% final damage when Dice deals direct damage",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10132,
+      "rowIndex": 10133,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51370_2",
       "en": "+20% final damage when Dice deals direct damage",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10133,
+      "rowIndex": 10134,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51370_3",
       "en": "+30% final damage when Dice deals direct damage, 10% chance to trigger 1 extra hit",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10134,
+      "rowIndex": 10135,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51370_4",
       "en": "+40% final damage when Dice deals direct damage, 20% chance to trigger 1 extra hit",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10135,
+      "rowIndex": 10136,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51370_5",
       "en": "+(Dice points*5)% final damage when Dice deals direct damage, (Dice points*3)% chance to trigger 1 extra hit",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10136,
+      "rowIndex": 10137,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51371_1|seasonpassive_desc_4007_51643_1|seasonpassive_desc_4007_51567_1",
       "en": "Enemy takes 2% increased Primary Skill DMG per Primary Skill hit (up to 5 stacks)",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10137,
+      "rowIndex": 10138,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51371_2|seasonpassive_desc_4007_51643_2|seasonpassive_desc_4007_51567_2",
       "en": "Enemy takes 4% increased Primary Skill DMG per Primary Skill hit (up to 5 stacks)",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10138,
+      "rowIndex": 10139,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51371_3|seasonpassive_desc_4007_51567_3",
       "en": "+6% Primary Skill DMG taken per hit (max 5 stacks)",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10139,
+      "rowIndex": 10140,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51371_4|seasonpassive_desc_4007_51567_4",
       "en": "+8% Primary Skill DMG taken per hit (max 5 stacks)",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10140,
+      "rowIndex": 10141,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51371_5|seasonpassive_desc_4007_51567_5",
       "en": "+10% Primary Skill DMG taken per hit (max 5 stacks)",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10141,
+      "rowIndex": 10142,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51372_2",
       "en": "+0.2% DMG per 1 HP",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10142,
+      "rowIndex": 10143,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51373_2",
       "en": "+7% Movement Speed after Dash (max 3 stacks), lasts 5s",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10143,
+      "rowIndex": 10144,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51374_2",
       "en": "Obtain 1 stack every 1s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*0.5)% Weapon DMG Bonus for this Fire",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10144,
+      "rowIndex": 10145,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51374_3",
       "en": "Obtain 1 stack every 0.7s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*0.7)% Weapon DMG Bonus for this Fire",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10145,
+      "rowIndex": 10146,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51374_4",
       "en": "Obtain 1 stack every 0.5s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*1.25)% Weapon DMG Bonus for this Fire",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10146,
+      "rowIndex": 10147,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51374_5",
       "en": "Obtain 1 stack every 0.3s, up to 3 stacks; consume all stacks on Fire and lose (stacks*25)% HP, gain (HP lost*2)% Weapon DMG Bonus for this Fire",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10147,
+      "rowIndex": 10148,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51375_1|seasonpassive_desc_4007_51562_1",
       "en": "Secondary Skill Use limit +30%. Gain 2 Copper per Use",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10148,
+      "rowIndex": 10149,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51375_2|seasonpassive_desc_4007_51562_2",
       "en": "Secondary Skill Use limit +40%. Gain 4 Copper per Use",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10149,
+      "rowIndex": 10150,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51375_3|seasonpassive_desc_4007_51562_3",
       "en": "Secondary Skill Use limit +50%. Gain 6 Copper per Use",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10150,
+      "rowIndex": 10151,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51375_4",
       "en": "Secondary Skill Use limit +70%. Gain 8 Copper per Use",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10151,
+      "rowIndex": 10152,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51375_5",
       "en": "Secondary Skill Use limit +100%. Gain 10 Copper per Use",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10152,
+      "rowIndex": 10153,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51376_1",
       "en": "Restore 5% max HP when firing the last Ammo in magazine",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10153,
+      "rowIndex": 10154,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51376_2",
       "en": "Restore 10% max HP when firing the last Ammo in magazine",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10154,
+      "rowIndex": 10155,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51376_3",
       "en": "Restore 15% max HP when firing the last Ammo in magazine; Lucky Shot Chance +30%",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10155,
+      "rowIndex": 10156,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51376_4",
       "en": "Restore 20% max HP when firing the last Ammo in magazine; Lucky Shot Chance +50%",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10156,
+      "rowIndex": 10157,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51376_5",
       "en": "Restore 30% max HP when firing the last Ammo in magazine; Lucky Shot Chance +80%",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10157,
+      "rowIndex": 10158,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51377_2",
       "en": "10% chance to be immune to damage",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10158,
+      "rowIndex": 10159,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51378_1|seasonpassive_desc_4007_51572_1",
       "en": "+15% DMG per Elemental Effect on target",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10159,
+      "rowIndex": 10160,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51378_2|seasonpassive_desc_4007_51572_2",
       "en": "+25% DMG per Elemental Effect on target",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10160,
+      "rowIndex": 10161,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51378_3|seasonpassive_desc_4007_51572_3",
       "en": "+40% DMG per Elemental Effect on target",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10161,
+      "rowIndex": 10162,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51378_4|seasonpassive_desc_4007_51572_4",
       "en": "+60% DMG per Elemental Effect on target",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10162,
+      "rowIndex": 10163,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51378_5|seasonpassive_desc_4007_51572_5",
       "en": "+100% DMG per Elemental Effect on target",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10163,
+      "rowIndex": 10164,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51379_2|commonnotify_desc_2636",
       "en": "+0.1% final damage per 1% Movement Speed bonus",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10164,
+      "rowIndex": 10165,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51379_3",
       "en": "+0.2% final damage per 1% Movement Speed bonus",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10165,
+      "rowIndex": 10166,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51379_4",
       "en": "+0.3% final damage per 1% Movement Speed bonus",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10166,
+      "rowIndex": 10167,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51380_1",
       "en": "+1% next Primary Skill DMG per 0.1s since last Use, up to 25%",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10167,
+      "rowIndex": 10168,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51380_2",
       "en": "+1% next Primary Skill DMG per 0.1s since last Use, up to 60%",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10168,
+      "rowIndex": 10169,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51380_3",
       "en": "+2% next Primary Skill DMG per 0.1s since last Use, up to 100%",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10169,
+      "rowIndex": 10170,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51380_4",
       "en": "+2.5% next Primary Skill DMG per 0.1s since last Use, up to 200%",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10170,
+      "rowIndex": 10171,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51380_5",
       "en": "+4% next Primary Skill DMG per 0.1s since last Use, up to 300%",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10171,
+      "rowIndex": 10172,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51381_2",
       "en": "+6% Move Speed for every 20m moved during Primary Skill (up to 3 stacks)",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10172,
+      "rowIndex": 10173,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51382_3",
       "en": "Primary Skill duration +30%",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10173,
+      "rowIndex": 10174,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51382_4",
       "en": "Primary Skill duration +50%. Gain 10 max Shield/Armor per second during Primary Skill, up to 100",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10183,
+      "rowIndex": 10184,
       "section": "NormalText",
       "rawKey": "s6diceability_name_51374|state_name_33789",
       "en": "Blood Shot",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10191,
+      "rowIndex": 10192,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51305_1",
       "en": "+40% Weapon Skill DMG",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10192,
+      "rowIndex": 10193,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51305_2",
       "en": "+60% Weapon Skill DMG",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10193,
+      "rowIndex": 10194,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51305_3",
       "en": "+60% Weapon Skill DMG; Every 200% Weapon Resources cost: +10% Weapon Skill DMG for 10s (max 5 stacks)",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10194,
+      "rowIndex": 10195,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51305_4",
       "en": "+80% Weapon Skill DMG; Every 200% Weapon Resources cost: +20% Weapon Skill DMG for 10s (max 5 stacks)",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10195,
+      "rowIndex": 10196,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51305_5",
       "en": "+120% Weapon Skill DMG; Every 200% Weapon Resources cost: +30% Weapon Skill DMG for 10s (max 5 stacks)",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10202,
+      "rowIndex": 10203,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51328_5",
       "en": "[Auto] Every 3s, Obtain 1 stack of Crystal Shield (max 3 stacks per Dice). Each Crystal Shield blocks 1 hit; when stacks exceed the limit, +50% all damage for 6s",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10203,
+      "rowIndex": 10204,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51379_5",
       "en": "+0.4% final damage per 1% Movement Speed bonus",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10209,
+      "rowIndex": 10210,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51303_3|seasonpassive_desc_4007_51554_2",
       "en": "+4% RoF per 1s continuous fire, up to 24% After reaching the cap, each shot consumes 1 extra bullet",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10210,
+      "rowIndex": 10211,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51303_4|seasonpassive_desc_4007_51554_3",
       "en": "+6% RoF per 1s continuous fire, up to 36% After reaching the cap, each shot consumes 1 extra bullet",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10211,
+      "rowIndex": 10212,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51303_5|seasonpassive_desc_4007_51554_4",
       "en": "+12% RoF per 1s continuous fire, up to 48% After reaching the cap, each shot consumes 1 extra bullet",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10212,
+      "rowIndex": 10213,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51307_3|seasonpassive_desc_4007_51553_2",
       "en": "+60% Main weapon Magazine Capacity; restore 2% same Type reserve ammo per second",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10213,
+      "rowIndex": 10214,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51307_4|seasonpassive_desc_4007_51553_3",
       "en": "+90% Main Weapon Magazine Capacity. Restore 4% reserve ammo per second for the same type as Main Weapon. Restore 5% Magazine Ammo per second",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10214,
+      "rowIndex": 10215,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51307_5|seasonpassive_desc_4007_51553_4",
       "en": "+120% Main weapon Magazine Capacity, +50% reserve ammo capacity; restore 6% same Type reserve ammo per second, restore 10% Magazine Ammo per second",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10215,
+      "rowIndex": 10216,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51313_4",
       "en": "+100% Fire DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Fire DMG",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10216,
+      "rowIndex": 10217,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51313_5",
       "en": "+120% Fire DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Fire DMG; +50% Element Counter Effect for Fire DMG (cannot stack)",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10217,
+      "rowIndex": 10218,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51314_4",
       "en": "+100% Lightning DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Lightning DMG",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10218,
+      "rowIndex": 10219,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51314_5",
       "en": "+120% Lightning DMG; Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Lightning DMG; +50% Element Counter Effect for Lightning DMG (cannot stack)",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10219,
+      "rowIndex": 10220,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51315_4",
       "en": "+100% Corrosion DMG. Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Corrosion DMG",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10220,
+      "rowIndex": 10221,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51315_5",
       "en": "+120% Corrosion DMG. Converts DMG Type of non-attribute Primary Skill and Secondary Skill to Corrosion DMG, +50% Element Counter Effect for Corrosion DMG (cannot stack)",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10221,
+      "rowIndex": 10222,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51317_3",
       "en": "+40% Elemental Effect Chance.+10% DMG for Explosion Effect, +10% DMG taken for targets with Manipulation Effect. +10% trigger rate for Miasma Effect",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10222,
+      "rowIndex": 10223,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51317_4",
       "en": "+60% Elemental Effect Chance.+20% DMG for Explosion Effect, +20% DMG taken for targets with Manipulation Effect. +20% trigger rate for Miasma Effect",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10223,
+      "rowIndex": 10224,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51317_5",
       "en": "+100% Elemental Effect Chance.+40% DMG for Explosion Effect, +40% DMG taken for targets with Manipulation Effect. +40% trigger rate for Miasma Effect",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10224,
+      "rowIndex": 10225,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51322_3|seasonpassive_desc_4007_51552_2",
       "en": "Main Weapon Magazine switches to Special Magazine (except charged Weapon, Melee Weapons, Ejector, Staff); can only Reload 4 rounds; fire All rounds at once",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10225,
+      "rowIndex": 10226,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51322_4|seasonpassive_desc_4007_51552_3",
       "en": "Main Weapon Magazine switches to Special Magazine (except charged Weapon, Melee Weapons, Ejector, Staff); can only Reload 6 rounds; fire All rounds at once",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10226,
+      "rowIndex": 10227,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51322_5|seasonpassive_desc_4007_51552_4",
       "en": "Main Weapon Magazine switches to Special Magazine (except charged Weapon, Melee Weapons, Ejector, Staff); can only Reload 10 rounds; fire All rounds at once",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10227,
+      "rowIndex": 10228,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51323_3",
       "en": "8% of damage dealt by skills will be stored; when dealing Weapon DMG, consumes 20% of capacity DMG and deals equal True DMG; max 1 trigger/s (if multiple effects stack, only the capacity DMG ratio stacks)",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10228,
+      "rowIndex": 10229,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51323_4",
       "en": "16% of damage dealt by skills will be stored; when dealing Weapon DMG, consumes 20% of capacity DMG and deals equal True DMG; max 1 trigger/s (if multiple effects stack, only the capacity DMG ratio stacks)",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10229,
+      "rowIndex": 10230,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51323_5",
       "en": "24% of damage dealt by skills and 50% of overflow damage will be stored; when dealing Weapon DMG, consumes 20% of capacity DMG and deals equal True DMG; max 1 trigger/s (if multiple effects stack, only the capacity DMG ratio stacks)",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10230,
+      "rowIndex": 10231,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51325_3",
       "en": "+0.5/1/2% DMG for each Normal/Rare/Legendary Occult Scroll owned. 0.5/8/50% chance to drop a [Curiosity Box] on Defeating or assisting in defeating Normal enemies/Elite/Boss",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10231,
+      "rowIndex": 10232,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51325_4",
       "en": "+1/1.5/2.5% DMG for each Normal/Rare/LegendaryOccult Scroll owned. 0.5/12/100% chance to drop a [Curiosity Box] on Defeating or assisting in defeating Normal enemies/Elite/Boss",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10232,
+      "rowIndex": 10233,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51325_5",
       "en": "+2.5% DMG for each Occult Scroll owned. 1/16/100% chance to drop an [Enhance·Curiosity Box] on Defeating or assisting in defeating Normal enemies/Elite/Boss",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10233,
+      "rowIndex": 10234,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51326_3",
       "en": "Weapon Level +3; +1 additional Weapon Level per 10% Elemental Effect Chance, up to +20 additional Weapon Level per Dice",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10234,
+      "rowIndex": 10235,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51326_4|seasonpassive_desc_4007_51581_4",
       "en": "Weapon Level +6; +2 additional Weapon Level per 10% Elemental Effect Chance, up to +40 additional Weapon Level per Dice",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10235,
+      "rowIndex": 10236,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51326_5",
       "en": "Weapon Level +10; +4 additional Weapon Level per 10% Elemental Effect Chance, up to +80 additional Weapon Level per Dice",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10236,
+      "rowIndex": 10237,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51327_3",
       "en": "+40% charge speed for skills and charge Weapons",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10237,
+      "rowIndex": 10238,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51327_4",
       "en": "+60% charge speed for skills and charge Weapons",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10238,
+      "rowIndex": 10239,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51327_5",
       "en": "+100% charge speed for skills and charge Weapons",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10239,
+      "rowIndex": 10240,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51330_3",
       "en": "Every 5 hits by Primary Skill, next Primary Skill deals 3 extra hits for 40% DMG each",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10240,
+      "rowIndex": 10241,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51330_4",
       "en": "Every 4 hits by Primary Skill, next Primary Skill deals 3 extra hits for 50% DMG each",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10241,
+      "rowIndex": 10242,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51330_5",
       "en": "Every 4 hits by Primary Skill, next Primary Skill deals 4 extra hits for 50% DMG each. 5% chance to double extra hit count",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10242,
+      "rowIndex": 10243,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51331_3|s6diceability_desc_51397_3",
       "en": "While airborne, +3m Explosion Range, +50% Ballistic Speed, hold Jump to slow fall",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10243,
+      "rowIndex": 10244,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51331_4|s6diceability_desc_51397_4",
       "en": "While airborne, +4m Explosion Range, +50% Ballistic Speed, hold Jump to slow fall",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10244,
+      "rowIndex": 10245,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51331_5|s6diceability_desc_51397_5",
       "en": "While airborne, +5m Explosion Range, +100% Ballistic Speed, +30% Jump height, hold Jump to slow fall",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10245,
+      "rowIndex": 10246,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51334_3",
       "en": "After using Primary Skill: +20% Movement Speed for 2s (max 3 stacks per Dice), gain 1 temporary Dash Use",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10246,
+      "rowIndex": 10247,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51334_4",
       "en": "After using Primary Skill: +30% Movement Speed for 3s (max 3 stacks per Dice), gain 3 temporary Dash Use",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10247,
+      "rowIndex": 10248,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51334_5",
       "en": "After using Primary Skill: +60% Movement Speed, Dash costs no Use, lasts 5s (max 3 stacks per Dice)",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10248,
+      "rowIndex": 10249,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51338_3|s6diceability_desc_51384_3|seasonpassive_desc_4007_51575_3",
       "en": "After Dash, fire 5 homing shots at the nearest enemy within 25m, each hit deals (400+Ascension Level*100) Corrosion DMG",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10249,
+      "rowIndex": 10250,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51338_4|s6diceability_desc_51384_4|seasonpassive_desc_4007_51575_4",
       "en": "After Dash, fire 7 homing projectiles at the nearest enemy within 25m, each hit deals (500+Ascension Level*150) Corrosion DMG",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10250,
+      "rowIndex": 10251,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51338_5|s6diceability_desc_51384_5|seasonpassive_desc_4007_51575_5",
       "en": "After Dash, fire 10 homing projectiles at the nearest enemy within 25m, each hit deals (600+Ascension Level*150) Corrosion DMG",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10251,
+      "rowIndex": 10252,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51339_3",
       "en": "-20% Weapon Resource capacity. Gain 1 Weapon Resource every 2s",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10252,
+      "rowIndex": 10253,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51339_4",
       "en": "-30% Weapon Resource capacity. Gain 1 Weapon Resource every 1s",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10253,
+      "rowIndex": 10254,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51339_5",
       "en": "-40% Weapon Resource capacity. Gain 3 Weapon Resource every 1s",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10254,
+      "rowIndex": 10255,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51341_3",
       "en": "+60% [Auto] Dice CD Speed",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10255,
+      "rowIndex": 10256,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51341_4",
       "en": "+80% [Auto] Dice CD Speed; each time a [Auto] Dice triggers, Others [Auto] Dice CD -0.1s",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10256,
+      "rowIndex": 10257,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51341_5",
       "en": "+100% [Auto] Dice CD Speed; each time a [Auto] Dice triggers, Others [Auto] Dice CD -0.65s",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10257,
+      "rowIndex": 10258,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51342_5",
       "en": "+1 stack for each enemy defeating or assisting in defeating; at 150 stacks, gain 1 free Revival. After Revival: +50% fire rate, -50% Primary Skill CD, +30% Movement Speed for 300s; immune to enemy damage and status effects for 300s",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10258,
+      "rowIndex": 10259,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51346_5",
       "en": "+1/5/15 stacks when using Standard/large/Special Ammo; fire 1 extra Auto projectile that tracks enemy weak points per 20 stacks held when shooting; this projectile Lucky Shot +100%",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10259,
+      "rowIndex": 10260,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51352_4",
       "en": "[Auto] Every 5s, release a 12m shockwave centered on the player, dealing (Shield/Armor max*10) Lightning DMG; gain 50 temporary Shield/Armor per enemy hit for 5s. For every 25 extra Shield/Armor, +1% skill DMG",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10260,
+      "rowIndex": 10261,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51352_5",
       "en": "[Auto] Every 5s, release a 12m shockwave centered on the player, dealing (Shield/Armor max*15) Lightning DMG; gain 75 temporary Shield/Armor per enemy hit for 5s. For every 15 extra Shield/Armor, +1% skill DMG",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10261,
+      "rowIndex": 10262,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51355_3",
       "en": "+4 Secondary Skill DMG for 5s per stack when spending 0.1% current Copper on Use Secondary Skill, gain stacks equal to Copper spent (max 500)",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10262,
+      "rowIndex": 10263,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51355_4",
       "en": "+5 Secondary Skill DMG for 5s per stack when spending 0.1% current Copper on Use Secondary Skill, gain stacks equal to Copper spent (max 500)",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10263,
+      "rowIndex": 10264,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51355_5",
       "en": "+5 Secondary Skill DMG for 7s per stack when spending 0.1% current Copper on Use Secondary Skill, gain stacks equal to Copper spent (max 500), 30% chance to refund spent Copper",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10264,
+      "rowIndex": 10265,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51359_3",
       "en": "Obtain X Copper (X = Dice value) per kill or assist; +15% Copper gain",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10265,
+      "rowIndex": 10266,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51359_4",
       "en": "Obtain X Copper (X = Dice value) per kill or assist; +25% Copper gain",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10266,
+      "rowIndex": 10267,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51359_5",
       "en": "Obtain X Copper (X = Dice value) per kill or assist; +50% Copper gain",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10267,
+      "rowIndex": 10268,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51362_3|seasonpassive_desc_4007_51559_2",
       "en": "+20% Secondary Skill DMG for 5s per Secondary Skill Use spent (max 10 stacks)",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10268,
+      "rowIndex": 10269,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51362_4|seasonpassive_desc_4007_51559_3",
       "en": "+25% Secondary Skill DMG for 5s per Secondary Skill Use spent (max 10 stacks); per 5 Secondary Skill Use spent, deal 2 Secondary Skill effects to enemies in front",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10269,
+      "rowIndex": 10270,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51362_5|seasonpassive_desc_4007_51559_4",
       "en": "+40% Secondary Skill DMG for 5s per Secondary Skill Use spent (max 10 stacks); per 3 Secondary Skill Use spent, deal 3 Secondary Skill effects to enemies in front",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10270,
+      "rowIndex": 10271,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51366_3",
       "en": "25% chance to cast Secondary Skill 3 extra times at 50% final DMG on use; costs 3 extra Secondary Skill uses",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10271,
+      "rowIndex": 10272,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51366_4",
       "en": "30% chance to cast Secondary Skill 4 extra times at 50% final DMG on use; costs 4 extra Secondary Skill uses",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10272,
+      "rowIndex": 10273,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51366_5",
       "en": "45% chance to cast Secondary Skill 5 extra times at 50% final DMG on use; costs 5 extra Secondary Skill uses",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10273,
+      "rowIndex": 10274,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51368_3",
       "en": "On Use: Cost 20% max HP, +20% DMG After Use: restore 60 HP per 3s, max HP +30 (max 90) (12s)",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10274,
+      "rowIndex": 10275,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51368_4",
       "en": "On Use: Cost 20% max HP, +25% DMG After Use: restore 80 HP per 3s, max HP +60 (max 180) (12s)",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10275,
+      "rowIndex": 10276,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51368_5",
       "en": "On Use: Cost 20% max HP, +40% DMG After Use: restore 100 HP per 2s, max HP +120 (max 360) (12s)",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10276,
+      "rowIndex": 10277,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51369_3",
       "en": "+9% Primary Skill DMG per stack when casting Primary Skill Gain 1 stack per enemy hit (max 1 stack per enemy per second), lasts 5s",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10277,
+      "rowIndex": 10278,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51369_4",
       "en": "+12% Primary Skill DMG per stack when casting Primary Skill Gain 1 stack per enemy hit (max 1 stack per enemy per second), lasts 5s",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10278,
+      "rowIndex": 10279,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51369_5",
       "en": "+20% Primary Skill DMG per stack when casting Primary Skill Gain 1 stack per enemy hit (max 1 stack per enemy per second), lasts 5s",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10279,
+      "rowIndex": 10280,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51372_3",
       "en": "+0.3% DMG per 1 HP; restore 3% max HP on kill or assist",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10280,
+      "rowIndex": 10281,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51372_4",
       "en": "+0.4% DMG per 1 HP; restore 5% max HP on kill or assist",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10281,
+      "rowIndex": 10282,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51372_5",
       "en": "+0.6% DMG per 1 HP; restore 7% max HP on kill or assist",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10282,
+      "rowIndex": 10283,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51373_3",
       "en": "+10% Movement Speed after Dash (max 3 stacks), lasts 5s",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10283,
+      "rowIndex": 10284,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51373_4",
       "en": "+15% Movement Speed after Dash (max 3 stacks), lasts 5s; Dash distance +1m",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10284,
+      "rowIndex": 10285,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51373_5",
       "en": "+15% Movement Speed after Dash (max 5 stacks), lasts 5s; Dash distance +3m",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10285,
+      "rowIndex": 10286,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51377_3",
       "en": "15% chance to be immune to damage On successful immunity, Movement Speed +10% (max 20%), lasts 3s",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10286,
+      "rowIndex": 10287,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51377_4",
       "en": "20% chance to be immune to damage On successful immunity, Movement Speed +15% (max 30%), lasts 4s",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10287,
+      "rowIndex": 10288,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51377_5",
       "en": "40% chance to be immune to damage On successful immunity, Movement Speed +25% (max 50%), lasts 5s",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10288,
+      "rowIndex": 10289,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51381_3",
       "en": "+7% Move Speed and +3% final DMG for every 20m moved during Primary Skill (up to 4 stacks)",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10289,
+      "rowIndex": 10290,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51381_4",
       "en": "+8% Move Speed and +6% final DMG for every 15m moved during Primary Skill (up to 4 stacks)",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10290,
+      "rowIndex": 10291,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51381_5",
       "en": "+10% Move Speed and +9% final DMG for every 15m moved during Primary Skill (up to 5 stacks)",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10291,
+      "rowIndex": 10292,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51382_5",
       "en": "Primary Skill duration +80%. Gain 10 max Shield/Armor per second during Primary Skill, up to 300",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10333,
+      "rowIndex": 10334,
       "section": "NormalText",
       "rawKey": "suit_desc_15306|seasonsuit_intro_15220|seasonsuit_desc_15220_1",
       "en": "[Leaf Spirit] DMG +60%",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10334,
+      "rowIndex": 10335,
       "section": "NormalText",
       "rawKey": "suit_desc_15307|seasonsuit_intro_15221|seasonsuit_desc_15221_1",
       "en": "[Parasite] triggered by [Verdant Orb]: DMG +80%",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10335,
+      "rowIndex": 10336,
       "section": "NormalText",
       "rawKey": "suit_desc_15308|seasonsuit_intro_15222|seasonsuit_desc_15222_1",
       "en": "When Weapon Skill resources are below 50%, +2 Weapon skill resources gain",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10336,
+      "rowIndex": 10337,
       "section": "NormalText",
       "rawKey": "suit_desc_15309|seasonsuit_intro_15223|seasonsuit_desc_15223_1",
       "en": "35% chance for [Leaf Spirit] attacks in the Nature domain to deal 1 extra instance of damage on hit",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10337,
+      "rowIndex": 10338,
       "section": "NormalText",
       "rawKey": "suit_desc_15310|seasonsuit_intro_15224|seasonsuit_desc_15224_1",
       "en": "Leaf Spirit attacks grant +2 [Parasite] stacks",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10338,
+      "rowIndex": 10339,
       "section": "NormalText",
       "rawKey": "suit_name_15306|seasonsuit_name_15220|s8gemitem_name_2032|s8ability_name_51732|state_name_40046|s9talisman_name_52247",
       "en": "Life Bloom",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10339,
+      "rowIndex": 10340,
       "section": "NormalText",
       "rawKey": "suit_name_15308|seasonsuit_name_15222",
       "en": "Renewal Cycle",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10340,
+      "rowIndex": 10341,
       "section": "NormalText",
       "rawKey": "suit_name_15309|seasonsuit_name_15223",
       "en": "Gale Leaf",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10341,
+      "rowIndex": 10342,
       "section": "NormalText",
       "rawKey": "suit_name_15310|seasonsuit_name_15224",
       "en": "Deep Roots",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10342,
+      "rowIndex": 10343,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51307_1",
       "en": "+20% Main weapon Magazine Capacity",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10343,
+      "rowIndex": 10344,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51328_1",
       "en": "[Auto] Every 12s, Obtain 1 stack of Crystal Shield (max 3 stacks per Dice). Each Crystal Shield blocks 1 hit; when stacks exceed the limit, +10% all damage for 6s",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10344,
+      "rowIndex": 10345,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51338_1|s6diceability_desc_51384_1|seasonpassive_desc_4007_51575_1",
       "en": "After Dash, fire 3 homing shots at the nearest enemy within 25m, each hit deals (200+Ascension Level*75) Corrosion DMG",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10345,
+      "rowIndex": 10346,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51341_1",
       "en": "+20% [Auto] Dice Cooldown Speed",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10346,
+      "rowIndex": 10347,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51382_2",
       "en": "Primary Skill duration +20%",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10366,
+      "rowIndex": 10367,
       "section": "NormalText",
       "rawKey": "newseason_desc_1006",
       "en": "During your adventure, you can obtain various enhanced Dice. By combining them, you gain unique and diverse abilities. At the same time, players must challenge enemies enhanced by Dice.",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10467,
+      "rowIndex": 10468,
       "section": "NormalText",
       "rawKey": "suit_item_15309_2|seasonsuit_item_15223_2",
       "en": "Lush Foliage (Ⅲ)",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10468,
+      "rowIndex": 10469,
       "section": "NormalText",
       "rawKey": "suit_item_15310_2|seasonsuit_item_15224_2",
       "en": "Allies Summon (Ⅲ)",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10469,
+      "rowIndex": 10470,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50236|devicecomp_desc_50236_1",
       "en": "After every 4 attacks by Hound, the next attack restores 25% main Weapon's skill resources. Using Weapon Skill restores 10% Hound energy",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10470,
+      "rowIndex": 10471,
       "section": "NormalText",
       "rawKey": "s6diceability_name_51349",
       "en": "Element Clip",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10471,
+      "rowIndex": 10472,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51340_1|s6diceability_desc_51385_1",
       "en": "[Auto] Every 5s, call down Thunder on 2 enemies within 12m, causing 1.5s imprison and (100 + Ascension Level*50) Lightning DMG",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10472,
+      "rowIndex": 10473,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51340_2|s6diceability_desc_51385_2",
       "en": "[Auto] Every 5s, call down Thunder on 3 enemies within 12m, causing 1.5s imprison and (150 + Ascension Level*75) Lightning DMG",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10473,
+      "rowIndex": 10474,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51340_3|s6diceability_desc_51385_3",
       "en": "[Auto] Every 5s, call down Thunder on 3 enemies within 12m, causing 1.5s imprison and (200 + Ascension Level*100) Lightning DMG. If target is affected by a Others control effect while controlled, remove it and instantly deal (600+Ascension Level*200) Lightning DMG",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10474,
+      "rowIndex": 10475,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51340_4|s6diceability_desc_51385_4",
       "en": "[Auto] Every 5s, call down Thunder on 3 enemies within 12m, causing 1.5s imprison and (300 + Ascension Level*150) Lightning DMG. If target is affected by a Others control effect while controlled, remove it and instantly deal (900+Ascension Level*300) Lightning DMG",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10475,
+      "rowIndex": 10476,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51340_5|s6diceability_desc_51385_5",
       "en": "[Auto] Every 3s, call down Thunder on all enemies within 16m, causing 1.5s imprison and (600 + Ascension Level*300) Lightning DMG. If target is affected by a Others control effect while controlled, remove it and instantly deal (1800+Ascension Level*600) Lightning DMG",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10476,
+      "rowIndex": 10477,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51363_2|s6diceability_desc_51386_2",
       "en": "[Auto] Every 5s, drop 2 Fortune Meteor, each dealing (total value of equipped Dice*10+100) Fire DMG 2 times",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10477,
+      "rowIndex": 10478,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51363_3|s6diceability_desc_51386_3",
       "en": "[Auto] Every 5s, drop 2 Fortune Meteor, each dealing (total value of equipped Dice*15+200) Fire DMG 2 times; If the total value of equipped Dice>45, gain 1 stack per 10 kills/assists (max 10 stacks). Each stack increases total dice value for Fortune Meteor damage calculation by 1",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10478,
+      "rowIndex": 10479,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51363_4|s6diceability_desc_51386_4",
       "en": "[Auto] Every 5s, drop 3 Fortune Meteor, each dealing (total value of equipped Dice*20+200) Fire DMG 3 times; If the total value of equipped Dice>45, gain 1 stack per 10 kills/assists (max 25 stacks). Each stack increases total dice value for Fortune Meteor damage calculation by 1",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10479,
+      "rowIndex": 10480,
       "section": "NormalText",
       "rawKey": "s6diceability_desc_51363_5|s6diceability_desc_51386_5",
       "en": "[Auto] Every 5s, drop 4 Fortune Meteor, each dealing (total value of equipped Dice*25+400) Fire DMG 4 times; If the total value of equipped Dice>45, gain 1 stack per 10 kills/assists (max 25 stacks). Each stack increases total dice value for Fortune Meteor damage calculation by 1",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10487,
+      "rowIndex": 10488,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50235|devicecomp_desc_50235_1",
       "en": "When Verdant Orb Explosion triggers, releases Datura smoke for 4s (CD 7s). Enemies in Datura get +1 [Parasite] stack from [Verdant Orb]. For each +1 max Datura stack, max [Parasite] stacks +2",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10488,
+      "rowIndex": 10489,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50238|devicecomp_desc_50238_1",
       "en": "When Cang Jue is in Datura, each skill hit +20% skill DMG for 5s (max 20 stacks), and applies 1 stack of \"Lan\" to hit enemies",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10489,
+      "rowIndex": 10490,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50239|devicecomp_desc_50239_1",
       "en": "Hound prioritizes enemies with [Shadowbind]. Each time Hound deals DMG, also deals 50% Explosion DMG in a 0.8m radius",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10490,
+      "rowIndex": 10491,
       "section": "NormalText",
       "rawKey": "devicecomp_intro_50240|devicecomp_desc_50240_1",
       "en": "When Cang Jue cost Vigour, Matrix gains 50% of Cost energy. +4% final DMG to allied projectiles per 10 energy in Matrix",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10493,
+      "rowIndex": 10494,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1001",
       "en": "Reroll",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10494,
+      "rowIndex": 10495,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1003",
       "en": "Refine",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10495,
+      "rowIndex": 10496,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1005",
       "en": "Copy",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10496,
+      "rowIndex": 10497,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1006",
       "en": "Third Count",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10497,
+      "rowIndex": 10498,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1009",
       "en": "Fuse",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10498,
+      "rowIndex": 10499,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1010",
       "en": "Data Blackhole",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10499,
+      "rowIndex": 10500,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1011",
       "en": "Convert",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10500,
+      "rowIndex": 10501,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1012",
       "en": "Recycle Enhance",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10501,
+      "rowIndex": 10502,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1013",
       "en": "Split",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10502,
+      "rowIndex": 10503,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1014",
       "en": "Stargaze",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10503,
+      "rowIndex": 10504,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1015",
       "en": "Charge Boost",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10504,
+      "rowIndex": 10505,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1016",
       "en": "Storage Interest",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10505,
+      "rowIndex": 10506,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_name_1017",
       "en": "Lucky Number",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10506,
+      "rowIndex": 10507,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1001",
       "en": "Select a rolled Dice to reroll",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10507,
+      "rowIndex": 10508,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1003",
       "en": "Select a thrown Dice to +1 to 4 points. If it exceeds the Dice's max value, subtract the max value",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10508,
+      "rowIndex": 10509,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1004",
       "en": "Select an unused Dice to roll twice, taking the higher result as the final outcome",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10509,
+      "rowIndex": 10510,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1005",
       "en": "Select a Dice to Copy; Obtain an identical unused Dice",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10510,
+      "rowIndex": 10511,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1006|s6dicespecialitem_desc_1018",
       "en": "Double chance for 3 or multiples of 3 when rolling Dice",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10511,
+      "rowIndex": 10512,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1009",
       "en": "Select 3 rolled Dice to merge; their effects and quality determine the new Dice",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10512,
+      "rowIndex": 10513,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1010",
       "en": "Randomly pick a number X (1-6); this roll can't result in X, X+3, or X+6",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10513,
+      "rowIndex": 10514,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1011",
       "en": "Convert a rolled Dice to choose 1 of 3 random Dice, inheriting its original quality and value",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10514,
+      "rowIndex": 10515,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1012",
       "en": "50% chance to Obtain 4 energy when Recycling Dice",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10515,
+      "rowIndex": 10516,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1013",
       "en": "When rolling Rare or Legendary Dice, split into 2/3 six-sided dice and use the total sum as the final result",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10516,
+      "rowIndex": 10517,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1014",
       "en": "After Use, all Dice in the next Dice selection pack are rolled",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10517,
+      "rowIndex": 10518,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1015",
       "en": "+50% active Fortune Card Charge Speed",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10518,
+      "rowIndex": 10519,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1016",
       "en": "Gain +1 energy after switching stages for every 5 energy owned (up to 5)",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10519,
+      "rowIndex": 10520,
       "section": "NormalText",
       "rawKey": "s6dicespecialitem_desc_1017",
       "en": "When roll result is 2/7/14, randomly add 1-4 points",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10520,
+      "rowIndex": 10521,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1003|seasontask_desc_4007_1003|seasontask_desc_4008_1003|seasontask_desc_4009_1003",
       "en": "Obtain 50 Secondary Skill charges in total",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10521,
+      "rowIndex": 10522,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1006",
       "en": "Hit enemy's weak point 300 times",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10522,
+      "rowIndex": 10523,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1007",
       "en": "Accumulate opening 10 dropped crystals",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10523,
+      "rowIndex": 10524,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1008",
       "en": "Buy out all Peddler items 2 times in one In-game run",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10524,
+      "rowIndex": 10525,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1011",
       "en": "Accumulate Buy 30 Dice at Fortune Merchant",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10525,
+      "rowIndex": 10526,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1012",
       "en": "Select a red-grade Affix Dice",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10526,
+      "rowIndex": 10527,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1013",
       "en": "Purchase 30 Occult Scrolls",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10527,
+      "rowIndex": 10528,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1014|seasontask_desc_4007_1014",
       "en": "Cumulatively deal 10 million damage with Weapon Skill",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10528,
+      "rowIndex": 10529,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1015",
       "en": "Obtain 6 or more Legendary Dice in a single In-game run",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10529,
+      "rowIndex": 10530,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1016",
       "en": "Accumulate Obtain 1000 Fortune Gem points",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10530,
+      "rowIndex": 10531,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1017",
       "en": "Equip 6 Dice of the same type and defeat a Boss in a single In-game run",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10531,
+      "rowIndex": 10532,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1018|seasontask_desc_4007_1018|seasontask_desc_4008_1018|seasontask_desc_4009_1018",
       "en": "Spend 100000 Copper in total",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10532,
+      "rowIndex": 10533,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1019",
       "en": "Use active Fortune Card 10 times in a single In-game run",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10533,
+      "rowIndex": 10534,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1020",
       "en": "Accumulate Buy 3 red-grade Affix Dice at Fortune Merchant",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10534,
+      "rowIndex": 10535,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4006_1021",
       "en": "Defeat 500 enemies in the air in a single In-game run",

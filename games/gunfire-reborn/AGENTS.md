@@ -5,7 +5,8 @@ description: Technical constraints, locked translation rules, and verification s
 # Gunfire Reborn (`GVi`) — Scoped Agent Rules
 
 ## 1. Technical Invariants (DO NOT BREAK)
-- **Official Language Extension Pack**: Outputs `#GF_GVi.xlsx` (and `#GF_GVi.csv`) for `<Steam>\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\`. Never introduce BepInEx/DLL hooks.
+- **Official Language Extension Pack**: Outputs `#GF_GVi.csv` (UTF-8 with BOM — **primary install format**) and `#GF_GVi.xlsx` (reference) for `<Steam>\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\`. Never introduce BepInEx/DLL hooks.
+  - **CRITICAL `.csv` vs `.xlsx` quirk**: Gunfire Reborn's in-game `.xlsx` loader applies `NormalText` but skips `SpecialText` UI overrides (causing menus like `Video` and `On -> Trên` to fall back to default text). Its officially supported UTF-8 BOM `.csv` loader applies **100% of both `NormalText` and `SpecialText`**. Always keep UTF-8 BOM (`\uFEFF`) in `scripts/lib/csv.mjs` and deploy `#GF_GVi.csv` via `--install`.
 - **Zero external npm dependencies**: All scripts in `scripts/` use pure Node.js >= 20 built-ins (`node:fs`, `node:path`, `node:zlib`, `node:test`). Keep it zero-dependency.
 - **Font wrapping (`Language,9`)**:
   - NEVER put `<font="Sarabun-Regular SDF">...</font>` inside `data/translations/*.json` or `data/overrides.json`.

@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 8549,
+      "rowIndex": 8550,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15132|seasonsuit_name_15158|state_name_33502",
       "en": "Ascension Reallocation",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8551,
+      "rowIndex": 8552,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15135|wandcomp_name_2001|state_name_33537|s6diceability_name_51312",
       "en": "Skill Boost",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8552,
+      "rowIndex": 8553,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15136|seasonsuit_name_15157|wandcomp_name_2005|state_name_33540",
       "en": "Weapon Boost",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8553,
+      "rowIndex": 8554,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15138|wandcomp_name_2120",
       "en": "Corrosion Arcana",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8554,
+      "rowIndex": 8555,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15139|wandcomp_name_2119",
       "en": "Lightning Arcana",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8584,
+      "rowIndex": 8585,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15140",
       "en": "Mana Storm",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8585,
+      "rowIndex": 8586,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15141",
       "en": "Extinct Magic",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8586,
+      "rowIndex": 8587,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15142",
       "en": "Rapid Casting",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8587,
+      "rowIndex": 8588,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15143",
       "en": "Taboo Spell",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8588,
+      "rowIndex": 8589,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15144",
       "en": "Dual Spells",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8589,
+      "rowIndex": 8590,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15145|state_name_33495",
       "en": "Energy Burst",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8590,
+      "rowIndex": 8591,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15146|state_name_33472",
       "en": "Mana Craving",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8591,
+      "rowIndex": 8592,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15148",
       "en": "Mutual Benefit",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8592,
+      "rowIndex": 8593,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15162|state_name_33460",
       "en": "Dash Charge",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8593,
+      "rowIndex": 8594,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15166|state_name_33459",
       "en": "Stealth Recovery",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8594,
+      "rowIndex": 8595,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15167|state_name_33461",
       "en": "Charged Projectiles",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8595,
+      "rowIndex": 8596,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15169|state_name_33458",
       "en": "Superior Judgment",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8596,
+      "rowIndex": 8597,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1002",
       "en": "Break 30 jars or barrels",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8597,
+      "rowIndex": 8598,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1003",
       "en": "Enhanced weapons 20 times",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8598,
+      "rowIndex": 8599,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1005|seasontask_desc_4005_1005|seasontask_desc_4006_1005|seasontask_desc_4007_1005",
       "en": "Defeated 4 bosses",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8599,
+      "rowIndex": 8600,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1007",
       "en": "Shatter 1 billion enemy shield/armor",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8600,
+      "rowIndex": 8601,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1008",
       "en": "Hit 8 enemies with the secondary skill simultaneously",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8601,
+      "rowIndex": 8602,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1009",
       "en": "Spent 2,500 Soul Essence",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8602,
+      "rowIndex": 8603,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1010",
       "en": "Equip 2 weapons with a level over 10 simultaneously",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8603,
+      "rowIndex": 8604,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1011",
       "en": "Perform Starlight Receptions 10 times",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8604,
+      "rowIndex": 8605,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1012",
       "en": "Obtain 4 Legendary Occult Scrolls via Starlight Reception in a run",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8605,
+      "rowIndex": 8606,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1013",
       "en": "Dash 10,000m",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8606,
+      "rowIndex": 8607,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1014|seasontask_desc_4005_1014",
       "en": "Select Mystery Chest option 10 times",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8607,
+      "rowIndex": 8608,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1015",
       "en": "Activate 6 Link effects simultaneously",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8608,
+      "rowIndex": 8609,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1016",
       "en": "Obtain 10 Blank Scrolls (excluding Blank Scrolls at the beginning of a run)",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8609,
+      "rowIndex": 8610,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1017",
       "en": "In Reincarnation Level, defeat/assist 1 Boss without taking any DMG in Boss stage",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8610,
+      "rowIndex": 8611,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1019",
       "en": "Obtain Orange Starlight 3 times in a run",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8611,
+      "rowIndex": 8612,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1020",
       "en": "Activate 6 Links having active skills (each Link counts once per run)",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8612,
+      "rowIndex": 8613,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1021",
       "en": "Complete a run and spent 6,000 copper at Peddler",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8613,
+      "rowIndex": 8614,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1022",
       "en": "Complete the game with Clawspray or Crane Chant for twice",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8614,
+      "rowIndex": 8615,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1023",
       "en": "Gain Level 3 Ascension 25 times",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8615,
+      "rowIndex": 8616,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1025",
       "en": "Destroy 8 Cursed Scrolls",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8616,
+      "rowIndex": 8617,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1026",
       "en": "Spend 40 Blank Scrolls at Star Envoy",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8617,
+      "rowIndex": 8618,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1027",
       "en": "Collect 150 weapons with exclusive inscription",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8618,
+      "rowIndex": 8619,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1029",
       "en": "Activate max-level Core Links 8 times (each Link counts once per run)",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8619,
+      "rowIndex": 8620,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1031",
       "en": "Carry no less than 70 occult scrolls in a run",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8620,
+      "rowIndex": 8621,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1032",
       "en": "Select 3 different Season Spiritual Blessings at Longling Tomb entrance and complete the game",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8621,
+      "rowIndex": 8622,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1033",
       "en": "Defeat 1000 enemies with 'Link Damage' Star Links",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8622,
+      "rowIndex": 8623,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1034",
       "en": "Equip 20 Legend Scrolls when completing Reincarnation Level 9",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8623,
+      "rowIndex": 8624,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1035",
       "en": "Cost 6 Blank Scrolls when finishing Reincarnation 9",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8624,
+      "rowIndex": 8625,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1037",
       "en": "Acquire all new Occult Scrolls",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8625,
+      "rowIndex": 8626,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1038|seasontask_desc_4007_1041|seasontask_desc_4009_1041",
       "en": "Deal 40,000 Lucky Shots",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8626,
+      "rowIndex": 8627,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1039",
       "en": "Increase Link's Activate progression by 1 at Star Envoy 35 times",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8627,
+      "rowIndex": 8628,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1041",
       "en": "Reforge weapons at the craftsman 35 times",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8628,
+      "rowIndex": 8629,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1043",
       "en": "Carry 8 Cursed Scrolls and 8 Legendary Scrolls in Reincarnation Level 9",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8629,
+      "rowIndex": 8630,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1045",
       "en": "Activate Link 120 times (each Link counts only once per run)",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8630,
+      "rowIndex": 8631,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1046|seasontask_desc_4005_1032|seasontask_desc_4006_1030|seasontask_desc_4007_1030",
       "en": "Deal a total of 5 billion Elemental DMG to Boss",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8631,
+      "rowIndex": 8632,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1047",
       "en": "Recycled 35 Occult Scrolls",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8632,
+      "rowIndex": 8633,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1049",
       "en": "Get Corrupted Golden Goblet 60 times",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8633,
+      "rowIndex": 8634,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1050",
       "en": "Accumulate 1300 uses of Secondary skills",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8635,
+      "rowIndex": 8636,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15170",
       "en": "Turbo Shield",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8636,
+      "rowIndex": 8637,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15171|state_name_33415",
       "en": "Elemental Infusion",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8655,
+      "rowIndex": 8656,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15176|state_name_33466",
       "en": "Storm Raid",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8656,
+      "rowIndex": 8657,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15178",
       "en": "Peak Mastery",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8671,
+      "rowIndex": 8672,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15184|state_name_33477",
       "en": "Repetition Cycle",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8672,
+      "rowIndex": 8673,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15185",
       "en": "Reinforcement Power",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8679,
+      "rowIndex": 8680,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1016",
       "en": "Open Custom Pack Function",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8693,
+      "rowIndex": 8694,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1024",
       "en": "Activate 3 'Link DMG' Star Links to max level in Reincarnation 9",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8698,
+      "rowIndex": 8699,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15101|state_name_33374",
       "en": "Critical Eye",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8699,
+      "rowIndex": 8700,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15112|state_name_33397",
       "en": "Shadow Strike",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8700,
+      "rowIndex": 8701,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15120",
       "en": "Mana Flux",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8701,
+      "rowIndex": 8702,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15149",
       "en": "Spirit-Magic Synergy",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8702,
+      "rowIndex": 8703,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15150",
       "en": "Reckless Shot",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8703,
+      "rowIndex": 8704,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15151",
       "en": "Power Pierce",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8704,
+      "rowIndex": 8705,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15155",
       "en": "Weapon Boost",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8705,
+      "rowIndex": 8706,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15168|state_name_33457",
       "en": "Elemental Step",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8706,
+      "rowIndex": 8707,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15173",
       "en": "Fusion Ammo",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8707,
+      "rowIndex": 8708,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15175",
       "en": "Keen Strike",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8708,
+      "rowIndex": 8709,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15177|state_name_33467|state_name_33468|state_name_33469|state_name_33470",
       "en": "Swift Adaption",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8709,
+      "rowIndex": 8710,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15179|state_name_33471",
       "en": "Weapon Fusion",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8710,
+      "rowIndex": 8711,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15181",
       "en": "Arcane Study",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8711,
+      "rowIndex": 8712,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15182|wandcomp_name_2007|state_name_33811|s6diceability_name_51353|state_name_40033|s9talisman_name_52244",
       "en": "Spirit Recovery",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8712,
+      "rowIndex": 8713,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15183",
       "en": "Dimensional Defense",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8716,
+      "rowIndex": 8717,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1017",
       "en": "More Star Envoys appear in the game",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8717,
+      "rowIndex": 8718,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1014",
       "en": "Boss drops 1 Blank Scroll when defeated",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8723,
+      "rowIndex": 8724,
       "section": "NormalText",
       "rawKey": "newseason_name_1004|frame_name_1020|hallgoods_name_1029",
       "en": "Star Link",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8724,
+      "rowIndex": 8725,
       "section": "NormalText",
       "rawKey": "newseason_desc_1004",
       "en": "Occult Scrolls can form even more powerful set effects! Players can Select different combination packs before battle based on different playstyles.",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8732,
+      "rowIndex": 8733,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1018",
       "en": "Unlock all Preset Packs, Unlock Spiritual Blessing [Super Link]",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8755,
+      "rowIndex": 8756,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15188|state_name_33488",
       "en": "Light Equipment",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8756,
+      "rowIndex": 8757,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15190",
       "en": "Worthful Sacrifice",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8757,
+      "rowIndex": 8758,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15191|state_name_33492",
       "en": "Copper Bank",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8758,
+      "rowIndex": 8759,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15193|state_name_33487",
       "en": "Calm and Composed",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8759,
+      "rowIndex": 8760,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15194",
       "en": "Backup Energy",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8760,
+      "rowIndex": 8761,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15195",
       "en": "Spirit Conversion",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8761,
+      "rowIndex": 8762,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15197",
       "en": "Paralyzing Attack",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8762,
+      "rowIndex": 8763,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15198",
       "en": "Arcane Conversion",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8763,
+      "rowIndex": 8764,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15200",
       "en": "Sweet After Bitter",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8782,
+      "rowIndex": 8783,
       "section": "NormalText",
       "rawKey": "seasontask_desc_4004_1048",
       "en": "Activate Mysterious Link 1 time",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8796,
+      "rowIndex": 8797,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15205",
       "en": "Element Arcana",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8797,
+      "rowIndex": 8798,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15206",
       "en": "Spiritual Supply",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8805,
+      "rowIndex": 8806,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15101",
       "en": "Obtain status stacks over time. Cost 2 layers to ensure current shot is Critical and +30% Critical DMG when weapon deals DMG",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8806,
+      "rowIndex": 8807,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15102|seasonsuit_desc_15102_1",
       "en": "The DMG type of non-attribute current weapon and skill convert to Fire DMG",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8807,
+      "rowIndex": 8808,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15106",
       "en": "Periodically lose HP during Battle. Deals (500+Total HP decrease*20) Lightning DMG to enemies when Total HP decreases (CD: <color=orange>0.5s (<sprite name=img_hourglass>)</color>, Total HP decrease accumulates during cooldown). +125 DMG for each Ascension Level",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8808,
+      "rowIndex": 8809,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15111",
       "en": "Every 15s, your next shot will slow the first target and additionally deal continuous damage, equaling 100% main weapon damage each time. If the target is defeated during the effect period, this effect will spread to nearby enemies, deal 10% of original damage, and reset cooldown immediately.",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8809,
+      "rowIndex": 8810,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15112",
       "en": "Press the \"{0}\" key to Cost all set skill uses and activate Shadowfade. In Shadowfade state, +30% Movement Speed and unnoticed by enemies. Attacking immediately ends Shadowfade and increases Total DMG for 2s. Not attacking in 4s allows keep Shadowfade state without Costing skill uses; Staying close to enemies for a while would end Shadowfade",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8810,
+      "rowIndex": 8811,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15116|seasonsuit_desc_15116_1",
       "en": "+40% Movement Speed. If Movement Speed > 140%, +3 Shield/Armor cap for each 1% over.",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8811,
+      "rowIndex": 8812,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15120|seasonsuit_desc_15120_1",
       "en": "Every 3 uses of Primary Skill, +60% next Primary Skill DMG. Every 3 uses of Secondary Skill, +90% next Secondary Skill DMG",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8812,
+      "rowIndex": 8813,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15124",
       "en": "Summon meteors periodically or by moving a certain distance. Meteors will deal 500 Fire DMG to enemies within 20m, and have 30% of chance to cause Burning. Enemies will be [imprisoned] for 2s when meteors causing Buring. +125 Meteor base DMG for each Ascension Level.",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8813,
+      "rowIndex": 8814,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15129|seasonsuit_desc_15129_1",
       "en": "+15/45/150 Shield/Armor cap for each Normal/Elite/Boss enemy within 12m",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8814,
+      "rowIndex": 8815,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15130|seasonsuit_desc_15130_1",
       "en": "Every 20 skill hits obtain 1 count (max 6). Primary Skill costs all counts, releasing meteors equal to cost. At 3/6 cost, meteor damage doubles and deals 4m AoE damage.",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8815,
+      "rowIndex": 8816,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15134|seasonsuit_desc_15134_1",
       "en": "+25% Elemental Effect Chance. For every 12 Elemental Effects caused, next DMG dealt will deal 3 Elemental Effects to the target",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8816,
+      "rowIndex": 8817,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15138|seasonsuit_desc_15138_1",
       "en": "The DMG type of non-attribute current weapon and skill convert to Corrosion DMG",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8817,
+      "rowIndex": 8818,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15139|seasonsuit_desc_15139_1",
       "en": "The DMG type of non-attribute current weapon and skill convert to Lightning DMG",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8818,
+      "rowIndex": 8819,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15140|seasonsuit_desc_15140_1",
       "en": "When using Primary Skill, +15% Skill DMG for every available Primary Skill use",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8819,
+      "rowIndex": 8820,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15141|seasonsuit_desc_15141_1",
       "en": "For every 1x CritX of the current weapon, there is a 5% (up to 40%) chance to increase the Total DMG of the Primary Skill by 100%",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8820,
+      "rowIndex": 8821,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15142|seasonsuit_desc_15142_1",
       "en": "+60% DMG when using Primary Skill. -1% DMG bonus for every 0.1s elapsed since the last use of Primary Skill, with a minimum reduction to 20%",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8821,
+      "rowIndex": 8822,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15143|seasonsuit_desc_15143_1",
       "en": "-25% Total HP and +40% DMG when using the Primary Skill",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8822,
+      "rowIndex": 8823,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15145|seasonsuit_desc_15145_1",
       "en": "After using primary skill, the next 5 secondary skill DMG increase by 40%",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8823,
+      "rowIndex": 8824,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15148|seasonsuit_desc_15148_1",
       "en": "When Secondary Skill Use is full, +50% Primary Skill DMG. When Primary Skill Use is full, +50% Secondary Skill DMG.",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8824,
+      "rowIndex": 8825,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15150|seasonsuit_desc_15150_1",
       "en": "Each shot deals 1% of Total HP to self, +40% Weapon DMG of that shot",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8825,
+      "rowIndex": 8826,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15151|seasonsuit_desc_15151_1",
       "en": "For every 1x CritX, 5% of Crit DMG (up to 50%) ignores Armor and Shields",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8826,
+      "rowIndex": 8827,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15152|seasonsuit_desc_15152_1",
       "en": "+30% Magazine Capacity of current weapon ( +15 ammo at least)",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8827,
+      "rowIndex": 8828,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15153|seasonsuit_desc_15153_1",
       "en": "+1% RoF for every ammo consumed, lasts for 10s. (Up to 20 stacks)",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8828,
+      "rowIndex": 8829,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15154|seasonsuit_desc_15154_1",
       "en": "+20% projectiles of current weapon",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8829,
+      "rowIndex": 8830,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15155|seasonsuit_desc_15155_1",
       "en": "If the current weapon lacks an Enhance attribute, obtain a random Enhance attribute.",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8830,
+      "rowIndex": 8831,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15156|seasonsuit_desc_15156_1",
       "en": "When Inscriptions are below the limit, the weapon can be etched multiple times. Extra etch cost depends on the number of Inscriptions.",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8831,
+      "rowIndex": 8832,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15159|seasonsuit_desc_15159_1",
       "en": "Place any non-Enhanced Occult Scroll from the backpack to treat it as an Enhanced Occult Scroll",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8832,
+      "rowIndex": 8833,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15160|seasonsuit_desc_15160_1",
       "en": "Aim at 1 downed teammate to immediately rescue it regardless of distance (CD<color=orange>120 (<sprite name=img_hourglass>) seconds</color>). After immediate rescue, both parties fully recover total HP, get invincibility for 2 seconds. -30% Rescue time for teammates",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8833,
+      "rowIndex": 8834,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15161|seasonsuit_desc_15161_1",
       "en": "+10% Movement Speed for 4s after using Hero Skills or defeating enemies (up to 5 stacks)",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8834,
+      "rowIndex": 8835,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15163|seasonsuit_desc_15163_1",
       "en": "+50% DMG to enemies within 10m",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8835,
+      "rowIndex": 8836,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15166|seasonsuit_desc_15166_1",
       "en": "+60% Primary skill/Dash/Set CD recovery speed when total HP is full or unnoticed by enemies",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8836,
+      "rowIndex": 8837,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15167|seasonsuit_desc_15167_1",
       "en": "For every 20% of ammo consumed in the magazine, +0.1x CritX for 5s (up to 1x)",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8837,
+      "rowIndex": 8838,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15168|seasonsuit_desc_15168_1",
       "en": "+3% Movement Speed for 3s for dealing every Fusion Elemental Effect to enemies. +5% Movement Speed for each enemy with Fusion Elemental Effect on the field",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8838,
+      "rowIndex": 8839,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15170|seasonsuit_desc_15170_1",
       "en": "+50% Shield recovery speed, +50% extra recovery speed if movement speed bonus is not below 100%",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8839,
+      "rowIndex": 8840,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15171|seasonsuit_desc_15171_1",
       "en": "+25% Elemental DMG. +25% Total DMG of next shot/skill after defeating enemies with Elemental DMG",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8840,
+      "rowIndex": 8841,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15172",
       "en": "Increases DMG when inflicting Elemental Effects. There is a 50% chance to inflict a random Elemental Effect on enemies when dealing DMG to them without inflicting Elemental Effect",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8841,
+      "rowIndex": 8842,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15173|seasonsuit_desc_15173_1",
       "en": "25% chance to consume 1 ammo and deal an extra 50% DMG to enemies when shooting",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8842,
+      "rowIndex": 8843,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15174|seasonsuit_desc_15174_1",
       "en": "-30% Reload Time and +15% RoF for 3s after dealing a Crit Hit",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8843,
+      "rowIndex": 8844,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15177",
       "en": "Increase Secondary Skill storage limit. Obtain effect based on Secondary Skill storage status when using Secondary Skill",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8844,
+      "rowIndex": 8845,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15178|seasonsuit_desc_15178_1",
       "en": "Select the Ascension to seal. +40% Skill DMG for each level of Ascension sealed",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8845,
+      "rowIndex": 8846,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15179|seasonsuit_desc_15179_1",
       "en": "+1% Skill DMG for each weapon recycled (including recycled weapons before Link Activation)",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8846,
+      "rowIndex": 8847,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15180|seasonsuit_desc_15180_1",
       "en": "+1% Skill DMG for every 100 Copper",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8847,
+      "rowIndex": 8848,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15181",
       "en": "Chance to increase Total DMG of Primary Skill.",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8848,
+      "rowIndex": 8849,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15182|seasonsuit_desc_15182_1",
       "en": "Restore 20% of Secondary Skill uses when it is less than 50% (triggered at most once every 5s)",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8849,
+      "rowIndex": 8850,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15183|seasonsuit_desc_15183_1",
       "en": "-20% DMG Resistance. +1 Shield/Armor for each 1% when DMG Resistance is positive; +3 Shield/Armor for each 1% when negative.",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8850,
+      "rowIndex": 8851,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15185|seasonsuit_desc_15185_1",
       "en": "+1% Weapon and skill DMG for every 5 Total Max HP.",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8851,
+      "rowIndex": 8852,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15188|seasonsuit_desc_15188_1",
       "en": "+80% Movement Speed, -1% bonus for every 5 points of Total Max HP",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8852,
+      "rowIndex": 8853,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15190|seasonsuit_desc_15190_1",
       "en": "When Total HP is above 50%, Cost Weapon Skill resources will deduct an equal amount of Total HP and return 30% resources",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8853,
+      "rowIndex": 8854,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15191|seasonsuit_desc_15191_1",
       "en": "Obtain 500 points, gain 5 points for each enemy defeated/assisted. Obtain Copper equal to the points after switching stages",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8854,
+      "rowIndex": 8855,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15192|seasonsuit_desc_15192_1",
       "en": "There is a 50% chance that Golden Goblet becomes Corrupted Golden Goblet. +1 level to a randomly selected highest-level Ascension for every 2 Corrupted Golden Goblets picked",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8855,
+      "rowIndex": 8856,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15193|seasonsuit_desc_15193_1",
       "en": "+30% CD recovery speed of Primary Skill/Dash/set for 6 seconds after taking DMG",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8856,
+      "rowIndex": 8857,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15195|seasonsuit_desc_15195_1",
       "en": "Select a Ascension to decrease it by 1 level and obtain 2 random Occult Scrolls",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8857,
+      "rowIndex": 8858,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15196|seasonsuit_desc_15196_1",
       "en": "When reducing enemy movement speed, gain a speed boost equal to 15% of the reduction, up to 30%, lasting 3s. Immobilization is considered -100% movement speed",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8858,
+      "rowIndex": 8859,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15199|seasonsuit_desc_15199_1",
       "en": "obtain 15 temporary shield/armor points for 3s when allies within 15m use primary or secondary skills",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8859,
+      "rowIndex": 8860,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15201|seasonsuit_desc_15201_1",
       "en": "Each time secondary skill use is restored, +10 temporary shield/armor points, +6% primary skill/Dash/Set CD recovery speed, lasting 5s (up to 10 stacks)",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8860,
+      "rowIndex": 8861,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15205|seasonsuit_desc_15205_1",
       "en": "Convert the DMG Type of the non-elemental main Weapon and Skill to Elemental DMG. This set is divided into Fire Arcana, Corrosion Arcana, and Lightning Arcana in the game",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8861,
+      "rowIndex": 8862,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15101_1",
       "en": "Obtain 1 stack every <color=orange>5s(<sprite name=img_hourglass>)</color>, up to 5 stacks",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8862,
+      "rowIndex": 8863,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15101_2",
       "en": "Obtain 1 stack every <color=orange>4s(<sprite name=img_hourglass>)</color>, up to 5 stacks. Costing stacks ensures weapon Critical for 3s, +30% Critical DMG",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8863,
+      "rowIndex": 8864,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15101_3",
       "en": "Obtain 1 stack every <color=orange>3s(<sprite name=img_hourglass>)</color>, up to 10 stacks. Costing stacks ensures weapon Critical for 3s, +60% Critical DMG",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8864,
+      "rowIndex": 8865,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15106_1",
       "en": "Take 15% of Total HP as True DMG when enemies are within 8m (triggers at most once every 3s). Deal Lightning DMG to enemies within 8m when Total HP decreases",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8865,
+      "rowIndex": 8866,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15106_2",
       "en": "Take 15% of Total HP as True DMG when enemies are within 12m (triggers at most once every 2s). Deal Lightning DMG to enemies within 12m when Total HP decreases. +100% DMG",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8866,
+      "rowIndex": 8867,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15106_3",
       "en": "Take 15% of Total HP as True DMG when enemies are within 16m (triggers at most once every 2s). Deal Lightning DMG to enemies within 16m when Total HP decreases. +100% DMG. Recover 2% of Total HP when causing Lightning anomaly",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8867,
+      "rowIndex": 8868,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15111_1",
       "en": "Duration 8s, DMG frequency <color=orange>1s (<sprite name=img_hourglass>)</color>, -20% enemy movement speed. Transfers to the nearest 2 enemies",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8868,
+      "rowIndex": 8869,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15111_2",
       "en": "Duration 10s, DMG frequency <color=orange>0.8s (<sprite name=img_hourglass>)</color>, -40% enemy movement speed. Transfers to the nearest 3 enemies",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8869,
+      "rowIndex": 8870,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15112_1",
       "en": "Shadowfade CD: <color=orange>4s(<sprite name=img_hourglass>)</color>, can store up to 3 uses. Increases Total DMG by (40% + 8% * Cost uses) * Cost uses",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8870,
+      "rowIndex": 8871,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15112_2",
       "en": "Shadowfade CD: <color=orange>3s(<sprite name=img_hourglass>)</color>, can store up to 5 uses. Increases Total DMG by (40% + 8% * Cost uses) * Cost uses",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8871,
+      "rowIndex": 8872,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15112_3",
       "en": "Shadowfade CD: <color=orange>2s(<sprite name=img_hourglass>)</color>, can store up to 5 uses. +60% Movement Speed during Shadowfade. Increases Total DMG by (50% + 10% * Cost uses) * Cost uses",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8872,
+      "rowIndex": 8873,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15124_1",
       "en": "+30% Movement Speed. Every <color=orange>8s (<sprite name=img_hourglass>)</color> or after moving 25m, release 2 meteors",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8873,
+      "rowIndex": 8874,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15124_2",
       "en": "+40% Movement Speed. Every <color=orange>7s (<sprite name=img_hourglass>)</color> or after moving 25m, drop 2 meteors. For every 100% speed bonus, the chance of meteors causing the Burning Effect increases by 15%",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8874,
+      "rowIndex": 8875,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15146_1|seasonsuit_intro_15146",
       "en": "DMG dealt to the same enemy by Secondary Skill will gradually increase by 6% (up to 30%)",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8875,
+      "rowIndex": 8876,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15172_1",
       "en": "+9% DMG for 5s (up to 30 stacks)",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8876,
+      "rowIndex": 8877,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15172_2",
       "en": "+9% DMG for 5s (up to 30 stacks). +25% Elemental counter effect",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8877,
+      "rowIndex": 8878,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15172_3",
       "en": "+15% DMG for 5s (up to 30 stacks). +25% Elemental counter effect. There is a 100% chance to inflict an Elemental Effect when dealing DMG to enemies without an existing Elemental Effect; +30%/45% Total DMG to enemies with 2/3 types of Elemental Effects",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8878,
+      "rowIndex": 8879,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15177_1",
       "en": "+2 Storage limit. +3% current Secondary Skill DMG for each remaining use",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8879,
+      "rowIndex": 8880,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15177_2",
       "en": "+2 Storage limit. +4% current Secondary Skill DMG for each remaining use. There is a chance to restore 1 Use when using Secondary Skill, chance equals 20% of the proportion of Secondary Skill already Cost",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8880,
+      "rowIndex": 8881,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15177_3",
       "en": "+4 Storage limit. +5% current Secondary Skill DMG for each remaining use. There is a chance to restore 1 Use when using Secondary Skill, chance equals 40% of the proportion of Secondary Skill already cost",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8881,
+      "rowIndex": 8882,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15181_1",
       "en": "20% Chance to increase DMG by 100% and return 50% CD",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8882,
+      "rowIndex": 8883,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15181_2",
       "en": "80% chance to increase Total DMG by 30%; 20% chance to increase Total DMG by 100% and return 40% CD.",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8883,
+      "rowIndex": 8884,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15181_3",
       "en": "80% chance to increase final damage by 60% and return 20% CD; 20% chance to increase final damage by 200% and Obtain 1 temporary Primary Skill Use.",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8893,
+      "rowIndex": 8894,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15198|seasonsuit_desc_15198_1",
       "en": "Place any Occult Scroll from the temporary backpack or discardable one from backpack, making it ineffective and turning it into a random scroll when switching stages",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8894,
+      "rowIndex": 8895,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15144|seasonsuit_desc_15144_1",
       "en": "When using a secondary skill, there is a 20% chance to release it once additionally. If the secondary skill capacity is not less than 20, this chance will be increased by 50%",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8901,
+      "rowIndex": 8902,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15200|seasonsuit_desc_15200_1",
       "en": "There is a 20% chance to refund the occult scroll cost for each starlight reception. +5% refund chance for each cursed scroll carried, up to 50%",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8902,
+      "rowIndex": 8903,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15123|seasonsuit_desc_15123_1",
       "en": "Gain 5 random Enhanced Occult Scrolls (at least 2 Legendary quality)",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8903,
+      "rowIndex": 8904,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15149|seasonsuit_desc_15149_1",
       "en": "There is a 20% chance to refund the cost after using Secondary Skill. -15% Primary Skill CD",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8904,
+      "rowIndex": 8905,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15175|seasonsuit_desc_15175_1",
       "en": "A Crit Hit will deal an additional True DMG equivalent to 10%/5%/2% of the Total Max HP to normal enemies/elites/bosses (CD: <color=orange>5s (<sprite name=img_hourglass>)</color>. -0.1s remaining CD for every 10 hits or consuming 10% ammo in the magazine",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8905,
+      "rowIndex": 8906,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15194|seasonsuit_desc_15194_1",
       "en": "Obtain 1 temporary Primary Skill Use every <color=orange>20s (<sprite name=img_hourglass>)</color> (can store up to 1). -2s CD when defeating an enemy or reducing enemy's Total Max HP by 25% in a single hit",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8906,
+      "rowIndex": 8907,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15197|seasonsuit_desc_15197_1",
       "en": "Every <color=orange>10s (<sprite name=img_hourglass>)</color>, the next Primary Skill immobilizes all hit targets for 2s",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8907,
+      "rowIndex": 8908,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15107|seasonsuit_desc_15107_1",
       "en": "After damaging an enemy, shoot 2 thorn spikes at the target with DMG of (60+Total Max HP*0.5) (up to 4 times every <color=orange>1.5 seconds (<sprite name=img_hourglass>)</color>. +20 thorn spike DMG for each AscensionLevel. Obtain 8 temporary Shield/Armor for 3s when thorn spikes deal DMG; +1.5% DMG each time when damaging the same enemy.",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8908,
+      "rowIndex": 8909,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15126|seasonsuit_desc_15126_1",
       "en": "-75% Element pulse CD, +300% pulse DMG. Can release carried Element pulse at target when dealing damage (trigger once every <color=orange>4 seconds(<sprite name=img_hourglass>)</color>)",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8909,
+      "rowIndex": 8910,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15176|seasonsuit_desc_15176_1",
       "en": "Obtain 1 stack every <color=orange>4s(<sprite name=img_hourglass>)</color> or by moving 15m (up to 10 stacks). Automatically cost stacks and fire tracking projectiles equal to the number of stacks during battle, dealing Secondary Skill effects to the target",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8910,
+      "rowIndex": 8911,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15186|seasonsuit_desc_15186_1",
       "en": "When Total HP < 50%, instantly restore 25% of Total Max HP and obtain 100 excess Shield/Armor, CD: <color=orange>15 seconds (<sprite name=img_hourglass>)</color>",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8911,
+      "rowIndex": 8912,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15165|seasonsuit_desc_15165_1",
       "en": "+1/7 Max HP for each Occult Scroll/Ascension",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8928,
+      "rowIndex": 8929,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15208|talent_name_3814|state_name_33817",
       "en": "New Dawn",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8929,
+      "rowIndex": 8930,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15211",
       "en": "Fettering Dash",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8930,
+      "rowIndex": 8931,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15214",
       "en": "Stalwart Stride",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8931,
+      "rowIndex": 8932,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15124_3",
       "en": "+50% Movement Speed. Every <color=orange>6s (<sprite name=img_hourglass>)</color> or after moving 20m, drop 3 meteors, and the targeting range of meteors increases to 25m. For every 100% speed bonus, the chance of meteors causing the Burning Effect increases by 15%",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8939,
+      "rowIndex": 8940,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15216|state_name_33519",
       "en": "Alchemy Magic",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8940,
+      "rowIndex": 8941,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15217|state_name_33518",
       "en": "Spirit Empower",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8941,
+      "rowIndex": 8942,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15218",
       "en": "Star Shift",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8942,
+      "rowIndex": 8943,
       "section": "NormalText",
       "rawKey": "seasonsuit_desc_15111_3",
       "en": "Duration 12s, DMG frequency <color=orange>0.6s (<sprite name=img_hourglass>)</color>, -60% enemy movement speed. Transfers to the nearest 4 enemies",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8971,
+      "rowIndex": 8972,
       "section": "NormalText",
       "rawKey": "seasonsuit_name_15219|state_name_33517",
       "en": "Rampage Reaper",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8973,
+      "rowIndex": 8974,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15158|seasonsuit_desc_15158_1",
       "en": "Collecting every 2 Golden Goblets will give you 1 stackable chance to reroll your Ascension. (Including Golden Goblets collected before)",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8974,
+      "rowIndex": 8975,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15162|seasonsuit_desc_15162_1",
       "en": "+20% Total DMG of the next shot or skill after Dash (up to +40%)",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8975,
+      "rowIndex": 8976,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15169|seasonsuit_desc_15169_1",
       "en": "Every <color=orange>5s (<sprite name=img_hourglass>)</color> gain 1 stack (up to 3 stacks). Attacking will consume 1 stack and instantly defeats Normal enemies/Elite/Boss with HP below 40%/20%/10%.",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8976,
+      "rowIndex": 8977,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15184|seasonsuit_desc_15184_1",
       "en": "For every 5 Total HP change (overflow recovery counts as double), increase DMG dealt by 1% for 8s (up to 100%).",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8977,
+      "rowIndex": 8978,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15189|seasonsuit_desc_15189_1",
       "en": "+1.2% Primary Skill/Dash/set CD recovery speed for every 1% HP lost (up to +60%)",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8978,
+      "rowIndex": 8979,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15206|seasonsuit_desc_15206_1",
       "en": "Restore 10% of main Weapon's total skill resource when Secondary Skill deals DMG (triggers at most once every 0.5s). Restore 1 Secondary Skill use for every 50% of Weapon Skill resource Costed (Reset after switching Weapon)",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8987,
+      "rowIndex": 8988,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15187|seasonsuit_desc_15187_1|seasonsuit_intro_15208|seasonsuit_desc_15208_1",
       "en": "Movement Speed reduction effect converts to Movement Speed bonus. After dealing DMG to enemies, -30% their Movement Speed for 3s (with 3s CD for each enemy)",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8988,
+      "rowIndex": 8989,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15117|seasonsuit_desc_15117_1",
       "en": "Total Max HP is fixed at 1 point; +50% Movement Speed, +25% Total DMG. Every <color=orange>10s(<sprite name=img_hourglass>)</color> gain 1 stack (up to 5 stacks), stacks are replenished to the limit after switching stages. Each stack can block 1 enemy attack and grants Invincibility for 0.5s",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9028,
+      "rowIndex": 9029,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15104|seasonsuit_desc_15104_1",
       "en": "Increase 10 stacks per second, +1.5% Weapon DMG for each stack (up to 60 stacks), reduce 5 stacks after active Fire",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9029,
+      "rowIndex": 9030,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15209|seasonsuit_desc_15209_1",
       "en": "All slowed or hindered normal enemies/Elite/Boss will take True DMG equal to 3%/1.5%/0.5% of their Total Max HP per second, and DMG doubles for immobilized enemies",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9030,
+      "rowIndex": 9031,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15210|seasonsuit_desc_15210_1",
       "en": "For each 1% speed bonus, +0.2% base DMG of DMG-type Links, and +0.2% cooldown recovery speed of Primary Skill/Dash/Link. Movement Speed bonus will not exceed 140%, excess provides 3x bonus effect",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9031,
+      "rowIndex": 9032,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15211|seasonsuit_desc_15211_1",
       "en": "When immobilized enemies are re-immobilized, +15% DMG taken for 3s. Dash can immobilize the nearest 5 enemies within 20m for 2s, CD: <color=orange>8s (<sprite name=img_hourglass>)</color>",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9032,
+      "rowIndex": 9033,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15212|seasonsuit_desc_15212_1",
       "en": "After taking DMG, -20% Movement Speed for 3s, +80% DMG dealt",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9033,
+      "rowIndex": 9034,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15213|seasonsuit_desc_15213_1",
       "en": "Gain 1 count for each level of Ascension. Each count grants: +15% Skill/Weapon DMG; +15 Shield/Armor cap; +5% Movement Speed. (Only one attribute can be selected for enhancement)",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9034,
+      "rowIndex": 9035,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15214|seasonsuit_desc_15214_1",
       "en": "-20% Final Movement Speed, +30% cooldown recovery speed of Primary Skill/Dash/Link",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9035,
+      "rowIndex": 9036,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15215|seasonsuit_desc_15215_1",
       "en": "If no HP loss from enemy attacks within 3s, recover 5% HP per second and +40% Movement Speed",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9036,
+      "rowIndex": 9037,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15217|seasonsuit_desc_15217_1",
       "en": "Obtain cooldown recovery speed equal to main Weapon Level*2% for Primary Skill/Dash/Link",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9037,
+      "rowIndex": 9038,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15218|seasonsuit_desc_15218_1",
       "en": "Cost 1200 Copper to swap Enhance Level of any two weapons in the backpack",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9038,
+      "rowIndex": 9039,
       "section": "NormalText",
       "rawKey": "seasonsuit_intro_15219|seasonsuit_desc_15219_1",
       "en": "After defeating an enemy with Weapon DMG, +1 Weapon temporary Level for 6s",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9063,
+      "rowIndex": 9064,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1019",
       "en": "Unlock Single-Core Pack (1+6)",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9123,
+      "rowIndex": 9124,
       "section": "NormalText",
       "rawKey": "newseason_name_1005|frame_name_1021|hallgoods_name_1037",
       "en": "Arcane Talisman",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9124,
+      "rowIndex": 9125,
       "section": "NormalText",
       "rawKey": "newseason_desc_1005",
       "en": "You can collect various Talismans and Power Gems during the adventure. Try to combine them and experience their unique abilities. Meanwhile, enemies will be enhanced by Talismans, so get ready to challenge them.",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9176,
+      "rowIndex": 9177,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1002|wandcomp_name_1013",
       "en": "Shoot",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9177,
+      "rowIndex": 9178,
       "section": "NormalText",
       "rawKey": "wandcomp_name_1004",
       "en": "Defeat Enemies",

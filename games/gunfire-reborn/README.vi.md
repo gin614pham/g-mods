@@ -2,19 +2,19 @@
 
 [← Tất cả Mod (`g-mods`)](../../README.vi.md) | [English](README.md) | **Tiếng Việt**
 
-Gói mở rộng ngôn ngữ Tiếng Việt (**Language Extension Pack** — `#GF_GVi.xlsx`) cho tựa game **Gunfire Reborn (Steam PC)**, xây dựng theo cơ chế ngôn ngữ tùy chỉnh chính thức của nhà phát hành (`StreamingAssets/language/`).
+Gói mở rộng ngôn ngữ Tiếng Việt (**Language Extension Pack** — `#GF_GVi.csv`) cho tựa game **Gunfire Reborn (Steam PC)**, xây dựng theo cơ chế ngôn ngữ tùy chỉnh chính thức của nhà phát hành (`StreamingAssets/language/`).
 
-Toàn bộ **15.898 chuỗi văn bản** (`13.851 NormalText` + `2.047 SpecialText`) được dịch mới hoàn toàn từ **nguồn đối chiếu 2 chiều Tiếng Trung gốc (ZH) + Tiếng Anh (EN)**, đi kèm bảng thuật ngữ khóa cứng, bộ kiểm lỗi tự động và công cụ đóng gói thuần Node.js (không cần thư viện ngoài).
+Toàn bộ **15.902 chuỗi văn bản** (`13.853 NormalText` + `2.049 SpecialText`) được dịch mới hoàn toàn từ **nguồn đối chiếu 2 chiều Tiếng Trung gốc (ZH) + Tiếng Anh (EN)**, đi kèm bảng thuật ngữ khóa cứng, bộ kiểm lỗi tự động và công cụ đóng gói thuần Node.js (không cần thư viện ngoài).
 
 ## Phiên bản & Tương thích
 
 | Thông tin | Chi tiết |
 |---|---|
-| **Phiên bản Mod** | `v1.0.0` (2026-12-15) |
-| **Phiên bản Game hỗ trợ** | **Season 9 — Wonder Sigils (Huyền Phù Tạo Hóa)** · Steam Build ID `27305904` (Bản vá 2026-12-11, AppID `1217060`) |
+| **Phiên bản Mod** | `v1.0.1` (2026-12-16) |
+| **Phiên bản Game hỗ trợ** | **Season 9 — Wonder Sigils (Huyền Phù Tạo Hóa)** · Client `1.0.232` · Steam Build ID `27400355` (Bản vá 2026-12-15, AppID `1217060`) |
 | **Nền tảng** | Steam PC |
-| **Độ phủ** | **15.898 / 15.898 dòng** (`13.851 NormalText` + `2.047 SpecialText`, đủ 16 Tướng) |
-| **Tên gói trong game** | `GVi` (`#GF_GVi.xlsx`) |
+| **Độ phủ** | **15.902 / 15.902 dòng** (`13.853 NormalText` + `2.049 SpecialText`, đủ 16 Tướng) |
+| **Tên gói trong game** | `GVi` (`#GF_GVi.csv`, UTF-8 BOM — đảm bảo nạp đủ 100% cả `NormalText` và giao diện `SpecialText`) |
 
 ---
 
@@ -31,11 +31,11 @@ Toàn bộ **15.898 chuỗi văn bản** (`13.851 NormalText` + `2.047 SpecialTe
 
 ## Hướng dẫn cài đặt (Cho người chơi)
 
-> Không cần cài Node.js hay tải cả mã nguồn — bạn chỉ cần đúng 1 file **`#GF_GVi.xlsx`**.
+> Không cần cài Node.js hay tải cả mã nguồn — bạn chỉ cần đúng 1 file **`#GF_GVi.csv`**.
 
-1. **Đóng game Gunfire Reborn** (không mở bất kỳ file `.xlsx` nào trong thư mục `language` bằng Excel khi game đang chạy).
-2. Tải file [`dist/#GF_GVi.xlsx`](dist/%23GF_GVi.xlsx) (nhấn vào file → chọn **Download raw file**).
-3. Chép `#GF_GVi.xlsx` vào thư mục ngôn ngữ của game trên Steam:
+1. **Đóng game Gunfire Reborn** (không mở bất kỳ file `.csv`/`.xlsx` nào trong thư mục `language` bằng Excel khi game đang chạy).
+2. Tải file [`dist/#GF_GVi.csv`](dist/%23GF_GVi.csv) (nhấn vào file → chọn **Download raw file**).
+3. Chép `#GF_GVi.csv` vào thư mục ngôn ngữ của game trên Steam (xóa file `#GF_GVi.xlsx` cũ nếu từng cài trước đó):
    ```text
    <Thư mục Steam>\steamapps\common\Gunfire Reborn\Gunfire Reborn_Data\StreamingAssets\language\
    ```
@@ -43,7 +43,7 @@ Toàn bộ **15.898 chuỗi văn bản** (`13.851 NormalText` + `2.047 SpecialTe
 4. Mở **Gunfire Reborn** → **Settings (Cài đặt)** → **Language Extension Pack (Gói mở rộng ngôn ngữ)** → chọn **`GVi`**.
 5. **Khởi động lại game** để bản dịch có hiệu lực toàn bộ.
 
-> **Gỡ mod**: Chọn lại ngôn ngữ mặc định trong Settings hoặc xóa file `#GF_GVi.xlsx` khỏi `StreamingAssets\language\`.
+> **Gỡ mod**: Chọn lại ngôn ngữ mặc định trong Settings hoặc xóa file `#GF_GVi.csv` khỏi `StreamingAssets\language\`.
 
 ---
 
@@ -67,16 +67,16 @@ gunfire-reborn-vi-mod/
 ├── data/
 │   ├── glossary.json          # Bảng thuật ngữ khóa cứng
 │   ├── overrides.json         # Các câu chỉnh tay cá nhân (ưu tiên cao nhất)
-│   ├── template.json          # Khung 15.898 dòng + cờ wrapFont (Language,9)
+│   ├── template.json          # Khung 15.902 dòng + cờ wrapFont (Language,9)
 │   ├── manifest.json          # Danh mục 76 lô dịch (Đợt 1 & Đợt 2)
 │   ├── batches/               # Các lô nguồn đối chiếu 2 chiều ZH + EN
-│   └── translations/          # 76 file JSON bản dịch Tiếng Việt (100% game)
+│   └── translations/          # Kho file JSON bản dịch Tiếng Việt (100% game)
 ├── dist/
-│   └── #GF_GVi.xlsx           # File bản dịch hoàn chỉnh sẵn sàng cài vào game
+│   └── #GF_GVi.csv            # File bản dịch hoàn chỉnh sẵn sàng cài vào game (UTF-8 BOM)
 ├── scripts/
 │   ├── extract.mjs            # Trích xuất & ghép nguồn 2 chiều ZH + EN
 │   ├── validate.mjs           # Bộ kiểm lỗi tự động (thẻ, biến, số, sót chữ Hán)
-│   ├── build.mjs              # Đóng gói #GF_GVi.xlsx / #GF_GVi.csv & cài vào Steam
+│   ├── build.mjs              # Đóng gói #GF_GVi.csv / #GF_GVi.xlsx & cài vào Steam
 │   ├── update-diff.mjs        # Tách các câu mới/sửa khi game có bản cập nhật
 │   └── lib/                   # Parser CSV RFC-4180, text-utils, OpenXML XLSX writer
 ├── tests/
@@ -132,8 +132,8 @@ Mọi nội dung trong `data/overrides.json` luôn có độ ưu tiên cao nhấ
 | `npm test` | Chạy bộ unit test tự động (`node --test`) cho CSV, validator và OpenXML `.xlsx` |
 | `npm run extract` | Trích xuất & ghép nguồn 2 chiều từ `raw/vi_template/` và `raw/zh_source/` |
 | `npm run validate` | Kiểm lỗi toàn cục 100% bản dịch và xuất báo cáo `reports/qa-report.md` |
-| `npm run build` | Biên dịch `dist/#GF_GVi.xlsx` và `dist/#GF_GVi.csv` |
-| `npm run build:install` | Biên dịch và tự động chép `dist/#GF_GVi.xlsx` vào thư mục game trên Steam |
+| `npm run build` | Biên dịch `dist/#GF_GVi.csv` (UTF-8 BOM) và `dist/#GF_GVi.xlsx` |
+| `npm run build:install` | Biên dịch và tự động chép `dist/#GF_GVi.csv` vào thư mục game trên Steam |
 | `npm run update-diff` | Tạo lô dịch tăng cường (`delta`) khi game ra bản cập nhật mới |
 
 ---

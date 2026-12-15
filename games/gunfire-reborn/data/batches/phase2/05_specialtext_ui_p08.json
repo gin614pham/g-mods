@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 15391,
+      "rowIndex": 15393,
       "section": "SpecialText",
       "rawKey": "specialtext_1540",
       "en": "Leaf Spirit will Auto attack enemies within range",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15392,
+      "rowIndex": 15394,
       "section": "SpecialText",
       "rawKey": "specialtext_1541",
       "en": "Attack Speed",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15393,
+      "rowIndex": 15395,
       "section": "SpecialText",
       "rawKey": "specialtext_1542",
       "en": "Parasite",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15394,
+      "rowIndex": 15396,
       "section": "SpecialText",
       "rawKey": "specialtext_1543",
       "en": "Triggers once per second, dealing 250 Corrosion DMG per trigger, +100 DMG per stack of [Parasite]. -1 [Parasite] stack after trigger",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15395,
+      "rowIndex": 15397,
       "section": "SpecialText",
       "rawKey": "specialtext_1544",
       "en": "Max stacks",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15396,
+      "rowIndex": 15398,
       "section": "SpecialText",
       "rawKey": "specialtext_1545",
       "en": "HP: 80",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15397,
+      "rowIndex": 15399,
       "section": "SpecialText",
       "rawKey": "specialtext_1546",
       "en": "Attack Range: 7",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15398,
+      "rowIndex": 15400,
       "section": "SpecialText",
       "rawKey": "specialtext_1547",
       "en": "Attack Speed: 0.75",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15399,
+      "rowIndex": 15401,
       "section": "SpecialText",
       "rawKey": "specialtext_1548",
       "en": "Cast Staff to throw a Verdant Orb; explodes on contact with enemies, applies 3 stacks of [Parasite] to all enemies within 5m, triggers 150% [Parasite] effect once, and leaves 1 seed",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15400,
+      "rowIndex": 15402,
       "section": "SpecialText",
       "rawKey": "specialtext_1549",
       "en": "[Parasite]: Triggers every second, deals 250 DMG per trigger, +100 DMG per [Parasite] stack. After trigger, [Parasite] stacks -1, Max stacks: 20",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15401,
+      "rowIndex": 15403,
       "section": "SpecialText",
       "rawKey": "specialtext_1550",
       "en": "Hold Secondary Skill to absorb Yoyo's summons, destructibles, and some Monster skills, then Release to throw them forward.",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15402,
+      "rowIndex": 15404,
       "section": "SpecialText",
       "rawKey": "specialtext_1551",
       "en": "Vigour",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15403,
+      "rowIndex": 15405,
       "section": "SpecialText",
       "rawKey": "specialtext_1552",
       "en": "Max 120, restores +3 Vigour per second. After X consecutive ranged hits, gain 1 Vigour (X = 25% of main Weapon Magazine Capacity, min 2)",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15404,
+      "rowIndex": 15406,
       "section": "SpecialText",
       "rawKey": "specialtext_1553",
       "en": "Fist Stance",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15405,
+      "rowIndex": 15407,
       "section": "SpecialText",
       "rawKey": "specialtext_1554",
       "en": "Base Attack Power 500; Lose shield after transformation; +250 Max HP; -90% Health restore and cost effects from sources other than Hero Skills, Ascension, and Talent. When HP drops to 1, gain DMG immunity lasting 1s, then Exit [Fist Stance]",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15406,
+      "rowIndex": 15408,
       "section": "SpecialText",
       "rawKey": "specialtext_1555",
       "en": "Each enemy hit by [Strikes] grants 1 stack for 4s. Every 10 stacks, +25% base Attack Power for [Strikes], up to +150%",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15407,
+      "rowIndex": 15409,
       "section": "SpecialText",
       "rawKey": "specialtext_1556",
       "en": "Guard Stance",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15408,
+      "rowIndex": 15410,
       "section": "SpecialText",
       "rawKey": "specialtext_1557",
       "en": "Alternative secondary skills，Exclusive skill during [Rage Morph]. Cost 30 Vigour, restore 20% max HP, remove debuffs, reduce damage taken by 80% for 3s, deal 25% Attack Power as skill damage to enemies within 5m, and reduce their Movement Speed by 75% for 1.5s",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15409,
+      "rowIndex": 15411,
       "section": "SpecialText",
       "rawKey": "specialtext_1558",
       "en": "Quick Step",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15410,
+      "rowIndex": 15412,
       "section": "SpecialText",
       "rawKey": "specialtext_1559",
       "en": "Replaces Dash, Exclusive skill during [Rage Morph]. Dash forward 12m, deal Attack Power*100% to enemies hit. +60% Movement Speed after use (lasts until casting Other [Strikes]), can instantly chain into the final hit of [Basic Strike] or [Advanced Strike II]",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15411,
+      "rowIndex": 15413,
       "section": "SpecialText",
       "rawKey": "specialtext_1560",
       "en": "Strikes",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15412,
+      "rowIndex": 15414,
       "section": "SpecialText",
       "rawKey": "specialtext_1561",
       "en": "Strikes restored Vigour",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15413,
+      "rowIndex": 15415,
       "section": "SpecialText",
       "rawKey": "specialtext_1562",
       "en": "Strikes cost Vigour",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15414,
+      "rowIndex": 15416,
       "section": "SpecialText",
       "rawKey": "specialtext_1563",
       "en": "Basic Strike :",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15415,
+      "rowIndex": 15417,
       "section": "SpecialText",
       "rawKey": "specialtext_1564",
       "en": "Advanced Strike :",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15416,
+      "rowIndex": 15418,
       "section": "SpecialText",
       "rawKey": "specialtext_1565",
       "en": "Ranged Attack :",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15417,
+      "rowIndex": 15419,
       "section": "SpecialText",
       "rawKey": "specialtext_1566",
       "en": "Dash Attack A :",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15418,
+      "rowIndex": 15420,
       "section": "SpecialText",
       "rawKey": "specialtext_1567",
       "en": "Dash Attack B :",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15419,
+      "rowIndex": 15421,
       "section": "SpecialText",
       "rawKey": "specialtext_1568",
       "en": "Plunging Attack :",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15420,
+      "rowIndex": 15422,
       "section": "SpecialText",
       "rawKey": "specialtext_1569",
       "en": "While airborne",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15421,
+      "rowIndex": 15423,
       "section": "SpecialText",
       "rawKey": "specialtext_1570",
       "en": "(Hold/Click repeatedly)",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15422,
+      "rowIndex": 15424,
       "section": "SpecialText",
       "rawKey": "specialtext_1571",
       "en": "[Quick Step]",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15423,
+      "rowIndex": 15425,
       "section": "SpecialText",
       "rawKey": "specialtext_1572",
       "en": "Basic Strike IV - Flash Star (with Ascension [Star Tempest]) :",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15424,
+      "rowIndex": 15426,
       "section": "SpecialText",
       "rawKey": "specialtext_1573",
       "en": "[Advanced Strike]",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15425,
+      "rowIndex": 15427,
       "section": "SpecialText",
       "rawKey": "specialtext_1574",
       "en": "Advanced Strike III - Verdict (with Ascension [Final Verdict]) :",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15426,
+      "rowIndex": 15428,
       "section": "SpecialText",
       "rawKey": "specialtext_1575",
       "en": "Unrivaled (with Spiritual Blessing [Unrivaled Swiftness]) :",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15427,
+      "rowIndex": 15429,
       "section": "SpecialText",
       "rawKey": "specialtext_1576",
       "en": "Unrivaled stacks ≥ 6",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15428,
+      "rowIndex": 15430,
       "section": "SpecialText",
       "rawKey": "specialtext_1577",
       "en": "Shadowflash :",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15429,
+      "rowIndex": 15431,
       "section": "SpecialText",
       "rawKey": "specialtext_1578",
       "en": "In [Unrivaled] state",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15430,
+      "rowIndex": 15432,
       "section": "SpecialText",
       "rawKey": "specialtext_1579",
       "en": "Enhanced Cloudbind Seal",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15431,
+      "rowIndex": 15433,
       "section": "SpecialText",
       "rawKey": "specialtext_1580",
       "en": "Cost 120 Vigour. Also applies imprison and airborne to the first enemy hit, lasting 6s (Elite enemies airborne for 33% duration)",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15432,
+      "rowIndex": 15434,
       "section": "SpecialText",
       "rawKey": "specialtext_1581",
       "en": "Shadowbind",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15433,
+      "rowIndex": 15435,
       "section": "SpecialText",
       "rawKey": "specialtext_1582",
       "en": "Wraps the enemy, making them easier to hit",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15434,
+      "rowIndex": 15436,
       "section": "SpecialText",
       "rawKey": "specialtext_1583",
       "en": "· Fist Stance",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15435,
+      "rowIndex": 15437,
       "section": "SpecialText",
       "rawKey": "specialtext_1584",
       "en": "· Vigour",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15436,
+      "rowIndex": 15438,
       "section": "SpecialText",
       "rawKey": "specialtext_1585",
       "en": "· Combo",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15437,
+      "rowIndex": 15439,
       "section": "SpecialText",
       "rawKey": "specialtext_1586",
       "en": "· Guard Stance",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15438,
+      "rowIndex": 15440,
       "section": "SpecialText",
       "rawKey": "specialtext_1587",
       "en": "· Quick Step",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15439,
+      "rowIndex": 15441,
       "section": "SpecialText",
       "rawKey": "specialtext_1588",
       "en": "Basic Strike",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15440,
+      "rowIndex": 15442,
       "section": "SpecialText",
       "rawKey": "specialtext_1589",
       "en": "Combo key:",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15441,
+      "rowIndex": 15443,
       "section": "SpecialText",
       "rawKey": "specialtext_1590",
       "en": "Light attack, up to 3-hit Combo chain. [Basic Strike I] and [Basic Strike II]: Attack Power*100% each to enemies ahead. [Basic Strike III]: Attack Power*300% to enemies ahead, restores 10 Vigour",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15442,
+      "rowIndex": 15444,
       "section": "SpecialText",
       "rawKey": "specialtext_1591",
       "en": "When Vigour ≥ 30",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15443,
+      "rowIndex": 15445,
       "section": "SpecialText",
       "rawKey": "specialtext_1592",
       "en": "Heavy attack. [Advanced Strike I]: Cost 30 Vigour, deals Attack Power*900% DMG to enemies within 12m in front; [Advanced Strike II]: Cost 30 Vigour, leaps forward and smashes the ground, dealing Attack Power*1200% DMG to enemies within 10m range",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15444,
+      "rowIndex": 15446,
       "section": "SpecialText",
       "rawKey": "specialtext_1593",
       "en": "Ranged Attack",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15445,
+      "rowIndex": 15447,
       "section": "SpecialText",
       "rawKey": "specialtext_1594",
       "en": "Plunging Attack",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15446,
+      "rowIndex": 15448,
       "section": "SpecialText",
       "rawKey": "specialtext_1595",
       "en": "Slam down from the air, dealing Attack Power *50% damage to enemies within 5m",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15447,
+      "rowIndex": 15449,
       "section": "SpecialText",
       "rawKey": "specialtext_1596",
       "en": "Dash Attack",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15448,
+      "rowIndex": 15450,
       "section": "SpecialText",
       "rawKey": "specialtext_1597",
       "en": "Quick attack after dash",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15449,
+      "rowIndex": 15451,
       "section": "SpecialText",
       "rawKey": "specialtext_1598",
       "en": "Basic Strike IV - Flash Star",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15450,
+      "rowIndex": 15452,
       "section": "SpecialText",
       "rawKey": "specialtext_1599",
       "en": "with Ascension [Star Tempest]",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15451,
+      "rowIndex": 15453,
       "section": "SpecialText",
       "rawKey": "specialtext_1600",
       "en": "After [Basic Strike III], hold or tap to perform rapid Small area strikes, dealing high-frequency DMG and restoring Vigour",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15452,
+      "rowIndex": 15454,
       "section": "SpecialText",
       "rawKey": "specialtext_1601",
       "en": "Advanced Strike III - Verdict",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15453,
+      "rowIndex": 15455,
       "section": "SpecialText",
       "rawKey": "specialtext_1602",
       "en": "with Ascension [Final Verdict]",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15454,
+      "rowIndex": 15456,
       "section": "SpecialText",
       "rawKey": "specialtext_1603",
       "en": "After [Advanced Strike II], follow up with a heavy attack to slam the ground again, dealing heavy DMG to all enemies within 20m",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15455,
+      "rowIndex": 15457,
       "section": "SpecialText",
       "rawKey": "specialtext_1604",
       "en": "Unrivaled",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15456,
+      "rowIndex": 15458,
       "section": "SpecialText",
       "rawKey": "specialtext_1605",
       "en": "with Spiritual Blessing [Unrivaled Swiftness]",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15457,
+      "rowIndex": 15459,
       "section": "SpecialText",
       "rawKey": "specialtext_1606",
       "en": "During [Rage Morph]: +3 Vigour per second. Gain 1 stack (max 6) for every 60 Vigour spent or every 10 Combo gained. When stacks ≥6, casting Primary Skill consumes 6 stacks, fully restores HP, and enters [Unrivaled] for 20s While in [Unrivaled], casting Primary Skill again ends [Unrivaled] early. When [Unrivaled] ends, consume all stacks to cast [Swift Shadow Style], +50% final DMG per stack",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15458,
+      "rowIndex": 15460,
       "section": "SpecialText",
       "rawKey": "specialtext_1607",
       "en": "[Unrivaled]: Max HP fixed bonus doubles. [Basic Strike] and [Advanced Strike] attack speed +75%",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15459,
+      "rowIndex": 15461,
       "section": "SpecialText",
       "rawKey": "specialtext_1608",
       "en": "[Shadowflash]: Cang Jue vanishes into the shadows; every 0.3s, deal Attack Power*1000% DMG to the nearest enemy within 15m for 3s. At the end, deal Attack Power*3000% DMG to all enemies within 15m",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15460,
+      "rowIndex": 15462,
       "section": "SpecialText",
       "rawKey": "specialtext_1609",
       "en": "Active Item",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15461,
+      "rowIndex": 15463,
       "section": "SpecialText",
       "rawKey": "specialtext_1610",
       "en": "Passive Item",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15462,
+      "rowIndex": 15464,
       "section": "SpecialText",
       "rawKey": "specialtext_1611",
       "en": "Throw Dice, complete Season challenges, or defeat Boss to Obtain Fortune Gem points. Collect enough Fortune Gem points to gain extra active item Use",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15463,
+      "rowIndex": 15465,
       "section": "SpecialText",
       "rawKey": "specialtext_1612",
       "en": "Passive effect, no energy required",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15464,
+      "rowIndex": 15466,
       "section": "SpecialText",
       "rawKey": "specialtext_1613",
       "en": "Fortune Merchant",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15465,
+      "rowIndex": 15467,
       "section": "SpecialText",
       "rawKey": "specialtext_1614",
       "en": "Dice DMG",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15466,
+      "rowIndex": 15468,
       "section": "SpecialText",
       "rawKey": "specialtext_1615",
       "en": "Dice DMG :",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15467,
+      "rowIndex": 15469,
       "section": "SpecialText",
       "rawKey": "specialtext_1616",
       "en": "Charge:",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15468,
+      "rowIndex": 15470,
       "section": "SpecialText",
       "rawKey": "specialtext_1617",
       "en": "Fuse chance:",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15469,
+      "rowIndex": 15471,
       "section": "SpecialText",
       "rawKey": "specialtext_1618",
       "en": "Throw Points",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15470,
+      "rowIndex": 15472,
       "section": "SpecialText",
       "rawKey": "specialtext_1619",
       "en": "Flash Star",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15471,
+      "rowIndex": 15473,
       "section": "SpecialText",
       "rawKey": "specialtext_1620",
       "en": "Advanced Strike",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15472,
+      "rowIndex": 15474,
       "section": "SpecialText",
       "rawKey": "specialtext_1621",
       "en": "Tap reload to charge, tap again to fire a ranged shot. Up to (Attack Power*400%) DMG based on charge time. On hit, spend 30 Vigour to boost this attack's final DMG by 200%",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15473,
+      "rowIndex": 15475,
       "section": "SpecialText",
       "rawKey": "specialtext_1622",
       "en": "Deal 600 DMG to all enemies within 3m on hit, and applies [Shadowbind] to the first enemy hit, lasting 4s. When Vigour is not less than 120, [Cloudbind Seal] becomes enhanced",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15474,
+      "rowIndex": 15476,
       "section": "SpecialText",
       "rawKey": "specialtext_1623",
       "en": "New Weapon",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15475,
+      "rowIndex": 15477,
       "section": "SpecialText",
       "rawKey": "specialtext_1624",
       "en": "[Echoes from Primal Grove]",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15476,
+      "rowIndex": 15478,
       "section": "SpecialText",
       "rawKey": "specialtext_1625",
       "en": "[Echoes from Primal Grove] Exclusive Weapon",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15477,
+      "rowIndex": 15479,
       "section": "SpecialText",
       "rawKey": "specialtext_1626",
       "en": "This Dice has no effect for the current quality",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15478,
+      "rowIndex": 15480,
       "section": "SpecialText",
       "rawKey": "specialtext_1627",
       "en": "Tap to view and equip Fortune Card, which affects dice rolls and grants mysterious effects on Others",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15479,
+      "rowIndex": 15481,
       "section": "SpecialText",
       "rawKey": "specialtext_1628",
       "en": "Tap to view Dice gallery, each Dice has a unique effect",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15480,
+      "rowIndex": 15482,
       "section": "SpecialText",
       "rawKey": "specialtext_1629",
       "en": "Season Gift",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15481,
+      "rowIndex": 15483,
       "section": "SpecialText",
       "rawKey": "specialtext_1630",
       "en": "Defeat 1 Boss to Unlock 1 Select slot",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15482,
+      "rowIndex": 15484,
       "section": "SpecialText",
       "rawKey": "specialtext_1631",
       "en": "Create translation",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15483,
+      "rowIndex": 15485,
       "section": "SpecialText",
       "rawKey": "specialtext_1632",
       "en": "Season Selection, try out Other Season Gameplay",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15484,
+      "rowIndex": 15486,
       "section": "SpecialText",
       "rawKey": "specialtext_1633",
       "en": "Next:",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15485,
+      "rowIndex": 15487,
       "section": "SpecialText",
       "rawKey": "specialtext_1634",
       "en": "Tap UseFortune Card",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15486,
+      "rowIndex": 15488,
       "section": "SpecialText",
       "rawKey": "specialtext_1635",
       "en": "Switch skill casting mode\\n<color=green>Default mode:</color> Creates a field at target location and summons Leaf Spirit\\n<color=yellow>Special mode:</color> Creates a field centered on self and summons Leaf Spirit. Spiritual Blessing [Spiritual Domain] Exclusive",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15487,
+      "rowIndex": 15489,
       "section": "SpecialText",
       "rawKey": "specialtext_1636",
       "en": "No Dice DMG data",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15488,
+      "rowIndex": 15490,
       "section": "SpecialText",
       "rawKey": "specialtext_1637",
       "en": "Switch:",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15489,
+      "rowIndex": 15491,
       "section": "SpecialText",
       "rawKey": "specialtext_1638",
       "en": "Select to bring Fortune Card",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15490,
+      "rowIndex": 15492,
       "section": "SpecialText",
       "rawKey": "specialtext_1639",
       "en": "Bring Fortune Card",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15491,
+      "rowIndex": 15493,
       "section": "SpecialText",
       "rawKey": "specialtext_1640",
       "en": "No fortune card selected, a random card will be drawn",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15492,
+      "rowIndex": 15494,
       "section": "SpecialText",
       "rawKey": "specialtext_1641",
       "en": "Select and Obtain a Dice",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15493,
+      "rowIndex": 15495,
       "section": "SpecialText",
       "rawKey": "specialtext_1642",
       "en": "Select Convert result",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15494,
+      "rowIndex": 15496,
       "section": "SpecialText",
       "rawKey": "specialtext_1643",
       "en": "Dice",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15495,
+      "rowIndex": 15497,
       "section": "SpecialText",
       "rawKey": "specialtext_1644",
       "en": "<b>·</b> Tap UseFortune Card",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15496,
+      "rowIndex": 15498,
       "section": "SpecialText",
       "rawKey": "specialtext_1645",
       "en": "[Unrivaled]",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15497,
+      "rowIndex": 15499,
       "section": "SpecialText",
       "rawKey": "specialtext_1646",
       "en": "Max HP fixed bonus doubles. [Basic Strike] and [Advanced Strike] attack speed +75%",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15498,
+      "rowIndex": 15500,
       "section": "SpecialText",
       "rawKey": "specialtext_1647",
       "en": "[Shadowflash]",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15499,
+      "rowIndex": 15501,
       "section": "SpecialText",
       "rawKey": "specialtext_1648",
       "en": "Cang Jue vanishes into the shadows; every 0.3s, deal Attack Power*1000% DMG to the nearest enemy within 15m for 3s. At the end, deal Attack Power*3000% DMG to all enemies within 15m",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15500,
+      "rowIndex": 15502,
       "section": "SpecialText",
       "rawKey": "specialtext_1649",
       "en": "Disabled",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15501,
+      "rowIndex": 15503,
       "section": "SpecialText",
       "rawKey": "specialtext_1650",
       "en": "[Basic Strike]",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15502,
+      "rowIndex": 15504,
       "section": "SpecialText",
       "rawKey": "specialtext_1651",
       "en": "【Basic Strike IV - Flash Star】",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15503,
+      "rowIndex": 15505,
       "section": "SpecialText",
       "rawKey": "specialtext_1652",
       "en": "Cannot be stored in another player's Imprinting Weapon",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15504,
+      "rowIndex": 15506,
       "section": "SpecialText",
       "rawKey": "specialtext_1653",
       "en": "Tags:",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15505,
+      "rowIndex": 15507,
       "section": "SpecialText",
       "rawKey": "specialtext_1654",
       "en": "Dice:",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15506,
+      "rowIndex": 15508,
       "section": "SpecialText",
       "rawKey": "specialtext_1655",
       "en": "slot 7",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15507,
+      "rowIndex": 15509,
       "section": "SpecialText",
       "rawKey": "specialtext_1656",
       "en": "New Dice",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15508,
+      "rowIndex": 15510,
       "section": "SpecialText",
       "rawKey": "specialtext_1657",
       "en": "New Fortune Card",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15509,
+      "rowIndex": 15511,
       "section": "SpecialText",
       "rawKey": "specialtext_1658",
       "en": "Weapon Damage",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15510,
+      "rowIndex": 15512,
       "section": "SpecialText",
       "rawKey": "specialtext_1659",
       "en": "Total Max HP",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15511,
+      "rowIndex": 15513,
       "section": "SpecialText",
       "rawKey": "specialtext_1660",
       "en": "Rune Secrets",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15512,
+      "rowIndex": 15514,
       "section": "SpecialText",
       "rawKey": "specialtext_1661",
       "en": "Rune Stone",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15513,
+      "rowIndex": 15515,
       "section": "SpecialText",
       "rawKey": "specialtext_1662",
       "en": "Runic Energy",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15514,
+      "rowIndex": 15516,
       "section": "SpecialText",
       "rawKey": "specialtext_1663",
       "en": "Auto Enhance",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15515,
+      "rowIndex": 15517,
       "section": "SpecialText",
       "rawKey": "specialtext_1664",
       "en": "General Runic Energy",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15516,
+      "rowIndex": 15518,
       "section": "SpecialText",
       "rawKey": "specialtext_1665",
       "en": "Auto Select",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15517,
+      "rowIndex": 15519,
       "section": "SpecialText",
       "rawKey": "specialtext_1666",
       "en": "Total Selected Points",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15518,
+      "rowIndex": 15520,
       "section": "SpecialText",
       "rawKey": "specialtext_1667",
       "en": "Valid Points",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15519,
+      "rowIndex": 15521,
       "section": "SpecialText",
       "rawKey": "specialtext_1668",
       "en": "Invalid Points",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15520,
+      "rowIndex": 15522,
       "section": "SpecialText",
       "rawKey": "specialtext_1669",
       "en": "Selection limit reached",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15521,
+      "rowIndex": 15523,
       "section": "SpecialText",
       "rawKey": "specialtext_1670",
       "en": "Unlock at Season Level 15",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15522,
+      "rowIndex": 15524,
       "section": "SpecialText",
       "rawKey": "specialtext_1671",
       "en": "Mystic runes form hallowed arrays, weaving extraordinary causes and effects. Mysterious Rune Stones infused with uncanny power have quietly emerged across the realm. By mastering the secrets of their formation, one can unlock their hidden potential and overcome any obstacle. To pursue this path, heroes have set off on new expeditions. Yet, treasures are often guarded by peril—monsters nurtured by these stones will be the greatest hurdles on your journey...",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15523,
+      "rowIndex": 15525,
       "section": "SpecialText",
       "rawKey": "specialtext_1672",
       "en": "During adventures, you can obtain various Rune Stones and Runic Energy. By arranging them properly, you can activate abilities with distinct characteristics. At the same time, players need to challenge enemies Enhanced by Rune Stones.",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15524,
+      "rowIndex": 15526,
       "section": "SpecialText",
       "rawKey": "specialtext_1673",
       "en": "Each Rune Stone has its unique effect, but it requires sufficient energy to be activated.",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15525,
+      "rowIndex": 15527,
       "section": "SpecialText",
       "rawKey": "specialtext_1674",
       "en": "Can provide energy to Rune Stones. However, the radiation areas that provide energy vary, requiring players to arrange them properly to achieve maximum effect.",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15526,
+      "rowIndex": 15528,
       "section": "SpecialText",
       "rawKey": "specialtext_1675",
       "en": "A new NPC, the Rune Stone Merchant, will appear during adventures, offering various Rune Stones and Runic Energy to help players grow quickly. Explore in-game for specific effects.",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15527,
+      "rowIndex": 15529,
       "section": "SpecialText",
       "rawKey": "specialtext_1676",
       "en": "When entering a new room, you may occasionally encounter special challenges. Defeat enemies empowered by special Rune Stones as quickly as possible, and be sure to handle them with care.",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15528,
+      "rowIndex": 15530,
       "section": "SpecialText",
       "rawKey": "specialtext_1677",
       "en": "This season, we've introduced a brand new gameplay - Rune Secrets. Obtain Rune Stones and Runic Energy, arrange them properly in your backpack to harness their powerful energy. We also offer some Season Rewards for you to obtain.",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15529,
+      "rowIndex": 15531,
       "section": "SpecialText",
       "rawKey": "specialtext_1678",
       "en": "Only available in Nightmare and Reincarnation Difficulty. The Rune Stone Merchant will appear during adventures, selling various Rune Stones and Runic Energy. Special challenges also appear from time to time, requiring you to quickly defeat enemies empowered by special Rune Stones",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15530,
+      "rowIndex": 15532,
       "section": "SpecialText",
       "rawKey": "specialtext_1679",
       "en": "Rune Stone Catalog",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15531,
+      "rowIndex": 15533,
       "section": "SpecialText",
       "rawKey": "specialtext_1680",
       "en": "Contains energy, can be used to Enhance a Rune Stone, increasing its initial activation points by 1. After Enhancement, it can still be Recalled and continue to be used.",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15532,
+      "rowIndex": 15534,
       "section": "SpecialText",
       "rawKey": "specialtext_1681",
       "en": "Tap to view the Rune Stone Catalog. Rune Stones with diverse effects and systems create rich playstyles.",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15533,
+      "rowIndex": 15535,
       "section": "SpecialText",
       "rawKey": "specialtext_1682",
       "en": "Buy Rune Stones and Runic Energy from the Rune Stone Merchant, and Select them properly in your backpack to unleash their potent power.",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15534,
+      "rowIndex": 15536,
       "section": "SpecialText",
       "rawKey": "specialtext_1683",
       "en": "Rune Stone Output",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15535,
+      "rowIndex": 15537,
       "section": "SpecialText",
       "rawKey": "specialtext_1684",
       "en": "Select Rune Stone",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15536,
+      "rowIndex": 15538,
       "section": "SpecialText",
       "rawKey": "specialtext_1685",
       "en": "Select Runic Energy",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15537,
+      "rowIndex": 15539,
       "section": "SpecialText",
       "rawKey": "specialtext_1686",
       "en": "Max Points",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15538,
+      "rowIndex": 15540,
       "section": "SpecialText",
       "rawKey": "specialtext_1687",
       "en": "Goods",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15539,
+      "rowIndex": 15541,
       "section": "SpecialText",
       "rawKey": "specialtext_1688",
       "en": "Auto Sort",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15540,
+      "rowIndex": 15542,
       "section": "SpecialText",
       "rawKey": "specialtext_1689",
       "en": "Button Function",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15541,
+      "rowIndex": 15543,
       "section": "SpecialText",
       "rawKey": "specialtext_1690",
       "en": "Use all General Runic Energy to automatically enhance Rune Stones",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15542,
+      "rowIndex": 15544,
       "section": "SpecialText",
       "rawKey": "specialtext_1691",
       "en": "· Can Enhance a Rune Stone, giving it an extra initial activation point",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15543,
+      "rowIndex": 15545,
       "section": "SpecialText",
       "rawKey": "specialtext_1692",
       "en": "· Rune points can be applied (E) or removed (Q).",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15544,
+      "rowIndex": 15546,
       "section": "SpecialText",
       "rawKey": "specialtext_1693",
       "en": "After locking, can only Select via Manual drag",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15545,
+      "rowIndex": 15547,
       "section": "SpecialText",
       "rawKey": "specialtext_1694",
       "en": "Can Enhance a Rune Stone, increasing its Initial activated points by 1",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15546,
+      "rowIndex": 15548,
       "section": "SpecialText",
       "rawKey": "specialtext_1695",
       "en": "Check the specific Enhancement operation below the Rune Stone Details",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15547,
+      "rowIndex": 15549,
       "section": "SpecialText",
       "rawKey": "specialtext_1696",
       "en": "Corrupted Monster",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15548,
+      "rowIndex": 15550,
       "section": "SpecialText",
       "rawKey": "specialtext_1697",
       "en": "Corrupted Monster Count",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15549,
+      "rowIndex": 15551,
       "section": "SpecialText",
       "rawKey": "specialtext_1698",
       "en": "This Weapon has Effect Adjustment",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15550,
+      "rowIndex": 15552,
       "section": "SpecialText",
       "rawKey": "specialtext_1699",
       "en": "+1 Orb thrown. Chance to blink away when hit",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15551,
+      "rowIndex": 15553,
       "section": "SpecialText",
       "rawKey": "specialtext_1700",
       "en": "Obtain DMG reduction. Increase skill frequency",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15552,
+      "rowIndex": 15554,
       "section": "SpecialText",
       "rawKey": "specialtext_1701",
       "en": "Obtain DMG reduction. Increased Hermit Crab summon rate after burrowing",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15553,
+      "rowIndex": 15555,
       "section": "SpecialText",
       "rawKey": "specialtext_1702",
       "en": "Increase skill frequency. Laser hits grant Shield",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15554,
+      "rowIndex": 15556,
       "section": "SpecialText",
       "rawKey": "specialtext_1703",
       "en": "New skill [Jellyfish Explosion]: Detonate shield to deal AoE DMG and inflict Elemental Effect",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15555,
+      "rowIndex": 15557,
       "section": "SpecialText",
       "rawKey": "specialtext_1704",
       "en": "Increase shooting accuracy. Arrow Storm duration increased",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15556,
+      "rowIndex": 15558,
       "section": "SpecialText",
       "rawKey": "specialtext_1705",
       "en": "[Charge] Stun duration upon hitting an obstacle is reduced",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15557,
+      "rowIndex": 15559,
       "section": "SpecialText",
       "rawKey": "specialtext_1706",
       "en": "Path traveled by [Charge] starts Burning",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15558,
+      "rowIndex": 15560,
       "section": "SpecialText",
       "rawKey": "specialtext_1707",
       "en": "Corruption assimilates other Monsters into Corrupted Monsters. When Corrupted Monster count reaches 3:",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15559,
+      "rowIndex": 15561,
       "section": "SpecialText",
       "rawKey": "specialtext_1708",
       "en": "Season 7 Has Begun",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15560,
+      "rowIndex": 15562,
       "section": "SpecialText",
       "rawKey": "specialtext_1709",
       "en": "Season 7 - [Rune Secrets]. Each season has its unique gameplay, bidding players farewell after the season ends.",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15561,
+      "rowIndex": 15563,
       "section": "SpecialText",
       "rawKey": "specialtext_1710",
       "en": "Rune Stone Merchant",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15562,
+      "rowIndex": 15564,
       "section": "SpecialText",
       "rawKey": "specialtext_1711",
       "en": "Shadowfire Swordguard",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15563,
+      "rowIndex": 15565,
       "section": "SpecialText",
       "rawKey": "specialtext_1712",
       "en": "Saltpeter Bat",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15564,
+      "rowIndex": 15566,
       "section": "SpecialText",
       "rawKey": "specialtext_1713",
       "en": "Turtleflame",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15565,
+      "rowIndex": 15567,
       "section": "SpecialText",
       "rawKey": "specialtext_1714",
       "en": "Venomous Catfish",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15566,
+      "rowIndex": 15568,
       "section": "SpecialText",
       "rawKey": "specialtext_1715",
       "en": "Baboerben",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15567,
+      "rowIndex": 15569,
       "section": "SpecialText",
       "rawKey": "specialtext_1716",
       "en": "Crab Vanguard",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15568,
+      "rowIndex": 15570,
       "section": "SpecialText",
       "rawKey": "specialtext_1717",
       "en": "Void Monk",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15569,
+      "rowIndex": 15571,
       "section": "SpecialText",
       "rawKey": "specialtext_1718",
       "en": "Pikeman",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15570,
+      "rowIndex": 15572,
       "section": "SpecialText",
       "rawKey": "specialtext_1719",
       "en": "No Rune Stone damage data available",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15571,
+      "rowIndex": 15573,
       "section": "SpecialText",
       "rawKey": "specialtext_1720",
       "en": "· Can manually Enhance (RT) or Cancel Enhancement (LT)",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15572,
+      "rowIndex": 15574,
       "section": "SpecialText",
       "rawKey": "specialtext_1721",
       "en": "Purgator",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15573,
+      "rowIndex": 15575,
       "section": "SpecialText",
       "rawKey": "specialtext_1722",
       "en": "Cloud Edge",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15574,
+      "rowIndex": 15576,
       "section": "SpecialText",
       "rawKey": "specialtext_1723",
       "en": "Elite Crab Vanguard",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15575,
+      "rowIndex": 15577,
       "section": "SpecialText",
       "rawKey": "specialtext_1724",
       "en": "Elite Shadowfire Swordguard",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15576,
+      "rowIndex": 15578,
       "section": "SpecialText",
       "rawKey": "specialtext_1725",
       "en": "Increase the frequency of [Dash Stab], increase movement speed",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15577,
+      "rowIndex": 15579,
       "section": "SpecialText",
       "rawKey": "specialtext_1726",
       "en": "+1 Total point of Rune Energy Purchased (Max 5 points per slot)",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15578,
+      "rowIndex": 15580,
       "section": "SpecialText",
       "rawKey": "specialtext_1727",
       "en": "Rune Stone：",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15579,
+      "rowIndex": 15581,
       "section": "SpecialText",
       "rawKey": "specialtext_1728",
       "en": "Rune Stone Ping",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15580,
+      "rowIndex": 15582,
       "section": "SpecialText",
       "rawKey": "specialtext_1729",
       "en": "New Rune Stone",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15581,
+      "rowIndex": 15583,
       "section": "SpecialText",
       "rawKey": "specialtext_1730",
       "en": "Pick up and equip(long press)",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15582,
+      "rowIndex": 15584,
       "section": "SpecialText",
       "rawKey": "specialtext_1731",
       "en": "Microphone",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15583,
+      "rowIndex": 15585,
       "section": "SpecialText",
       "rawKey": "specialtext_1732",
       "en": "Array Select",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15584,
+      "rowIndex": 15586,
       "section": "SpecialText",
       "rawKey": "specialtext_1733",
       "en": "Array List",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15585,
+      "rowIndex": 15587,
       "section": "SpecialText",
       "rawKey": "specialtext_1734",
       "en": "Rune Array Details",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15586,
+      "rowIndex": 15588,
       "section": "SpecialText",
       "rawKey": "specialtext_1735",
       "en": "This Rune Array does not contain Special Array Grids",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15587,
+      "rowIndex": 15589,
       "section": "SpecialText",
       "rawKey": "specialtext_1736",
       "en": "Can Select Rune Array to gain unique effects in-game",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15588,
+      "rowIndex": 15590,
       "section": "SpecialText",
       "rawKey": "specialtext_1737",
       "en": "Array Grid",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15589,
+      "rowIndex": 15591,
       "section": "SpecialText",
       "rawKey": "specialtext_1738",
       "en": "Main Array Grid",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15590,
+      "rowIndex": 15592,
       "section": "SpecialText",
       "rawKey": "specialtext_1739",
       "en": "Sub Array Grid",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15591,
+      "rowIndex": 15593,
       "section": "SpecialText",
       "rawKey": "specialtext_1740",
       "en": "Unlock Rune Array [Unity Array]",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15592,
+      "rowIndex": 15594,
       "section": "SpecialText",
       "rawKey": "specialtext_1741",
       "en": "New Rune Array",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15593,
+      "rowIndex": 15595,
       "section": "SpecialText",
       "rawKey": "specialtext_1742",
       "en": "Season Experience gained in game is doubled before Level 50",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15594,
+      "rowIndex": 15596,
       "section": "SpecialText",
       "rawKey": "specialtext_1743",
       "en": "Yellow-Brow Gunner",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15595,
+      "rowIndex": 15597,
       "section": "SpecialText",
       "rawKey": "specialtext_1744",
       "en": "Elite Bird Knight",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15596,
+      "rowIndex": 15598,
       "section": "SpecialText",
       "rawKey": "specialtext_1745",
       "en": "Sun-Eclipse Ship",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15597,
+      "rowIndex": 15599,
       "section": "SpecialText",
       "rawKey": "specialtext_1746",
       "en": "Silverhook Ape",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15598,
+      "rowIndex": 15600,
       "section": "SpecialText",
       "rawKey": "specialtext_1747",
       "en": "Season 8 has begun!",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15599,
+      "rowIndex": 15601,
       "section": "SpecialText",
       "rawKey": "specialtext_1748",
       "en": "Season 8 - Myriad Souls. Each Season has unique Gameplay, and will bid farewell to players after the Season ends.",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15600,
+      "rowIndex": 15602,
       "section": "SpecialText",
       "rawKey": "specialtext_1749",
       "en": "Soul Pendant Merchant",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15601,
+      "rowIndex": 15603,
       "section": "SpecialText",
       "rawKey": "specialtext_1750",
       "en": "Soul Sand",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15602,
+      "rowIndex": 15604,
       "section": "SpecialText",
       "rawKey": "specialtext_1751",
       "en": "No Soul Pendant skill DMG data available yet",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15603,
+      "rowIndex": 15605,
       "section": "SpecialText",
       "rawKey": "specialtext_1752",
       "en": "Souls flow in myriad forms. Through mysterious arts from distant realms, one can absorb the essence of great demons and comprehend the power of souls. Inlaying Soul Jades reveals even more wonders. To uncover these mysteries, adventurers have embarked on expeditions. However, many monsters have also been nurtured by these souls and now await the arrival of explorers...",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15604,
+      "rowIndex": 15606,
       "section": "SpecialText",
       "rawKey": "specialtext_1753",
       "en": "During the adventure, various Soul Pendants and Soul Jades can be obtained. Combine them strategically to create different buffs. Meanwhile, players must challenge enemies strengthened by demon souls.",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15605,
+      "rowIndex": 15607,
       "section": "SpecialText",
       "rawKey": "specialtext_1754",
       "en": "Soul Pendant",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15606,
+      "rowIndex": 15608,
       "section": "SpecialText",
       "rawKey": "specialtext_1755",
       "en": "Each Soul Pendant represents an active skill and can be combined with unique Affixes to evolve into different gameplay styles",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15607,
+      "rowIndex": 15609,
       "section": "SpecialText",
       "rawKey": "specialtext_1756",
       "en": "Soul Jade",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15608,
+      "rowIndex": 15610,
       "section": "SpecialText",
       "rawKey": "specialtext_1757",
       "en": "Provides special buffs and takes effect when inlaid into a Soul Pendant",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15609,
+      "rowIndex": 15611,
       "section": "SpecialText",
       "rawKey": "specialtext_1758",
       "en": "Soul Jade Merchant",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 15610,
+      "rowIndex": 15612,
       "section": "SpecialText",
       "rawKey": "specialtext_1759",
       "en": "New NPC - Soul Pendant Merchant will appear during the adventure, selling various Soul Jades and enhancing Soul Pendants to help players grow quickly. Explore in-game for specific effects.",

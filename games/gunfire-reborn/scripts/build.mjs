@@ -1,11 +1,15 @@
 /**
- * Build Gunfire Reborn Language Extension Pack (#GF_GVi.xlsx & #GF_GVi.csv).
+ * Build Gunfire Reborn Language Extension Pack (#GF_GVi.csv primary + #GF_GVi.xlsx reference).
+ *
+ * Note: Gunfire Reborn's in-game .xlsx loader skips SpecialText UI overrides on some builds,
+ * while its officially supported UTF-8 BOM .csv loader applies 100% of both NormalText and
+ * SpecialText cleanly. Therefore --install deploys #GF_<PackName>.csv.
  *
  * Options:
- *   --name=<PackName>    Output suffix after "#GF_" (default: GVi -> #GF_GVi.xlsx)
+ *   --name=<PackName>    Output suffix after "#GF_" (default: GVi -> #GF_GVi.csv)
  *   --phase1-preview     Allow missing Phase 2 strings (falls back cleanly to EN)
  *   --skip-validate      Skip automated validation before building (not recommended)
- *   --install            Copy built .xlsx into Gunfire Reborn StreamingAssets/language/
+ *   --install            Copy built .csv into Gunfire Reborn StreamingAssets/language/
  *   --game-dir=<path>    Override Steam game language directory
  */
 
@@ -105,8 +109,13 @@ export function runBuild({
     if (!fs.existsSync(gameLangDir)) {
       throw new Error(`Game language directory not found: ${gameLangDir}`);
     }
-    installedPath = path.join(gameLangDir, `${baseName}.xlsx`);
-    fs.copyFileSync(xlsxPath, installedPath);
+    // Remove legacy .xlsx with the same pack name so the in-game dropdown has a single working entry
+    const legacyXlsxPath = path.join(gameLangDir, `${baseName}.xlsx`);
+    if (fs.existsSync(legacyXlsxPath)) {
+      fs.unlinkSync(legacyXlsxPath);
+    }
+    installedPath = path.join(gameLangDir, `${baseName}.csv`);
+    fs.copyFileSync(csvPath, installedPath);
   }
 
   return {

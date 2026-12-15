@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 12196,
+      "rowIndex": 12197,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51791_1",
       "en": "-8% Initial Energy Cost to cast Soul Pendant Skill, unable to actively cast Soul Pendant Skill. Auto-cast Soul Pendant Skill when conditions are met after entering Battle",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12197,
+      "rowIndex": 12198,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51791_2",
       "en": "-12% Initial Energy Cost to cast Soul Pendant Skill, unable to actively cast Soul Pendant Skill. Auto-cast Soul Pendant Skill when conditions are met after entering Battle",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12198,
+      "rowIndex": 12199,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51791_3",
       "en": "-18% Initial Energy Cost to cast Soul Pendant Skill, unable to actively cast Soul Pendant Skill. Auto-cast Soul Pendant Skill when conditions are met after entering Battle",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12199,
+      "rowIndex": 12200,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51792_1",
       "en": "<sprite name=img_ThirdskillDMG>50% chance to fire 2 times when firing [Energy Orb]",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12200,
+      "rowIndex": 12201,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51792_2",
       "en": "<sprite name=img_ThirdskillDMG>70% chance to fire 2 times when firing [Energy Orb]",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12201,
+      "rowIndex": 12202,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51792_3",
       "en": "<sprite name=img_ThirdskillDMG>100% chance to fire 2 times when firing [Energy Orb]",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12202,
+      "rowIndex": 12203,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51793_1",
       "en": "When casting Soul Pendant skill, 12% chance to refund Initial energy cost. For every 10 energy consumed during cast, refund chance increases by 2% (max 12%)",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12203,
+      "rowIndex": 12204,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51793_2",
       "en": "When casting Soul Pendant skill, 18% chance to refund Initial energy cost. For every 10 energy consumed during cast, refund chance increases by 3% (max 18%)",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12204,
+      "rowIndex": 12205,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51793_3",
       "en": "When casting Soul Pendant skill, 27% chance to refund Initial energy cost. For every 10 energy consumed during cast, refund chance increases by 5% (max 30%)",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12205,
+      "rowIndex": 12206,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51794_1",
       "en": "Restore 1 energy every 2s when Soul Pendant energy is above 30%",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12206,
+      "rowIndex": 12207,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51794_2",
       "en": "Restore 2 energy every 2s when Soul Pendant energy is above 30%",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12207,
+      "rowIndex": 12208,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51794_3",
       "en": "Restore 3 energy every 2s when Soul Pendant energy is above 30%",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12208,
+      "rowIndex": 12209,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51795_1",
       "en": "Gain 1 stack every 2s (max 3 stacks). Consume All stacks on next Primary Skill cast, recover 1 Soul Pendant Energy per stack consumed",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12209,
+      "rowIndex": 12210,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51795_2",
       "en": "Gain 1 stack every 2s (max 3 stacks). Consume All stacks on next Primary Skill cast, recover 2 Soul Pendant Energy per stack consumed",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12210,
+      "rowIndex": 12211,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51795_3",
       "en": "Gain 1 stack every 2s (max 3 stacks). Consume All stacks on next Primary Skill cast, recover 3 Soul Pendant Energy per stack consumed",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12211,
+      "rowIndex": 12212,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51796_1",
       "en": "Obtain 4 Soul Pendant energy per 20 Secondary Skill hits on enemies",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12212,
+      "rowIndex": 12213,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51796_2",
       "en": "Obtain 6 Soul Pendant energy per 20 Secondary Skill hits on enemies",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12213,
+      "rowIndex": 12214,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51796_3",
       "en": "Gain 9 Soul Pendant energy for every 20 hits of Secondary Skill on enemies",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12214,
+      "rowIndex": 12215,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51798_1",
       "en": "<sprite name=img_weapon>Fire [Energy Orb] costing up to 60 Energy. For every additional 3 Energy consumed, DMG range +0.4m, True DMG dealt +10%",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12215,
+      "rowIndex": 12216,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51798_2",
       "en": "<sprite name=img_weapon>Fire [Energy Orb] costing up to 60 Energy. For every additional 3 Energy consumed, DMG range +0.6m, True DMG dealt +15%",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12216,
+      "rowIndex": 12217,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51798_3",
       "en": "<sprite name=img_weapon>Fire [Energy Orb] costing up to 60 Energy. For every additional 3 Energy consumed, DMG range +0.8m, True DMG dealt +20%",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12217,
+      "rowIndex": 12218,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51799_1",
       "en": "For every 15 hits dealt by Primary Skill, gain 3 Soul Pendant energy max (max 15) and recover 1 energy. After casting Soul Pendant skill, lose 20 energy max gained this way",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12218,
+      "rowIndex": 12219,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51799_2",
       "en": "For every 15 hits dealt by Primary Skill, gain 5 Soul Pendant energy max (max 25) and recover 1 energy. After casting Soul Pendant skill, lose 20 energy max gained this way",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12219,
+      "rowIndex": 12220,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51799_3",
       "en": "For every 15 hits dealt by Primary Skill, gain 8 Soul Pendant energy max (max 40) and recover 1 energy. After casting Soul Pendant skill, lose 20 energy max gained this way",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12220,
+      "rowIndex": 12221,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51801_1",
       "en": "Gain 1 stack every (0.8+0.4*stacks)s (max 1 stack). Restore 1 Soul Pendant Energy per stack when shooting, then consume 1 stack",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12221,
+      "rowIndex": 12222,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51801_2",
       "en": "Gain 1 stack every (0.8+0.4*stacks)s (max 2 stacks). Restore 1 Soul Pendant Energy per stack when shooting, then consume 1 stack",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12222,
+      "rowIndex": 12223,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51801_3",
       "en": "Gain 1 stack every (0.8+0.4*stacks)s (max 3 stacks). Restore 1 Soul Pendant Energy per stack when shooting, then consume 1 stack",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12223,
+      "rowIndex": 12224,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51855_1",
       "en": "For every 60 Max Energy, Cost 5 additional Energy when casting and fire 1 additional [Energy Orb]",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12224,
+      "rowIndex": 12225,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51855_2",
       "en": "For every 45 Max Energy, Cost 5 additional Energy when casting and fire 1 additional [Energy Orb]",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12225,
+      "rowIndex": 12226,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51855_3",
       "en": "For every 30 Max Energy, Cost 5 additional Energy when casting and fire 1 additional [Energy Orb]",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12226,
+      "rowIndex": 12227,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51856_1",
       "en": "When [Energy Orb] deals DMG, DMG taken by hit enemies +30% for 8s",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12227,
+      "rowIndex": 12228,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51856_2",
       "en": "When [Energy Orb] deals DMG, DMG taken by hit enemies +45% for 8s",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12228,
+      "rowIndex": 12229,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51856_3",
       "en": "When [Energy Orb] deals DMG, DMG taken by hit enemies +60% for 8s",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12229,
+      "rowIndex": 12230,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51858_1",
       "en": "Convert an additional 2% of Soul Pendant skill base DMG to HP. Convert 10% of overhealing to temporary HP limit for 8s",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12230,
+      "rowIndex": 12231,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51858_2",
       "en": "Convert an additional 3% of Soul Pendant skill base DMG to HP. Convert 15% of overhealing to temporary HP limit for 8s",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12231,
+      "rowIndex": 12232,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51858_3",
       "en": "Convert an additional 4% of Soul Pendant skill base DMG to HP. Convert 20% of overhealing to temporary HP limit for 8s",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12232,
+      "rowIndex": 12233,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51859_1",
       "en": "Immediately consume Energy when recovered during Soul Pendant skill duration, DMG trigger interval -0.3s. Energy recovery effects +100% when not in Soul Pendant skill duration",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12233,
+      "rowIndex": 12234,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51859_2",
       "en": "Immediately consume Energy when recovered during Soul Pendant skill duration, DMG trigger interval -0.4s. Energy recovery effects +150% when not in Soul Pendant skill duration",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12234,
+      "rowIndex": 12235,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51859_3",
       "en": "Immediately consume Energy when recovered during Soul Pendant skill duration, DMG trigger interval -0.5s. Energy recovery effects +200% when not in Soul Pendant skill duration",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12235,
+      "rowIndex": 12236,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51860_1",
       "en": "<sprite name=img_minorskill>When [Energy Orb] directly hits an enemy, consume 1 Secondary Skill use to trigger 1 Secondary Skill dealing 150% final DMG to that enemy",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12236,
+      "rowIndex": 12237,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51860_2",
       "en": "<sprite name=img_minorskill>When [Energy Orb] directly hits an enemy, consume 2 Secondary Skill uses to trigger 1 Secondary Skill dealing 350% final DMG to that enemy",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12237,
+      "rowIndex": 12238,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51860_3",
       "en": "<sprite name=img_minorskill>When [Energy Orb] directly hits an enemy, consume 3 Secondary Skill uses to trigger 1 Secondary Skill dealing 600% final DMG to that enemy",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12238,
+      "rowIndex": 12239,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51861_1",
       "en": "[Energy Orb] DMG radius +0.5m per 20 Max Energy (max 6m)",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12239,
+      "rowIndex": 12240,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51861_2",
       "en": "[Energy Orb] DMG radius +0.5m per 15 Max Energy (max 6m)",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12240,
+      "rowIndex": 12241,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51861_3",
       "en": "[Energy Orb] DMG radius +0.5m per 10 Max Energy (max 6m)",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12241,
+      "rowIndex": 12242,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51862_1|s8ability_intro_51862_2|s8ability_intro_51878_1|s8ability_intro_51878_2",
       "en": "During Soul Pendant skill duration, if Energy >50%, Energy consumption per second +1; if Energy <30%, Energy consumption per second -1",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12242,
+      "rowIndex": 12243,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51862_3|s8ability_intro_51878_3",
       "en": "During Soul Pendant skill duration, if Energy >50%, Energy consumption per second +2; if Energy <30%, Energy consumption per second -3",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12243,
+      "rowIndex": 12244,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51863_1",
       "en": "<sprite name=img_mainskill>During Soul Pendant skill duration, pull effect +50%, Primary Skill Final DMG to enemies within 15m +32%",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12244,
+      "rowIndex": 12245,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51863_2",
       "en": "<sprite name=img_mainskill>During Soul Pendant skill duration, pull effect +70%, Primary Skill Final DMG to enemies within 15m +48%",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12245,
+      "rowIndex": 12246,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51863_3",
       "en": "<sprite name=img_mainskill>During Soul Pendant skill duration, pull effect +100%, Primary Skill Final DMG to enemies within 15m +64%",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12246,
+      "rowIndex": 12247,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51864_1",
       "en": "Consume 30 additional Energy when cast. Ignore all Energy consumption sources for the first 4s during Soul Pendant skill duration",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12247,
+      "rowIndex": 12248,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51864_2",
       "en": "Consume 30 additional Energy when cast. Ignore all Energy consumption sources for the first 6s during Soul Pendant skill duration",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12248,
+      "rowIndex": 12249,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51864_3",
       "en": "Consume 30 additional Energy when cast. Ignore all Energy consumption sources for the first 8s during Soul Pendant skill duration",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12249,
+      "rowIndex": 12250,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51865_1",
       "en": "When [Energy Orb] directly hits an enemy, deal True DMG equal to 120% of stored DMG consumed; for other enemies not hit first, also deal True DMG equal to 30% of consumed amount",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12250,
+      "rowIndex": 12251,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51865_2",
       "en": "When [Energy Orb] directly hits an enemy, deal True DMG equal to 180% of stored DMG consumed; for other enemies not hit first, also deal True DMG equal to 45% of consumed amount",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12251,
+      "rowIndex": 12252,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51865_3",
       "en": "When [Energy Orb] directly hits an enemy, deal True DMG equal to 240% of stored DMG consumed; for other enemies not hit first, also deal True DMG equal to 60% of consumed amount",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12252,
+      "rowIndex": 12253,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51867_1",
       "en": "For every 4 Secondary Skill storage capacity or 1 Primary Skill use, Soul Pendant skill DMG trigger interval is reduced by 4% (up to 32%)",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12253,
+      "rowIndex": 12254,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51867_2",
       "en": "For every 4 Secondary Skill storage capacity or 1 Primary Skill use, Soul Pendant skill DMG trigger interval is reduced by 6% (up to 48%)",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12254,
+      "rowIndex": 12255,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51867_3",
       "en": "For every 4 Secondary Skill storage capacity or 1 Primary Skill use, Soul Pendant skill DMG trigger interval is reduced by 8% (up to 64%)",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12255,
+      "rowIndex": 12256,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51868_1",
       "en": "<sprite name=img_ThirdskillDMG>Cost an additional 25 Energy when cast. Soul Pendant skill lasts for a fixed 8s, and maintaining the state no longer consumes Energy. While transformed into a Tornado, Dash CD is reduced by 2s. Dash costs 10 Energy (no cost for the first 2 casts) and deals 300% of Soul Pendant skill DMG to all enemies in the path",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12256,
+      "rowIndex": 12257,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51868_2",
       "en": "<sprite name=img_ThirdskillDMG>Cost an additional 25 Energy when cast. Soul Pendant skill lasts for a fixed 10s, and maintaining the state no longer consumes Energy. While transformed into a Tornado, Dash CD is reduced by 2s. Dash costs 8 Energy (no cost for the first 2 casts) and deals 450% of Soul Pendant skill DMG to all enemies in the path",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12257,
+      "rowIndex": 12258,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51868_3",
       "en": "<sprite name=img_ThirdskillDMG>Cost an additional 25 Energy when cast. Soul Pendant skill lasts for a fixed 12s, and maintaining the state no longer consumes Energy. While transformed into a Tornado, Dash CD is reduced by 2s. Dash costs 5 Energy (no cost for the first 2 casts) and deals 600% of Soul Pendant skill DMG to all enemies in the path",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12258,
+      "rowIndex": 12259,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51872_2",
       "en": "Gain 1 Energy for every 225 Shield/Armor lost",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12259,
+      "rowIndex": 12260,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51872_3",
       "en": "Gain 1 Energy for every 150 Shield/Armor lost",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12260,
+      "rowIndex": 12261,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51875_1",
       "en": "<sprite name=img_ThirdskillDMG>During Soul Pendant skill, gain 1 stack for every 40 non-natural recovery Shield/Armor (up to 12 stacks). Consume 1 stack every 0.3s to summon a random Bomber (up to 2). Bombers approach enemies and explode, dealing (900+180*Ascension Level) Elemental Damage, while consuming 30% of current Shield/Armor. For every 1 point consumed, base DMG increases by 20",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12261,
+      "rowIndex": 12262,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51875_2",
       "en": "<sprite name=img_ThirdskillDMG>During Soul Pendant skill, gain 1 stack for every 40 non-natural recovery Shield/Armor (up to 15 stacks). Consume 1 stack every 0.3s to summon a random Bomber (up to 3). Bombers approach enemies and explode, dealing (1350+270*Ascension Level) Elemental Damage, while consuming 30% of current Shield/Armor. For every 1 point consumed, base DMG increases by 20",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12262,
+      "rowIndex": 12263,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51875_3",
       "en": "<sprite name=img_ThirdskillDMG>During Soul Pendant skill, gain 1 stack for every 40 non-natural recovery Shield/Armor (up to 18 stacks). Consume 1 stack every 0.3s to summon a random Bomber (up to 4). Bombers approach enemies and explode, dealing (1800+360*Ascension Level) Elemental Damage, while consuming 30% of current Shield/Armor. For every 1 point consumed, base DMG increases by 20",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12263,
+      "rowIndex": 12264,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51876_1",
       "en": "<sprite name=img_mainskill><sprite name=img_minorskill>Every 10 points of shield/armor increase skill DMG by 1.2%. The Shield/Armor increase provided by the pendant will revert to the regular shield/armor limit over 5s when the pendant is not active anymore.",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12264,
+      "rowIndex": 12265,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51876_2",
       "en": "<sprite name=img_mainskill><sprite name=img_minorskill>+1.8% Skill DMG per 10 Shield/Armor. The lost Shield/Armor limit of [LU WU Shield] will be deducted over 5s",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12265,
+      "rowIndex": 12266,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51876_3",
       "en": "<sprite name=img_mainskill><sprite name=img_minorskill>+2.4% Skill DMG per 10 Shield/Armor. The lost Shield/Armor limit of [LU WU Shield] will be deducted over 5s",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12277,
+      "rowIndex": 12278,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51758_1",
       "en": "After casting Soul Pendant skill, restore 16% Magazine Ammo, and 16% chance for Weapon DMG to Critical for 1s, extended by 1s per 10 energy cost (max 7s)",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12278,
+      "rowIndex": 12279,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51758_2",
       "en": "After casting Soul Pendant skill, restore 24% Magazine Ammo, and 24% chance for Weapon DMG to Critical for 1s, extended by 1s per 10 energy cost (max 7s)",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12279,
+      "rowIndex": 12280,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51758_3",
       "en": "After casting Soul Pendant skill, restore 36% Magazine Ammo, and 36% chance for Weapon DMG to Critical for 1s, extended by 1s per 10 energy cost (max 7s)",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12280,
+      "rowIndex": 12281,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51870_1",
       "en": "<sprite name=img_mainskill>No longer enter Tornado state and the original DMG reduction effect no longer applies. Instead, cast a Tornado that automatically tracks and pulls enemies, with 10% base DMG. During Soul Pendant skill, for every 10 Primary Skill hits, the next Primary Skill hit summons a small Tornado for 4s (up to 1). For every 10 hits dealt by a Tornado, deal 100% of the last Primary Skill DMG as True DMG to enemies inside the Tornado twice",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12281,
+      "rowIndex": 12282,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51870_2",
       "en": "<sprite name=img_mainskill>No longer enter Tornado state and the original DMG reduction effect no longer applies. Instead, cast a Tornado that automatically tracks and pulls enemies, with 10% base DMG. During Soul Pendant skill, for every 10 Primary Skill hits, the next Primary Skill hit summons a small Tornado for 4s (up to 2). For every 10 hits dealt by a Tornado, deal 100% of the last Primary Skill DMG as True DMG to enemies inside the Tornado twice",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12282,
+      "rowIndex": 12283,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51870_3",
       "en": "<sprite name=img_mainskill>No longer enter Tornado state and the original DMG reduction effect no longer applies. Instead, cast a Tornado that automatically tracks and pulls enemies, with 10% base DMG. During Soul Pendant skill, for every 10 Primary Skill hits, the next Primary Skill hit summons a small Tornado for 4s (up to 3). For every 10 hits dealt by a Tornado, deal 100% of the last Primary Skill DMG as True DMG to enemies inside the Tornado twice",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12283,
+      "rowIndex": 12284,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51901_1",
       "en": "Active effect: Restores 30 Shield/Armor per second for 6s. When reaching the current Shield/Armor limit, it increases further by 30% of the Shield/Armor overflow the pendant generates. Every 5s without taking damage to HP, the pendant gains 6 energy.",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12284,
+      "rowIndex": 12285,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51901_2",
       "en": "Restore 45 Shield/Armor per second for 6s. 30% of overflow is converted to temporary Shield/Armor limit. Restore 6 Energy for every 5s without taking HP damage",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12285,
+      "rowIndex": 12286,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51901_3",
       "en": "Restore 60 Shield/Armor per second for 6s. 30% of overflow is converted to temporary Shield/Armor limit. Restore 6 Energy for every 5s without taking HP damage",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12286,
+      "rowIndex": 12287,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51950_1",
       "en": "Transform into a Tornado, deal (800+240*Ascension Level) skill DMG to enemies within 5m every 0.4s and knock them back, -90% DMG taken, cost 5 Energy per second. 3s CD after skill ends. Restore 1 Energy per 7m moved",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12287,
+      "rowIndex": 12288,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51950_2",
       "en": "Transform into a Tornado, deal (1200+360*Ascension Level) skill DMG to enemies within 5m every 0.4s and knock them back, -90% DMG taken, cost 5 Energy per second. 3s CD after skill ends. Restore 1 Energy per 7m moved",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12288,
+      "rowIndex": 12289,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51950_3",
       "en": "Transform into a Tornado, deal (1600+480*Ascension Level) skill DMG to enemies within 5m every 0.4s and knock them back, -90% DMG taken, cost 5 Energy per second. 3s CD after skill ends. Restore 1 Energy per 7m moved",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12290,
+      "rowIndex": 12291,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51762_3",
       "en": "+27% Lucky Shot Chance; +15% Lucky Shot Chance per 10 Soul Pendant energy cost for 5s",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12291,
+      "rowIndex": 12292,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51765_3",
       "en": "For every 20 max Soul Pendant energy, Secondary Skill capacity +1 (max +6)",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12292,
+      "rowIndex": 12293,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51872_1",
       "en": "Gain 1 Energy for every 300 Shield/Armor lost",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12296,
+      "rowIndex": 12297,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51780_1",
       "en": "For every 30 Soul Pendant energy recovered or consumed, Main Weapon Temporary Level +1 for 5s",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12297,
+      "rowIndex": 12298,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51781_2",
       "en": "Gain 1 stack for every 10 Soul Pendant energy consumed (up to 10 stacks). Consume 1 stack on shot hit, deal 40% of this damage to 2 nearest enemies. If this shot is a Critical, chain damage is also considered Critical",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12298,
+      "rowIndex": 12299,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51781_3",
       "en": "Gain 1 stack for every 10 Soul Pendant energy consumed (up to 10 stacks). Consume 1 stack on shot hit, deal 60% of this damage to 2 nearest enemies. If this shot is a Critical, chain damage is also considered Critical",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12301,
+      "rowIndex": 12302,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51714_1",
       "en": "After using Soul Pendant skill, return 16% Primary Skill CD",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12302,
+      "rowIndex": 12303,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51714_2",
       "en": "After using Soul Pendant skill, return 24% Primary Skill CD",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12303,
+      "rowIndex": 12304,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51714_3",
       "en": "Return 36% Primary Skill CD after casting Soul Pendant skill",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12304,
+      "rowIndex": 12305,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51725_1",
       "en": "Restore 10% Hero Skills resources per 30 Soul Pendant Energy consumed (Compatible Heroes: Li, Momo, Cang Jue,Tao, Xing Zhe,Qian Sui)",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12305,
+      "rowIndex": 12306,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51725_2",
       "en": "Restore 15% Hero Skills resources per 30 Soul Pendant Energy consumed (Compatible Heroes: Li, Momo, Cang Jue,Tao, Xing Zhe,Qian Sui)",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12306,
+      "rowIndex": 12307,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51725_3",
       "en": "Restore 23% Hero Skills resources per 30 Soul Pendant Energy consumed (Compatible Heroes: Li, Momo, Cang Jue,Tao, Xing Zhe,Qian Sui)",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12307,
+      "rowIndex": 12308,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51749_1",
       "en": "<sprite name=img_minorskill> During Tornado Form, gain 1 stack for every 4 Soul Pendant skill damage hits (up to 6 stacks). When stacks are full, enter Enhanced state: Trigger Secondary Skill effect on nearest enemy within 15m every 0.2s and consume 1 stack (exit Enhanced state when stacks are exhausted or not triggered within 5s)",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12308,
+      "rowIndex": 12309,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51749_2",
       "en": "<sprite name=img_minorskill> During Tornado Form, gain 1 stack for every 3 Soul Pendant skill damage hits (up to 8 stacks). When stacks are full, enter Enhanced state: Trigger Secondary Skill effect on nearest enemy within 15m every 0.2s and consume 1 stack (exit Enhanced state when stacks are exhausted or not triggered within 5s)",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12309,
+      "rowIndex": 12310,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51749_3",
       "en": "<sprite name=img_minorskill> During Tornado Form, gain 1 stack for every 2 Soul Pendant skill damage hits (up to 12 stacks). When stacks are full, enter Enhanced state: Trigger Secondary Skill effect on nearest enemy within 15m every 0.2s and consume 1 stack (exit Enhanced state when stacks are exhausted or not triggered within 5s)",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12310,
+      "rowIndex": 12311,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51854_1",
       "en": "Tornado range +16%; For every 5 energy consumed, range +6% (max 12 stacks)",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12311,
+      "rowIndex": 12312,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51854_2",
       "en": "Tornado range +24%; For every 5 energy consumed, range +9% (max 12 stacks)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12312,
+      "rowIndex": 12313,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51854_3",
       "en": "Tornado range +32%; For every 5 energy consumed, range +12% (max 12 stacks)",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12313,
+      "rowIndex": 12314,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51869_1",
       "en": "+2% Movement Speed per 10 Energy Max, this effect increased by 100% during Soul Pendant skill. +0.12% skill Final DMG per 1% Movement Speed bonus",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12314,
+      "rowIndex": 12315,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51869_2",
       "en": "+3% Movement Speed per 10 Energy Max, this effect increased by 100% during Soul Pendant skill. +0.18% skill Final DMG per 1% Movement Speed bonus",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12315,
+      "rowIndex": 12316,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51869_3",
       "en": "+4% Movement Speed per 10 Energy Max, this effect increased by 100% during Soul Pendant skill. +0.27% skill Final DMG per 1% Movement Speed bonus",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12316,
+      "rowIndex": 12317,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51871_1",
       "en": "Gain an additional 100 temporary Shield/Armor limit when used, and immediately restore 20% Shield/Armor. State duration -3s",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12317,
+      "rowIndex": 12318,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51871_2",
       "en": "Gain an additional 150 temporary Shield/Armor limit when used, and immediately restore 30% Shield/Armor. State duration -3s",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12318,
+      "rowIndex": 12319,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51871_3",
       "en": "Gain an additional 200 temporary Shield/Armor limit when used, and immediately restore 40% Shield/Armor. State duration -3s",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12319,
+      "rowIndex": 12320,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51874_1",
       "en": "During Soul Pendant duration, restore an additional 10 Shield/Armor every 1s. State duration +1s",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12320,
+      "rowIndex": 12321,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51874_2",
       "en": "During Soul Pendant duration, restore an additional 15 Shield/Armor every 1s. State duration +2s",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12321,
+      "rowIndex": 12322,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51874_3",
       "en": "During Soul Pendant duration, restore an additional 20 Shield/Armor every 1s. State duration +3s",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12322,
+      "rowIndex": 12323,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51902_1",
       "en": "Transform into a Tornado, deal (800+240*Ascension Level) skill DMG to enemies within 5m every 0.4s and knock them back, -90% DMG taken, cost 5 Energy per second. 3s CD after skill ends. Restore 1 Energy per 7m moved",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12323,
+      "rowIndex": 12324,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51902_2",
       "en": "Transform into a Tornado, deal (1200+360*Ascension Level) skill DMG to enemies within 5m every 0.4s and knock them back, -90% DMG taken, cost 5 Energy per second. 3s CD after skill ends. Restore 1 Energy per 7m moved",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12324,
+      "rowIndex": 12325,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51902_3",
       "en": "Transform into a Tornado, deal (1600+480*Ascension Level) skill DMG to enemies within 5m every 0.4s and knock them back, -90% DMG taken, cost 5 Energy per second. 3s CD after skill ends. Restore 1 Energy per 7m moved",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12327,
+      "rowIndex": 12328,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51752_1|s8ability_intro_51752_2",
       "en": "Gain 1 temporary use of Primary Skill per 60 Soul Pendant energy restored (max capacity 2)",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12328,
+      "rowIndex": 12329,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51905_1|seasonpassive_desc_4008_51951_1",
       "en": "Continuously pull enemies in a fan-shaped area in front, dealing (600+180*Ascension Level) normal DMG to enemies per second and converting 3% of DMG to HP, cost 5 Energy per second after 3s. Restore 12 Energy after using a Primary Skill, 5s CD",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12329,
+      "rowIndex": 12330,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51905_2|seasonpassive_desc_4008_51951_2",
       "en": "Continuously pull enemies in a fan-shaped area in front, dealing (900+270*Ascension Level) normal DMG to enemies per second and converting 3% of DMG to HP, cost 5 Energy per second after 3s. Restore 12 Energy after using a Primary Skill, 5s CD",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12330,
+      "rowIndex": 12331,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51905_3|seasonpassive_desc_4008_51951_3",
       "en": "Continuously pull enemies in a fan-shaped area in front, dealing (1200+360*Ascension Level) normal DMG to enemies per second and converting 3% of DMG to HP, cost 5 Energy per second after 3s. Restore 12 Energy after using a Primary Skill, 5s CD",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12331,
+      "rowIndex": 12332,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51907_1|seasonpassive_desc_4008_51952_1",
       "en": "Fire 1 Auto-tracking [Energy Orb], cost 50% of stored DMG and deal equal True DMG to the first enemy hit by this Soul Pendant skill, dealing (900+270*Ascension Level) normal DMG to enemies within 1m. When dealing Critical DMG, restore 2 Energy and store this DMG; when dealing non-critical Weapon DMG, restore 1 Energy and store 30% of this DMG (0.3s CD per enemy)",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12332,
+      "rowIndex": 12333,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51907_2|seasonpassive_desc_4008_51952_2",
       "en": "Fire 1 Auto-tracking [Energy Orb], cost 50% of stored DMG and deal equal True DMG to the first enemy hit by this Soul Pendant skill, dealing (1350+405*Ascension Level) normal DMG to enemies within 1m. When dealing Critical DMG, restore 2 Energy and store this DMG; when dealing non-critical Weapon DMG, restore 1 Energy and store 30% of this DMG (0.3s CD per enemy)",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12333,
+      "rowIndex": 12334,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51907_3|seasonpassive_desc_4008_51952_3",
       "en": "Fire 1 Auto-tracking [Energy Orb], cost 50% of stored DMG and deal equal True DMG to the first enemy hit by this Soul Pendant skill, dealing (1800+540*Ascension Level) normal DMG to enemies within 1m. When dealing Critical DMG, restore 2 Energy and store this DMG; when dealing non-critical Weapon DMG, restore 1 Energy and store 30% of this DMG (0.3s CD per enemy)",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12338,
+      "rowIndex": 12339,
       "section": "NormalText",
       "rawKey": "s8ability_name_51709|s8ability_name_51792|s8ability_name_51798|s8ability_name_51855|s8ability_name_51856|s8ability_name_51860|s8ability_name_51861|s8ability_name_51865|s8ability_name_51866",
       "en": "Demon King Orb Affix",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12380,
+      "rowIndex": 12381,
       "section": "NormalText",
       "rawKey": "newseason_name_1009|frame_name_1029",
       "en": "Wonder Sigils",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12381,
+      "rowIndex": 12382,
       "section": "NormalText",
       "rawKey": "s8thirditem_name_1008",
       "en": "YORUHIME-MARU Jellyfish",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12382,
+      "rowIndex": 12383,
       "section": "NormalText",
       "rawKey": "s8thirditem_name_1009",
       "en": "GOLEM Laser",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12383,
+      "rowIndex": 12384,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51787_1",
       "en": "+25% Skill DMG. When this Soul Jade is Switched, permanently increase Skill DMG by 15%",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12384,
+      "rowIndex": 12385,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51787_2",
       "en": "+40% Skill DMG. When this Soul Jade is Switched, permanently increase Skill DMG by 25%",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12385,
+      "rowIndex": 12386,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51788_1",
       "en": "+25% Weapon DMG. When this Soul Jade is Switched, permanently increase Weapon DMG by 15%",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12386,
+      "rowIndex": 12387,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51788_2",
       "en": "+40% Weapon DMG. When this Soul Jade is Switched, permanently increase Weapon DMG by 25%",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12387,
+      "rowIndex": 12388,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51790_1",
       "en": "+2% Primary Skill DMG per 10 Max Energy",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12388,
+      "rowIndex": 12389,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51790_2",
       "en": "+3% Primary Skill DMG per 10 Max Energy",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12389,
+      "rowIndex": 12390,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51790_3",
       "en": "+5% Primary Skill DMG per 10 Max Energy",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12390,
+      "rowIndex": 12391,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51803_1",
       "en": "Cost 1 Soul Pendant Energy when using or triggering a Secondary Skill, increasing this Secondary Skill DMG by 12%",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12391,
+      "rowIndex": 12392,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51803_2",
       "en": "Cost 1 Soul Pendant Energy when using or triggering a Secondary Skill, increasing this Secondary Skill DMG by 18%",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12392,
+      "rowIndex": 12393,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51803_3",
       "en": "Cost 1 Soul Pendant Energy when using or triggering a Secondary Skill, increasing this Secondary Skill DMG by 27%",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12393,
+      "rowIndex": 12394,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51804_3",
       "en": "Soul Pendant Skill, Primary Skill, Secondary Skill, and Primary Weapon Share Element counter",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12394,
+      "rowIndex": 12395,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51805_2",
       "en": "For every 1s of continuous Soul Pendant Skill cast, Explosion abnormality DMG increases by 3%, Manipulation abnormality increases target DMG taken by 3%, and Miasma abnormality trigger frequency increases by 3% (up to 24%)",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12395,
+      "rowIndex": 12396,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51806_1",
       "en": "Duration of inflicted imprison, Taunt, Float, and Imbalance effects increased by 15%",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12396,
+      "rowIndex": 12397,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51806_2",
       "en": "Duration of inflicted imprison, Taunt, Float, and Imbalance effects increased by 25%",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12397,
+      "rowIndex": 12398,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51806_3",
       "en": "Duration of inflicted imprison, Taunt, Float, and Imbalance effects increased by 33%",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12398,
+      "rowIndex": 12399,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51879_1",
       "en": "<sprite name=img_ThirdskillDMG>The jellyfish moves towards enemies and no longer inflicts taunt. Enemies will be imprisoned for 2s for every 6 detonation DMG taken. When detonating [mark], the jellyfish deals 100% Soul Pendant Skill DMG to all imprisoned, taunted, airborne, or unbalanced enemies within a 20m radius",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12399,
+      "rowIndex": 12400,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51879_2",
       "en": "<sprite name=img_ThirdskillDMG>The jellyfish moves towards enemies and no longer inflicts taunt. Enemies will be imprisoned for 2s for every 6 detonation DMG taken. When detonating [mark], the jellyfish deals 175% Soul Pendant Skill DMG to all imprisoned, taunted, airborne, or unbalanced enemies within a 20m radius",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12400,
+      "rowIndex": 12401,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51879_3",
       "en": "<sprite name=img_ThirdskillDMG>The jellyfish moves towards enemies and no longer inflicts taunt. Enemies will be imprisoned for 2s for every 6 detonation DMG taken. When detonating [mark], the jellyfish deals 275% Soul Pendant Skill DMG to all imprisoned, taunted, airborne, or unbalanced enemies within a 20m radius",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12401,
+      "rowIndex": 12402,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51880_1",
       "en": "<sprite name=img_weapon>When shots hit enemies, the jellyfish consumes 100 HP and fires 1 Shell at them, dealing 80% main Weapon DMG, and will not trigger again until the next detonation",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12402,
+      "rowIndex": 12403,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51880_2",
       "en": "<sprite name=img_weapon>When shots hit enemies, the jellyfish consumes 70 HP and fires 1 Shell at them, dealing 120% main Weapon DMG, and will not trigger again until the next detonation",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12403,
+      "rowIndex": 12404,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51880_3",
       "en": "<sprite name=img_weapon>When shots hit enemies, the jellyfish consumes 40 HP and fires 1 Shell at them, dealing 200% main Weapon DMG, and will not trigger again until the next detonation",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12404,
+      "rowIndex": 12405,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51881_1",
       "en": "<sprite name=img_mainskill>Up to 1 Jellyfish can exist. When dealing Primary Skill DMG to Normal enemies/Elites/Bosses that have taken detonation DMG, convert (40% of this Primary Skill DMG + 2%/1.2%/0% of target's Total HP) into [Jellyfish Corrosion]. When [Jellyfish Corrosion] exceeds the enemy's Total HP, it will be consumed to deal an equal amount of True DMG. When the Jellyfish dies, consume all [Jellyfish Corrosion] and deal 50% True DMG",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12405,
+      "rowIndex": 12406,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51881_2",
       "en": "<sprite name=img_mainskill>Up to 1 Jellyfish can exist. When dealing Primary Skill DMG to Normal enemies/Elites/Bosses that have taken detonation DMG, convert (60% of this Primary Skill DMG + 2%/1.2%/0% of target's Total HP) into [Jellyfish Corrosion]. When [Jellyfish Corrosion] exceeds the enemy's Total HP, it will be consumed to deal an equal amount of True DMG. When the Jellyfish dies, consume all [Jellyfish Corrosion] and deal 50% True DMG",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12406,
+      "rowIndex": 12407,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51881_3",
       "en": "<sprite name=img_mainskill>Up to 1 Jellyfish can exist. When dealing Primary Skill DMG to Normal enemies/Elites/Bosses that have taken detonation DMG, convert (80% of this Primary Skill DMG + 2%/1.2%/0% of target's Total HP) into [Jellyfish Corrosion]. When [Jellyfish Corrosion] exceeds the enemy's Total HP, it will be consumed to deal an equal amount of True DMG. When the Jellyfish dies, consume all [Jellyfish Corrosion] and deal 50% True DMG",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12407,
+      "rowIndex": 12408,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51882_1",
       "en": "When Jellyfish are on the field and Energy is above 30%, cost (3 + number of Jellyfish on the field) Energy per second to recover 75 HP for all Jellyfish",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12408,
+      "rowIndex": 12409,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51882_2",
       "en": "When Jellyfish are on the field and Energy is above 30%, cost (3 + number of Jellyfish on the field) Energy per second to recover 100 HP for all Jellyfish",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12409,
+      "rowIndex": 12410,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51882_3",
       "en": "When Jellyfish are on the field and Energy is above 30%, cost (3 + number of Jellyfish on the field) Energy per second to recover 150 HP for all Jellyfish",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12410,
+      "rowIndex": 12411,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51883_1",
       "en": "Deal Primary Skill DMG 3 times to enemies that have taken detonation DMG, reducing Primary Skill CD by 0.4s",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12411,
+      "rowIndex": 12412,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51883_2",
       "en": "Deal Primary Skill DMG 3 times to enemies that have taken detonation DMG, reducing Primary Skill CD by 0.4s",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12412,
+      "rowIndex": 12413,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51884_1",
       "en": "Energy Cost reduced by 2 when casting. The Jellyfish only has 60% HP",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12413,
+      "rowIndex": 12414,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51884_2",
       "en": "Energy Cost reduced by 4 when casting. The Jellyfish only has 60% HP",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12414,
+      "rowIndex": 12415,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51884_3",
       "en": "Energy Cost reduced by 6 when casting. The Jellyfish only has 60% HP",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12415,
+      "rowIndex": 12416,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51885_1",
       "en": "Jellyfish detonation frequency increased by 50%. Per 1 [mark] detonated, domain radius increases by 4%, and detonation frequency increases by 3% (up to 10 stacks)",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12416,
+      "rowIndex": 12417,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51885_2",
       "en": "Jellyfish detonation frequency increased by 70%. Per 1 [mark] detonated, domain radius increases by 6%, and detonation frequency increases by 5% (up to 10 stacks)",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12417,
+      "rowIndex": 12418,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51885_3",
       "en": "Jellyfish detonation frequency increased by 100%. Per 1 [mark] detonated, domain radius increases by 10%, and detonation frequency increases by 8% (up to 10 stacks)",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12418,
+      "rowIndex": 12419,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51888_1",
       "en": "<sprite name=img_mainskill>Laser hits apply 1 stack of Special state to enemies. When an enemy with this state takes Primary Skill DMG from the player, the DMG increases by (15 + 5 * number of state stacks)%, and all other enemies with this state also take (15 + 5 * number of state stacks)% of that DMG. Afterwards, all Special states on the field are consumed. When an enemy with this state is defeated, the state transfers to the nearest enemy.",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12419,
+      "rowIndex": 12420,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51888_2",
       "en": "<sprite name=img_mainskill>Laser hits apply 1 stack of Special state to enemies. When an enemy with this state takes Primary Skill DMG from the player, the DMG increases by (22.5 + 7.5 * number of state stacks)%, and all other enemies with this state also take (22.5 + 7.5 * number of state stacks)% of that DMG. Afterwards, all Special states on the field are consumed. When an enemy with this state is defeated, the state transfers to the nearest enemy.",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12420,
+      "rowIndex": 12421,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51888_3",
       "en": "<sprite name=img_mainskill>Laser hits apply 1 stack of Special state to enemies. When an enemy with this state takes Primary Skill DMG from the player, the DMG increases by (30 + 10 * number of state stacks)%, and all other enemies with this state also take (30 + 10 * number of state stacks)% of that DMG. Afterwards, 50% of all Special states on the field are consumed. When an enemy with this state is defeated, the state transfers to the nearest enemy.",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12421,
+      "rowIndex": 12422,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51889_2",
       "en": "Fire 1 additional laser per 45 Max Energy",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12422,
+      "rowIndex": 12423,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51889_3",
       "en": "Fire 1 additional laser per 30 Max Energy",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12423,
+      "rowIndex": 12424,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51890_2",
       "en": "Each time the laser hits an enemy, deals 25% of that DMG to other enemies within a 3-meter range",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12424,
+      "rowIndex": 12425,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51890_3",
       "en": "Each time the laser hits an enemy, deals 50% of that DMG to other enemies within a 6-meter range",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12447,
+      "rowIndex": 12448,
       "section": "NormalText",
       "rawKey": "suit_desc_15311",
       "en": "+20% Weapon and Skill DMG, +10% Movement Speed for 4s per Dash used",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12448,
+      "rowIndex": 12449,
       "section": "NormalText",
       "rawKey": "suit_desc_15312",
       "en": "Can refresh 3 times at each Peddler, costing 300 Copper per refresh",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12449,
+      "rowIndex": 12450,
       "section": "NormalText",
       "rawKey": "suit_desc_15313",
       "en": "20% chance to obtain 1 [Exquisite Chest] when selecting the Mysterious Chest option",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12450,
+      "rowIndex": 12451,
       "section": "NormalText",
       "rawKey": "suit_desc_15318|seasonsuit_intro_15234|seasonsuit_desc_15234_1",
       "en": "+50% base DMG and +3m radius of the impact caused by [Star Pivot]",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12451,
+      "rowIndex": 12452,
       "section": "NormalText",
       "rawKey": "suit_item_15319_1|seasonsuit_item_15235_1|talent_name_2607",
       "en": "Chord Volley",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12487,
+      "rowIndex": 12488,
       "section": "NormalText",
       "rawKey": "s8gemitem_name_2087|state_name_39903|s8ability_name_51787",
       "en": "Skill Fodder",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12488,
+      "rowIndex": 12489,
       "section": "NormalText",
       "rawKey": "s8gemitem_name_2088|state_name_39904|s8ability_name_51788",
       "en": "Weapon Fodder",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12489,
+      "rowIndex": 12490,
       "section": "NormalText",
       "rawKey": "s8gemitem_name_2090|state_name_39914|s8ability_name_51790",
       "en": "Arcane Surge",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12490,
+      "rowIndex": 12491,
       "section": "NormalText",
       "rawKey": "s8gemitem_name_2103|state_name_39916|s8ability_name_51803",
       "en": "Burn Spirit Fusion",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12491,
+      "rowIndex": 12492,
       "section": "NormalText",
       "rawKey": "s8gemitem_name_2104|s8ability_name_51804",
       "en": "Element Resonance",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12492,
+      "rowIndex": 12493,
       "section": "NormalText",
       "rawKey": "s8gemitem_name_2106|s8ability_name_51806",
       "en": "Binding Art",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12493,
+      "rowIndex": 12494,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51807_1",
       "en": "After hitting an enemy with a shot, next Weapon Skill DMG +6% (+1.2% per 10 Max Energy), up to 8 stacks",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12494,
+      "rowIndex": 12495,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51807_2",
       "en": "After hitting an enemy with a shot, next Weapon Skill DMG +10% (+2% per 10 Max Energy), up to 8 stacks",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12495,
+      "rowIndex": 12496,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51807_3",
       "en": "After hitting an enemy with a shot, next Weapon Skill DMG +15% (+3% per 10 Max Energy), up to 8 stacks",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12496,
+      "rowIndex": 12497,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51886_1",
       "en": "<sprite name=img_ThirdskillDMG>+15 energy cost when cast. Merges multiple lasers into a powerful laser with a range of (0.4 * number of lasers) meters, dealing 200% Soul Pendant DMG to enemies",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12497,
+      "rowIndex": 12498,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51886_2",
       "en": "<sprite name=img_ThirdskillDMG>+15 energy cost when cast. Merges multiple lasers into a powerful laser with a range of (0.6 * number of lasers) meters, dealing 300% Soul Pendant DMG to enemies",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12498,
+      "rowIndex": 12499,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51886_3",
       "en": "<sprite name=img_ThirdskillDMG>+15 energy cost when cast. Merges multiple lasers into a powerful laser with a range of (0.8 * number of lasers) meters, dealing 400% Soul Pendant DMG to enemies",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12499,
+      "rowIndex": 12500,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51887_1",
       "en": "<sprite name=img_weapon>Only fires 1 laser. Hitting an enemy applies a Ping and 50% slow effect for 8s. The next n (n = original laser count) weapon shots hitting the Pinged enemy deal 150% True DMG. When a Pinged enemy is defeated, fires 1 laser at the nearest enemy, applying Ping and dealing 50% of overflow DMG as True DMG",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12500,
+      "rowIndex": 12501,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51887_2",
       "en": "<sprite name=img_weapon>Only fires 1 laser. Hitting an enemy applies a Ping and 50% slow effect for 8s. The next n (n = original laser count) weapon shots hitting the Pinged enemy deal 200% True DMG. When a Pinged enemy is defeated, fires 1 laser at the nearest enemy, applying Ping and dealing 100% of overflow DMG as True DMG",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12501,
+      "rowIndex": 12502,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51887_3",
       "en": "<sprite name=img_weapon>Only fires 1 laser. Hitting an enemy applies a Ping and 50% slow effect for 8s. The next n (n = original laser count) weapon shots hitting the Pinged enemy deal 250% True DMG. When a Pinged enemy is defeated, fires 1 laser at the nearest enemy, applying Ping and dealing 150% of overflow DMG as True DMG",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12502,
+      "rowIndex": 12503,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51891_2",
       "en": "When firing lasers, the final DMG of the first laser that hits an enemy increases by 50%",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12503,
+      "rowIndex": 12504,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51892_2",
       "en": "When an enemy that has taken laser DMG is defeated, restore 2 Energy",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12504,
+      "rowIndex": 12505,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51908_1",
       "en": "Place 1 jellyfish with 800 HP (up to 2). The jellyfish has an 8m radius domain that taunts enemies within it, applies a 30% slow effect, and continuously applies [mark]. Every 1s, the jellyfish loses 100 HP and detonates. If there are marked enemies within the domain, they take (300+150 * Ascension Level) normal DMG. When the jellyfish disappears, it detonates all [marks] on the field. Restores 2 energy per 20 instances of any DMG dealt, CD 2s",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12505,
+      "rowIndex": 12506,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51908_2",
       "en": "Place 1 jellyfish with 800 HP (up to 2). The jellyfish has an 8m radius domain that taunts enemies within it, applies a 30% slow effect, and continuously applies [mark]. Every 1s, the jellyfish loses 100 HP and detonates. If there are marked enemies within the domain, they take (600+250 * Ascension Level) normal DMG. When the jellyfish disappears, it detonates all [marks] on the field. Restores 2 energy per 20 instances of any DMG dealt, CD 2s",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12506,
+      "rowIndex": 12507,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51908_3",
       "en": "Place 1 jellyfish with 800 HP (up to 2). The jellyfish has an 8m radius domain that taunts enemies within it, applies a 30% slow effect, and continuously applies [mark]. Every 1s, the jellyfish loses 100 HP and detonates. If there are marked enemies within the domain, they take (800+400 * Ascension Level) normal DMG. When the jellyfish disappears, it detonates all [marks] on the field. Restores 2 energy per 20 instances of any DMG dealt, CD 2s",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12507,
+      "rowIndex": 12508,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51909_1",
       "en": "Fires 4 lasers, dealing (500 + 160 * Ascension Level) normal DMG to the target. Restores 8 Energy when using Weapon Skill, CD 5s. Every 4 Weapon Skill resources spent during the cast restores 1 Energy",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12508,
+      "rowIndex": 12509,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51909_2",
       "en": "Fires 4 lasers, dealing (750 + 240 * Ascension Level) normal DMG to the target. Restores 8 Energy when using Weapon Skill, CD 5s. Every 4 Weapon Skill resources spent during the cast restores 1 Energy",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12509,
+      "rowIndex": 12510,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51909_3",
       "en": "Fires 4 lasers, dealing (1000 + 320 * Ascension Level) normal DMG to the target. Restores 8 Energy when using Weapon Skill, CD 5s. Every 4 Weapon Skill resources spent during the cast restores 1 Energy",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12519,
+      "rowIndex": 12520,
       "section": "NormalText",
       "rawKey": "suit_item_15320_1|seasonsuit_item_15236_1|talent_name_2614",
       "en": "Chord Cascade",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12520,
+      "rowIndex": 12521,
       "section": "NormalText",
       "rawKey": "suit_item_15321_1|seasonsuit_item_15237_1|talent_name_2602|state_name_33986|state_name_34029",
       "en": "Dynamic Rhythm",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12521,
+      "rowIndex": 12522,
       "section": "NormalText",
       "rawKey": "suit_item_15322_2|seasonsuit_item_15238_2",
       "en": "Chord Volley (Level 3)",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12522,
+      "rowIndex": 12523,
       "section": "NormalText",
       "rawKey": "suit_item_15322_4|seasonsuit_item_15238_4|talent_name_2608|state_name_39809",
       "en": "Endless Chapter",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12523,
+      "rowIndex": 12524,
       "section": "NormalText",
       "rawKey": "suit_item_15323_1|seasonsuit_item_15239_1|benediction_name_13572|state_name_33967|state_name_33972",
       "en": "Lingering Echo",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12524,
+      "rowIndex": 12525,
       "section": "NormalText",
       "rawKey": "suit_item_15323_2|seasonsuit_item_15239_2",
       "en": "Hidden Note (Level 3)",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12525,
+      "rowIndex": 12526,
       "section": "NormalText",
       "rawKey": "suit_item_15323_3|seasonsuit_item_15239_3|talent_name_2601",
       "en": "String Surge",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12526,
+      "rowIndex": 12527,
       "section": "NormalText",
       "rawKey": "suit_item_15323_4|seasonsuit_item_15239_4|talent_name_2605",
       "en": "Warding Note",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12528,
+      "rowIndex": 12529,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1055",
       "en": "Unlock Soul Pendant [YORUHIME-MARU Jellyfish]. Soul Pendant Merchant will sell more types of Soul Jade. Unlock Spiritual Blessing [Jade Slot Expansion], [Jade Inlay Master]. Soul Jade choice pack price -5",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12529,
+      "rowIndex": 12530,
       "section": "NormalText",
       "rawKey": "seasontalent_desc_1056",
       "en": "Unlock Soul Pendants [GOLEM Laser] and [ICHTHYOSAURUS Corrosion Orb]. Soul Pendant Merchant sells more Soul Jade varieties, +2 Soul Jades for sale, and may sell discounted Soul Jades (excluding Act 1 Prep Room)",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12530,
+      "rowIndex": 12531,
       "section": "NormalText",
       "rawKey": "s8ability_name_51879|s8ability_name_51880|s8ability_name_51881|s8ability_name_51882|s8ability_name_51883|s8ability_name_51884|s8ability_name_51885",
       "en": "YORUHIME-MARU Jellyfish",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12531,
+      "rowIndex": 12532,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51883_3",
       "en": "Deal Primary Skill DMG 3 times to enemies that have taken detonation DMG, reducing Primary Skill CD by 0.6s",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12534,
+      "rowIndex": 12535,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51891_3",
       "en": "When firing lasers, the final DMG of the first laser that hits an enemy increases by 100%",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12535,
+      "rowIndex": 12536,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51892_3",
       "en": "When an enemy that has taken laser DMG is defeated, restore 3 Energy",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12536,
+      "rowIndex": 12537,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51805_3",
       "en": "For every 1s of continuous Soul Pendant Skill cast, Explosion abnormality DMG increases by 5%, Manipulation abnormality increases target DMG taken by 5%, and Miasma abnormality trigger frequency increases by 5% (up to 40%)",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12539,
+      "rowIndex": 12540,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51889_1",
       "en": "Fire 1 additional laser per 60 Max Energy",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12540,
+      "rowIndex": 12541,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51890_1",
       "en": "Each time the laser hits an enemy, deals 10% of that DMG to other enemies within a 3-meter range",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12541,
+      "rowIndex": 12542,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51891_1",
       "en": "When firing lasers, the final DMG of the first laser that hits an enemy increases by 25%",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12542,
+      "rowIndex": 12543,
       "section": "NormalText",
       "rawKey": "s8ability_intro_51892_1",
       "en": "When an enemy that has taken laser DMG is defeated, restore 1 Energy",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12554,
+      "rowIndex": 12555,
       "section": "NormalText",
       "rawKey": "suit_desc_15324",
       "en": "Every 5s, gain Skill DMG Bonus equal to (Lucky Shot Chance *30%) when a Lucky Shot is triggered, lasting 5s",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12555,
+      "rowIndex": 12556,
       "section": "NormalText",
       "rawKey": "suit_desc_15325",
       "en": "On first activation, immediately obtain the Occult Scrolls that form [Scroll Sense] and are not yet owned",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12556,
+      "rowIndex": 12557,
       "section": "NormalText",
       "rawKey": "suit_desc_15326",
       "en": "Gain a Special slot. Occult Scrolls placed in it are temporarily turned into Enhanced Occult Scrolls (no effect on Occult Scrolls that cannot be discarded or that take effect on discard)",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12557,
+      "rowIndex": 12558,
       "section": "NormalText",
       "rawKey": "suit_desc_15327",
       "en": "Can refresh Spiritual Blessings 1 extra time at each Spiritual Remnant",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12561,
+      "rowIndex": 12562,
       "section": "NormalText",
       "rawKey": "s8thirditem_name_1053",
       "en": "ABYSSAL SERPENT Phantom",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12562,
+      "rowIndex": 12563,
       "section": "NormalText",
       "rawKey": "s8thirditem_name_1054",
       "en": "ICHTHYOSAURUS Corrosion Orb",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12563,
+      "rowIndex": 12564,
       "section": "NormalText",
       "rawKey": "s8ability_name_51893|s8ability_name_51894|s8ability_name_51895|s8ability_name_51896|s8ability_name_51897|s8ability_name_51898|s8ability_name_51899|state_name_39962|state_name_39966|state_name_39973",
       "en": "ABYSSAL SERPENT Phantom Affix",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12564,
+      "rowIndex": 12565,
       "section": "NormalText",
       "rawKey": "seasonpassive_desc_4008_51953_1",
       "en": "Summon 1 ABYSSAL SERPENT Phantom (up to 4, not a summon). Every 1.8s, when the player’s shot hits, the phantom performs 1 coordinated attack, launching a projectile dealing (650+300Ascension Level) normal DMG. The phantom disappears after 5 coordinated attacks. Restore 5 Energy for every 10 Weapon Skill resources consumed. CD: 2s",

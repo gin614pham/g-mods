@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7193,
+      "rowIndex": 7194,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10002|hallgoods_name_1015",
       "en": "Blossom",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7194,
+      "rowIndex": 7195,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10003|hallgoods_name_1016",
       "en": "Dream Star",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7196,
+      "rowIndex": 7197,
       "section": "NormalText",
       "rawKey": "emoticon_name_1047|hallgoods_name_1009",
       "en": "Charge",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7197,
+      "rowIndex": 7198,
       "section": "NormalText",
       "rawKey": "emoticon_name_1048|hallgoods_name_1010",
       "en": "Comfort",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7198,
+      "rowIndex": 7199,
       "section": "NormalText",
       "rawKey": "model_desc_3421",
       "en": "Keep distance, dodge its jump smash and web attacks. Hitting its weak points on the head and tail would help to defeat it faster.",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7200,
+      "rowIndex": 7201,
       "section": "NormalText",
       "rawKey": "conversation_desc_1106",
       "en": "Discard 1 (long press)",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7201,
+      "rowIndex": 7202,
       "section": "NormalText",
       "rawKey": "conversation_desc_1107",
       "en": "Discard all (long press)",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7202,
+      "rowIndex": 7203,
       "section": "NormalText",
       "rawKey": "conversation_desc_1108",
       "en": "Equip/Unequip",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7203,
+      "rowIndex": 7204,
       "section": "NormalText",
       "rawKey": "conversation_desc_1109|commonnotify_desc_9484",
       "en": "Deploy",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7204,
+      "rowIndex": 7205,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1104",
       "en": "Do you want to return the lobby?\\n<size=18><color=#FF1717>(Game progress is not saved in the entrance)</color></size>",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7207,
+      "rowIndex": 7208,
       "section": "NormalText",
       "rawKey": "standbyaction_name_10002|hallgoods_name_1014",
       "en": "Falling Petals",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7210,
+      "rowIndex": 7211,
       "section": "NormalText",
       "rawKey": "conversation_desc_1111|commonnotify_desc_9487",
       "en": "Follow",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7211,
+      "rowIndex": 7212,
       "section": "NormalText",
       "rawKey": "conversation_desc_1112",
       "en": "Uninstall",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7226,
+      "rowIndex": 7227,
       "section": "NormalText",
       "rawKey": "conversation_desc_1113",
       "en": "Pick up and equip",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7227,
+      "rowIndex": 7228,
       "section": "NormalText",
       "rawKey": "build_name_3001_1204",
       "en": "Artillery Trap",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7476,
+      "rowIndex": 7477,
       "section": "NormalText",
       "rawKey": "clientsg_button_1105_1",
       "en": "button combom",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7482,
+      "rowIndex": 7483,
       "section": "NormalText",
       "rawKey": "emoticon_name_1052",
       "en": "Please",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7483,
+      "rowIndex": 7484,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1020",
       "en": "Refill [Frozen Grenades] to the maximum",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7495,
+      "rowIndex": 7496,
       "section": "NormalText",
       "rawKey": "clientstate_desc_1011",
       "en": "+(n*5)% weapon DMG",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7496,
+      "rowIndex": 7497,
       "section": "NormalText",
       "rawKey": "build_name_3001_1201",
       "en": "Spider Egg",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7501,
+      "rowIndex": 7502,
       "section": "NormalText",
       "rawKey": "itemtype_name_1019",
       "en": "Staff",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7506,
+      "rowIndex": 7507,
       "section": "NormalText",
       "rawKey": "conversation_desc_1114",
       "en": "Subdue",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7508,
+      "rowIndex": 7509,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1106",
       "en": "Some actions are not bound to the button. Move to Controller Configuration interface?",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7509,
+      "rowIndex": 7510,
       "section": "NormalText",
       "rawKey": "careerpf_desc_1324",
       "en": "Harnesses the power of frost and snow, dealing 700 normal DMG to the target. The higher the target's [Lethal Line], the higher the DMG.<color=#E0C480>If the target's HP is below the [Lethal Line], it will be [executed]. </color><br><br>When the target of Frost Burial is in a [Lethal] or unbalanced state, it deals additional AoE DMG that decreases with distance.",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7510,
+      "rowIndex": 7511,
       "section": "NormalText",
       "rawKey": "commondrop_name_5536",
       "en": "Rare Spirit Egg",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7511,
+      "rowIndex": 7512,
       "section": "NormalText",
       "rawKey": "commondrop_desc_5536",
       "en": "Hatch a mysterious and powerful demon spirit",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7512,
+      "rowIndex": 7513,
       "section": "NormalText",
       "rawKey": "clientsg_name_1107",
       "en": "Demon Spirit",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7517,
+      "rowIndex": 7518,
       "section": "NormalText",
       "rawKey": "conversation_desc_1115",
       "en": "Release",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7522,
+      "rowIndex": 7523,
       "section": "NormalText",
       "rawKey": "careerpf_name_1325",
       "en": "Ink Form",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7523,
+      "rowIndex": 7524,
       "section": "NormalText",
       "rawKey": "careerpf_desc_1325",
       "en": "Transform into Ink Spirit for 16s. During this period, <color=#E0C480> generate 2 Ink Orbs on the field, +10 \"Ink Point\" after picking them up. <br><br> Fire button can consume 15 \"Ink Point\" to release [Ink Splash], </color> dealing 450 Ink DMG to all enemies within 5m.",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7524,
+      "rowIndex": 7525,
       "section": "NormalText",
       "rawKey": "throw_name_1431",
       "en": "Drawing Come True",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7525,
+      "rowIndex": 7526,
       "section": "NormalText",
       "rawKey": "throw_desc_1431",
       "en": "Unleash an Ink Scroll forward for 15m that blocks enemy projectiles, dealing 500 normal DMG, and knocking back normal enemies within 5m. <br><br><color=#E0C480> The Ink Scroll generates [Blank Domain] along its path, </color> last for 10s. Movement speed will affect Ink Scroll speed.",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7664,
+      "rowIndex": 7665,
       "section": "NormalText",
       "rawKey": "shopitem_name_1021",
       "en": "Scroll Supply",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7665,
+      "rowIndex": 7666,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1021",
       "en": "Refill [Drawing Come True] to the maximum",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7667,
+      "rowIndex": 7668,
       "section": "NormalText",
       "rawKey": "careerpf_name_1324",
       "en": "Frost Burial",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7668,
+      "rowIndex": 7669,
       "section": "NormalText",
       "rawKey": "throw_name_1429",
       "en": "Frozen Grenades",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7669,
+      "rowIndex": 7670,
       "section": "NormalText",
       "rawKey": "throw_desc_1429",
       "en": "Throw a frost-infused grenade, which explodes on contact with enemies or obstacles, creating a 5m explosion. It deals 500 normal DMG to enemies in the area<color=#E0C480> and causes a slow effect to them for 2s.</color>",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7680,
+      "rowIndex": 7681,
       "section": "NormalText",
       "rawKey": "emoticon_name_1056",
       "en": "Unamused",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7690,
+      "rowIndex": 7691,
       "section": "NormalText",
       "rawKey": "monstergallery_name_2086|monster_name_3001_20861|pet_name_2086|pet_name_2424",
       "en": "Rogue Torchbearer",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7691,
+      "rowIndex": 7692,
       "section": "NormalText",
       "rawKey": "monstergallery_name_2182|monster_name_3001_21821|frame_name_2027|monstergallerycls_name_2018|pet_name_2182|hallgoods_name_1020",
       "en": "Desert Titan",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7692,
+      "rowIndex": 7693,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1140",
       "en": "Defeated enemies will transform into venomous spiderlings or spider hunters",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7693,
+      "rowIndex": 7694,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1141",
       "en": "Defeated enemies will transform into venomous spiderlings",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7694,
+      "rowIndex": 7695,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1140",
       "en": "Defeated enemies will transform into venomous spiderlings or spider hunters",
@@ -1517,7 +1517,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7695,
+      "rowIndex": 7696,
       "section": "NormalText",
       "rawKey": "roomchallenge_losedesc_3001_1141",
       "en": "Defeated enemies will transform into venomous spiderlings or spider hunters",
@@ -1525,7 +1525,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7696,
+      "rowIndex": 7697,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1140",
       "en": "1140",
@@ -1533,7 +1533,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7697,
+      "rowIndex": 7698,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1141",
       "en": "1141",
@@ -1541,7 +1541,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7698,
+      "rowIndex": 7699,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1140",
       "en": "1140",
@@ -1549,7 +1549,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7699,
+      "rowIndex": 7700,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1141",
       "en": "1141",
@@ -1557,7 +1557,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7705,
+      "rowIndex": 7706,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1142",
       "en": "1142",
@@ -1565,7 +1565,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7706,
+      "rowIndex": 7707,
       "section": "NormalText",
       "rawKey": "roomchallenge_desc_3001_1143",
       "en": "1143",
@@ -1573,7 +1573,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7707,
+      "rowIndex": 7708,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1142",
       "en": "1142",
@@ -1581,7 +1581,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7708,
+      "rowIndex": 7709,
       "section": "NormalText",
       "rawKey": "roomchallenge_windesc_3001_1143",
       "en": "1143",
@@ -1589,7 +1589,7 @@
       "wrapFont": false
     },
     {
-      "rowIndex": 7709,
+      "rowIndex": 7710,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1142",
       "en": "Defeated enemies will generate quicksand traps at their location",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7710,
+      "rowIndex": 7711,
       "section": "NormalText",
       "rawKey": "roomchallenge_details_3001_1143",
       "en": "Elite invade! Spider-type monsters will boost gain health and speed, other monsters are weakened",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7727,
+      "rowIndex": 7728,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10004|hallgoods_name_1023",
       "en": "Koi",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7728,
+      "rowIndex": 7729,
       "section": "NormalText",
       "rawKey": "weaponskin_name_10005|hallgoods_name_1024",
       "en": "Glitz",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7771,
+      "rowIndex": 7772,
       "section": "NormalText",
       "rawKey": "model_desc_2422",
       "en": "Dodge the Spider Hunter's rolling attack and shoot weak point on the tail to defeat it faster.",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7794,
+      "rowIndex": 7795,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2043",
       "en": "It has a distant relative of the Desert Worm. The longing for the sky grants it wings. Its ability to attack enemies is somewhat reduced due to the need to stabilize itself in the air.",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7795,
+      "rowIndex": 7796,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2086",
       "en": "Facing the insect clan, Rogue Swordsman switched to torches and took on the daily task of driving away thoes insects.",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7796,
+      "rowIndex": 7797,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2131",
       "en": "As the vanguard warrior of the ant clan, it has comprehensive attack through using spears, shields, firearms and any other possible ways. However, due to the backward productivity, it can only use fragile shields to cover vital points.",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7797,
+      "rowIndex": 7798,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2205",
       "en": "The uncommon bandit accidentally discovered a way to store electricity. After improvement, it could use the thunder barrel to emit currents and suppress enemies.",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7798,
+      "rowIndex": 7799,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2421",
       "en": "Juvenile spider warriors, they can evolve into spider hunters when fully grown. If disturbed early, they will punish enemies with explosions and venom.",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7799,
+      "rowIndex": 7800,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2422",
       "en": "The main power of the spider clan. Even in the desert, their webs help them hunt precisely: approach quickly and attack with their forelimbs",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7800,
+      "rowIndex": 7801,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_3421",
       "en": "Great talents within spider hunters. Through hundreds of combats, they evolve with tougher shells while retaining agility.",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7801,
+      "rowIndex": 7802,
       "section": "NormalText",
       "rawKey": "conversation_desc_1116",
       "en": "Visit Demon Spirit Merchant",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7802,
+      "rowIndex": 7803,
       "section": "NormalText",
       "rawKey": "conversation_desc_1117",
       "en": "Summon/Recall",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7803,
+      "rowIndex": 7804,
       "section": "NormalText",
       "rawKey": "conversation_desc_1118",
       "en": "Add/Remove (Spirit Fusion)",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7804,
+      "rowIndex": 7805,
       "section": "NormalText",
       "rawKey": "conversation_desc_1119",
       "en": "Hook",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7805,
+      "rowIndex": 7806,
       "section": "NormalText",
       "rawKey": "conversation_desc_1120",
       "en": "Release",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7806,
+      "rowIndex": 7807,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1109",
       "en": "You still have remaining ascension removal opportunities. Do you want to give up",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7807,
+      "rowIndex": 7808,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1110",
       "en": "You still have remaining ascension selection and removal opportunities. Do you want to give up",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7808,
+      "rowIndex": 7809,
       "section": "NormalText",
       "rawKey": "c_syschat_name_1029",
       "en": "Unable to begin the challenge",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7809,
+      "rowIndex": 7810,
       "section": "NormalText",
       "rawKey": "c_syschat_name_1034|c_syschat_name_1035",
       "en": "Reincarnation Unlocked",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7810,
+      "rowIndex": 7811,
       "section": "NormalText",
       "rawKey": "c_syschat_desc_1017",
       "en": "•Enhanced Enemies Appear\\n•Powerful Traps Appear\\n•Slightly increased drop rate of soul essence",

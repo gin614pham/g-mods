@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7228,
+      "rowIndex": 7229,
       "section": "NormalText",
       "rawKey": "state_name_33087|state_name_33135|devicecomp_name_50169",
       "en": "Defense Component",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7229,
+      "rowIndex": 7230,
       "section": "NormalText",
       "rawKey": "state_name_33095",
       "en": "Hero Core",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7230,
+      "rowIndex": 7231,
       "section": "NormalText",
       "rawKey": "state_name_33119|devicecomp_name_50104",
       "en": "Defense Module",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7231,
+      "rowIndex": 7232,
       "section": "NormalText",
       "rawKey": "state_name_33144|state_name_33139",
       "en": "Hero Core",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7232,
+      "rowIndex": 7233,
       "section": "NormalText",
       "rawKey": "state_desc_33087_1",
       "en": "Max Shield/Armor +(n*1), Max HP +(n*1).",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7233,
+      "rowIndex": 7234,
       "section": "NormalText",
       "rawKey": "state_desc_33095_1",
       "en": "Weapon Level +(n*1)",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7234,
+      "rowIndex": 7235,
       "section": "NormalText",
       "rawKey": "state_desc_33119_1",
       "en": "Max Shield/Armor +(n*lvl*2), Max HP +(n*lvl*2).",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7235,
+      "rowIndex": 7236,
       "section": "NormalText",
       "rawKey": "state_desc_33135_1",
       "en": "Max Shield/Armor +(n*1), Max HP +(n*1).",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7236,
+      "rowIndex": 7237,
       "section": "NormalText",
       "rawKey": "state_desc_33144_1",
       "en": "+(n*2%) DMG amplification effects",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7238,
+      "rowIndex": 7239,
       "section": "NormalText",
       "rawKey": "state_name_33080",
       "en": "Swift Module",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7239,
+      "rowIndex": 7240,
       "section": "NormalText",
       "rawKey": "state_name_33089|devicecomp_name_50103|devicecomp_name_50128|devicecomp_name_50145",
       "en": "Enhancement Module",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7240,
+      "rowIndex": 7241,
       "section": "NormalText",
       "rawKey": "state_desc_33080_1",
       "en": "Increase movement speed within [Datura]",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7241,
+      "rowIndex": 7242,
       "section": "NormalText",
       "rawKey": "state_desc_33089_1",
       "en": "+(n*15)% Hound DMG",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7242,
+      "rowIndex": 7243,
       "section": "NormalText",
       "rawKey": "state_name_33141",
       "en": "Hero Core",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7243,
+      "rowIndex": 7244,
       "section": "NormalText",
       "rawKey": "state_desc_33141_1",
       "en": "Movement speed +(n*3)%",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7248,
+      "rowIndex": 7249,
       "section": "NormalText",
       "rawKey": "state_name_33134|devicecomp_name_50106|devicecomp_name_50126",
       "en": "Specialized Module",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7249,
+      "rowIndex": 7250,
       "section": "NormalText",
       "rawKey": "state_name_33138",
       "en": "Hero Core",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7250,
+      "rowIndex": 7251,
       "section": "NormalText",
       "rawKey": "state_desc_33134_1",
       "en": "+1s Duration of [Pollen]",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7251,
+      "rowIndex": 7252,
       "section": "NormalText",
       "rawKey": "state_desc_33139_1",
       "en": "Obtaining (n*1) occult scroll enhancement attempts from this Almighty Core",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7478,
+      "rowIndex": 7479,
       "section": "NormalText",
       "rawKey": "monster_name_3001_24231|monstergallery_name_2421|monster_name_3001_24211|monstergallerycls_name_2019|pet_name_2421",
       "en": "Toxic Spiderling",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7479,
+      "rowIndex": 7480,
       "section": "NormalText",
       "rawKey": "monster_name_3001_20441|monstergallerycls_name_2016|monstergallery_name_2043",
       "en": "Desert Fly",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7480,
+      "rowIndex": 7481,
       "section": "NormalText",
       "rawKey": "monster_name_3001_21311|monstergallerycls_name_2017|monstergallery_name_2131|pet_name_2131",
       "en": "Shieldant",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7481,
+      "rowIndex": 7482,
       "section": "NormalText",
       "rawKey": "monster_name_3001_22051|monstergallery_name_2205|frame_name_2028|hallgoods_name_1027",
       "en": "Rogue Electrocuter",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7492,
+      "rowIndex": 7493,
       "section": "NormalText",
       "rawKey": "state_name_1893|state_name_1894|state_name_1895|suit_name_15046|seasonsuit_name_15202",
       "en": "Battle Favor",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7493,
+      "rowIndex": 7494,
       "section": "NormalText",
       "rawKey": "state_desc_1894_1",
       "en": "+25 Max HP/Shield/Armor",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7494,
+      "rowIndex": 7495,
       "section": "NormalText",
       "rawKey": "state_desc_1895_1",
       "en": "+25 Max HP/Shield/Armor. +50% DMG",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7502,
+      "rowIndex": 7503,
       "section": "NormalText",
       "rawKey": "state_name_33158|state_name_33159|suit_name_15084",
       "en": "Blessing of Curse",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7503,
+      "rowIndex": 7504,
       "section": "NormalText",
       "rawKey": "state_desc_33158_1",
       "en": "Gained (n) extra non-cursed occult scrolls",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7504,
+      "rowIndex": 7505,
       "section": "NormalText",
       "rawKey": "state_desc_33159_1",
       "en": "Gained (n) extra cursed occult scrolls",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7514,
+      "rowIndex": 7515,
       "section": "NormalText",
       "rawKey": "state_desc_33091_1",
       "en": "+(25*n)% DMG",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7515,
+      "rowIndex": 7516,
       "section": "NormalText",
       "rawKey": "state_desc_33101_1",
       "en": "+(40*lvl) Shield cap, +(50*lvl)% Shield restoration speed from [Blank Domain]",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7516,
+      "rowIndex": 7517,
       "section": "NormalText",
       "rawKey": "state_desc_33101_2",
       "en": "+(40*lvl) Shield cap, +200% Shield restoration speed from [Blank Domain]",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7518,
+      "rowIndex": 7519,
       "section": "NormalText",
       "rawKey": "state_desc_33125_1",
       "en": "Gain 2 [Ink Points] and 3 Weapon Skill resources per second",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7519,
+      "rowIndex": 7520,
       "section": "NormalText",
       "rawKey": "state_desc_33149_1",
       "en": "+(1*n)% DMG of Drawing Come True",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7521,
+      "rowIndex": 7522,
       "section": "NormalText",
       "rawKey": "benediction_name_13555|state_name_33124|suit_item_15099_1|seasonsuit_item_15099_1|suit_item_15304_1|seasonsuit_item_15228_1",
       "en": "Rebirth from Brush",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7527,
+      "rowIndex": 7528,
       "section": "NormalText",
       "rawKey": "sublime_name_6752",
       "en": "Frost Blood",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7528,
+      "rowIndex": 7529,
       "section": "NormalText",
       "rawKey": "sublime_name_6753",
       "en": "Precise Snowball",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7529,
+      "rowIndex": 7530,
       "section": "NormalText",
       "rawKey": "sublime_name_6754",
       "en": "Icy Internal",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7530,
+      "rowIndex": 7531,
       "section": "NormalText",
       "rawKey": "sublime_name_6755",
       "en": "Chill Overflow",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7531,
+      "rowIndex": 7532,
       "section": "NormalText",
       "rawKey": "sublime_name_6761",
       "en": "Lingering Rhythm",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7532,
+      "rowIndex": 7533,
       "section": "NormalText",
       "rawKey": "sublime_name_6762",
       "en": "Ink Spirit Fusion",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7533,
+      "rowIndex": 7534,
       "section": "NormalText",
       "rawKey": "sublime_name_6763",
       "en": "Ink Armor",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7534,
+      "rowIndex": 7535,
       "section": "NormalText",
       "rawKey": "sublime_name_6764",
       "en": "Artist's Vision",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7535,
+      "rowIndex": 7536,
       "section": "NormalText",
       "rawKey": "sublime_name_6765",
       "en": "Imitation",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7537,
+      "rowIndex": 7538,
       "section": "NormalText",
       "rawKey": "talent_name_3501",
       "en": "Winter is Coming",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7538,
+      "rowIndex": 7539,
       "section": "NormalText",
       "rawKey": "talent_name_3502|suit_item_15078_4|seasonsuit_item_15078_4",
       "en": "Bitter Windrush",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7539,
+      "rowIndex": 7540,
       "section": "NormalText",
       "rawKey": "talent_name_3503|suit_item_15078_5|seasonsuit_item_15078_5",
       "en": "Frostbite Edge",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7540,
+      "rowIndex": 7541,
       "section": "NormalText",
       "rawKey": "talent_name_3504|talent_name_3519|suit_item_15081_1|seasonsuit_item_15081_1",
       "en": "Lethal Chill",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7541,
+      "rowIndex": 7542,
       "section": "NormalText",
       "rawKey": "talent_name_3505",
       "en": "Sudden Frost",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7542,
+      "rowIndex": 7543,
       "section": "NormalText",
       "rawKey": "talent_name_3506|state_name_33061",
       "en": "Icy Defense",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7543,
+      "rowIndex": 7544,
       "section": "NormalText",
       "rawKey": "talent_name_3507|state_name_32957|suit_item_15080_3|seasonsuit_item_15080_3",
       "en": "Chill Accumulation",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7544,
+      "rowIndex": 7545,
       "section": "NormalText",
       "rawKey": "talent_name_3508",
       "en": "Frosty Gaze",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7545,
+      "rowIndex": 7546,
       "section": "NormalText",
       "rawKey": "talent_name_3509|suit_item_15083_1|state_name_33045|seasonsuit_item_15083_1",
       "en": "Frost Energize",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7546,
+      "rowIndex": 7547,
       "section": "NormalText",
       "rawKey": "talent_name_3510",
       "en": "Blizzard Gale",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7547,
+      "rowIndex": 7548,
       "section": "NormalText",
       "rawKey": "talent_name_3511|state_name_33067|suit_item_15080_4|seasonsuit_item_15080_4",
       "en": "Moon Chaser",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7548,
+      "rowIndex": 7549,
       "section": "NormalText",
       "rawKey": "talent_name_3512|suit_item_15080_5|seasonsuit_item_15080_5",
       "en": "Ice Crush",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7549,
+      "rowIndex": 7550,
       "section": "NormalText",
       "rawKey": "talent_name_3513",
       "en": "Glacial Sky",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7550,
+      "rowIndex": 7551,
       "section": "NormalText",
       "rawKey": "talent_name_3514|suit_item_15082_1|seasonsuit_item_15082_1",
       "en": "Freezing Time",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7551,
+      "rowIndex": 7552,
       "section": "NormalText",
       "rawKey": "talent_name_3515|suit_item_15079_4|seasonsuit_item_15079_4",
       "en": "Midwinter Storage",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7552,
+      "rowIndex": 7553,
       "section": "NormalText",
       "rawKey": "talent_name_3516|suit_item_15079_5|seasonsuit_item_15079_5",
       "en": "Snow Vortex",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7553,
+      "rowIndex": 7554,
       "section": "NormalText",
       "rawKey": "talent_name_3517|suit_item_15079_3|seasonsuit_item_15079_3",
       "en": "Chill Overdose",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7554,
+      "rowIndex": 7555,
       "section": "NormalText",
       "rawKey": "talent_name_3518|state_name_33041",
       "en": "Coldwave Surge",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7555,
+      "rowIndex": 7556,
       "section": "NormalText",
       "rawKey": "talent_name_3601",
       "en": "Sharp Penmanship",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7556,
+      "rowIndex": 7557,
       "section": "NormalText",
       "rawKey": "talent_name_3602|state_name_33149|suit_item_15098_1|seasonsuit_item_15098_1|suit_item_15303_1|seasonsuit_item_15227_1",
       "en": "Ink Flow",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7557,
+      "rowIndex": 7558,
       "section": "NormalText",
       "rawKey": "talent_name_3603",
       "en": "Ink Curtain",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7558,
+      "rowIndex": 7559,
       "section": "NormalText",
       "rawKey": "talent_name_3606|state_name_33116",
       "en": "Quick Sketch",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7559,
+      "rowIndex": 7560,
       "section": "NormalText",
       "rawKey": "talent_name_3607|suit_item_15099_3|seasonsuit_item_15099_3|suit_item_15304_3|seasonsuit_item_15228_3",
       "en": "Surge Ink",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7560,
+      "rowIndex": 7561,
       "section": "NormalText",
       "rawKey": "talent_name_3608|suit_item_15099_4|seasonsuit_item_15099_4|suit_item_15304_4|seasonsuit_item_15228_4",
       "en": "Residual Traces",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7561,
+      "rowIndex": 7562,
       "section": "NormalText",
       "rawKey": "talent_name_3609|state_name_33091|suit_item_15096_1|seasonsuit_item_15096_1",
       "en": "Colorful Black",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7562,
+      "rowIndex": 7563,
       "section": "NormalText",
       "rawKey": "talent_name_3610|state_name_33274|suit_item_15099_5|seasonsuit_item_15099_5|suit_item_15304_5|seasonsuit_item_15228_5",
       "en": "Domain Expansion",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7563,
+      "rowIndex": 7564,
       "section": "NormalText",
       "rawKey": "talent_name_3611",
       "en": "Continuous Design",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7564,
+      "rowIndex": 7565,
       "section": "NormalText",
       "rawKey": "talent_name_3612",
       "en": "Ink and Blank, Yin and Yang",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7565,
+      "rowIndex": 7566,
       "section": "NormalText",
       "rawKey": "talent_name_3613|suit_item_15097_1|suit_item_15100_3|seasonsuit_item_15097_1|seasonsuit_item_15100_3|suit_item_15302_1|seasonsuit_item_15226_1",
       "en": "Shade Drawing",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7566,
+      "rowIndex": 7567,
       "section": "NormalText",
       "rawKey": "talent_name_3614",
       "en": "Geometry Art",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7567,
+      "rowIndex": 7568,
       "section": "NormalText",
       "rawKey": "talent_name_3615|state_name_33268|suit_item_15100_4|state_name_33266|state_name_33308|state_name_33309|seasonsuit_item_15100_4",
       "en": "Grinding Ink",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7568,
+      "rowIndex": 7569,
       "section": "NormalText",
       "rawKey": "talent_name_3616|suit_item_15100_5|state_name_33100|seasonsuit_item_15100_5",
       "en": "Leaving Blank",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7569,
+      "rowIndex": 7570,
       "section": "NormalText",
       "rawKey": "state_name_33085",
       "en": "Ink Armor",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7570,
+      "rowIndex": 7571,
       "section": "NormalText",
       "rawKey": "talent_desc_3503_1",
       "en": "Frost Burial will add 2 stacks of mark, up to 4. Each stack of mark on the target triggers 30% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 0.75s CDs",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7571,
+      "rowIndex": 7572,
       "section": "NormalText",
       "rawKey": "talent_desc_3503_2",
       "en": "Frost Burial will add 2 stacks of mark, up to 6. Each stack of mark on the target triggers 60% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1s CDs",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7572,
+      "rowIndex": 7573,
       "section": "NormalText",
       "rawKey": "talent_desc_3503_3",
       "en": "Frost Burial will add 2 stacks of mark, up to 8. Each stack of mark on the target triggers 90% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1.25s CDs",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7573,
+      "rowIndex": 7574,
       "section": "NormalText",
       "rawKey": "talent_desc_3507_1|talent_briefdesc_3507_1",
       "en": "Gain 1 stack of state on hitting 'Weak Spots', 3 stacks of state on shattering 'Weak Spots'. +1% skill and weapon DMG each stack for 6s",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7574,
+      "rowIndex": 7575,
       "section": "NormalText",
       "rawKey": "talent_desc_3507_2|talent_briefdesc_3507_2",
       "en": "Gain 2 stacks of state on hitting 'Weak Spots', 5 stacks of state on shattering 'Weak Spots'. +2% skill and weapon DMG each stack for 6s",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7575,
+      "rowIndex": 7576,
       "section": "NormalText",
       "rawKey": "talent_desc_3507_3|talent_briefdesc_3507_3",
       "en": "Gain 3 stacks of state on hitting 'Weak Spots', 7 stacks of state on shattering 'Weak Spots'. +3% skill and weapon DMG each stack for 8s",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7576,
+      "rowIndex": 7577,
       "section": "NormalText",
       "rawKey": "talent_desc_3508_1",
       "en": "+10% size of \"Weak Spots\", -25% generation time. Each hit on 'Weak Spots' reduces generation time by 0.2s",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7577,
+      "rowIndex": 7578,
       "section": "NormalText",
       "rawKey": "talent_desc_3508_2",
       "en": "+20% size of \"Weak Spots\", -50% generation time. Each hit on 'Weak Spots' reduces generation time by 0.4s. Breaking \"Weak Spots\" will reduce 50% generation time",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7578,
+      "rowIndex": 7579,
       "section": "NormalText",
       "rawKey": "talent_desc_3508_3",
       "en": "+30% size of \"Weak Spots\", -75% generation time and +1 cap. Each hit on 'Weak Spots' reduces generation time by 0.6s. Breaking \"Weak Spots\" will reduce 100% generation time",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7579,
+      "rowIndex": 7580,
       "section": "NormalText",
       "rawKey": "talent_desc_3509_2",
       "en": "Weapon hits on \"Weak Spots\" will store 20% of weapon DMG. When shooting causes enemy Unbalanced, deals all stored weapon DMG to the enemy",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7580,
+      "rowIndex": 7581,
       "section": "NormalText",
       "rawKey": "talent_desc_3509_3",
       "en": "Weapon hits on \"Weak Spots\" will store 30% of weapon DMG. When shooting causes enemy Unbalanced, deals all stored weapon DMG to all enemies within 5m",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7581,
+      "rowIndex": 7582,
       "section": "NormalText",
       "rawKey": "talent_desc_3512_1",
       "en": "When bullet hits \"Weak Spot\", \\n splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 50% weapon damage (CD: 0.1s)",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7582,
+      "rowIndex": 7583,
       "section": "NormalText",
       "rawKey": "talent_desc_3512_2",
       "en": "When bullet hits \"Weak Spot\", \\n splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7583,
+      "rowIndex": 7584,
       "section": "NormalText",
       "rawKey": "talent_desc_3512_3",
       "en": "When bullet hits \"Weak Spot\", \\n splash ice crystals to the nearest 2 enemies within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7584,
+      "rowIndex": 7585,
       "section": "NormalText",
       "rawKey": "talent_desc_3513_1",
       "en": "+200% base DMG of Frozen Grenades",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7585,
+      "rowIndex": 7586,
       "section": "NormalText",
       "rawKey": "talent_desc_3513_2",
       "en": "+400% base DMG of Frozen Grenades",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7586,
+      "rowIndex": 7587,
       "section": "NormalText",
       "rawKey": "talent_desc_3513_3",
       "en": "+600% base DMG of Frozen Grenades. +600% base DMG. +50% extra DMG for every \"Weak Spot\" on the enemy",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7587,
+      "rowIndex": 7588,
       "section": "NormalText",
       "rawKey": "talent_desc_3514_1",
       "en": "+50% Slow effect duration, +20% DMG taken by enemies under this state",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7588,
+      "rowIndex": 7589,
       "section": "NormalText",
       "rawKey": "talent_desc_3514_2",
       "en": "+100% slow effect duration, enemies take +40% DMG, 50% chance to deal 1 extra Frozen Grenade DMG when 'Weak Spot' is generated",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7589,
+      "rowIndex": 7590,
       "section": "NormalText",
       "rawKey": "talent_desc_3514_3",
       "en": "+150% Slow effect duration, +60% DMG taken by enemies under this state. Additional Freeze Grenades explosion when 'Weak Spots' are generated",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7590,
+      "rowIndex": 7591,
       "section": "NormalText",
       "rawKey": "talent_desc_3515_1",
       "en": "+4 capacity of Frozen Grenades. 50% chance to restore 1 use count when shattering \"Weak Spots\"",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7591,
+      "rowIndex": 7592,
       "section": "NormalText",
       "rawKey": "talent_desc_3515_2",
       "en": "+6 capacity of Frozen Grenades. Restore 1 use when shattering \"Weak Spots\"",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7592,
+      "rowIndex": 7593,
       "section": "NormalText",
       "rawKey": "talent_desc_3515_3",
       "en": "+8 capacity of Frozen Grenades. Restore 1 uses when shattering \"Weak Spots\". 25% chance to restore 1 use count when hitting \"Weak Spots\"",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7593,
+      "rowIndex": 7594,
       "section": "NormalText",
       "rawKey": "talent_desc_3518_1",
       "en": "When players are within Frozen Grenades' explosion radius, +10% movement speed and +50 temporary shield for 5s",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7594,
+      "rowIndex": 7595,
       "section": "NormalText",
       "rawKey": "talent_desc_3518_2",
       "en": "When players are within Frozen Grenades' explosion radius, +20% movement speed and +100 temporary shield for 5s",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7595,
+      "rowIndex": 7596,
       "section": "NormalText",
       "rawKey": "talent_desc_3518_3",
       "en": "When players are within Frozen Grenades' explosion radius, +30% movement speed and +150 temporary shield for 5s",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7596,
+      "rowIndex": 7597,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3503_1",
       "en": "+2 stacks of mark, up to 4. Each stack of mark on the target triggers 30% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 0.75s CDs",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7597,
+      "rowIndex": 7598,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3503_2",
       "en": "+2 stacks of mark, up to 6. Each stack of mark on the target triggers 60% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1s CDs",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7598,
+      "rowIndex": 7599,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3503_3",
       "en": "+2 stacks of mark, up to 8. Each stack of mark on the target triggers 90% Frost Burial DMG 1 time. If cause Unbalanced, each mark refunds 1.25s CDs",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7599,
+      "rowIndex": 7600,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3508_1",
       "en": "+10% size, -25% generation time. Each hit on 'Weak Spots' reduces generation time by 0.2s",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7600,
+      "rowIndex": 7601,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3508_2",
       "en": "+20% size, -50% generation time. Each hit on 'Weak Spots' reduces generation time by 0.4s. Breaking \"Weak Spots\" will reduce 50% generation time",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7601,
+      "rowIndex": 7602,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3508_3",
       "en": "+30% size, -75% generation time and +1 cap. Each hit on 'Weak Spots' reduces generation time by 0.6s. Breaking \"Weak Spots\" will reduce 100% generation time",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7602,
+      "rowIndex": 7603,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3509_1",
       "en": "Stores 10% of weapon DMG",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7603,
+      "rowIndex": 7604,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3509_2",
       "en": "Stores 20% of weapon DMG",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7604,
+      "rowIndex": 7605,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3509_3",
       "en": "Stores 30% of weapon DMG. DMG dealt by Frost Energize will cover enemies within 5m of the target",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7605,
+      "rowIndex": 7606,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3512_1",
       "en": "Splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 50% weapon damage (CD: 0.1s)",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7606,
+      "rowIndex": 7607,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3512_2",
       "en": "Splash ice crystals to the nearest enemy within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7607,
+      "rowIndex": 7608,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3512_3",
       "en": "Splash ice crystals to the nearest 2 enemies within 15m, auto-aim at the \"Weak Spot\" and deal 100% weapon damage (CD: 0.1s)",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7608,
+      "rowIndex": 7609,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3513_3",
       "en": "+600% base DMG. +50% extra DMG for every \"Weak Spot\" on the enemy",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7609,
+      "rowIndex": 7610,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3514_1",
       "en": "+50% duration, +20% DMG taken by enemies",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7610,
+      "rowIndex": 7611,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3514_2",
       "en": "+100% duration, +40% DMG enemies taken, 50% chance to deal 1 extra Frozen Grenade DMG when 'Weak Spot' is generated",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7611,
+      "rowIndex": 7612,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3514_3",
       "en": "+150% duration, +60% DMG taken by enemies. Additional Freeze Grenades explosion when 'Weak Spots' are generated",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7612,
+      "rowIndex": 7613,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3515_1",
       "en": "+4 capacity. 50% chance to restore 1 use count",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7613,
+      "rowIndex": 7614,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3515_2",
       "en": "+6 capacity. Restore 1 use count",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7614,
+      "rowIndex": 7615,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3515_3",
       "en": "+8 capacity. Restore 1 uses. 25% chance to restore 1 use count when hitting \"Weak Spots\"",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7615,
+      "rowIndex": 7616,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3518_1",
       "en": "+10% movement speed and +50 temporary shield for 5s",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7616,
+      "rowIndex": 7617,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3518_2",
       "en": "+20% movement speed and +100 temporary shield for 5s",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7617,
+      "rowIndex": 7618,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3518_3",
       "en": "+30% movement speed and +150 temporary shield for 5s",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7618,
+      "rowIndex": 7619,
       "section": "NormalText",
       "rawKey": "talent_intro_3502",
       "en": "Increases Frost Burial's AoE DMG. This AoE DMG can directly shatter 'Weak Spots' and deals additional AoE DMG based on the number of 'Weak Spots' shattered",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7619,
+      "rowIndex": 7620,
       "section": "NormalText",
       "rawKey": "talent_intro_3503",
       "en": "Frost Burial will mark the target. Before casting Frost Burial, each stack of mark on the target triggers Frost Burial DMG. If Unbalanced, CD will be refunded",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7620,
+      "rowIndex": 7621,
       "section": "NormalText",
       "rawKey": "talent_intro_3505",
       "en": "Increase base DMG of Frost Burial",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7621,
+      "rowIndex": 7622,
       "section": "NormalText",
       "rawKey": "talent_intro_3508",
       "en": "'Weak Spots' size increases, generation time decreases",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7622,
+      "rowIndex": 7623,
       "section": "NormalText",
       "rawKey": "talent_intro_3509",
       "en": "Weapon hits on \"Weak Spot\" store part of weapon DMG. When shooting causes Unbalanced, deals all stored weapon DMG to the enemy",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7623,
+      "rowIndex": 7624,
       "section": "NormalText",
       "rawKey": "talent_intro_3510",
       "en": "Increase DMG when shattering 'Weak Spot'. Each shatter on the same target increases subsequent DMG dealt",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7624,
+      "rowIndex": 7625,
       "section": "NormalText",
       "rawKey": "talent_intro_3513",
       "en": "Increases base DMG of Frozen Grenades",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7625,
+      "rowIndex": 7626,
       "section": "NormalText",
       "rawKey": "talent_intro_3515",
       "en": "Increase capacity of Frozen Grenades. Restores use count when shattering 'Weak Spots'",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7626,
+      "rowIndex": 7627,
       "section": "NormalText",
       "rawKey": "talent_intro_3517",
       "en": "Frozen Grenades deal higher DMG, but enemies will gradually recover during the slow effect",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7627,
+      "rowIndex": 7628,
       "section": "NormalText",
       "rawKey": "talent_intro_3518",
       "en": "Players within Frozen Grenades' explosion radius gain movement speed and temporary shield",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7628,
+      "rowIndex": 7629,
       "section": "NormalText",
       "rawKey": "state_desc_33091_2|state_desc_33091_3",
       "en": "+(40*n)% DMG",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7630,
+      "rowIndex": 7631,
       "section": "NormalText",
       "rawKey": "talent_intro_3507",
       "en": "Skill and weapon DMG increase after hitting or shattering \"Weak Spot\"",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7631,
+      "rowIndex": 7632,
       "section": "NormalText",
       "rawKey": "talent_intro_3512",
       "en": "When bullet hits \"Weak Spot\", splashe ice crystals to nearby enemies, auto-aim at their \"Weak Spot\" and deal weapon DMG",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7632,
+      "rowIndex": 7633,
       "section": "NormalText",
       "rawKey": "talent_intro_3514",
       "en": "Increases slow effect duration and DMG taken by enemies in this state",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7633,
+      "rowIndex": 7634,
       "section": "NormalText",
       "rawKey": "state_desc_33204_1",
       "en": "+80% Secondary Skill DMG",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7634,
+      "rowIndex": 7635,
       "section": "NormalText",
       "rawKey": "state_desc_33205_1",
       "en": "+20% Total DMG",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7635,
+      "rowIndex": 7636,
       "section": "NormalText",
       "rawKey": "benediction_name_13550|suit_item_15078_1|seasonsuit_item_15078_1",
       "en": "Ultimate Execution",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7636,
+      "rowIndex": 7637,
       "section": "NormalText",
       "rawKey": "benediction_name_13553|suit_item_15079_1|seasonsuit_item_15079_1",
       "en": "Cold Afterwind",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7637,
+      "rowIndex": 7638,
       "section": "NormalText",
       "rawKey": "benediction_desc_13550",
       "en": "+50% total DMG of Frost Burial . When the target is unbalanced or HP is below [Lethal Line], deal Frost Burial DMG to 1 additional enemy",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7638,
+      "rowIndex": 7639,
       "section": "NormalText",
       "rawKey": "benediction_desc_13551",
       "en": "+1 Enemy's \"Weak Spots\" capacity, -50% \"Weak Spots\" generation interval,  -60% Unbalanced chance. Hitting a “Weak Spot” causes other “Weak Spots” to take 50% DMG",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7639,
+      "rowIndex": 7640,
       "section": "NormalText",
       "rawKey": "benediction_desc_13553",
       "en": "Frozen Grenade explosion has a 100% chance to randomly shatter 1 \"Weak Spot\" in the area and cause an extra explosion. Each extra explosion halves the trigger chance, DMG, and explosion range",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7671,
+      "rowIndex": 7672,
       "section": "NormalText",
       "rawKey": "sublime_name_6751",
       "en": "Cold Invasion",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7672,
+      "rowIndex": 7673,
       "section": "NormalText",
       "rawKey": "benediction_desc_13555",
       "en": "+200% Final Ink-DMG. Using [Ink Splash] will cost more \"Ink Point\", up to 30 points, +40% final DMG for each extra \"Ink Point\" cost. Momo grants 1 stack per second automatically and gains 1 stack when picking up an Ink Orb, up to a maximum of 24 stacks.  By using Ink Form with 24 stacks, Momo will gain 15 \"Ink Point\" and generate more Ink Orbs on the field",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7673,
+      "rowIndex": 7674,
       "section": "NormalText",
       "rawKey": "talent_name_5032|state_name_33277",
       "en": "Iced Executor",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7674,
+      "rowIndex": 7675,
       "section": "NormalText",
       "rawKey": "talent_name_5033",
       "en": "Ice Smash",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7675,
+      "rowIndex": 7676,
       "section": "NormalText",
       "rawKey": "talent_name_5034",
       "en": "Triple Frozen",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7678,
+      "rowIndex": 7679,
       "section": "NormalText",
       "rawKey": "module_name_16090",
       "en": "Hunting Moment",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7679,
+      "rowIndex": 7680,
       "section": "NormalText",
       "rawKey": "module_name_16091",
       "en": "Soul Slayer",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7683,
+      "rowIndex": 7684,
       "section": "NormalText",
       "rawKey": "state_desc_33229_1",
       "en": "+(n)% DMG",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7685,
+      "rowIndex": 7686,
       "section": "NormalText",
       "rawKey": "benediction_desc_13601",
       "en": "+100% total DMG dealt by the demon spirit. +30% extra total DMG for each demonized enemy subdued, up to 400%",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7686,
+      "rowIndex": 7687,
       "section": "NormalText",
       "rawKey": "benediction_desc_13603",
       "en": "50% chance to drop an extra spirit egg after subduing a demonized enemies. 30% chance to get an occult scroll when hatching a demon spirit egg. 70% chance to get an occult scroll when hatching a rare spirit egg, with 50% chance to be an enhanced occult scroll",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7701,
+      "rowIndex": 7702,
       "section": "NormalText",
       "rawKey": "benediction_name_13601|state_name_33229",
       "en": "Power Surge",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7702,
+      "rowIndex": 7703,
       "section": "NormalText",
       "rawKey": "benediction_name_13602",
       "en": "Blood Purity",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7703,
+      "rowIndex": 7704,
       "section": "NormalText",
       "rawKey": "benediction_name_13603",
       "en": "Spirit Gifts",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7704,
+      "rowIndex": 7705,
       "section": "NormalText",
       "rawKey": "benediction_desc_13602",
       "en": "Obtained demon spirit will always have 1 legendary attribute. For each attribute, player and demon spirit final damage +8%, legendary attribute effect doubled",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7712,
+      "rowIndex": 7713,
       "section": "NormalText",
       "rawKey": "talent_desc_3502_1",
       "en": "+100% AoE DMG of Frost Burial. This AoE DMG can directly shatter \"Weak Spots\", and each broken \"Weak Spots\" deals an additional 50% AoE DMG",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7713,
+      "rowIndex": 7714,
       "section": "NormalText",
       "rawKey": "talent_desc_3502_2",
       "en": "+200% AoE DMG of Frost Burial. This AoE DMG can directly shatter \"Weak Spots\", and each broken \"Weak Spots\" deals an additional 100% AoE DMG",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7714,
+      "rowIndex": 7715,
       "section": "NormalText",
       "rawKey": "talent_desc_3502_3",
       "en": "+300% AoE DMG of Frost Burial. This AoE DMG can directly shatter \"Weak Spots\", and each broken \"Weak Spots\" deals an additional 150% AoE DMG",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7715,
+      "rowIndex": 7716,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3502_1",
       "en": "+100% AoE DMG. For each \"Weak Spot\" shattered, deals an additional 50% AoE DMG",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7716,
+      "rowIndex": 7717,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3502_2",
       "en": "+200% AoE DMG. For each \"Weak Spot\" shattered, deals an additional 100% AoE DMG",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7717,
+      "rowIndex": 7718,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3502_3",
       "en": "+300% AoE DMG. For each \"Weak Spot\" shattered, deals an additional 150% AoE DMG",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7733,
+      "rowIndex": 7734,
       "section": "NormalText",
       "rawKey": "state_desc_33251_1",
       "en": "+(n*4)% Movement speed, effect doubles in Ink Spirit state",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7734,
+      "rowIndex": 7735,
       "section": "NormalText",
       "rawKey": "state_desc_33116_1",
       "en": "+(n*1)% DMG",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7735,
+      "rowIndex": 7736,
       "section": "NormalText",
       "rawKey": "state_desc_33266_1|state_desc_33308_1",
       "en": "+(lvl*40)% DMG",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7736,
+      "rowIndex": 7737,
       "section": "NormalText",
       "rawKey": "state_desc_33271_1",
       "en": "+100% \"Ink Point\" gain",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7740,
+      "rowIndex": 7741,
       "section": "NormalText",
       "rawKey": "talent_name_3604",
       "en": "Ink Regeneration",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7741,
+      "rowIndex": 7742,
       "section": "NormalText",
       "rawKey": "talent_name_3605",
       "en": "Pause and Turn",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7742,
+      "rowIndex": 7743,
       "section": "NormalText",
       "rawKey": "talent_name_3617|state_name_33279",
       "en": "Rhythmic Breathing",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7743,
+      "rowIndex": 7744,
       "section": "NormalText",
       "rawKey": "talent_desc_3506_1",
       "en": "After causing Unbalanced, 1.5x DMG resistance increase for 5s",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7744,
+      "rowIndex": 7745,
       "section": "NormalText",
       "rawKey": "talent_desc_3506_2",
       "en": "After causing Unbalanced, 2x DMG resistance increase for 5s",

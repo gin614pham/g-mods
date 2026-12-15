@@ -185,6 +185,10 @@ test('End-to-end extract -> build -> XLSX OpenXML integrity verification', () =>
     assert.ok(fs.existsSync(built.xlsxPath));
     assert.ok(fs.existsSync(built.csvPath));
 
+    // Verify CSV starts with UTF-8 BOM (EF BB BF) for Gunfire Reborn SpecialText compatibility
+    const csvBuf = fs.readFileSync(built.csvPath);
+    assert.deepEqual([...csvBuf.subarray(0, 3)], [0xef, 0xbb, 0xbf]);
+
     // Verify XLSX zip contents match Gunfire Reborn OpenXML structure
     const entries = readZipEntriesText(built.xlsxPath);
     assert.ok(entries.has('xl/workbook.xml'));

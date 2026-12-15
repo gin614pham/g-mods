@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7662,
+      "rowIndex": 7663,
       "section": "NormalText",
       "rawKey": "weapon_name_1703",
       "en": "Starfly",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7663,
+      "rowIndex": 7664,
       "section": "NormalText",
       "rawKey": "weapon_desc_1703",
       "en": "Auto-lock target area and fire randomly distributed barrage\\n<sprite name=icon_wpskill>Resource Cap:$num. Skill DMG can charge weapon. When fully charged, enter enhanced mode, consuming energy to increase projectile count and RoF",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7666,
+      "rowIndex": 7667,
       "section": "NormalText",
       "rawKey": "bullet_name_4518",
       "en": "Scroll",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7676,
+      "rowIndex": 7677,
       "section": "NormalText",
       "rawKey": "inscription_desc_4966",
       "en": "+25% mark DMG each mark detonation on enemies in the domain, up to 300%",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7681,
+      "rowIndex": 7682,
       "section": "NormalText",
       "rawKey": "weapon_name_1701",
       "en": "Phoenix Roar",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7682,
+      "rowIndex": 7683,
       "section": "NormalText",
       "rawKey": "weapon_desc_1701",
       "en": "Attacks mark enemies. Targets take AoE DMG when hit by Phoenix Roar or skill DMG\\n<sprite name=icon_wpskill>Resource Cap:$num. Skill DMG can charge the weapon. When fully charged, expand a domain that auto-marks enemies within",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7684,
+      "rowIndex": 7685,
       "section": "NormalText",
       "rawKey": "weapon_name_1417",
       "en": "Tempest",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7689,
+      "rowIndex": 7690,
       "section": "NormalText",
       "rawKey": "inscription_desc_13075",
       "en": "Gain energy during weapon skill, consumption rate increases over time",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7700,
+      "rowIndex": 7701,
       "section": "NormalText",
       "rawKey": "inscription_desc_13076",
       "en": "During the weapon skill, higher energy consumption grants a faster firing rate (up to 150%)",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7711,
+      "rowIndex": 7712,
       "section": "NormalText",
       "rawKey": "weapon_desc_1417",
       "en": "Hit cause a small explosion and restore weapon ressources <sprite name=icon_wpskill>Resource Cap:$num. Hold to mark enemies, mark duration affected by attack speed. Release to deal massive DMG to the locked target",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7718,
+      "rowIndex": 7719,
       "section": "NormalText",
       "rawKey": "inscription_desc_4967",
       "en": "Hitting an enemy marks another enemy within 8 meters. Bullets can shuttle between up to 5 marked enemies",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7719,
+      "rowIndex": 7720,
       "section": "NormalText",
       "rawKey": "inscription_desc_4968",
       "en": "Each mark on an enemy grants +40% chance of lucky shot per hit when firing weapon skill, +30% at 3 marks",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7720,
+      "rowIndex": 7721,
       "section": "NormalText",
       "rawKey": "inscription_desc_4969",
       "en": "Lock-on time is reduced by 70%. Each enemy marked by alternate fire restores 7% weapon ressources.",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7721,
+      "rowIndex": 7722,
       "section": "NormalText",
       "rawKey": "inscription_desc_13077",
       "en": "+30% weapon energy cap, +20% chance for an extra projectile",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7722,
+      "rowIndex": 7723,
       "section": "NormalText",
       "rawKey": "inscription_desc_13080",
       "en": "+50% lucky shot chance when not using weapon skills",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7723,
+      "rowIndex": 7724,
       "section": "NormalText",
       "rawKey": "inscription_desc_13081",
       "en": "+30% hero skill DMG during weapon skill activation",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7724,
+      "rowIndex": 7725,
       "section": "NormalText",
       "rawKey": "inscription_desc_13082",
       "en": "+20% lucky shot chance each defeat/assist within 15s after using weapon skill, up to +100%",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7725,
+      "rowIndex": 7726,
       "section": "NormalText",
       "rawKey": "inscription_desc_13083",
       "en": "+30% lucky shot chance for 6s after using primary or secondary skill (up to 5 stacks)",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7726,
+      "rowIndex": 7727,
       "section": "NormalText",
       "rawKey": "inscription_desc_13084",
       "en": "+50% total DMG to enemies hit by hero skills within 5s",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7739,
+      "rowIndex": 7740,
       "section": "NormalText",
       "rawKey": "weapon_name_1017",
       "en": "Tracker",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7763,
+      "rowIndex": 7764,
       "section": "NormalText",
       "rawKey": "inscription_desc_13070",
       "en": "When firing additional projectiles, there is a chance to fire 1, 2, 3, or 6 extra projectiles",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7764,
+      "rowIndex": 7765,
       "section": "NormalText",
       "rawKey": "inscription_desc_13078",
       "en": "During non-weapon skills, weapon skill restores 30% energy cap for every 5 times of hero skill hit",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7765,
+      "rowIndex": 7766,
       "section": "NormalText",
       "rawKey": "inscription_desc_13085",
       "en": "After hitting weaknesses 10 times, the number of shots required to fire additional projectiles is reduced by 1 for 4s",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7875,
+      "rowIndex": 7876,
       "section": "NormalText",
       "rawKey": "inscription_desc_13086",
       "en": "+20% Weapon DMG for each enemy hit by hero skill (up to 100%, resets if hero skill misses)",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7876,
+      "rowIndex": 7877,
       "section": "NormalText",
       "rawKey": "inscription_desc_13087",
       "en": "During weapon skill duration, base Weapon DMG will continuously increase (+10% Weapon DMG per second, up to 100%)",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7877,
+      "rowIndex": 7878,
       "section": "NormalText",
       "rawKey": "inscription_desc_13088",
       "en": "+80% Base Weapon DMG of next hit for every 2 consecutive Lucky Shots",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7878,
+      "rowIndex": 7879,
       "section": "NormalText",
       "rawKey": "inscription_desc_13089",
       "en": "+100% Projectile speed, +30% Weapon DMG",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7890,
+      "rowIndex": 7891,
       "section": "NormalText",
       "rawKey": "inscription_desc_13079",
       "en": "25% chance to generate a sticky ball on the enemy upon dealing DMG. Sticky balls deal DMG every 0.5s for 3s (CD: 0.5s)",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7891,
+      "rowIndex": 7892,
       "section": "NormalText",
       "rawKey": "inscription_desc_13090",
       "en": "When attacking enemies within 10m, +35% Final Weapon DMG; When attacking enemies enemies beyond 10m, +30% Lucky Shot",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7892,
+      "rowIndex": 7893,
       "section": "NormalText",
       "rawKey": "inscription_desc_13094",
       "en": "(Gemini) Weapon skill resource cap will be a half of the sum of both weapons' caps. Obtain 1 stack for every 5% weapon skill resource cost.  +6% (up\\nto +150%) Final Weapon DMG for each stack  for 15s",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 7916,
+      "rowIndex": 7917,
       "section": "NormalText",
       "rawKey": "inscription_desc_13091",
       "en": "+25% Final Weapon DMG for each enemy within 8m (up to 100%)",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8153,
+      "rowIndex": 8154,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1017_3",
       "en": "Pulling Ability: Slight",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8289,
+      "rowIndex": 8290,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1017_1",
       "en": "Pulling Ability: Medium",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8290,
+      "rowIndex": 8291,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1017_2",
       "en": "Pulling Ability: Strong",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8303,
+      "rowIndex": 8304,
       "section": "NormalText",
       "rawKey": "weapon_desc_1704|weapon_desc_1710",
       "en": "Fires plum blossoms that slightly track enemies. Gains weapon resources when shooting or using Hero Skills\\n <sprite name=icon_wpskill>Resource cap: $num. Releases a shadow crane causing AoE damage",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8548,
+      "rowIndex": 8549,
       "section": "NormalText",
       "rawKey": "inscription_desc_13093",
       "en": "+25% total DMG and +10% AoE for each hit by shadow crane, up to 4 times",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8581,
+      "rowIndex": 8582,
       "section": "NormalText",
       "rawKey": "inscription_desc_13095",
       "en": "Shooting changes to fire 4 plum blossoms at 50% DMG, +1 Weapon Resource recovery for each shot",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8583,
+      "rowIndex": 8584,
       "section": "NormalText",
       "rawKey": "inscription_desc_13096",
       "en": "+100% Bubble expansion speed and total explosion DMG",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8638,
+      "rowIndex": 8639,
       "section": "NormalText",
       "rawKey": "inscription_desc_13099",
       "en": "The grenade will track enemies within a certain range after every bounce. Grenade DMG will not decrease after hitting enemies",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8649,
+      "rowIndex": 8650,
       "section": "NormalText",
       "rawKey": "inscription_desc_13098",
       "en": "After arrows hit enemy's weak point, generate extra arrows to attack weak points again",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8650,
+      "rowIndex": 8651,
       "section": "NormalText",
       "rawKey": "inscription_desc_13101",
       "en": "The shield will mark the enemy after blocking its attacks. +100% Lucky Shot Chance when dealing Weapon DMG to the marked enemy",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8652,
+      "rowIndex": 8653,
       "section": "NormalText",
       "rawKey": "weapon_desc_1418",
       "en": "Shoot water jets. Hitting enemies will attach a bubble to them. Continuous hits will cause the bubble to expand until it explodes.",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8664,
+      "rowIndex": 8665,
       "section": "NormalText",
       "rawKey": "inscription_desc_13103",
       "en": "-50% energy cost speed during shield deployment",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8694,
+      "rowIndex": 8695,
       "section": "NormalText",
       "rawKey": "inscription_desc_13102",
       "en": "Launch high-pressure water jet, +60% RoF.",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8718,
+      "rowIndex": 8719,
       "section": "NormalText",
       "rawKey": "weapon_name_1418",
       "en": "Clawspray",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8771,
+      "rowIndex": 8772,
       "section": "NormalText",
       "rawKey": "weapon_name_1704",
       "en": "Crane Chant",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8912,
+      "rowIndex": 8913,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1007_1",
       "en": "Press",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8913,
+      "rowIndex": 8914,
       "section": "NormalText",
       "rawKey": "weapon_shotstyle_1007_2",
       "en": "hold",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8920,
+      "rowIndex": 8921,
       "section": "NormalText",
       "rawKey": "inscription_desc_13097",
       "en": "For each 1% movement speed bonus, +1% Weapon Lucky Shot Chance (up to 120%)",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8979,
+      "rowIndex": 8980,
       "section": "NormalText",
       "rawKey": "weapon_desc_1107",
       "en": "<sprite name=icon_wpskill>Throw the weapon to create an explosion and consume all the Ammo in the magazine. The more Ammo remains in the magazine when thrown, the higher the DMG is.",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8981,
+      "rowIndex": 8982,
       "section": "NormalText",
       "rawKey": "weapon_desc_1516",
       "en": "Resource Cap: $num. Gain energy when hitting. When energy is full, fire tracking arrows",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 8984,
+      "rowIndex": 8985,
       "section": "NormalText",
       "rawKey": "inscription_desc_4970",
       "en": "Every 3 hits trigger 1 additional enhanced explosion with +100% DMG and +4m AoE",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9065,
+      "rowIndex": 9066,
       "section": "NormalText",
       "rawKey": "weapon_desc_1406",
       "en": "Guarantees Critical explosion DMG after hitting a weakness. Hitting a weakness or barrier causes a massive explosion.",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9067,
+      "rowIndex": 9068,
       "section": "NormalText",
       "rawKey": "inscription_desc_4910",
       "en": "When your weapon skills hit an enemy, resume half of the ammo spent to reserves and increase your next Weapon Skill damage by 30%.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9070,
+      "rowIndex": 9071,
       "section": "NormalText",
       "rawKey": "weapon_desc_1020",
       "en": "Store 50% of the current shot's DMG when shooting. After 10 shots, the next shot becomes a Power Shot: consume stored DMG to deal an equal amount of True DMG. If the Power Shot crits, the shot's damage is split equally among enemies within 10m of the target.",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9071,
+      "rowIndex": 9072,
       "section": "NormalText",
       "rawKey": "weapon_desc_1314",
       "en": "After every 8 shots, obtain random effect bonus",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9072,
+      "rowIndex": 9073,
       "section": "NormalText",
       "rawKey": "weapon_desc_1407",
       "en": "Shoots a gravity orb that pulls in nearby enemies and triggers multiple explosions on hit",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9125,
+      "rowIndex": 9126,
       "section": "NormalText",
       "rawKey": "bullet_name_4519",
       "en": "Cloud Pattern",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9126,
+      "rowIndex": 9127,
       "section": "NormalText",
       "rawKey": "bullet_name_4520",
       "en": "Spirit Seed",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9312,
+      "rowIndex": 9313,
       "section": "NormalText",
       "rawKey": "inscription_desc_13104",
       "en": "On Critical hit, +0.1x CritX for 5s. +5% stored damage ratio per 1x CritX",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9313,
+      "rowIndex": 9314,
       "section": "NormalText",
       "rawKey": "inscription_desc_13106",
       "en": "Stores 100% of the damage dealt per shot. Powerful Shot requirement reduced to 4.",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9314,
+      "rowIndex": 9315,
       "section": "NormalText",
       "rawKey": "inscription_desc_13107",
       "en": "Gain at least two effects simultaneously",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9315,
+      "rowIndex": 9316,
       "section": "NormalText",
       "rawKey": "inscription_desc_13108",
       "en": "Each draw effect gains extra boost: Projectiles +25%, Final DMG +50%, Explosion Range +2m",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9380,
+      "rowIndex": 9381,
       "section": "NormalText",
       "rawKey": "inscription_desc_13110",
       "en": "Weapon Skill can fires two waves of homing arrows",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9381,
+      "rowIndex": 9382,
       "section": "NormalText",
       "rawKey": "inscription_desc_13111",
       "en": "10% chance to fire 3 extra tracking arrows per shot",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9441,
+      "rowIndex": 9442,
       "section": "NormalText",
       "rawKey": "inscription_desc_13112",
       "en": "Element DMG dealt unaffected by Element counter; 50% chance to deal 1 extra hit per mark detonation",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9442,
+      "rowIndex": 9443,
       "section": "NormalText",
       "rawKey": "inscription_desc_13113",
       "en": "After 3 shots, next shot: chain limit +3, guaranteed to trigger Elemental Effect",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9456,
+      "rowIndex": 9457,
       "section": "NormalText",
       "rawKey": "weapon_desc_1602",
       "en": "<sprite name=icon_wpskill>Can be charged up to 3 times, each charge performs 5 forward thrusts",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9527,
+      "rowIndex": 9528,
       "section": "NormalText",
       "rawKey": "inscription_desc_13114",
       "en": "Scatter Projectiles +3; scatter range +100%",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9528,
+      "rowIndex": 9529,
       "section": "NormalText",
       "rawKey": "inscription_desc_13115",
       "en": "Weak points are exposed without aiming. After hitting an enemy, CritX +0.6x for 5s (up to 3.0x)",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9744,
+      "rowIndex": 9745,
       "section": "NormalText",
       "rawKey": "weapon_name_1217",
       "en": "Viper Sight",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9745,
+      "rowIndex": 9746,
       "section": "NormalText",
       "rawKey": "weapon_name_1314",
       "en": "Jackpot",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9746,
+      "rowIndex": 9747,
       "section": "NormalText",
       "rawKey": "weapon_name_1516|state_name_33768",
       "en": "Drift Shard",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9747,
+      "rowIndex": 9748,
       "section": "NormalText",
       "rawKey": "weapon_name_1709|state_name_33099",
       "en": "Armillary Sash",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9748,
+      "rowIndex": 9749,
       "section": "NormalText",
       "rawKey": "weapon_desc_1217",
       "en": "After triggering 3 Critical Hits, next Critical Hit fires a spread shot, dealing Critical DMG to the 3 nearest enemies within 8m of the target\\n<sprite name=icon_wpskill>While aiming, reveals weak points of enemies in sight",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9749,
+      "rowIndex": 9750,
       "section": "NormalText",
       "rawKey": "weapon_desc_1709",
       "en": "Shots chain to up to 3 enemies. On hit: enemy Obtain 1 Ping stack; on Elemental Effect: enemy Obtain 2 Ping stacks (max 8 stacks)\\n<sprite name=icon_wpskill>Detonate Ping. More Ping stacks = higher DMG, more hits\\n<sprite name=icon_wptype>Fire DMG|Corrosion DMG|Lightning DMG",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 9767,
+      "rowIndex": 9768,
       "section": "NormalText",
       "rawKey": "inscription_desc_13116",
       "en": "+10% RoF for 6s when all four shots hit (up to +50%)",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10581,
+      "rowIndex": 10582,
       "section": "NormalText",
       "rawKey": "weapon_desc_1316",
       "en": "Gain 1 stack of Enhance after hitting a weak spot. Enhance the next Weapon Skill, increasing DMG and area effects\\n<sprite name=icon_wpskill>Fire a saw blade that deals continuous DMG and Complete Reload",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10582,
+      "rowIndex": 10583,
       "section": "NormalText",
       "rawKey": "weapon_desc_1416",
       "en": "Charge to fire a laser that explodes upon hitting enemies. Weapon enters a charging state after firing\\n<sprite name=icon_wpskill>Activating at the right time will fire a sky laser at enemies hit by this shot",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10583,
+      "rowIndex": 10584,
       "section": "NormalText",
       "rawKey": "weapon_desc_1608",
       "en": "Quickly cleave enemies, hitting enemies restores Weapon Skill resource. Also restores Weapon Skill resource while moving.\\n<sprite name=icon_wpskill>Resource capacity: $num. After energy is fully charged, enter Enhanced Status to enhance attacks",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10584,
+      "rowIndex": 10585,
       "section": "NormalText",
       "rawKey": "weapon_desc_1513",
       "en": "After hitting a teammate, grant them a damage reduction Shield. When the Shield is applied or hit, it triggers 1 Lightning Chain\\n<sprite name=icon_wpskill>Max resources: $num. Charge when applying a Shield or scoring a Critical hit without aiming. Aiming and shooting consumes energy to Enhance the next shot with higher CritX. Upon hit, grant yourself a Shield and extend the duration of the ally with the shortest Shield duration. If an enemy is hit, all Shields trigger 1 Lightning Chain against them",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10770,
+      "rowIndex": 10771,
       "section": "NormalText",
       "rawKey": "weapon_name_1020",
       "en": "Purgator",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10841,
+      "rowIndex": 10842,
       "section": "NormalText",
       "rawKey": "weapon_name_1608|state_name_33886",
       "en": "Cloud Edge",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10882,
+      "rowIndex": 10883,
       "section": "NormalText",
       "rawKey": "inscription_desc_4945",
       "en": "+4m Bleed spread range. When Critical hit lands on an enemy, enemies within the spread range that are already Bleeding immediately take 3 ticks of Bleed DMG",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10883,
+      "rowIndex": 10884,
       "section": "NormalText",
       "rawKey": "inscription_desc_4946",
       "en": "Critical hit spreads Bleed 2 times. +50% Bleed DMG",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10884,
+      "rowIndex": 10885,
       "section": "NormalText",
       "rawKey": "inscription_desc_13121",
       "en": "After attack hits an enemy, +6% attack speed for 10s (up to 30%, up to 60% when in enhanced state).",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10885,
+      "rowIndex": 10886,
       "section": "NormalText",
       "rawKey": "inscription_desc_13122",
       "en": "Attacks can Cleave out sword energy with longer Range",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10886,
+      "rowIndex": 10887,
       "section": "NormalText",
       "rawKey": "inscription_desc_13123",
       "en": "Shooting hit triggers Reload Time -50%. After reloading, Lucky Shot Chance +50% for 5s (max 150%)",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10887,
+      "rowIndex": 10888,
       "section": "NormalText",
       "rawKey": "inscription_desc_13124",
       "en": "For every 2 Projectiles from this shot that hit an enemy, next shot's Projectiles +1 (max +8)",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10888,
+      "rowIndex": 10889,
       "section": "NormalText",
       "rawKey": "inscription_desc_13125",
       "en": "50% chance to produce 1 extra Starlight when hitting weak points. After Pick up, the Starlight bounces towards the enemy that produced it or the nearest enemy, dealing Critical DMG",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10889,
+      "rowIndex": 10890,
       "section": "NormalText",
       "rawKey": "inscription_desc_13126",
       "en": "-40% charge time. Gain Lucky Shot Chance based on charge time (Max 100%)",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 10890,
+      "rowIndex": 10891,
       "section": "NormalText",
       "rawKey": "inscription_desc_13127",
       "en": "If a shot at 100% charge deals a Critical hit, the next 5 shots are guaranteed to have 100% charge effect",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11325,
+      "rowIndex": 11326,
       "section": "NormalText",
       "rawKey": "weapon_desc_1215",
       "en": "After a Critical, drops 1 Starlight. Pick up to gain 1 stack of Starlight Enhancement: Attacks are guaranteed to be Critical with higher CritX, dealing Critical DMG to enemies within a certain range upon hit. Higher Starlight Enhancement stacks increase RoF",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11362,
+      "rowIndex": 11363,
       "section": "NormalText",
       "rawKey": "weapon_desc_1306",
       "en": "Shoots when pressing and releasing the Fire Button. After defeating an enemy or having 2 bullets from the same Magazine hit an enemy, the next reload's Reload Time is reduced by 50%",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11363,
+      "rowIndex": 11364,
       "section": "NormalText",
       "rawKey": "weapon_desc_1503",
       "en": "After charging, fires a powerful bolt. CritX increases with charge duration.",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11364,
+      "rowIndex": 11365,
       "section": "NormalText",
       "rawKey": "inscription_desc_4961",
       "en": "50% chance to drop 1 extra Star Radiance on Critical. After picking up Star Radiance, it bounces to the enemy who dropped it or the nearest enemy, dealing Critical DMG",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11367,
+      "rowIndex": 11368,
       "section": "NormalText",
       "rawKey": "inscription_desc_13128",
       "en": "For every 1 enemy hit by a single Explosion, the falling laser deals an additional instance of 60% Final DMG.",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11383,
+      "rowIndex": 11384,
       "section": "NormalText",
       "rawKey": "inscription_desc_13045",
       "en": "When Lightning Chain deals damage to the same enemy, the damage increases with each hit",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11384,
+      "rowIndex": 11385,
       "section": "NormalText",
       "rawKey": "inscription_desc_13130",
       "en": "Energy gain efficiency doubled. Each time you aim and shoot, consume up to 8 additional energy to Enhance the current shot and increase the Shield's damage reduction ratio",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11385,
+      "rowIndex": 11386,
       "section": "NormalText",
       "rawKey": "inscription_desc_13131",
       "en": "After the saw blade defeats a hit enemy, it deals DMG to surrounding enemies and gains 1 stack of Enhance",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11386,
+      "rowIndex": 11387,
       "section": "NormalText",
       "rawKey": "inscription_desc_13132",
       "en": "For each stack of Enhance, fire 1 additional saw blade when using Weapon Skill, but its final DMG is reduced",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11548,
+      "rowIndex": 11549,
       "section": "NormalText",
       "rawKey": "weapon_desc_1421",
       "en": "Charge to fire 1 sustained laser that deals multiple hits, with the last hit dealing the highest DMG\\n<sprite name=icon_wpskill>Resources limit: $num. Hits grant Weapon Recharge. When fully charged, activate the Enhanced state: laser DMG increased, and summons 4 Glow Sprites that attack alongside your shots",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11692,
+      "rowIndex": 11693,
       "section": "NormalText",
       "rawKey": "inscription_desc_4971",
       "en": "After charging, next shot projectile penetration +2, and deals additional DMG on hit",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11693,
+      "rowIndex": 11694,
       "section": "NormalText",
       "rawKey": "inscription_desc_4972",
       "en": "While charging, deal 5% Weapon DMG to enemies within 6 meters every 0.2s",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11694,
+      "rowIndex": 11695,
       "section": "NormalText",
       "rawKey": "inscription_desc_4973",
       "en": "-10% Charge time. +30% Lucky Shot Chance",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11695,
+      "rowIndex": 11696,
       "section": "NormalText",
       "rawKey": "inscription_desc_4974",
       "en": "Attack Range +2m. For every 1 enemy hit by a single attack, Lucky Shot Chance of next attack +30% (up to 100%)",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11696,
+      "rowIndex": 11697,
       "section": "NormalText",
       "rawKey": "inscription_desc_4975",
       "en": "When a single explosion hits 3 or more enemies, trigger 1 additional explosion",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11697,
+      "rowIndex": 11698,
       "section": "NormalText",
       "rawKey": "inscription_desc_4976",
       "en": "After reloading, +2m Explosion Range and +50% Lucky Shot Chance for the next shot",

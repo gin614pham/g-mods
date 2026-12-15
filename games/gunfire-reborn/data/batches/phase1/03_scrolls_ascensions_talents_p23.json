@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 11911,
+      "rowIndex": 11912,
       "section": "NormalText",
       "rawKey": "state_desc_39878_1",
       "en": "+(n)% All DMG Dealt",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11912,
+      "rowIndex": 11913,
       "section": "NormalText",
       "rawKey": "state_desc_39879_1",
       "en": "Weapon DMG of this shot +(dam*n)%",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11913,
+      "rowIndex": 11914,
       "section": "NormalText",
       "rawKey": "state_desc_39880_1",
       "en": "This shot's final DMG +(dam)%",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11914,
+      "rowIndex": 11915,
       "section": "NormalText",
       "rawKey": "state_desc_39883_1",
       "en": "Tornado damage interval -(dam)%",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11915,
+      "rowIndex": 11916,
       "section": "NormalText",
       "rawKey": "state_desc_39884_1",
       "en": "Skill Final DMG +(n/100)%",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11916,
+      "rowIndex": 11917,
       "section": "NormalText",
       "rawKey": "state_desc_39891_1",
       "en": "(5+n*lvl/100)% chance to gain +(dam/100)% Final DMG",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11917,
+      "rowIndex": 11918,
       "section": "NormalText",
       "rawKey": "state_desc_39892_1",
       "en": "Next Primary Skill DMG +(n*dam/100)%",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11918,
+      "rowIndex": 11919,
       "section": "NormalText",
       "rawKey": "state_desc_39894_1",
       "en": "Chain to (cdrate) additional enemies on hit, dealing (dam)% DMG",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11919,
+      "rowIndex": 11920,
       "section": "NormalText",
       "rawKey": "state_desc_39895_1",
       "en": "Primary Skill Cooldown Reduction +(n)%",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11920,
+      "rowIndex": 11921,
       "section": "NormalText",
       "rawKey": "state_desc_45222_1",
       "en": "+30% all DMG dealt for 3s after a Critical hit",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11921,
+      "rowIndex": 11922,
       "section": "NormalText",
       "rawKey": "benediction_name_13737",
       "en": "Jade Slot Expansion",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11922,
+      "rowIndex": 11923,
       "section": "NormalText",
       "rawKey": "benediction_name_13738",
       "en": "Jade Inlay Master",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11923,
+      "rowIndex": 11924,
       "section": "NormalText",
       "rawKey": "benediction_desc_13569",
       "en": "[<link=\"18\"><u>Star Pivot</u></link>] quantity limit +1. After triggering [Star Pivot] 200 times cumulatively, the quantity limit increases by 1 more. Once triggered, [Star Pivot] leaves a zone that can still be continuously triggered for 3s. Each time [Star Pivot] is triggered, [Star Toss] and [Star Pivot] deal +20% Final DMG (up to 200%), lasting 8s",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11924,
+      "rowIndex": 11925,
       "section": "NormalText",
       "rawKey": "benediction_desc_13737",
       "en": "Obtain 1 Soul Jade slot immediately upon first obtaining this Spiritual Blessing. +3 max Soul Jade slots, double the chance to unlock a new slot when inlaying a Soul Jade",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11925,
+      "rowIndex": 11926,
       "section": "NormalText",
       "rawKey": "benediction_desc_13738",
       "en": "+1 lockable Soul Jade, +1 selectable slot when Inlaying. Gain 10 Soul Jade Selection Pack Charge per Soul Jade Inlaid (includes Inlays before obtaining Spiritual Blessing)",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11961,
+      "rowIndex": 11962,
       "section": "NormalText",
       "rawKey": "state_desc_33041_1",
       "en": "Movement Speed + Ascension Level * 10%, Gain Ascension Level * 150 temporary Shield/Armor",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11962,
+      "rowIndex": 11963,
       "section": "NormalText",
       "rawKey": "state_desc_33995_1",
       "en": "Lucky Shot Chance +(n*25)%",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11963,
+      "rowIndex": 11964,
       "section": "NormalText",
       "rawKey": "state_desc_33996_1",
       "en": "+(n*dam)% Skill DMG",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11964,
+      "rowIndex": 11965,
       "section": "NormalText",
       "rawKey": "state_desc_34000_1",
       "en": "Weapon and Skill DMG increased by (n)%",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11968,
+      "rowIndex": 11969,
       "section": "NormalText",
       "rawKey": "relic_name_5893|suit_item_15325_4",
       "en": "Sandplate",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11969,
+      "rowIndex": 11970,
       "section": "NormalText",
       "rawKey": "relic_name_5894|state_name_1913|suit_item_15327_2",
       "en": "Fortune's Favor",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11970,
+      "rowIndex": 11971,
       "section": "NormalText",
       "rawKey": "relic_name_5895|suit_item_15313_1",
       "en": "Spark Touch",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11971,
+      "rowIndex": 11972,
       "section": "NormalText",
       "rawKey": "relic_name_5896|state_name_1918|suit_item_15311_1",
       "en": "Quickstep",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11972,
+      "rowIndex": 11973,
       "section": "NormalText",
       "rawKey": "relic_name_5897",
       "en": "Shadow Step",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11973,
+      "rowIndex": 11974,
       "section": "NormalText",
       "rawKey": "relic_name_5899|suit_item_15324_2",
       "en": "Mystic Token",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11974,
+      "rowIndex": 11975,
       "section": "NormalText",
       "rawKey": "relic_name_15901|state_name_1921",
       "en": "Rally Aura",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11975,
+      "rowIndex": 11976,
       "section": "NormalText",
       "rawKey": "relic_name_15902|state_name_1922|suit_item_15311_2",
       "en": "Reversal",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11976,
+      "rowIndex": 11977,
       "section": "NormalText",
       "rawKey": "relic_name_15903|state_name_1927|suit_item_15326_3|suit_item_15327_1",
       "en": "Reforge",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11977,
+      "rowIndex": 11978,
       "section": "NormalText",
       "rawKey": "relic_name_15906|suit_item_15312_1|suit_item_15321_2|seasonsuit_item_15237_2|suit_item_15326_4|suit_item_15327_3",
       "en": "Lucky Find",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11978,
+      "rowIndex": 11979,
       "section": "NormalText",
       "rawKey": "state_name_1924",
       "en": "Fire Expert",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11979,
+      "rowIndex": 11980,
       "section": "NormalText",
       "rawKey": "state_name_1925",
       "en": "Lightning Expert",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11980,
+      "rowIndex": 11981,
       "section": "NormalText",
       "rawKey": "state_name_1926",
       "en": "Corrosive Expert",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11981,
+      "rowIndex": 11982,
       "section": "NormalText",
       "rawKey": "state_name_39800|state_name_39830|state_name_39883|state_name_39884|state_name_39908|state_name_39909|s8ability_name_51749|s8ability_name_51854|s8ability_name_51867|s8ability_name_51868|s8ability_name_51869|s8ability_name_51870|s8ability_name_51877|s8ability_name_51878",
       "en": "WIND GOD Tornado Affix",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11982,
+      "rowIndex": 11983,
       "section": "NormalText",
       "rawKey": "state_name_39825|s8gemitem_name_2057|s8ability_name_51757",
       "en": "Soul Flow",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11983,
+      "rowIndex": 11984,
       "section": "NormalText",
       "rawKey": "state_name_39828|emoticon_name_1151|s8thirditem_name_1007|s8thirditem_name_1052|hallgoods_name_1109",
       "en": "POLE MONARCH Orb",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11984,
+      "rowIndex": 11985,
       "section": "NormalText",
       "rawKey": "state_name_39832|s8gemitem_name_2056|s8ability_name_51756",
       "en": "Spirit Cascade",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11985,
+      "rowIndex": 11986,
       "section": "NormalText",
       "rawKey": "state_name_39851|s8gemitem_name_2096|s8ability_name_51796",
       "en": "Spirit Charge",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11986,
+      "rowIndex": 11987,
       "section": "NormalText",
       "rawKey": "state_name_39852|s8gemitem_name_2101|s8ability_name_51801",
       "en": "Drain Shot",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11987,
+      "rowIndex": 11988,
       "section": "NormalText",
       "rawKey": "state_name_39853|s8gemitem_name_2067|s8ability_name_51767",
       "en": "Charge Critical",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11988,
+      "rowIndex": 11989,
       "section": "NormalText",
       "rawKey": "state_name_39856|s8ability_name_51770",
       "en": "Power Shot",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11989,
+      "rowIndex": 11990,
       "section": "NormalText",
       "rawKey": "state_name_39859|s8gemitem_name_2094|s8ability_name_51794",
       "en": "Focus Regeneration",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11990,
+      "rowIndex": 11991,
       "section": "NormalText",
       "rawKey": "state_name_39864|s8gemitem_name_2072|s8ability_name_51772",
       "en": "Blood Pact",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11991,
+      "rowIndex": 11992,
       "section": "NormalText",
       "rawKey": "state_name_39875|s8gemitem_name_2075|s8ability_name_51775",
       "en": "Soul Echo",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11992,
+      "rowIndex": 11993,
       "section": "NormalText",
       "rawKey": "state_name_39878|s8gemitem_name_2076|s8ability_name_51776",
       "en": "Damage Boost",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11993,
+      "rowIndex": 11994,
       "section": "NormalText",
       "rawKey": "state_name_39886|state_name_39888|state_name_39896|state_name_39901|s8ability_name_51733|s8ability_name_51739|s8ability_name_51750|s8ability_name_51851|s8ability_name_51852|s8ability_name_51871|s8ability_name_51872|s8ability_name_51873|s8ability_name_51874|s8ability_name_51875|s8ability_name_51876|s8gemitem_name_2039",
       "en": "LU WU Shield Affix",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11994,
+      "rowIndex": 11995,
       "section": "NormalText",
       "rawKey": "state_name_39891|s8gemitem_name_2082|s8ability_name_51782",
       "en": "Mana Focus",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11995,
+      "rowIndex": 11996,
       "section": "NormalText",
       "rawKey": "state_name_39892|s8gemitem_name_2083|s8ability_name_51783",
       "en": "Mana Infusion",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11996,
+      "rowIndex": 11997,
       "section": "NormalText",
       "rawKey": "state_name_39894|s8gemitem_name_2081|s8ability_name_51781",
       "en": "Ricochet Shot",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11997,
+      "rowIndex": 11998,
       "section": "NormalText",
       "rawKey": "state_name_39895|s8gemitem_name_2084|s8ability_name_51784|s9talisman_name_52221",
       "en": "Mana Haste",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11998,
+      "rowIndex": 11999,
       "section": "NormalText",
       "rawKey": "state_desc_1921_1",
       "en": "+(dam)% Movement Speed, +(lvl)% DMG Resistance",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 11999,
+      "rowIndex": 12000,
       "section": "NormalText",
       "rawKey": "state_desc_39800_1",
       "en": "Tordam+n*cdrate)%",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12000,
+      "rowIndex": 12001,
       "section": "NormalText",
       "rawKey": "state_desc_39810_1",
       "en": "+(n*dam/100)% Weapon DMG dealt",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12001,
+      "rowIndex": 12002,
       "section": "NormalText",
       "rawKey": "state_desc_39836_1",
       "en": "Weapon DMG has (dam)% chance to Critical",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12266,
+      "rowIndex": 12267,
       "section": "NormalText",
       "rawKey": "state_name_39876|state_name_39877|s8ability_name_51710|s8ability_name_51737|s8ability_name_51751|s8ability_name_51753|s8ability_name_51857|s8ability_name_51858|s8ability_name_51859|s8ability_name_51862|s8ability_name_51863|s8ability_name_51864|s8gemitem_name_2037",
       "en": "GLUTTONY'S Devour Affix",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12267,
+      "rowIndex": 12268,
       "section": "NormalText",
       "rawKey": "state_desc_39901_1",
       "en": "Consume 1 stack every 0.3s to summon 1 Bomber",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12293,
+      "rowIndex": 12294,
       "section": "NormalText",
       "rawKey": "state_desc_39749_1",
       "en": "Primary Skill DMG +(dam)%",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12325,
+      "rowIndex": 12326,
       "section": "NormalText",
       "rawKey": "state_name_39770|s8gemitem_name_2025|s8ability_name_51725|s9talisman_name_52226|s9talisman_name_52279|state_name_40109",
       "en": "Inner Force Recovery",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12336,
+      "rowIndex": 12337,
       "section": "NormalText",
       "rawKey": "relic_desc_15907_1",
       "en": "Automatically discard this Occult Scroll, and choose 1 to Obtain from 4 Random Scrolls",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12337,
+      "rowIndex": 12338,
       "section": "NormalText",
       "rawKey": "relic_desc_15907_2",
       "en": "Automatically discard this Occult Scroll, and choose 1 to Obtain from 8 Random Scrolls",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12339,
+      "rowIndex": 12340,
       "section": "NormalText",
       "rawKey": "state_desc_33967_1",
       "en": "[Note Bubble] Final DMG dealt +(n*dam/100)%",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12340,
+      "rowIndex": 12341,
       "section": "NormalText",
       "rawKey": "state_desc_34002_1",
       "en": "[Moonburst] Explosion Range increased by (RadiusAdd/100)%",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12341,
+      "rowIndex": 12342,
       "section": "NormalText",
       "rawKey": "state_desc_34007_1",
       "en": "Weapon and Skill DMG dealt +(ResDamAddFac*n/100)%",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12342,
+      "rowIndex": 12343,
       "section": "NormalText",
       "rawKey": "state_desc_39903_1",
       "en": "+(ST39903_DamRatio/100)% Skill DMG",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12343,
+      "rowIndex": 12344,
       "section": "NormalText",
       "rawKey": "state_desc_39904_1",
       "en": "+(ST39904_DamRatio/100)% Weapon DMG",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12344,
+      "rowIndex": 12345,
       "section": "NormalText",
       "rawKey": "state_desc_39905_1",
       "en": "+(dam/100)% Explosion abnormal DMG. Manipulation abnormal increases DMG taken by target by (dam/100)%. Miasma abnormal trigger frequency +(dam/100)%",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12345,
+      "rowIndex": 12346,
       "section": "NormalText",
       "rawKey": "state_desc_39914_1",
       "en": "+(ResAddDamRate/100)% Primary Skill DMG",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12346,
+      "rowIndex": 12347,
       "section": "NormalText",
       "rawKey": "state_desc_39915_1",
       "en": "Primary DMG +(dam)%",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12347,
+      "rowIndex": 12348,
       "section": "NormalText",
       "rawKey": "state_desc_39916_1",
       "en": "Cost (Cnt) Soul Pendant Energy when using or triggering a Secondary Skill, increasing this Secondary Skill DMG by (ResAddDamVal/100)%",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12348,
+      "rowIndex": 12349,
       "section": "NormalText",
       "rawKey": "benediction_desc_13572",
       "en": "For each stack of [Chain Blast] gained, [Note Bubble]'s Final DMG is increased by 5% (up to 300%) for 5s. For every 16 stacks of [Chain Blast] gained, gain 1 stack of [Chord]. When a [Note Bubble] disappears, there is a 15% chance to reappear; for every 100 explosions caused by [Note Bubble], this chance increases by 1% (up to +20%)",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12349,
+      "rowIndex": 12350,
       "section": "NormalText",
       "rawKey": "benediction_desc_13573",
       "en": "Each note fired increases note DMG by 8% (up to 1000%), lasting 5s. Gain 1 stack of count (up to 20) per note fired or per [Chord] stack consumed; when count is 4 or more, casting [Ensemble] enters [Rhapsody]\\nRhapsody: Cannot shoot; automatically fires notes at the nearest enemy, (count/4) notes per second (firing amount +100% per 50% charge speed bonus, or per [Piercing Note] level). Gain 1 [Chord] stack per 15 notes fired, lasting until [Ensemble] ends",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12350,
+      "rowIndex": 12351,
       "section": "NormalText",
       "rawKey": "benediction_desc_13574",
       "en": "During [Ensemble], weapon charge time is reduced by 40%, and the max charge Level is increased by 1 (for each charge Level completed, the weapon fires 1 extra shot when firing). Each charged shot reduces the duration of [Ensemble] by 15%. +2% Lucky Shot Chance per 1% charge speed bonus",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12425,
+      "rowIndex": 12426,
       "section": "NormalText",
       "rawKey": "talent_desc_3902_1",
       "en": "Shot Counts required to obtain [<link=\"19\"><u>Scattered Radiance</u></link>] -1. When consuming [Scattered Radiance], that shot deals +100% DMG",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12426,
+      "rowIndex": 12427,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3902_1",
       "en": "+100% DMG",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12429,
+      "rowIndex": 12430,
       "section": "NormalText",
       "rawKey": "relic_name_15907|suit_item_15313_5|suit_item_15326_2",
       "en": "Linglong Treasure Box",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12433,
+      "rowIndex": 12434,
       "section": "NormalText",
       "rawKey": "state_desc_34066_1",
       "en": "Notes gain +1 pierce. For every 2 notes released, [Ensemble] CD is reduced by 0.2s",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12434,
+      "rowIndex": 12435,
       "section": "NormalText",
       "rawKey": "state_desc_33972_1",
       "en": "[Note Bubble]'s chance to reappear after disappearing additionally increases by (n)%",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12435,
+      "rowIndex": 12436,
       "section": "NormalText",
       "rawKey": "state_desc_34008_1",
       "en": "Weapon and Skill DMG dealt +(dam*n)%",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12436,
+      "rowIndex": 12437,
       "section": "NormalText",
       "rawKey": "state_desc_34009_1",
       "en": "[Chord Strike] DMG +(8*n)%",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12437,
+      "rowIndex": 12438,
       "section": "NormalText",
       "rawKey": "state_desc_34012_1",
       "en": "A total of (n) [Moon Radiance] consumed during this Flight. When Flight ends, Refund (ReduceCDProb)% of Primary Skill CD",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12438,
+      "rowIndex": 12439,
       "section": "NormalText",
       "rawKey": "state_desc_34015_1",
       "en": "+(ResDamAdd/100)% DMG dealt, +(ResSpdAdd/100)% Movement Speed",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12439,
+      "rowIndex": 12440,
       "section": "NormalText",
       "rawKey": "state_desc_39920_1",
       "en": "Every 4 stacks accumulated, Obtain 1 Secondary Skill use",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12440,
+      "rowIndex": 12441,
       "section": "NormalText",
       "rawKey": "state_desc_39921_1",
       "en": "Secondary Skill final DMG +(ResDamRatio/100)%, range and target count +(ResRadiusRatio/100)%",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12441,
+      "rowIndex": 12442,
       "section": "NormalText",
       "rawKey": "state_desc_39923_1",
       "en": "Secondary Skill DMG +(FinalValue*n/100)%",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12442,
+      "rowIndex": 12443,
       "section": "NormalText",
       "rawKey": "state_desc_39925_1",
       "en": "Remaining Enhanced shots: (n)",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12443,
+      "rowIndex": 12444,
       "section": "NormalText",
       "rawKey": "state_desc_39936_1",
       "en": "Weapon Accuracy and Stability +(ResPrecisionAndStabilityAdd/100)%, Weapon DMG +(ResDamAdd/100)%",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12444,
+      "rowIndex": 12445,
       "section": "NormalText",
       "rawKey": "state_desc_39938_1",
       "en": "Next 1 [Spell] Sigil Art attack range +(ResRangeAdd/100)m",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12445,
+      "rowIndex": 12446,
       "section": "NormalText",
       "rawKey": "state_desc_39940_1",
       "en": "+(DamAdd/100)% next Weapon Skill DMG",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12446,
+      "rowIndex": 12447,
       "section": "NormalText",
       "rawKey": "state_desc_39942_1",
       "en": "Rage: (n)",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12481,
+      "rowIndex": 12482,
       "section": "NormalText",
       "rawKey": "sublime_name_6801",
       "en": "Lang Yao-Swift Strings",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12482,
+      "rowIndex": 12483,
       "section": "NormalText",
       "rawKey": "sublime_name_6802|state_name_33975",
       "en": "Lang Yao-Rhythm Armor",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12483,
+      "rowIndex": 12484,
       "section": "NormalText",
       "rawKey": "sublime_name_6803",
       "en": "Lang Yao-Echoing Decay",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12484,
+      "rowIndex": 12485,
       "section": "NormalText",
       "rawKey": "sublime_name_6804|state_name_34065|state_name_34066|state_name_34067",
       "en": "Lang Yao-Chosen Note",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12485,
+      "rowIndex": 12486,
       "section": "NormalText",
       "rawKey": "sublime_name_6805",
       "en": "Lang Yao - Endless Echo",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12486,
+      "rowIndex": 12487,
       "section": "NormalText",
       "rawKey": "monster_name_3001_39311|monstergallerycls_name_5009|monstergallery_name_3931|frame_name_2058",
       "en": "Zhulong",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12512,
+      "rowIndex": 12513,
       "section": "NormalText",
       "rawKey": "state_name_39925|s8ability_name_51886|s8ability_name_51887|s8ability_name_51888|s8ability_name_51889|s8ability_name_51890|s8ability_name_51891|s8ability_name_51892",
       "en": "GOLEM Laser Affix",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12513,
+      "rowIndex": 12514,
       "section": "NormalText",
       "rawKey": "state_desc_1935_1",
       "en": "Weapon RoF +(n*1)%",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12514,
+      "rowIndex": 12515,
       "section": "NormalText",
       "rawKey": "state_desc_34018_1",
       "en": "Lucky Shot Chance +(ResLuckyHitRatio/100)%",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12515,
+      "rowIndex": 12516,
       "section": "NormalText",
       "rawKey": "state_desc_34019_1",
       "en": "Weapon Stability +(n)%",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12516,
+      "rowIndex": 12517,
       "section": "NormalText",
       "rawKey": "state_desc_39945_1",
       "en": "Weapon Reload Time -(n)%",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12517,
+      "rowIndex": 12518,
       "section": "NormalText",
       "rawKey": "state_desc_39949_1",
       "en": "[Spell] Sigil Art base DMG +(n)% in total",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12518,
+      "rowIndex": 12519,
       "section": "NormalText",
       "rawKey": "benediction_desc_13739",
       "en": "[Spell] Sigil Art base DMG +100%. Each [Cloud Script] obtained (including those obtained before obtaining a Spiritual Blessing) additionally +30% Sigil Art base DMG (up to +300% extra). When the bonus reaches its cap, Projectiles +100%.",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12532,
+      "rowIndex": 12533,
       "section": "NormalText",
       "rawKey": "state_desc_39950_1",
       "en": "Elemental counter effect +(ElementRestraint/100)%",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12533,
+      "rowIndex": 12534,
       "section": "NormalText",
       "rawKey": "state_desc_39951_1",
       "en": "[Survival] Sigil Art base value +n",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12537,
+      "rowIndex": 12538,
       "section": "NormalText",
       "rawKey": "state_desc_39953_1",
       "en": "Leftmost [Spell] Sigil Art base DMG +(DamAdd/100)",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12538,
+      "rowIndex": 12539,
       "section": "NormalText",
       "rawKey": "state_desc_39955_1",
       "en": "Sigil Art base DMG +(AddAtt/100)%, Projectiles +(AddTrajectory/100)%",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12543,
+      "rowIndex": 12544,
       "section": "NormalText",
       "rawKey": "talent_desc_3908_1",
       "en": "[Star Toss] capacity +3. Each time 2 [<link=\"18\"><u>Star Pivot</u></link>]s dissipate, recover 1 use of [Star Toss] and 5 [Moon Radiance]",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12544,
+      "rowIndex": 12545,
       "section": "NormalText",
       "rawKey": "talent_desc_3908_2",
       "en": "[Star Toss] capacity +6. For every 1 [ <link=\"18\"><u>Star Pivot</u></link> ] that dissipates, restore 1 use of [Star Toss] and 5 [Moon Radiance]",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12545,
+      "rowIndex": 12546,
       "section": "NormalText",
       "rawKey": "talent_desc_3908_3",
       "en": "+9 [Star Toss] capacity. Each time a [<link=\"18\"><u>Star Pivot</u></link>] dissipates, restore 2 [Star Toss] Uses and 10 [Moon Radiance]",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12546,
+      "rowIndex": 12547,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3908_1",
       "en": "Capacity +3. Per 2 [Star Pivot]s dissipated, restore 1 use of [Star Toss] and 5 points of [Moon Radiance]",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12547,
+      "rowIndex": 12548,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3908_2",
       "en": "Capacity +6. Per 1 [Star Pivot] dissipated, restore 1 use of [Star Toss] and 5 [Moon Radiance]",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12548,
+      "rowIndex": 12549,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3908_3",
       "en": "Capacity +9. For each [Star Pivot] that dissipates, restore 2 Uses of [Star Toss] and 10 [Moon Radiance]",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12549,
+      "rowIndex": 12550,
       "section": "NormalText",
       "rawKey": "talent_intro_3908",
       "en": "[Star Toss] capacity limit increased. Each time a certain number of [Star Pivots] dissipate, restore a certain number of [Star Toss] Uses and a certain amount of [Moon Radiance]",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12550,
+      "rowIndex": 12551,
       "section": "NormalText",
       "rawKey": "state_desc_34022_1",
       "en": "+(n)% Skill DMG",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12551,
+      "rowIndex": 12552,
       "section": "NormalText",
       "rawKey": "state_desc_34026_1",
       "en": "+(DamMul/100)% DMG dealt by [Note Bubbles]",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12552,
+      "rowIndex": 12553,
       "section": "NormalText",
       "rawKey": "state_desc_39958_1",
       "en": "Elemental Effect Chance +(n)%",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12553,
+      "rowIndex": 12554,
       "section": "NormalText",
       "rawKey": "state_desc_39960_1",
       "en": "+(DamValue/100)% Weapon DMG, +(CritValue/10000)x CritX, +(LuckyValue)% Lucky Shot Chance",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12567,
+      "rowIndex": 12568,
       "section": "NormalText",
       "rawKey": "state_name_34015|suit_name_15311",
       "en": "Tide Steps",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12568,
+      "rowIndex": 12569,
       "section": "NormalText",
       "rawKey": "state_name_34022|suit_name_15324",
       "en": "Spirit Conflux",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12569,
+      "rowIndex": 12570,
       "section": "NormalText",
       "rawKey": "state_name_39970|state_name_39983|s8ability_name_51845|s8ability_name_51846",
       "en": "ICHTHYOSAURUS Corrosion Orb Affix",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12570,
+      "rowIndex": 12571,
       "section": "NormalText",
       "rawKey": "state_name_39987|s8gemitem_name_2108|s8ability_name_51808",
       "en": "Health Fodder",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12571,
+      "rowIndex": 12572,
       "section": "NormalText",
       "rawKey": "state_name_39988|s8gemitem_name_2109|s8ability_name_51809",
       "en": "Movement Speed Fodder",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12572,
+      "rowIndex": 12573,
       "section": "NormalText",
       "rawKey": "state_desc_34029_1",
       "en": "[Note Bubble] DMG increased by (MuscDamAdd/100)%",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12573,
+      "rowIndex": 12574,
       "section": "NormalText",
       "rawKey": "state_desc_34031_1",
       "en": "[Note Bubble] DMG +(lvl/10000)%, Range +(dam/10000)%",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12574,
+      "rowIndex": 12575,
       "section": "NormalText",
       "rawKey": "state_desc_34036_1",
       "en": "Have accumulated (n) stacks of [Chord], reducing the duration needed for CD [Refund] by (dam)s",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12575,
+      "rowIndex": 12576,
       "section": "NormalText",
       "rawKey": "state_desc_39962_1",
       "en": "Next Weapon Skill DMG fires (n) extra projectiles",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12576,
+      "rowIndex": 12577,
       "section": "NormalText",
       "rawKey": "state_desc_39966_1",
       "en": "+(n*dam/100)% Secondary Skill DMG",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12577,
+      "rowIndex": 12578,
       "section": "NormalText",
       "rawKey": "state_desc_39970_1",
       "en": "+(dam/100)% Movement Speed, +(lvl/100)% DMG Resistance",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12578,
+      "rowIndex": 12579,
       "section": "NormalText",
       "rawKey": "state_desc_39973_1",
       "en": "Weapon Skill resources consumed: (n)",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12579,
+      "rowIndex": 12580,
       "section": "NormalText",
       "rawKey": "state_desc_39979_1",
       "en": "+(FinalValue*n/100)% Primary Skill DMG",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12580,
+      "rowIndex": 12581,
       "section": "NormalText",
       "rawKey": "state_desc_39982_1",
       "en": "+(n)% Explosion Range",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12581,
+      "rowIndex": 12582,
       "section": "NormalText",
       "rawKey": "state_desc_39983_1",
       "en": "+ (DebuffProbMul/100)% Elemental Effect Chance of Secondary Skill, + (DamMul/100)% Secondary Skill DMG",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12582,
+      "rowIndex": 12583,
       "section": "NormalText",
       "rawKey": "state_desc_39985_1",
       "en": "Next use of Primary Skill deals (dam) extra hits of (lvl/100)% DMG",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12583,
+      "rowIndex": 12584,
       "section": "NormalText",
       "rawKey": "state_desc_39986_1",
       "en": "Summons Max HP, size, Attack Range, and Final DMG +(n*addrate/100)%",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12584,
+      "rowIndex": 12585,
       "section": "NormalText",
       "rawKey": "state_desc_39987_1",
       "en": "Max HP +(ST39987_AddRatio/100)",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12585,
+      "rowIndex": 12586,
       "section": "NormalText",
       "rawKey": "state_desc_39988_1",
       "en": "Movement Speed +(ST39988_AddRatio/100)%",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12586,
+      "rowIndex": 12587,
       "section": "NormalText",
       "rawKey": "state_desc_39991_1",
       "en": "Dealing DMG to Normal enemies/Elites with max HP below (n)% executes them. +(DamMul/100)% final DMG to Bosses",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12587,
+      "rowIndex": 12588,
       "section": "NormalText",
       "rawKey": "state_desc_39992_1",
       "en": "+(dam/100)% DMG dealt",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12588,
+      "rowIndex": 12589,
       "section": "NormalText",
       "rawKey": "state_desc_40008_1",
       "en": "+(FinalValue/100)% Fire DMG",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12589,
+      "rowIndex": 12590,
       "section": "NormalText",
       "rawKey": "state_desc_40009_1",
       "en": "+(FinalValue/100)% Lightning DMG",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12590,
+      "rowIndex": 12591,
       "section": "NormalText",
       "rawKey": "state_desc_40010_1",
       "en": "+(FinalValue/100)% Corrosion DMG",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12591,
+      "rowIndex": 12592,
       "section": "NormalText",
       "rawKey": "benediction_desc_13575",
       "en": "The charge speed bonus provided by [Chord] is increased by 30%, [Ensemble]'s duration and CD are increased by 100%. Per [Chord] stack consumed, [Ensemble]'s CD is reduced by 0.5s",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12655,
+      "rowIndex": 12656,
       "section": "NormalText",
       "rawKey": "talent_desc_2616_1",
       "en": "Each [Chord] stack gained grants +10% Skill DMG (up to 120%) for 6s",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12656,
+      "rowIndex": 12657,
       "section": "NormalText",
       "rawKey": "talent_desc_3913_1",
       "en": "[<link=\"20\"><u>Phantom Moon</u></link>] and [Moonburst] deal +150% Base DMG",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12657,
+      "rowIndex": 12658,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_2616_1",
       "en": "+10% skill DMG (up to 120%)",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12658,
+      "rowIndex": 12659,
       "section": "NormalText",
       "rawKey": "state_desc_34037_1",
       "en": "[Ensemble]'s CD is reduced by (n/100)s",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12672,
+      "rowIndex": 12673,
       "section": "NormalText",
       "rawKey": "benediction_desc_13571",
       "en": "During Flight, when [Moon Radiance] is above 50, cast the Primary Skill to enter [Moonfall]\\nMoonfall: consumes 15 [Moon Radiance] per second, giving [<link=\"20\"><u>Phantom Moon</u></link>] +1 projectile and +100% attack speed; [Phantom Moon] base DMG +100, and its projectiles also damage enemies within 3m. Every 4s this state lasts grants 1 stack (max 4 stacks); each stack increases the per-second [Moon Radiance] cost by 10, the Final DMG dealt by [Phantom Moon] by 100%, and projectiles fired by +1. Resets when exiting [Moonfall]. Casting again exits [Moonfall]",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12692,
+      "rowIndex": 12693,
       "section": "NormalText",
       "rawKey": "talent_desc_3915_1",
       "en": "During Flight, after obtaining 100 [Moon Radiance] in total, Level Up by 1. Upgrades are reset when Flight ends\\nLevel 1 upgrade: [<link=\"20\"><u>Phantom Moon</u></link>] attack speed +25%, and [Moonburst] additionally causes 1 Explosion dealing 50% Final DMG",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12693,
+      "rowIndex": 12694,
       "section": "NormalText",
       "rawKey": "talent_desc_3915_3",
       "en": "Upon entering Flight, immediately gain 50 [Moon Radiance] and perform Level 1 Level Up. During Flight, after accumulating 150/200 [Moon Radiance], perform Level 2/3 Level Up; resets when Flight ends\\nLevel 3 Level Up: Level 1 and Level 2 Level Up effects are doubled",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12698,
+      "rowIndex": 12699,
       "section": "NormalText",
       "rawKey": "state_name_40042|s8specialpassive_name_52702",
       "en": "Tempered Soul Seal",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12699,
+      "rowIndex": 12700,
       "section": "NormalText",
       "rawKey": "state_name_40058|s8gemitem_name_2112|s8ability_name_51812",
       "en": "Shield Padding",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12700,
+      "rowIndex": 12701,
       "section": "NormalText",
       "rawKey": "state_name_40062|s8gemitem_name_2113|s8ability_name_51813",
       "en": "Element Padding",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12701,
+      "rowIndex": 12702,
       "section": "NormalText",
       "rawKey": "state_name_40065|s8gemitem_name_2114|s8ability_name_51814",
       "en": "Arcane Echo",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12702,
+      "rowIndex": 12703,
       "section": "NormalText",
       "rawKey": "state_desc_34040_1",
       "en": "Secondary Skill final DMG +(TotalAddDam)%",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12703,
+      "rowIndex": 12704,
       "section": "NormalText",
       "rawKey": "state_desc_34042_1",
       "en": "Obtain 1 stack of [Chord] every 3s",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12704,
+      "rowIndex": 12705,
       "section": "NormalText",
       "rawKey": "state_desc_34043_1",
       "en": "Secondary Skill final DMG +(AddAtt/100)%",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12705,
+      "rowIndex": 12706,
       "section": "NormalText",
       "rawKey": "state_desc_34046_1",
       "en": "Charged Shell DMG and range +(n*dam)%",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12706,
+      "rowIndex": 12707,
       "section": "NormalText",
       "rawKey": "state_desc_34048_1",
       "en": "[Chord Strike]'s Final DMG +(n*5)%",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12707,
+      "rowIndex": 12708,
       "section": "NormalText",
       "rawKey": "state_desc_34051_1",
       "en": "Next shot's final DMG +(n*10)%, Explosion Range +(n*5)%",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12708,
+      "rowIndex": 12709,
       "section": "NormalText",
       "rawKey": "state_desc_34055_1",
       "en": "+(n)% DMG dealt",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12709,
+      "rowIndex": 12710,
       "section": "NormalText",
       "rawKey": "state_desc_34057_1",
       "en": "Currently consumed energy: (n)",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12710,
+      "rowIndex": 12711,
       "section": "NormalText",
       "rawKey": "state_desc_34059_1",
       "en": "[Star Pivot]s have been triggered (n) times in total",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12711,
+      "rowIndex": 12712,
       "section": "NormalText",
       "rawKey": "state_desc_39917_1",
       "en": "Skill DMG +(FinalValue/100)%",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12712,
+      "rowIndex": 12713,
       "section": "NormalText",
       "rawKey": "state_desc_40019_1",
       "en": "-(n)% Weapon Resources cap",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12713,
+      "rowIndex": 12714,
       "section": "NormalText",
       "rawKey": "state_desc_40020_1",
       "en": "-(n)% Primary Skill CD",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12714,
+      "rowIndex": 12715,
       "section": "NormalText",
       "rawKey": "state_desc_40021_1",
       "en": "+(FinalValue/100)% Secondary Skill range and target count",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12715,
+      "rowIndex": 12716,
       "section": "NormalText",
       "rawKey": "state_desc_40023_1|state_desc_39952_1",
       "en": "Primary Skill DMG +(n)%",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12716,
+      "rowIndex": 12717,
       "section": "NormalText",
       "rawKey": "state_desc_40025_1",
       "en": "+(n/100)% Secondary Skill range and target count",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12717,
+      "rowIndex": 12718,
       "section": "NormalText",
       "rawKey": "state_desc_40026_1",
       "en": "Stacks triggered: (n)",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12718,
+      "rowIndex": 12719,
       "section": "NormalText",
       "rawKey": "state_desc_40027_1",
       "en": "Triggered (n) times, discards itself after (TriggerCnt) total triggers, Obtain Cloud Script [Copper Firepower]",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12719,
+      "rowIndex": 12720,
       "section": "NormalText",
       "rawKey": "state_desc_40028_1|state_desc_40120_1",
       "en": "+(FinalValue/100)% final DMG dealt",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12720,
+      "rowIndex": 12721,
       "section": "NormalText",
       "rawKey": "state_desc_40029_1",
       "en": "+(FinalValue) temporary Weapon Level",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12721,
+      "rowIndex": 12722,
       "section": "NormalText",
       "rawKey": "state_desc_40030_1",
       "en": "+(FinalValue/100)% RoF",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12722,
+      "rowIndex": 12723,
       "section": "NormalText",
       "rawKey": "state_desc_40031_1",
       "en": "Restores (FinalValue/100)% of Magazine Ammo per second",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12723,
+      "rowIndex": 12724,
       "section": "NormalText",
       "rawKey": "state_desc_40032_1",
       "en": "Restores (FinalValue/100)% of Weapon Resources per second",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12724,
+      "rowIndex": 12725,
       "section": "NormalText",
       "rawKey": "state_desc_40033_1",
       "en": "Restores 1 Secondary Skill use every (FinalInterval/100) seconds",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12725,
+      "rowIndex": 12726,
       "section": "NormalText",
       "rawKey": "state_desc_40034_1",
       "en": "Max HP +(AddHPMax/100), DMG +(DamRatio/100)%",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12726,
+      "rowIndex": 12727,
       "section": "NormalText",
       "rawKey": "state_desc_40035_1",
       "en": "(FinalValue)% chance to trigger a Critical hit when firing",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12727,
+      "rowIndex": 12728,
       "section": "NormalText",
       "rawKey": "state_desc_40036_1",
       "en": "+(FinalValue/100)% final DMG dealt to enemies within (Scope) m",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12728,
+      "rowIndex": 12729,
       "section": "NormalText",
       "rawKey": "state_desc_40037_1",
       "en": "-(CDReduce/100)% Primary Skill CD, +(DamMul/100)% Primary Skill DMG, +(SpeedMul/100)% Movement Speed",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12729,
+      "rowIndex": 12730,
       "section": "NormalText",
       "rawKey": "state_desc_40039_1",
       "en": "(ResExtDamRate/100)% chance to deal 1 extra hit of DMG when Skills and Sigil Arts deal DMG",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12730,
+      "rowIndex": 12731,
       "section": "NormalText",
       "rawKey": "state_desc_40042_1",
       "en": "Padding Soul Jades have been switched (n) times, +(TotalAddProb/100)% to the values provided by padding Soul Jades",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12731,
+      "rowIndex": 12732,
       "section": "NormalText",
       "rawKey": "state_desc_40046_1",
       "en": "Restores (FinalValue/100) HP per second",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12732,
+      "rowIndex": 12733,
       "section": "NormalText",
       "rawKey": "state_desc_40047_1",
       "en": "Restores (FinalValue/100) Shield/Armor per second",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12733,
+      "rowIndex": 12734,
       "section": "NormalText",
       "rawKey": "state_desc_40052_1",
       "en": "About to exit Flight",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12734,
+      "rowIndex": 12735,
       "section": "NormalText",
       "rawKey": "state_desc_40055_1",
       "en": "Triggered (n) times. After (TriggerCnt) total triggers, discards itself and Obtain 2 [Curiosity Box], also Obtain Cloud Script [Occult Firepower]",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12735,
+      "rowIndex": 12736,
       "section": "NormalText",
       "rawKey": "state_desc_40056_1",
       "en": "Triggered (n) times. After (TriggerCnt) total triggers, discards itself and Obtain Cloud Script [Life Firepower]",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12736,
+      "rowIndex": 12737,
       "section": "NormalText",
       "rawKey": "state_desc_40057_1",
       "en": "+(n)% base value of [Boon] Sigil Arts",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12737,
+      "rowIndex": 12738,
       "section": "NormalText",
       "rawKey": "state_desc_40058_1",
       "en": "+(ST40058_DefendAdd/100+ST40058_DefendAdd*ExtRatio/1000000) Shield/Armor cap",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12738,
+      "rowIndex": 12739,
       "section": "NormalText",
       "rawKey": "state_desc_40062_1",
       "en": "+(ST40062_DamRatio/100+ST40062_DamRatio*ExtRatio/1000000)% Elemental Damage",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12739,
+      "rowIndex": 12740,
       "section": "NormalText",
       "rawKey": "state_desc_40063_1",
       "en": "+(n*PerDamRatio)% DMG dealt",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12740,
+      "rowIndex": 12741,
       "section": "NormalText",
       "rawKey": "state_desc_40065_1",
       "en": "Equipped (CurLevel1RelicNum) Normal Occult Scrolls and (CurLevel2RelicNum) Enhanced Occult Scrolls, +(ResDamAdd/100)% DMG",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12741,
+      "rowIndex": 12742,
       "section": "NormalText",
       "rawKey": "state_desc_40067_1",
       "en": "+(CritValue/10000)x CritX, (CritRate/100)% chance to land a Critical hit when firing",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12742,
+      "rowIndex": 12743,
       "section": "NormalText",
       "rawKey": "state_desc_40068_1",
       "en": "The number of projectiles fired by the next [Bullet Rain Sigil] +(TrajectoryMul/100)%",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12743,
+      "rowIndex": 12744,
       "section": "NormalText",
       "rawKey": "state_desc_40069_1",
       "en": "Next [Spirit Sigil] launches +(TrajectoryMul/100)% Projectiles",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12744,
+      "rowIndex": 12745,
       "section": "NormalText",
       "rawKey": "state_desc_40070_1",
       "en": "Restores (FinalValue/100) [Rage] per second, [Rage] limit +(FinalExtraValue)",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12745,
+      "rowIndex": 12746,
       "section": "NormalText",
       "rawKey": "state_desc_40071_1",
       "en": "All enemies within the affected area, except Mystic Steles, have their minimum HP set to 1",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12746,
+      "rowIndex": 12747,
       "section": "NormalText",
       "rawKey": "state_desc_40073_1",
       "en": "The next [Meteor Sigil] additionally summons (n) Small Meteors",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12747,
+      "rowIndex": 12748,
       "section": "NormalText",
       "rawKey": "state_desc_40079_1",
       "en": "Copper Bomb Explosion Range +(ResRadiusMul/100)%; Final DMG +(ResDamMul/100)%",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12748,
+      "rowIndex": 12749,
       "section": "NormalText",
       "rawKey": "state_desc_40084_1",
       "en": "+(FinalValue/100)% Primary Skill duration",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12749,
+      "rowIndex": 12750,
       "section": "NormalText",
       "rawKey": "benediction_desc_13740",
       "en": "Upon first obtaining this Spiritual Blessing, immediately Obtain 1 [<link=\"15\"><u>Copy Sigil</u></link>] of Legendary quality. Gain 1 extra Sigil Art slot",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12764,
+      "rowIndex": 12765,
       "section": "NormalText",
       "rawKey": "module_desc_16108",
       "en": "Gain 1 [Chord] stack every 3s. Every 6 [Chord] stacks gained restores 20% Shield",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12765,
+      "rowIndex": 12766,
       "section": "NormalText",
       "rawKey": "module_desc_16109",
       "en": "-3s [Ensemble] CD, with an additional -0.1s per Level Up",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12766,
+      "rowIndex": 12767,
       "section": "NormalText",
       "rawKey": "module_desc_16110",
       "en": "Per 5 enemies defeated: if in Flight, Flight duration is extended by 1s; if not in Flight, the next Flight's duration is extended by 1s",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12767,
+      "rowIndex": 12768,
       "section": "NormalText",
       "rawKey": "module_desc_16111",
       "en": "During Flight, additionally recover 2 [Moon Radiance] per second, +30% DMG Resistance",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12768,
+      "rowIndex": 12769,
       "section": "NormalText",
       "rawKey": "monster_name_3001_24251|monstergallerycls_name_3030|monstergallery_name_2430",
       "en": "Lava Spiderling",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12769,
+      "rowIndex": 12770,
       "section": "NormalText",
       "rawKey": "monster_name_3001_39321",
       "en": "Time-Lost Phantom - LU WU",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12770,
+      "rowIndex": 12771,
       "section": "NormalText",
       "rawKey": "monster_name_3001_39331",
       "en": "Time-Lost Phantom - WIND GOD",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12771,
+      "rowIndex": 12772,
       "section": "NormalText",
       "rawKey": "monster_name_3001_39341",
       "en": "Time-Lost Phantom - POLE MONARCH",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12784,
+      "rowIndex": 12785,
       "section": "NormalText",
       "rawKey": "state_desc_40050_1",
       "en": "Spell cooldown speed +(ReduceRate)%",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12787,
+      "rowIndex": 12788,
       "section": "NormalText",
       "rawKey": "state_desc_40086_1",
       "en": "Actively using Secondary Skill consumes all stacks, with each stack consumed granting +(AddAttr/100)% Secondary Skill DMG",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12788,
+      "rowIndex": 12789,
       "section": "NormalText",
       "rawKey": "state_desc_40087_1",
       "en": "During [Fury], Final DMG additionally +(ResDamAdd/100)%, Movement Speed additionally +(ResSpeedAdd/100)%",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12789,
+      "rowIndex": 12790,
       "section": "NormalText",
       "rawKey": "state_desc_40090_1",
       "en": "+(ResAttMul/100)% Sigil Art base DMG",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12794,
+      "rowIndex": 12795,
       "section": "NormalText",
       "rawKey": "state_name_40034|state_name_40050|state_name_40079",
       "en": "Lucky Dragon Qian Entry",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12795,
+      "rowIndex": 12796,
       "section": "NormalText",
       "rawKey": "state_desc_40091_1",
       "en": "After using Primary Skill, (RandomRatio)% chance to reset Primary Skill CD",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12806,
+      "rowIndex": 12807,
       "section": "NormalText",
       "rawKey": "benediction_desc_13741",
       "en": "Upon first obtaining this Spiritual Blessing, immediately obtain 1 random Mythic-quality [Sigil Art] and 1 Mythic-quality [Cloud Script]. Mythic-quality [Cloud Script] can be reset at the Sigil Merchant",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12812,
+      "rowIndex": 12813,
       "section": "NormalText",
       "rawKey": "state_desc_40089_1",
       "en": "+(FinalValue/100)% Secondary Skill base DMG",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12816,
+      "rowIndex": 12817,
       "section": "NormalText",
       "rawKey": "talent_desc_3904_1",
       "en": "Gain 1 count stack upon obtaining 2 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>]. Weapons can consume count stacks to keep firing when the Magazine is empty. Per count stack consumed, Flight duration is extended by 1s (up to 5s)",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12817,
+      "rowIndex": 12818,
       "section": "NormalText",
       "rawKey": "talent_desc_3904_2",
       "en": "When obtaining 2 stacks of [ <link=\"19\"><u>Scattered Radiance</u></link> ], gain 2 counts. The Weapon can consume counts to keep firing when the Magazine is empty. Each count consumed extends Flight time by 1s (up to 10s)",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12818,
+      "rowIndex": 12819,
       "section": "NormalText",
       "rawKey": "talent_desc_3904_3",
       "en": "Gain 3 stacks of count when obtaining 2 stacks of [<link=\"19\"><u>Scattered Radiance</u></link>]. Weapon can consume count to continue firing when Magazine is empty. Per 1 count consumed, Flight time is extended by 1s (up to 15s)",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12819,
+      "rowIndex": 12820,
       "section": "NormalText",
       "rawKey": "talent_briefdesc_3904_1",
       "en": "Gain 1 stack of count per 2 [Scattered Radiance] stacks obtained. Flight time extended by up to 5s",

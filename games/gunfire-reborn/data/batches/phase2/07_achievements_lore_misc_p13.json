@@ -2,10 +2,10 @@
   "batchId": "07_achievements_lore_misc_p13",
   "phase": "phase2",
   "category": "07_achievements_lore_misc",
-  "count": 87,
+  "count": 88,
   "items": [
     {
-      "rowIndex": 12903,
+      "rowIndex": 12904,
       "section": "NormalText",
       "rawKey": "coursewindows_name_2049",
       "en": "Final Act unlocked",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12904,
+      "rowIndex": 12905,
       "section": "NormalText",
       "rawKey": "coursewindows_desc_2049",
       "en": "You now have the chance to challenge the Final Act — find the source of the demonic aura and defeat it!\\nEntering the Final Act will end Endless Journey/Boundless Dream",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 12918,
+      "rowIndex": 12919,
       "section": "NormalText",
       "rawKey": "build_name_3001_1189",
       "en": "Eruption",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13453,
+      "rowIndex": 13454,
       "section": "NormalText",
       "rawKey": "conversation_desc_1165",
       "en": "Go to the Realm of Zhulong",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13483,
+      "rowIndex": 13484,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3023|monstergallery_name_2423|monster_name_3001_22261",
       "en": "Lava Bat",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13484,
+      "rowIndex": 13485,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3024|monstergallery_name_2424|monster_name_3001_22461",
       "en": "Lava Lizard",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13485,
+      "rowIndex": 13486,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3025|monstergallery_name_2425|monster_name_3001_20451",
       "en": "Lava Flyer",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13486,
+      "rowIndex": 13487,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3026|monstergallery_name_2426|monster_name_3001_22081",
       "en": "Lava Arsonist",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13487,
+      "rowIndex": 13488,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3027|monstergallery_name_2427|monster_name_3001_22071",
       "en": "Scorched Octopus",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13488,
+      "rowIndex": 13489,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3028|monstergallery_name_2428|monster_name_3001_22861",
       "en": "Lying Monk",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13489,
+      "rowIndex": 13490,
       "section": "NormalText",
       "rawKey": "monstergallerycls_name_3029|monstergallery_name_2429|monster_name_3001_24241",
       "en": "Lava Spider Hunter",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13494,
+      "rowIndex": 13495,
       "section": "NormalText",
       "rawKey": "clientstate_desc_1014",
       "en": "Remaining [Corrosive Spike] count",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13496,
+      "rowIndex": 13497,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2423",
       "en": "Born in the primordial Lava lands, this flying bat is infused with molten essence and carries a more powerful saltpeter Bomb.",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13497,
+      "rowIndex": 13498,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2424",
       "en": "A lizard sorcerer born in the primordial land of Lava, wielding part of the Lava's power and able to summon terrifying molten orbs.",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13498,
+      "rowIndex": 13499,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2425",
       "en": "A flying insect born in the primordial Lava land. It can achieve free Flight through scorching fumes and spew an endless stream of deadly hellfire.",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13499,
+      "rowIndex": 13500,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2426",
       "en": "An arsonist born in the primordial land of Lava, who modified the fire lance with molten breath, spewing terrifying flames enough to blanket the battlefield.",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13500,
+      "rowIndex": 13501,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2427",
       "en": "An Octopus born in the primordial Lava land, seared by scorching geothermal heat, its temper growing fiercer and its firepower ever more ferocious.",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13501,
+      "rowIndex": 13502,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2428",
       "en": "A monk born in the primordial land of Lava, more adept at manipulating and summoning Lava, capable of reshaping the battlefield more thoroughly.",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13502,
+      "rowIndex": 13503,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2429",
       "en": "Born in the primordial land of Lava, this Spider Hunter was forged by molten breath into a fiercer predator, ever more skilled at the kill.",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13503,
+      "rowIndex": 13504,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_2430",
       "en": "Young spiders born in the primordial land of Lava. The harsh environment of the molten land makes it harder for them to grow up, and makes them all the more explosive now.",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13504,
+      "rowIndex": 13505,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_3422",
       "en": "A floating rock spirit born in the primordial Lava land. It holds a crystal orb condensed from molten essence in its mouth, and after charging, it spews out terrifying fireballs.",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13543,
+      "rowIndex": 13544,
       "section": "NormalText",
       "rawKey": "careerpf_desc_1342",
       "en": "Enter [Ensemble] for 9s. During [Ensemble], [Rhythm] is consumed to generate an equal amount of [Note Bubbles], the charge speed bonus provided by [Chord] is doubled, and charged attacks deal 25% more Final DMG",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13544,
+      "rowIndex": 13545,
       "section": "NormalText",
       "rawKey": "careerpf_desc_8509",
       "en": "Deal 500 normal DMG to enemies within 4m",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13545,
+      "rowIndex": 13546,
       "section": "NormalText",
       "rawKey": "careerpf_briefdesc_1342",
       "en": "Enter [Ensemble]. During this period, [Note Bubbles] will be generated continuously, and charged Weapons gain a buff",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13565,
+      "rowIndex": 13566,
       "section": "NormalText",
       "rawKey": "throw_name_1442",
       "en": "Chord Strike",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13566,
+      "rowIndex": 13567,
       "section": "NormalText",
       "rawKey": "throw_desc_1442",
       "en": "After charging, launch 1 note forward and obtain 6 [Chord] stacks. On hit, deal 500 normal DMG to enemies within 4m and can pierce 1 enemy, while consuming [Rhythm] to generate an equal number of [Note Bubble]s",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13567,
+      "rowIndex": 13568,
       "section": "NormalText",
       "rawKey": "throw_briefdesc_1442",
       "en": "Charge and fire 1 Note to obtain [Chord], which can pierce enemies and deal AoE DMG, and can also generate [Note Bubble]",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13580,
+      "rowIndex": 13581,
       "section": "NormalText",
       "rawKey": "unlock_unlockdesc_1530|unlock_unlockdesc_1531|unlock_unlockdesc_1532|unlock_unlockdesc_1533",
       "en": "[Lunar Melody] Exclusive Weapon",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13581,
+      "rowIndex": 13582,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16136|newunlock_desc_16137|emoticon_unlockdesc_1094|emoticon_unlockdesc_1096",
       "en": "Unlock Loong",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13582,
+      "rowIndex": 13583,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16138|newunlock_desc_16139|emoticon_unlockdesc_1091|emoticon_unlockdesc_1092",
       "en": "Unlock Lang Yao",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13583,
+      "rowIndex": 13584,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16140",
       "en": "Clear [Spiritual Assault] once with Loong",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13584,
+      "rowIndex": 13585,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16141",
       "en": "Cast [Star Toss] or [Moonburst] 100 times in total with Loong in [Spiritual Assault]",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13585,
+      "rowIndex": 13586,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16142",
       "en": "Clear [Spiritual Assault] once with Lang Yao",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13586,
+      "rowIndex": 13587,
       "section": "NormalText",
       "rawKey": "newunlock_desc_16143",
       "en": "Cast [Chord Strike] or [Ensemble] 100 times in total with Lang Yao in [Spiritual Assault]",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13589,
+      "rowIndex": 13590,
       "section": "NormalText",
       "rawKey": "pay_name_2041",
       "en": "Lunar Melody",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13610,
+      "rowIndex": 13611,
       "section": "NormalText",
       "rawKey": "conversation_desc_1089",
       "en": "Quick-select room (hold)",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13611,
+      "rowIndex": 13612,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1116",
       "en": "If the game stutters, go to [Settings]-[Video] and turn on [Dynamic Graphic Adjustment]",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13625,
+      "rowIndex": 13626,
       "section": "NormalText",
       "rawKey": "shopitem_name_1026",
       "en": "Starlight Supply",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13626,
+      "rowIndex": 13627,
       "section": "NormalText",
       "rawKey": "shopitem_name_1027",
       "en": "Note Supply",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13627,
+      "rowIndex": 13628,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1026",
       "en": "Refill [Star Toss] to full capacity",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13628,
+      "rowIndex": 13629,
       "section": "NormalText",
       "rawKey": "shopitem_desc_1027",
       "en": "Refill [Chord Strike] to full capacity",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13632,
+      "rowIndex": 13633,
       "section": "NormalText",
       "rawKey": "monstergallery_desc_3931",
       "en": "The ancient domain has a master, named Zhulong. When its eyes open, it is day; when they close, it is night. Its breath is summer, its exhale winter. But since it fell into the path of demonic energy, the ancient domain has been upended—earthly energies erupting, light and dark thrown into chaos, and the creatures within have fallen one after another into monsters… Though Zhulong has long been absent from the world, its demonic power has not weakened in the slightest. You must sever the crystal pillar links to harm its true form. Moreover, its vitality is immense and it resists blades and bullets alike—a swift victory is impossible. Exercise extreme caution when hunting it.",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13638,
+      "rowIndex": 13639,
       "section": "NormalText",
       "rawKey": "conversation_desc_1166",
       "en": "Resume trading (hold)",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13678,
+      "rowIndex": 13679,
       "section": "NormalText",
       "rawKey": "frame_desc_1028",
       "en": "Each [Chord Strike] fires 12 notes",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13679,
+      "rowIndex": 13680,
       "section": "NormalText",
       "rawKey": "frame_desc_2059|frame_desc_2060|achievement_desc_1229",
       "en": "Complete any difficulty with Lang Yao",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13680,
+      "rowIndex": 13681,
       "section": "NormalText",
       "rawKey": "monstergallery_name_3422|monster_name_3001_32091|monstergallerycls_name_4021",
       "en": "Flame Hound",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13681,
+      "rowIndex": 13682,
       "section": "NormalText",
       "rawKey": "conversation_desc_1167",
       "en": "Visit the Sigil Merchant",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13689,
+      "rowIndex": 13690,
       "section": "NormalText",
       "rawKey": "achievement_desc_1228|frame_desc_2056|frame_desc_2057",
       "en": "Complete any difficulty with Loong",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13690,
+      "rowIndex": 13691,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1504001|levelconfig_name_1504003|levelconfig_name_1504002|build_name_3001_1186|build_name_3001_1188",
       "en": "Realm of Zhulong",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13691,
+      "rowIndex": 13692,
       "section": "NormalText",
       "rawKey": "levelconfig_name_1501101|levelconfig_name_1501102|levelconfig_name_1501103|levelconfig_name_1502110",
       "en": "Ancient Emberreach - Stage 1",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13747,
+      "rowIndex": 13748,
       "section": "NormalText",
       "rawKey": "frame_desc_1027",
       "en": "During a single Flight, fire [Moonburst] 8 times in total",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13748,
+      "rowIndex": 13749,
       "section": "NormalText",
       "rawKey": "achievement_desc_1230",
       "en": "Use Loong, accumulate 1000s of Flight",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13749,
+      "rowIndex": 13750,
       "section": "NormalText",
       "rawKey": "achievement_desc_1233",
       "en": "Obtain Lang Yao's Exclusive Level Frame",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13750,
+      "rowIndex": 13751,
       "section": "NormalText",
       "rawKey": "model_desc_2246",
       "en": "Dodge left and right or find cover to avoid attacks. Aim for the head to take it down quickly.",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13751,
+      "rowIndex": 13752,
       "section": "NormalText",
       "rawKey": "model_desc_2286",
       "en": "Use Lava obstacles to dodge Monster attacks. Aim for the head to take it down quickly.",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13752,
+      "rowIndex": 13753,
       "section": "NormalText",
       "rawKey": "model_desc_2424",
       "en": "Dodge the Lava Spider Hunter's rolling attacks in time. Flank behind it and shoot its tail weak point to take it down faster.",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13753,
+      "rowIndex": 13754,
       "section": "NormalText",
       "rawKey": "model_desc_2425",
       "en": "Kill it quickly or stay alert and dodge! Do not step into the lingering Fire left after the Explosion.",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13754,
+      "rowIndex": 13755,
       "section": "NormalText",
       "rawKey": "model_desc_3209",
       "en": "Keep your distance and stay out of its Burning range. Attack its core while it charges up to take it down quickly.",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13755,
+      "rowIndex": 13756,
       "section": "NormalText",
       "rawKey": "model_desc_3931",
       "en": "[Zhulong]'s attacks inflict heavy [Scorch], which ordinary means can hardly withstand. Watch out and dodge!",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13756,
+      "rowIndex": 13757,
       "section": "NormalText",
       "rawKey": "model_desc_3932",
       "en": "Pay attention to avoid attacks, and finish the fight fast! [Zhulong] cannot be damaged until [Time-Lost Phantom - LU WU] is defeated.",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13757,
+      "rowIndex": 13758,
       "section": "NormalText",
       "rawKey": "model_desc_3933",
       "en": "Pay attention to avoid attacks, and finish the fight fast! [Zhulong] cannot be damaged until [Time-Lost Phantom - WIND GOD] is defeated.",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13758,
+      "rowIndex": 13759,
       "section": "NormalText",
       "rawKey": "model_desc_3934",
       "en": "Dodge attacks and finish the fight fast! [Zhulong] cannot be damaged until [Time-Lost Phantom - POLE MONARCH] is defeated.",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13759,
+      "rowIndex": 13760,
       "section": "NormalText",
       "rawKey": "model_desc_4317",
       "en": "Watch out for the magma underfoot. Touching it deals damage and accumulates [Scorch]. Once full, it will rapidly Burn away your life force—ordinary means can hardly withstand it",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13760,
+      "rowIndex": 13761,
       "section": "NormalText",
       "rawKey": "model_desc_7075",
       "en": "The crystal pillar's energy pulses also deal damage. Keep your distance.",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13761,
+      "rowIndex": 13762,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1117|commonnotify_desc_9802",
       "en": "Influenced by the ancient ember fire, both Monster and environmental damage within [Ancient Emberreach] can stack \"Scorch\" on players. Once fully stacked, it rapidly Burns life away—ordinary means can hardly withstand it",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13773,
+      "rowIndex": 13774,
       "section": "NormalText",
       "rawKey": "throw_desc_1447",
       "en": "Each time [Chord Strike] is cast, [Chord Strike]'s final DMG +30% (up to 150%) for 5s. Each note fired or each [Chord] stack consumed grants 1 count (up to 8). When the count reaches 8, casting [Ensemble] enters [Rhapsody]: unable to shoot, fires 1 wave of notes at surrounding enemies every 0.5s, and casting [Chord Strike] fires 1 extra wave of notes, lasting until [Ensemble] ends",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13775,
+      "rowIndex": 13776,
       "section": "NormalText",
       "rawKey": "clientsg_desc_1143",
       "en": "Confirm to enter the Final Act\\n<size=18><color=red>(Completing the Final Act will end the adventure and settle Progression)</color></size>",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13776,
+      "rowIndex": 13777,
       "section": "NormalText",
       "rawKey": "model_desc_4276",
       "en": "Aiming for the head weak point and taking it down is the best way to dodge.",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13780,
+      "rowIndex": 13781,
       "section": "NormalText",
       "rawKey": "commontag_name_1001|commontag_desc_1001",
       "en": "Spell",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13781,
+      "rowIndex": 13782,
       "section": "NormalText",
       "rawKey": "commontag_name_1003|commontag_desc_1003",
       "en": "Single-Target",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13782,
+      "rowIndex": 13783,
       "section": "NormalText",
       "rawKey": "commontag_name_1004|commontag_desc_1004",
       "en": "Boon",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13783,
+      "rowIndex": 13784,
       "section": "NormalText",
       "rawKey": "commontag_name_1005",
       "en": "Haste",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13784,
+      "rowIndex": 13785,
       "section": "NormalText",
       "rawKey": "commontag_name_1009|commontag_desc_1009",
       "en": "Special",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13785,
+      "rowIndex": 13786,
       "section": "NormalText",
       "rawKey": "commontag_name_1010",
       "en": "Refund",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13786,
+      "rowIndex": 13787,
       "section": "NormalText",
       "rawKey": "commontag_name_1011|commontag_desc_1011",
       "en": "Cooldown",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13787,
+      "rowIndex": 13788,
       "section": "NormalText",
       "rawKey": "commontag_name_1012|commontag_desc_1012",
       "en": "Primary",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13788,
+      "rowIndex": 13789,
       "section": "NormalText",
       "rawKey": "commontag_name_1013|commontag_desc_1013",
       "en": "Secondary",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13789,
+      "rowIndex": 13790,
       "section": "NormalText",
       "rawKey": "commontag_name_1016",
       "en": "Yin-Yang",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13790,
+      "rowIndex": 13791,
       "section": "NormalText",
       "rawKey": "commontag_name_1017",
       "en": "Freeze",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13791,
+      "rowIndex": 13792,
       "section": "NormalText",
       "rawKey": "commontag_name_1018",
       "en": "Discard",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13792,
+      "rowIndex": 13793,
       "section": "NormalText",
       "rawKey": "commontag_desc_1015",
       "en": "When [Rage] reaches 100, enter [Fury]. During [Fury], [Rage] does not recover and decreases by 10 per second (every 10s it lasts, the per-second decrease increases by 10), and the following bonuses are gained:\\n① All Sigil Arts' Cooldown -10%; ② Final DMG dealt +10%; ③ Movement Speed +8%",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13793,
+      "rowIndex": 13794,
       "section": "NormalText",
       "rawKey": "commontag_desc_1016",
       "en": "All Sigil Arts possess a [Yin-Yang] state and start in [Yin]. A Sigil Art in [Yang] switches to [Yin] after taking effect\\nWhen a Sigil Art triggers, it applies the corresponding extra effect based on its [Yin]/[Yang] state",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13794,
+      "rowIndex": 13795,
       "section": "NormalText",
       "rawKey": "commontag_desc_1017",
       "en": "While in [Freeze], a Sigil Art's Cooldown does not decrease naturally and it does not trigger naturally, but it can be triggered via [Refund]",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13795,
+      "rowIndex": 13796,
       "section": "NormalText",
       "rawKey": "commontag_desc_1018",
       "en": "After a [Discard]-type Sigil Art is discarded, 1 [Discard]-type Sigil Art from the backpack is automatically equipped",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13848,
+      "rowIndex": 13849,
       "section": "NormalText",
       "rawKey": "frame_desc_2058|achievement_desc_1106",
       "en": "Defeat Zhulong for the first time",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13849,
+      "rowIndex": 13850,
       "section": "NormalText",
       "rawKey": "achievement_name_1106",
       "en": "Primeval Embers",
@@ -693,11 +693,19 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 13850,
+      "rowIndex": 13851,
       "section": "NormalText",
       "rawKey": "loadingtipstxt_desc_1118",
       "en": "Zhulong transforms its demonic-aura scale armor into armor that blocks damage transfer. It cannot be defeated quickly, so be extremely careful when hunting it.",
       "zh": "烛龙化妖气鳞甲为胄，能阻隔伤害传递，无法速战速决，讨伐之时需万分小心。",
+      "wrapFont": true
+    },
+    {
+      "rowIndex": 13852,
+      "section": "NormalText",
+      "rawKey": "model_desc_7062",
+      "en": "The Mystic Stele empowers enemies—defeat it first!",
+      "zh": "",
       "wrapFont": true
     }
   ]

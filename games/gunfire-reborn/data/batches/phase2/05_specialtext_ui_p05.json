@@ -5,7 +5,7 @@
   "count": 220,
   "items": [
     {
-      "rowIndex": 14731,
+      "rowIndex": 14733,
       "section": "SpecialText",
       "rawKey": "specialtext_880",
       "en": "Season Tasks and Rewards",
@@ -13,7 +13,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14732,
+      "rowIndex": 14734,
       "section": "SpecialText",
       "rawKey": "specialtext_881",
       "en": "Each season comes with season tasks. Completing tasks will grant soul essence and increase your season levels. Upon reaching certain season levels, special rewards can be obtained. You can view the details by clicking on the season icon.",
@@ -21,7 +21,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14733,
+      "rowIndex": 14735,
       "section": "SpecialText",
       "rawKey": "specialtext_882",
       "en": "Arcane Ascension Mechanism",
@@ -29,7 +29,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14734,
+      "rowIndex": 14736,
       "section": "SpecialText",
       "rawKey": "specialtext_883",
       "en": "Only available in Nightmare and Reincarnation difficulty. At the start of battles, you can choose one from: Thunderous Steps, Elemental Pulses and Thorny Carapace. You will then obtain the Arcane Ascensions through boss drops and multiple-choice chests.",
@@ -37,7 +37,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14735,
+      "rowIndex": 14737,
       "section": "SpecialText",
       "rawKey": "specialtext_884",
       "en": "Seasons",
@@ -45,7 +45,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14736,
+      "rowIndex": 14738,
       "section": "SpecialText",
       "rawKey": "specialtext_885",
       "en": "Season 1 - [Arcane Ascensions]. Each season has its unique gameplay, bidding players farewell after the season ends.",
@@ -53,7 +53,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14737,
+      "rowIndex": 14739,
       "section": "SpecialText",
       "rawKey": "specialtext_886",
       "en": "Arcane Ascensions",
@@ -61,7 +61,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14738,
+      "rowIndex": 14740,
       "section": "SpecialText",
       "rawKey": "specialtext_887",
       "en": "Thunder roars, an unknown power scattered on the mortal realm, seemingly originating from occult scrolls. After extensive exploration, it was discovered that there were three scrolls that could absorb this power. Thus, the era of [Arcane Ascensions] starts from now on...",
@@ -69,7 +69,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14739,
+      "rowIndex": 14741,
       "section": "SpecialText",
       "rawKey": "specialtext_888",
       "en": "There are Arcane Jades with three different qualities",
@@ -77,7 +77,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14740,
+      "rowIndex": 14742,
       "section": "SpecialText",
       "rawKey": "specialtext_889",
       "en": "The jade contains mysterious power. Pick up to obtain 1 Arcane Ascension",
@@ -85,7 +85,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14741,
+      "rowIndex": 14743,
       "section": "SpecialText",
       "rawKey": "specialtext_890",
       "en": "The jade contains mysterious power. Pick up to select 1 of 2 Arcane Ascensions",
@@ -93,7 +93,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14742,
+      "rowIndex": 14744,
       "section": "SpecialText",
       "rawKey": "specialtext_891",
       "en": "The jade contains mysterious power. Pick up to select 1 of 3 Arcane Ascensions",
@@ -101,7 +101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14743,
+      "rowIndex": 14745,
       "section": "SpecialText",
       "rawKey": "specialtext_892",
       "en": "Quest",
@@ -109,7 +109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14744,
+      "rowIndex": 14746,
       "section": "SpecialText",
       "rawKey": "specialtext_893",
       "en": "Season Level",
@@ -117,7 +117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14745,
+      "rowIndex": 14747,
       "section": "SpecialText",
       "rawKey": "specialtext_894",
       "en": "Season",
@@ -125,7 +125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14746,
+      "rowIndex": 14748,
       "section": "SpecialText",
       "rawKey": "specialtext_895",
       "en": "Pinned Task",
@@ -133,7 +133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14747,
+      "rowIndex": 14749,
       "section": "SpecialText",
       "rawKey": "specialtext_896",
       "en": "Sort by progress",
@@ -141,7 +141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14748,
+      "rowIndex": 14750,
       "section": "SpecialText",
       "rawKey": "specialtext_897",
       "en": "Incomplete",
@@ -149,7 +149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14749,
+      "rowIndex": 14751,
       "section": "SpecialText",
       "rawKey": "specialtext_898",
       "en": "Gameplay",
@@ -157,7 +157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14750,
+      "rowIndex": 14752,
       "section": "SpecialText",
       "rawKey": "specialtext_899",
       "en": "Season Tasks",
@@ -165,7 +165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14751,
+      "rowIndex": 14753,
       "section": "SpecialText",
       "rawKey": "specialtext_900",
       "en": "Tasks completed this time:",
@@ -173,7 +173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14752,
+      "rowIndex": 14754,
       "section": "SpecialText",
       "rawKey": "specialtext_901",
       "en": "Reward",
@@ -181,7 +181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14753,
+      "rowIndex": 14755,
       "section": "SpecialText",
       "rawKey": "specialtext_902",
       "en": "Complete tasks can level up season grades and obtain corresponding rewards",
@@ -189,7 +189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14754,
+      "rowIndex": 14756,
       "section": "SpecialText",
       "rawKey": "specialtext_903",
       "en": "Season grade levelled up",
@@ -197,7 +197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14755,
+      "rowIndex": 14757,
       "section": "SpecialText",
       "rawKey": "specialtext_904",
       "en": "Reward unlocked",
@@ -205,7 +205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14756,
+      "rowIndex": 14758,
       "section": "SpecialText",
       "rawKey": "specialtext_905",
       "en": "Explosion Range",
@@ -213,7 +213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14757,
+      "rowIndex": 14759,
       "section": "SpecialText",
       "rawKey": "specialtext_906",
       "en": "Claim",
@@ -221,7 +221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14758,
+      "rowIndex": 14760,
       "section": "SpecialText",
       "rawKey": "specialtext_907",
       "en": "Selected",
@@ -229,7 +229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14759,
+      "rowIndex": 14761,
       "section": "SpecialText",
       "rawKey": "specialtext_908",
       "en": "Used Hero:",
@@ -237,7 +237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14760,
+      "rowIndex": 14762,
       "section": "SpecialText",
       "rawKey": "specialtext_909",
       "en": "Used Spiritual Blessing:",
@@ -245,7 +245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14761,
+      "rowIndex": 14763,
       "section": "SpecialText",
       "rawKey": "specialtext_910",
       "en": "Reincarnation-9",
@@ -253,7 +253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14762,
+      "rowIndex": 14764,
       "section": "SpecialText",
       "rawKey": "specialtext_911",
       "en": "During the adventure, you may encounter the Training Master, from whom you can accept tasks to receive blessings and curses. Upon completion, curses are removed. (Vault and boss stages do not count towards progress.)",
@@ -261,7 +261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14763,
+      "rowIndex": 14765,
       "section": "SpecialText",
       "rawKey": "specialtext_912",
       "en": "In Process",
@@ -269,7 +269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14764,
+      "rowIndex": 14766,
       "section": "SpecialText",
       "rawKey": "specialtext_913",
       "en": "Ended",
@@ -277,7 +277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14765,
+      "rowIndex": 14767,
       "section": "SpecialText",
       "rawKey": "specialtext_914",
       "en": "Replace a random <color=#5ADF89>normal inscription</color=#5ADF89> of the selected weapon with a <color=#7DCAF7>rare inscription</color=#7DCAF7>.",
@@ -285,7 +285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14766,
+      "rowIndex": 14768,
       "section": "SpecialText",
       "rawKey": "specialtext_915",
       "en": "Replace a random non-exclusive inscription of the selected weapon with an <color=#FF8500> exclusive inscription </color=#FF8500>.",
@@ -293,7 +293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14767,
+      "rowIndex": 14769,
       "section": "SpecialText",
       "rawKey": "specialtext_916",
       "en": "Season 2",
@@ -301,7 +301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14768,
+      "rowIndex": 14770,
       "section": "SpecialText",
       "rawKey": "specialtext_917",
       "en": "Season 3",
@@ -309,7 +309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14769,
+      "rowIndex": 14771,
       "section": "SpecialText",
       "rawKey": "specialtext_918",
       "en": "Season 4",
@@ -317,7 +317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14770,
+      "rowIndex": 14772,
       "section": "SpecialText",
       "rawKey": "specialtext_919",
       "en": "Season 2 - [Destiny Mechanism]. Each season has its unique gameplay, bidding players farewell after the season ends.",
@@ -325,7 +325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14771,
+      "rowIndex": 14773,
       "section": "SpecialText",
       "rawKey": "specialtext_920",
       "en": "New Stage of Act 2",
@@ -333,7 +333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14772,
+      "rowIndex": 14774,
       "section": "SpecialText",
       "rawKey": "specialtext_921",
       "en": "Quarter 3",
@@ -341,7 +341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14773,
+      "rowIndex": 14775,
       "section": "SpecialText",
       "rawKey": "specialtext_922",
       "en": "Quarter 4",
@@ -349,7 +349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14774,
+      "rowIndex": 14776,
       "section": "SpecialText",
       "rawKey": "specialtext_923",
       "en": "Ongoing!",
@@ -357,7 +357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14775,
+      "rowIndex": 14777,
       "section": "SpecialText",
       "rawKey": "specialtext_924",
       "en": "Effect:",
@@ -365,7 +365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14776,
+      "rowIndex": 14778,
       "section": "SpecialText",
       "rawKey": "specialtext_925",
       "en": "Base DMG:",
@@ -373,7 +373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14777,
+      "rowIndex": 14779,
       "section": "SpecialText",
       "rawKey": "specialtext_926",
       "en": "RoF:",
@@ -381,7 +381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14778,
+      "rowIndex": 14780,
       "section": "SpecialText",
       "rawKey": "specialtext_927",
       "en": "Energy Cap:",
@@ -389,7 +389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14779,
+      "rowIndex": 14781,
       "section": "SpecialText",
       "rawKey": "specialtext_928",
       "en": "Energy Restore:",
@@ -397,7 +397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14780,
+      "rowIndex": 14782,
       "section": "SpecialText",
       "rawKey": "specialtext_929",
       "en": "Energy Cost:",
@@ -405,7 +405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14781,
+      "rowIndex": 14783,
       "section": "SpecialText",
       "rawKey": "specialtext_930",
       "en": "Sorting Method",
@@ -413,7 +413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14782,
+      "rowIndex": 14784,
       "section": "SpecialText",
       "rawKey": "specialtext_931",
       "en": "Matching unavailable in past season",
@@ -421,7 +421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14783,
+      "rowIndex": 14785,
       "section": "SpecialText",
       "rawKey": "specialtext_932",
       "en": "button combom",
@@ -429,7 +429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14784,
+      "rowIndex": 14786,
       "section": "SpecialText",
       "rawKey": "specialtext_933",
       "en": "The second season has begun!",
@@ -437,7 +437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14785,
+      "rowIndex": 14787,
       "section": "SpecialText",
       "rawKey": "specialtext_934",
       "en": "This season, we introduce a brand-new gameplay named [Destiny Mechanism]. Players can play a flexible and powerful device and freely combine Almighty Core to customize their combat style. Additionally, Seasonal Rewards are also available for folks to obtain.",
@@ -445,7 +445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14786,
+      "rowIndex": 14788,
       "section": "SpecialText",
       "rawKey": "specialtext_935",
       "en": "Season Gameplay",
@@ -453,7 +453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14787,
+      "rowIndex": 14789,
       "section": "SpecialText",
       "rawKey": "specialtext_936",
       "en": "Available only in Nightmare and Reincarnation. At the beginning, you can choose one from Datura, Hound and Matrix as the mechanism for this game. Almighty Core will drop during the combat, which can be equipped in the backpack to enhance the device's abilities.",
@@ -461,7 +461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14788,
+      "rowIndex": 14790,
       "section": "SpecialText",
       "rawKey": "specialtext_937",
       "en": "As the demonic aura surged more fiercely, the pressure on the folks also increased. One day, Nona returned from visiting her sect and brought back three devices overflowing with mysterious energy. Once connected with the internal spiritual energy, those devices will unleash incredible power...",
@@ -469,7 +469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14789,
+      "rowIndex": 14791,
       "section": "SpecialText",
       "rawKey": "specialtext_938",
       "en": "Mechanism Effect",
@@ -477,7 +477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14790,
+      "rowIndex": 14792,
       "section": "SpecialText",
       "rawKey": "specialtext_939",
       "en": "Almighty Core Description",
@@ -485,7 +485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14791,
+      "rowIndex": 14793,
       "section": "SpecialText",
       "rawKey": "specialtext_940",
       "en": "Almighty Core can be equipped in the backpack interface to enhance the the device. There are three kinds of Almighty Core: General, Mechanism-Exclusive, and Hero-Exclusive",
@@ -493,7 +493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14792,
+      "rowIndex": 14794,
       "section": "SpecialText",
       "rawKey": "specialtext_941",
       "en": "General Almighty Core",
@@ -501,7 +501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14793,
+      "rowIndex": 14795,
       "section": "SpecialText",
       "rawKey": "specialtext_942",
       "en": "Can be equipped with all three mechanisms, popular and practical.",
@@ -509,7 +509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14794,
+      "rowIndex": 14796,
       "section": "SpecialText",
       "rawKey": "specialtext_943",
       "en": "Mechanism-Exclusive",
@@ -517,7 +517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14795,
+      "rowIndex": 14797,
       "section": "SpecialText",
       "rawKey": "specialtext_944",
       "en": "Only the specific mechanism can be equipped, possessing incredible abilities. Some Almighty Core may even be mutually repulsive and cannot be equipped at the same time.",
@@ -525,7 +525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14796,
+      "rowIndex": 14798,
       "section": "SpecialText",
       "rawKey": "specialtext_945",
       "en": "Hero-Exclusive",
@@ -533,7 +533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14797,
+      "rowIndex": 14799,
       "section": "SpecialText",
       "rawKey": "specialtext_946",
       "en": "Closely related to the selected Hero and Device, better compatible with both of their abilities.",
@@ -541,7 +541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14798,
+      "rowIndex": 14800,
       "section": "SpecialText",
       "rawKey": "specialtext_947",
       "en": "Special Event-Dimension Portal",
@@ -549,7 +549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14799,
+      "rowIndex": 14801,
       "section": "SpecialText",
       "rawKey": "specialtext_948",
       "en": "In some stages, Dimension Portal will appear: summoning enemies continuously via costing its own HP. Destroy the Dimension Portal as soon as possible is the wise choice.",
@@ -557,7 +557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14800,
+      "rowIndex": 14802,
       "section": "SpecialText",
       "rawKey": "specialtext_949",
       "en": "Dimension Portal Feature",
@@ -565,7 +565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14801,
+      "rowIndex": 14803,
       "section": "SpecialText",
       "rawKey": "specialtext_950",
       "en": "Season 1",
@@ -573,7 +573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14802,
+      "rowIndex": 14804,
       "section": "SpecialText",
       "rawKey": "specialtext_951",
       "en": "Unlock after defeating the boss",
@@ -581,7 +581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14803,
+      "rowIndex": 14805,
       "section": "SpecialText",
       "rawKey": "specialtext_952",
       "en": "Destiny Mechanism",
@@ -589,7 +589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14804,
+      "rowIndex": 14806,
       "section": "SpecialText",
       "rawKey": "specialtext_953",
       "en": "Almighty Core",
@@ -597,7 +597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14805,
+      "rowIndex": 14807,
       "section": "SpecialText",
       "rawKey": "specialtext_954",
       "en": "Progression:",
@@ -605,7 +605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14806,
+      "rowIndex": 14808,
       "section": "SpecialText",
       "rawKey": "specialtext_955",
       "en": "Basic Gameplay",
@@ -613,7 +613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14807,
+      "rowIndex": 14809,
       "section": "SpecialText",
       "rawKey": "specialtext_956",
       "en": "Mechanism and Almighty Core",
@@ -621,7 +621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14808,
+      "rowIndex": 14810,
       "section": "SpecialText",
       "rawKey": "specialtext_957",
       "en": "Almighty cores are categorized into General, Hero-Exclusive and Mechanism-Exclusive. Initially, you can equip up to 3 Almighty Cores, with no restrictions on the types. After defeating a boss, an additional slot will be unlocked, and up to 6 equipable slots. Almighty Cores can be installed or removed at any time.",
@@ -629,7 +629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14809,
+      "rowIndex": 14811,
       "section": "SpecialText",
       "rawKey": "specialtext_958",
       "en": "· Total 10 types of General Almighty Core. They can be equipped with any mechanism.",
@@ -637,7 +637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14810,
+      "rowIndex": 14812,
       "section": "SpecialText",
       "rawKey": "specialtext_959",
       "en": "· Total 3 types of mechanism, each mechanism has 10 types of Almighty cores including Hero-Exclusive and Mechanism-Exclusive",
@@ -645,7 +645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14811,
+      "rowIndex": 14813,
       "section": "SpecialText",
       "rawKey": "specialtext_960",
       "en": "Datura",
@@ -653,7 +653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14812,
+      "rowIndex": 14814,
       "section": "SpecialText",
       "rawKey": "specialtext_961",
       "en": "Hound",
@@ -661,7 +661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14813,
+      "rowIndex": 14815,
       "section": "SpecialText",
       "rawKey": "specialtext_962",
       "en": "Matrix",
@@ -669,7 +669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14814,
+      "rowIndex": 14816,
       "section": "SpecialText",
       "rawKey": "specialtext_963",
       "en": "Mechanism-Exclusive (Mutually repulsive)",
@@ -677,7 +677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14815,
+      "rowIndex": 14817,
       "section": "SpecialText",
       "rawKey": "specialtext_964",
       "en": "New gameplay: Dimension Portal",
@@ -685,7 +685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14816,
+      "rowIndex": 14818,
       "section": "SpecialText",
       "rawKey": "specialtext_965",
       "en": "Dimension Portal",
@@ -693,7 +693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14817,
+      "rowIndex": 14819,
       "section": "SpecialText",
       "rawKey": "specialtext_966",
       "en": "Dimension Portals will appear in certain stages and continuously summon enemies. The Dimension Portal will slowly lose its HP, and mechanisms can deal more damage to it. It would be wise to destroy the Dimension Portal as soon as possible.",
@@ -701,7 +701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14818,
+      "rowIndex": 14820,
       "section": "SpecialText",
       "rawKey": "specialtext_967",
       "en": "Scroll Quality - Descending",
@@ -709,7 +709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14819,
+      "rowIndex": 14821,
       "section": "SpecialText",
       "rawKey": "specialtext_968",
       "en": "Scroll Quality - Ascending",
@@ -717,7 +717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14820,
+      "rowIndex": 14822,
       "section": "SpecialText",
       "rawKey": "specialtext_969",
       "en": "Pickup Order",
@@ -725,7 +725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14821,
+      "rowIndex": 14823,
       "section": "SpecialText",
       "rawKey": "specialtext_970",
       "en": "Hero Core",
@@ -733,7 +733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14822,
+      "rowIndex": 14824,
       "section": "SpecialText",
       "rawKey": "specialtext_971",
       "en": "Burning Effect",
@@ -741,7 +741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14823,
+      "rowIndex": 14825,
       "section": "SpecialText",
       "rawKey": "specialtext_972",
       "en": "Decay Effect",
@@ -749,7 +749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14824,
+      "rowIndex": 14826,
       "section": "SpecialText",
       "rawKey": "specialtext_973",
       "en": "Shock Effect",
@@ -757,7 +757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14825,
+      "rowIndex": 14827,
       "section": "SpecialText",
       "rawKey": "specialtext_974",
       "en": "Mutually repulsive",
@@ -765,7 +765,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14826,
+      "rowIndex": 14828,
       "section": "SpecialText",
       "rawKey": "specialtext_975",
       "en": "You have 10 level 1 General Almighty Cores, click to assemble.",
@@ -773,7 +773,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14827,
+      "rowIndex": 14829,
       "section": "SpecialText",
       "rawKey": "specialtext_976",
       "en": "You will revive after beating the Boss",
@@ -781,7 +781,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14828,
+      "rowIndex": 14830,
       "section": "SpecialText",
       "rawKey": "specialtext_977",
       "en": "Unavailable under Nightmare Level",
@@ -789,7 +789,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14829,
+      "rowIndex": 14831,
       "section": "SpecialText",
       "rawKey": "specialtext_978",
       "en": "(Auto Loot)",
@@ -797,7 +797,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14830,
+      "rowIndex": 14832,
       "section": "SpecialText",
       "rawKey": "specialtext_979",
       "en": "Welcome to the Eternal nightmare of demonic bane. You may start your journey of endless adventure after defeating the Boss in the last fight of Hyperborean Jokul",
@@ -805,7 +805,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14831,
+      "rowIndex": 14833,
       "section": "SpecialText",
       "rawKey": "specialtext_980",
       "en": "The space in the Arsenal is insufficient, and imprinting is not possible.",
@@ -813,7 +813,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14832,
+      "rowIndex": 14834,
       "section": "SpecialText",
       "rawKey": "specialtext_981",
       "en": "Not enough Soul Essence",
@@ -821,7 +821,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14833,
+      "rowIndex": 14835,
       "section": "SpecialText",
       "rawKey": "specialtext_982",
       "en": "Demon Vanquishment",
@@ -829,7 +829,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14834,
+      "rowIndex": 14836,
       "section": "SpecialText",
       "rawKey": "specialtext_983",
       "en": "Add/Delete All",
@@ -837,7 +837,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14835,
+      "rowIndex": 14837,
       "section": "SpecialText",
       "rawKey": "specialtext_984",
       "en": "Demon Spirit Record",
@@ -845,7 +845,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14836,
+      "rowIndex": 14838,
       "section": "SpecialText",
       "rawKey": "specialtext_985",
       "en": "Demon Spirit",
@@ -853,7 +853,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14837,
+      "rowIndex": 14839,
       "section": "SpecialText",
       "rawKey": "specialtext_986",
       "en": "Summon Bias",
@@ -861,7 +861,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14838,
+      "rowIndex": 14840,
       "section": "SpecialText",
       "rawKey": "specialtext_987",
       "en": "Acquirement Time",
@@ -869,7 +869,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14839,
+      "rowIndex": 14841,
       "section": "SpecialText",
       "rawKey": "specialtext_988",
       "en": "Quick Filter",
@@ -877,7 +877,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14840,
+      "rowIndex": 14842,
       "section": "SpecialText",
       "rawKey": "specialtext_989",
       "en": "Fuse All",
@@ -885,7 +885,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14841,
+      "rowIndex": 14843,
       "section": "SpecialText",
       "rawKey": "specialtext_990",
       "en": "Please select demon spirits to spirit storage",
@@ -893,7 +893,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14842,
+      "rowIndex": 14844,
       "section": "SpecialText",
       "rawKey": "specialtext_991",
       "en": "Storage Capacity",
@@ -901,7 +901,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14843,
+      "rowIndex": 14845,
       "section": "SpecialText",
       "rawKey": "specialtext_992",
       "en": "Release",
@@ -909,7 +909,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14844,
+      "rowIndex": 14846,
       "section": "SpecialText",
       "rawKey": "specialtext_993",
       "en": "Spiritual Puppet Ⅰ",
@@ -917,7 +917,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14845,
+      "rowIndex": 14847,
       "section": "SpecialText",
       "rawKey": "specialtext_994",
       "en": "Spiritual Puppet Ⅱ",
@@ -925,7 +925,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14846,
+      "rowIndex": 14848,
       "section": "SpecialText",
       "rawKey": "specialtext_995",
       "en": "Spiritual Puppet Ⅲ",
@@ -933,7 +933,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14847,
+      "rowIndex": 14849,
       "section": "SpecialText",
       "rawKey": "specialtext_996",
       "en": "Select Ascensions to Remove",
@@ -941,7 +941,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14848,
+      "rowIndex": 14850,
       "section": "SpecialText",
       "rawKey": "specialtext_997",
       "en": "<sprite name=sck323>Select",
@@ -949,7 +949,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14849,
+      "rowIndex": 14851,
       "section": "SpecialText",
       "rawKey": "specialtext_998",
       "en": "<sprite name=sck323>Release",
@@ -957,7 +957,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14850,
+      "rowIndex": 14852,
       "section": "SpecialText",
       "rawKey": "specialtext_999",
       "en": "Demonic Aura Rampage",
@@ -965,7 +965,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14851,
+      "rowIndex": 14853,
       "section": "SpecialText",
       "rawKey": "specialtext_1000",
       "en": "<color=#B700FF>Special Demonized Enemies</color> appear! Subdue it quickly",
@@ -973,7 +973,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14852,
+      "rowIndex": 14854,
       "section": "SpecialText",
       "rawKey": "specialtext_1001",
       "en": "Demonized Enemies appeared! Please subdue it quickly",
@@ -981,7 +981,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14853,
+      "rowIndex": 14855,
       "section": "SpecialText",
       "rawKey": "specialtext_1002",
       "en": "Demonic Aura Rampage <color=#B700FF>(Special)</color>",
@@ -989,7 +989,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14854,
+      "rowIndex": 14856,
       "section": "SpecialText",
       "rawKey": "specialtext_1003",
       "en": "Please subdue the demonize enemy quickly",
@@ -997,7 +997,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14855,
+      "rowIndex": 14857,
       "section": "SpecialText",
       "rawKey": "specialtext_1004",
       "en": "Select Ascension",
@@ -1005,7 +1005,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14856,
+      "rowIndex": 14858,
       "section": "SpecialText",
       "rawKey": "specialtext_1005",
       "en": "Remove Ascension",
@@ -1013,7 +1013,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14857,
+      "rowIndex": 14859,
       "section": "SpecialText",
       "rawKey": "specialtext_1006",
       "en": "Demon Spirit DMG",
@@ -1021,7 +1021,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14858,
+      "rowIndex": 14860,
       "section": "SpecialText",
       "rawKey": "specialtext_1007",
       "en": "Accelerate explosion speed",
@@ -1029,7 +1029,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14859,
+      "rowIndex": 14861,
       "section": "SpecialText",
       "rawKey": "specialtext_1008",
       "en": "Rolling attacks include corrosion balls",
@@ -1037,7 +1037,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14860,
+      "rowIndex": 14862,
       "section": "SpecialText",
       "rawKey": "specialtext_1009",
       "en": "Increase shot count in one turn, after a certain count of shots, it will attack all targets in front",
@@ -1045,7 +1045,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14861,
+      "rowIndex": 14863,
       "section": "SpecialText",
       "rawKey": "specialtext_1010",
       "en": "Gain DMG reduction, increased resilience, and increased movement speed when HP is low",
@@ -1053,7 +1053,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14862,
+      "rowIndex": 14864,
       "section": "SpecialText",
       "rawKey": "specialtext_1011",
       "en": "Toxic Spiderling",
@@ -1061,7 +1061,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14863,
+      "rowIndex": 14865,
       "section": "SpecialText",
       "rawKey": "specialtext_1012",
       "en": "Spider Hunter",
@@ -1069,7 +1069,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14864,
+      "rowIndex": 14866,
       "section": "SpecialText",
       "rawKey": "specialtext_1013",
       "en": "Desert Fly",
@@ -1077,7 +1077,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14865,
+      "rowIndex": 14867,
       "section": "SpecialText",
       "rawKey": "specialtext_1014",
       "en": "Shieldant",
@@ -1085,7 +1085,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14866,
+      "rowIndex": 14868,
       "section": "SpecialText",
       "rawKey": "specialtext_1015",
       "en": "Desert Titan",
@@ -1093,7 +1093,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14867,
+      "rowIndex": 14869,
       "section": "SpecialText",
       "rawKey": "specialtext_1016",
       "en": "Rogue Torchbearer",
@@ -1101,7 +1101,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14868,
+      "rowIndex": 14870,
       "section": "SpecialText",
       "rawKey": "specialtext_1017",
       "en": "Rogue Electrocuter",
@@ -1109,7 +1109,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14869,
+      "rowIndex": 14871,
       "section": "SpecialText",
       "rawKey": "specialtext_1018",
       "en": "The Path of Reincarnation is about to begin, please be aware",
@@ -1117,7 +1117,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14870,
+      "rowIndex": 14872,
       "section": "SpecialText",
       "rawKey": "specialtext_1019",
       "en": "Enemy attributes and skills are <color=#F15626>Greatly Enhanced!</color>",
@@ -1125,7 +1125,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14871,
+      "rowIndex": 14873,
       "section": "SpecialText",
       "rawKey": "specialtext_1020",
       "en": "<color=#4FD8F1>Spiritual Remnant and Phantom Peddler appear.</color> You can spend soul essence to buy spiritual blessings, enhanced occult scrolls, and enhanced weapons",
@@ -1133,7 +1133,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14872,
+      "rowIndex": 14874,
       "section": "SpecialText",
       "rawKey": "specialtext_1021",
       "en": "Challenging Reincarnation for the first time will <color=#4FD8F1>not consume soul essence</color>. Subsequent challenges will also receive soul essence consumption reduction",
@@ -1141,7 +1141,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14873,
+      "rowIndex": 14875,
       "section": "SpecialText",
       "rawKey": "specialtext_1022",
       "en": "· You can select up to 2 ascensions of other heroes, and upgrade them later through Golden Goblets",
@@ -1149,7 +1149,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14874,
+      "rowIndex": 14876,
       "section": "SpecialText",
       "rawKey": "specialtext_1023",
       "en": "· You can remove up to 2 of your own ascensions, and they will not appear first when using the Golden Goblets<color=#17a002>(Removed ascensions that have been upgraded will still take effect)</color>",
@@ -1157,7 +1157,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14875,
+      "rowIndex": 14877,
       "section": "SpecialText",
       "rawKey": "specialtext_1024",
       "en": "Weak Spots",
@@ -1165,7 +1165,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14876,
+      "rowIndex": 14878,
       "section": "SpecialText",
       "rawKey": "specialtext_1025",
       "en": "\"Weak Spots\" appear on the enemies. Hitting the \"Weak Spots” guarantees critical hit and may cause Unbalance. The [Lethal Line] will be increased when the targets get Unbalanced. \"Weak Spots\" shattered after 6 hits, and consecutive hits on the same [Weak Spot] increase the chance of Unbalance",
@@ -1173,7 +1173,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14877,
+      "rowIndex": 14879,
       "section": "SpecialText",
       "rawKey": "specialtext_1026",
       "en": "Ink Spirit",
@@ -1181,7 +1181,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14878,
+      "rowIndex": 14880,
       "section": "SpecialText",
       "rawKey": "specialtext_1027",
       "en": "Final DMG taken reduced by 60%. Upon recieving a fatal hit, HP stay at 1 and the duration of [Ink Form] is reduced by 2s.",
@@ -1189,7 +1189,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14879,
+      "rowIndex": 14881,
       "section": "SpecialText",
       "rawKey": "specialtext_1028",
       "en": "Transforming into Ink Spirit fully restores <color=#6BDCDC>\"Ink Point\"</color> and unlock its limit. Using [Ink Splash] will reduce 0.8s per missing <color=#6BDCDC>\"Ink Point\"</color>. Cost all <color=#6BDCDC>\"Ink Point\"</color> after transformation ends",
@@ -1197,7 +1197,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14880,
+      "rowIndex": 14882,
       "section": "SpecialText",
       "rawKey": "specialtext_1029",
       "en": "Ink Domain",
@@ -1205,7 +1205,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14881,
+      "rowIndex": 14883,
       "section": "SpecialText",
       "rawKey": "specialtext_1030",
       "en": "Generate a ring-shaped area of 8 to 16 meters around self, dealing 75 Ink DMG every 0.5s to enemies within. During Ink Form, [Ink Domain] will be changed to a 5m radius solid circle",
@@ -1213,7 +1213,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14882,
+      "rowIndex": 14884,
       "section": "SpecialText",
       "rawKey": "specialtext_1031",
       "en": "Ink Point",
@@ -1221,7 +1221,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14883,
+      "rowIndex": 14885,
       "section": "SpecialText",
       "rawKey": "specialtext_1032",
       "en": "Capacity is 30 points. -2 <color=#6BDCDC>\"Ink Point\"</color> per second if Momo is not in Ink Spirit status",
@@ -1229,7 +1229,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14884,
+      "rowIndex": 14886,
       "section": "SpecialText",
       "rawKey": "specialtext_1033",
       "en": "Ink Shade",
@@ -1237,7 +1237,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14885,
+      "rowIndex": 14887,
       "section": "SpecialText",
       "rawKey": "specialtext_1034",
       "en": "+25% RoF, -25% reload time. If Momo is without Ink Spirit status, gain Ink Shade status when <color=#6BDCDC>\"Ink Point\"</color> is over 15",
@@ -1245,7 +1245,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14886,
+      "rowIndex": 14888,
       "section": "SpecialText",
       "rawKey": "specialtext_1035",
       "en": "Blank Domain",
@@ -1253,7 +1253,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14887,
+      "rowIndex": 14889,
       "section": "SpecialText",
       "rawKey": "specialtext_1036",
       "en": "While inside, restore 10 shields and 2 <color=#6BDCDC>\"Ink Point\"</color> per second, <color=#6BDCDC>\"Ink Point\"</color> will not decay, +30% movement speed",
@@ -1261,7 +1261,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14888,
+      "rowIndex": 14890,
       "section": "SpecialText",
       "rawKey": "specialtext_1037",
       "en": "Click here to enable/disable first-person Ink Domain effects (effective after combat)",
@@ -1269,7 +1269,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14889,
+      "rowIndex": 14891,
       "section": "SpecialText",
       "rawKey": "specialtext_1038",
       "en": "If you lost your save, you can click the button in the upper right corner of the main interface to provide feedback.",
@@ -1277,7 +1277,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14890,
+      "rowIndex": 14892,
       "section": "SpecialText",
       "rawKey": "specialtext_1039",
       "en": "They would be control by bot once they are offline",
@@ -1285,7 +1285,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14891,
+      "rowIndex": 14893,
       "section": "SpecialText",
       "rawKey": "specialtext_1040",
       "en": "Unlock on Level 10. Freely add/remove bot teammates",
@@ -1293,7 +1293,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14892,
+      "rowIndex": 14894,
       "section": "SpecialText",
       "rawKey": "specialtext_1041",
       "en": "Seasonal Data",
@@ -1301,7 +1301,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14893,
+      "rowIndex": 14895,
       "section": "SpecialText",
       "rawKey": "specialtext_1042",
       "en": "Hide Season Grades",
@@ -1309,7 +1309,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14894,
+      "rowIndex": 14896,
       "section": "SpecialText",
       "rawKey": "specialtext_1043",
       "en": "Season 3 is Available Now!",
@@ -1317,7 +1317,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14895,
+      "rowIndex": 14897,
       "section": "SpecialText",
       "rawKey": "specialtext_1044",
       "en": "This season introduces a new gameplay - Demon Vanquishment. Defeat then subdue powerful demonized enemies and fight alongside unique demon spirits. Seasonal rewards await you to acquire as well.",
@@ -1325,7 +1325,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14896,
+      "rowIndex": 14898,
       "section": "SpecialText",
       "rawKey": "specialtext_1045",
       "en": "Available only in Nightmare and Reincarnation difficulties. Encounter special demonized enemies during your adventure. Defeat and subdue them to obtain spirit eggs. Hatch to get demon spirits that follow the player. Each demon spirit have different attributes and abilities with different affixes.",
@@ -1333,7 +1333,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14897,
+      "rowIndex": 14899,
       "section": "SpecialText",
       "rawKey": "specialtext_1046",
       "en": "Terrifying monsters emitting dreadful demon aura have appeared. Heroes are summoned to subdue them. After a fierce battle, the demon aura condenses into an egg. Upon closer inspection, the egg exudes spiritual energy and divine light, hinting at a mystical creature within...",
@@ -1341,7 +1341,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14898,
+      "rowIndex": 14900,
       "section": "SpecialText",
       "rawKey": "specialtext_1047",
       "en": "Encounter demonized enemies during your adventure. Defeat and subdue them to obtain spirit eggs. Hatch to get demon spirits that follow the player",
@@ -1349,7 +1349,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14899,
+      "rowIndex": 14901,
       "section": "SpecialText",
       "rawKey": "specialtext_1048",
       "en": "Powerful demonized enemies appear with overwhelming demon aura! After being defeated, they enter a weak state. Players must seize this opportunity to subdue them, or they will reborn. Besides, there are even stronger and special demonized monsters",
@@ -1357,7 +1357,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14900,
+      "rowIndex": 14902,
       "section": "SpecialText",
       "rawKey": "specialtext_1049",
       "en": "· Demon Spirit and Affixes",
@@ -1365,7 +1365,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14901,
+      "rowIndex": 14903,
       "section": "SpecialText",
       "rawKey": "specialtext_1050",
       "en": "A mystical creature that can fight alongside players, with innate affixes enhancing demon spirit abilities.",
@@ -1373,7 +1373,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14902,
+      "rowIndex": 14904,
       "section": "SpecialText",
       "rawKey": "specialtext_1051",
       "en": "Demon spirits are categorized into seven types: Light Armor, Mage, Archer, Guardian, Heavy Armor, Elementalist, and Minikins. Each demon spirit has distinct combat type",
@@ -1381,7 +1381,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14903,
+      "rowIndex": 14905,
       "section": "SpecialText",
       "rawKey": "specialtext_1052",
       "en": "Talent effects automatically unlock as the season level increases. Season talents are only effective in matches with 'Demon Subjugation,' and their effects are closely related to this gameplay.",
@@ -1389,7 +1389,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14904,
+      "rowIndex": 14906,
       "section": "SpecialText",
       "rawKey": "specialtext_1053",
       "en": "· Season-exclusive spiritual blessing",
@@ -1397,7 +1397,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14905,
+      "rowIndex": 14907,
       "section": "SpecialText",
       "rawKey": "specialtext_1054",
       "en": "New spiritual blessings related to season gameplay. They can only be drawn in matches with 'Demon Subjugation,' enhancing player abilities related to the season gameplay.",
@@ -1405,7 +1405,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14906,
+      "rowIndex": 14908,
       "section": "SpecialText",
       "rawKey": "specialtext_1055",
       "en": "Combine two demon spirits to obtain a new demon spirit that retains some of their attributes. Through spirit fusion, players can experiment with more attribute combinations to cultivate a demon spirit that suits them better.",
@@ -1413,7 +1413,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14907,
+      "rowIndex": 14909,
       "section": "SpecialText",
       "rawKey": "specialtext_1056",
       "en": "· Demon spirit warehouse and spirit awakening",
@@ -1421,7 +1421,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14908,
+      "rowIndex": 14910,
       "section": "SpecialText",
       "rawKey": "specialtext_1057",
       "en": "After an adventure, players can store demon spirits in the demon spirit warehouse. In the preparation interface, a demon spirit from the warehouse can be brought into battle. Attributes of demon spirits brought from the warehouse will be sealed and require consuming a demon spirit with the same attributes to awaken.",
@@ -1429,7 +1429,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14909,
+      "rowIndex": 14911,
       "section": "SpecialText",
       "rawKey": "specialtext_1058",
       "en": "Season talents",
@@ -1437,7 +1437,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14910,
+      "rowIndex": 14912,
       "section": "SpecialText",
       "rawKey": "specialtext_1059",
       "en": "The demonized enemy has been subdued",
@@ -1445,7 +1445,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14911,
+      "rowIndex": 14913,
       "section": "SpecialText",
       "rawKey": "specialtext_1060",
       "en": "Special",
@@ -1453,7 +1453,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14912,
+      "rowIndex": 14914,
       "section": "SpecialText",
       "rawKey": "specialtext_1061",
       "en": "Player Buff:",
@@ -1461,7 +1461,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14913,
+      "rowIndex": 14915,
       "section": "SpecialText",
       "rawKey": "specialtext_1062",
       "en": "· Spirit Fusion",
@@ -1469,7 +1469,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14914,
+      "rowIndex": 14916,
       "section": "SpecialText",
       "rawKey": "specialtext_1063",
       "en": "· Season talents",
@@ -1477,7 +1477,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14915,
+      "rowIndex": 14917,
       "section": "SpecialText",
       "rawKey": "specialtext_1064",
       "en": "· Demonic Aura Rampage",
@@ -1485,7 +1485,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14916,
+      "rowIndex": 14918,
       "section": "SpecialText",
       "rawKey": "specialtext_1065",
       "en": "Demonized Enemies",
@@ -1493,7 +1493,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14917,
+      "rowIndex": 14919,
       "section": "SpecialText",
       "rawKey": "specialtext_1066",
       "en": "Season 3 - [Demon Vanquishment]. Each season has its unique gameplay, bidding players farewell after the season ends.",
@@ -1501,7 +1501,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14918,
+      "rowIndex": 14920,
       "section": "SpecialText",
       "rawKey": "specialtext_1067",
       "en": "Attack Interval",
@@ -1509,7 +1509,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14919,
+      "rowIndex": 14921,
       "section": "SpecialText",
       "rawKey": "specialtext_1068",
       "en": "Spell Cooldown",
@@ -1517,7 +1517,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14920,
+      "rowIndex": 14922,
       "section": "SpecialText",
       "rawKey": "specialtext_1069",
       "en": "Reborn Time",
@@ -1525,7 +1525,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14921,
+      "rowIndex": 14923,
       "section": "SpecialText",
       "rawKey": "specialtext_1070",
       "en": "Demon Spirit Type",
@@ -1533,7 +1533,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14922,
+      "rowIndex": 14924,
       "section": "SpecialText",
       "rawKey": "specialtext_1071",
       "en": "Affixes Count",
@@ -1541,7 +1541,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14923,
+      "rowIndex": 14925,
       "section": "SpecialText",
       "rawKey": "specialtext_1072",
       "en": "Spirit Storage",
@@ -1549,7 +1549,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14924,
+      "rowIndex": 14926,
       "section": "SpecialText",
       "rawKey": "specialtext_1073",
       "en": "Spirit Awake",
@@ -1557,7 +1557,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14925,
+      "rowIndex": 14927,
       "section": "SpecialText",
       "rawKey": "specialtext_1074",
       "en": "Awake",
@@ -1565,7 +1565,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14926,
+      "rowIndex": 14928,
       "section": "SpecialText",
       "rawKey": "specialtext_1075",
       "en": "Summon Bias:",
@@ -1573,7 +1573,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14927,
+      "rowIndex": 14929,
       "section": "SpecialText",
       "rawKey": "specialtext_1076",
       "en": "All Demon Spirits",
@@ -1581,7 +1581,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14928,
+      "rowIndex": 14930,
       "section": "SpecialText",
       "rawKey": "specialtext_1077",
       "en": "Spirit Fusion",
@@ -1589,7 +1589,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14929,
+      "rowIndex": 14931,
       "section": "SpecialText",
       "rawKey": "specialtext_1078",
       "en": "Main Spirit",
@@ -1597,7 +1597,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14930,
+      "rowIndex": 14932,
       "section": "SpecialText",
       "rawKey": "specialtext_1079",
       "en": "Fusion Result",
@@ -1605,7 +1605,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14931,
+      "rowIndex": 14933,
       "section": "SpecialText",
       "rawKey": "specialtext_1080",
       "en": "Sell",
@@ -1613,7 +1613,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14932,
+      "rowIndex": 14934,
       "section": "SpecialText",
       "rawKey": "specialtext_1081",
       "en": "Preset Template",
@@ -1621,7 +1621,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14933,
+      "rowIndex": 14935,
       "section": "SpecialText",
       "rawKey": "specialtext_1082",
       "en": "Activated Affixes:",
@@ -1629,7 +1629,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14934,
+      "rowIndex": 14936,
       "section": "SpecialText",
       "rawKey": "specialtext_1083",
       "en": "[Realm of Frost and Inkwash] Exclusive Weapons",
@@ -1637,7 +1637,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14935,
+      "rowIndex": 14937,
       "section": "SpecialText",
       "rawKey": "specialtext_1084",
       "en": "All Affixes",
@@ -1645,7 +1645,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14936,
+      "rowIndex": 14938,
       "section": "SpecialText",
       "rawKey": "specialtext_1085",
       "en": "Weapon DMG",
@@ -1653,7 +1653,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14937,
+      "rowIndex": 14939,
       "section": "SpecialText",
       "rawKey": "specialtext_1086",
       "en": "Demon Spirit Spell",
@@ -1661,7 +1661,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14938,
+      "rowIndex": 14940,
       "section": "SpecialText",
       "rawKey": "specialtext_1087",
       "en": "Hero DMG",
@@ -1669,7 +1669,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14939,
+      "rowIndex": 14941,
       "section": "SpecialText",
       "rawKey": "specialtext_1088",
       "en": "Survivability",
@@ -1677,7 +1677,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14940,
+      "rowIndex": 14942,
       "section": "SpecialText",
       "rawKey": "specialtext_1089",
       "en": "Affix Template",
@@ -1685,7 +1685,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14941,
+      "rowIndex": 14943,
       "section": "SpecialText",
       "rawKey": "specialtext_1090",
       "en": "Primary Skill Build",
@@ -1693,7 +1693,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14942,
+      "rowIndex": 14944,
       "section": "SpecialText",
       "rawKey": "specialtext_1091",
       "en": "Secondary Skill Build",
@@ -1701,7 +1701,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14943,
+      "rowIndex": 14945,
       "section": "SpecialText",
       "rawKey": "specialtext_1092",
       "en": "Weapon Build",
@@ -1709,7 +1709,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14944,
+      "rowIndex": 14946,
       "section": "SpecialText",
       "rawKey": "specialtext_1093",
       "en": "Demon Spirit DMG Build",
@@ -1717,7 +1717,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14945,
+      "rowIndex": 14947,
       "section": "SpecialText",
       "rawKey": "specialtext_1094",
       "en": "Custom Template",
@@ -1725,7 +1725,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14946,
+      "rowIndex": 14948,
       "section": "SpecialText",
       "rawKey": "specialtext_1095",
       "en": "Open Editor",
@@ -1733,7 +1733,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14947,
+      "rowIndex": 14949,
       "section": "SpecialText",
       "rawKey": "specialtext_1096",
       "en": "Unsaved",
@@ -1741,7 +1741,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14948,
+      "rowIndex": 14950,
       "section": "SpecialText",
       "rawKey": "specialtext_1097",
       "en": "Editor",
@@ -1749,7 +1749,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14949,
+      "rowIndex": 14951,
       "section": "SpecialText",
       "rawKey": "specialtext_1098",
       "en": "Tag:",
@@ -1757,7 +1757,7 @@
       "wrapFont": true
     },
     {
-      "rowIndex": 14950,
+      "rowIndex": 14952,
       "section": "SpecialText",
       "rawKey": "specialtext_1099",
       "en": "Return to Template",
